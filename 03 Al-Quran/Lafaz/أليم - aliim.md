@@ -32,6 +32,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/قالوا إنا تطيرنا - 36-18#Teks ayat|Ya-Sin 36:18]]"
   - "[[03 Al-Quran/Ayat/031 Luqman/وإذا تتلى عليه - 31-7#Teks ayat|Luqman 31:7]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ليسأل الصادقين عن - 33-8#Teks ayat|Al-Ahzab 33:8]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/والذين كفروا بآيات - 29-23#Teks ayat|Al-Ankabut 29:23]]"
 cssclasses:
   - arabic-note
 ---
@@ -275,6 +276,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
   - Sumber: [QAC 33:8:8](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A8%3A8%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/والذين كفروا بآيات - 29-23#Teks ayat|Al-Ankabut 29:23]]
+  - Bentuk ayat: `أَلِيمٌ`
+  - Makna pada ayat: yang pedih
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 29:23:13](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A23%3A13%29)
 
 ## Pertanyaan terbuka
 

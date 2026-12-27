@@ -7,6 +7,8 @@ meaning: "Dia mendapati"
 occurrences:
   - "[[03 Al-Quran/Ayat/093 Ad-Duhaa/ووجدك ضالا فهدى - 93-7#Teks ayat|Ad-Duhaa 93:7]]"
   - "[[03 Al-Quran/Ayat/093 Ad-Duhaa/ووجدك عائلا فأغنى - 93-8#Teks ayat|Ad-Duhaa 93:8]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/ودخل المدينة على - 28-15#Teks ayat|Al-Qasas 28:15]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/ولما ورد ماء - 28-23#Teks ayat|Al-Qasas 28:23]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +53,29 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; PRON – 2nd person masculine singular object pronoun ; الواو عاطفة ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 93:8:1](https://corpus.quran.com/wordmorphology.jsp?location=%2893%3A8%3A1%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/ودخل المدينة على - 28-15#Teks ayat|Al-Qasas 28:15]]
+  - Bentuk ayat: `فَوَجَدَ`
+  - Makna pada ayat: maka dia mendapatkan
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular perfect verb ; الفاء عاطفة ; فعل ماض
+  - Imbuhan: `فَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular perfect verb ; الفاء عاطفة ; فعل ماض`
+  - Sumber: [QAC 28:15:8](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A15%3A8%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/ولما ورد ماء - 28-23#Teks ayat|Al-Qasas 28:23]]
+  - Bentuk ayat: `وَجَدَ`
+  - Makna pada ayat: dia menjumpai
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 28:23:5](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A23%3A5%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/ولما ورد ماء - 28-23#Teks ayat|Al-Qasas 28:23]]
+  - Bentuk ayat: `وَوَجَدَ`
+  - Makna pada ayat: dan dia menjumpai
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 28:23:11](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A23%3A11%29)
 
 ## Pertanyaan terbuka
 

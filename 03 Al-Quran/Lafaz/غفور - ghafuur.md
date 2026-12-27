@@ -34,6 +34,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/035 Fatir/إن الله يمسك - 35-41#Teks ayat|Fatir 35:41]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ادعوهم لآبائهم هو - 33-5#Teks ayat|Al-Ahzab 33:5]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ليجزي الله الصادقين - 33-24#Teks ayat|Al-Ahzab 33:24]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/قال رب إني - 28-16#Teks ayat|Al-Qasas 28:16]]"
 cssclasses:
   - arabic-note
 ---
@@ -294,6 +295,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
   - Sumber: [QAC 33:24:15](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A24%3A15%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/قال رب إني - 28-16#Teks ayat|Al-Qasas 28:16]]
+  - Bentuk ayat: `الْغَفُورُ`
+  - Makna pada ayat: Maha Pengampun
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 28:16:12](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A16%3A12%29)
 
 ## Pertanyaan terbuka
 

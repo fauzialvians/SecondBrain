@@ -12,6 +12,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/035 Fatir/قل أرأيتم شركاءكم - 35-40#Teks ayat|Fatir 35:40]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/بل هو آيات - 29-49#Teks ayat|Al-Ankabut 29:49]]"
   - "[[03 Al-Quran/Ayat/031 Luqman/هذا خلق الله - 31-11#Teks ayat|Luqman 31:11]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وقال موسى ربي - 28-37#Teks ayat|Al-Qasas 28:37]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وما كان ربك - 28-59#Teks ayat|Al-Qasas 28:59]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ولقد أرسلنا نوحا - 29-14#Teks ayat|Al-Ankabut 29:14]]"
 cssclasses:
   - arabic-note
 ---
@@ -95,6 +98,28 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
   - Sumber: [QAC 31:11:11](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A11%3A11%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وقال موسى ربي - 28-37#Teks ayat|Al-Qasas 28:37]]
+  - Bentuk ayat: `الظَّالِمُونَ`
+  - Makna pada ayat: orang-orang yang zalim
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 28:37:18](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A37%3A18%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وما كان ربك - 28-59#Teks ayat|Al-Qasas 28:59]]
+  - Bentuk ayat: `ظَالِمُونَ`
+  - Makna pada ayat: mereka melakukan kezaliman
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 28:59:20](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A59%3A20%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/ولقد أرسلنا نوحا - 29-14#Teks ayat|Al-Ankabut 29:14]]
+  - Bentuk ayat: `ظَالِمُونَ`
+  - Makna pada ayat: orang-orang yang zalim
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 29:14:16](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A14%3A16%29)
 
 ## Pertanyaan terbuka
 

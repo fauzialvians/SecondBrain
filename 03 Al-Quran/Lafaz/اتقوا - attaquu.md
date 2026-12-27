@@ -23,6 +23,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها الذين آمنوا - 33-70#Teks ayat|Al-Ahzab 33:70]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/منيبين إليه واتقوه - 30-31#Teks ayat|Ar-Rum 30:31]]"
   - "[[03 Al-Quran/Ayat/031 Luqman/يا أيها الناس اتقوا - 31-33#Teks ayat|Luqman 31:33]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وإبراهيم إذ قال - 29-16#Teks ayat|Al-Ankabut 29:16]]"
 cssclasses:
   - arabic-note
 ---
@@ -204,6 +205,15 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 31:33:3](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A33%3A3%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/وإبراهيم إذ قال - 29-16#Teks ayat|Al-Ankabut 29:16]]
+  - Bentuk ayat: `وَاتَّقُوهُ ۖ`
+  - Makna pada ayat: dan bertakwalah kepada-Nya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `و` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 29:16:7](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A16%3A7%29)
 
 ## Pertanyaan terbuka
 

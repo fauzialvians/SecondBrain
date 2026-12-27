@@ -28,6 +28,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/الذين يبلغون رسالات - 33-39#Teks ayat|Al-Ahzab 33:39]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ما كان محمد - 33-40#Teks ayat|Al-Ahzab 33:40]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/إن الله يمسك - 35-41#Teks ayat|Fatir 35:41]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ولوطا إذ قال - 29-28#Teks ayat|Al-Ankabut 29:28]]"
 cssclasses:
   - arabic-note
 ---
@@ -242,6 +243,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 35:41:13](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A41%3A13%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/ولوطا إذ قال - 29-28#Teks ayat|Al-Ankabut 29:28]]
+  - Bentuk ayat: `أَحَدٍ`
+  - Makna pada ayat: seseorang
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 29:28:12](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A28%3A12%29)
 
 ## Pertanyaan terbuka
 

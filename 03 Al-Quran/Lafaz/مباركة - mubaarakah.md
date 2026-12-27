@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "yang diberkati"
 occurrences:
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/إنا أنزلناه في - 44-3#Teks ayat|Ad-Dukhan 44:3]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/فلما أتاها نودي - 28-30#Teks ayat|Al-Qasas 28:30]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 44:3:5](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A3%3A5%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/فلما أتاها نودي - 28-30#Teks ayat|Al-Qasas 28:30]]
+  - Bentuk ayat: `الْمُبَارَكَةِ`
+  - Makna pada ayat: yang diberkati
+  - Fungsi gramatikal: ADJ – genitive feminine adjective ; صفة مجرورة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive feminine adjective ; صفة مجرورة`
+  - Sumber: [QAC 28:30:10](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A30%3A10%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "ia kehilangan cahaya"
 occurrences:
   - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/وخسف القمر - 75-8#Teks ayat|Al-Qiyamah 75:8]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وأصبح الذين تمنوا - 28-82#Teks ayat|Al-Qasas 28:82]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,15 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
   - Sumber: [QAC 75:8:1](https://corpus.quran.com/wordmorphology.jsp?location=%2875%3A8%3A1%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وأصبح الذين تمنوا - 28-82#Teks ayat|Al-Qasas 28:82]]
+  - Bentuk ayat: `لَخَسَفَ`
+  - Makna pada ayat: tentu Dia telah membenamkan
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; V – 3rd person masculine singular perfect verb ; اللام لام التوكيد ; فعل ماض
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 3rd person masculine singular perfect verb ; اللام لام التوكيد ; فعل ماض`
+  - Sumber: [QAC 28:82:21](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A82%3A21%29)
 
 ## Pertanyaan terbuka
 

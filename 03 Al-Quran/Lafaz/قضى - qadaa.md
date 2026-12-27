@@ -11,6 +11,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وما كان لمؤمن - 33-36#Teks ayat|Al-Ahzab 33:36]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وإذ تقول للذي - 33-37#Teks ayat|Al-Ahzab 33:37]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/من المؤمنين رجال - 33-23#Teks ayat|Al-Ahzab 33:23]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/ودخل المدينة على - 28-15#Teks ayat|Al-Qasas 28:15]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/فلما قضى موسى - 28-29#Teks ayat|Al-Qasas 28:29]]"
 cssclasses:
   - arabic-note
 ---
@@ -82,6 +84,21 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 33:23:11](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A23%3A11%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/ودخل المدينة على - 28-15#Teks ayat|Al-Qasas 28:15]]
+  - Bentuk ayat: `فَقَضَىٰ`
+  - Makna pada ayat: lalu menentukan/mati
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular perfect verb ; الفاء عاطفة ; فعل ماض
+  - Imbuhan: `فَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular perfect verb ; الفاء عاطفة ; فعل ماض`
+  - Sumber: [QAC 28:15:28](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A15%3A28%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/فلما قضى موسى - 28-29#Teks ayat|Al-Qasas 28:29]]
+  - Bentuk ayat: `قَضَىٰ`
+  - Makna pada ayat: telah menyempurnakan
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 28:29:2](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A29%3A2%29)
 
 ## Pertanyaan terbuka
 

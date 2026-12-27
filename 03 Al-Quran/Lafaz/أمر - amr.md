@@ -53,6 +53,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/ومن آياته أن - 30-46#Teks ayat|Ar-Rum 30:46]]"
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/يدبر الأمر من - 32-5#Teks ayat|As-Sajdah 32:5]]"
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/وجعلنا منهم أئمة - 32-24#Teks ayat|As-Sajdah 32:24]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وما كنت بجانب - 28-44#Teks ayat|Al-Qasas 28:44]]"
 cssclasses:
   - arabic-note
 ---
@@ -490,6 +491,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; PRON – 1st person plural possessive pronoun ; جار ومجرور و«نا» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 32:24:5](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A24%3A5%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وما كنت بجانب - 28-44#Teks ayat|Al-Qasas 28:44]]
+  - Bentuk ayat: `الْأَمْرَ`
+  - Makna pada ayat: perkara/perintah
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 28:44:9](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A44%3A9%29)
 
 ## Pertanyaan terbuka
 

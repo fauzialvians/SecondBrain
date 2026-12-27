@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/035 Fatir/وما يستوي البحران - 35-12#Teks ayat|Fatir 35:12]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/ومن آياته أن - 30-46#Teks ayat|Ar-Rum 30:46]]"
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/ثم سواه ونفخ - 32-9#Teks ayat|As-Sajdah 32:9]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/ومن رحمته جعل - 28-73#Teks ayat|Al-Qasas 28:73]]"
 cssclasses:
   - arabic-note
 ---
@@ -86,6 +87,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 32:9:14](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A9%3A14%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/ومن رحمته جعل - 28-73#Teks ayat|Al-Qasas 28:73]]
+  - Bentuk ayat: `تَشْكُرُونَ`
+  - Makna pada ayat: kalian bersyukur
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 28:73:13](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A73%3A13%29)
 
 ## Pertanyaan terbuka
 

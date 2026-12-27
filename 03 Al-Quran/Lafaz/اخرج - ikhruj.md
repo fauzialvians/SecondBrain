@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "keluarlah kamu"
 occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/قال فاخرج منها - 38-77#Teks ayat|Sad 38:77]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وجاء رجل من - 28-20#Teks ayat|Al-Qasas 28:20]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular imperative verb ; الفاء استئنافية ; فعل أمر`
   - Sumber: [QAC 38:77:2](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A77%3A2%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وجاء رجل من - 28-20#Teks ayat|Al-Qasas 28:20]]
+  - Bentuk ayat: `فَاخْرُجْ`
+  - Makna pada ayat: maka keluarlah kamu
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine singular imperative verb ; الفاء استئنافية ; فعل أمر
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular imperative verb ; الفاء استئنافية ; فعل أمر`
+  - Sumber: [QAC 28:20:14](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A20%3A14%29)
 
 ## Pertanyaan terbuka
 

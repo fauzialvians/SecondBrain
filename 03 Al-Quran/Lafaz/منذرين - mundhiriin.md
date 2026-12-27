@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/وإذ صرفنا إليك - 46-29#Teks ayat|Al-Ahqaf 46:29]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/إنا أنزلناه في - 44-3#Teks ayat|Ad-Dukhan 44:3]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/ولقد أرسلنا فيهم - 37-72#Teks ayat|As-Saffat 37:72]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/وأن أتلو القرآن - 27-92#Teks ayat|An-Naml 27:92]]"
 cssclasses:
   - arabic-note
 ---
@@ -55,6 +56,14 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
   - Sumber: [QAC 37:72:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A72%3A4%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/وأن أتلو القرآن - 27-92#Teks ayat|An-Naml 27:92]]
+  - Bentuk ayat: `الْمُنذِرِينَ`
+  - Makna pada ayat: orang-orang yang memberi peringatan
+  - Fungsi gramatikal: N – genitive masculine plural (form IV) active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural (form IV) active participle ; اسم مجرور`
+  - Sumber: [QAC 27:92:15](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A92%3A15%29)
 
 ## Pertanyaan terbuka
 

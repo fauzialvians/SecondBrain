@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/وظل ممدود - 56-30#Teks ayat|Al-Waqi'ah 56:30]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/وظل من يحموم - 56-43#Teks ayat|Al-Waqi'ah 56:43]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/ولا الظل ولا - 35-21#Teks ayat|Fatir 35:21]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/فسقى لهما ثم - 28-24#Teks ayat|Al-Qasas 28:24]]"
 cssclasses:
   - arabic-note
 ---
@@ -70,6 +71,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 35:21:2](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A21%3A2%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/فسقى لهما ثم - 28-24#Teks ayat|Al-Qasas 28:24]]
+  - Bentuk ayat: `الظِّلِّ`
+  - Makna pada ayat: tempat yang teduh
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 28:24:6](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A24%3A6%29)
 
 ## Pertanyaan terbuka
 

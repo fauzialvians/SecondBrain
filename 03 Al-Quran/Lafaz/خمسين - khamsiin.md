@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "lima puluh"
 occurrences:
   - "[[03 Al-Quran/Ayat/070 Al-Maarij/تعرج الملائكة والروح - 70-4#Teks ayat|Al-Ma'arij 70:4]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ولقد أرسلنا نوحا - 29-14#Teks ayat|Al-Ankabut 29:14]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
   - Sumber: [QAC 70:4:9](https://corpus.quran.com/wordmorphology.jsp?location=%2870%3A4%3A9%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/ولقد أرسلنا نوحا - 29-14#Teks ayat|Al-Ankabut 29:14]]
+  - Bentuk ayat: `خَمْسِينَ`
+  - Makna pada ayat: lima puluh
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 29:14:11](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A14%3A11%29)
 
 ## Pertanyaan terbuka
 

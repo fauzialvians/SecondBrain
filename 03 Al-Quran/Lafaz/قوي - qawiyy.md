@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/الله لطيف بعباده - 42-19#Teks ayat|Ash-Shuraa 42:19]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/ذلك بأنهم كانت - 40-22#Teks ayat|Ghafir 40:22]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ورد الله الذين - 33-25#Teks ayat|Al-Ahzab 33:25]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/قالت إحداهما يا أبت - 28-26#Teks ayat|Al-Qasas 28:26]]"
 cssclasses:
   - arabic-note
 ---
@@ -77,6 +78,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
   - Sumber: [QAC 33:25:15](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A25%3A15%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/قالت إحداهما يا أبت - 28-26#Teks ayat|Al-Qasas 28:26]]
+  - Bentuk ayat: `الْقَوِيُّ`
+  - Makna pada ayat: yang kuat
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 28:26:9](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A26%3A9%29)
 
 ## Pertanyaan terbuka
 

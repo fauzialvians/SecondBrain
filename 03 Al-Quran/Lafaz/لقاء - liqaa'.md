@@ -13,6 +13,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/وقالوا أإذا ضللنا - 32-10#Teks ayat|As-Sajdah 32:10]]"
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/فذوقوا بما نسيتم - 32-14#Teks ayat|As-Sajdah 32:14]]"
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/ولقد آتينا موسى - 32-23#Teks ayat|As-Sajdah 32:23]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/من كان يرجو - 29-5#Teks ayat|Al-Ankabut 29:5]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/والذين كفروا بآيات - 29-23#Teks ayat|Al-Ankabut 29:23]]"
 cssclasses:
   - arabic-note
 ---
@@ -100,6 +102,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive masculine (form III) verbal noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 32:23:10](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A23%3A10%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/من كان يرجو - 29-5#Teks ayat|Al-Ankabut 29:5]]
+  - Bentuk ayat: `لِقَاءَ`
+  - Makna pada ayat: pertemuan
+  - Fungsi gramatikal: N – accusative masculine (form III) verbal noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine (form III) verbal noun ; اسم منصوب`
+  - Sumber: [QAC 29:5:4](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A5%3A4%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/والذين كفروا بآيات - 29-23#Teks ayat|Al-Ankabut 29:23]]
+  - Bentuk ayat: `وَلِقَائِهِ`
+  - Makna pada ayat: dan pertemuan dengan-Nya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine (form III) verbal noun ; PRON – 3rd person masculine singular possessive pronoun ; الواو عاطفة ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine (form III) verbal noun ; PRON – 3rd person masculine singular possessive pronoun ; الواو عاطفة ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 29:23:5](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A23%3A5%29)
 
 ## Pertanyaan terbuka
 

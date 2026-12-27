@@ -103,6 +103,39 @@ occurrences:
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/قيل ادخل الجنة - 36-26#Teks ayat|Ya-Sin 36:26]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/وقال الذين أوتوا - 30-56#Teks ayat|Ar-Rum 30:56]]"
   - "[[03 Al-Quran/Ayat/031 Luqman/وإذ قال لقمان - 31-13#Teks ayat|Luqman 31:13]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/وقال الذين كفروا - 27-67#Teks ayat|An-Naml 27:67]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/حتى إذا جاءوا - 27-84#Teks ayat|An-Naml 27:84]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/ودخل المدينة على - 28-15#Teks ayat|Al-Qasas 28:15]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/قال رب إني - 28-16#Teks ayat|Al-Qasas 28:16]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/قال رب بما - 28-17#Teks ayat|Al-Qasas 28:17]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/فأصبح في المدينة - 28-18#Teks ayat|Al-Qasas 28:18]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/فلما أن أراد - 28-19#Teks ayat|Al-Qasas 28:19]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وجاء رجل من - 28-20#Teks ayat|Al-Qasas 28:20]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/فخرج منها خائفا - 28-21#Teks ayat|Al-Qasas 28:21]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/ولما توجه تلقاء - 28-22#Teks ayat|Al-Qasas 28:22]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/ولما ورد ماء - 28-23#Teks ayat|Al-Qasas 28:23]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/فسقى لهما ثم - 28-24#Teks ayat|Al-Qasas 28:24]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/فجاءته إحداهما تمشي - 28-25#Teks ayat|Al-Qasas 28:25]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/قال إني أريد - 28-27#Teks ayat|Al-Qasas 28:27]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/قال ذلك بيني - 28-28#Teks ayat|Al-Qasas 28:28]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/فلما قضى موسى - 28-29#Teks ayat|Al-Qasas 28:29]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/قال رب إني - 28-33#Teks ayat|Al-Qasas 28:33]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/قال سنشد عضدك - 28-35#Teks ayat|Al-Qasas 28:35]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وقال موسى ربي - 28-37#Teks ayat|Al-Qasas 28:37]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وقال فرعون يا أيها - 28-38#Teks ayat|Al-Qasas 28:38]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/قال الذين حق - 28-63#Teks ayat|Al-Qasas 28:63]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/إن قارون كان - 28-76#Teks ayat|Al-Qasas 28:76]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/قال إنما أوتيته - 28-78#Teks ayat|Al-Qasas 28:78]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/فخرج على قومه - 28-79#Teks ayat|Al-Qasas 28:79]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وقال الذين أوتوا - 28-80#Teks ayat|Al-Qasas 28:80]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وقال الذين كفروا - 29-12#Teks ayat|Al-Ankabut 29:12]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وإبراهيم إذ قال - 29-16#Teks ayat|Al-Ankabut 29:16]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وقال إنما اتخذتم - 29-25#Teks ayat|Al-Ankabut 29:25]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/فآمن له لوط - 29-26#Teks ayat|Al-Ankabut 29:26]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ولوطا إذ قال - 29-28#Teks ayat|Al-Ankabut 29:28]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/قال رب انصرني - 29-30#Teks ayat|Al-Ankabut 29:30]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/قال إن فيها - 29-32#Teks ayat|Al-Ankabut 29:32]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وإلى مدين أخاهم - 29-36#Teks ayat|Al-Ankabut 29:36]]"
 cssclasses:
   - arabic-note
 ---
@@ -877,6 +910,246 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 31:13:2](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A13%3A2%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/وقال الذين كفروا - 27-67#Teks ayat|An-Naml 27:67]]
+  - Bentuk ayat: `وَقَالَ`
+  - Makna pada ayat: dan berkata
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 27:67:1](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A67%3A1%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/حتى إذا جاءوا - 27-84#Teks ayat|An-Naml 27:84]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Allah) berfirman
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 27:84:4](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A84%3A4%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/ودخل المدينة على - 28-15#Teks ayat|Al-Qasas 28:15]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Musa) berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 28:15:30](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A15%3A30%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/قال رب إني - 28-16#Teks ayat|Al-Qasas 28:16]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Musa) berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 28:16:1](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A16%3A1%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/قال رب بما - 28-17#Teks ayat|Al-Qasas 28:17]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Musa) berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 28:17:1](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A17%3A1%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/فأصبح في المدينة - 28-18#Teks ayat|Al-Qasas 28:18]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 28:18:11](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A18%3A11%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/فلما أن أراد - 28-19#Teks ayat|Al-Qasas 28:19]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: ia berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 28:19:10](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A19%3A10%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وجاء رجل من - 28-20#Teks ayat|Al-Qasas 28:20]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: ia berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 28:20:7](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A20%3A7%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/فخرج منها خائفا - 28-21#Teks ayat|Al-Qasas 28:21]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: dia berkata (berdo'a)
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 28:21:5](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A21%3A5%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/ولما توجه تلقاء - 28-22#Teks ayat|Al-Qasas 28:22]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: dia berkata (berdo'a)
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 28:22:5](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A22%3A5%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/ولما ورد ماء - 28-23#Teks ayat|Al-Qasas 28:23]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Musa) berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 28:23:16](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A23%3A16%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/فسقى لهما ثم - 28-24#Teks ayat|Al-Qasas 28:24]]
+  - Bentuk ayat: `فَقَالَ`
+  - Makna pada ayat: lalu dia berkata/berdo'a
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular perfect verb ; الفاء عاطفة ; فعل ماض
+  - Imbuhan: `فَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular perfect verb ; الفاء عاطفة ; فعل ماض`
+  - Sumber: [QAC 28:24:7](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A24%3A7%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/فجاءته إحداهما تمشي - 28-25#Teks ayat|Al-Qasas 28:25]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Syu'aib) berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 28:25:20](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A25%3A20%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/قال إني أريد - 28-27#Teks ayat|Al-Qasas 28:27]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Syu'aib) berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 28:27:1](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A27%3A1%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/قال ذلك بيني - 28-28#Teks ayat|Al-Qasas 28:28]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Musa) berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 28:28:1](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A28%3A1%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/فلما قضى موسى - 28-29#Teks ayat|Al-Qasas 28:29]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: dia berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 28:29:12](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A29%3A12%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/قال رب إني - 28-33#Teks ayat|Al-Qasas 28:33]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Musa) berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 28:33:1](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A33%3A1%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/قال سنشد عضدك - 28-35#Teks ayat|Al-Qasas 28:35]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Allah) berfirman
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 28:35:1](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A35%3A1%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وقال موسى ربي - 28-37#Teks ayat|Al-Qasas 28:37]]
+  - Bentuk ayat: `وَقَالَ`
+  - Makna pada ayat: dan berkata
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 28:37:1](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A37%3A1%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وقال فرعون يا أيها - 28-38#Teks ayat|Al-Qasas 28:38]]
+  - Bentuk ayat: `وَقَالَ`
+  - Makna pada ayat: dan berkata
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 28:38:1](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A38%3A1%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/قال الذين حق - 28-63#Teks ayat|Al-Qasas 28:63]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: berkatalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 28:63:1](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A63%3A1%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/إن قارون كان - 28-76#Teks ayat|Al-Qasas 28:76]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 28:76:20](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A76%3A20%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/قال إنما أوتيته - 28-78#Teks ayat|Al-Qasas 28:78]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Karun) berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 28:78:1](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A78%3A1%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/فخرج على قومه - 28-79#Teks ayat|Al-Qasas 28:79]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 28:79:6](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A79%3A6%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وقال الذين أوتوا - 28-80#Teks ayat|Al-Qasas 28:80]]
+  - Bentuk ayat: `وَقَالَ`
+  - Makna pada ayat: dan berkata
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 28:80:1](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A80%3A1%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/وقال الذين كفروا - 29-12#Teks ayat|Al-Ankabut 29:12]]
+  - Bentuk ayat: `وَقَالَ`
+  - Makna pada ayat: dan berkata
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 29:12:1](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A12%3A1%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/وإبراهيم إذ قال - 29-16#Teks ayat|Al-Ankabut 29:16]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: dia berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 29:16:3](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A16%3A3%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/وقال إنما اتخذتم - 29-25#Teks ayat|Al-Ankabut 29:25]]
+  - Bentuk ayat: `وَقَالَ`
+  - Makna pada ayat: dan (Ibrahim) berkata
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 29:25:1](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A25%3A1%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/فآمن له لوط - 29-26#Teks ayat|Al-Ankabut 29:26]]
+  - Bentuk ayat: `وَقَالَ`
+  - Makna pada ayat: dan dia berkata
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 29:26:4](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A26%3A4%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/ولوطا إذ قال - 29-28#Teks ayat|Al-Ankabut 29:28]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: dia berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 29:28:3](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A28%3A3%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/قال رب انصرني - 29-30#Teks ayat|Al-Ankabut 29:30]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Lut) berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 29:30:1](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A30%3A1%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/قال إن فيها - 29-32#Teks ayat|Al-Ankabut 29:32]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Ibrahim) berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 29:32:1](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A32%3A1%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/وإلى مدين أخاهم - 29-36#Teks ayat|Al-Ankabut 29:36]]
+  - Bentuk ayat: `فَقَالَ`
+  - Makna pada ayat: maka dia berkata
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular perfect verb ; الفاء عاطفة ; فعل ماض
+  - Imbuhan: `فَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular perfect verb ; الفاء عاطفة ; فعل ماض`
+  - Sumber: [QAC 29:36:5](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A36%3A5%29)
 
 ## Pertanyaan terbuka
 

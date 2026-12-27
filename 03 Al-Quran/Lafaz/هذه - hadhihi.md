@@ -15,6 +15,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/هذه جهنم التي - 36-63#Teks ayat|Ya-Sin 36:63]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/قل يا عباد الذين - 39-10#Teks ayat|Az-Zumar 39:10]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وما هذه الحياة - 29-64#Teks ayat|Al-Ankabut 29:64]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/إنما أمرت أن - 27-91#Teks ayat|An-Naml 27:91]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وأتبعناهم في هذه - 28-42#Teks ayat|Al-Qasas 28:42]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ولما جاءت رسلنا - 29-31#Teks ayat|Al-Ankabut 29:31]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/إنا منزلون على - 29-34#Teks ayat|Al-Ankabut 29:34]]"
 cssclasses:
   - arabic-note
 ---
@@ -113,6 +117,34 @@ cssclasses:
   - Fungsi gramatikal: DEM – feminine singular demonstrative pronoun ; اسم اشارة
   - Morfologi QAC: `DEM – feminine singular demonstrative pronoun ; اسم اشارة`
   - Sumber: [QAC 29:64:2](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A64%3A2%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/إنما أمرت أن - 27-91#Teks ayat|An-Naml 27:91]]
+  - Bentuk ayat: `هَٰذِهِ`
+  - Makna pada ayat: ini
+  - Fungsi gramatikal: DEM – feminine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – feminine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 27:91:6](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A91%3A6%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وأتبعناهم في هذه - 28-42#Teks ayat|Al-Qasas 28:42]]
+  - Bentuk ayat: `هَٰذِهِ`
+  - Makna pada ayat: ini
+  - Fungsi gramatikal: DEM – feminine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – feminine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 28:42:3](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A42%3A3%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/ولما جاءت رسلنا - 29-31#Teks ayat|Al-Ankabut 29:31]]
+  - Bentuk ayat: `هَٰذِهِ`
+  - Makna pada ayat: ini
+  - Fungsi gramatikal: DEM – feminine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – feminine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 29:31:10](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A31%3A10%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/إنا منزلون على - 29-34#Teks ayat|Al-Ankabut 29:34]]
+  - Bentuk ayat: `هَٰذِهِ`
+  - Makna pada ayat: ini
+  - Fungsi gramatikal: DEM – feminine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – feminine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 29:34:5](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A34%3A5%29)
 
 ## Pertanyaan terbuka
 

@@ -117,6 +117,19 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ليجزي الله الصادقين - 33-24#Teks ayat|Al-Ahzab 33:24]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي قل - 33-28#Teks ayat|Al-Ahzab 33:28]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وإن كنتن تردن - 33-29#Teks ayat|Al-Ahzab 33:29]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/أمن يبدأ الخلق - 27-64#Teks ayat|An-Naml 27:64]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/ويقولون متى هذا - 27-71#Teks ayat|An-Naml 27:71]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وأصبح فؤاد أم - 28-10#Teks ayat|Al-Qasas 28:10]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/قال إني أريد - 28-27#Teks ayat|Al-Qasas 28:27]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/قل فأتوا بكتاب - 28-49#Teks ayat|Al-Qasas 28:49]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/فإن لم يستجيبوا - 28-50#Teks ayat|Al-Qasas 28:50]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وقالوا إن نتبع - 28-57#Teks ayat|Al-Qasas 28:57]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/قل أرأيتم إن - 28-71#Teks ayat|Al-Qasas 28:71]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/قل أرأيتم إن - 28-72#Teks ayat|Al-Qasas 28:72]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ووصينا الإنسان بوالديه - 29-8#Teks ayat|Al-Ankabut 29:8]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وإبراهيم إذ قال - 29-16#Teks ayat|Al-Ankabut 29:16]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وإن تكذبوا فقد - 29-18#Teks ayat|Al-Ankabut 29:18]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/أئنكم لتأتون الرجال - 29-29#Teks ayat|Al-Ankabut 29:29]]"
 cssclasses:
   - arabic-note
 ---
@@ -1074,6 +1087,108 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط`
   - Sumber: [QAC 33:29:1](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A29%3A1%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/أمن يبدأ الخلق - 27-64#Teks ayat|An-Naml 27:64]]
+  - Bentuk ayat: `إِن`
+  - Makna pada ayat: jika
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 27:64:17](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A64%3A17%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/ويقولون متى هذا - 27-71#Teks ayat|An-Naml 27:71]]
+  - Bentuk ayat: `إِن`
+  - Makna pada ayat: jika
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 27:71:5](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A71%3A5%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وأصبح فؤاد أم - 28-10#Teks ayat|Al-Qasas 28:10]]
+  - Bentuk ayat: `إِن`
+  - Makna pada ayat: sungguh
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 28:10:6](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A10%3A6%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/قال إني أريد - 28-27#Teks ayat|Al-Qasas 28:27]]
+  - Bentuk ayat: `فَإِنْ`
+  - Makna pada ayat: maka jika
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional particle ; الفاء استئنافية ; حرف شرط
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional particle ; الفاء استئنافية ; حرف شرط`
+  - Sumber: [QAC 28:27:14](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A27%3A14%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/قال إني أريد - 28-27#Teks ayat|Al-Qasas 28:27]]
+  - Bentuk ayat: `إِن`
+  - Makna pada ayat: jika
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 28:27:25](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A27%3A25%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/قل فأتوا بكتاب - 28-49#Teks ayat|Al-Qasas 28:49]]
+  - Bentuk ayat: `إِن`
+  - Makna pada ayat: jika
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 28:49:11](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A49%3A11%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/فإن لم يستجيبوا - 28-50#Teks ayat|Al-Qasas 28:50]]
+  - Bentuk ayat: `فَإِن`
+  - Makna pada ayat: maka jika
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional particle ; الفاء استئنافية ; حرف شرط
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional particle ; الفاء استئنافية ; حرف شرط`
+  - Sumber: [QAC 28:50:1](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A50%3A1%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وقالوا إن نتبع - 28-57#Teks ayat|Al-Qasas 28:57]]
+  - Bentuk ayat: `إِن`
+  - Makna pada ayat: jika
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 28:57:2](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A57%3A2%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/قل أرأيتم إن - 28-71#Teks ayat|Al-Qasas 28:71]]
+  - Bentuk ayat: `إِن`
+  - Makna pada ayat: jika
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 28:71:3](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A71%3A3%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/قل أرأيتم إن - 28-72#Teks ayat|Al-Qasas 28:72]]
+  - Bentuk ayat: `إِن`
+  - Makna pada ayat: jika
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 28:72:3](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A72%3A3%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/ووصينا الإنسان بوالديه - 29-8#Teks ayat|Al-Ankabut 29:8]]
+  - Bentuk ayat: `وَإِن`
+  - Makna pada ayat: dan jika
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط`
+  - Sumber: [QAC 29:8:5](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A8%3A5%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/وإبراهيم إذ قال - 29-16#Teks ayat|Al-Ankabut 29:16]]
+  - Bentuk ayat: `إِن`
+  - Makna pada ayat: jika
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 29:16:11](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A16%3A11%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/وإن تكذبوا فقد - 29-18#Teks ayat|Al-Ankabut 29:18]]
+  - Bentuk ayat: `وَإِن`
+  - Makna pada ayat: dan jika
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط`
+  - Sumber: [QAC 29:18:1](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A18%3A1%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/أئنكم لتأتون الرجال - 29-29#Teks ayat|Al-Ankabut 29:29]]
+  - Bentuk ayat: `إِن`
+  - Makna pada ayat: jika
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 29:29:20](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A29%3A20%29)
 
 ## Pertanyaan terbuka
 

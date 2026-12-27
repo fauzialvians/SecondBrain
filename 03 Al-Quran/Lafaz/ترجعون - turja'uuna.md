@@ -14,6 +14,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/كل نفس ذائقة - 29-57#Teks ayat|Al-Ankabut 29:57]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/الله يبدأ الخلق - 30-11#Teks ayat|Ar-Rum 30:11]]"
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/قل يتوفاكم ملك - 32-11#Teks ayat|As-Sajdah 32:11]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وهو الله لا - 28-70#Teks ayat|Al-Qasas 28:70]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/ولا تدع مع - 28-88#Teks ayat|Al-Qasas 28:88]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/إنما تعبدون من - 29-17#Teks ayat|Al-Ankabut 29:17]]"
 cssclasses:
   - arabic-note
 ---
@@ -112,6 +115,30 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
   - Sumber: [QAC 32:11:11](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A11%3A11%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وهو الله لا - 28-70#Teks ayat|Al-Qasas 28:70]]
+  - Bentuk ayat: `تُرْجَعُونَ`
+  - Makna pada ayat: kalian dikembalikan
+  - Fungsi gramatikal: V – 2nd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
+  - Sumber: [QAC 28:70:15](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A70%3A15%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/ولا تدع مع - 28-88#Teks ayat|Al-Qasas 28:88]]
+  - Bentuk ayat: `تُرْجَعُونَ`
+  - Makna pada ayat: kalian dikembalikan
+  - Fungsi gramatikal: V – 2nd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
+  - Sumber: [QAC 28:88:19](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A88%3A19%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/إنما تعبدون من - 29-17#Teks ayat|Al-Ankabut 29:17]]
+  - Bentuk ayat: `تُرْجَعُونَ`
+  - Makna pada ayat: kalian dikembalikan
+  - Fungsi gramatikal: V – 2nd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
+  - Sumber: [QAC 29:17:27](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A17%3A27%29)
 
 ## Pertanyaan terbuka
 

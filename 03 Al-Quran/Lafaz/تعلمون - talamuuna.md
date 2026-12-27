@@ -20,6 +20,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/ولتعلمن نبأه بعد - 38-88#Teks ayat|Sad 38:88]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/ليكفروا بما آتيناهم - 30-34#Teks ayat|Ar-Rum 30:34]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/وقال الذين أوتوا - 30-56#Teks ayat|Ar-Rum 30:56]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وإبراهيم إذ قال - 29-16#Teks ayat|Al-Ankabut 29:16]]"
 cssclasses:
   - arabic-note
 ---
@@ -172,6 +173,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 30:56:20](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A56%3A20%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/وإبراهيم إذ قال - 29-16#Teks ayat|Al-Ankabut 29:16]]
+  - Bentuk ayat: `تَعْلَمُونَ`
+  - Makna pada ayat: (kalian) mengetahui
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 29:16:13](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A16%3A13%29)
 
 ## Pertanyaan terbuka
 

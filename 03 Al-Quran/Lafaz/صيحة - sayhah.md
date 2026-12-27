@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/ما ينظرون إلا - 36-49#Teks ayat|Ya-Sin 36:49]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/إن كانت إلا - 36-53#Teks ayat|Ya-Sin 36:53]]"
   - "[[03 Al-Quran/Ayat/038 Sad/وما ينظر هؤلاء - 38-15#Teks ayat|Sad 38:15]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/فكلا أخذنا بذنبه - 29-40#Teks ayat|Al-Ankabut 29:40]]"
 cssclasses:
   - arabic-note
 ---
@@ -95,6 +96,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 38:15:5](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A15%3A5%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/فكلا أخذنا بذنبه - 29-40#Teks ayat|Al-Ankabut 29:40]]
+  - Bentuk ayat: `الصَّيْحَةُ`
+  - Makna pada ayat: suara keras/mengguntur
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 29:40:12](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A40%3A12%29)
 
 ## Pertanyaan terbuka
 

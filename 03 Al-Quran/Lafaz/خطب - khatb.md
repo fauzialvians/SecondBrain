@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "urusan/perkara penting"
 occurrences:
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/۞ قال فما خطبكم - 51-31#Teks ayat|Adh-Dhariyat 51:31]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/ولما ورد ماء - 28-23#Teks ayat|Al-Qasas 28:23]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 51:31:3](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A31%3A3%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/ولما ورد ماء - 28-23#Teks ayat|Al-Qasas 28:23]]
+  - Bentuk ayat: `خَطْبُكُمَا ۖ`
+  - Makna pada ayat: maksud kamu berdua
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 2nd person masculine dual possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 2nd person masculine dual possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 28:23:18](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A23%3A18%29)
 
 ## Pertanyaan terbuka
 

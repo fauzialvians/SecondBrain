@@ -6,6 +6,9 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "dia memanggil"
 occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/إليه يرد علم - 41-47#Teks ayat|Fussilat 41:47]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/ويوم يناديهم فيقول - 28-62#Teks ayat|Al-Qasas 28:62]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/ويوم يناديهم فيقول - 28-65#Teks ayat|Al-Qasas 28:65]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/ويوم يناديهم فيقول - 28-74#Teks ayat|Al-Qasas 28:74]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +44,33 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular (form III) imperfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 41:47:20](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A47%3A20%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/ويوم يناديهم فيقول - 28-62#Teks ayat|Al-Qasas 28:62]]
+  - Bentuk ayat: `يُنَادِيهِمْ`
+  - Makna pada ayat: Dia memanggil mereka
+  - Fungsi gramatikal: V – 3rd person masculine singular (form III) imperfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular (form III) imperfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 28:62:2](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A62%3A2%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/ويوم يناديهم فيقول - 28-65#Teks ayat|Al-Qasas 28:65]]
+  - Bentuk ayat: `يُنَادِيهِمْ`
+  - Makna pada ayat: Dia memanggil mereka
+  - Fungsi gramatikal: V – 3rd person masculine singular (form III) imperfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular (form III) imperfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 28:65:2](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A65%3A2%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/ويوم يناديهم فيقول - 28-74#Teks ayat|Al-Qasas 28:74]]
+  - Bentuk ayat: `يُنَادِيهِمْ`
+  - Makna pada ayat: Dia memanggil mereka
+  - Fungsi gramatikal: V – 3rd person masculine singular (form III) imperfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular (form III) imperfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 28:74:2](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A74%3A2%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,7 @@ meaning: "orang-orang yang diberi peringatan"
 occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/فانظر كيف كان - 37-73#Teks ayat|As-Saffat 37:73]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/فإذا نزل بساحتهم - 37-177#Teks ayat|As-Saffat 37:177]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/وأمطرنا عليهم مطرا - 27-58#Teks ayat|An-Naml 27:58]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural (form IV) passive participle ; اسم مجرور`
   - Sumber: [QAC 37:177:6](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A177%3A6%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/وأمطرنا عليهم مطرا - 27-58#Teks ayat|An-Naml 27:58]]
+  - Bentuk ayat: `الْمُنذَرِينَ`
+  - Makna pada ayat: orang-orang yang diberi peringatan
+  - Fungsi gramatikal: N – genitive masculine plural (form IV) passive participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural (form IV) passive participle ; اسم مجرور`
+  - Sumber: [QAC 27:58:6](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A58%3A6%29)
 
 ## Pertanyaan terbuka
 

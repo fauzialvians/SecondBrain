@@ -18,6 +18,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/قالوا بل أنتم - 38-60#Teks ayat|Sad 38:60]]"
   - "[[03 Al-Quran/Ayat/038 Sad/قالوا ربنا من - 38-61#Teks ayat|Sad 38:61]]"
   - "[[03 Al-Quran/Ayat/038 Sad/وقالوا ما لنا - 38-62#Teks ayat|Sad 38:62]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/فجاءته إحداهما تمشي - 28-25#Teks ayat|Al-Qasas 28:25]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وإذا سمعوا اللغو - 28-55#Teks ayat|Al-Qasas 28:55]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/فخرج على قومه - 28-79#Teks ayat|Al-Qasas 28:79]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وأصبح الذين تمنوا - 28-82#Teks ayat|Al-Qasas 28:82]]"
 cssclasses:
   - arabic-note
 ---
@@ -157,6 +161,38 @@ cssclasses:
   - Imbuhan: `لَ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition lām ; PRON – 1st person plural personal pronoun ; جار ومجرور`
   - Sumber: [QAC 38:62:3](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A62%3A3%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/فجاءته إحداهما تمشي - 28-25#Teks ayat|Al-Qasas 28:25]]
+  - Bentuk ayat: `لَنَا ۚ`
+  - Makna pada ayat: untuk kami
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 1st person plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 1st person plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 28:25:14](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A25%3A14%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وإذا سمعوا اللغو - 28-55#Teks ayat|Al-Qasas 28:55]]
+  - Bentuk ayat: `لَنَا`
+  - Makna pada ayat: bagi kami
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 1st person plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 1st person plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 28:55:7](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A55%3A7%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/فخرج على قومه - 28-79#Teks ayat|Al-Qasas 28:79]]
+  - Bentuk ayat: `لَنَا`
+  - Makna pada ayat: bagi kita (kita mempunyai)
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 1st person plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 1st person plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 28:79:12](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A79%3A12%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وأصبح الذين تمنوا - 28-82#Teks ayat|Al-Qasas 28:82]]
+  - Bentuk ayat: `بِنَا ۖ`
+  - Makna pada ayat: dengan kami
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 1st person plural personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 1st person plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 28:82:22](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A82%3A22%29)
 
 ## Pertanyaan terbuka
 

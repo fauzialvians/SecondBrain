@@ -7,6 +7,7 @@ meaning: "yang melepaskan diri"
 occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وما أنتم بمعجزين - 42-31#Teks ayat|Ash-Shuraa 42:31]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/فأصابهم سيئات ما - 39-51#Teks ayat|Az-Zumar 39:51]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وما أنتم بمعجزين - 29-22#Teks ayat|Al-Ankabut 29:22]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine plural (form IV) active participle ; جار ومجرور`
   - Sumber: [QAC 39:51:15](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A51%3A15%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/وما أنتم بمعجزين - 29-22#Teks ayat|Al-Ankabut 29:22]]
+  - Bentuk ayat: `بِمُعْجِزِينَ`
+  - Makna pada ayat: dengan melemahkan/terlepas
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine plural (form IV) active participle ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine plural (form IV) active participle ; جار ومجرور`
+  - Sumber: [QAC 29:22:3](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A22%3A3%29)
 
 ## Pertanyaan terbuka
 

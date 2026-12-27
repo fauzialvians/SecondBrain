@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ليعذب الله المنافقين - 33-73#Teks ayat|Al-Ahzab 33:73]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي اتق - 33-1#Teks ayat|Al-Ahzab 33:1]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ليجزي الله الصادقين - 33-24#Teks ayat|Al-Ahzab 33:24]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وليعلمن الله الذين - 29-11#Teks ayat|Al-Ankabut 29:11]]"
 cssclasses:
   - arabic-note
 ---
@@ -113,6 +114,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine plural (form III) active participle ; اسم منصوب`
   - Sumber: [QAC 33:24:6](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A24%3A6%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/وليعلمن الله الذين - 29-11#Teks ayat|Al-Ankabut 29:11]]
+  - Bentuk ayat: `الْمُنَافِقِينَ`
+  - Makna pada ayat: orang-orang yang munafik
+  - Fungsi gramatikal: N – accusative masculine plural (form III) active participle ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural (form III) active participle ; اسم منصوب`
+  - Sumber: [QAC 29:11:6](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A11%3A6%29)
 
 ## Pertanyaan terbuka
 

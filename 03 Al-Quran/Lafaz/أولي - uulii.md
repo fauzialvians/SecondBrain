@@ -19,6 +19,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/ألم تر أن - 39-21#Teks ayat|Az-Zumar 39:21]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/الحمد لله فاطر - 35-1#Teks ayat|Fatir 35:1]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/النبي أولى بالمؤمنين - 33-6#Teks ayat|Al-Ahzab 33:6]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/إن قارون كان - 28-76#Teks ayat|Al-Qasas 28:76]]"
 cssclasses:
   - arabic-note
 ---
@@ -150,6 +151,13 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural noun ; الواو عاطفة ; اسم مرفوع`
   - Sumber: [QAC 33:6:8](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A6%3A8%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/إن قارون كان - 28-76#Teks ayat|Al-Qasas 28:76]]
+  - Bentuk ayat: `أُولِي`
+  - Makna pada ayat: orang yang mempunyai
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 28:76:17](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A76%3A17%29)
 
 ## Pertanyaan terbuka
 

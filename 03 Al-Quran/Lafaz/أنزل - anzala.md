@@ -22,6 +22,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/قالوا ما أنتم - 36-15#Teks ayat|Ya-Sin 36:15]]"
   - "[[03 Al-Quran/Ayat/031 Luqman/وإذا قيل لهم - 31-21#Teks ayat|Luqman 31:21]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وأنزل الذين ظاهروهم - 33-26#Teks ayat|Al-Ahzab 33:26]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/أمن خلق السماوات - 27-60#Teks ayat|An-Naml 27:60]]"
 cssclasses:
   - arabic-note
 ---
@@ -176,6 +177,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form IV) perfect verb ; الواو عاطفة ; فعل ماض`
   - Sumber: [QAC 33:26:1](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A26%3A1%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/أمن خلق السماوات - 27-60#Teks ayat|An-Naml 27:60]]
+  - Bentuk ayat: `وَأَنزَلَ`
+  - Makna pada ayat: dan menurunkan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form IV) perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form IV) perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 27:60:5](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A60%3A5%29)
 
 ## Pertanyaan terbuka
 

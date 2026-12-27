@@ -202,6 +202,30 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/قد يعلم الله - 33-18#Teks ayat|Al-Ahzab 33:18]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يحسبون الأحزاب لم - 33-20#Teks ayat|Al-Ahzab 33:20]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ولما رأى المؤمنون - 33-22#Teks ayat|Al-Ahzab 33:22]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/فما كان جواب - 27-56#Teks ayat|An-Naml 27:56]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/فأنجيناه وأهله إلا - 27-57#Teks ayat|An-Naml 27:57]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/قل لا يعلم - 27-65#Teks ayat|An-Naml 27:65]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/لقد وعدنا هذا - 27-68#Teks ayat|An-Naml 27:68]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/وما من غائبة - 27-75#Teks ayat|An-Naml 27:75]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/وما أنت بهادي - 27-81#Teks ayat|An-Naml 27:81]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/ويوم ينفخ في - 27-87#Teks ayat|An-Naml 27:87]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/ومن جاء بالسيئة - 27-90#Teks ayat|An-Naml 27:90]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/فلما أن أراد - 28-19#Teks ayat|Al-Qasas 28:19]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/فلما جاءهم موسى - 28-36#Teks ayat|Al-Qasas 28:36]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وكم أهلكنا من - 28-58#Teks ayat|Al-Qasas 28:58]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وما كان ربك - 28-59#Teks ayat|Al-Qasas 28:59]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وهو الله لا - 28-70#Teks ayat|Al-Qasas 28:70]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وقال الذين أوتوا - 28-80#Teks ayat|Al-Qasas 28:80]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/من جاء بالحسنة - 28-84#Teks ayat|Al-Qasas 28:84]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وما كنت ترجو - 28-86#Teks ayat|Al-Qasas 28:86]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/ولا تدع مع - 28-88#Teks ayat|Al-Qasas 28:88]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ولقد أرسلنا نوحا - 29-14#Teks ayat|Al-Ankabut 29:14]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وإن تكذبوا فقد - 29-18#Teks ayat|Al-Ankabut 29:18]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/فما كان جواب - 29-24#Teks ayat|Al-Ankabut 29:24]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/أئنكم لتأتون الرجال - 29-29#Teks ayat|Al-Ankabut 29:29]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/قال إن فيها - 29-32#Teks ayat|Al-Ankabut 29:32]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ولما أن جاءت - 29-33#Teks ayat|Al-Ankabut 29:33]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وتلك الأمثال نضربها - 29-43#Teks ayat|Al-Ankabut 29:43]]"
 cssclasses:
   - arabic-note
 ---
@@ -1742,6 +1766,181 @@ cssclasses:
   - Fungsi gramatikal: RES – restriction particle ; أداة حصر
   - Morfologi QAC: `RES – restriction particle ; أداة حصر`
   - Sumber: [QAC 33:22:16](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A22%3A16%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/فما كان جواب - 27-56#Teks ayat|An-Naml 27:56]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 27:56:5](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A56%3A5%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/فأنجيناه وأهله إلا - 27-57#Teks ayat|An-Naml 27:57]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 27:57:3](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A57%3A3%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/قل لا يعلم - 27-65#Teks ayat|An-Naml 27:65]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 27:65:9](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A65%3A9%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/لقد وعدنا هذا - 27-68#Teks ayat|An-Naml 27:68]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 27:68:10](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A68%3A10%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/وما من غائبة - 27-75#Teks ayat|An-Naml 27:75]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: melainkan
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 27:75:7](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A75%3A7%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/وما أنت بهادي - 27-81#Teks ayat|An-Naml 27:81]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 27:81:9](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A81%3A9%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/ويوم ينفخ في - 27-87#Teks ayat|An-Naml 27:87]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 27:87:12](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A87%3A12%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/ومن جاء بالسيئة - 27-90#Teks ayat|An-Naml 27:90]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 27:90:10](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A90%3A10%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/فلما أن أراد - 28-19#Teks ayat|Al-Qasas 28:19]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: melainkan
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 28:19:21](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A19%3A21%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/فلما جاءهم موسى - 28-36#Teks ayat|Al-Qasas 28:36]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 28:36:9](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A36%3A9%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وكم أهلكنا من - 28-58#Teks ayat|Al-Qasas 28:58]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 28:58:13](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A58%3A13%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وما كان ربك - 28-59#Teks ayat|Al-Qasas 28:59]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 28:59:18](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A59%3A18%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وهو الله لا - 28-70#Teks ayat|Al-Qasas 28:70]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 28:70:5](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A70%3A5%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وقال الذين أوتوا - 28-80#Teks ayat|Al-Qasas 28:80]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 28:80:15](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A80%3A15%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/من جاء بالحسنة - 28-84#Teks ayat|Al-Qasas 28:84]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: melainkan
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 28:84:15](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A84%3A15%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وما كنت ترجو - 28-86#Teks ayat|Al-Qasas 28:86]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: melainkan
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 28:86:8](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A86%3A8%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/ولا تدع مع - 28-88#Teks ayat|Al-Qasas 28:88]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: melainkan
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 28:88:9](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A88%3A9%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/ولا تدع مع - 28-88#Teks ayat|Al-Qasas 28:88]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 28:88:14](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A88%3A14%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/ولقد أرسلنا نوحا - 29-14#Teks ayat|Al-Ankabut 29:14]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali (kurang)
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 29:14:10](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A14%3A10%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/وإن تكذبوا فقد - 29-18#Teks ayat|Al-Ankabut 29:18]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 29:18:11](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A18%3A11%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/فما كان جواب - 29-24#Teks ayat|Al-Ankabut 29:24]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 29:24:5](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A24%3A5%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/أئنكم لتأتون الرجال - 29-29#Teks ayat|Al-Ankabut 29:29]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 29:29:14](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A29%3A14%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/قال إن فيها - 29-32#Teks ayat|Al-Ankabut 29:32]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 29:32:12](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A32%3A12%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/ولما أن جاءت - 29-33#Teks ayat|Al-Ankabut 29:33]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 29:33:19](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A33%3A19%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/وتلك الأمثال نضربها - 29-43#Teks ayat|Al-Ankabut 29:43]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 29:43:7](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A43%3A7%29)
 
 ## Pertanyaan terbuka
 

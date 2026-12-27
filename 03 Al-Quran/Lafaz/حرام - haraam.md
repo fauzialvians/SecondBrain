@@ -7,7 +7,6 @@ meaning: "Haram"
 occurrences:
   - "[[03 Al-Quran/Ayat/048 Al-Fath/هم الذين كفروا - 48-25#Teks ayat|Al-Fath 48:25]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/لقد صدق الله - 48-27#Teks ayat|Al-Fath 48:27]]"
-  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/أولم يروا أنا - 29-67#Teks ayat|Al-Ankabut 29:67]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,14 +49,6 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 48:27:9](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A27%3A9%29)
-
-- [[03 Al-Quran/Ayat/029 Al-Ankabut/أولم يروا أنا - 29-67#Teks ayat|Al-Ankabut 29:67]]
-  - Bentuk ayat: `حَرَمًا`
-  - Makna pada ayat: tanah suci
-  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
-  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
-  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
-  - Sumber: [QAC 29:67:5](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A67%3A5%29)
 
 ## Pertanyaan terbuka
 

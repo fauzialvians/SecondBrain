@@ -17,6 +17,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/سلام على إبراهيم - 37-109#Teks ayat|As-Saffat 37:109]]"
   - "[[03 Al-Quran/Ayat/038 Sad/واذكر عبادنا إبراهيم - 38-45#Teks ayat|Sad 38:45]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وإذ أخذنا من - 33-7#Teks ayat|Al-Ahzab 33:7]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وإبراهيم إذ قال - 29-16#Teks ayat|Al-Ankabut 29:16]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ولما جاءت رسلنا - 29-31#Teks ayat|Al-Ankabut 29:31]]"
 cssclasses:
   - arabic-note
 ---
@@ -142,6 +144,21 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – genitive masculine proper noun → Ibrahim ; الواو عاطفة ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
   - Sumber: [QAC 33:7:9](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A7%3A9%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/وإبراهيم إذ قال - 29-16#Teks ayat|Al-Ankabut 29:16]]
+  - Bentuk ayat: `وَإِبْرَاهِيمَ`
+  - Makna pada ayat: dan Ibrahim
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – accusative masculine proper noun → Ibrahim ; الواو عاطفة ; اسم علم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – accusative masculine proper noun → Ibrahim ; الواو عاطفة ; اسم علم منصوب`
+  - Sumber: [QAC 29:16:1](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A16%3A1%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/ولما جاءت رسلنا - 29-31#Teks ayat|Al-Ankabut 29:31]]
+  - Bentuk ayat: `إِبْرَاهِيمَ`
+  - Makna pada ayat: Ibrahim
+  - Fungsi gramatikal: PN – accusative masculine proper noun → Ibrahim ; اسم علم منصوب
+  - Morfologi QAC: `PN – accusative masculine proper noun → Ibrahim ; اسم علم منصوب`
+  - Sumber: [QAC 29:31:4](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A31%3A4%29)
 
 ## Pertanyaan terbuka
 

@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/لكيلا تأسوا على - 57-23#Teks ayat|Al-Hadid 57:23]]"
   - "[[03 Al-Quran/Ayat/047 Muhammad/والذين اهتدوا زادهم - 47-17#Teks ayat|Muhammad 47:17]]"
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/آخذين ما آتاهم - 51-16#Teks ayat|Adh-Dhariyat 51:16]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وابتغ فيما آتاك - 28-77#Teks ayat|Al-Qasas 28:77]]"
 cssclasses:
   - arabic-note
 ---
@@ -101,6 +102,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 51:16:3](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A16%3A3%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وابتغ فيما آتاك - 28-77#Teks ayat|Al-Qasas 28:77]]
+  - Bentuk ayat: `آتَاكَ`
+  - Makna pada ayat: telah memberikan kepadamu
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) perfect verb ; PRON – 2nd person masculine singular object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; PRON – 2nd person masculine singular object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 28:77:3](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A77%3A3%29)
 
 ## Pertanyaan terbuka
 

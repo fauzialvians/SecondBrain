@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/لا جناح عليهن - 33-55#Teks ayat|Al-Ahzab 33:55]]"
   - "[[03 Al-Quran/Ayat/034 Saba/قل ما سألتكم - 34-47#Teks ayat|Saba 34:47]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/قل كفى بالله - 29-52#Teks ayat|Al-Ankabut 29:52]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/ونزعنا من كل - 28-75#Teks ayat|Al-Qasas 28:75]]"
 cssclasses:
   - arabic-note
 ---
@@ -142,6 +143,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
   - Sumber: [QAC 29:52:6](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A52%3A6%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/ونزعنا من كل - 28-75#Teks ayat|Al-Qasas 28:75]]
+  - Bentuk ayat: `شَهِيدًا`
+  - Makna pada ayat: seorang saksi
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 28:75:5](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A75%3A5%29)
 
 ## Pertanyaan terbuka
 

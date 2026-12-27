@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/منيبين إليه واتقوه - 30-31#Teks ayat|Ar-Rum 30:31]]"
   - "[[03 Al-Quran/Ayat/031 Luqman/الذين يقيمون الصلاة - 31-4#Teks ayat|Luqman 31:4]]"
   - "[[03 Al-Quran/Ayat/031 Luqman/يا بني أقم الصلاة - 31-17#Teks ayat|Luqman 31:17]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/اتل ما أوحي - 29-45#Teks ayat|Al-Ankabut 29:45]]"
 cssclasses:
   - arabic-note
 ---
@@ -140,6 +141,22 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
   - Sumber: [QAC 31:17:3](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A17%3A3%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/اتل ما أوحي - 29-45#Teks ayat|Al-Ankabut 29:45]]
+  - Bentuk ayat: `الصَّلَاةَ ۖ`
+  - Makna pada ayat: sholat
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 29:45:8](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A45%3A8%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/اتل ما أوحي - 29-45#Teks ayat|Al-Ankabut 29:45]]
+  - Bentuk ayat: `الصَّلَاةَ`
+  - Makna pada ayat: sholat
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 29:45:10](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A45%3A10%29)
 
 ## Pertanyaan terbuka
 

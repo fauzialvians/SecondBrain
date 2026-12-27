@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "ia dilemparkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/إن الذين يلحدون - 41-40#Teks ayat|Fussilat 41:40]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وما كنت ترجو - 28-86#Teks ayat|Al-Qasas 28:86]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form IV) passive imperfect verb ; فعل مضارع مبني للمجهول
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) passive imperfect verb ; فعل مضارع مبني للمجهول`
   - Sumber: [QAC 41:40:10](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A40%3A10%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وما كنت ترجو - 28-86#Teks ayat|Al-Qasas 28:86]]
+  - Bentuk ayat: `يُلْقَىٰ`
+  - Makna pada ayat: dijatuhkan/diturunkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) passive imperfect verb ; فعل مضارع مبني للمجهول
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) passive imperfect verb ; فعل مضارع مبني للمجهول`
+  - Sumber: [QAC 28:86:5](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A86%3A5%29)
 
 ## Pertanyaan terbuka
 

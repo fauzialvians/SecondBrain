@@ -7,6 +7,7 @@ meaning: "ia membinasakan"
 occurrences:
   - "[[03 Al-Quran/Ayat/067 Al-Mulk/قل أرأيتم إن - 67-28#Teks ayat|Al-Mulk 67:28]]"
   - "[[03 Al-Quran/Ayat/053 An-Najm/وأنه أهلك عادا - 53-50#Teks ayat|An-Najm 53:50]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/قال إنما أوتيته - 28-78#Teks ayat|Al-Qasas 28:78]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض`
   - Sumber: [QAC 53:50:2](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A50%3A2%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/قال إنما أوتيته - 28-78#Teks ayat|Al-Qasas 28:78]]
+  - Bentuk ayat: `أَهْلَكَ`
+  - Makna pada ayat: telah membinasakan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض`
+  - Sumber: [QAC 28:78:12](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A78%3A12%29)
 
 ## Pertanyaan terbuka
 

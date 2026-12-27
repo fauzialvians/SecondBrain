@@ -7,6 +7,7 @@ meaning: "yang menang"
 occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/ونصرناهم فكانوا هم - 37-116#Teks ayat|As-Saffat 37:116]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/وإن جندنا لهم - 37-173#Teks ayat|As-Saffat 37:173]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/قال سنشد عضدك - 28-35#Teks ayat|Al-Qasas 28:35]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
   - Sumber: [QAC 37:173:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A173%3A4%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/قال سنشد عضدك - 28-35#Teks ayat|Al-Qasas 28:35]]
+  - Bentuk ayat: `الْغَالِبُونَ`
+  - Makna pada ayat: orang-orang yang mengalahkan/menang
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 28:35:15](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A35%3A15%29)
 
 ## Pertanyaan terbuka
 

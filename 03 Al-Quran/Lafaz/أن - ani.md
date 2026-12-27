@@ -15,6 +15,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/وانطلق الملأ منهم - 38-6#Teks ayat|Sad 38:6]]"
   - "[[03 Al-Quran/Ayat/031 Luqman/ولقد آتينا لقمان - 31-12#Teks ayat|Luqman 31:12]]"
   - "[[03 Al-Quran/Ayat/031 Luqman/ووصينا الإنسان بوالديه - 31-14#Teks ayat|Luqman 31:14]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وأوحينا إلى أم - 28-7#Teks ayat|Al-Qasas 28:7]]"
 cssclasses:
   - arabic-note
 ---
@@ -114,6 +115,13 @@ cssclasses:
   - Fungsi gramatikal: INT – particle of interpretation ; حرف تفسير
   - Morfologi QAC: `INT – particle of interpretation ; حرف تفسير`
   - Sumber: [QAC 31:14:12](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A14%3A12%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وأوحينا إلى أم - 28-7#Teks ayat|Al-Qasas 28:7]]
+  - Bentuk ayat: `أَنْ`
+  - Makna pada ayat: agar
+  - Fungsi gramatikal: INT – particle of interpretation ; حرف تفسير
+  - Morfologi QAC: `INT – particle of interpretation ; حرف تفسير`
+  - Sumber: [QAC 28:7:5](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A7%3A5%29)
 
 ## Pertanyaan terbuka
 

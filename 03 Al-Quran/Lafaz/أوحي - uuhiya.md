@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/072 Al-Jinn/قل أوحي إلي - 72-1#Teks ayat|Al-Jinn 72:1]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/فاستمسك بالذي أوحي - 43-43#Teks ayat|Az-Zukhruf 43:43]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/ولقد أوحي إليك - 39-65#Teks ayat|Az-Zumar 39:65]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/اتل ما أوحي - 29-45#Teks ayat|Al-Ankabut 29:45]]"
 cssclasses:
   - arabic-note
 ---
@@ -56,6 +57,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form IV) passive perfect verb ; فعل ماض مبني للمجهول
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) passive perfect verb ; فعل ماض مبني للمجهول`
   - Sumber: [QAC 39:65:2](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A65%3A2%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/اتل ما أوحي - 29-45#Teks ayat|Al-Ankabut 29:45]]
+  - Bentuk ayat: `أُوحِيَ`
+  - Makna pada ayat: yang diwahyukan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) passive perfect verb ; فعل ماض مبني للمجهول
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) passive perfect verb ; فعل ماض مبني للمجهول`
+  - Sumber: [QAC 29:45:3](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A45%3A3%29)
 
 ## Pertanyaan terbuka
 

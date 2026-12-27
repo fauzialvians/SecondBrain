@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/047 Muhammad/ذلك بأن الذين - 47-3#Teks ayat|Muhammad 47:3]]"
   - "[[03 Al-Quran/Ayat/047 Muhammad/أفلم يسيروا في - 47-10#Teks ayat|Muhammad 47:10]]"
   - "[[03 Al-Quran/Ayat/047 Muhammad/ها أنتم هؤلاء تدعون - 47-38#Teks ayat|Muhammad 47:38]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وتلك الأمثال نضربها - 29-43#Teks ayat|Al-Ankabut 29:43]]"
 cssclasses:
   - arabic-note
 ---
@@ -100,6 +101,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 47:38:29](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A38%3A29%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/وتلك الأمثال نضربها - 29-43#Teks ayat|Al-Ankabut 29:43]]
+  - Bentuk ayat: `الْأَمْثَالُ`
+  - Makna pada ayat: perumpamaan-perumpamaan
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 29:43:2](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A43%3A2%29)
 
 ## Pertanyaan terbuka
 

@@ -38,6 +38,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/وإذا مس الإنسان - 39-8#Teks ayat|Az-Zumar 39:8]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/إن الشيطان لكم - 35-6#Teks ayat|Fatir 35:6]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/واضرب لهم مثلا - 36-13#Teks ayat|Ya-Sin 36:13]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/فأنجيناه وأصحاب السفينة - 29-15#Teks ayat|Al-Ankabut 29:15]]"
 cssclasses:
   - arabic-note
 ---
@@ -350,6 +351,14 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
   - Sumber: [QAC 36:13:4](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A13%3A4%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/فأنجيناه وأصحاب السفينة - 29-15#Teks ayat|Al-Ankabut 29:15]]
+  - Bentuk ayat: `وَأَصْحَابَ`
+  - Makna pada ayat: dan penghuni (penumpang)
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 29:15:2](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A15%3A2%29)
 
 ## Pertanyaan terbuka
 

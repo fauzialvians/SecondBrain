@@ -23,6 +23,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/034 Saba/وقال الذين كفروا - 34-31#Teks ayat|Saba 34:31]]"
   - "[[03 Al-Quran/Ayat/034 Saba/قل إنما أعظكم - 34-46#Teks ayat|Saba 34:46]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/والذي أوحينا إليك - 35-31#Teks ayat|Fatir 35:31]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/أمن يهديكم في - 27-63#Teks ayat|An-Naml 27:63]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/اسلك يدك في - 28-32#Teks ayat|Al-Qasas 28:32]]"
 cssclasses:
   - arabic-note
 ---
@@ -200,6 +202,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative feminine dual noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 35:31:11](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A31%3A11%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/أمن يهديكم في - 27-63#Teks ayat|An-Naml 27:63]]
+  - Bentuk ayat: `يَدَيْ`
+  - Makna pada ayat: hadapan/sebelum
+  - Fungsi gramatikal: N – nominative feminine dual noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine dual noun ; اسم مرفوع`
+  - Sumber: [QAC 27:63:12](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A63%3A12%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/اسلك يدك في - 28-32#Teks ayat|Al-Qasas 28:32]]
+  - Bentuk ayat: `يَدَكَ`
+  - Makna pada ayat: tanganmu
+  - Fungsi gramatikal: N – accusative feminine singular noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative feminine singular noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 28:32:2](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A32%3A2%29)
 
 ## Pertanyaan terbuka
 

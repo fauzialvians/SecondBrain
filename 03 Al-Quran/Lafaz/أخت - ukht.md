@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "saudara perempuan"
 occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وما نريهم من - 43-48#Teks ayat|Az-Zukhruf 43:48]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وقالت لأخته قصيه - 28-11#Teks ayat|Al-Qasas 28:11]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive feminine singular noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مجرور و«ها» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 43:48:9](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A48%3A9%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وقالت لأخته قصيه - 28-11#Teks ayat|Al-Qasas 28:11]]
+  - Bentuk ayat: `لِأُخْتِهِ`
+  - Makna pada ayat: kepada saudara perempuannya (Musa)
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive feminine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `لِ` (huruf jar prefiks), `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive feminine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 28:11:2](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A11%3A2%29)
 
 ## Pertanyaan terbuka
 

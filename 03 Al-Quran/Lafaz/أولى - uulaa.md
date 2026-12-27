@@ -13,6 +13,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/لا يذوقون فيها - 44-56#Teks ayat|Ad-Dukhan 44:56]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/إلا موتتنا الأولى - 37-59#Teks ayat|As-Saffat 37:59]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وقرن في بيوتكن - 33-33#Teks ayat|Al-Ahzab 33:33]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/ولقد آتينا موسى - 28-43#Teks ayat|Al-Qasas 28:43]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وهو الله لا - 28-70#Teks ayat|Al-Qasas 28:70]]"
 cssclasses:
   - arabic-note
 ---
@@ -101,6 +103,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
   - Sumber: [QAC 33:33:8](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A33%3A8%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/ولقد آتينا موسى - 28-43#Teks ayat|Al-Qasas 28:43]]
+  - Bentuk ayat: `الْأُولَىٰ`
+  - Makna pada ayat: awal/terdahulu
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 28:43:10](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A43%3A10%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وهو الله لا - 28-70#Teks ayat|Al-Qasas 28:70]]
+  - Bentuk ayat: `الْأُولَىٰ`
+  - Makna pada ayat: permulaan/dunia
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 28:70:10](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A70%3A10%29)
 
 ## Pertanyaan terbuka
 

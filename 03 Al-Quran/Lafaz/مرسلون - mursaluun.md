@@ -18,6 +18,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/إذ أرسلنا إليهم - 36-14#Teks ayat|Ya-Sin 36:14]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/قالوا ربنا يعلم - 36-16#Teks ayat|Ya-Sin 36:16]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/وجاء من أقصى - 36-20#Teks ayat|Ya-Sin 36:20]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وأوحينا إلى أم - 28-7#Teks ayat|Al-Qasas 28:7]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/ويوم يناديهم فيقول - 28-65#Teks ayat|Al-Qasas 28:65]]"
 cssclasses:
   - arabic-note
 ---
@@ -149,6 +151,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine plural (form IV) passive participle ; اسم منصوب`
   - Sumber: [QAC 36:20:10](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A20%3A10%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وأوحينا إلى أم - 28-7#Teks ayat|Al-Qasas 28:7]]
+  - Bentuk ayat: `الْمُرْسَلِينَ`
+  - Makna pada ayat: para Rasul
+  - Fungsi gramatikal: N – genitive masculine plural (form IV) passive participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural (form IV) passive participle ; اسم مجرور`
+  - Sumber: [QAC 28:7:22](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A7%3A22%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/ويوم يناديهم فيقول - 28-65#Teks ayat|Al-Qasas 28:65]]
+  - Bentuk ayat: `الْمُرْسَلِينَ`
+  - Makna pada ayat: para Rasul
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) passive participle ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural (form IV) passive participle ; اسم منصوب`
+  - Sumber: [QAC 28:65:6](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A65%3A6%29)
 
 ## Pertanyaan terbuka
 

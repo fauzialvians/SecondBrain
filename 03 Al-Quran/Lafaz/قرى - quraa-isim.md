@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ولقد أهلكنا ما - 46-27#Teks ayat|Al-Ahqaf 46:27]]"
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وكذلك أوحينا إليك - 42-7#Teks ayat|Ash-Shuraa 42:7]]"
   - "[[03 Al-Quran/Ayat/034 Saba/وجعلنا بينهم وبين - 34-18#Teks ayat|Saba 34:18]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وما كان ربك - 28-59#Teks ayat|Al-Qasas 28:59]]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +69,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive plural noun ; اسم مجرور`
   - Sumber: [QAC 34:18:4](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A18%3A4%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وما كان ربك - 28-59#Teks ayat|Al-Qasas 28:59]]
+  - Bentuk ayat: `الْقُرَىٰ`
+  - Makna pada ayat: negeri
+  - Fungsi gramatikal: N – genitive plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive plural noun ; اسم مجرور`
+  - Sumber: [QAC 28:59:5](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A59%3A5%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وما كان ربك - 28-59#Teks ayat|Al-Qasas 28:59]]
+  - Bentuk ayat: `الْقُرَىٰ`
+  - Makna pada ayat: negeri
+  - Fungsi gramatikal: N – genitive plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive plural noun ; اسم مجرور`
+  - Sumber: [QAC 28:59:17](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A59%3A17%29)
 
 ## Pertanyaan terbuka
 

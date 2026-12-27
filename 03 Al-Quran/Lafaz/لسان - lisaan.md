@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/لا تحرك به - 75-16#Teks ayat|Al-Qiyamah 75:16]]"
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ومن قبله كتاب - 46-12#Teks ayat|Al-Ahqaf 46:12]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/فإنما يسرناه بلسانك - 44-58#Teks ayat|Ad-Dukhan 44:58]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وأخي هارون هو - 28-34#Teks ayat|Al-Qasas 28:34]]"
 cssclasses:
   - arabic-note
 ---
@@ -71,6 +72,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun → Tongue ; PRON – 2nd person masculine singular possessive pronoun ; جار ومجرور والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 44:58:3](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A58%3A3%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وأخي هارون هو - 28-34#Teks ayat|Al-Qasas 28:34]]
+  - Bentuk ayat: `لِسَانًا`
+  - Makna pada ayat: lisan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 28:34:6](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A34%3A6%29)
 
 ## Pertanyaan terbuka
 

@@ -37,6 +37,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/وأما الذين كفروا - 30-16#Teks ayat|Ar-Rum 30:16]]"
   - "[[03 Al-Quran/Ayat/031 Luqman/الذين يقيمون الصلاة - 31-4#Teks ayat|Luqman 31:4]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وإن كنتن تردن - 33-29#Teks ayat|Al-Ahzab 33:29]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/بل ادارك علمهم - 27-66#Teks ayat|An-Naml 27:66]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وهو الله لا - 28-70#Teks ayat|Al-Qasas 28:70]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وابتغ فيما آتاك - 28-77#Teks ayat|Al-Qasas 28:77]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/تلك الدار الآخرة - 28-83#Teks ayat|Al-Qasas 28:83]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/قل سيروا في - 29-20#Teks ayat|Al-Ankabut 29:20]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ووهبنا له إسحاق - 29-27#Teks ayat|Al-Ankabut 29:27]]"
 cssclasses:
   - arabic-note
 ---
@@ -330,6 +336,54 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative feminine singular noun ; اسم منصوب`
   - Sumber: [QAC 33:29:7](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A29%3A7%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/بل ادارك علمهم - 27-66#Teks ayat|An-Naml 27:66]]
+  - Bentuk ayat: `الْآخِرَةِ ۚ`
+  - Makna pada ayat: akhirat
+  - Fungsi gramatikal: N – genitive feminine singular noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine singular noun ; اسم مجرور`
+  - Sumber: [QAC 27:66:5](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A66%3A5%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وهو الله لا - 28-70#Teks ayat|Al-Qasas 28:70]]
+  - Bentuk ayat: `وَالْآخِرَةِ ۖ`
+  - Makna pada ayat: dan di akhirat
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive feminine singular noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive feminine singular noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 28:70:11](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A70%3A11%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وابتغ فيما آتاك - 28-77#Teks ayat|Al-Qasas 28:77]]
+  - Bentuk ayat: `الْآخِرَةَ ۖ`
+  - Makna pada ayat: akhirat
+  - Fungsi gramatikal: ADJ – accusative feminine singular adjective ; صفة منصوبة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – accusative feminine singular adjective ; صفة منصوبة`
+  - Sumber: [QAC 28:77:6](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A77%3A6%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/تلك الدار الآخرة - 28-83#Teks ayat|Al-Qasas 28:83]]
+  - Bentuk ayat: `الْآخِرَةُ`
+  - Makna pada ayat: akhirat
+  - Fungsi gramatikal: N – nominative feminine singular noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 28:83:3](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A83%3A3%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/قل سيروا في - 29-20#Teks ayat|Al-Ankabut 29:20]]
+  - Bentuk ayat: `الْآخِرَةَ ۚ`
+  - Makna pada ayat: yang lain
+  - Fungsi gramatikal: N – accusative feminine singular noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine singular noun ; اسم منصوب`
+  - Sumber: [QAC 29:20:13](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A20%3A13%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/ووهبنا له إسحاق - 29-27#Teks ayat|Al-Ankabut 29:27]]
+  - Bentuk ayat: `الْآخِرَةِ`
+  - Makna pada ayat: akhirat
+  - Fungsi gramatikal: N – genitive feminine singular noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine singular noun ; اسم مجرور`
+  - Sumber: [QAC 29:27:16](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A27%3A16%29)
 
 ## Pertanyaan terbuka
 

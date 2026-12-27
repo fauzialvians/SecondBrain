@@ -1,0 +1,49 @@
+---
+type: quran-lexeme
+lemma: "فَحْشَاء"
+root: "[[03 Al-Quran/Akar Kata/Referensi/فحش|فحش]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "perbuatan keji"
+occurrences:
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/اتل ما أوحي - 29-45#Teks ayat|Al-Ankabut 29:45]]"
+cssclasses:
+  - arabic-note
+---
+
+# فَحْشَاء — fahshaa'
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** فَحْشَاء
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/فحش|فحش]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** perbuatan keji
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** فَحْشَاء  
+**Transliterasi:** fahshaa'  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/فحش|فحش]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/اتل ما أوحي - 29-45#Teks ayat|Al-Ankabut 29:45]]
+  - Bentuk ayat: `الْفَحْشَاءِ`
+  - Makna pada ayat: perbuatan keji
+  - Fungsi gramatikal: N – genitive feminine singular noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine singular noun ; اسم مجرور`
+  - Sumber: [QAC 29:45:13](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A45%3A13%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/فحش|فحش]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

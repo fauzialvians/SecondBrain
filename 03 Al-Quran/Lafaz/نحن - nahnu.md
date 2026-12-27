@@ -35,6 +35,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/034 Saba/وقالوا نحن أكثر - 34-35#Teks ayat|Saba 34:35]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/إنا نحن نحيي - 36-12#Teks ayat|Ya-Sin 36:12]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ولا تجادلوا أهل - 29-46#Teks ayat|Al-Ankabut 29:46]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/لقد وعدنا هذا - 27-68#Teks ayat|An-Naml 27:68]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وكم أهلكنا من - 28-58#Teks ayat|Al-Qasas 28:58]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/قال إن فيها - 29-32#Teks ayat|Al-Ankabut 29:32]]"
 cssclasses:
   - arabic-note
 ---
@@ -294,6 +297,27 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 1st person plural personal pronoun ; الواو عاطفة ; ضمير منفصل`
   - Sumber: [QAC 29:46:23](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A46%3A23%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/لقد وعدنا هذا - 27-68#Teks ayat|An-Naml 27:68]]
+  - Bentuk ayat: `نَحْنُ`
+  - Makna pada ayat: kami
+  - Fungsi gramatikal: PRON – 1st person plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 1st person plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 27:68:4](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A68%3A4%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وكم أهلكنا من - 28-58#Teks ayat|Al-Qasas 28:58]]
+  - Bentuk ayat: `نَحْنُ`
+  - Makna pada ayat: Kami
+  - Fungsi gramatikal: PRON – 1st person plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 1st person plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 28:58:16](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A58%3A16%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/قال إن فيها - 29-32#Teks ayat|Al-Ankabut 29:32]]
+  - Bentuk ayat: `نَحْنُ`
+  - Makna pada ayat: kami
+  - Fungsi gramatikal: PRON – 1st person plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 1st person plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 29:32:6](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A32%3A6%29)
 
 ## Pertanyaan terbuka
 

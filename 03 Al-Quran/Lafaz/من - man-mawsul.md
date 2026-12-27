@@ -187,6 +187,33 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/لقد كان لكم - 33-21#Teks ayat|Al-Ahzab 33:21]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/من المؤمنين رجال - 33-23#Teks ayat|Al-Ahzab 33:23]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا نساء النبي من - 33-30#Teks ayat|Al-Ahzab 33:30]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/أمن يهديكم في - 27-63#Teks ayat|An-Naml 27:63]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/أمن يبدأ الخلق - 27-64#Teks ayat|An-Naml 27:64]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/قل لا يعلم - 27-65#Teks ayat|An-Naml 27:65]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/وما أنت بهادي - 27-81#Teks ayat|An-Naml 27:81]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/ويوم ينفخ في - 27-87#Teks ayat|An-Naml 27:87]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/من جاء بالحسنة - 27-89#Teks ayat|An-Naml 27:89]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/ومن جاء بالسيئة - 27-90#Teks ayat|An-Naml 27:90]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/وأن أتلو القرآن - 27-92#Teks ayat|An-Naml 27:92]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/قالت إحداهما يا أبت - 28-26#Teks ayat|Al-Qasas 28:26]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/قال سنشد عضدك - 28-35#Teks ayat|Al-Qasas 28:35]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وقال موسى ربي - 28-37#Teks ayat|Al-Qasas 28:37]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/فإن لم يستجيبوا - 28-50#Teks ayat|Al-Qasas 28:50]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/إنك لا تهدي - 28-56#Teks ayat|Al-Qasas 28:56]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/أفمن وعدناه وعدا - 28-61#Teks ayat|Al-Qasas 28:61]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/قل أرأيتم إن - 28-71#Teks ayat|Al-Qasas 28:71]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/قل أرأيتم إن - 28-72#Teks ayat|Al-Qasas 28:72]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/قال إنما أوتيته - 28-78#Teks ayat|Al-Qasas 28:78]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وقال الذين أوتوا - 28-80#Teks ayat|Al-Qasas 28:80]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وأصبح الذين تمنوا - 28-82#Teks ayat|Al-Qasas 28:82]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/من جاء بالحسنة - 28-84#Teks ayat|Al-Qasas 28:84]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/إن الذي فرض - 28-85#Teks ayat|Al-Qasas 28:85]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/من كان يرجو - 29-5#Teks ayat|Al-Ankabut 29:5]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ومن جاهد فإنما - 29-6#Teks ayat|Al-Ankabut 29:6]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ومن الناس من - 29-10#Teks ayat|Al-Ankabut 29:10]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/يعذب من يشاء - 29-21#Teks ayat|Al-Ankabut 29:21]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/قال إن فيها - 29-32#Teks ayat|Al-Ankabut 29:32]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/فكلا أخذنا بذنبه - 29-40#Teks ayat|Al-Ankabut 29:40]]"
 cssclasses:
   - arabic-note
 ---
@@ -1830,6 +1857,297 @@ cssclasses:
   - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
   - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
   - Sumber: [QAC 33:30:3](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A30%3A3%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/أمن يهديكم في - 27-63#Teks ayat|An-Naml 27:63]]
+  - Bentuk ayat: `وَمَن`
+  - Makna pada ayat: dan siapa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 27:63:7](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A63%3A7%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/أمن يبدأ الخلق - 27-64#Teks ayat|An-Naml 27:64]]
+  - Bentuk ayat: `وَمَن`
+  - Makna pada ayat: dan siapa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 27:64:6](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A64%3A6%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/قل لا يعلم - 27-65#Teks ayat|An-Naml 27:65]]
+  - Bentuk ayat: `مَن`
+  - Makna pada ayat: orang
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 27:65:4](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A65%3A4%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/وما أنت بهادي - 27-81#Teks ayat|An-Naml 27:81]]
+  - Bentuk ayat: `مَن`
+  - Makna pada ayat: orang
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 27:81:10](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A81%3A10%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/ويوم ينفخ في - 27-87#Teks ayat|An-Naml 27:87]]
+  - Bentuk ayat: `مَن`
+  - Makna pada ayat: orang/segala apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 27:87:6](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A87%3A6%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/ويوم ينفخ في - 27-87#Teks ayat|An-Naml 27:87]]
+  - Bentuk ayat: `وَمَن`
+  - Makna pada ayat: dan orang/segala apa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 27:87:9](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A87%3A9%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/ويوم ينفخ في - 27-87#Teks ayat|An-Naml 27:87]]
+  - Bentuk ayat: `مَن`
+  - Makna pada ayat: siapa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 27:87:13](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A87%3A13%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/من جاء بالحسنة - 27-89#Teks ayat|An-Naml 27:89]]
+  - Bentuk ayat: `مَن`
+  - Makna pada ayat: barangsiapa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 27:89:1](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A89%3A1%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/ومن جاء بالسيئة - 27-90#Teks ayat|An-Naml 27:90]]
+  - Bentuk ayat: `وَمَن`
+  - Makna pada ayat: dan barangsiapa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 27:90:1](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A90%3A1%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/وأن أتلو القرآن - 27-92#Teks ayat|An-Naml 27:92]]
+  - Bentuk ayat: `فَمَنِ`
+  - Makna pada ayat: maka barangsiapa
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; REL – relative pronoun ; الفاء عاطفة ; اسم موصول
+  - Imbuhan: `فَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; REL – relative pronoun ; الفاء عاطفة ; اسم موصول`
+  - Sumber: [QAC 27:92:4](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A92%3A4%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/وأن أتلو القرآن - 27-92#Teks ayat|An-Naml 27:92]]
+  - Bentuk ayat: `وَمَن`
+  - Makna pada ayat: dan barangsiapa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 27:92:9](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A92%3A9%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/قالت إحداهما يا أبت - 28-26#Teks ayat|Al-Qasas 28:26]]
+  - Bentuk ayat: `مَنِ`
+  - Makna pada ayat: orang
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 28:26:7](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A26%3A7%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/قال سنشد عضدك - 28-35#Teks ayat|Al-Qasas 28:35]]
+  - Bentuk ayat: `وَمَنِ`
+  - Makna pada ayat: dan orang yang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 28:35:13](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A35%3A13%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وقال موسى ربي - 28-37#Teks ayat|Al-Qasas 28:37]]
+  - Bentuk ayat: `بِمَن`
+  - Makna pada ayat: dengan/kepada siapa
+  - Fungsi gramatikal: P – prefixed preposition bi ; REL – relative pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; REL – relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 28:37:5](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A37%3A5%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وقال موسى ربي - 28-37#Teks ayat|Al-Qasas 28:37]]
+  - Bentuk ayat: `وَمَن`
+  - Makna pada ayat: dan siapa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 28:37:10](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A37%3A10%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/فإن لم يستجيبوا - 28-50#Teks ayat|Al-Qasas 28:50]]
+  - Bentuk ayat: `وَمَنْ`
+  - Makna pada ayat: dan siapakah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 28:50:9](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A50%3A9%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/إنك لا تهدي - 28-56#Teks ayat|Al-Qasas 28:56]]
+  - Bentuk ayat: `مَنْ`
+  - Makna pada ayat: siapa/orang
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 28:56:4](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A56%3A4%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/إنك لا تهدي - 28-56#Teks ayat|Al-Qasas 28:56]]
+  - Bentuk ayat: `مَن`
+  - Makna pada ayat: siapa/orang
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 28:56:9](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A56%3A9%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/أفمن وعدناه وعدا - 28-61#Teks ayat|Al-Qasas 28:61]]
+  - Bentuk ayat: `أَفَمَن`
+  - Makna pada ayat: apakah orang
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; REL – relative pronoun ; الهمزة همزة استفهام ; الفاء زائدة ; اسم موصول
+  - Imbuhan: `أَ` (segmen QAC INTG), `فَ` (segmen QAC SUP)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; REL – relative pronoun ; الهمزة همزة استفهام ; الفاء زائدة ; اسم موصول`
+  - Sumber: [QAC 28:61:1](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A61%3A1%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/أفمن وعدناه وعدا - 28-61#Teks ayat|Al-Qasas 28:61]]
+  - Bentuk ayat: `كَمَن`
+  - Makna pada ayat: seperti orang
+  - Fungsi gramatikal: P – prefixed preposition ka ; REL – relative pronoun ; جار ومجرور
+  - Imbuhan: `كَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition ka ; REL – relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 28:61:7](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A61%3A7%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/قل أرأيتم إن - 28-71#Teks ayat|Al-Qasas 28:71]]
+  - Bentuk ayat: `مَنْ`
+  - Makna pada ayat: siapakah
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 28:71:12](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A71%3A12%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/قل أرأيتم إن - 28-72#Teks ayat|Al-Qasas 28:72]]
+  - Bentuk ayat: `مَنْ`
+  - Makna pada ayat: siapakah
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 28:72:12](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A72%3A12%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/قال إنما أوتيته - 28-78#Teks ayat|Al-Qasas 28:78]]
+  - Bentuk ayat: `مَنْ`
+  - Makna pada ayat: orang
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 28:78:17](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A78%3A17%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وقال الذين أوتوا - 28-80#Teks ayat|Al-Qasas 28:80]]
+  - Bentuk ayat: `لِّمَنْ`
+  - Makna pada ayat: bagi orang
+  - Fungsi gramatikal: P – prefixed preposition lām ; REL – relative pronoun ; جار ومجرور
+  - Imbuhan: `لِّ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; REL – relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 28:80:9](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A80%3A9%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وأصبح الذين تمنوا - 28-82#Teks ayat|Al-Qasas 28:82]]
+  - Bentuk ayat: `لِمَن`
+  - Makna pada ayat: bagi siapa
+  - Fungsi gramatikal: P – prefixed preposition lām ; REL – relative pronoun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; REL – relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 28:82:11](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A82%3A11%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/من جاء بالحسنة - 28-84#Teks ayat|Al-Qasas 28:84]]
+  - Bentuk ayat: `مَن`
+  - Makna pada ayat: barangsiapa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 28:84:1](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A84%3A1%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/من جاء بالحسنة - 28-84#Teks ayat|Al-Qasas 28:84]]
+  - Bentuk ayat: `وَمَن`
+  - Makna pada ayat: dan barangsiapa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 28:84:7](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A84%3A7%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/إن الذي فرض - 28-85#Teks ayat|Al-Qasas 28:85]]
+  - Bentuk ayat: `مَن`
+  - Makna pada ayat: orang
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 28:85:12](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A85%3A12%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/إن الذي فرض - 28-85#Teks ayat|Al-Qasas 28:85]]
+  - Bentuk ayat: `وَمَنْ`
+  - Makna pada ayat: dan orang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 28:85:15](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A85%3A15%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/من كان يرجو - 29-5#Teks ayat|Al-Ankabut 29:5]]
+  - Bentuk ayat: `مَن`
+  - Makna pada ayat: barangsiapa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 29:5:1](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A5%3A1%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/ومن جاهد فإنما - 29-6#Teks ayat|Al-Ankabut 29:6]]
+  - Bentuk ayat: `وَمَن`
+  - Makna pada ayat: dan barangsiapa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 29:6:1](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A6%3A1%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/ومن الناس من - 29-10#Teks ayat|Al-Ankabut 29:10]]
+  - Bentuk ayat: `مَن`
+  - Makna pada ayat: orang
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 29:10:3](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A10%3A3%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/يعذب من يشاء - 29-21#Teks ayat|Al-Ankabut 29:21]]
+  - Bentuk ayat: `مَن`
+  - Makna pada ayat: siapa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 29:21:2](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A21%3A2%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/يعذب من يشاء - 29-21#Teks ayat|Al-Ankabut 29:21]]
+  - Bentuk ayat: `مَن`
+  - Makna pada ayat: siapa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 29:21:5](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A21%3A5%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/قال إن فيها - 29-32#Teks ayat|Al-Ankabut 29:32]]
+  - Bentuk ayat: `بِمَن`
+  - Makna pada ayat: dengan siapa
+  - Fungsi gramatikal: P – prefixed preposition bi ; REL – relative pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; REL – relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 29:32:8](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A32%3A8%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/فكلا أخذنا بذنبه - 29-40#Teks ayat|Al-Ankabut 29:40]]
+  - Bentuk ayat: `مَّنْ`
+  - Makna pada ayat: orang
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 29:40:5](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A40%3A5%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/فكلا أخذنا بذنبه - 29-40#Teks ayat|Al-Ankabut 29:40]]
+  - Bentuk ayat: `مَّنْ`
+  - Makna pada ayat: orang
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 29:40:10](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A40%3A10%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/فكلا أخذنا بذنبه - 29-40#Teks ayat|Al-Ankabut 29:40]]
+  - Bentuk ayat: `مَّنْ`
+  - Makna pada ayat: orang
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 29:40:14](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A40%3A14%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/فكلا أخذنا بذنبه - 29-40#Teks ayat|Al-Ankabut 29:40]]
+  - Bentuk ayat: `مَّنْ`
+  - Makna pada ayat: orang
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 29:40:19](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A40%3A19%29)
 
 ## Pertanyaan terbuka
 

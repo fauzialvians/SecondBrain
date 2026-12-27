@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/أئفكا آلهة دون - 37-86#Teks ayat|As-Saffat 37:86]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/ألا إنهم من - 37-151#Teks ayat|As-Saffat 37:151]]"
   - "[[03 Al-Quran/Ayat/034 Saba/وإذا تتلى عليهم - 34-43#Teks ayat|Saba 34:43]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/إنما تعبدون من - 29-17#Teks ayat|Al-Ankabut 29:17]]"
 cssclasses:
   - arabic-note
 ---
@@ -79,6 +80,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 34:43:22](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A43%3A22%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/إنما تعبدون من - 29-17#Teks ayat|Al-Ankabut 29:17]]
+  - Bentuk ayat: `إِفْكًا ۚ`
+  - Makna pada ayat: kedustaan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 29:17:8](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A17%3A8%29)
 
 ## Pertanyaan terbuka
 

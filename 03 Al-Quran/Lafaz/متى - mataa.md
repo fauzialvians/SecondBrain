@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/ويقولون متى هذا - 36-48#Teks ayat|Ya-Sin 36:48]]"
   - "[[03 Al-Quran/Ayat/034 Saba/ويقولون متى هذا - 34-29#Teks ayat|Saba 34:29]]"
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/ويقولون متى هذا - 32-28#Teks ayat|As-Sajdah 32:28]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/ويقولون متى هذا - 27-71#Teks ayat|An-Naml 27:71]]"
 cssclasses:
   - arabic-note
 ---
@@ -64,6 +65,13 @@ cssclasses:
   - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
   - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
   - Sumber: [QAC 32:28:2](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A28%3A2%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/ويقولون متى هذا - 27-71#Teks ayat|An-Naml 27:71]]
+  - Bentuk ayat: `مَتَىٰ`
+  - Makna pada ayat: kapan
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 27:71:2](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A71%3A2%29)
 
 ## Pertanyaan terbuka
 

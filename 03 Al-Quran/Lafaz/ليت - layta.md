@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/حتى إذا جاءنا - 43-38#Teks ayat|Az-Zukhruf 43:38]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يوم تقلب وجوههم - 33-66#Teks ayat|Al-Ahzab 33:66]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/قيل ادخل الجنة - 36-26#Teks ayat|Ya-Sin 36:26]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/فخرج على قومه - 28-79#Teks ayat|Al-Qasas 28:79]]"
 cssclasses:
   - arabic-note
 ---
@@ -101,6 +102,14 @@ cssclasses:
   - Imbuhan: `يَا` (segmen QAC VOC)
   - Morfologi QAC: `VOC – prefixed vocative particle ya ; ACC – accusative particle ; أداة نداء ; حرف نصب من اخوات «ان»`
   - Sumber: [QAC 36:26:5](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A26%3A5%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/فخرج على قومه - 28-79#Teks ayat|Al-Qasas 28:79]]
+  - Bentuk ayat: `يَا لَيْتَ`
+  - Makna pada ayat: seandainya
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; ACC – accusative particle ; أداة نداء ; حرف نصب من اخوات «ان»
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; ACC – accusative particle ; أداة نداء ; حرف نصب من اخوات «ان»`
+  - Sumber: [QAC 28:79:11](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A79%3A11%29)
 
 ## Pertanyaan terbuka
 

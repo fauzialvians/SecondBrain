@@ -7,6 +7,7 @@ meaning: "kenabian"
 occurrences:
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/ولقد أرسلنا نوحا - 57-26#Teks ayat|Al-Hadid 57:26]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/ولقد آتينا بني - 45-16#Teks ayat|Al-Jathiyah 45:16]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ووهبنا له إسحاق - 29-27#Teks ayat|Al-Ankabut 29:27]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative feminine noun ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 45:16:7](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A16%3A7%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/ووهبنا له إسحاق - 29-27#Teks ayat|Al-Ankabut 29:27]]
+  - Bentuk ayat: `النُّبُوَّةَ`
+  - Makna pada ayat: kenabian
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 29:27:8](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A27%3A8%29)
 
 ## Pertanyaan terbuka
 

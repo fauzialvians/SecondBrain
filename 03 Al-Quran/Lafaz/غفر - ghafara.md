@@ -7,6 +7,7 @@ meaning: "memaafkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/ولمن صبر وغفر - 42-43#Teks ayat|Ash-Shuraa 42:43]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/بما غفر لي - 36-27#Teks ayat|Ya-Sin 36:27]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/قال رب إني - 28-16#Teks ayat|Al-Qasas 28:16]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,14 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 36:27:2](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A27%3A2%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/قال رب إني - 28-16#Teks ayat|Al-Qasas 28:16]]
+  - Bentuk ayat: `فَغَفَرَ`
+  - Makna pada ayat: maka Dia mengampuni
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الفاء استئنافية ; فعل ماض
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الفاء استئنافية ; فعل ماض`
+  - Sumber: [QAC 28:16:8](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A16%3A8%29)
 
 ## Pertanyaan terbuka
 

@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/إذ قال لأبيه - 37-85#Teks ayat|As-Saffat 37:85]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/قال أتعبدون ما - 37-95#Teks ayat|As-Saffat 37:95]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/فإنكم وما تعبدون - 37-161#Teks ayat|As-Saffat 37:161]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/إنما تعبدون من - 29-17#Teks ayat|Al-Ankabut 29:17]]"
 cssclasses:
   - arabic-note
 ---
@@ -94,6 +95,22 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 37:161:3](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A161%3A3%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/إنما تعبدون من - 29-17#Teks ayat|Al-Ankabut 29:17]]
+  - Bentuk ayat: `تَعْبُدُونَ`
+  - Makna pada ayat: kamu sembah
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 29:17:2](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A17%3A2%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/إنما تعبدون من - 29-17#Teks ayat|Al-Ankabut 29:17]]
+  - Bentuk ayat: `تَعْبُدُونَ`
+  - Makna pada ayat: kamu sembah
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 29:17:11](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A17%3A11%29)
 
 ## Pertanyaan terbuka
 

@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/وتركنا عليه في - 37-108#Teks ayat|As-Saffat 37:108]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/وتركنا عليهما في - 37-119#Teks ayat|As-Saffat 37:119]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/وتركنا عليه في - 37-129#Teks ayat|As-Saffat 37:129]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ولقد تركنا منها - 29-35#Teks ayat|Al-Ankabut 29:35]]"
 cssclasses:
   - arabic-note
 ---
@@ -87,6 +88,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 37:129:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A129%3A1%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/ولقد تركنا منها - 29-35#Teks ayat|Al-Ankabut 29:35]]
+  - Bentuk ayat: `تَّرَكْنَا`
+  - Makna pada ayat: Kami tinggalkan
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 29:35:2](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A35%3A2%29)
 
 ## Pertanyaan terbuka
 

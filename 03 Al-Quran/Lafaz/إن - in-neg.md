@@ -46,6 +46,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/وما أنت بهاد - 30-53#Teks ayat|Ar-Rum 30:53]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/ولقد ضربنا للناس - 30-58#Teks ayat|Ar-Rum 30:58]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وإذ قالت طائفة - 33-13#Teks ayat|Al-Ahzab 33:13]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/لقد وعدنا هذا - 27-68#Teks ayat|An-Naml 27:68]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/وما أنت بهادي - 27-81#Teks ayat|An-Naml 27:81]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/فلما أن أراد - 28-19#Teks ayat|Al-Qasas 28:19]]"
 cssclasses:
   - arabic-note
 ---
@@ -369,6 +372,27 @@ cssclasses:
   - Fungsi gramatikal: NEG – negative particle ; حرف نفي
   - Morfologi QAC: `NEG – negative particle ; حرف نفي`
   - Sumber: [QAC 33:13:22](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A13%3A22%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/لقد وعدنا هذا - 27-68#Teks ayat|An-Naml 27:68]]
+  - Bentuk ayat: `إِنْ`
+  - Makna pada ayat: tidak lain
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 27:68:8](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A68%3A8%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/وما أنت بهادي - 27-81#Teks ayat|An-Naml 27:81]]
+  - Bentuk ayat: `إِن`
+  - Makna pada ayat: tidaklah
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 27:81:7](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A81%3A7%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/فلما أن أراد - 28-19#Teks ayat|Al-Qasas 28:19]]
+  - Bentuk ayat: `إِن`
+  - Makna pada ayat: kamu tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 28:19:19](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A19%3A19%29)
 
 ## Pertanyaan terbuka
 

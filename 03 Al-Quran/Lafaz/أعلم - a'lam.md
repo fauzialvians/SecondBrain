@@ -14,6 +14,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/أم يقولون افتراه - 46-8#Teks ayat|Al-Ahqaf 46:8]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/نحن أعلم بما - 50-45#Teks ayat|Qaf 50:45]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/ووفيت كل نفس - 39-70#Teks ayat|Az-Zumar 39:70]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وقال موسى ربي - 28-37#Teks ayat|Al-Qasas 28:37]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/إنك لا تهدي - 28-56#Teks ayat|Al-Qasas 28:56]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/إن الذي فرض - 28-85#Teks ayat|Al-Qasas 28:85]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ومن الناس من - 29-10#Teks ayat|Al-Ankabut 29:10]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/قال إن فيها - 29-32#Teks ayat|Al-Ankabut 29:32]]"
 cssclasses:
   - arabic-note
 ---
@@ -125,6 +130,42 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
   - Sumber: [QAC 39:70:7](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A70%3A7%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وقال موسى ربي - 28-37#Teks ayat|Al-Qasas 28:37]]
+  - Bentuk ayat: `أَعْلَمُ`
+  - Makna pada ayat: lebih mengetahui
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 28:37:4](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A37%3A4%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/إنك لا تهدي - 28-56#Teks ayat|Al-Qasas 28:56]]
+  - Bentuk ayat: `أَعْلَمُ`
+  - Makna pada ayat: lebih mengetahui
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 28:56:12](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A56%3A12%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/إن الذي فرض - 28-85#Teks ayat|Al-Qasas 28:85]]
+  - Bentuk ayat: `أَعْلَمُ`
+  - Makna pada ayat: lebih mengetahui
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 28:85:11](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A85%3A11%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/ومن الناس من - 29-10#Teks ayat|Al-Ankabut 29:10]]
+  - Bentuk ayat: `بِأَعْلَمَ`
+  - Makna pada ayat: dengan lebih mengetahui
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine singular noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine singular noun ; جار ومجرور`
+  - Sumber: [QAC 29:10:27](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A10%3A27%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/قال إن فيها - 29-32#Teks ayat|Al-Ankabut 29:32]]
+  - Bentuk ayat: `أَعْلَمُ`
+  - Makna pada ayat: lebih mengetahui
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 29:32:7](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A32%3A7%29)
 
 ## Pertanyaan terbuka
 

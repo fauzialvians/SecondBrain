@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "orang-orang yang bersalah/berdosa"
 occurrences:
   - "[[03 Al-Quran/Ayat/069 Al-Haqqah/لا يأكله إلا - 69-37#Teks ayat|Al-Haqqah 69:37]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/فالتقطه آل فرعون - 28-8#Teks ayat|Al-Qasas 28:8]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,13 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
   - Sumber: [QAC 69:37:4](https://corpus.quran.com/wordmorphology.jsp?location=%2869%3A37%3A4%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/فالتقطه آل فرعون - 28-8#Teks ayat|Al-Qasas 28:8]]
+  - Bentuk ayat: `خَاطِئِينَ`
+  - Makna pada ayat: orang-orang yang bersalah
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 28:8:13](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A8%3A13%29)
 
 ## Pertanyaan terbuka
 

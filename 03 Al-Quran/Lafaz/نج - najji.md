@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "selamatkanlah"
 occurrences:
   - "[[03 Al-Quran/Ayat/066 At-Tahrim/وضرب الله مثلا - 66-11#Teks ayat|At-Tahrim 66:11]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/فخرج منها خائفا - 28-21#Teks ayat|Al-Qasas 28:21]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form II) imperative verb ; PRON – 1st person singular object pronoun ; الواو عاطفة ; فعل أمر والياء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 66:11:21](https://corpus.quran.com/wordmorphology.jsp?location=%2866%3A11%3A21%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/فخرج منها خائفا - 28-21#Teks ayat|Al-Qasas 28:21]]
+  - Bentuk ayat: `نَجِّنِي`
+  - Makna pada ayat: selamatkanlah aku
+  - Fungsi gramatikal: V – 2nd person masculine singular (form II) imperative verb ; PRON – 1st person singular object pronoun ; فعل أمر والياء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نِي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 2nd person masculine singular (form II) imperative verb ; PRON – 1st person singular object pronoun ; فعل أمر والياء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 28:21:7](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A21%3A7%29)
 
 ## Pertanyaan terbuka
 

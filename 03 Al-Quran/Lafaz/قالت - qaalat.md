@@ -10,6 +10,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/قالت الأعراب آمنا - 49-14#Teks ayat|Al-Hujurat 49:14]]"
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/فأقبلت امرأته في - 51-29#Teks ayat|Adh-Dhariyat 51:29]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وإذ قالت طائفة - 33-13#Teks ayat|Al-Ahzab 33:13]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وقالت امرأت فرعون - 28-9#Teks ayat|Al-Qasas 28:9]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وقالت لأخته قصيه - 28-11#Teks ayat|Al-Qasas 28:11]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وحرمنا عليه المراضع - 28-12#Teks ayat|Al-Qasas 28:12]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/فجاءته إحداهما تمشي - 28-25#Teks ayat|Al-Qasas 28:25]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/قالت إحداهما يا أبت - 28-26#Teks ayat|Al-Qasas 28:26]]"
 cssclasses:
   - arabic-note
 ---
@@ -73,6 +78,44 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 33:13:2](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A13%3A2%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وقالت امرأت فرعون - 28-9#Teks ayat|Al-Qasas 28:9]]
+  - Bentuk ayat: `وَقَالَتِ`
+  - Makna pada ayat: dan berkata
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person feminine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person feminine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 28:9:1](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A9%3A1%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وقالت لأخته قصيه - 28-11#Teks ayat|Al-Qasas 28:11]]
+  - Bentuk ayat: `وَقَالَتْ`
+  - Makna pada ayat: dan (ibu Musa) berkata
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person feminine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person feminine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 28:11:1](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A11%3A1%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وحرمنا عليه المراضع - 28-12#Teks ayat|Al-Qasas 28:12]]
+  - Bentuk ayat: `فَقَالَتْ`
+  - Makna pada ayat: maka ia berkata
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person feminine singular perfect verb ; الفاء استئنافية ; فعل ماض
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person feminine singular perfect verb ; الفاء استئنافية ; فعل ماض`
+  - Sumber: [QAC 28:12:6](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A12%3A6%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/فجاءته إحداهما تمشي - 28-25#Teks ayat|Al-Qasas 28:25]]
+  - Bentuk ayat: `قَالَتْ`
+  - Makna pada ayat: ia berkata
+  - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 28:25:6](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A25%3A6%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/قالت إحداهما يا أبت - 28-26#Teks ayat|Al-Qasas 28:26]]
+  - Bentuk ayat: `قَالَتْ`
+  - Makna pada ayat: berkata
+  - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 28:26:1](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A26%3A1%29)
 
 ## Pertanyaan terbuka
 

@@ -9,6 +9,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/۞ ألم تر إلى - 59-11#Teks ayat|Al-Hashr 59:11]]"
   - "[[03 Al-Quran/Ayat/063 Al-Munafiqun/إذا جاءك المنافقون - 63-1#Teks ayat|Al-Munafiqun 63:1]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/ولد الله وإنهم - 37-152#Teks ayat|As-Saffat 37:152]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وقال فرعون يا أيها - 28-38#Teks ayat|Al-Qasas 28:38]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ولقد فتنا الذين - 29-3#Teks ayat|Al-Ankabut 29:3]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وقال الذين كفروا - 29-12#Teks ayat|Al-Ankabut 29:12]]"
 cssclasses:
   - arabic-note
 ---
@@ -71,6 +74,31 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine plural active participle ; اللام لام التوكيد ; اسم مرفوع`
   - Sumber: [QAC 37:152:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A152%3A4%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وقال فرعون يا أيها - 28-38#Teks ayat|Al-Qasas 28:38]]
+  - Bentuk ayat: `الْكَاذِبِينَ`
+  - Makna pada ayat: orang-orang yang berdusta
+  - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 28:38:27](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A38%3A27%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/ولقد فتنا الذين - 29-3#Teks ayat|Al-Ankabut 29:3]]
+  - Bentuk ayat: `الْكَاذِبِينَ`
+  - Makna pada ayat: orang-orang yang berdusta
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 29:3:11](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A3%3A11%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/وقال الذين كفروا - 29-12#Teks ayat|Al-Ankabut 29:12]]
+  - Bentuk ayat: `لَكَاذِبُونَ`
+  - Makna pada ayat: benar-benar orang pendusta
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – nominative masculine plural active participle ; اللام لام التوكيد ; اسم مرفوع
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine plural active participle ; اللام لام التوكيد ; اسم مرفوع`
+  - Sumber: [QAC 29:12:18](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A12%3A18%29)
 
 ## Pertanyaan terbuka
 

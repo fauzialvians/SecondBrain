@@ -35,6 +35,13 @@ occurrences:
   - "[[03 Al-Quran/Ayat/031 Luqman/وإن جاهداك على - 31-15#Teks ayat|Luqman 31:15]]"
   - "[[03 Al-Quran/Ayat/031 Luqman/يا أيها الناس اتقوا - 31-33#Teks ayat|Luqman 31:33]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي قل - 33-28#Teks ayat|Al-Ahzab 33:28]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وأتبعناهم في هذه - 28-42#Teks ayat|Al-Qasas 28:42]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وما أوتيتم من - 28-60#Teks ayat|Al-Qasas 28:60]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/أفمن وعدناه وعدا - 28-61#Teks ayat|Al-Qasas 28:61]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وابتغ فيما آتاك - 28-77#Teks ayat|Al-Qasas 28:77]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/فخرج على قومه - 28-79#Teks ayat|Al-Qasas 28:79]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وقال إنما اتخذتم - 29-25#Teks ayat|Al-Ankabut 29:25]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ووهبنا له إسحاق - 29-27#Teks ayat|Al-Ankabut 29:27]]"
 cssclasses:
   - arabic-note
 ---
@@ -310,6 +317,62 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `ADJ – accusative feminine singular adjective ; صفة منصوبة`
   - Sumber: [QAC 33:28:9](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A28%3A9%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وأتبعناهم في هذه - 28-42#Teks ayat|Al-Qasas 28:42]]
+  - Bentuk ayat: `الدُّنْيَا`
+  - Makna pada ayat: dunia
+  - Fungsi gramatikal: N – nominative feminine singular noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 28:42:4](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A42%3A4%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وما أوتيتم من - 28-60#Teks ayat|Al-Qasas 28:60]]
+  - Bentuk ayat: `الدُّنْيَا`
+  - Makna pada ayat: duniawi
+  - Fungsi gramatikal: ADJ – genitive feminine singular adjective ; صفة مجرورة
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive feminine singular adjective ; صفة مجرورة`
+  - Sumber: [QAC 28:60:7](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A60%3A7%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/أفمن وعدناه وعدا - 28-61#Teks ayat|Al-Qasas 28:61]]
+  - Bentuk ayat: `الدُّنْيَا`
+  - Makna pada ayat: duniawi
+  - Fungsi gramatikal: ADJ – genitive feminine singular adjective ; صفة مجرورة
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive feminine singular adjective ; صفة مجرورة`
+  - Sumber: [QAC 28:61:11](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A61%3A11%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وابتغ فيما آتاك - 28-77#Teks ayat|Al-Qasas 28:77]]
+  - Bentuk ayat: `الدُّنْيَا ۖ`
+  - Makna pada ayat: dunia
+  - Fungsi gramatikal: N – genitive feminine singular noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine singular noun ; اسم مجرور`
+  - Sumber: [QAC 28:77:11](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A77%3A11%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/فخرج على قومه - 28-79#Teks ayat|Al-Qasas 28:79]]
+  - Bentuk ayat: `الدُّنْيَا`
+  - Makna pada ayat: dunia
+  - Fungsi gramatikal: ADJ – accusative feminine singular adjective ; صفة منصوبة
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – accusative feminine singular adjective ; صفة منصوبة`
+  - Sumber: [QAC 28:79:10](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A79%3A10%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/وقال إنما اتخذتم - 29-25#Teks ayat|Al-Ankabut 29:25]]
+  - Bentuk ayat: `الدُّنْيَا ۖ`
+  - Makna pada ayat: dunia
+  - Fungsi gramatikal: ADJ – genitive feminine singular adjective ; صفة مجرورة
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive feminine singular adjective ; صفة مجرورة`
+  - Sumber: [QAC 29:25:12](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A25%3A12%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/ووهبنا له إسحاق - 29-27#Teks ayat|Al-Ankabut 29:27]]
+  - Bentuk ayat: `الدُّنْيَا ۖ`
+  - Makna pada ayat: dunia
+  - Fungsi gramatikal: N – genitive feminine singular noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine singular noun ; اسم مجرور`
+  - Sumber: [QAC 29:27:13](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A27%3A13%29)
 
 ## Pertanyaan terbuka
 

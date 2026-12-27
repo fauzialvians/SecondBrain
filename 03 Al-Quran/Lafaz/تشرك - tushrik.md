@@ -7,6 +7,7 @@ meaning: "kamu mempersekutukan"
 occurrences:
   - "[[03 Al-Quran/Ayat/031 Luqman/وإذ قال لقمان - 31-13#Teks ayat|Luqman 31:13]]"
   - "[[03 Al-Quran/Ayat/031 Luqman/وإن جاهداك على - 31-15#Teks ayat|Luqman 31:15]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ووصينا الإنسان بوالديه - 29-8#Teks ayat|Al-Ankabut 29:8]]"
 cssclasses:
   - arabic-note
 ---
@@ -47,6 +48,14 @@ cssclasses:
   - Fungsi gramatikal: V – 2nd person masculine singular (form IV) imperfect verb, subjunctive mood ; فعل مضارع منصوب
   - Morfologi QAC: `V – 2nd person masculine singular (form IV) imperfect verb, subjunctive mood ; فعل مضارع منصوب`
   - Sumber: [QAC 31:15:5](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A15%3A5%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/ووصينا الإنسان بوالديه - 29-8#Teks ayat|Al-Ankabut 29:8]]
+  - Bentuk ayat: `لِتُشْرِكَ`
+  - Makna pada ayat: untuk mempersekutukan
+  - Fungsi gramatikal: PRP – prefixed particle of purpose lām ; V – 2nd person masculine singular (form IV) imperfect verb, subjunctive mood ; اللام لام التعليل ; فعل مضارع منصوب
+  - Imbuhan: `لِ` (segmen QAC PRP)
+  - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 2nd person masculine singular (form IV) imperfect verb, subjunctive mood ; اللام لام التعليل ; فعل مضارع منصوب`
+  - Sumber: [QAC 29:8:7](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A8%3A7%29)
 
 ## Pertanyaan terbuka
 

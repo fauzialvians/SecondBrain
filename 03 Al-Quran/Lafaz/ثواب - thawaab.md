@@ -1,0 +1,48 @@
+---
+type: quran-lexeme
+lemma: "ثَوَاب"
+root: "[[03 Al-Quran/Akar Kata/Referensi/ثوب|ثوب]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "pahala"
+occurrences:
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وقال الذين أوتوا - 28-80#Teks ayat|Al-Qasas 28:80]]"
+cssclasses:
+  - arabic-note
+---
+
+# ثَوَاب — thawaab
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** ثَوَاب
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/ثوب|ثوب]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** pahala
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** ثَوَاب  
+**Transliterasi:** thawaab  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/ثوب|ثوب]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وقال الذين أوتوا - 28-80#Teks ayat|Al-Qasas 28:80]]
+  - Bentuk ayat: `ثَوَابُ`
+  - Makna pada ayat: pahala
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 28:80:6](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A80%3A6%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/ثوب|ثوب]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

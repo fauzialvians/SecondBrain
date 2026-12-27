@@ -9,6 +9,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/يدعون فيها بكل - 44-55#Teks ayat|Ad-Dukhan 44:55]]"
   - "[[03 Al-Quran/Ayat/034 Saba/وجعلنا بينهم وبين - 34-18#Teks ayat|Saba 34:18]]"
   - "[[03 Al-Quran/Ayat/034 Saba/وما أموالكم ولا - 34-37#Teks ayat|Saba 34:37]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/من جاء بالحسنة - 27-89#Teks ayat|An-Naml 27:89]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وأن ألق عصاك - 28-31#Teks ayat|Al-Qasas 28:31]]"
 cssclasses:
   - arabic-note
 ---
@@ -63,6 +65,21 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
   - Sumber: [QAC 34:37:23](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A37%3A23%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/من جاء بالحسنة - 27-89#Teks ayat|An-Naml 27:89]]
+  - Bentuk ayat: `آمِنُونَ`
+  - Makna pada ayat: orang-orang yang aman
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 27:89:11](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A89%3A11%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وأن ألق عصاك - 28-31#Teks ayat|Al-Qasas 28:31]]
+  - Bentuk ayat: `الْآمِنِينَ`
+  - Makna pada ayat: orang-orang yang aman
+  - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 28:31:19](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A31%3A19%29)
 
 ## Pertanyaan terbuka
 

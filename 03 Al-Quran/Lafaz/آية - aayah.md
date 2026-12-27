@@ -20,6 +20,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/034 Saba/أفلم يروا إلى - 34-9#Teks ayat|Saba 34:9]]"
   - "[[03 Al-Quran/Ayat/034 Saba/لقد كان لسبإ - 34-15#Teks ayat|Saba 34:15]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/ولقد ضربنا للناس - 30-58#Teks ayat|Ar-Rum 30:58]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/فأنجيناه وأصحاب السفينة - 29-15#Teks ayat|Al-Ankabut 29:15]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ولقد تركنا منها - 29-35#Teks ayat|Al-Ankabut 29:35]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/خلق الله السماوات - 29-44#Teks ayat|Al-Ankabut 29:44]]"
 cssclasses:
   - arabic-note
 ---
@@ -173,6 +176,31 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine singular indefinite noun ; جار ومجرور`
   - Sumber: [QAC 30:58:12](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A58%3A12%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/فأنجيناه وأصحاب السفينة - 29-15#Teks ayat|Al-Ankabut 29:15]]
+  - Bentuk ayat: `آيَةً`
+  - Makna pada ayat: tanda-tanda (pelajaran)
+  - Fungsi gramatikal: N – accusative feminine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 29:15:5](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A15%3A5%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/ولقد تركنا منها - 29-35#Teks ayat|Al-Ankabut 29:35]]
+  - Bentuk ayat: `آيَةً`
+  - Makna pada ayat: suatu ayat/bukti
+  - Fungsi gramatikal: N – accusative feminine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 29:35:4](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A35%3A4%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/خلق الله السماوات - 29-44#Teks ayat|Al-Ankabut 29:44]]
+  - Bentuk ayat: `لَآيَةً`
+  - Makna pada ayat: benar-benar tanda-tanda
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – accusative feminine singular indefinite noun ; اللام لام التوكيد ; اسم منصوب
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – accusative feminine singular indefinite noun ; اللام لام التوكيد ; اسم منصوب`
+  - Sumber: [QAC 29:44:9](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A44%3A9%29)
 
 ## Pertanyaan terbuka
 

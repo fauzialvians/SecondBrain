@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/070 Al-Maarij/تعرج الملائكة والروح - 70-4#Teks ayat|Al-Ma'arij 70:4]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/وأرسلناه إلى مائة - 37-147#Teks ayat|As-Saffat 37:147]]"
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/يدبر الأمر من - 32-5#Teks ayat|As-Sajdah 32:5]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ولقد أرسلنا نوحا - 29-14#Teks ayat|Al-Ankabut 29:14]]"
 cssclasses:
   - arabic-note
 ---
@@ -64,6 +65,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 32:5:14](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A5%3A14%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/ولقد أرسلنا نوحا - 29-14#Teks ayat|Al-Ankabut 29:14]]
+  - Bentuk ayat: `أَلْفَ`
+  - Makna pada ayat: seribu
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 29:14:8](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A14%3A8%29)
 
 ## Pertanyaan terbuka
 

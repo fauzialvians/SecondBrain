@@ -7,6 +7,7 @@ meaning: "bertawakallah"
 occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ولا تطع الكافرين - 33-48#Teks ayat|Al-Ahzab 33:48]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وتوكل على الله - 33-3#Teks ayat|Al-Ahzab 33:3]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/فتوكل على الله - 27-79#Teks ayat|An-Naml 27:79]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form V) imperative verb ; الواو عاطفة ; فعل أمر`
   - Sumber: [QAC 33:3:1](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A3%3A1%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/فتوكل على الله - 27-79#Teks ayat|An-Naml 27:79]]
+  - Bentuk ayat: `فَتَوَكَّلْ`
+  - Makna pada ayat: maka bertawakallah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine singular (form V) imperative verb ; الفاء استئنافية ; فعل أمر
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular (form V) imperative verb ; الفاء استئنافية ; فعل أمر`
+  - Sumber: [QAC 27:79:1](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A79%3A1%29)
 
 ## Pertanyaan terbuka
 

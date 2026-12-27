@@ -7,6 +7,7 @@ meaning: "Kami membuat"
 occurrences:
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/لو أنزلنا هذا - 59-21#Teks ayat|Al-Hashr 59:21]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/أفنضرب عنكم الذكر - 43-5#Teks ayat|Az-Zukhruf 43:5]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وتلك الأمثال نضربها - 29-43#Teks ayat|Al-Ankabut 29:43]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,15 @@ cssclasses:
   - Imbuhan: `أَ` (segmen QAC INTG), `فَ` (segmen QAC SUP)
   - Morfologi QAC: `INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; V – 1st person plural imperfect verb ; الهمزة همزة استفهام ; الفاء زائدة ; فعل مضارع`
   - Sumber: [QAC 43:5:1](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A5%3A1%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/وتلك الأمثال نضربها - 29-43#Teks ayat|Al-Ankabut 29:43]]
+  - Bentuk ayat: `نَضْرِبُهَا`
+  - Makna pada ayat: Kami membuatnya
+  - Fungsi gramatikal: V – 1st person plural imperfect verb ; PRON – 3rd person feminine singular object pronoun ; فعل مضارع و«ها» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 1st person plural imperfect verb ; PRON – 3rd person feminine singular object pronoun ; فعل مضارع و«ها» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 29:43:3](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A43%3A3%29)
 
 ## Pertanyaan terbuka
 

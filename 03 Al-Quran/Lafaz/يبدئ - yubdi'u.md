@@ -7,6 +7,7 @@ meaning: "Dia memulai menciptakan"
 occurrences:
   - "[[03 Al-Quran/Ayat/085 Al-Buruj/إنه هو يبدئ - 85-13#Teks ayat|Al-Buruj 85:13]]"
   - "[[03 Al-Quran/Ayat/034 Saba/قل جاء الحق - 34-49#Teks ayat|Saba 34:49]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/أولم يروا كيف - 29-19#Teks ayat|Al-Ankabut 29:19]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 34:49:5](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A49%3A5%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/أولم يروا كيف - 29-19#Teks ayat|Al-Ankabut 29:19]]
+  - Bentuk ayat: `يُبْدِئُ`
+  - Makna pada ayat: memulai menciptakan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 29:19:4](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A19%3A4%29)
 
 ## Pertanyaan terbuka
 

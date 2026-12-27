@@ -7,6 +7,8 @@ meaning: "bukit"
 occurrences:
   - "[[03 Al-Quran/Ayat/095 At-Tin/وطور سينين - 95-2#Teks ayat|At-Tin 95:2]]"
   - "[[03 Al-Quran/Ayat/052 At-Tur/والطور - 52-1#Teks ayat|At-Tur 52:1]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/فلما قضى موسى - 28-29#Teks ayat|Al-Qasas 28:29]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وما كنت بجانب - 28-46#Teks ayat|Al-Qasas 28:46]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +52,22 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun ; الواو عاطفة ; اسم مجرور`
   - Sumber: [QAC 52:1:1](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A1%3A1%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/فلما قضى موسى - 28-29#Teks ayat|Al-Qasas 28:29]]
+  - Bentuk ayat: `الطُّورِ`
+  - Makna pada ayat: gunung Thur
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 28:29:10](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A29%3A10%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وما كنت بجانب - 28-46#Teks ayat|Al-Qasas 28:46]]
+  - Bentuk ayat: `الطُّورِ`
+  - Makna pada ayat: gunung Tur
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 28:46:4](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A46%3A4%29)
 
 ## Pertanyaan terbuka
 

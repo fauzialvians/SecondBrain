@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/083 Al-Mutaffifin/إذا تتلى عليه - 83-13#Teks ayat|Al-Mutaffifin 83:13]]"
   - "[[03 Al-Quran/Ayat/068 Al-Qalam/إذا تتلى عليه - 68-15#Teks ayat|Al-Qalam 68:15]]"
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/والذي قال لوالديه - 46-17#Teks ayat|Al-Ahqaf 46:17]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/لقد وعدنا هذا - 27-68#Teks ayat|An-Naml 27:68]]"
 cssclasses:
   - arabic-note
 ---
@@ -56,6 +57,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
   - Sumber: [QAC 46:17:27](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A17%3A27%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/لقد وعدنا هذا - 27-68#Teks ayat|An-Naml 27:68]]
+  - Bentuk ayat: `أَسَاطِيرُ`
+  - Makna pada ayat: dongengan
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 27:68:11](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A68%3A11%29)
 
 ## Pertanyaan terbuka
 

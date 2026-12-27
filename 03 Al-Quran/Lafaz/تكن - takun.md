@@ -7,6 +7,7 @@ meaning: "kamu jadi"
 occurrences:
   - "[[03 Al-Quran/Ayat/068 Al-Qalam/فاصبر لحكم ربك - 68-48#Teks ayat|Al-Qalam 68:48]]"
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/ولقد آتينا موسى - 32-23#Teks ayat|As-Sajdah 32:23]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/ولا تحزن عليهم - 27-70#Teks ayat|An-Naml 27:70]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,13 @@ cssclasses:
   - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
   - Morfologi QAC: `V – 2nd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
   - Sumber: [QAC 32:23:6](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A23%3A6%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/ولا تحزن عليهم - 27-70#Teks ayat|An-Naml 27:70]]
+  - Bentuk ayat: `تَكُن`
+  - Makna pada ayat: adalah/menjadi
+  - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 2nd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 27:70:5](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A70%3A5%29)
 
 ## Pertanyaan terbuka
 

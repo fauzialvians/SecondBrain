@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/أفأنت تسمع الصم - 43-40#Teks ayat|Az-Zukhruf 43:40]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/فإنك لا تسمع - 30-52#Teks ayat|Ar-Rum 30:52]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/وما أنت بهاد - 30-53#Teks ayat|Ar-Rum 30:53]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/إنك لا تسمع - 27-80#Teks ayat|An-Naml 27:80]]"
+  - "[[03 Al-Quran/Ayat/027 An-Naml/وما أنت بهادي - 27-81#Teks ayat|An-Naml 27:81]]"
 cssclasses:
   - arabic-note
 ---
@@ -63,7 +65,30 @@ cssclasses:
   - Morfologi QAC: `V – 2nd person masculine singular (form IV) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 30:53:8](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A53%3A8%29)
 
+- [[03 Al-Quran/Ayat/027 An-Naml/إنك لا تسمع - 27-80#Teks ayat|An-Naml 27:80]]
+  - Bentuk ayat: `تُسْمِعُ`
+  - Makna pada ayat: menjadikan mendengar
+  - Fungsi gramatikal: V – 3rd person feminine singular (form IV) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person feminine singular (form IV) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 27:80:3](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A80%3A3%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/إنك لا تسمع - 27-80#Teks ayat|An-Naml 27:80]]
+  - Bentuk ayat: `تُسْمِعُ`
+  - Makna pada ayat: menjadikan mendengar
+  - Fungsi gramatikal: V – 2nd person masculine singular (form IV) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 2nd person masculine singular (form IV) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 27:80:6](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A80%3A6%29)
+
+- [[03 Al-Quran/Ayat/027 An-Naml/وما أنت بهادي - 27-81#Teks ayat|An-Naml 27:81]]
+  - Bentuk ayat: `تُسْمِعُ`
+  - Makna pada ayat: kamu dapat menjadikan mendengar
+  - Fungsi gramatikal: V – 2nd person masculine singular (form IV) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 2nd person masculine singular (form IV) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 27:81:8](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A81%3A8%29)
+
 ## Pertanyaan terbuka
+
+- QAC menandai `تُسْمِعُ` (27:80:3) sebagai 3FS, sedangkan gloss Quran.com dan terjemahan Kemenag memaknainya orang kedua maskulin. Perlu dibandingkan dengan rujukan i‘rab.
 
 ## Tautan
 

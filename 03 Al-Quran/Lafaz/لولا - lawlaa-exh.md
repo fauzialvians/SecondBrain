@@ -19,6 +19,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/فلولا ألقي عليه - 43-53#Teks ayat|Az-Zukhruf 43:53]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/ولو جعلناه قرآنا - 41-44#Teks ayat|Fussilat 41:44]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وقالوا لولا أنزل - 29-50#Teks ayat|Al-Ankabut 29:50]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/ولولا أن تصيبهم - 28-47#Teks ayat|Al-Qasas 28:47]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/فلما جاءهم الحق - 28-48#Teks ayat|Al-Qasas 28:48]]"
 cssclasses:
   - arabic-note
 ---
@@ -151,6 +153,20 @@ cssclasses:
   - Fungsi gramatikal: EXH – exhortation particle ; حرف تحضيض
   - Morfologi QAC: `EXH – exhortation particle ; حرف تحضيض`
   - Sumber: [QAC 29:50:2](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A50%3A2%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/ولولا أن تصيبهم - 28-47#Teks ayat|Al-Qasas 28:47]]
+  - Bentuk ayat: `لَوْلَا`
+  - Makna pada ayat: mengapa tidak
+  - Fungsi gramatikal: EXH – exhortation particle ; حرف تحضيض
+  - Morfologi QAC: `EXH – exhortation particle ; حرف تحضيض`
+  - Sumber: [QAC 28:47:10](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A47%3A10%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/فلما جاءهم الحق - 28-48#Teks ayat|Al-Qasas 28:48]]
+  - Bentuk ayat: `لَوْلَا`
+  - Makna pada ayat: mengapa tidak
+  - Fungsi gramatikal: EXH – exhortation particle ; حرف تحضيض
+  - Morfologi QAC: `EXH – exhortation particle ; حرف تحضيض`
+  - Sumber: [QAC 28:48:7](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A48%3A7%29)
 
 ## Pertanyaan terbuka
 

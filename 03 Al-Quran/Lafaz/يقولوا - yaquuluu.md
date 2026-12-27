@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/063 Al-Munafiqun/۞ وإذا رأيتهم تعجبك - 63-4#Teks ayat|Al-Munafiqun 63:4]]"
   - "[[03 Al-Quran/Ayat/052 At-Tur/وإن يروا كسفا - 52-44#Teks ayat|At-Tur 52:44]]"
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/وإن يروا آية - 54-2#Teks ayat|Al-Qamar 54:2]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/ولولا أن تصيبهم - 28-47#Teks ayat|Al-Qasas 28:47]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/أحسب الناس أن - 29-2#Teks ayat|Al-Ankabut 29:2]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +61,22 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `وا۟` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; الواو عاطفة ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 54:2:5](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A2%3A5%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/ولولا أن تصيبهم - 28-47#Teks ayat|Al-Qasas 28:47]]
+  - Bentuk ayat: `فَيَقُولُوا`
+  - Makna pada ayat: lalu mereka berkata
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; الفاء عاطفة ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `فَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; الفاء عاطفة ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 28:47:8](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A47%3A8%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/أحسب الناس أن - 29-2#Teks ayat|Al-Ankabut 29:2]]
+  - Bentuk ayat: `يَقُولُوا`
+  - Makna pada ayat: mereka mengatakan
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 29:2:6](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A2%3A6%29)
 
 ## Pertanyaan terbuka
 

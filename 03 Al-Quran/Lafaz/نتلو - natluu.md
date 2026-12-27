@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "Kami bacakan"
 occurrences:
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/تلك آيات الله - 45-6#Teks ayat|Al-Jathiyah 45:6]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/نتلو عليك من - 28-3#Teks ayat|Al-Qasas 28:3]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 1st person plural imperfect verb ; PRON – 3rd person feminine singular object pronoun ; فعل مضارع و«ها» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 45:6:4](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A6%3A4%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/نتلو عليك من - 28-3#Teks ayat|Al-Qasas 28:3]]
+  - Bentuk ayat: `نَتْلُو`
+  - Makna pada ayat: Kami membacakan
+  - Fungsi gramatikal: V – 1st person plural imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 1st person plural imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 28:3:1](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A3%3A1%29)
 
 ## Pertanyaan terbuka
 

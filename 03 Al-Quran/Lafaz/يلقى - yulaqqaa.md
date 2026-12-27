@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "dianugerahkan/dijumpakan"
 occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/وما يلقاها إلا - 41-35#Teks ayat|Fussilat 41:35]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وقال الذين أوتوا - 28-80#Teks ayat|Al-Qasas 28:80]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular (form II) passive imperfect verb, subjunctive mood ; PRON – 3rd person feminine singular object pronoun ; فعل مضارع مبني للمجهول منصوب و«ها» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 41:35:7](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A35%3A7%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وقال الذين أوتوا - 28-80#Teks ayat|Al-Qasas 28:80]]
+  - Bentuk ayat: `يُلَقَّاهَا`
+  - Makna pada ayat: ditemuinya/diperolehnya
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) passive imperfect verb, subjunctive mood ; PRON – 3rd person feminine singular object pronoun ; فعل مضارع مبني للمجهول منصوب و«ها» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) passive imperfect verb, subjunctive mood ; PRON – 3rd person feminine singular object pronoun ; فعل مضارع مبني للمجهول منصوب و«ها» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 28:80:14](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A80%3A14%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,7 @@ meaning: "beberapa kisah"
 occurrences:
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/ولقد جاءهم من - 54-4#Teks ayat|Al-Qamar 54:4]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يحسبون الأحزاب لم - 33-20#Teks ayat|Al-Ahzab 33:20]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/فعميت عليهم الأنباء - 28-66#Teks ayat|Al-Qasas 28:66]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 33:20:16](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A20%3A16%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/فعميت عليهم الأنباء - 28-66#Teks ayat|Al-Qasas 28:66]]
+  - Bentuk ayat: `الْأَنبَاءُ`
+  - Makna pada ayat: semua berita
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 28:66:3](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A66%3A3%29)
 
 ## Pertanyaan terbuka
 

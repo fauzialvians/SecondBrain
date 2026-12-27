@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/فيومئذ لا يسأل - 55-39#Teks ayat|Ar-Rahman 55:39]]"
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/فيهن قاصرات الطرف - 55-56#Teks ayat|Ar-Rahman 55:56]]"
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/لم يطمثهن إنس - 55-74#Teks ayat|Ar-Rahman 55:74]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وأن ألق عصاك - 28-31#Teks ayat|Al-Qasas 28:31]]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +69,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite active participle → Jinn ; اسم مرفوع`
   - Sumber: [QAC 55:74:6](https://corpus.quran.com/wordmorphology.jsp?location=%2855%3A74%3A6%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وأن ألق عصاك - 28-31#Teks ayat|Al-Qasas 28:31]]
+  - Bentuk ayat: `جَانٌّ`
+  - Makna pada ayat: seekor ular
+  - Fungsi gramatikal: N – nominative masculine indefinite active participle → Snake ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite active participle → Snake ; اسم مرفوع`
+  - Sumber: [QAC 28:31:8](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A31%3A8%29)
 
 ## Pertanyaan terbuka
 

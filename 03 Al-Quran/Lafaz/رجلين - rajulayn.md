@@ -1,0 +1,48 @@
+---
+type: quran-lexeme
+lemma: "رَجُلَيْن"
+root: "[[03 Al-Quran/Akar Kata/Referensi/رجل|رجل]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "dua orang laki-laki"
+occurrences:
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/ودخل المدينة على - 28-15#Teks ayat|Al-Qasas 28:15]]"
+cssclasses:
+  - arabic-note
+---
+
+# رَجُلَيْن — rajulayn
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** رَجُلَيْن
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/رجل|رجل]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** dua orang laki-laki
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** رَجُلَيْن  
+**Transliterasi:** rajulayn  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/رجل|رجل]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/ودخل المدينة على - 28-15#Teks ayat|Al-Qasas 28:15]]
+  - Bentuk ayat: `رَجُلَيْنِ`
+  - Makna pada ayat: dua orang laki-laki
+  - Fungsi gramatikal: N – nominative masculine dual noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine dual noun ; اسم مرفوع`
+  - Sumber: [QAC 28:15:10](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A15%3A10%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/رجل|رجل]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

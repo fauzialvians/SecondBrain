@@ -1,0 +1,49 @@
+---
+type: quran-lexeme
+lemma: "فِئَة"
+root: "[[03 Al-Quran/Akar Kata/Referensi/فأي|فأي]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "golongan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/فخسفنا به وبداره - 28-81#Teks ayat|Al-Qasas 28:81]]"
+cssclasses:
+  - arabic-note
+---
+
+# فِئَة — fi'ah
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** فِئَة
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/فأي|فأي]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** golongan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** فِئَة  
+**Transliterasi:** fi'ah  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/فأي|فأي]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/فخسفنا به وبداره - 28-81#Teks ayat|Al-Qasas 28:81]]
+  - Bentuk ayat: `فِئَةٍ`
+  - Makna pada ayat: golongan
+  - Fungsi gramatikal: N – genitive feminine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 28:81:9](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A81%3A9%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/فأي|فأي]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

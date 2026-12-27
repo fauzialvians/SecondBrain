@@ -1,0 +1,49 @@
+---
+type: quran-lexeme
+lemma: "تَعْثَوْا"
+root: "[[03 Al-Quran/Akar Kata/Referensi/عثو|عثو]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "kamu melakukan kejahatan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وإلى مدين أخاهم - 29-36#Teks ayat|Al-Ankabut 29:36]]"
+cssclasses:
+  - arabic-note
+---
+
+# تَعْثَوْا — ta'thaw
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** تَعْثَوْا
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/عثو|عثو]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** kamu melakukan kejahatan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** تَعْثَوْا  
+**Transliterasi:** ta'thaw  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/عثو|عثو]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/وإلى مدين أخاهم - 29-36#Teks ayat|Al-Ankabut 29:36]]
+  - Bentuk ayat: `تَعْثَوْا`
+  - Makna pada ayat: kamu melakukan kejahatan
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وْا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 29:36:13](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A36%3A13%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/عثو|عثو]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

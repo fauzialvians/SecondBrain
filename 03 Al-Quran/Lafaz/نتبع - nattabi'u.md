@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/فقالوا أبشرا منا - 54-24#Teks ayat|Al-Qamar 54:24]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/سيقول المخلفون إذا - 48-15#Teks ayat|Al-Fath 48:15]]"
   - "[[03 Al-Quran/Ayat/031 Luqman/وإذا قيل لهم - 31-21#Teks ayat|Luqman 31:21]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/ولولا أن تصيبهم - 28-47#Teks ayat|Al-Qasas 28:47]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وقالوا إن نتبع - 28-57#Teks ayat|Al-Qasas 28:57]]"
 cssclasses:
   - arabic-note
 ---
@@ -60,6 +62,21 @@ cssclasses:
   - Fungsi gramatikal: V – 1st person plural (form VIII) imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 1st person plural (form VIII) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 31:21:10](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A21%3A10%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/ولولا أن تصيبهم - 28-47#Teks ayat|Al-Qasas 28:47]]
+  - Bentuk ayat: `فَنَتَّبِعَ`
+  - Makna pada ayat: maka kami akan mengikuti
+  - Fungsi gramatikal: CAUS – prefixed particle of cause ; V – 1st person plural (form VIII) imperfect verb, subjunctive mood ; الفاء سببية ; فعل مضارع منصوب
+  - Imbuhan: `فَ` (segmen QAC CAUS)
+  - Morfologi QAC: `CAUS – prefixed particle of cause ; V – 1st person plural (form VIII) imperfect verb, subjunctive mood ; الفاء سببية ; فعل مضارع منصوب`
+  - Sumber: [QAC 28:47:14](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A47%3A14%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وقالوا إن نتبع - 28-57#Teks ayat|Al-Qasas 28:57]]
+  - Bentuk ayat: `نَّتَّبِعِ`
+  - Makna pada ayat: kami mengikuti
+  - Fungsi gramatikal: V – 1st person plural (form VIII) imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 1st person plural (form VIII) imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 28:57:3](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A57%3A3%29)
 
 ## Pertanyaan terbuka
 

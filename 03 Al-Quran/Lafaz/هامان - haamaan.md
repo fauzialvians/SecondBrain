@@ -7,6 +7,10 @@ meaning: "Haman"
 occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/إلى فرعون وهامان - 40-24#Teks ayat|Ghafir 40:24]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/وقال فرعون يا هامان - 40-36#Teks ayat|Ghafir 40:36]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/ونمكن لهم في - 28-6#Teks ayat|Al-Qasas 28:6]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/فالتقطه آل فرعون - 28-8#Teks ayat|Al-Qasas 28:8]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/وقال فرعون يا أيها - 28-38#Teks ayat|Al-Qasas 28:38]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وقارون وفرعون وهامان - 29-39#Teks ayat|Al-Ankabut 29:39]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +54,38 @@ cssclasses:
   - Imbuhan: `يَا` (segmen QAC VOC)
   - Morfologi QAC: `VOC – prefixed vocative particle ya ; PN – nominative masculine proper noun → Haman ; أداة نداء ; اسم علم مرفوع`
   - Sumber: [QAC 40:36:3](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A36%3A3%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/ونمكن لهم في - 28-6#Teks ayat|Al-Qasas 28:6]]
+  - Bentuk ayat: `وَهَامَانَ`
+  - Makna pada ayat: dan Haman
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – accusative masculine proper noun → Haman ; الواو عاطفة ; اسم علم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – accusative masculine proper noun → Haman ; الواو عاطفة ; اسم علم منصوب`
+  - Sumber: [QAC 28:6:7](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A6%3A7%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/فالتقطه آل فرعون - 28-8#Teks ayat|Al-Qasas 28:8]]
+  - Bentuk ayat: `وَهَامَانَ`
+  - Makna pada ayat: dan Haman
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – accusative masculine proper noun → Haman ; الواو عاطفة ; اسم علم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – accusative masculine proper noun → Haman ; الواو عاطفة ; اسم علم منصوب`
+  - Sumber: [QAC 28:8:10](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A8%3A10%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/وقال فرعون يا أيها - 28-38#Teks ayat|Al-Qasas 28:38]]
+  - Bentuk ayat: `يَا هَامَانُ`
+  - Makna pada ayat: hai Haman
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; PN – nominative masculine proper noun → Haman ; أداة نداء ; اسم علم مرفوع
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; PN – nominative masculine proper noun → Haman ; أداة نداء ; اسم علم مرفوع`
+  - Sumber: [QAC 28:38:13](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A38%3A13%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/وقارون وفرعون وهامان - 29-39#Teks ayat|Al-Ankabut 29:39]]
+  - Bentuk ayat: `وَهَامَانَ ۖ`
+  - Makna pada ayat: dan Haman
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – accusative masculine proper noun → Haman ; الواو عاطفة ; اسم علم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – accusative masculine proper noun → Haman ; الواو عاطفة ; اسم علم منصوب`
+  - Sumber: [QAC 29:39:3](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A39%3A3%29)
 
 ## Pertanyaan terbuka
 

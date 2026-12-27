@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/وجعلوا بينه وبين - 37-158#Teks ayat|As-Saffat 37:158]]"
   - "[[03 Al-Quran/Ayat/034 Saba/والذين يسعون في - 34-38#Teks ayat|Saba 34:38]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/وأما الذين كفروا - 30-16#Teks ayat|Ar-Rum 30:16]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/أفمن وعدناه وعدا - 28-61#Teks ayat|Al-Qasas 28:61]]"
 cssclasses:
   - arabic-note
 ---
@@ -101,6 +102,14 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural (form IV) passive participle ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural (form IV) passive participle ; اسم مرفوع`
   - Sumber: [QAC 30:16:11](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A16%3A11%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/أفمن وعدناه وعدا - 28-61#Teks ayat|Al-Qasas 28:61]]
+  - Bentuk ayat: `الْمُحْضَرِينَ`
+  - Makna pada ayat: orang-orang yang dihadirkan
+  - Fungsi gramatikal: N – genitive masculine plural (form IV) passive participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural (form IV) passive participle ; اسم مجرور`
+  - Sumber: [QAC 28:61:17](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A61%3A17%29)
 
 ## Pertanyaan terbuka
 

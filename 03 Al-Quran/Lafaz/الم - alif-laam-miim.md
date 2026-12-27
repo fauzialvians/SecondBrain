@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/الم - 30-1#Teks ayat|Ar-Rum 30:1]]"
   - "[[03 Al-Quran/Ayat/031 Luqman/الم - 31-1#Teks ayat|Luqman 31:1]]"
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/الم - 32-1#Teks ayat|As-Sajdah 32:1]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/الم - 29-1#Teks ayat|Al-Ankabut 29:1]]"
 cssclasses:
   - arabic-note
 ---
@@ -55,6 +56,13 @@ cssclasses:
   - Fungsi gramatikal: INL – Quranic initials ; حروف مقطعة
   - Morfologi QAC: `INL – Quranic initials ; حروف مقطعة`
   - Sumber: [QAC 32:1:1](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A1%3A1%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/الم - 29-1#Teks ayat|Al-Ankabut 29:1]]
+  - Bentuk ayat: `الم`
+  - Makna pada ayat: Alif laam miim
+  - Fungsi gramatikal: INL – Quranic initials ; حروف مقطعة
+  - Morfologi QAC: `INL – Quranic initials ; حروف مقطعة`
+  - Sumber: [QAC 29:1:1](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A1%3A1%29)
 
 ## Pertanyaan terbuka
 

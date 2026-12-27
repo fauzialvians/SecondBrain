@@ -7,6 +7,7 @@ meaning: "lembah"
 occurrences:
   - "[[03 Al-Quran/Ayat/079 An-Naziat/إذ ناداه ربه - 79-16#Teks ayat|An-Nazi'at 79:16]]"
   - "[[03 Al-Quran/Ayat/089 Al-Fajr/وثمود الذين جابوا - 89-9#Teks ayat|Al-Fajr 89:9]]"
+  - "[[03 Al-Quran/Ayat/028 Al-Qasas/فلما أتاها نودي - 28-30#Teks ayat|Al-Qasas 28:30]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
   - Sumber: [QAC 89:9:5](https://corpus.quran.com/wordmorphology.jsp?location=%2889%3A9%3A5%29)
+
+- [[03 Al-Quran/Ayat/028 Al-Qasas/فلما أتاها نودي - 28-30#Teks ayat|Al-Qasas 28:30]]
+  - Bentuk ayat: `الْوَادِ`
+  - Makna pada ayat: lembah
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 28:30:6](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A30%3A6%29)
 
 ## Pertanyaan terbuka
 
