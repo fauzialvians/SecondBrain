@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/079 An-Naziat/فكذب وعصى - 79-21#Teks ayat|An-Nazi'at 79:21]]"
   - "[[03 Al-Quran/Ayat/073 Al-Muzzammil/فعصى فرعون الرسول - 73-16#Teks ayat|Al-Muzzammil 73:16]]"
   - "[[03 Al-Quran/Ayat/020 Taha/فأكلا منها فبدت - 20-121#Teks ayat|Taha 20:121]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/رب إنهن أضللن - 14-36#Teks ayat|Ibrahim 14:36]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,15 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
   - Sumber: [QAC 20:121:12](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A121%3A12%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/رب إنهن أضللن - 14-36#Teks ayat|Ibrahim 14:36]]
+  - Bentuk ayat: `عَصَانِي`
+  - Makna pada ayat: mendurhakai aku
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; PRON – 1st person singular object pronoun ; فعل ماض والياء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نِي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 1st person singular object pronoun ; فعل ماض والياء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 14:36:12](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A36%3A12%29)
 
 ## Pertanyaan terbuka
 

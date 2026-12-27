@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/أم عندهم خزائن - 38-9#Teks ayat|Sad 38:9]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/قل لو أنتم - 17-100#Teks ayat|Al-Isra 17:100]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/وإن من شيء - 15-21#Teks ayat|Al-Hijr 15:21]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قال اجعلني على - 12-55#Teks ayat|Yusuf 12:55]]"
 cssclasses:
   - arabic-note
 ---
@@ -74,6 +75,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative masculine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 15:21:6](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A21%3A6%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قال اجعلني على - 12-55#Teks ayat|Yusuf 12:55]]
+  - Bentuk ayat: `خَزَائِنِ`
+  - Makna pada ayat: bendaharawan
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 12:55:4](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A55%3A4%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,8 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "seorang pelindung"
 occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/أولم يسيروا في - 40-21#Teks ayat|Ghafir 40:21]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/لهم عذاب في - 13-34#Teks ayat|Ar-Ra'd 13:34]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/وكذلك أنزلناه حكما - 13-37#Teks ayat|Ar-Ra'd 13:37]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +42,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite active participle ; اسم مجرور`
   - Sumber: [QAC 40:21:30](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A21%3A30%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/لهم عذاب في - 13-34#Teks ayat|Ar-Ra'd 13:34]]
+  - Bentuk ayat: `وَاقٍ`
+  - Makna pada ayat: seorang pelindung
+  - Fungsi gramatikal: N – genitive masculine indefinite active participle ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite active participle ; اسم مجرور`
+  - Sumber: [QAC 13:34:14](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A34%3A14%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/وكذلك أنزلناه حكما - 13-37#Teks ayat|Ar-Ra'd 13:37]]
+  - Bentuk ayat: `وَاقٍ`
+  - Makna pada ayat: pemelihara (Kemenag; gloss Quran.com pada token ini tidak sesuai)
+  - Fungsi gramatikal: N – genitive masculine indefinite active participle ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite active participle ; اسم مجرور`
+  - Sumber: [QAC 13:37:19](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A37%3A19%29)
 
 ## Pertanyaan terbuka
 

@@ -68,6 +68,13 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ذلك بأنهم استحبوا - 16-107#Teks ayat|An-Nahl 16:107]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/لا جرم أنهم - 16-109#Teks ayat|An-Nahl 16:109]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وآتيناه في الدنيا - 16-122#Teks ayat|An-Nahl 16:122]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/ولأجر الآخرة خير - 12-57#Teks ayat|Yusuf 12:57]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/رب قد آتيتني - 12-101#Teks ayat|Yusuf 12:101]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وما أرسلنا من - 12-109#Teks ayat|Yusuf 12:109]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/الله يبسط الرزق - 13-26#Teks ayat|Ar-Ra'd 13:26]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/لهم عذاب في - 13-34#Teks ayat|Ar-Ra'd 13:34]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/الذين يستحبون الحياة - 14-3#Teks ayat|Ibrahim 14:3]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/يثبت الله الذين - 14-27#Teks ayat|Ibrahim 14:27]]"
 cssclasses:
   - arabic-note
 ---
@@ -610,6 +617,62 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive feminine singular noun ; اسم مجرور`
   - Sumber: [QAC 16:122:7](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A122%3A7%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/ولأجر الآخرة خير - 12-57#Teks ayat|Yusuf 12:57]]
+  - Bentuk ayat: `الْآخِرَةِ`
+  - Makna pada ayat: akhirat
+  - Fungsi gramatikal: N – genitive feminine singular noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine singular noun ; اسم مجرور`
+  - Sumber: [QAC 12:57:2](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A57%3A2%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/رب قد آتيتني - 12-101#Teks ayat|Yusuf 12:101]]
+  - Bentuk ayat: `وَالْآخِرَةِ ۖ`
+  - Makna pada ayat: dan akhirat
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive feminine singular noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive feminine singular noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 12:101:17](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A101%3A17%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وما أرسلنا من - 12-109#Teks ayat|Yusuf 12:109]]
+  - Bentuk ayat: `الْآخِرَةِ`
+  - Makna pada ayat: akhirat
+  - Fungsi gramatikal: N – genitive feminine singular noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine singular noun ; اسم مجرور`
+  - Sumber: [QAC 12:109:24](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A109%3A24%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/الله يبسط الرزق - 13-26#Teks ayat|Ar-Ra'd 13:26]]
+  - Bentuk ayat: `الْآخِرَةِ`
+  - Makna pada ayat: kehidupan akhirat
+  - Fungsi gramatikal: N – genitive feminine singular noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine singular noun ; اسم مجرور`
+  - Sumber: [QAC 13:26:14](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A26%3A14%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/لهم عذاب في - 13-34#Teks ayat|Ar-Ra'd 13:34]]
+  - Bentuk ayat: `الْآخِرَةِ`
+  - Makna pada ayat: akhirat
+  - Fungsi gramatikal: N – genitive feminine singular noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine singular noun ; اسم مجرور`
+  - Sumber: [QAC 13:34:7](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A34%3A7%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/الذين يستحبون الحياة - 14-3#Teks ayat|Ibrahim 14:3]]
+  - Bentuk ayat: `الْآخِرَةِ`
+  - Makna pada ayat: akhirat
+  - Fungsi gramatikal: N – genitive feminine singular noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine singular noun ; اسم مجرور`
+  - Sumber: [QAC 14:3:6](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A3%3A6%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/يثبت الله الذين - 14-27#Teks ayat|Ibrahim 14:27]]
+  - Bentuk ayat: `الْآخِرَةِ ۖ`
+  - Makna pada ayat: akhirat
+  - Fungsi gramatikal: N – genitive feminine singular noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine singular noun ; اسم مجرور`
+  - Sumber: [QAC 14:27:11](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A27%3A11%29)
 
 ## Pertanyaan terbuka
 

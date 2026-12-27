@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/أومن ينشأ في - 43-18#Teks ayat|Az-Zukhruf 43:18]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/وما يستوي البحران - 35-12#Teks ayat|Fatir 35:12]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وهو الذي سخر - 16-14#Teks ayat|An-Nahl 16:14]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/أنزل من السماء - 13-17#Teks ayat|Ar-Ra'd 13:17]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 16:14:11](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A14%3A11%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/أنزل من السماء - 13-17#Teks ayat|Ar-Ra'd 13:17]]
+  - Bentuk ayat: `حِلْيَةٍ`
+  - Makna pada ayat: perhiasan
+  - Fungsi gramatikal: N – genitive feminine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 13:17:18](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A17%3A18%29)
 
 ## Pertanyaan terbuka
 

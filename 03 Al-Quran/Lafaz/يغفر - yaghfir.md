@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/048 Al-Fath/ولله ملك السماوات - 48-14#Teks ayat|Al-Fath 48:14]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/قل يا عبادي الذين - 39-53#Teks ayat|Az-Zumar 39:53]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يصلح لكم أعمالكم - 33-71#Teks ayat|Al-Ahzab 33:71]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قال لا تثريب - 12-92#Teks ayat|Yusuf 12:92]]"
 cssclasses:
   - arabic-note
 ---
@@ -99,6 +100,13 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb, jussive mood ; الواو عاطفة ; فعل مضارع مجزوم`
   - Sumber: [QAC 33:71:4](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A71%3A4%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قال لا تثريب - 12-92#Teks ayat|Yusuf 12:92]]
+  - Bentuk ayat: `يَغْفِرُ`
+  - Makna pada ayat: mengampuni
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 12:92:6](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A92%3A6%29)
 
 ## Pertanyaan terbuka
 

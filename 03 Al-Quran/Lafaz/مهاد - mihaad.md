@@ -7,6 +7,7 @@ meaning: "hamparan"
 occurrences:
   - "[[03 Al-Quran/Ayat/078 An-Naba/ألم نجعل الأرض - 78-6#Teks ayat|An-Naba 78:6]]"
   - "[[03 Al-Quran/Ayat/038 Sad/جهنم يصلونها فبئس - 38-56#Teks ayat|Sad 38:56]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/للذين استجابوا لربهم - 13-18#Teks ayat|Ar-Ra'd 13:18]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 38:56:4](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A56%3A4%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/للذين استجابوا لربهم - 13-18#Teks ayat|Ar-Ra'd 13:18]]
+  - Bentuk ayat: `الْمِهَادُ`
+  - Makna pada ayat: tempat kembali
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 13:18:27](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A18%3A27%29)
 
 ## Pertanyaan terbuka
 

@@ -805,6 +805,52 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وآتيناه في الدنيا - 16-122#Teks ayat|An-Nahl 16:122]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/إنما جعل السبت - 16-124#Teks ayat|An-Nahl 16:124]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/واصبر وما صبرك - 16-127#Teks ayat|An-Nahl 16:127]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وكذلك مكنا ليوسف - 12-56#Teks ayat|Yusuf 12:56]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وقال لفتيانه اجعلوا - 12-62#Teks ayat|Yusuf 12:62]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/ولما دخلوا من - 12-68#Teks ayat|Yusuf 12:68]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/فلما جهزهم بجهازهم - 12-70#Teks ayat|Yusuf 12:70]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قالوا تالله لقد - 12-73#Teks ayat|Yusuf 12:73]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قالوا جزاؤه من - 12-75#Teks ayat|Yusuf 12:75]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/فبدأ بأوعيتهم قبل - 12-76#Teks ayat|Yusuf 12:76]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قالوا إن يسرق - 12-77#Teks ayat|Yusuf 12:77]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/فلما استيأسوا منه - 12-80#Teks ayat|Yusuf 12:80]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/واسأل القرية التي - 12-82#Teks ayat|Yusuf 12:82]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قالوا تالله إنك - 12-95#Teks ayat|Yusuf 12:95]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/رب قد آتيتني - 12-101#Teks ayat|Yusuf 12:101]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وكأين من آية - 12-105#Teks ayat|Yusuf 12:105]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وما أرسلنا من - 12-109#Teks ayat|Yusuf 12:109]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/لقد كان في - 12-111#Teks ayat|Yusuf 12:111]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/وهو الذي مد - 13-3#Teks ayat|Ar-Ra'd 13:3]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/وفي الأرض قطع - 13-4#Teks ayat|Ar-Ra'd 13:4]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/وإن تعجب فعجب - 13-5#Teks ayat|Ar-Ra'd 13:5]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/ويسبح الرعد بحمده - 13-13#Teks ayat|Ar-Ra'd 13:13]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/له دعوة الحق - 13-14#Teks ayat|Ar-Ra'd 13:14]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/ولله يسجد من - 13-15#Teks ayat|Ar-Ra'd 13:15]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/أنزل من السماء - 13-17#Teks ayat|Ar-Ra'd 13:17]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/للذين استجابوا لربهم - 13-18#Teks ayat|Ar-Ra'd 13:18]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/والذين ينقضون عهد - 13-25#Teks ayat|Ar-Ra'd 13:25]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/الله يبسط الرزق - 13-26#Teks ayat|Ar-Ra'd 13:26]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/كذلك أرسلناك في - 13-30#Teks ayat|Ar-Ra'd 13:30]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/أفمن هو قائم - 13-33#Teks ayat|Ar-Ra'd 13:33]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/لهم عذاب في - 13-34#Teks ayat|Ar-Ra'd 13:34]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/الله الذي له - 14-2#Teks ayat|Ibrahim 14:2]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/الذين يستحبون الحياة - 14-3#Teks ayat|Ibrahim 14:3]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/ولقد أرسلنا موسى - 14-5#Teks ayat|Ibrahim 14:5]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/وإذ قال موسى - 14-6#Teks ayat|Ibrahim 14:6]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/وقال موسى إن - 14-8#Teks ayat|Ibrahim 14:8]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/ألم يأتكم نبأ - 14-9#Teks ayat|Ibrahim 14:9]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/قالت رسلهم أفي - 14-10#Teks ayat|Ibrahim 14:10]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/وقال الذين كفروا - 14-13#Teks ayat|Ibrahim 14:13]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/مثل الذين كفروا - 14-18#Teks ayat|Ibrahim 14:18]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/وأدخل الذين آمنوا - 14-23#Teks ayat|Ibrahim 14:23]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/ألم تر كيف - 14-24#Teks ayat|Ibrahim 14:24]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/يثبت الله الذين - 14-27#Teks ayat|Ibrahim 14:27]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/قل لعبادي الذين - 14-31#Teks ayat|Ibrahim 14:31]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/الله الذي خلق - 14-32#Teks ayat|Ibrahim 14:32]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/ربنا إنك تعلم - 14-38#Teks ayat|Ibrahim 14:38]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/ولا تحسبن الله - 14-42#Teks ayat|Ibrahim 14:42]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/وسكنتم في مساكن - 14-45#Teks ayat|Ibrahim 14:45]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/وترى المجرمين يومئذ - 14-49#Teks ayat|Ibrahim 14:49]]"
 cssclasses:
   - arabic-note
 ---
@@ -8107,6 +8153,447 @@ cssclasses:
   - Fungsi gramatikal: P – preposition ; حرف جر
   - Morfologi QAC: `P – preposition ; حرف جر`
   - Sumber: [QAC 16:127:11](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A127%3A11%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وكذلك مكنا ليوسف - 12-56#Teks ayat|Yusuf 12:56]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 12:56:4](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A56%3A4%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وقال لفتيانه اجعلوا - 12-62#Teks ayat|Yusuf 12:62]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 12:62:5](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A62%3A5%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/ولما دخلوا من - 12-68#Teks ayat|Yusuf 12:68]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam/pada
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 12:68:17](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A68%3A17%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/فلما جهزهم بجهازهم - 12-70#Teks ayat|Yusuf 12:70]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 12:70:6](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A70%3A6%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قالوا تالله لقد - 12-73#Teks ayat|Yusuf 12:73]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 12:73:8](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A73%3A8%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قالوا جزاؤه من - 12-75#Teks ayat|Yusuf 12:75]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 12:75:5](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A75%3A5%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/فبدأ بأوعيتهم قبل - 12-76#Teks ayat|Yusuf 12:76]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: didalam/menurut
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 12:76:18](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A76%3A18%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قالوا إن يسرق - 12-77#Teks ayat|Yusuf 12:77]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam/pada
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 12:77:12](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A77%3A12%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/فلما استيأسوا منه - 12-80#Teks ayat|Yusuf 12:80]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: pada/di
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 12:80:22](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A80%3A22%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/واسأل القرية التي - 12-82#Teks ayat|Yusuf 12:82]]
+  - Bentuk ayat: `فِيهَا`
+  - Makna pada ayat: didalamnya/disana
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 12:82:5](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A82%3A5%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/واسأل القرية التي - 12-82#Teks ayat|Yusuf 12:82]]
+  - Bentuk ayat: `فِيهَا ۖ`
+  - Makna pada ayat: didalamnya/disana
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 12:82:9](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A82%3A9%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قالوا تالله إنك - 12-95#Teks ayat|Yusuf 12:95]]
+  - Bentuk ayat: `لَفِي`
+  - Makna pada ayat: sungguh dalam
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; P – preposition ; اللام لام التوكيد ; حرف جر
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; P – preposition ; اللام لام التوكيد ; حرف جر`
+  - Sumber: [QAC 12:95:4](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A95%3A4%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/رب قد آتيتني - 12-101#Teks ayat|Yusuf 12:101]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 12:101:15](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A101%3A15%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وكأين من آية - 12-105#Teks ayat|Yusuf 12:105]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 12:105:4](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A105%3A4%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وما أرسلنا من - 12-109#Teks ayat|Yusuf 12:109]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 12:109:14](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A109%3A14%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/لقد كان في - 12-111#Teks ayat|Yusuf 12:111]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: didalam/pada
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 12:111:3](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A111%3A3%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/وهو الذي مد - 13-3#Teks ayat|Ar-Ra'd 13:3]]
+  - Bentuk ayat: `فِيهَا`
+  - Makna pada ayat: padanya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 13:3:6](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A3%3A6%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/وهو الذي مد - 13-3#Teks ayat|Ar-Ra'd 13:3]]
+  - Bentuk ayat: `فِيهَا`
+  - Makna pada ayat: padanya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 13:3:13](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A3%3A13%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/وهو الذي مد - 13-3#Teks ayat|Ar-Ra'd 13:3]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: pada
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 13:3:20](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A3%3A20%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/وفي الأرض قطع - 13-4#Teks ayat|Ar-Ra'd 13:4]]
+  - Bentuk ayat: `وَفِي`
+  - Makna pada ayat: dan di
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; P – preposition ; الواو عاطفة ; حرف جر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – preposition ; الواو عاطفة ; حرف جر`
+  - Sumber: [QAC 13:4:1](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A4%3A1%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/وفي الأرض قطع - 13-4#Teks ayat|Ar-Ra'd 13:4]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam/tentang
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 13:4:20](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A4%3A20%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/وفي الأرض قطع - 13-4#Teks ayat|Ar-Ra'd 13:4]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: pada
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 13:4:23](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A4%3A23%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/وإن تعجب فعجب - 13-5#Teks ayat|Ar-Ra'd 13:5]]
+  - Bentuk ayat: `لَفِي`
+  - Makna pada ayat: sungguh dalam
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; P – preposition ; اللام لام التوكيد ; حرف جر
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; P – preposition ; اللام لام التوكيد ; حرف جر`
+  - Sumber: [QAC 13:5:9](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A5%3A9%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/وإن تعجب فعجب - 13-5#Teks ayat|Ar-Ra'd 13:5]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: pada
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 13:5:18](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A5%3A18%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/وإن تعجب فعجب - 13-5#Teks ayat|Ar-Ra'd 13:5]]
+  - Bentuk ayat: `فِيهَا`
+  - Makna pada ayat: didalamnya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 13:5:24](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A5%3A24%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/ويسبح الرعد بحمده - 13-13#Teks ayat|Ar-Ra'd 13:13]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: tentang
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 13:13:15](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A13%3A15%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/له دعوة الحق - 13-14#Teks ayat|Ar-Ra'd 13:14]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 13:14:26](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A14%3A26%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/ولله يسجد من - 13-15#Teks ayat|Ar-Ra'd 13:15]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 13:15:4](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A15%3A4%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/أنزل من السماء - 13-17#Teks ayat|Ar-Ra'd 13:17]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 13:17:15](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A17%3A15%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/أنزل من السماء - 13-17#Teks ayat|Ar-Ra'd 13:17]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 13:17:37](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A17%3A37%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/للذين استجابوا لربهم - 13-18#Teks ayat|Ar-Ra'd 13:18]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 13:18:13](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A18%3A13%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/والذين ينقضون عهد - 13-25#Teks ayat|Ar-Ra'd 13:25]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 13:25:16](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A25%3A16%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/الله يبسط الرزق - 13-26#Teks ayat|Ar-Ra'd 13:26]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 13:26:13](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A26%3A13%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/كذلك أرسلناك في - 13-30#Teks ayat|Ar-Ra'd 13:30]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: pada
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 13:30:3](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A30%3A3%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/أفمن هو قائم - 13-33#Teks ayat|Ar-Ra'd 13:33]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 13:33:19](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A33%3A19%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/لهم عذاب في - 13-34#Teks ayat|Ar-Ra'd 13:34]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 13:34:3](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A34%3A3%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/الله الذي له - 14-2#Teks ayat|Ibrahim 14:2]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 14:2:5](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A2%3A5%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/الله الذي له - 14-2#Teks ayat|Ibrahim 14:2]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 14:2:8](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A2%3A8%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/الذين يستحبون الحياة - 14-3#Teks ayat|Ibrahim 14:3]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 14:3:14](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A3%3A14%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/ولقد أرسلنا موسى - 14-5#Teks ayat|Ibrahim 14:5]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: pada
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 14:5:16](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A5%3A16%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/وإذ قال موسى - 14-6#Teks ayat|Ibrahim 14:6]]
+  - Bentuk ayat: `وَفِي`
+  - Makna pada ayat: dan pada
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; P – preposition ; الواو عاطفة ; حرف جر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – preposition ; الواو عاطفة ; حرف جر`
+  - Sumber: [QAC 14:6:21](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A6%3A21%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/وقال موسى إن - 14-8#Teks ayat|Ibrahim 14:8]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 14:8:7](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A8%3A7%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/ألم يأتكم نبأ - 14-9#Teks ayat|Ibrahim 14:9]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: ke dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 14:9:23](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A9%3A23%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/ألم يأتكم نبأ - 14-9#Teks ayat|Ibrahim 14:9]]
+  - Bentuk ayat: `لَفِي`
+  - Makna pada ayat: sungguh dalam
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; P – preposition ; اللام لام التوكيد ; حرف جر
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; P – preposition ; اللام لام التوكيد ; حرف جر`
+  - Sumber: [QAC 14:9:32](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A9%3A32%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/قالت رسلهم أفي - 14-10#Teks ayat|Ibrahim 14:10]]
+  - Bentuk ayat: `أَفِي`
+  - Makna pada ayat: apakah terhadap
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; P – preposition ; الهمزة همزة استفهام ; حرف جر
+  - Imbuhan: `أَ` (segmen QAC INTG)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; P – preposition ; الهمزة همزة استفهام ; حرف جر`
+  - Sumber: [QAC 14:10:3](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A10%3A3%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/وقال الذين كفروا - 14-13#Teks ayat|Ibrahim 14:13]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam/pada
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 14:13:10](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A13%3A10%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/مثل الذين كفروا - 14-18#Teks ayat|Ibrahim 14:18]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: pada
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 14:18:10](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A18%3A10%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/وأدخل الذين آمنوا - 14-23#Teks ayat|Ibrahim 14:23]]
+  - Bentuk ayat: `فِيهَا`
+  - Makna pada ayat: di dalamnya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 14:23:12](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A23%3A12%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/وأدخل الذين آمنوا - 14-23#Teks ayat|Ibrahim 14:23]]
+  - Bentuk ayat: `فِيهَا`
+  - Makna pada ayat: didalamnya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 14:23:16](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A23%3A16%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/ألم تر كيف - 14-24#Teks ayat|Ibrahim 14:24]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 14:24:14](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A24%3A14%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/يثبت الله الذين - 14-27#Teks ayat|Ibrahim 14:27]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 14:27:7](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A27%3A7%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/يثبت الله الذين - 14-27#Teks ayat|Ibrahim 14:27]]
+  - Bentuk ayat: `وَفِي`
+  - Makna pada ayat: dan di
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; P – preposition ; الواو عاطفة ; حرف جر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – preposition ; الواو عاطفة ; حرف جر`
+  - Sumber: [QAC 14:27:10](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A27%3A10%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/قل لعبادي الذين - 14-31#Teks ayat|Ibrahim 14:31]]
+  - Bentuk ayat: `فِيهِ`
+  - Makna pada ayat: didalamnya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 14:31:19](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A31%3A19%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/الله الذي خلق - 14-32#Teks ayat|Ibrahim 14:32]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 14:32:20](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A32%3A20%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/ربنا إنك تعلم - 14-38#Teks ayat|Ibrahim 14:38]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 14:38:14](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A38%3A14%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/ربنا إنك تعلم - 14-38#Teks ayat|Ibrahim 14:38]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 14:38:17](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A38%3A17%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/ولا تحسبن الله - 14-42#Teks ayat|Ibrahim 14:42]]
+  - Bentuk ayat: `فِيهِ`
+  - Makna pada ayat: padanya/pada waktu itu
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 14:42:12](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A42%3A12%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/وسكنتم في مساكن - 14-45#Teks ayat|Ibrahim 14:45]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di/dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 14:45:2](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A45%3A2%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/وترى المجرمين يومئذ - 14-49#Teks ayat|Ibrahim 14:49]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 14:49:5](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A49%3A5%29)
 
 ## Pertanyaan terbuka
 

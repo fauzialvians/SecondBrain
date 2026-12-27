@@ -25,6 +25,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/قد مكر الذين - 16-26#Teks ayat|An-Nahl 16:26]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/يخافون ربهم من - 16-50#Teks ayat|An-Nahl 16:50]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/الذين كفروا وصدوا - 16-88#Teks ayat|An-Nahl 16:88]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/فبدأ بأوعيتهم قبل - 12-76#Teks ayat|Yusuf 12:76]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/ومثل كلمة خبيثة - 14-26#Teks ayat|Ibrahim 14:26]]"
 cssclasses:
   - arabic-note
 ---
@@ -236,6 +238,21 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 16:88:9](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A88%3A9%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/فبدأ بأوعيتهم قبل - 12-76#Teks ayat|Yusuf 12:76]]
+  - Bentuk ayat: `وَفَوْقَ`
+  - Makna pada ayat: dan diatas
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 12:76:29](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A76%3A29%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/ومثل كلمة خبيثة - 14-26#Teks ayat|Ibrahim 14:26]]
+  - Bentuk ayat: `فَوْقِ`
+  - Makna pada ayat: atas permukaan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 14:26:8](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A26%3A8%29)
 
 ## Pertanyaan terbuka
 

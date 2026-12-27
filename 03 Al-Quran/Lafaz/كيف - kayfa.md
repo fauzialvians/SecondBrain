@@ -52,6 +52,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/انظر كيف ضربوا - 17-48#Teks ayat|Al-Isra 17:48]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وكيف تصبر على - 18-68#Teks ayat|Al-Kahf 18:68]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ولقد بعثنا في - 16-36#Teks ayat|An-Nahl 16:36]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وما أرسلنا من - 12-109#Teks ayat|Yusuf 12:109]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/ولقد استهزئ برسل - 13-32#Teks ayat|Ar-Ra'd 13:32]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/ألم تر كيف - 14-24#Teks ayat|Ibrahim 14:24]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/وسكنتم في مساكن - 14-45#Teks ayat|Ibrahim 14:45]]"
 cssclasses:
   - arabic-note
 ---
@@ -419,6 +423,35 @@ cssclasses:
   - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
   - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
   - Sumber: [QAC 16:36:25](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A36%3A25%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وما أرسلنا من - 12-109#Teks ayat|Yusuf 12:109]]
+  - Bentuk ayat: `كَيْفَ`
+  - Makna pada ayat: bagaimana
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 12:109:17](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A109%3A17%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/ولقد استهزئ برسل - 13-32#Teks ayat|Ar-Ra'd 13:32]]
+  - Bentuk ayat: `فَكَيْفَ`
+  - Makna pada ayat: maka bagaimana
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; INTG – interrogative noun ; الفاء عاطفة ; اسم استفهام
+  - Imbuhan: `فَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; INTG – interrogative noun ; الفاء عاطفة ; اسم استفهام`
+  - Sumber: [QAC 13:32:11](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A32%3A11%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/ألم تر كيف - 14-24#Teks ayat|Ibrahim 14:24]]
+  - Bentuk ayat: `كَيْفَ`
+  - Makna pada ayat: bagaimana
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 14:24:3](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A24%3A3%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/وسكنتم في مساكن - 14-45#Teks ayat|Ibrahim 14:45]]
+  - Bentuk ayat: `كَيْفَ`
+  - Makna pada ayat: bagaimana
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 14:45:9](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A45%3A9%29)
 
 ## Pertanyaan terbuka
 

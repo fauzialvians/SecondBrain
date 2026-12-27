@@ -10,6 +10,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/قالت إن الملوك - 27-34#Teks ayat|An-Naml 27:34]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/إن أحسنتم أحسنتم - 17-7#Teks ayat|Al-Isra 17:7]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/إذ دخلوا عليه - 15-52#Teks ayat|Al-Hijr 15:52]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وجاء إخوة يوسف - 12-58#Teks ayat|Yusuf 12:58]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/ولما دخلوا من - 12-68#Teks ayat|Yusuf 12:68]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/ولما دخلوا على - 12-69#Teks ayat|Yusuf 12:69]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/فلما دخلوا عليه - 12-88#Teks ayat|Yusuf 12:88]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/فلما دخلوا على - 12-99#Teks ayat|Yusuf 12:99]]"
 cssclasses:
   - arabic-note
 ---
@@ -77,6 +82,46 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 15:52:2](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A52%3A2%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وجاء إخوة يوسف - 12-58#Teks ayat|Yusuf 12:58]]
+  - Bentuk ayat: `فَدَخَلُوا`
+  - Makna pada ayat: lalu mereka masuk
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الفاء عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `فَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الفاء عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 12:58:4](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A58%3A4%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/ولما دخلوا من - 12-68#Teks ayat|Yusuf 12:68]]
+  - Bentuk ayat: `دَخَلُوا`
+  - Makna pada ayat: mereka masuk
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 12:68:2](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A68%3A2%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/ولما دخلوا على - 12-69#Teks ayat|Yusuf 12:69]]
+  - Bentuk ayat: `دَخَلُوا`
+  - Makna pada ayat: mereka masuk
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 12:69:2](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A69%3A2%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/فلما دخلوا عليه - 12-88#Teks ayat|Yusuf 12:88]]
+  - Bentuk ayat: `دَخَلُوا`
+  - Makna pada ayat: mereka masuk
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 12:88:2](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A88%3A2%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/فلما دخلوا على - 12-99#Teks ayat|Yusuf 12:99]]
+  - Bentuk ayat: `دَخَلُوا`
+  - Makna pada ayat: mereka masuk
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 12:99:2](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A99%3A2%29)
 
 ## Pertanyaan terbuka
 

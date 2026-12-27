@@ -6,6 +6,8 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "orang-orang yang berserah diri"
 occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/ولئن سألتهم من - 39-38#Teks ayat|Az-Zumar 39:38]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وقال يا بني لا - 12-67#Teks ayat|Yusuf 12:67]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/وما لنا ألا - 14-12#Teks ayat|Ibrahim 14:12]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +42,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine plural (form V) active participle ; اسم مرفوع`
   - Sumber: [QAC 39:38:36](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A38%3A36%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وقال يا بني لا - 12-67#Teks ayat|Yusuf 12:67]]
+  - Bentuk ayat: `الْمُتَوَكِّلُونَ`
+  - Makna pada ayat: orang-orang yang bertawakkal
+  - Fungsi gramatikal: N – nominative masculine plural (form V) active participle ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural (form V) active participle ; اسم مرفوع`
+  - Sumber: [QAC 12:67:27](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A67%3A27%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/وما لنا ألا - 14-12#Teks ayat|Ibrahim 14:12]]
+  - Bentuk ayat: `الْمُتَوَكِّلُونَ`
+  - Makna pada ayat: orang-orang yang bertawakkal
+  - Fungsi gramatikal: N – nominative masculine plural (form V) active participle ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural (form V) active participle ; اسم مرفوع`
+  - Sumber: [QAC 14:12:17](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A12%3A17%29)
 
 ## Pertanyaan terbuka
 

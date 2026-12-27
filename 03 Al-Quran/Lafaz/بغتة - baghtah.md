@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فيأتيهم بغتة وهم - 26-202#Teks ayat|Ash-Shu'ara 26:202]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/بل تأتيهم بغتة - 21-40#Teks ayat|Al-Anbiya 21:40]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ولا يزال الذين - 22-55#Teks ayat|Al-Hajj 22:55]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/أفأمنوا أن تأتيهم - 12-107#Teks ayat|Yusuf 12:107]]"
 cssclasses:
   - arabic-note
 ---
@@ -94,6 +95,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 22:55:11](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A55%3A11%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/أفأمنوا أن تأتيهم - 12-107#Teks ayat|Yusuf 12:107]]
+  - Bentuk ayat: `بَغْتَةً`
+  - Makna pada ayat: dengan tiba-tiba
+  - Fungsi gramatikal: N – accusative feminine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 12:107:11](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A107%3A11%29)
 
 ## Pertanyaan terbuka
 

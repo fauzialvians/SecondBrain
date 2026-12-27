@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وإذا مسكم الضر - 17-67#Teks ayat|Al-Isra 17:67]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وما بكم من - 16-53#Teks ayat|An-Nahl 16:53]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ثم إذا كشف - 16-54#Teks ayat|An-Nahl 16:54]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/فلما دخلوا عليه - 12-88#Teks ayat|Yusuf 12:88]]"
 cssclasses:
   - arabic-note
 ---
@@ -150,6 +151,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 16:54:4](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A54%3A4%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/فلما دخلوا عليه - 12-88#Teks ayat|Yusuf 12:88]]
+  - Bentuk ayat: `الضُّرُّ`
+  - Makna pada ayat: kesengsaraan
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 12:88:9](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A88%3A9%29)
 
 ## Pertanyaan terbuka
 

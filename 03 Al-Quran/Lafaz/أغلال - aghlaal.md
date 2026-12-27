@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/إذ الأغلال في - 40-71#Teks ayat|Ghafir 40:71]]"
   - "[[03 Al-Quran/Ayat/034 Saba/وقال الذين استضعفوا - 34-33#Teks ayat|Saba 34:33]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/إنا جعلنا في - 36-8#Teks ayat|Ya-Sin 36:8]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/وإن تعجب فعجب - 13-5#Teks ayat|Ar-Ra'd 13:5]]"
 cssclasses:
   - arabic-note
 ---
@@ -69,6 +70,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine plural indefinite noun ; اسم منصوب`
   - Sumber: [QAC 36:8:5](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A8%3A5%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/وإن تعجب فعجب - 13-5#Teks ayat|Ar-Ra'd 13:5]]
+  - Bentuk ayat: `الْأَغْلَالُ`
+  - Makna pada ayat: belenggu
+  - Fungsi gramatikal: N – nominative masculine plural noun → Iron ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural noun → Iron ; اسم مرفوع`
+  - Sumber: [QAC 13:5:17](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A5%3A17%29)
 
 ## Pertanyaan terbuka
 

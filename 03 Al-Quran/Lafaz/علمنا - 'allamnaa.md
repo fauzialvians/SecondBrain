@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/وما علمناه الشعر - 36-69#Teks ayat|Ya-Sin 36:69]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وعلمناه صنعة لبوس - 21-80#Teks ayat|Al-Anbiya 21:80]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/فوجدا عبدا من - 18-65#Teks ayat|Al-Kahf 18:65]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/ولما دخلوا من - 12-68#Teks ayat|Yusuf 12:68]]"
 cssclasses:
   - arabic-note
 ---
@@ -61,6 +62,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural (form II) perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 18:65:9](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A65%3A9%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/ولما دخلوا من - 12-68#Teks ayat|Yusuf 12:68]]
+  - Bentuk ayat: `عَلَّمْنَاهُ`
+  - Makna pada ayat: kami telah mengajarkannya
+  - Fungsi gramatikal: V – 1st person plural (form II) perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 1st person plural (form II) perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 12:68:25](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A68%3A25%29)
 
 ## Pertanyaan terbuka
 

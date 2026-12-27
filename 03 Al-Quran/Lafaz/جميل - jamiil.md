@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها الذين آمنوا - 33-49#Teks ayat|Al-Ahzab 33:49]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي قل - 33-28#Teks ayat|Al-Ahzab 33:28]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/وما خلقنا السماوات - 15-85#Teks ayat|Al-Hijr 15:85]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قال بل سولت - 12-83#Teks ayat|Yusuf 12:83]]"
 cssclasses:
   - arabic-note
 ---
@@ -77,6 +78,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `ADJ – accusative masculine singular adjective ; صفة منصوبة`
   - Sumber: [QAC 15:85:14](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A85%3A14%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قال بل سولت - 12-83#Teks ayat|Yusuf 12:83]]
+  - Bentuk ayat: `جَمِيلٌ ۖ`
+  - Makna pada ayat: yang baik
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 12:83:8](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A83%3A8%29)
 
 ## Pertanyaan terbuka
 

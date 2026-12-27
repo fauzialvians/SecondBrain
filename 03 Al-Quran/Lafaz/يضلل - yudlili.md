@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/الله نزل أحسن - 39-23#Teks ayat|Az-Zumar 39:23]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/ومن يهد الله - 17-97#Teks ayat|Al-Isra 17:97]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وترى الشمس إذا - 18-17#Teks ayat|Al-Kahf 18:17]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/أفمن هو قائم - 13-33#Teks ayat|Ar-Ra'd 13:33]]"
 cssclasses:
   - arabic-note
 ---
@@ -87,6 +88,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb, jussive mood ; فعل مضارع مجزوم
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb, jussive mood ; فعل مضارع مجزوم`
   - Sumber: [QAC 18:17:29](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A17%3A29%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/أفمن هو قائم - 13-33#Teks ayat|Ar-Ra'd 13:33]]
+  - Bentuk ayat: `يُضْلِلِ`
+  - Makna pada ayat: menyesatkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 13:33:34](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A33%3A34%29)
 
 ## Pertanyaan terbuka
 

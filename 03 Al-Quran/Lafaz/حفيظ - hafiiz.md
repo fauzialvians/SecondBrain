@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/والذين اتخذوا من - 42-6#Teks ayat|Ash-Shuraa 42:6]]"
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/فإن أعرضوا فما - 42-48#Teks ayat|Ash-Shuraa 42:48]]"
   - "[[03 Al-Quran/Ayat/034 Saba/وما كان له - 34-21#Teks ayat|Saba 34:21]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قال اجعلني على - 12-55#Teks ayat|Yusuf 12:55]]"
 cssclasses:
   - arabic-note
 ---
@@ -76,6 +77,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – nominative masculine singular indefinite active participle ; صفة مرفوعة`
   - Sumber: [QAC 34:21:21](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A21%3A21%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قال اجعلني على - 12-55#Teks ayat|Yusuf 12:55]]
+  - Bentuk ayat: `حَفِيظٌ`
+  - Makna pada ayat: seorang penjaga
+  - Fungsi gramatikal: N – nominative masculine singular indefinite active participle ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine singular indefinite active participle ; اسم مرفوع`
+  - Sumber: [QAC 12:55:7](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A55%3A7%29)
 
 ## Pertanyaan terbuka
 

@@ -194,6 +194,15 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/من كفر بالله - 16-106#Teks ayat|An-Nahl 16:106]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ولقد جاءهم رسول - 16-113#Teks ayat|An-Nahl 16:113]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/متاع قليل ولهم - 16-117#Teks ayat|An-Nahl 16:117]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/أفأمنوا أن تأتيهم - 12-107#Teks ayat|Yusuf 12:107]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/لهم عذاب في - 13-34#Teks ayat|Ar-Ra'd 13:34]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/الله الذي له - 14-2#Teks ayat|Ibrahim 14:2]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/وإذ قال موسى - 14-6#Teks ayat|Ibrahim 14:6]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/وإذ تأذن ربكم - 14-7#Teks ayat|Ibrahim 14:7]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/يتجرعه ولا يكاد - 14-17#Teks ayat|Ibrahim 14:17]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/وبرزوا لله جميعا - 14-21#Teks ayat|Ibrahim 14:21]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/وقال الشيطان لما - 14-22#Teks ayat|Ibrahim 14:22]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/وأنذر الناس يوم - 14-44#Teks ayat|Ibrahim 14:44]]"
 cssclasses:
   - arabic-note
 ---
@@ -1811,6 +1820,86 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 16:117:4](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A117%3A4%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/أفأمنوا أن تأتيهم - 12-107#Teks ayat|Yusuf 12:107]]
+  - Bentuk ayat: `عَذَابِ`
+  - Makna pada ayat: siksa
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 12:107:6](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A107%3A6%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/لهم عذاب في - 13-34#Teks ayat|Ar-Ra'd 13:34]]
+  - Bentuk ayat: `عَذَابٌ`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 13:34:2](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A34%3A2%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/لهم عذاب في - 13-34#Teks ayat|Ar-Ra'd 13:34]]
+  - Bentuk ayat: `وَلَعَذَابُ`
+  - Makna pada ayat: dan sesungguhnya azab
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; N – nominative masculine noun ; الواو عاطفة ; اللام لام التوكيد ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; N – nominative masculine noun ; الواو عاطفة ; اللام لام التوكيد ; اسم مرفوع`
+  - Sumber: [QAC 13:34:6](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A34%3A6%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/الله الذي له - 14-2#Teks ayat|Ibrahim 14:2]]
+  - Bentuk ayat: `عَذَابٍ`
+  - Makna pada ayat: siksaan
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 14:2:13](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A2%3A13%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/وإذ قال موسى - 14-6#Teks ayat|Ibrahim 14:6]]
+  - Bentuk ayat: `الْعَذَابِ`
+  - Makna pada ayat: siksaan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 14:6:16](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A6%3A16%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/وإذ تأذن ربكم - 14-7#Teks ayat|Ibrahim 14:7]]
+  - Bentuk ayat: `عَذَابِي`
+  - Makna pada ayat: azabKu
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 14:7:10](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A7%3A10%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/يتجرعه ولا يكاد - 14-17#Teks ayat|Ibrahim 14:17]]
+  - Bentuk ayat: `عَذَابٌ`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 14:17:15](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A17%3A15%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/وبرزوا لله جميعا - 14-21#Teks ayat|Ibrahim 14:21]]
+  - Bentuk ayat: `عَذَابِ`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 14:21:17](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A21%3A17%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/وقال الشيطان لما - 14-22#Teks ayat|Ibrahim 14:22]]
+  - Bentuk ayat: `عَذَابٌ`
+  - Makna pada ayat: azab/siksaan
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 14:22:43](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A22%3A43%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/وأنذر الناس يوم - 14-44#Teks ayat|Ibrahim 14:44]]
+  - Bentuk ayat: `الْعَذَابُ`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 14:44:5](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A44%3A5%29)
 
 ## Pertanyaan terbuka
 

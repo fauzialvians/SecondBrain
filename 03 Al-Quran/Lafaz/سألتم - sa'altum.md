@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kamu meminta"
 occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها الذين آمنوا - 33-53#Teks ayat|Al-Ahzab 33:53]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/وآتاكم من كل - 14-34#Teks ayat|Ibrahim 14:34]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 2nd person masculine plural perfect verb ; PRON – subject pronoun ; PRON – 3rd person feminine plural object pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل و«هن» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 33:53:40](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A53%3A40%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/وآتاكم من كل - 14-34#Teks ayat|Ibrahim 14:34]]
+  - Bentuk ayat: `سَأَلْتُمُوهُ ۚ`
+  - Makna pada ayat: kamu mohonkan kepadaNya
+  - Fungsi gramatikal: V – 2nd person masculine plural perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `تُمُو` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 2nd person masculine plural perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 14:34:5](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A34%3A5%29)
 
 ## Pertanyaan terbuka
 

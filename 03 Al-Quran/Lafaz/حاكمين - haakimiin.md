@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "para hakim"
 occurrences:
   - "[[03 Al-Quran/Ayat/095 At-Tin/أليس الله بأحكم - 95-8#Teks ayat|At-Tin 95:8]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/فلما استيأسوا منه - 12-80#Teks ayat|Yusuf 12:80]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
   - Sumber: [QAC 95:8:4](https://corpus.quran.com/wordmorphology.jsp?location=%2895%3A8%3A4%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/فلما استيأسوا منه - 12-80#Teks ayat|Yusuf 12:80]]
+  - Bentuk ayat: `الْحَاكِمِينَ`
+  - Makna pada ayat: para hakim
+  - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 12:80:37](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A80%3A37%29)
 
 ## Pertanyaan terbuka
 

@@ -29,6 +29,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/إن عبادي ليس - 15-42#Teks ayat|Al-Hijr 15:42]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/إنه ليس له - 16-99#Teks ayat|An-Nahl 16:99]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/إنما سلطانه على - 16-100#Teks ayat|An-Nahl 16:100]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/قالت رسلهم أفي - 14-10#Teks ayat|Ibrahim 14:10]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/قالت لهم رسلهم - 14-11#Teks ayat|Ibrahim 14:11]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/وقال الشيطان لما - 14-22#Teks ayat|Ibrahim 14:22]]"
 cssclasses:
   - arabic-note
 ---
@@ -258,6 +261,32 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 16:100:2](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A100%3A2%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/قالت رسلهم أفي - 14-10#Teks ayat|Ibrahim 14:10]]
+  - Bentuk ayat: `بِسُلْطَانٍ`
+  - Makna pada ayat: dengan bukti
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 14:10:32](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A10%3A32%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/قالت لهم رسلهم - 14-11#Teks ayat|Ibrahim 14:11]]
+  - Bentuk ayat: `بِسُلْطَانٍ`
+  - Makna pada ayat: dengan bukti
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 14:11:22](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A11%3A22%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/وقال الشيطان لما - 14-22#Teks ayat|Ibrahim 14:22]]
+  - Bentuk ayat: `سُلْطَانٍ`
+  - Makna pada ayat: kekuasaan
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 14:22:18](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A22%3A18%29)
 
 ## Pertanyaan terbuka
 

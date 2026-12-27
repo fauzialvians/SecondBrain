@@ -7,6 +7,7 @@ meaning: "Kami telah membinasakan"
 occurrences:
   - "[[03 Al-Quran/Ayat/077 Al-Mursalat/ألم نهلك الأولين - 77-16#Teks ayat|Al-Mursalat 77:16]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وإذا أردنا أن - 17-16#Teks ayat|Al-Isra 17:16]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/وقال الذين كفروا - 14-13#Teks ayat|Ibrahim 14:13]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,15 @@ cssclasses:
   - Fungsi gramatikal: V – 1st person plural (form IV) imperfect verb, subjunctive mood ; فعل مضارع منصوب
   - Morfologi QAC: `V – 1st person plural (form IV) imperfect verb, subjunctive mood ; فعل مضارع منصوب`
   - Sumber: [QAC 17:16:4](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A16%3A4%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/وقال الذين كفروا - 14-13#Teks ayat|Ibrahim 14:13]]
+  - Bentuk ayat: `لَنُهْلِكَنَّ`
+  - Makna pada ayat: sungguh Kami akan membinasakan
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; V – 1st person plural (form IV) imperfect verb ; EMPH – emphatic suffix nūn ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد
+  - Imbuhan: `لَ` (penanda taukid), `نَّ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 1st person plural (form IV) imperfect verb ; EMPH – emphatic suffix nūn ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد`
+  - Sumber: [QAC 14:13:15](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A13%3A15%29)
 
 ## Pertanyaan terbuka
 

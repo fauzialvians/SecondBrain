@@ -15,6 +15,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/فقد كذبوكم بما - 25-19#Teks ayat|Al-Furqan 25:19]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/أم لهم آلهة - 21-43#Teks ayat|Al-Anbiya 21:43]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/أذن للذين يقاتلون - 22-39#Teks ayat|Al-Hajj 22:39]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/حتى إذا استيأس - 12-110#Teks ayat|Yusuf 12:110]]"
 cssclasses:
   - arabic-note
 ---
@@ -120,6 +121,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 22:39:9](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A39%3A9%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/حتى إذا استيأس - 12-110#Teks ayat|Yusuf 12:110]]
+  - Bentuk ayat: `نَصْرُنَا`
+  - Makna pada ayat: pertolongan kami
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 1st person plural possessive pronoun ; اسم مرفوع و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 1st person plural possessive pronoun ; اسم مرفوع و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 12:110:10](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A110%3A10%29)
 
 ## Pertanyaan terbuka
 

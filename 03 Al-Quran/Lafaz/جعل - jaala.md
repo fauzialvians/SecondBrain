@@ -68,6 +68,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/والله جعل لكم - 16-80#Teks ayat|An-Nahl 16:80]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/والله جعل لكم - 16-81#Teks ayat|An-Nahl 16:81]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ولو شاء الله - 16-93#Teks ayat|An-Nahl 16:93]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/فلما جهزهم بجهازهم - 12-70#Teks ayat|Yusuf 12:70]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/ورفع أبويه على - 12-100#Teks ayat|Yusuf 12:100]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/وهو الذي مد - 13-3#Teks ayat|Ar-Ra'd 13:3]]"
 cssclasses:
   - arabic-note
 ---
@@ -695,6 +698,37 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 3rd person masculine singular perfect verb ; PRON – 2nd person masculine plural object pronoun ; اللام لام التوكيد ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 16:93:4](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A93%3A4%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/فلما جهزهم بجهازهم - 12-70#Teks ayat|Yusuf 12:70]]
+  - Bentuk ayat: `جَعَلَ`
+  - Makna pada ayat: ia jadikan/masukkan
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 12:70:4](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A70%3A4%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/ورفع أبويه على - 12-100#Teks ayat|Yusuf 12:100]]
+  - Bentuk ayat: `جَعَلَهَا`
+  - Makna pada ayat: telah menjadikannya
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; PRON – 3rd person feminine singular object pronoun ; فعل ماض و«ها» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 3rd person feminine singular object pronoun ; فعل ماض و«ها» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 12:100:16](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A100%3A16%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/وهو الذي مد - 13-3#Teks ayat|Ar-Ra'd 13:3]]
+  - Bentuk ayat: `وَجَعَلَ`
+  - Makna pada ayat: dan Dia menjadikan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 13:3:5](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A3%3A5%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/وهو الذي مد - 13-3#Teks ayat|Ar-Ra'd 13:3]]
+  - Bentuk ayat: `جَعَلَ`
+  - Makna pada ayat: Dia menjadikan
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 13:3:12](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A3%3A12%29)
 
 ## Pertanyaan terbuka
 

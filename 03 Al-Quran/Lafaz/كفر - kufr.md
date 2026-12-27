@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/031 Luqman/ومن كفر فلا - 31-23#Teks ayat|Luqman 31:23]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وأما الغلام فكان - 18-80#Teks ayat|Al-Kahf 18:80]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/من كفر بالله - 16-106#Teks ayat|An-Nahl 16:106]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/ألم تر إلى - 14-28#Teks ayat|Ibrahim 14:28]]"
 cssclasses:
   - arabic-note
 ---
@@ -126,6 +127,14 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
   - Sumber: [QAC 16:106:16](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A106%3A16%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/ألم تر إلى - 14-28#Teks ayat|Ibrahim 14:28]]
+  - Bentuk ayat: `كُفْرًا`
+  - Makna pada ayat: kekafiran
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 14:28:8](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A28%3A8%29)
 
 ## Pertanyaan terbuka
 

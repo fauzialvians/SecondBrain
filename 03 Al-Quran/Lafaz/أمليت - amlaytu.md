@@ -7,6 +7,7 @@ meaning: "Aku tangguhkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وأصحاب مدين وكذب - 22-44#Teks ayat|Al-Hajj 22:44]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وكأين من قرية - 22-48#Teks ayat|Al-Hajj 22:48]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/ولقد استهزئ برسل - 13-32#Teks ayat|Ar-Ra'd 13:32]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Imbuhan: `تُ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 1st person singular (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 22:48:4](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A48%3A4%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/ولقد استهزئ برسل - 13-32#Teks ayat|Ar-Ra'd 13:32]]
+  - Bentuk ayat: `فَأَمْلَيْتُ`
+  - Makna pada ayat: maka Aku memberi tangguh
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 1st person singular (form IV) perfect verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل ماض والتاء ضمير متصل في محل رفع فاعل
+  - Imbuhan: `فَ` (segmen QAC REM), `تُ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 1st person singular (form IV) perfect verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 13:32:6](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A32%3A6%29)
 
 ## Pertanyaan terbuka
 

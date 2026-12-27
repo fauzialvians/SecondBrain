@@ -20,6 +20,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/فإن تولوا فقل - 21-109#Teks ayat|Al-Anbiya 21:109]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/يدعو من دون - 22-12#Teks ayat|Al-Hajj 22:12]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ليجعل ما يلقي - 22-53#Teks ayat|Al-Hajj 22:53]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/الذين يستحبون الحياة - 14-3#Teks ayat|Ibrahim 14:3]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/مثل الذين كفروا - 14-18#Teks ayat|Ibrahim 14:18]]"
 cssclasses:
   - arabic-note
 ---
@@ -167,6 +169,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
   - Sumber: [QAC 22:53:16](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A53%3A16%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/الذين يستحبون الحياة - 14-3#Teks ayat|Ibrahim 14:3]]
+  - Bentuk ayat: `بَعِيدٍ`
+  - Makna pada ayat: jauh
+  - Fungsi gramatikal: ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
+  - Sumber: [QAC 14:3:16](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A3%3A16%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/مثل الذين كفروا - 14-18#Teks ayat|Ibrahim 14:18]]
+  - Bentuk ayat: `الْبَعِيدُ`
+  - Makna pada ayat: yang jauh
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 14:18:22](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A18%3A22%29)
 
 ## Pertanyaan terbuka
 

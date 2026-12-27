@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ولا يزال الذين - 22-55#Teks ayat|Al-Hajj 22:55]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وما منع الناس - 18-55#Teks ayat|Al-Kahf 18:55]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/هل ينظرون إلا - 16-33#Teks ayat|An-Nahl 16:33]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/أفأمنوا أن تأتيهم - 12-107#Teks ayat|Yusuf 12:107]]"
 cssclasses:
   - arabic-note
 ---
@@ -92,6 +93,24 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person feminine singular imperfect verb, subjunctive mood ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع منصوب و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 16:33:5](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A33%3A5%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/أفأمنوا أن تأتيهم - 12-107#Teks ayat|Yusuf 12:107]]
+  - Bentuk ayat: `تَأْتِيَهُمْ`
+  - Makna pada ayat: datang kepada mereka
+  - Fungsi gramatikal: V – 3rd person feminine singular imperfect verb, subjunctive mood ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع منصوب و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person feminine singular imperfect verb, subjunctive mood ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع منصوب و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 12:107:3](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A107%3A3%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/أفأمنوا أن تأتيهم - 12-107#Teks ayat|Yusuf 12:107]]
+  - Bentuk ayat: `تَأْتِيَهُمُ`
+  - Makna pada ayat: datang kepada mereka
+  - Fungsi gramatikal: V – 3rd person feminine singular imperfect verb, subjunctive mood ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع منصوب و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُمُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person feminine singular imperfect verb, subjunctive mood ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع منصوب و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 12:107:9](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A107%3A9%29)
 
 ## Pertanyaan terbuka
 

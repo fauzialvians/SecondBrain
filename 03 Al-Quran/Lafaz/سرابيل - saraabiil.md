@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "pakaian"
 occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/والله جعل لكم - 16-81#Teks ayat|An-Nahl 16:81]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/سرابيلهم من قطران - 14-50#Teks ayat|Ibrahim 14:50]]"
 cssclasses:
   - arabic-note
 ---
@@ -47,6 +48,15 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural noun ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 16:81:17](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A81%3A17%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/سرابيلهم من قطران - 14-50#Teks ayat|Ibrahim 14:50]]
+  - Bentuk ayat: `سَرَابِيلُهُم`
+  - Makna pada ayat: pakaian mereka
+  - Fungsi gramatikal: N – nominative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 14:50:1](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A50%3A1%29)
 
 ## Pertanyaan terbuka
 

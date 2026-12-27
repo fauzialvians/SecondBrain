@@ -33,6 +33,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/سيقولون ثلاثة رابعهم - 18-22#Teks ayat|Al-Kahf 18:22]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/قل الله أعلم - 18-26#Teks ayat|Al-Kahf 18:26]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ولله غيب السماوات - 16-77#Teks ayat|An-Nahl 16:77]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/ارجعوا إلى أبيكم - 12-81#Teks ayat|Yusuf 12:81]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/ذلك من أنباء - 12-102#Teks ayat|Yusuf 12:102]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/عالم الغيب والشهادة - 13-9#Teks ayat|Ar-Ra'd 13:9]]"
 cssclasses:
   - arabic-note
 ---
@@ -289,6 +292,30 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 16:77:2](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A77%3A2%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/ارجعوا إلى أبيكم - 12-81#Teks ayat|Yusuf 12:81]]
+  - Bentuk ayat: `لِلْغَيْبِ`
+  - Makna pada ayat: kepada yang gaib
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks), `لْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 12:81:16](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A81%3A16%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/ذلك من أنباء - 12-102#Teks ayat|Yusuf 12:102]]
+  - Bentuk ayat: `الْغَيْبِ`
+  - Makna pada ayat: gaib
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 12:102:4](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A102%3A4%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/عالم الغيب والشهادة - 13-9#Teks ayat|Ar-Ra'd 13:9]]
+  - Bentuk ayat: `الْغَيْبِ`
+  - Makna pada ayat: yang gaib
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 13:9:2](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A9%3A2%29)
 
 ## Pertanyaan terbuka
 

@@ -15,6 +15,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/قال إنما أوتيته - 28-78#Teks ayat|Al-Qasas 28:78]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/وتوكل على الحي - 25-58#Teks ayat|Al-Furqan 25:58]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وكم أهلكنا من - 17-17#Teks ayat|Al-Isra 17:17]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قالوا يا أبانا استغفر - 12-97#Teks ayat|Yusuf 12:97]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/قالت رسلهم أفي - 14-10#Teks ayat|Ibrahim 14:10]]"
 cssclasses:
   - arabic-note
 ---
@@ -129,6 +131,24 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine plural noun ; جار ومجرور`
   - Sumber: [QAC 17:17:10](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A17%3A10%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قالوا يا أبانا استغفر - 12-97#Teks ayat|Yusuf 12:97]]
+  - Bentuk ayat: `ذُنُوبَنَا`
+  - Makna pada ayat: dosa-dosa kami
+  - Fungsi gramatikal: N – accusative masculine plural noun ; PRON – 1st person plural possessive pronoun ; اسم منصوب و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 1st person plural possessive pronoun ; اسم منصوب و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 12:97:5](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A97%3A5%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/قالت رسلهم أفي - 14-10#Teks ayat|Ibrahim 14:10]]
+  - Bentuk ayat: `ذُنُوبِكُمْ`
+  - Makna pada ayat: dosa-dosamu
+  - Fungsi gramatikal: N – genitive masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 14:10:13](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A10%3A13%29)
 
 ## Pertanyaan terbuka
 

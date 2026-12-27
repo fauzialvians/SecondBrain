@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "yang mengulurkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وتحسبهم أيقاظا وهم - 18-18#Teks ayat|Al-Kahf 18:18]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/له دعوة الحق - 13-14#Teks ayat|Ar-Ra'd 13:14]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite active participle ; اسم مرفوع`
   - Sumber: [QAC 18:18:11](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A18%3A11%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/له دعوة الحق - 13-14#Teks ayat|Ar-Ra'd 13:14]]
+  - Bentuk ayat: `كَبَاسِطِ`
+  - Makna pada ayat: seperti orang yang membuka
+  - Fungsi gramatikal: P – prefixed preposition ka ; N – genitive masculine active participle ; جار ومجرور
+  - Imbuhan: `كَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition ka ; N – genitive masculine active participle ; جار ومجرور`
+  - Sumber: [QAC 13:14:13](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A14%3A13%29)
 
 ## Pertanyaan terbuka
 

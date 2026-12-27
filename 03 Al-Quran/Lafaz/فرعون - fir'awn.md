@@ -51,6 +51,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/وأضل فرعون قومه - 20-79#Teks ayat|Taha 20:79]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/ولقد آتينا موسى - 17-101#Teks ayat|Al-Isra 17:101]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/قال لقد علمت - 17-102#Teks ayat|Al-Isra 17:102]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/وإذ قال موسى - 14-6#Teks ayat|Ibrahim 14:6]]"
 cssclasses:
   - arabic-note
 ---
@@ -430,6 +431,13 @@ cssclasses:
   - Imbuhan: `يَا` (segmen QAC VOC)
   - Morfologi QAC: `VOC – prefixed vocative particle ya ; PN – nominative masculine proper noun → Pharaoh ; أداة نداء ; اسم علم مرفوع`
   - Sumber: [QAC 17:102:14](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A102%3A14%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/وإذ قال موسى - 14-6#Teks ayat|Ibrahim 14:6]]
+  - Bentuk ayat: `فِرْعَوْنَ`
+  - Makna pada ayat: Fir'aun
+  - Fungsi gramatikal: PN – accusative masculine proper noun → Pharaoh ; اسم علم منصوب
+  - Morfologi QAC: `PN – accusative masculine proper noun → Pharaoh ; اسم علم منصوب`
+  - Sumber: [QAC 14:6:13](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A6%3A13%29)
 
 ## Pertanyaan terbuka
 

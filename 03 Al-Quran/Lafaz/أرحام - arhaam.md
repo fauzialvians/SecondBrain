@@ -3,13 +3,14 @@ type: quran-lexeme
 lemma: "أَرْحَام"
 root: "[[03 Al-Quran/Akar Kata/Referensi/رحم|رحم]]"
 part_of_speech: "isim (QAC POS N)"
-meaning: "kaum kerabat"
+meaning: "kaum kerabat; rahim"
 occurrences:
   - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/لن تنفعكم أرحامكم - 60-3#Teks ayat|Al-Mumtahanah 60:3]]"
   - "[[03 Al-Quran/Ayat/047 Muhammad/فهل عسيتم إن - 47-22#Teks ayat|Muhammad 47:22]]"
   - "[[03 Al-Quran/Ayat/031 Luqman/إن الله عنده - 31-34#Teks ayat|Luqman 31:34]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/النبي أولى بالمؤمنين - 33-6#Teks ayat|Al-Ahzab 33:6]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/يا أيها الناس إن - 22-5#Teks ayat|Al-Hajj 22:5]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/الله يعلم ما - 13-8#Teks ayat|Ar-Ra'd 13:8]]"
 cssclasses:
   - arabic-note
 ---
@@ -20,7 +21,7 @@ cssclasses:
 > **Lafaz:** أَرْحَام
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/رحم|رحم]]
 > **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
-> **Arti ringkas:** kaum kerabat
+> **Arti ringkas:** kaum kerabat; rahim
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -79,6 +80,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
   - Sumber: [QAC 22:5:29](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A5%3A29%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/الله يعلم ما - 13-8#Teks ayat|Ar-Ra'd 13:8]]
+  - Bentuk ayat: `الْأَرْحَامُ`
+  - Makna pada ayat: kandungan rahim
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 13:8:9](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A8%3A9%29)
 
 ## Pertanyaan terbuka
 

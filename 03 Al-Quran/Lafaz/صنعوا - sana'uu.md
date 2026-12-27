@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "mereka berbuat"
 occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/وألق ما في - 20-69#Teks ayat|Taha 20:69]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/ولو أن قرآنا - 13-31#Teks ayat|Ar-Ra'd 13:31]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,14 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 20:69:9](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A69%3A9%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/ولو أن قرآنا - 13-31#Teks ayat|Ar-Ra'd 13:31]]
+  - Bentuk ayat: `صَنَعُوا`
+  - Makna pada ayat: mereka perbuat
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 13:31:36](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A31%3A36%29)
 
 ## Pertanyaan terbuka
 

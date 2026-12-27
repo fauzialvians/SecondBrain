@@ -94,6 +94,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/أولئك لهم جنات - 18-31#Teks ayat|Al-Kahf 18:31]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/إنما يفتري الكذب - 16-105#Teks ayat|An-Nahl 16:105]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/أولئك الذين طبع - 16-108#Teks ayat|An-Nahl 16:108]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/وإن تعجب فعجب - 13-5#Teks ayat|Ar-Ra'd 13:5]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/للذين استجابوا لربهم - 13-18#Teks ayat|Ar-Ra'd 13:18]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/والذين صبروا ابتغاء - 13-22#Teks ayat|Ar-Ra'd 13:22]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/والذين ينقضون عهد - 13-25#Teks ayat|Ar-Ra'd 13:25]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/الذين يستحبون الحياة - 14-3#Teks ayat|Ibrahim 14:3]]"
 cssclasses:
   - arabic-note
 ---
@@ -818,6 +823,57 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; DEM – plural demonstrative pronoun ; الواو عاطفة ; اسم اشارة`
   - Sumber: [QAC 16:108:9](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A108%3A9%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/وإن تعجب فعجب - 13-5#Teks ayat|Ar-Ra'd 13:5]]
+  - Bentuk ayat: `أُولَٰئِكَ`
+  - Makna pada ayat: mereka itu
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 13:5:12](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A5%3A12%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/وإن تعجب فعجب - 13-5#Teks ayat|Ar-Ra'd 13:5]]
+  - Bentuk ayat: `وَأُولَٰئِكَ`
+  - Makna pada ayat: dan mereka itu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; DEM – plural demonstrative pronoun ; الواو عاطفة ; اسم اشارة
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; DEM – plural demonstrative pronoun ; الواو عاطفة ; اسم اشارة`
+  - Sumber: [QAC 13:5:16](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A5%3A16%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/وإن تعجب فعجب - 13-5#Teks ayat|Ar-Ra'd 13:5]]
+  - Bentuk ayat: `وَأُولَٰئِكَ`
+  - Makna pada ayat: dan mereka itu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; DEM – plural demonstrative pronoun ; الواو عاطفة ; اسم اشارة
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; DEM – plural demonstrative pronoun ; الواو عاطفة ; اسم اشارة`
+  - Sumber: [QAC 13:5:20](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A5%3A20%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/للذين استجابوا لربهم - 13-18#Teks ayat|Ar-Ra'd 13:18]]
+  - Bentuk ayat: `أُولَٰئِكَ`
+  - Makna pada ayat: mereka itu
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 13:18:20](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A18%3A20%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/والذين صبروا ابتغاء - 13-22#Teks ayat|Ar-Ra'd 13:22]]
+  - Bentuk ayat: `أُولَٰئِكَ`
+  - Makna pada ayat: mereka itu
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 13:22:16](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A22%3A16%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/والذين ينقضون عهد - 13-25#Teks ayat|Ar-Ra'd 13:25]]
+  - Bentuk ayat: `أُولَٰئِكَ`
+  - Makna pada ayat: mereka itu
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 13:25:18](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A25%3A18%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/الذين يستحبون الحياة - 14-3#Teks ayat|Ibrahim 14:3]]
+  - Bentuk ayat: `أُولَٰئِكَ`
+  - Makna pada ayat: mereka itu
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 14:3:13](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A3%3A13%29)
 
 ## Pertanyaan terbuka
 

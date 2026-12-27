@@ -7,6 +7,8 @@ meaning: "orang-orang yang bersalah/berdosa"
 occurrences:
   - "[[03 Al-Quran/Ayat/069 Al-Haqqah/لا يأكله إلا - 69-37#Teks ayat|Al-Haqqah 69:37]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فالتقطه آل فرعون - 28-8#Teks ayat|Al-Qasas 28:8]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قالوا تالله لقد - 12-91#Teks ayat|Yusuf 12:91]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قالوا يا أبانا استغفر - 12-97#Teks ayat|Yusuf 12:97]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +51,22 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
   - Sumber: [QAC 28:8:13](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A8%3A13%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قالوا تالله لقد - 12-91#Teks ayat|Yusuf 12:91]]
+  - Bentuk ayat: `لَخَاطِئِينَ`
+  - Makna pada ayat: sungguh orang-orang yang bersalah
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – accusative masculine plural active participle ; اللام لام التوكيد ; اسم منصوب
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – accusative masculine plural active participle ; اللام لام التوكيد ; اسم منصوب`
+  - Sumber: [QAC 12:91:9](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A91%3A9%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قالوا يا أبانا استغفر - 12-97#Teks ayat|Yusuf 12:97]]
+  - Bentuk ayat: `خَاطِئِينَ`
+  - Makna pada ayat: orang-orang yang bersalah
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 12:97:8](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A97%3A8%29)
 
 ## Pertanyaan terbuka
 

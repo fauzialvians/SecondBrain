@@ -1,0 +1,56 @@
+---
+type: quran-lexeme
+lemma: "تَطْمَئِنُّ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/طمن|طمن]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "menjadi tenteram"
+occurrences:
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/الذين آمنوا وتطمئن - 13-28#Teks ayat|Ar-Ra'd 13:28]]"
+cssclasses:
+  - arabic-note
+---
+
+# تَطْمَئِنُّ — tatma'innu
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** تَطْمَئِنُّ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/طمن|طمن]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** menjadi tenteram
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** تَطْمَئِنُّ  
+**Transliterasi:** tatma'innu  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/طمن|طمن]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/الذين آمنوا وتطمئن - 13-28#Teks ayat|Ar-Ra'd 13:28]]
+  - Bentuk ayat: `وَتَطْمَئِنُّ`
+  - Makna pada ayat: dan menjadi tenteram
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person feminine singular (form XII) imperfect verb ; الواو عاطفة ; فعل مضارع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person feminine singular (form XII) imperfect verb ; الواو عاطفة ; فعل مضارع`
+  - Sumber: [QAC 13:28:3](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A28%3A3%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/الذين آمنوا وتطمئن - 13-28#Teks ayat|Ar-Ra'd 13:28]]
+  - Bentuk ayat: `تَطْمَئِنُّ`
+  - Makna pada ayat: menjadi tenteram
+  - Fungsi gramatikal: V – 3rd person feminine singular (form XII) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person feminine singular (form XII) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 13:28:10](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A28%3A10%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/طمن|طمن]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

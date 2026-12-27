@@ -48,6 +48,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وإذ قال موسى - 18-60#Teks ayat|Al-Kahf 18:60]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال فإن اتبعتني - 18-70#Teks ayat|Al-Kahf 18:70]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/واعبد ربك حتى - 15-99#Teks ayat|Al-Hijr 15:99]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قال لن أرسله - 12-66#Teks ayat|Yusuf 12:66]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/فلما استيأسوا منه - 12-80#Teks ayat|Yusuf 12:80]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قالوا تالله تفتأ - 12-85#Teks ayat|Yusuf 12:85]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/له معقبات من - 13-11#Teks ayat|Ar-Ra'd 13:11]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/ولو أن قرآنا - 13-31#Teks ayat|Ar-Ra'd 13:31]]"
 cssclasses:
   - arabic-note
 ---
@@ -375,6 +380,41 @@ cssclasses:
   - Fungsi gramatikal: P – preposition ; حرف جر
   - Morfologi QAC: `P – preposition ; حرف جر`
   - Sumber: [QAC 15:99:3](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A99%3A3%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قال لن أرسله - 12-66#Teks ayat|Yusuf 12:66]]
+  - Bentuk ayat: `حَتَّىٰ`
+  - Makna pada ayat: sehingga/sampai
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 12:66:5](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A66%3A5%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/فلما استيأسوا منه - 12-80#Teks ayat|Yusuf 12:80]]
+  - Bentuk ayat: `حَتَّىٰ`
+  - Makna pada ayat: sehingga
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 12:80:27](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A80%3A27%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قالوا تالله تفتأ - 12-85#Teks ayat|Yusuf 12:85]]
+  - Bentuk ayat: `حَتَّىٰ`
+  - Makna pada ayat: sehingga
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 12:85:6](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A85%3A6%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/له معقبات من - 13-11#Teks ayat|Ar-Ra'd 13:11]]
+  - Bentuk ayat: `حَتَّىٰ`
+  - Makna pada ayat: sehingga
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 13:11:18](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A11%3A18%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/ولو أن قرآنا - 13-31#Teks ayat|Ar-Ra'd 13:31]]
+  - Bentuk ayat: `حَتَّىٰ`
+  - Makna pada ayat: sehingga
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 13:31:43](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A31%3A43%29)
 
 ## Pertanyaan terbuka
 

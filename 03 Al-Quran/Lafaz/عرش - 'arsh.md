@@ -3,7 +3,7 @@ type: quran-lexeme
 lemma: "عَرْش"
 root: "[[03 Al-Quran/Akar Kata/Referensi/عرش|عرش]]"
 part_of_speech: "isim (QAC POS N)"
-meaning: "'Arsy'"
+meaning: "'Arsy; singgasana"
 occurrences:
   - "[[03 Al-Quran/Ayat/081 At-Takwir/ذي قوة عند - 81-20#Teks ayat|At-Takwir 81:20]]"
   - "[[03 Al-Quran/Ayat/085 Al-Buruj/ذو العرش المجيد - 85-15#Teks ayat|Al-Buruj 85:15]]"
@@ -25,6 +25,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/لو كان فيهما - 21-22#Teks ayat|Al-Anbiya 21:22]]"
   - "[[03 Al-Quran/Ayat/020 Taha/الرحمن على العرش - 20-5#Teks ayat|Taha 20:5]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/قل لو كان - 17-42#Teks ayat|Al-Isra 17:42]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/ورفع أبويه على - 12-100#Teks ayat|Yusuf 12:100]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/الله الذي رفع - 13-2#Teks ayat|Ar-Ra'd 13:2]]"
 cssclasses:
   - arabic-note
 ---
@@ -35,7 +37,7 @@ cssclasses:
 > **Lafaz:** عَرْش
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/عرش|عرش]]
 > **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
-> **Arti ringkas:** 'Arsy'
+> **Arti ringkas:** 'Arsy; singgasana
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -214,6 +216,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun → Allah's Throne ; اسم مجرور`
   - Sumber: [QAC 17:42:12](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A42%3A12%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/ورفع أبويه على - 12-100#Teks ayat|Yusuf 12:100]]
+  - Bentuk ayat: `الْعَرْشِ`
+  - Makna pada ayat: singgasana
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 12:100:4](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A100%3A4%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/الله الذي رفع - 13-2#Teks ayat|Ar-Ra'd 13:2]]
+  - Bentuk ayat: `الْعَرْشِ ۖ`
+  - Makna pada ayat: 'Arasy
+  - Fungsi gramatikal: N – genitive masculine noun → Allah's Throne ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun → Allah's Throne ; اسم مجرور`
+  - Sumber: [QAC 13:2:11](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A2%3A11%29)
 
 ## Pertanyaan terbuka
 

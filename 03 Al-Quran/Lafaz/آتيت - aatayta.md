@@ -7,6 +7,7 @@ meaning: "kamu telah berikan"
 occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي إنا - 33-50#Teks ayat|Al-Ahzab 33:50]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ترجي من تشاء - 33-51#Teks ayat|Al-Ahzab 33:51]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/رب قد آتيتني - 12-101#Teks ayat|Yusuf 12:101]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 2nd person masculine singular (form IV) perfect verb ; PRON – subject pronoun ; PRON – 3rd person feminine plural object pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل و«هن» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 33:51:25](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A51%3A25%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/رب قد آتيتني - 12-101#Teks ayat|Yusuf 12:101]]
+  - Bentuk ayat: `آتَيْتَنِي`
+  - Makna pada ayat: Engkau telah menganugerahkan kepadaku
+  - Fungsi gramatikal: V – 2nd person masculine singular (form IV) perfect verb ; PRON – subject pronoun ; PRON – 1st person singular object pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل والياء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `تَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `نِي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 2nd person masculine singular (form IV) perfect verb ; PRON – subject pronoun ; PRON – 1st person singular object pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل والياء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 12:101:3](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A101%3A3%29)
 
 ## Pertanyaan terbuka
 

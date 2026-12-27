@@ -7,6 +7,7 @@ meaning: "keturunan"
 occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/ربنا وأدخلهم جنات - 40-8#Teks ayat|Ghafir 40:8]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/والذين يقولون ربنا - 25-74#Teks ayat|Al-Furqan 25:74]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/جنات عدن يدخلونها - 13-23#Teks ayat|Ar-Ra'd 13:23]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive feminine plural noun ; PRON – 1st person plural possessive pronoun ; الواو عاطفة ; اسم مجرور و«نا» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 25:74:8](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A74%3A8%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/جنات عدن يدخلونها - 13-23#Teks ayat|Ar-Ra'd 13:23]]
+  - Bentuk ayat: `وَذُرِّيَّاتِهِمْ ۖ`
+  - Makna pada ayat: dan anak cucu mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive feminine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive feminine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 13:23:9](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A23%3A9%29)
 
 ## Pertanyaan terbuka
 

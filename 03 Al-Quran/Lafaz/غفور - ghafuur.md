@@ -51,6 +51,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ثم إن ربك - 16-110#Teks ayat|An-Nahl 16:110]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/إنما حرم عليكم - 16-115#Teks ayat|An-Nahl 16:115]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ثم إن ربك - 16-119#Teks ayat|An-Nahl 16:119]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وما أبرئ نفسي - 12-53#Teks ayat|Yusuf 12:53]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قال سوف أستغفر - 12-98#Teks ayat|Yusuf 12:98]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/رب إنهن أضللن - 14-36#Teks ayat|Ibrahim 14:36]]"
 cssclasses:
   - arabic-note
 ---
@@ -450,6 +453,30 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine singular indefinite noun ; اللام لام التوكيد ; اسم مرفوع`
   - Sumber: [QAC 16:119:18](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A119%3A18%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وما أبرئ نفسي - 12-53#Teks ayat|Yusuf 12:53]]
+  - Bentuk ayat: `غَفُورٌ`
+  - Makna pada ayat: Maha Pengampun
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 12:53:14](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A53%3A14%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قال سوف أستغفر - 12-98#Teks ayat|Yusuf 12:98]]
+  - Bentuk ayat: `الْغَفُورُ`
+  - Makna pada ayat: Maha Pengampun
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 12:98:8](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A98%3A8%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/رب إنهن أضللن - 14-36#Teks ayat|Ibrahim 14:36]]
+  - Bentuk ayat: `غَفُورٌ`
+  - Makna pada ayat: Maha Pengampun
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 14:36:14](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A36%3A14%29)
 
 ## Pertanyaan terbuka
 

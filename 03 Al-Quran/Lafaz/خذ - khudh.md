@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/وخذ بيدك ضغثا - 38-44#Teks ayat|Sad 38:44]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/يا يحيى خذ الكتاب - 19-12#Teks ayat|Maryam 19:12]]"
   - "[[03 Al-Quran/Ayat/020 Taha/قال خذها ولا - 20-21#Teks ayat|Taha 20:21]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قالوا يا أيها العزيز - 12-78#Teks ayat|Yusuf 12:78]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; PRON – 3rd person feminine singular object pronoun ; فعل أمر و«ها» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 20:21:2](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A21%3A2%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قالوا يا أيها العزيز - 12-78#Teks ayat|Yusuf 12:78]]
+  - Bentuk ayat: `فَخُذْ`
+  - Makna pada ayat: maka ambillah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine singular imperative verb ; الفاء استئنافية ; فعل أمر
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular imperative verb ; الفاء استئنافية ; فعل أمر`
+  - Sumber: [QAC 12:78:9](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A78%3A9%29)
 
 ## Pertanyaan terbuka
 

@@ -38,6 +38,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/الحمد لله الذي - 18-1#Teks ayat|Al-Kahf 18:1]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/فسبح بحمد ربك - 15-98#Teks ayat|Al-Hijr 15:98]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ضرب الله مثلا - 16-75#Teks ayat|An-Nahl 16:75]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/ويسبح الرعد بحمده - 13-13#Teks ayat|Ar-Ra'd 13:13]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/الحمد لله الذي - 14-39#Teks ayat|Ibrahim 14:39]]"
 cssclasses:
   - arabic-note
 ---
@@ -346,6 +348,23 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 16:75:22](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A75%3A22%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/ويسبح الرعد بحمده - 13-13#Teks ayat|Ar-Ra'd 13:13]]
+  - Bentuk ayat: `بِحَمْدِهِ`
+  - Makna pada ayat: dengan memujiNya
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِ` (huruf jar prefiks), `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 13:13:3](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A13%3A3%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/الحمد لله الذي - 14-39#Teks ayat|Ibrahim 14:39]]
+  - Bentuk ayat: `الْحَمْدُ`
+  - Makna pada ayat: segala puji
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 14:39:1](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A39%3A1%29)
 
 ## Pertanyaan terbuka
 

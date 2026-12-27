@@ -15,6 +15,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/إن في هذا - 21-106#Teks ayat|Al-Anbiya 21:106]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وقال الذين أشركوا - 16-35#Teks ayat|An-Nahl 16:35]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/فإن تولوا فإنما - 16-82#Teks ayat|An-Nahl 16:82]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/وإن ما نرينك - 13-40#Teks ayat|Ar-Ra'd 13:40]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/هذا بلاغ للناس - 14-52#Teks ayat|Ibrahim 14:52]]"
 cssclasses:
   - arabic-note
 ---
@@ -123,6 +125,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 16:82:5](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A82%3A5%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/وإن ما نرينك - 13-40#Teks ayat|Ar-Ra'd 13:40]]
+  - Bentuk ayat: `الْبَلَاغُ`
+  - Makna pada ayat: menyampaikan
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 13:40:11](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A40%3A11%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/هذا بلاغ للناس - 14-52#Teks ayat|Ibrahim 14:52]]
+  - Bentuk ayat: `بَلَاغٌ`
+  - Makna pada ayat: penyampaian/penjelasan
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 14:52:2](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A52%3A2%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "amat zalim"
 occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/إنا عرضنا الأمانة - 33-72#Teks ayat|Al-Ahzab 33:72]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/وآتاكم من كل - 14-34#Teks ayat|Ibrahim 14:34]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
   - Sumber: [QAC 33:72:17](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A72%3A17%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/وآتاكم من كل - 14-34#Teks ayat|Ibrahim 14:34]]
+  - Bentuk ayat: `لَظَلُومٌ`
+  - Makna pada ayat: sungguh sangat zalim
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – nominative masculine singular indefinite noun ; اللام لام التوكيد ; اسم مرفوع
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine singular indefinite noun ; اللام لام التوكيد ; اسم مرفوع`
+  - Sumber: [QAC 14:34:14](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A34%3A14%29)
 
 ## Pertanyaan terbuka
 

@@ -28,6 +28,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/ولئن شئنا لنذهبن - 17-86#Teks ayat|Al-Isra 17:86]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وما أظن الساعة - 18-36#Teks ayat|Al-Kahf 18:36]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وإن عاقبتم فعاقبوا - 16-126#Teks ayat|An-Nahl 16:126]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/وإذ تأذن ربكم - 14-7#Teks ayat|Ibrahim 14:7]]"
 cssclasses:
   - arabic-note
 ---
@@ -288,6 +289,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; COND – conditional particle ; الواو عاطفة ; اللام لام التوكيد ; حرف شرط`
   - Sumber: [QAC 16:126:8](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A126%3A8%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/وإذ تأذن ربكم - 14-7#Teks ayat|Ibrahim 14:7]]
+  - Bentuk ayat: `وَلَئِن`
+  - Makna pada ayat: dan sesungguhnya jika
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; COND – conditional particle ; الواو عاطفة ; اللام لام التوكيد ; حرف شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; COND – conditional particle ; الواو عاطفة ; اللام لام التوكيد ; حرف شرط`
+  - Sumber: [QAC 14:7:7](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A7%3A7%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,7 @@ meaning: "lama"
 occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/وقال الذين كفروا - 46-11#Teks ayat|Al-Ahqaf 46:11]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/والقمر قدرناه منازل - 36-39#Teks ayat|Ya-Sin 36:39]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قالوا تالله إنك - 12-95#Teks ayat|Yusuf 12:95]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `ADJ – genitive masculine singular adjective ; صفة مجرورة`
   - Sumber: [QAC 36:39:7](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A39%3A7%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قالوا تالله إنك - 12-95#Teks ayat|Yusuf 12:95]]
+  - Bentuk ayat: `الْقَدِيمِ`
+  - Makna pada ayat: dahulu
+  - Fungsi gramatikal: ADJ – genitive masculine singular adjective ; صفة مجرورة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine singular adjective ; صفة مجرورة`
+  - Sumber: [QAC 12:95:6](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A95%3A6%29)
 
 ## Pertanyaan terbuka
 

@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/إن يشأ يسكن - 42-33#Teks ayat|Ash-Shuraa 42:33]]"
   - "[[03 Al-Quran/Ayat/034 Saba/فقالوا ربنا باعد - 34-19#Teks ayat|Saba 34:19]]"
   - "[[03 Al-Quran/Ayat/031 Luqman/ألم تر أن - 31-31#Teks ayat|Luqman 31:31]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/ولقد أرسلنا موسى - 14-5#Teks ayat|Ibrahim 14:5]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
   - Sumber: [QAC 31:31:18](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A31%3A18%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/ولقد أرسلنا موسى - 14-5#Teks ayat|Ibrahim 14:5]]
+  - Bentuk ayat: `صَبَّارٍ`
+  - Makna pada ayat: orang yang sabar
+  - Fungsi gramatikal: ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
+  - Sumber: [QAC 14:5:20](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A5%3A20%29)
 
 ## Pertanyaan terbuka
 

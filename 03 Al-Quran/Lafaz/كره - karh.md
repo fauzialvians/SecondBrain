@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "terpaksa"
 occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/ثم استوى إلى - 41-11#Teks ayat|Fussilat 41:11]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/ولله يسجد من - 13-15#Teks ayat|Ar-Ra'd 13:15]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 41:11:13](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A11%3A13%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/ولله يسجد من - 13-15#Teks ayat|Ar-Ra'd 13:15]]
+  - Bentuk ayat: `وَكَرْهًا`
+  - Makna pada ayat: dan terpaksa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 13:15:8](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A15%3A8%29)
 
 ## Pertanyaan terbuka
 

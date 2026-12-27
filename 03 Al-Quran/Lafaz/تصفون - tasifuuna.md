@@ -7,6 +7,7 @@ meaning: "kamu mensifatkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/بل نقذف بالحق - 21-18#Teks ayat|Al-Anbiya 21:18]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قال رب احكم - 21-112#Teks ayat|Al-Anbiya 21:112]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قالوا إن يسرق - 12-77#Teks ayat|Yusuf 12:77]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 21:112:10](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A112%3A10%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قالوا إن يسرق - 12-77#Teks ayat|Yusuf 12:77]]
+  - Bentuk ayat: `تَصِفُونَ`
+  - Makna pada ayat: kamu sifatkan/terangkan
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 12:77:24](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A77%3A24%29)
 
 ## Pertanyaan terbuka
 

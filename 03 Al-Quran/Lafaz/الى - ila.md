@@ -388,6 +388,32 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/شاكرا لأنعمه اجتباه - 16-121#Teks ayat|An-Nahl 16:121]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ثم أوحينا إليك - 16-123#Teks ayat|An-Nahl 16:123]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ادع إلى سبيل - 16-125#Teks ayat|An-Nahl 16:125]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وقال لفتيانه اجعلوا - 12-62#Teks ayat|Yusuf 12:62]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/فلما رجعوا إلى - 12-63#Teks ayat|Yusuf 12:63]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/ولما فتحوا متاعهم - 12-65#Teks ayat|Yusuf 12:65]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/ولما دخلوا على - 12-69#Teks ayat|Yusuf 12:69]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/ارجعوا إلى أبيكم - 12-81#Teks ayat|Yusuf 12:81]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قال إنما أشكو - 12-86#Teks ayat|Yusuf 12:86]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/فلما دخلوا على - 12-99#Teks ayat|Yusuf 12:99]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/ذلك من أنباء - 12-102#Teks ayat|Yusuf 12:102]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قل هذه سبيلي - 12-108#Teks ayat|Yusuf 12:108]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وما أرسلنا من - 12-109#Teks ayat|Yusuf 12:109]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/المر تلك آيات - 13-1#Teks ayat|Ar-Ra'd 13:1]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/له دعوة الحق - 13-14#Teks ayat|Ar-Ra'd 13:14]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/أفمن يعلم أنما - 13-19#Teks ayat|Ar-Ra'd 13:19]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/ويقول الذين كفروا - 13-27#Teks ayat|Ar-Ra'd 13:27]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/كذلك أرسلناك في - 13-30#Teks ayat|Ar-Ra'd 13:30]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/والذين آتيناهم الكتاب - 13-36#Teks ayat|Ar-Ra'd 13:36]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/الر كتاب أنزلناه - 14-1#Teks ayat|Ibrahim 14:1]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/ولقد أرسلنا موسى - 14-5#Teks ayat|Ibrahim 14:5]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/ألم يأتكم نبأ - 14-9#Teks ayat|Ibrahim 14:9]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/قالت رسلهم أفي - 14-10#Teks ayat|Ibrahim 14:10]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/وقال الذين كفروا - 14-13#Teks ayat|Ibrahim 14:13]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/ألم تر إلى - 14-28#Teks ayat|Ibrahim 14:28]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/وجعلوا لله أندادا - 14-30#Teks ayat|Ibrahim 14:30]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/ربنا إني أسكنت - 14-37#Teks ayat|Ibrahim 14:37]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/مهطعين مقنعي رءوسهم - 14-43#Teks ayat|Ibrahim 14:43]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/وأنذر الناس يوم - 14-44#Teks ayat|Ibrahim 14:44]]"
 cssclasses:
   - arabic-note
 ---
@@ -3663,6 +3689,268 @@ cssclasses:
   - Fungsi gramatikal: P – preposition ; حرف جر
   - Morfologi QAC: `P – preposition ; حرف جر`
   - Sumber: [QAC 16:125:2](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A125%3A2%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وقال لفتيانه اجعلوا - 12-62#Teks ayat|Yusuf 12:62]]
+  - Bentuk ayat: `إِلَىٰ`
+  - Makna pada ayat: kepada
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 12:62:11](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A62%3A11%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/فلما رجعوا إلى - 12-63#Teks ayat|Yusuf 12:63]]
+  - Bentuk ayat: `إِلَىٰ`
+  - Makna pada ayat: kepada
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 12:63:3](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A63%3A3%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/ولما فتحوا متاعهم - 12-65#Teks ayat|Yusuf 12:65]]
+  - Bentuk ayat: `إِلَيْهِمْ ۖ`
+  - Makna pada ayat: kepada mereka
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 12:65:7](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A65%3A7%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/ولما فتحوا متاعهم - 12-65#Teks ayat|Yusuf 12:65]]
+  - Bentuk ayat: `إِلَيْنَا ۖ`
+  - Makna pada ayat: kepada kami
+  - Fungsi gramatikal: P – preposition ; PRON – 1st person plural object pronoun ; جار ومجرور
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 1st person plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 12:65:15](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A65%3A15%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/ولما دخلوا على - 12-69#Teks ayat|Yusuf 12:69]]
+  - Bentuk ayat: `إِلَيْهِ`
+  - Makna pada ayat: kepadanya/ketempatnya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 12:69:6](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A69%3A6%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/ارجعوا إلى أبيكم - 12-81#Teks ayat|Yusuf 12:81]]
+  - Bentuk ayat: `إِلَىٰ`
+  - Makna pada ayat: kepada
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 12:81:2](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A81%3A2%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قال إنما أشكو - 12-86#Teks ayat|Yusuf 12:86]]
+  - Bentuk ayat: `إِلَى`
+  - Makna pada ayat: kepada
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 12:86:6](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A86%3A6%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/فلما دخلوا على - 12-99#Teks ayat|Yusuf 12:99]]
+  - Bentuk ayat: `إِلَيْهِ`
+  - Makna pada ayat: kepadanya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 12:99:6](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A99%3A6%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/ذلك من أنباء - 12-102#Teks ayat|Yusuf 12:102]]
+  - Bentuk ayat: `إِلَيْكَ ۖ`
+  - Makna pada ayat: kepadamu (Kemenag; gloss Quran.com pada token ini tidak sesuai)
+  - Fungsi gramatikal: P – preposition ; PRON – 2nd person masculine singular object pronoun ; جار ومجرور
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 2nd person masculine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 12:102:6](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A102%3A6%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قل هذه سبيلي - 12-108#Teks ayat|Yusuf 12:108]]
+  - Bentuk ayat: `إِلَى`
+  - Makna pada ayat: kepada
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 12:108:5](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A108%3A5%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وما أرسلنا من - 12-109#Teks ayat|Yusuf 12:109]]
+  - Bentuk ayat: `إِلَيْهِم`
+  - Makna pada ayat: kepada mereka
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `هِم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 12:109:8](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A109%3A8%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/المر تلك آيات - 13-1#Teks ayat|Ar-Ra'd 13:1]]
+  - Bentuk ayat: `إِلَيْكَ`
+  - Makna pada ayat: kepadamu
+  - Fungsi gramatikal: P – preposition ; PRON – 2nd person masculine singular object pronoun ; جار ومجرور
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 2nd person masculine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 13:1:7](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A1%3A7%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/له دعوة الحق - 13-14#Teks ayat|Ar-Ra'd 13:14]]
+  - Bentuk ayat: `إِلَى`
+  - Makna pada ayat: kedalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 13:14:15](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A14%3A15%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/أفمن يعلم أنما - 13-19#Teks ayat|Ar-Ra'd 13:19]]
+  - Bentuk ayat: `إِلَيْكَ`
+  - Makna pada ayat: kepadamu
+  - Fungsi gramatikal: P – preposition ; PRON – 2nd person masculine singular object pronoun ; جار ومجرور
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 2nd person masculine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 13:19:5](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A19%3A5%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/ويقول الذين كفروا - 13-27#Teks ayat|Ar-Ra'd 13:27]]
+  - Bentuk ayat: `إِلَيْهِ`
+  - Makna pada ayat: kepadaNya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 13:27:17](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A27%3A17%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/كذلك أرسلناك في - 13-30#Teks ayat|Ar-Ra'd 13:30]]
+  - Bentuk ayat: `إِلَيْكَ`
+  - Makna pada ayat: kepadamu
+  - Fungsi gramatikal: P – preposition ; PRON – 2nd person masculine singular object pronoun ; جار ومجرور
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 2nd person masculine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 13:30:14](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A30%3A14%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/كذلك أرسلناك في - 13-30#Teks ayat|Ar-Ra'd 13:30]]
+  - Bentuk ayat: `وَإِلَيْهِ`
+  - Makna pada ayat: dan kepadaNya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; P – preposition ; PRON – 3rd person masculine singular object pronoun ; الواو عاطفة ; جار ومجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – preposition ; PRON – 3rd person masculine singular object pronoun ; الواو عاطفة ; جار ومجرور`
+  - Sumber: [QAC 13:30:27](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A30%3A27%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/والذين آتيناهم الكتاب - 13-36#Teks ayat|Ar-Ra'd 13:36]]
+  - Bentuk ayat: `إِلَيْكَ ۖ`
+  - Makna pada ayat: kepadamu
+  - Fungsi gramatikal: P – preposition ; PRON – 2nd person masculine singular object pronoun ; جار ومجرور
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 2nd person masculine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 13:36:7](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A36%3A7%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/والذين آتيناهم الكتاب - 13-36#Teks ayat|Ar-Ra'd 13:36]]
+  - Bentuk ayat: `إِلَيْهِ`
+  - Makna pada ayat: kepadaNya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 13:36:22](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A36%3A22%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/والذين آتيناهم الكتاب - 13-36#Teks ayat|Ar-Ra'd 13:36]]
+  - Bentuk ayat: `وَإِلَيْهِ`
+  - Makna pada ayat: dan kepadaNya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; P – preposition ; PRON – 3rd person masculine singular object pronoun ; الواو عاطفة ; جار ومجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – preposition ; PRON – 3rd person masculine singular object pronoun ; الواو عاطفة ; جار ومجرور`
+  - Sumber: [QAC 13:36:24](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A36%3A24%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/الر كتاب أنزلناه - 14-1#Teks ayat|Ibrahim 14:1]]
+  - Bentuk ayat: `إِلَيْكَ`
+  - Makna pada ayat: kepadamu
+  - Fungsi gramatikal: P – preposition ; PRON – 2nd person masculine singular object pronoun ; جار ومجرور
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 2nd person masculine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 14:1:4](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A1%3A4%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/الر كتاب أنزلناه - 14-1#Teks ayat|Ibrahim 14:1]]
+  - Bentuk ayat: `إِلَى`
+  - Makna pada ayat: ke
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 14:1:9](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A1%3A9%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/الر كتاب أنزلناه - 14-1#Teks ayat|Ibrahim 14:1]]
+  - Bentuk ayat: `إِلَىٰ`
+  - Makna pada ayat: kepada
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 14:1:13](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A1%3A13%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/ولقد أرسلنا موسى - 14-5#Teks ayat|Ibrahim 14:5]]
+  - Bentuk ayat: `إِلَى`
+  - Makna pada ayat: kepada
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 14:5:10](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A5%3A10%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/ألم يأتكم نبأ - 14-9#Teks ayat|Ibrahim 14:9]]
+  - Bentuk ayat: `إِلَيْهِ`
+  - Makna pada ayat: kepadanya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 14:9:36](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A9%3A36%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/قالت رسلهم أفي - 14-10#Teks ayat|Ibrahim 14:10]]
+  - Bentuk ayat: `إِلَىٰ`
+  - Makna pada ayat: sampai
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 14:10:15](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A10%3A15%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/وقال الذين كفروا - 14-13#Teks ayat|Ibrahim 14:13]]
+  - Bentuk ayat: `إِلَيْهِمْ`
+  - Makna pada ayat: kepada mereka
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 14:13:13](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A13%3A13%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/ألم تر إلى - 14-28#Teks ayat|Ibrahim 14:28]]
+  - Bentuk ayat: `إِلَى`
+  - Makna pada ayat: kepada
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 14:28:3](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A28%3A3%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/وجعلوا لله أندادا - 14-30#Teks ayat|Ibrahim 14:30]]
+  - Bentuk ayat: `إِلَى`
+  - Makna pada ayat: kepada
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 14:30:11](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A30%3A11%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/ربنا إني أسكنت - 14-37#Teks ayat|Ibrahim 14:37]]
+  - Bentuk ayat: `إِلَيْهِمْ`
+  - Makna pada ayat: kepada mereka
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 14:37:21](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A37%3A21%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/مهطعين مقنعي رءوسهم - 14-43#Teks ayat|Ibrahim 14:43]]
+  - Bentuk ayat: `إِلَيْهِمْ`
+  - Makna pada ayat: kepada mereka
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 14:43:6](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A43%3A6%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/وأنذر الناس يوم - 14-44#Teks ayat|Ibrahim 14:44]]
+  - Bentuk ayat: `إِلَىٰ`
+  - Makna pada ayat: sampai
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 14:44:11](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A44%3A11%29)
 
 ## Pertanyaan terbuka
 

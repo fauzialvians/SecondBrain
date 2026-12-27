@@ -57,6 +57,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/يومئذ يتبعون الداعي - 20-108#Teks ayat|Taha 20:108]]"
   - "[[03 Al-Quran/Ayat/020 Taha/يومئذ لا تنفع - 20-109#Teks ayat|Taha 20:109]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/قل ادعوا الله - 17-110#Teks ayat|Al-Isra 17:110]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/كذلك أرسلناك في - 13-30#Teks ayat|Ar-Ra'd 13:30]]"
 cssclasses:
   - arabic-note
 ---
@@ -508,6 +509,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine singular noun ; اسم منصوب`
   - Sumber: [QAC 17:110:6](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A110%3A6%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/كذلك أرسلناك في - 13-30#Teks ayat|Ar-Ra'd 13:30]]
+  - Bentuk ayat: `بِالرَّحْمَٰنِ ۚ`
+  - Makna pada ayat: dengan yang Maha Pengasih
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine singular noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine singular noun ; جار ومجرور`
+  - Sumber: [QAC 13:30:17](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A30%3A17%29)
 
 ## Pertanyaan terbuka
 

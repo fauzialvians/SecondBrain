@@ -7,6 +7,7 @@ meaning: "harapan"
 occurrences:
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/ومن آياته يريكم - 30-24#Teks ayat|Ar-Rum 30:24]]"
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/تتجافى جنوبهم عن - 32-16#Teks ayat|As-Sajdah 32:16]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/هو الذي يريكم - 13-12#Teks ayat|Ar-Ra'd 13:12]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 32:16:8](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A16%3A8%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/هو الذي يريكم - 13-12#Teks ayat|Ar-Ra'd 13:12]]
+  - Bentuk ayat: `وَطَمَعًا`
+  - Makna pada ayat: dan harapan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 13:12:6](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A12%3A6%29)
 
 ## Pertanyaan terbuka
 

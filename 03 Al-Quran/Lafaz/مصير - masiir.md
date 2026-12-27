@@ -23,6 +23,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/قل أذلك خير - 25-15#Teks ayat|Al-Furqan 25:15]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وكأين من قرية - 22-48#Teks ayat|Al-Hajj 22:48]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وإذا تتلى عليهم - 22-72#Teks ayat|Al-Hajj 22:72]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/وجعلوا لله أندادا - 14-30#Teks ayat|Ibrahim 14:30]]"
 cssclasses:
   - arabic-note
 ---
@@ -195,6 +196,15 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative noun ; اسم مرفوع`
   - Sumber: [QAC 22:72:29](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A72%3A29%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/وجعلوا لله أندادا - 14-30#Teks ayat|Ibrahim 14:30]]
+  - Bentuk ayat: `مَصِيرَكُمْ`
+  - Makna pada ayat: tempat kembalimu
+  - Fungsi gramatikal: N – accusative noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 14:30:10](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A30%3A10%29)
 
 ## Pertanyaan terbuka
 

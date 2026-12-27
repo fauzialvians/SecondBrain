@@ -35,6 +35,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ولو شاء الله - 16-93#Teks ayat|An-Nahl 16:93]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/من كفر بالله - 16-106#Teks ayat|An-Nahl 16:106]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وعلى الذين هادوا - 16-118#Teks ayat|An-Nahl 16:118]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/لقد كان في - 12-111#Teks ayat|Yusuf 12:111]]"
 cssclasses:
   - arabic-note
 ---
@@ -300,6 +301,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; AMD – amendment particle ; الواو عاطفة ; حرف استدراك`
   - Sumber: [QAC 16:118:12](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A118%3A12%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/لقد كان في - 12-111#Teks ayat|Yusuf 12:111]]
+  - Bentuk ayat: `وَلَٰكِن`
+  - Makna pada ayat: akan tetapi
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; AMD – amendment particle ; الواو عاطفة ; حرف استدراك
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; AMD – amendment particle ; الواو عاطفة ; حرف استدراك`
+  - Sumber: [QAC 12:111:12](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A111%3A12%29)
 
 ## Pertanyaan terbuka
 

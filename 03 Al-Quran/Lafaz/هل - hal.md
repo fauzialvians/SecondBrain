@@ -68,6 +68,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وقال الذين أشركوا - 16-35#Teks ayat|An-Nahl 16:35]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ضرب الله مثلا - 16-75#Teks ayat|An-Nahl 16:75]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وضرب الله مثلا - 16-76#Teks ayat|An-Nahl 16:76]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قال هل آمنكم - 12-64#Teks ayat|Yusuf 12:64]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قال هل علمتم - 12-89#Teks ayat|Yusuf 12:89]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/قل من رب - 13-16#Teks ayat|Ar-Ra'd 13:16]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/وبرزوا لله جميعا - 14-21#Teks ayat|Ibrahim 14:21]]"
 cssclasses:
   - arabic-note
 ---
@@ -570,6 +574,42 @@ cssclasses:
   - Fungsi gramatikal: INTG – interrogative particle ; حرف استفهام
   - Morfologi QAC: `INTG – interrogative particle ; حرف استفهام`
   - Sumber: [QAC 16:76:20](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A76%3A20%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قال هل آمنكم - 12-64#Teks ayat|Yusuf 12:64]]
+  - Bentuk ayat: `هَلْ`
+  - Makna pada ayat: apakah
+  - Fungsi gramatikal: INTG – interrogative particle ; حرف استفهام
+  - Morfologi QAC: `INTG – interrogative particle ; حرف استفهام`
+  - Sumber: [QAC 12:64:2](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A64%3A2%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قال هل علمتم - 12-89#Teks ayat|Yusuf 12:89]]
+  - Bentuk ayat: `هَلْ`
+  - Makna pada ayat: apakah
+  - Fungsi gramatikal: INTG – interrogative particle ; حرف استفهام
+  - Morfologi QAC: `INTG – interrogative particle ; حرف استفهام`
+  - Sumber: [QAC 12:89:2](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A89%3A2%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/قل من رب - 13-16#Teks ayat|Ar-Ra'd 13:16]]
+  - Bentuk ayat: `هَلْ`
+  - Makna pada ayat: apakah
+  - Fungsi gramatikal: INTG – interrogative particle ; حرف استفهام
+  - Morfologi QAC: `INTG – interrogative particle ; حرف استفهام`
+  - Sumber: [QAC 13:16:20](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A16%3A20%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/قل من رب - 13-16#Teks ayat|Ar-Ra'd 13:16]]
+  - Bentuk ayat: `هَلْ`
+  - Makna pada ayat: apakah
+  - Fungsi gramatikal: INTG – interrogative particle ; حرف استفهام
+  - Morfologi QAC: `INTG – interrogative particle ; حرف استفهام`
+  - Sumber: [QAC 13:16:25](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A16%3A25%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/وبرزوا لله جميعا - 14-21#Teks ayat|Ibrahim 14:21]]
+  - Bentuk ayat: `فَهَلْ`
+  - Makna pada ayat: maka apakah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; INTG – interrogative particle ; الفاء استئنافية ; حرف استفهام
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; INTG – interrogative particle ; الفاء استئنافية ; حرف استفهام`
+  - Sumber: [QAC 14:21:12](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A21%3A12%29)
 
 ## Pertanyaan terbuka
 

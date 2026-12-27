@@ -137,6 +137,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ولا تشتروا بعهد - 16-95#Teks ayat|An-Nahl 16:95]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ولا تقولوا لما - 16-116#Teks ayat|An-Nahl 16:116]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/واصبر وما صبرك - 16-127#Teks ayat|An-Nahl 16:127]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/فإن لم تأتوني - 12-60#Teks ayat|Yusuf 12:60]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وقال يا بني لا - 12-67#Teks ayat|Yusuf 12:67]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/ولما دخلوا على - 12-69#Teks ayat|Yusuf 12:69]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/يا بني اذهبوا فتحسسوا - 12-87#Teks ayat|Yusuf 12:87]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/وقال الشيطان لما - 14-22#Teks ayat|Ibrahim 14:22]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/وآتاكم من كل - 14-34#Teks ayat|Ibrahim 14:34]]"
 cssclasses:
   - arabic-note
 ---
@@ -1313,6 +1319,52 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRO – prohibition particle ; الواو عاطفة ; حرف نهي`
   - Sumber: [QAC 16:127:9](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A127%3A9%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/فإن لم تأتوني - 12-60#Teks ayat|Yusuf 12:60]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan jangan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRO – prohibition particle ; الواو عاطفة ; حرف نهي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRO – prohibition particle ; الواو عاطفة ; حرف نهي`
+  - Sumber: [QAC 12:60:9](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A60%3A9%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وقال يا بني لا - 12-67#Teks ayat|Yusuf 12:67]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: janganlah
+  - Fungsi gramatikal: PRO – prohibition particle ; حرف نهي
+  - Morfologi QAC: `PRO – prohibition particle ; حرف نهي`
+  - Sumber: [QAC 12:67:3](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A67%3A3%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/ولما دخلوا على - 12-69#Teks ayat|Yusuf 12:69]]
+  - Bentuk ayat: `فَلَا`
+  - Makna pada ayat: maka jangan
+  - Fungsi gramatikal: REM – prefixed resumption particle ; PRO – prohibition particle ; الفاء استئنافية ; حرف نهي
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; PRO – prohibition particle ; الفاء استئنافية ; حرف نهي`
+  - Sumber: [QAC 12:69:12](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A69%3A12%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/يا بني اذهبوا فتحسسوا - 12-87#Teks ayat|Yusuf 12:87]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan jangan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRO – prohibition particle ; الواو عاطفة ; حرف نهي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRO – prohibition particle ; الواو عاطفة ; حرف نهي`
+  - Sumber: [QAC 12:87:7](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A87%3A7%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/وقال الشيطان لما - 14-22#Teks ayat|Ibrahim 14:22]]
+  - Bentuk ayat: `فَلَا`
+  - Makna pada ayat: maka jangan
+  - Fungsi gramatikal: REM – prefixed resumption particle ; PRO – prohibition particle ; الفاء استئنافية ; حرف نهي
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; PRO – prohibition particle ; الفاء استئنافية ; حرف نهي`
+  - Sumber: [QAC 14:22:24](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A22%3A24%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/وآتاكم من كل - 14-34#Teks ayat|Ibrahim 14:34]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak (dapat)
+  - Fungsi gramatikal: PRO – prohibition particle ; حرف نهي
+  - Morfologi QAC: `PRO – prohibition particle ; حرف نهي`
+  - Sumber: [QAC 14:34:10](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A34%3A10%29)
 
 ## Pertanyaan terbuka
 

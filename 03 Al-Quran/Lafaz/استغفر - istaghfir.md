@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/048 Al-Fath/سيقول لك المخلفون - 48-11#Teks ayat|Al-Fath 48:11]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/فاصبر إن وعد - 40-55#Teks ayat|Ghafir 40:55]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/إنما المؤمنون الذين - 24-62#Teks ayat|An-Nur 24:62]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قالوا يا أبانا استغفر - 12-97#Teks ayat|Yusuf 12:97]]"
 cssclasses:
   - arabic-note
 ---
@@ -86,6 +87,13 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form X) imperative verb ; الواو عاطفة ; فعل أمر`
   - Sumber: [QAC 24:62:33](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A62%3A33%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قالوا يا أبانا استغفر - 12-97#Teks ayat|Yusuf 12:97]]
+  - Bentuk ayat: `اسْتَغْفِرْ`
+  - Makna pada ayat: mohonkanlah ampunan
+  - Fungsi gramatikal: V – 2nd person masculine singular (form X) imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular (form X) imperative verb ; فعل أمر`
+  - Sumber: [QAC 12:97:3](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A97%3A3%29)
 
 ## Pertanyaan terbuka
 

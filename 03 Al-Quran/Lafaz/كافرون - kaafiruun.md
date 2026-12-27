@@ -28,6 +28,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ومن يدع مع - 23-117#Teks ayat|Al-Mu'minun 23:117]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وإذا رآك الذين - 21-36#Teks ayat|Al-Anbiya 21:36]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/يعرفون نعمت الله - 16-83#Teks ayat|An-Nahl 16:83]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/يا بني اذهبوا فتحسسوا - 12-87#Teks ayat|Yusuf 12:87]]"
 cssclasses:
   - arabic-note
 ---
@@ -231,6 +232,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
   - Sumber: [QAC 16:83:7](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A83%3A7%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/يا بني اذهبوا فتحسسوا - 12-87#Teks ayat|Yusuf 12:87]]
+  - Bentuk ayat: `الْكَافِرُونَ`
+  - Makna pada ayat: orang-orang yang kafir
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 12:87:20](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A87%3A20%29)
 
 ## Pertanyaan terbuka
 

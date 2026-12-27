@@ -39,6 +39,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ضرب الله مثلا - 16-75#Teks ayat|An-Nahl 16:75]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وضرب الله مثلا - 16-76#Teks ayat|An-Nahl 16:76]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وضرب الله مثلا - 16-112#Teks ayat|An-Nahl 16:112]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/مثل الجنة التي - 13-35#Teks ayat|Ar-Ra'd 13:35]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/مثل الذين كفروا - 14-18#Teks ayat|Ibrahim 14:18]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/ألم تر كيف - 14-24#Teks ayat|Ibrahim 14:24]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/ومثل كلمة خبيثة - 14-26#Teks ayat|Ibrahim 14:26]]"
 cssclasses:
   - arabic-note
 ---
@@ -383,6 +387,36 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 16:112:3](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A112%3A3%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/مثل الجنة التي - 13-35#Teks ayat|Ar-Ra'd 13:35]]
+  - Bentuk ayat: `۞ مَّثَلُ`
+  - Makna pada ayat: perumpamaan
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 13:35:1](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A35%3A1%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/مثل الذين كفروا - 14-18#Teks ayat|Ibrahim 14:18]]
+  - Bentuk ayat: `مَّثَلُ`
+  - Makna pada ayat: perumpamaan
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 14:18:1](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A18%3A1%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/ألم تر كيف - 14-24#Teks ayat|Ibrahim 14:24]]
+  - Bentuk ayat: `مَثَلًا`
+  - Makna pada ayat: perumpamaan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 14:24:6](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A24%3A6%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/ومثل كلمة خبيثة - 14-26#Teks ayat|Ibrahim 14:26]]
+  - Bentuk ayat: `وَمَثَلُ`
+  - Makna pada ayat: dan perumpamaan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 14:26:1](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A26%3A1%29)
 
 ## Pertanyaan terbuka
 

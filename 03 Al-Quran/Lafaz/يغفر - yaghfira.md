@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/والذي أطمع أن - 26-82#Teks ayat|Ash-Shu'ara 26:82]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/ولا يأتل أولو - 24-22#Teks ayat|An-Nur 24:22]]"
   - "[[03 Al-Quran/Ayat/020 Taha/إنا آمنا بربنا - 20-73#Teks ayat|Taha 20:73]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/قالت رسلهم أفي - 14-10#Teks ayat|Ibrahim 14:10]]"
 cssclasses:
   - arabic-note
 ---
@@ -90,6 +91,14 @@ cssclasses:
   - Imbuhan: `لِ` (segmen QAC PRP)
   - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 3rd person masculine singular imperfect verb, subjunctive mood ; اللام لام التعليل ; فعل مضارع منصوب`
   - Sumber: [QAC 20:73:4](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A73%3A4%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/قالت رسلهم أفي - 14-10#Teks ayat|Ibrahim 14:10]]
+  - Bentuk ayat: `لِيَغْفِرَ`
+  - Makna pada ayat: untuk memberi ampunan
+  - Fungsi gramatikal: PRP – prefixed particle of purpose lām ; V – 3rd person masculine singular imperfect verb, subjunctive mood ; اللام لام التعليل ; فعل مضارع منصوب
+  - Imbuhan: `لِ` (segmen QAC PRP)
+  - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 3rd person masculine singular imperfect verb, subjunctive mood ; اللام لام التعليل ; فعل مضارع منصوب`
+  - Sumber: [QAC 14:10:10](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A10%3A10%29)
 
 ## Pertanyaan terbuka
 

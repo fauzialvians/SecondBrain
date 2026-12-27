@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/ليس على الأعمى - 24-61#Teks ayat|An-Nur 24:61]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ليبين لهم الذي - 16-39#Teks ayat|An-Nahl 16:39]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ولا تكونوا كالتي - 16-92#Teks ayat|An-Nahl 16:92]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/وما أرسلنا من - 14-4#Teks ayat|Ibrahim 14:4]]"
 cssclasses:
   - arabic-note
 ---
@@ -83,6 +84,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; V – 3rd person masculine singular (form II) imperfect verb ; EMPH – emphatic suffix nūn ; الواو عاطفة ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد`
   - Sumber: [QAC 16:92:25](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A92%3A25%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/وما أرسلنا من - 14-4#Teks ayat|Ibrahim 14:4]]
+  - Bentuk ayat: `لِيُبَيِّنَ`
+  - Makna pada ayat: agar ia menjelaskan
+  - Fungsi gramatikal: PRP – prefixed particle of purpose lām ; V – 3rd person masculine singular (form II) imperfect verb, subjunctive mood ; اللام لام التعليل ; فعل مضارع منصوب
+  - Imbuhan: `لِ` (segmen QAC PRP)
+  - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 3rd person masculine singular (form II) imperfect verb, subjunctive mood ; اللام لام التعليل ; فعل مضارع منصوب`
+  - Sumber: [QAC 14:4:8](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A4%3A8%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "lalai"
 occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/وقل الحمد لله - 27-93#Teks ayat|An-Naml 27:93]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/ولا تحسبن الله - 14-42#Teks ayat|Ibrahim 14:42]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine indefinite active participle ; جار ومجرور`
   - Sumber: [QAC 27:93:9](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A93%3A9%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/ولا تحسبن الله - 14-42#Teks ayat|Ibrahim 14:42]]
+  - Bentuk ayat: `غَافِلًا`
+  - Makna pada ayat: lalai
+  - Fungsi gramatikal: N – accusative masculine indefinite active participle ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite active participle ; اسم منصوب`
+  - Sumber: [QAC 14:42:4](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A42%3A4%29)
 
 ## Pertanyaan terbuka
 

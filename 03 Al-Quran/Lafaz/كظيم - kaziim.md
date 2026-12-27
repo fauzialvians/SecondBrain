@@ -7,6 +7,7 @@ meaning: "yang menahan marah"
 occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وإذا بشر أحدهم - 43-17#Teks ayat|Az-Zukhruf 43:17]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وإذا بشر أحدهم - 16-58#Teks ayat|An-Nahl 16:58]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وتولى عنهم وقال - 12-84#Teks ayat|Yusuf 12:84]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 16:58:9](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A58%3A9%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وتولى عنهم وقال - 12-84#Teks ayat|Yusuf 12:84]]
+  - Bentuk ayat: `كَظِيمٌ`
+  - Makna pada ayat: orang yang menahan marah
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 12:84:12](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A84%3A12%29)
 
 ## Pertanyaan terbuka
 

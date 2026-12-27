@@ -33,6 +33,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/ادخلوها بسلام آمنين - 15-46#Teks ayat|Al-Hijr 15:46]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/إذ دخلوا عليه - 15-52#Teks ayat|Al-Hijr 15:52]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/الذين تتوفاهم الملائكة - 16-32#Teks ayat|An-Nahl 16:32]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/سلام عليكم بما - 13-24#Teks ayat|Ar-Ra'd 13:24]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/وأدخل الذين آمنوا - 14-23#Teks ayat|Ibrahim 14:23]]"
 cssclasses:
   - arabic-note
 ---
@@ -306,6 +308,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 16:32:6](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A32%3A6%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/سلام عليكم بما - 13-24#Teks ayat|Ar-Ra'd 13:24]]
+  - Bentuk ayat: `سَلَامٌ`
+  - Makna pada ayat: keselamatan
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 13:24:1](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A24%3A1%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/وأدخل الذين آمنوا - 14-23#Teks ayat|Ibrahim 14:23]]
+  - Bentuk ayat: `سَلَامٌ`
+  - Makna pada ayat: salam/sejahtera
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 14:23:17](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A23%3A17%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "penjelasan yang terperinci"
 occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وجعلنا الليل والنهار - 17-12#Teks ayat|Al-Isra 17:12]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/لقد كان في - 12-111#Teks ayat|Yusuf 12:111]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite (form II) verbal noun ; اسم منصوب`
   - Sumber: [QAC 17:12:23](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A12%3A23%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/لقد كان في - 12-111#Teks ayat|Yusuf 12:111]]
+  - Bentuk ayat: `وَتَفْصِيلَ`
+  - Makna pada ayat: dan menjelaskan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine (form II) verbal noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine (form II) verbal noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 12:111:17](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A111%3A17%29)
 
 ## Pertanyaan terbuka
 

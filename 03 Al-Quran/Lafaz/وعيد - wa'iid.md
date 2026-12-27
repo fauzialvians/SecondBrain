@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/050 Qaf/قال لا تختصموا - 50-28#Teks ayat|Qaf 50:28]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/نحن أعلم بما - 50-45#Teks ayat|Qaf 50:45]]"
   - "[[03 Al-Quran/Ayat/020 Taha/وكذلك أنزلناه قرآنا - 20-113#Teks ayat|Taha 20:113]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/ولنسكننكم الأرض من - 14-14#Teks ayat|Ibrahim 14:14]]"
 cssclasses:
   - arabic-note
 ---
@@ -77,6 +78,15 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 20:113:8](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A113%3A8%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/ولنسكننكم الأرض من - 14-14#Teks ayat|Ibrahim 14:14]]
+  - Bentuk ayat: `وَعِيدِ`
+  - Makna pada ayat: ancamanKu
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم منصوب والياء المحذوفة ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (pronomina terikat; ya’ tidak tertulis pada token)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم منصوب والياء المحذوفة ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 14:14:10](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A14%3A10%29)
 
 ## Pertanyaan terbuka
 

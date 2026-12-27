@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال إنك لن - 18-67#Teks ayat|Al-Kahf 18:67]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال ألم أقل - 18-72#Teks ayat|Al-Kahf 18:72]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/واصبر وما صبرك - 16-127#Teks ayat|An-Nahl 16:127]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قال بل سولت - 12-83#Teks ayat|Yusuf 12:83]]"
 cssclasses:
   - arabic-note
 ---
@@ -112,6 +113,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 16:127:3](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A127%3A3%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قال بل سولت - 12-83#Teks ayat|Yusuf 12:83]]
+  - Bentuk ayat: `فَصَبْرٌ`
+  - Makna pada ayat: maka kesabaran
+  - Fungsi gramatikal: REM – prefixed resumption particle ; N – nominative masculine indefinite noun ; الفاء استئنافية ; اسم مرفوع
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; N – nominative masculine indefinite noun ; الفاء استئنافية ; اسم مرفوع`
+  - Sumber: [QAC 12:83:7](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A83%3A7%29)
 
 ## Pertanyaan terbuka
 

@@ -77,6 +77,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/يا أيها الذين آمنوا - 22-77#Teks ayat|Al-Hajj 22:77]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/وقالوا يا أيها الذي - 15-6#Teks ayat|Al-Hijr 15:6]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/قال فما خطبكم - 15-57#Teks ayat|Al-Hijr 15:57]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قالوا يا أيها العزيز - 12-78#Teks ayat|Yusuf 12:78]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/فلما دخلوا عليه - 12-88#Teks ayat|Yusuf 12:88]]"
 cssclasses:
   - arabic-note
 ---
@@ -675,6 +677,22 @@ cssclasses:
   - Fungsi gramatikal: N – nominative noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative noun ; اسم مرفوع`
   - Sumber: [QAC 15:57:4](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A57%3A4%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قالوا يا أيها العزيز - 12-78#Teks ayat|Yusuf 12:78]]
+  - Bentuk ayat: `يَا أَيُّهَا`
+  - Makna pada ayat: wahai
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – nominative noun ; أداة نداء ; اسم مرفوع
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – nominative noun ; أداة نداء ; اسم مرفوع`
+  - Sumber: [QAC 12:78:2](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A78%3A2%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/فلما دخلوا عليه - 12-88#Teks ayat|Yusuf 12:88]]
+  - Bentuk ayat: `يَا أَيُّهَا`
+  - Makna pada ayat: hai
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – nominative noun ; أداة نداء ; اسم مرفوع
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – nominative noun ; أداة نداء ; اسم مرفوع`
+  - Sumber: [QAC 12:88:5](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A88%3A5%29)
 
 ## Pertanyaan terbuka
 

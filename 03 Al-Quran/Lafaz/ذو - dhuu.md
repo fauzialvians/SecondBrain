@@ -32,6 +32,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/قل لو كان - 17-42#Teks ayat|Al-Isra 17:42]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وربك الغفور ذو - 18-58#Teks ayat|Al-Kahf 18:58]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/إن الله يأمر - 16-90#Teks ayat|An-Nahl 16:90]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/ولما دخلوا من - 12-68#Teks ayat|Yusuf 12:68]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/فبدأ بأوعيتهم قبل - 12-76#Teks ayat|Yusuf 12:76]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/ويستعجلونك بالسيئة قبل - 13-6#Teks ayat|Ar-Ra'd 13:6]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/ربنا إني أسكنت - 14-37#Teks ayat|Ibrahim 14:37]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/فلا تحسبن الله - 14-47#Teks ayat|Ibrahim 14:47]]"
 cssclasses:
   - arabic-note
 ---
@@ -275,6 +280,45 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
   - Sumber: [QAC 16:90:7](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A90%3A7%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/ولما دخلوا من - 12-68#Teks ayat|Yusuf 12:68]]
+  - Bentuk ayat: `لَذُو`
+  - Makna pada ayat: sungguh mempunyai
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – nominative masculine singular noun ; اللام لام التوكيد ; اسم مرفوع
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine singular noun ; اللام لام التوكيد ; اسم مرفوع`
+  - Sumber: [QAC 12:68:22](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A68%3A22%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/فبدأ بأوعيتهم قبل - 12-76#Teks ayat|Yusuf 12:76]]
+  - Bentuk ayat: `ذِي`
+  - Makna pada ayat: memiliki
+  - Fungsi gramatikal: N – genitive masculine singular noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine singular noun ; اسم مجرور`
+  - Sumber: [QAC 12:76:31](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A76%3A31%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/ويستعجلونك بالسيئة قبل - 13-6#Teks ayat|Ar-Ra'd 13:6]]
+  - Bentuk ayat: `لَذُو`
+  - Makna pada ayat: sungguh mempunyai
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – nominative masculine singular noun ; اللام لام التوكيد ; اسم مرفوع
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine singular noun ; اللام لام التوكيد ; اسم مرفوع`
+  - Sumber: [QAC 13:6:12](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A6%3A12%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/ربنا إني أسكنت - 14-37#Teks ayat|Ibrahim 14:37]]
+  - Bentuk ayat: `ذِي`
+  - Makna pada ayat: mempunyai
+  - Fungsi gramatikal: N – accusative masculine singular noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine singular noun ; اسم منصوب`
+  - Sumber: [QAC 14:37:8](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A37%3A8%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/فلا تحسبن الله - 14-47#Teks ayat|Ibrahim 14:47]]
+  - Bentuk ayat: `ذُو`
+  - Makna pada ayat: mempunyai
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 14:47:10](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A47%3A10%29)
 
 ## Pertanyaan terbuka
 

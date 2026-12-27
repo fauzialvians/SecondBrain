@@ -7,6 +7,7 @@ meaning: "yang terikat"
 occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/وآخرين مقرنين في - 38-38#Teks ayat|Sad 38:38]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/وإذا ألقوا منها - 25-13#Teks ayat|Al-Furqan 25:13]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/وترى المجرمين يومئذ - 14-49#Teks ayat|Ibrahim 14:49]]"
 cssclasses:
   - arabic-note
 ---
@@ -47,6 +48,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural (form II) passive participle ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural (form II) passive participle ; اسم منصوب`
   - Sumber: [QAC 25:13:6](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A13%3A6%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/وترى المجرمين يومئذ - 14-49#Teks ayat|Ibrahim 14:49]]
+  - Bentuk ayat: `مُّقَرَّنِينَ`
+  - Makna pada ayat: mereka bersama-sama
+  - Fungsi gramatikal: N – accusative masculine plural (form II) passive participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural (form II) passive participle ; اسم منصوب`
+  - Sumber: [QAC 14:49:4](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A49%3A4%29)
 
 ## Pertanyaan terbuka
 

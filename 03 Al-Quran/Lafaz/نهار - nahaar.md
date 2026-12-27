@@ -38,6 +38,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/فاصبر على ما - 20-130#Teks ayat|Taha 20:130]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وجعلنا الليل والنهار - 17-12#Teks ayat|Al-Isra 17:12]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وسخر لكم الليل - 16-12#Teks ayat|An-Nahl 16:12]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/وهو الذي مد - 13-3#Teks ayat|Ar-Ra'd 13:3]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/سواء منكم من - 13-10#Teks ayat|Ar-Ra'd 13:10]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/وسخر لكم الشمس - 14-33#Teks ayat|Ibrahim 14:33]]"
 cssclasses:
   - arabic-note
 ---
@@ -378,6 +381,30 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 16:12:4](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A12%3A4%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/وهو الذي مد - 13-3#Teks ayat|Ar-Ra'd 13:3]]
+  - Bentuk ayat: `النَّهَارَ ۚ`
+  - Makna pada ayat: siang
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 13:3:18](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A3%3A18%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/سواء منكم من - 13-10#Teks ayat|Ar-Ra'd 13:10]]
+  - Bentuk ayat: `بِالنَّهَارِ`
+  - Makna pada ayat: disiang hari
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 13:10:14](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A10%3A14%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/وسخر لكم الشمس - 14-33#Teks ayat|Ibrahim 14:33]]
+  - Bentuk ayat: `وَالنَّهَارَ`
+  - Makna pada ayat: dan siang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 14:33:9](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A33%3A9%29)
 
 ## Pertanyaan terbuka
 

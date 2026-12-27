@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/الذين يجادلون في - 40-35#Teks ayat|Ghafir 40:35]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/وبرا بوالديه ولم - 19-14#Teks ayat|Maryam 19:14]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/وبرا بوالدتي ولم - 19-32#Teks ayat|Maryam 19:32]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/واستفتحوا وخاب كل - 14-15#Teks ayat|Ibrahim 14:15]]"
 cssclasses:
   - arabic-note
 ---
@@ -78,6 +79,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
   - Sumber: [QAC 19:32:5](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A32%3A5%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/واستفتحوا وخاب كل - 14-15#Teks ayat|Ibrahim 14:15]]
+  - Bentuk ayat: `جَبَّارٍ`
+  - Makna pada ayat: orang yang sewenang-wenang
+  - Fungsi gramatikal: ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
+  - Sumber: [QAC 14:15:4](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A15%3A4%29)
 
 ## Pertanyaan terbuka
 

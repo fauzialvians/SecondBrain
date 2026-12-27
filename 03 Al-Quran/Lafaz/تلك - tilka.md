@@ -26,6 +26,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/وما تلك بيمينك - 20-17#Teks ayat|Taha 20:17]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وتلك القرى أهلكناهم - 18-59#Teks ayat|Al-Kahf 18:59]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/الر تلك آيات - 15-1#Teks ayat|Al-Hijr 15:1]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/المر تلك آيات - 13-1#Teks ayat|Ar-Ra'd 13:1]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/مثل الجنة التي - 13-35#Teks ayat|Ar-Ra'd 13:35]]"
 cssclasses:
   - arabic-note
 ---
@@ -209,6 +211,20 @@ cssclasses:
   - Fungsi gramatikal: DEM – feminine singular demonstrative pronoun ; اسم اشارة
   - Morfologi QAC: `DEM – feminine singular demonstrative pronoun ; اسم اشارة`
   - Sumber: [QAC 15:1:2](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A1%3A2%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/المر تلك آيات - 13-1#Teks ayat|Ar-Ra'd 13:1]]
+  - Bentuk ayat: `تِلْكَ`
+  - Makna pada ayat: ini
+  - Fungsi gramatikal: DEM – feminine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – feminine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 13:1:2](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A1%3A2%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/مثل الجنة التي - 13-35#Teks ayat|Ar-Ra'd 13:35]]
+  - Bentuk ayat: `تِلْكَ`
+  - Makna pada ayat: itulah
+  - Fungsi gramatikal: DEM – feminine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – feminine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 13:35:13](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A35%3A13%29)
 
 ## Pertanyaan terbuka
 

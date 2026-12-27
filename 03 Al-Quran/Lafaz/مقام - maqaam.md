@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/قال عفريت من - 27-39#Teks ayat|An-Naml 27:39]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/وإذا تتلى عليهم - 19-73#Teks ayat|Maryam 19:73]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/ومن الليل فتهجد - 17-79#Teks ayat|Al-Isra 17:79]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/ولنسكننكم الأرض من - 14-14#Teks ayat|Ibrahim 14:14]]"
 cssclasses:
   - arabic-note
 ---
@@ -114,6 +115,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 17:79:11](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A79%3A11%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/ولنسكننكم الأرض من - 14-14#Teks ayat|Ibrahim 14:14]]
+  - Bentuk ayat: `مَقَامِي`
+  - Makna pada ayat: hadiratKu
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم منصوب والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم منصوب والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 14:14:8](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A14%3A8%29)
 
 ## Pertanyaan terbuka
 

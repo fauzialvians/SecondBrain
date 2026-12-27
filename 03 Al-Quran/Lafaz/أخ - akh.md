@@ -24,6 +24,17 @@ occurrences:
   - "[[03 Al-Quran/Ayat/019 Maryam/ووهبنا له من - 19-53#Teks ayat|Maryam 19:53]]"
   - "[[03 Al-Quran/Ayat/020 Taha/هارون أخي - 20-30#Teks ayat|Taha 20:30]]"
   - "[[03 Al-Quran/Ayat/020 Taha/اذهب أنت وأخوك - 20-42#Teks ayat|Taha 20:42]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/ولما جهزهم بجهازهم - 12-59#Teks ayat|Yusuf 12:59]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/فلما رجعوا إلى - 12-63#Teks ayat|Yusuf 12:63]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قال هل آمنكم - 12-64#Teks ayat|Yusuf 12:64]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/ولما فتحوا متاعهم - 12-65#Teks ayat|Yusuf 12:65]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/ولما دخلوا على - 12-69#Teks ayat|Yusuf 12:69]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/فلما جهزهم بجهازهم - 12-70#Teks ayat|Yusuf 12:70]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/فبدأ بأوعيتهم قبل - 12-76#Teks ayat|Yusuf 12:76]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قالوا إن يسرق - 12-77#Teks ayat|Yusuf 12:77]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/يا بني اذهبوا فتحسسوا - 12-87#Teks ayat|Yusuf 12:87]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قال هل علمتم - 12-89#Teks ayat|Yusuf 12:89]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قالوا أإنك لأنت - 12-90#Teks ayat|Yusuf 12:90]]"
 cssclasses:
   - arabic-note
 ---
@@ -220,6 +231,131 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine singular noun ; PRON – 2nd person masculine singular possessive pronoun ; الواو عاطفة ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 20:42:3](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A42%3A3%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/ولما جهزهم بجهازهم - 12-59#Teks ayat|Yusuf 12:59]]
+  - Bentuk ayat: `بِأَخٍ`
+  - Makna pada ayat: saudara
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine singular indefinite noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine singular indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 12:59:6](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A59%3A6%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/فلما رجعوا إلى - 12-63#Teks ayat|Yusuf 12:63]]
+  - Bentuk ayat: `أَخَانَا`
+  - Makna pada ayat: saudara kami
+  - Fungsi gramatikal: N – nominative masculine singular noun ; PRON – 1st person plural possessive pronoun ; اسم مرفوع و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine singular noun ; PRON – 1st person plural possessive pronoun ; اسم مرفوع و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 12:63:12](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A63%3A12%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قال هل آمنكم - 12-64#Teks ayat|Yusuf 12:64]]
+  - Bentuk ayat: `أَخِيهِ`
+  - Makna pada ayat: saudaranya
+  - Fungsi gramatikal: N – genitive masculine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 12:64:9](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A64%3A9%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/ولما فتحوا متاعهم - 12-65#Teks ayat|Yusuf 12:65]]
+  - Bentuk ayat: `أَخَانَا`
+  - Makna pada ayat: saudara kami
+  - Fungsi gramatikal: N – nominative masculine singular noun ; PRON – 1st person plural possessive pronoun ; اسم مرفوع و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine singular noun ; PRON – 1st person plural possessive pronoun ; اسم مرفوع و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 12:65:19](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A65%3A19%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/ولما دخلوا على - 12-69#Teks ayat|Yusuf 12:69]]
+  - Bentuk ayat: `أَخَاهُ ۖ`
+  - Makna pada ayat: saudaranya
+  - Fungsi gramatikal: N – nominative masculine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 12:69:7](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A69%3A7%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/ولما دخلوا على - 12-69#Teks ayat|Yusuf 12:69]]
+  - Bentuk ayat: `أَخُوكَ`
+  - Makna pada ayat: saudaramu
+  - Fungsi gramatikal: N – nominative masculine singular noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine singular noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 12:69:11](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A69%3A11%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/فلما جهزهم بجهازهم - 12-70#Teks ayat|Yusuf 12:70]]
+  - Bentuk ayat: `أَخِيهِ`
+  - Makna pada ayat: saudaranya
+  - Fungsi gramatikal: N – genitive masculine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 12:70:8](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A70%3A8%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/فبدأ بأوعيتهم قبل - 12-76#Teks ayat|Yusuf 12:76]]
+  - Bentuk ayat: `أَخِيهِ`
+  - Makna pada ayat: saudaranya
+  - Fungsi gramatikal: N – genitive masculine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 12:76:5](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A76%3A5%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/فبدأ بأوعيتهم قبل - 12-76#Teks ayat|Yusuf 12:76]]
+  - Bentuk ayat: `أَخِيهِ ۚ`
+  - Makna pada ayat: saudaranya
+  - Fungsi gramatikal: N – genitive masculine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 12:76:10](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A76%3A10%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/فبدأ بأوعيتهم قبل - 12-76#Teks ayat|Yusuf 12:76]]
+  - Bentuk ayat: `أَخَاهُ`
+  - Makna pada ayat: saudaranya
+  - Fungsi gramatikal: N – nominative masculine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 12:76:17](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A76%3A17%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قالوا إن يسرق - 12-77#Teks ayat|Yusuf 12:77]]
+  - Bentuk ayat: `أَخٌ`
+  - Makna pada ayat: saudara
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 12:77:6](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A77%3A6%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/يا بني اذهبوا فتحسسوا - 12-87#Teks ayat|Yusuf 12:87]]
+  - Bentuk ayat: `وَأَخِيهِ`
+  - Makna pada ayat: dan saudaranya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; الواو عاطفة ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; الواو عاطفة ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 12:87:6](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A87%3A6%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قال هل علمتم - 12-89#Teks ayat|Yusuf 12:89]]
+  - Bentuk ayat: `وَأَخِيهِ`
+  - Makna pada ayat: dan saudaranya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; الواو عاطفة ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; الواو عاطفة ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 12:89:7](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A89%3A7%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قالوا أإنك لأنت - 12-90#Teks ayat|Yusuf 12:90]]
+  - Bentuk ayat: `أَخِي ۖ`
+  - Makna pada ayat: saudaraku
+  - Fungsi gramatikal: N – nominative masculine singular noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine singular noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 12:90:9](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A90%3A9%29)
 
 ## Pertanyaan terbuka
 

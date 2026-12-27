@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/أتتركون في ما - 26-146#Teks ayat|Ash-Shu'ara 26:146]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/ادخلوها بسلام آمنين - 15-46#Teks ayat|Al-Hijr 15:46]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/وكانوا ينحتون من - 15-82#Teks ayat|Al-Hijr 15:82]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/فلما دخلوا على - 12-99#Teks ayat|Yusuf 12:99]]"
 cssclasses:
   - arabic-note
 ---
@@ -104,6 +105,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
   - Sumber: [QAC 15:82:6](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A82%3A6%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/فلما دخلوا على - 12-99#Teks ayat|Yusuf 12:99]]
+  - Bentuk ayat: `آمِنِينَ`
+  - Makna pada ayat: keadaan aman
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 12:99:14](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A99%3A14%29)
 
 ## Pertanyaan terbuka
 

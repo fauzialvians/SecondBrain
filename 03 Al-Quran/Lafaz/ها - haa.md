@@ -66,6 +66,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/إنا جعلنا ما - 18-7#Teks ayat|Al-Kahf 18:7]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/وما أهلكنا من - 15-4#Teks ayat|Al-Hijr 15:4]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/لها سبعة أبواب - 15-44#Teks ayat|Al-Hijr 15:44]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/ويسبح الرعد بحمده - 13-13#Teks ayat|Ar-Ra'd 13:13]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/ومثل كلمة خبيثة - 14-26#Teks ayat|Ibrahim 14:26]]"
 cssclasses:
   - arabic-note
 ---
@@ -597,6 +599,22 @@ cssclasses:
   - Imbuhan: `لَ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person feminine singular personal pronoun ; جار ومجرور`
   - Sumber: [QAC 15:44:1](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A44%3A1%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/ويسبح الرعد بحمده - 13-13#Teks ayat|Ar-Ra'd 13:13]]
+  - Bentuk ayat: `بِهَا`
+  - Makna pada ayat: dengannya
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person feminine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person feminine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 13:13:10](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A13%3A10%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/ومثل كلمة خبيثة - 14-26#Teks ayat|Ibrahim 14:26]]
+  - Bentuk ayat: `لَهَا`
+  - Makna pada ayat: baginya
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person feminine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person feminine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 14:26:11](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A26%3A11%29)
 
 ## Pertanyaan terbuka
 

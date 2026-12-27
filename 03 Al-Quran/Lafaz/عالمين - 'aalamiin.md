@@ -50,6 +50,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/والتي أحصنت فرجها - 21-91#Teks ayat|Al-Anbiya 21:91]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وما أرسلناك إلا - 21-107#Teks ayat|Al-Anbiya 21:107]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/قالوا أولم ننهك - 15-70#Teks ayat|Al-Hijr 15:70]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وما تسألهم عليه - 12-104#Teks ayat|Yusuf 12:104]]"
 cssclasses:
   - arabic-note
 ---
@@ -437,6 +438,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
   - Sumber: [QAC 15:70:5](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A70%3A5%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وما تسألهم عليه - 12-104#Teks ayat|Yusuf 12:104]]
+  - Bentuk ayat: `لِّلْعَالَمِينَ`
+  - Makna pada ayat: bagi semesta alam
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور
+  - Imbuhan: `لِّ` (huruf jar prefiks), `لْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور`
+  - Sumber: [QAC 12:104:10](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A104%3A10%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,8 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "terang-terangan"
 occurrences:
   - "[[03 Al-Quran/Ayat/035 Fatir/إن الذين يتلون - 35-29#Teks ayat|Fatir 35:29]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/والذين صبروا ابتغاء - 13-22#Teks ayat|Ar-Ra'd 13:22]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/قل لعبادي الذين - 14-31#Teks ayat|Ibrahim 14:31]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +43,24 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative feminine indefinite noun ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 35:29:12](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A29%3A12%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/والذين صبروا ابتغاء - 13-22#Teks ayat|Ar-Ra'd 13:22]]
+  - Bentuk ayat: `وَعَلَانِيَةً`
+  - Makna pada ayat: dan terang-terangan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative feminine indefinite noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative feminine indefinite noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 13:22:12](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A22%3A12%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/قل لعبادي الذين - 14-31#Teks ayat|Ibrahim 14:31]]
+  - Bentuk ayat: `وَعَلَانِيَةً`
+  - Makna pada ayat: dan terang-terangan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative feminine indefinite noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative feminine indefinite noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 14:31:11](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A31%3A11%29)
 
 ## Pertanyaan terbuka
 

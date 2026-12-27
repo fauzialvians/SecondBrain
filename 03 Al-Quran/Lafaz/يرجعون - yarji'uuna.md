@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/اذهب بكتابي هذا - 27-28#Teks ayat|An-Naml 27:28]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/فجعلهم جذاذا إلا - 21-58#Teks ayat|Al-Anbiya 21:58]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وحرام على قرية - 21-95#Teks ayat|Al-Anbiya 21:95]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وقال لفتيانه اجعلوا - 12-62#Teks ayat|Yusuf 12:62]]"
 cssclasses:
   - arabic-note
 ---
@@ -130,6 +131,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 21:95:7](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A95%3A7%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وقال لفتيانه اجعلوا - 12-62#Teks ayat|Yusuf 12:62]]
+  - Bentuk ayat: `يَرْجِعُونَ`
+  - Makna pada ayat: mereka kembali
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 12:62:14](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A62%3A14%29)
 
 ## Pertanyaan terbuka
 

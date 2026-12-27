@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/019 Maryam/فإنما يسرناه بلسانك - 19-97#Teks ayat|Maryam 19:97]]"
   - "[[03 Al-Quran/Ayat/020 Taha/واحلل عقدة من - 20-27#Teks ayat|Taha 20:27]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ولقد نعلم أنهم - 16-103#Teks ayat|An-Nahl 16:103]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/وما أرسلنا من - 14-4#Teks ayat|Ibrahim 14:4]]"
 cssclasses:
   - arabic-note
 ---
@@ -152,6 +153,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun → Language ; اسم مرفوع`
   - Sumber: [QAC 16:103:14](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A103%3A14%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/وما أرسلنا من - 14-4#Teks ayat|Ibrahim 14:4]]
+  - Bentuk ayat: `بِلِسَانِ`
+  - Makna pada ayat: dengan lisan/bahasa
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun → Language ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun → Language ; جار ومجرور`
+  - Sumber: [QAC 14:4:6](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A4%3A6%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,7 @@ meaning: "kamu mendekati"
 occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/ولا تقربوا الزنا - 17-32#Teks ayat|Al-Isra 17:32]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/ولا تقربوا مال - 17-34#Teks ayat|Al-Isra 17:34]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/فإن لم تأتوني - 12-60#Teks ayat|Yusuf 12:60]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,15 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 17:34:2](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A34%3A2%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/فإن لم تأتوني - 12-60#Teks ayat|Yusuf 12:60]]
+  - Bentuk ayat: `تَقْرَبُونِ`
+  - Makna pada ayat: kamu mendekatiku
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; PRON – 1st person singular object pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل والياء المحذوفة ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `و` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `نِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; PRON – 1st person singular object pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل والياء المحذوفة ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 12:60:10](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A60%3A10%29)
 
 ## Pertanyaan terbuka
 

@@ -12,6 +12,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ينبت لكم به - 16-11#Teks ayat|An-Nahl 16:11]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ومن ثمرات النخيل - 16-67#Teks ayat|An-Nahl 16:67]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ثم كلي من - 16-69#Teks ayat|An-Nahl 16:69]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/وهو الذي مد - 13-3#Teks ayat|Ar-Ra'd 13:3]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/الله الذي خلق - 14-32#Teks ayat|Ibrahim 14:32]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/ربنا إني أسكنت - 14-37#Teks ayat|Ibrahim 14:37]]"
 cssclasses:
   - arabic-note
 ---
@@ -92,6 +95,30 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
   - Sumber: [QAC 16:69:5](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A69%3A5%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/وهو الذي مد - 13-3#Teks ayat|Ar-Ra'd 13:3]]
+  - Bentuk ayat: `الثَّمَرَاتِ`
+  - Makna pada ayat: buah-buahan
+  - Fungsi gramatikal: N – genitive feminine plural noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
+  - Sumber: [QAC 13:3:11](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A3%3A11%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/الله الذي خلق - 14-32#Teks ayat|Ibrahim 14:32]]
+  - Bentuk ayat: `الثَّمَرَاتِ`
+  - Makna pada ayat: buah-buahan
+  - Fungsi gramatikal: N – genitive feminine plural noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
+  - Sumber: [QAC 14:32:13](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A32%3A13%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/ربنا إني أسكنت - 14-37#Teks ayat|Ibrahim 14:37]]
+  - Bentuk ayat: `الثَّمَرَاتِ`
+  - Makna pada ayat: buah-buahan
+  - Fungsi gramatikal: N – genitive feminine plural noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
+  - Sumber: [QAC 14:37:24](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A37%3A24%29)
 
 ## Pertanyaan terbuka
 

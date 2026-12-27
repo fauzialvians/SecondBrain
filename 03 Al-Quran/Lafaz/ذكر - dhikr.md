@@ -68,6 +68,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/إنا نحن نزلنا - 15-9#Teks ayat|Al-Hijr 15:9]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وما أرسلنا من - 16-43#Teks ayat|An-Nahl 16:43]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/بالبينات والزبر وأنزلنا - 16-44#Teks ayat|An-Nahl 16:44]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وما تسألهم عليه - 12-104#Teks ayat|Yusuf 12:104]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/الذين آمنوا وتطمئن - 13-28#Teks ayat|Ar-Ra'd 13:28]]"
 cssclasses:
   - arabic-note
 ---
@@ -626,6 +628,30 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine verbal noun ; اسم منصوب`
   - Sumber: [QAC 16:44:5](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A44%3A5%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وما تسألهم عليه - 12-104#Teks ayat|Yusuf 12:104]]
+  - Bentuk ayat: `ذِكْرٌ`
+  - Makna pada ayat: pelajaran/peringatan
+  - Fungsi gramatikal: N – nominative masculine indefinite verbal noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite verbal noun ; اسم مرفوع`
+  - Sumber: [QAC 12:104:9](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A104%3A9%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/الذين آمنوا وتطمئن - 13-28#Teks ayat|Ar-Ra'd 13:28]]
+  - Bentuk ayat: `بِذِكْرِ`
+  - Makna pada ayat: dengan mengingat
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine verbal noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine verbal noun ; جار ومجرور`
+  - Sumber: [QAC 13:28:5](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A28%3A5%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/الذين آمنوا وتطمئن - 13-28#Teks ayat|Ar-Ra'd 13:28]]
+  - Bentuk ayat: `بِذِكْرِ`
+  - Makna pada ayat: dengan mengingat
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine verbal noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine verbal noun ; جار ومجرور`
+  - Sumber: [QAC 13:28:8](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A28%3A8%29)
 
 ## Pertanyaan terbuka
 

@@ -9,6 +9,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وما كان لبشر - 42-51#Teks ayat|Ash-Shuraa 42:51]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/من ورائهم جهنم - 45-10#Teks ayat|Al-Jathiyah 45:10]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/لعلي أعمل صالحا - 23-100#Teks ayat|Al-Mu'minun 23:100]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/من ورائه جهنم - 14-16#Teks ayat|Ibrahim 14:16]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/يتجرعه ولا يكاد - 14-17#Teks ayat|Ibrahim 14:17]]"
 cssclasses:
   - arabic-note
 ---
@@ -73,7 +75,28 @@ cssclasses:
   - Morfologi QAC: `N – genitive noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 23:100:12](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A100%3A12%29)
 
+- [[03 Al-Quran/Ayat/014 Ibrahim/من ورائه جهنم - 14-16#Teks ayat|Ibrahim 14:16]]
+  - Bentuk ayat: `وَرَائِهِ`
+  - Makna pada ayat: belakangnya
+  - Fungsi gramatikal: N – genitive noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 14:16:2](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A16%3A2%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/يتجرعه ولا يكاد - 14-17#Teks ayat|Ibrahim 14:17]]
+  - Bentuk ayat: `وَرَائِهِ`
+  - Makna pada ayat: belakangnya
+  - Fungsi gramatikal: N – genitive noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 14:17:14](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A17%3A14%29)
+
 ## Pertanyaan terbuka
+
+- Gloss Quran.com untuk `وَرَائِهِ` (14:16:2) adalah “belakangnya”, sedangkan terjemahan Kemenag memakai “di hadapannya”. Perlu dibandingkan dengan rujukan leksikal.
+- Gloss Quran.com untuk `وَرَائِهِ` (14:17:14) adalah “belakangnya”, sedangkan terjemahan Kemenag memakai “di hadapannya”. Perlu dibandingkan dengan rujukan leksikal.
 
 ## Tautan
 

@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/فاطر السماوات والأرض - 42-11#Teks ayat|Ash-Shuraa 42:11]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/قل اللهم فاطر - 39-46#Teks ayat|Az-Zumar 39:46]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/الحمد لله فاطر - 35-1#Teks ayat|Fatir 35:1]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/رب قد آتيتني - 12-101#Teks ayat|Yusuf 12:101]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/قالت رسلهم أفي - 14-10#Teks ayat|Ibrahim 14:10]]"
 cssclasses:
   - arabic-note
 ---
@@ -55,6 +57,20 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine active participle ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine active participle ; اسم مجرور`
   - Sumber: [QAC 35:1:3](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A1%3A3%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/رب قد آتيتني - 12-101#Teks ayat|Yusuf 12:101]]
+  - Bentuk ayat: `فَاطِرَ`
+  - Makna pada ayat: Pencipta
+  - Fungsi gramatikal: N – accusative masculine active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine active participle ; اسم منصوب`
+  - Sumber: [QAC 12:101:10](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A101%3A10%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/قالت رسلهم أفي - 14-10#Teks ayat|Ibrahim 14:10]]
+  - Bentuk ayat: `فَاطِرِ`
+  - Makna pada ayat: Pencipta
+  - Fungsi gramatikal: N – genitive masculine active participle ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine active participle ; اسم مجرور`
+  - Sumber: [QAC 14:10:6](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A10%3A6%29)
 
 ## Pertanyaan terbuka
 

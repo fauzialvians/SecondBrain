@@ -9,6 +9,10 @@
 
 ## Peta
 
+### Juz 13
+
+- [[03 Al-Quran/Surah/012 Yusuf|12 Yusuf]] (ayat 53–111) · [[03 Al-Quran/Surah/013 Ar-Ra'd|13 Ar-Ra'd]] · [[03 Al-Quran/Surah/014 Ibrahim|14 Ibrahim]]
+
 ### Juz 14
 
 - [[03 Al-Quran/Surah/015 Al-Hijr|15 Al-Hijr]] · [[03 Al-Quran/Surah/016 An-Nahl|16 An-Nahl]]

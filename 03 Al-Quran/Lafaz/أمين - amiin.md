@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إني لكم رسول - 26-178#Teks ayat|Ash-Shu'ara 26:178]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/نزل به الروح - 26-193#Teks ayat|Ash-Shu'ara 26:193]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/قال عفريت من - 27-39#Teks ayat|An-Naml 27:39]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وقال الملك ائتوني - 12-54#Teks ayat|Yusuf 12:54]]"
 cssclasses:
   - arabic-note
 ---
@@ -139,6 +140,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
   - Sumber: [QAC 27:39:16](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A39%3A16%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وقال الملك ائتوني - 12-54#Teks ayat|Yusuf 12:54]]
+  - Bentuk ayat: `أَمِينٌ`
+  - Makna pada ayat: dipercaya
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 12:54:14](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A54%3A14%29)
 
 ## Pertanyaan terbuka
 

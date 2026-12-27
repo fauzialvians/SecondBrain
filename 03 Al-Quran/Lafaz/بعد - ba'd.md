@@ -89,6 +89,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/من كفر بالله - 16-106#Teks ayat|An-Nahl 16:106]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ثم إن ربك - 16-110#Teks ayat|An-Nahl 16:110]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ثم إن ربك - 16-119#Teks ayat|An-Nahl 16:119]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/ورفع أبويه على - 12-100#Teks ayat|Yusuf 12:100]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/والذين ينقضون عهد - 13-25#Teks ayat|Ar-Ra'd 13:25]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/وكذلك أنزلناه حكما - 13-37#Teks ayat|Ar-Ra'd 13:37]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/ألم يأتكم نبأ - 14-9#Teks ayat|Ibrahim 14:9]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/ولنسكننكم الأرض من - 14-14#Teks ayat|Ibrahim 14:14]]"
 cssclasses:
   - arabic-note
 ---
@@ -799,7 +804,48 @@ cssclasses:
   - Morfologi QAC: `N – genitive noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مجرور و«ها» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 16:119:17](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A119%3A17%29)
 
+- [[03 Al-Quran/Ayat/012 Yusuf/ورفع أبويه على - 12-100#Teks ayat|Yusuf 12:100]]
+  - Bentuk ayat: `بَعْدِ`
+  - Makna pada ayat: sesudah
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 12:100:31](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A100%3A31%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/والذين ينقضون عهد - 13-25#Teks ayat|Ar-Ra'd 13:25]]
+  - Bentuk ayat: `بَعْدِ`
+  - Makna pada ayat: sesudah
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 13:25:6](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A25%3A6%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/وكذلك أنزلناه حكما - 13-37#Teks ayat|Ar-Ra'd 13:37]]
+  - Bentuk ayat: `بَعْدَ مَا`
+  - Makna pada ayat: setelah (Kemenag; gloss Quran.com pada token ini tidak sesuai)
+  - Fungsi gramatikal: T – time adverb ; REL – relative pronoun ; ظرف زمان ; اسم موصول
+  - Morfologi QAC: `T – time adverb ; REL – relative pronoun ; ظرف زمان ; اسم موصول`
+  - Sumber: [QAC 13:37:8](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A37%3A8%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/ألم يأتكم نبأ - 14-9#Teks ayat|Ibrahim 14:9]]
+  - Bentuk ayat: `بَعْدِهِمْ ۛ`
+  - Makna pada ayat: sesudah mereka
+  - Fungsi gramatikal: N – genitive noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 14:9:13](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A9%3A13%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/ولنسكننكم الأرض من - 14-14#Teks ayat|Ibrahim 14:14]]
+  - Bentuk ayat: `بَعْدِهِمْ ۚ`
+  - Makna pada ayat: sesudah mereka
+  - Fungsi gramatikal: N – genitive noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 14:14:4](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A14%3A4%29)
+
 ## Pertanyaan terbuka
+
+- Teks ayat 13:37 di Quran.com menulis `بَعْدَمَا` bersambung, sedangkan token katanya `بَعْدَ مَا` memakai spasi. Keduanya disalin apa adanya; perlu dibandingkan dengan mushaf.
 
 ## Tautan
 

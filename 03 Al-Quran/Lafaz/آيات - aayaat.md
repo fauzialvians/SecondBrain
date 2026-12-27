@@ -164,6 +164,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ألم يروا إلى - 16-79#Teks ayat|An-Nahl 16:79]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/إن الذين لا - 16-104#Teks ayat|An-Nahl 16:104]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/إنما يفتري الكذب - 16-105#Teks ayat|An-Nahl 16:105]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/المر تلك آيات - 13-1#Teks ayat|Ar-Ra'd 13:1]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/الله الذي رفع - 13-2#Teks ayat|Ar-Ra'd 13:2]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/وهو الذي مد - 13-3#Teks ayat|Ar-Ra'd 13:3]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/وفي الأرض قطع - 13-4#Teks ayat|Ar-Ra'd 13:4]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/ولقد أرسلنا موسى - 14-5#Teks ayat|Ibrahim 14:5]]"
 cssclasses:
   - arabic-note
 ---
@@ -1641,6 +1646,57 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine plural noun ; جار ومجرور`
   - Sumber: [QAC 16:105:7](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A105%3A7%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/المر تلك آيات - 13-1#Teks ayat|Ar-Ra'd 13:1]]
+  - Bentuk ayat: `آيَاتُ`
+  - Makna pada ayat: ayat-ayat
+  - Fungsi gramatikal: N – nominative feminine plural noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 13:1:3](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A1%3A3%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/الله الذي رفع - 13-2#Teks ayat|Ar-Ra'd 13:2]]
+  - Bentuk ayat: `الْآيَاتِ`
+  - Makna pada ayat: tanda-tanda
+  - Fungsi gramatikal: N – genitive feminine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
+  - Sumber: [QAC 13:2:22](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A2%3A22%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/وهو الذي مد - 13-3#Teks ayat|Ar-Ra'd 13:3]]
+  - Bentuk ayat: `لَآيَاتٍ`
+  - Makna pada ayat: sungguh tanda-tanda
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – genitive feminine plural indefinite noun ; اللام لام التوكيد ; اسم مجرور
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – genitive feminine plural indefinite noun ; اللام لام التوكيد ; اسم مجرور`
+  - Sumber: [QAC 13:3:22](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A3%3A22%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/وفي الأرض قطع - 13-4#Teks ayat|Ar-Ra'd 13:4]]
+  - Bentuk ayat: `لَآيَاتٍ`
+  - Makna pada ayat: sungguh tanda-tanda
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – genitive feminine plural indefinite noun ; اللام لام التوكيد ; اسم مجرور
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – genitive feminine plural indefinite noun ; اللام لام التوكيد ; اسم مجرور`
+  - Sumber: [QAC 13:4:25](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A4%3A25%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/ولقد أرسلنا موسى - 14-5#Teks ayat|Ibrahim 14:5]]
+  - Bentuk ayat: `بِآيَاتِنَا`
+  - Makna pada ayat: dengan ayat-ayat Kami
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine plural noun ; PRON – 1st person plural possessive pronoun ; جار ومجرور و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِ` (huruf jar prefiks), `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine plural noun ; PRON – 1st person plural possessive pronoun ; جار ومجرور و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 14:5:4](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A5%3A4%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/ولقد أرسلنا موسى - 14-5#Teks ayat|Ibrahim 14:5]]
+  - Bentuk ayat: `لَآيَاتٍ`
+  - Makna pada ayat: sungguh tanda-tanda
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – genitive feminine plural indefinite noun ; اللام لام التوكيد ; اسم مجرور
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – genitive feminine plural indefinite noun ; اللام لام التوكيد ; اسم مجرور`
+  - Sumber: [QAC 14:5:18](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A5%3A18%29)
 
 ## Pertanyaan terbuka
 

@@ -18,6 +18,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/كذبت قبلهم قوم - 38-12#Teks ayat|Sad 38:12]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/كذبت عاد المرسلين - 26-123#Teks ayat|Ash-Shu'ara 26:123]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وإن يكذبوك فقد - 22-42#Teks ayat|Al-Hajj 22:42]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/ألم يأتكم نبأ - 14-9#Teks ayat|Ibrahim 14:9]]"
 cssclasses:
   - arabic-note
 ---
@@ -151,6 +152,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – nominative indefinite proper noun → Aad ; الواو عاطفة ; اسم علم مرفوع`
   - Sumber: [QAC 22:42:8](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A42%3A8%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/ألم يأتكم نبأ - 14-9#Teks ayat|Ibrahim 14:9]]
+  - Bentuk ayat: `وَعَادٍ`
+  - Makna pada ayat: dan 'Ad
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – genitive indefinite proper noun → Aad ; الواو عاطفة ; اسم علم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – genitive indefinite proper noun → Aad ; الواو عاطفة ; اسم علم مجرور`
+  - Sumber: [QAC 14:9:9](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A9%3A9%29)
 
 ## Pertanyaan terbuka
 

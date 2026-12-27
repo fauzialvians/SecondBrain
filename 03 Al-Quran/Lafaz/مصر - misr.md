@@ -6,6 +6,7 @@ part_of_speech: "nama khusus (QAC POS PN)"
 meaning: "Mesir"
 occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ونادى فرعون في - 43-51#Teks ayat|Az-Zukhruf 43:51]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/فلما دخلوا على - 12-99#Teks ayat|Yusuf 12:99]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,13 @@ cssclasses:
   - Fungsi gramatikal: PN – accusative proper noun → Egypt ; اسم علم منصوب
   - Morfologi QAC: `PN – accusative proper noun → Egypt ; اسم علم منصوب`
   - Sumber: [QAC 43:51:10](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A51%3A10%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/فلما دخلوا على - 12-99#Teks ayat|Yusuf 12:99]]
+  - Bentuk ayat: `مِصْرَ`
+  - Makna pada ayat: negeri Mesir
+  - Fungsi gramatikal: PN – accusative proper noun → Egypt ; اسم علم منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Egypt ; اسم علم منصوب`
+  - Sumber: [QAC 12:99:10](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A99%3A10%29)
 
 ## Pertanyaan terbuka
 

@@ -20,6 +20,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/ألا إن لله - 24-64#Teks ayat|An-Nur 24:64]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ليحملوا أوزارهم كاملة - 16-25#Teks ayat|An-Nahl 16:25]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/يتوارى من القوم - 16-59#Teks ayat|An-Nahl 16:59]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/الذين آمنوا وتطمئن - 13-28#Teks ayat|Ar-Ra'd 13:28]]"
 cssclasses:
   - arabic-note
 ---
@@ -159,6 +160,13 @@ cssclasses:
   - Fungsi gramatikal: INC – inceptive particle ; حرف ابتداء
   - Morfologi QAC: `INC – inceptive particle ; حرف ابتداء`
   - Sumber: [QAC 16:59:16](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A59%3A16%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/الذين آمنوا وتطمئن - 13-28#Teks ayat|Ar-Ra'd 13:28]]
+  - Bentuk ayat: `أَلَا`
+  - Makna pada ayat: ingatlah
+  - Fungsi gramatikal: INC – inceptive particle ; حرف ابتداء
+  - Morfologi QAC: `INC – inceptive particle ; حرف ابتداء`
+  - Sumber: [QAC 13:28:7](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A28%3A7%29)
 
 ## Pertanyaan terbuka
 

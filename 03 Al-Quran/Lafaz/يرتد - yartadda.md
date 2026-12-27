@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kembali/berkedip"
 occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/قال الذي عنده - 27-40#Teks ayat|An-Naml 27:40]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/مهطعين مقنعي رءوسهم - 14-43#Teks ayat|Ibrahim 14:43]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form VIII) imperfect verb, subjunctive mood ; فعل مضارع منصوب
   - Morfologi QAC: `V – 3rd person masculine singular (form VIII) imperfect verb, subjunctive mood ; فعل مضارع منصوب`
   - Sumber: [QAC 27:40:12](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A40%3A12%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/مهطعين مقنعي رءوسهم - 14-43#Teks ayat|Ibrahim 14:43]]
+  - Bentuk ayat: `يَرْتَدُّ`
+  - Makna pada ayat: berkedip
+  - Fungsi gramatikal: V – 3rd person masculine singular (form VIII) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form VIII) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 14:43:5](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A43%3A5%29)
 
 ## Pertanyaan terbuka
 

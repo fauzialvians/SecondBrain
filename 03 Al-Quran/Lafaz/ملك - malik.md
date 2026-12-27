@@ -11,6 +11,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فتعالى الله الملك - 23-116#Teks ayat|Al-Mu'minun 23:116]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/أما السفينة فكانت - 18-79#Teks ayat|Al-Kahf 18:79]]"
   - "[[03 Al-Quran/Ayat/020 Taha/فتعالى الله الملك - 20-114#Teks ayat|Taha 20:114]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وقال الملك ائتوني - 12-54#Teks ayat|Yusuf 12:54]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قالوا نفقد صواع - 12-72#Teks ayat|Yusuf 12:72]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/فبدأ بأوعيتهم قبل - 12-76#Teks ayat|Yusuf 12:76]]"
 cssclasses:
   - arabic-note
 ---
@@ -84,6 +87,30 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine singular noun → King ; اسم مرفوع`
   - Sumber: [QAC 20:114:3](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A114%3A3%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وقال الملك ائتوني - 12-54#Teks ayat|Yusuf 12:54]]
+  - Bentuk ayat: `الْمَلِكُ`
+  - Makna pada ayat: raja
+  - Fungsi gramatikal: N – nominative masculine singular noun → King ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine singular noun → King ; اسم مرفوع`
+  - Sumber: [QAC 12:54:2](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A54%3A2%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قالوا نفقد صواع - 12-72#Teks ayat|Yusuf 12:72]]
+  - Bentuk ayat: `الْمَلِكِ`
+  - Makna pada ayat: raja
+  - Fungsi gramatikal: N – genitive masculine singular noun → King ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine singular noun → King ; اسم مجرور`
+  - Sumber: [QAC 12:72:4](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A72%3A4%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/فبدأ بأوعيتهم قبل - 12-76#Teks ayat|Yusuf 12:76]]
+  - Bentuk ayat: `الْمَلِكِ`
+  - Makna pada ayat: raja
+  - Fungsi gramatikal: N – genitive masculine singular noun → King ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine singular noun → King ; اسم مجرور`
+  - Sumber: [QAC 12:76:20](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A76%3A20%29)
 
 ## Pertanyaan terbuka
 

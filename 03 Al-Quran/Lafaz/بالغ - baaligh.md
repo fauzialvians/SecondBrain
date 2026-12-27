@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "menyampaikan"
 occurrences:
   - "[[03 Al-Quran/Ayat/065 At-Talaq/ويرزقه من حيث - 65-3#Teks ayat|At-Talaq 65:3]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/له دعوة الحق - 13-14#Teks ayat|Ar-Ra'd 13:14]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,15 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine active participle ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine active participle ; اسم مرفوع`
   - Sumber: [QAC 65:3:14](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A3%3A14%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/له دعوة الحق - 13-14#Teks ayat|Ar-Ra'd 13:14]]
+  - Bentuk ayat: `بِبَالِغِهِ ۚ`
+  - Makna pada ayat: sampai kepadanya/mulutnya
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine active participle ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِ` (huruf jar prefiks), `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine active participle ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 13:14:21](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A14%3A21%29)
 
 ## Pertanyaan terbuka
 

@@ -15,6 +15,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/جنات عدن مفتحة - 38-50#Teks ayat|Sad 38:50]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/لها سبعة أبواب - 15-44#Teks ayat|Al-Hijr 15:44]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/فادخلوا أبواب جهنم - 16-29#Teks ayat|An-Nahl 16:29]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وقال يا بني لا - 12-67#Teks ayat|Yusuf 12:67]]"
 cssclasses:
   - arabic-note
 ---
@@ -120,6 +121,14 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
   - Sumber: [QAC 16:29:2](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A29%3A2%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وقال يا بني لا - 12-67#Teks ayat|Yusuf 12:67]]
+  - Bentuk ayat: `أَبْوَابٍ`
+  - Makna pada ayat: pintu-pintu
+  - Fungsi gramatikal: N – genitive masculine plural indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine plural indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 12:67:10](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A67%3A10%29)
 
 ## Pertanyaan terbuka
 

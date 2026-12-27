@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وجعلنا في الأرض - 21-31#Teks ayat|Al-Anbiya 21:31]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/والأرض مددناها وألقينا - 15-19#Teks ayat|Al-Hijr 15:19]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وألقى في الأرض - 16-15#Teks ayat|An-Nahl 16:15]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/وهو الذي مد - 13-3#Teks ayat|Ar-Ra'd 13:3]]"
 cssclasses:
   - arabic-note
 ---
@@ -96,6 +97,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative feminine plural active participle ; اسم منصوب
   - Morfologi QAC: `N – accusative feminine plural active participle ; اسم منصوب`
   - Sumber: [QAC 16:15:4](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A15%3A4%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/وهو الذي مد - 13-3#Teks ayat|Ar-Ra'd 13:3]]
+  - Bentuk ayat: `رَوَاسِيَ`
+  - Makna pada ayat: gunung-gunung
+  - Fungsi gramatikal: N – accusative feminine plural active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 13:3:7](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A3%3A7%29)
 
 ## Pertanyaan terbuka
 

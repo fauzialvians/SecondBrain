@@ -24,6 +24,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/019 Maryam/قالت إني أعوذ - 19-18#Teks ayat|Maryam 19:18]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/قالت أنى يكون - 19-20#Teks ayat|Maryam 19:20]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/فأجاءها المخاض إلى - 19-23#Teks ayat|Maryam 19:23]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/قالت رسلهم أفي - 14-10#Teks ayat|Ibrahim 14:10]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/قالت لهم رسلهم - 14-11#Teks ayat|Ibrahim 14:11]]"
 cssclasses:
   - arabic-note
 ---
@@ -188,6 +190,20 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 19:23:6](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A23%3A6%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/قالت رسلهم أفي - 14-10#Teks ayat|Ibrahim 14:10]]
+  - Bentuk ayat: `۞ قَالَتْ`
+  - Makna pada ayat: berkata
+  - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 14:10:1](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A10%3A1%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/قالت لهم رسلهم - 14-11#Teks ayat|Ibrahim 14:11]]
+  - Bentuk ayat: `قَالَتْ`
+  - Makna pada ayat: berkata
+  - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 14:11:1](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A11%3A1%29)
 
 ## Pertanyaan terbuka
 

@@ -26,6 +26,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/والذين كفروا أعمالهم - 24-39#Teks ayat|An-Nur 24:39]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/اقترب للناس حسابهم - 21-1#Teks ayat|Al-Anbiya 21:1]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وجعلنا الليل والنهار - 17-12#Teks ayat|Al-Isra 17:12]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/للذين استجابوا لربهم - 13-18#Teks ayat|Ar-Ra'd 13:18]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/والذين يصلون ما - 13-21#Teks ayat|Ar-Ra'd 13:21]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/وإن ما نرينك - 13-40#Teks ayat|Ar-Ra'd 13:40]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/أولم يروا أنا - 13-41#Teks ayat|Ar-Ra'd 13:41]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/ربنا اغفر لي - 14-41#Teks ayat|Ibrahim 14:41]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/ليجزي الله كل - 14-51#Teks ayat|Ibrahim 14:51]]"
 cssclasses:
   - arabic-note
 ---
@@ -236,6 +242,54 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine (form III) verbal noun ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 17:12:19](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A12%3A19%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/للذين استجابوا لربهم - 13-18#Teks ayat|Ar-Ra'd 13:18]]
+  - Bentuk ayat: `الْحِسَابِ`
+  - Makna pada ayat: hisab/perhitungan
+  - Fungsi gramatikal: N – genitive masculine (form III) verbal noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine (form III) verbal noun ; اسم مجرور`
+  - Sumber: [QAC 13:18:23](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A18%3A23%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/والذين يصلون ما - 13-21#Teks ayat|Ar-Ra'd 13:21]]
+  - Bentuk ayat: `الْحِسَابِ`
+  - Makna pada ayat: hisab/perhitungan
+  - Fungsi gramatikal: N – genitive masculine (form III) verbal noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine (form III) verbal noun ; اسم مجرور`
+  - Sumber: [QAC 13:21:13](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A21%3A13%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/وإن ما نرينك - 13-40#Teks ayat|Ar-Ra'd 13:40]]
+  - Bentuk ayat: `الْحِسَابُ`
+  - Makna pada ayat: menghisab
+  - Fungsi gramatikal: N – nominative masculine (form III) verbal noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine (form III) verbal noun ; اسم مرفوع`
+  - Sumber: [QAC 13:40:13](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A40%3A13%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/أولم يروا أنا - 13-41#Teks ayat|Ar-Ra'd 13:41]]
+  - Bentuk ayat: `الْحِسَابِ`
+  - Makna pada ayat: perhitungan
+  - Fungsi gramatikal: N – genitive masculine (form III) verbal noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine (form III) verbal noun ; اسم مجرور`
+  - Sumber: [QAC 13:41:16](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A41%3A16%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/ربنا اغفر لي - 14-41#Teks ayat|Ibrahim 14:41]]
+  - Bentuk ayat: `الْحِسَابُ`
+  - Makna pada ayat: hisab/perhitungan
+  - Fungsi gramatikal: N – nominative masculine (form III) verbal noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine (form III) verbal noun ; اسم مرفوع`
+  - Sumber: [QAC 14:41:8](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A41%3A8%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/ليجزي الله كل - 14-51#Teks ayat|Ibrahim 14:51]]
+  - Bentuk ayat: `الْحِسَابِ`
+  - Makna pada ayat: perhitungan
+  - Fungsi gramatikal: N – genitive masculine (form III) verbal noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine (form III) verbal noun ; اسم مجرور`
+  - Sumber: [QAC 14:51:10](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A51%3A10%29)
 
 ## Pertanyaan terbuka
 

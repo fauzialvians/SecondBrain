@@ -3,7 +3,7 @@ type: quran-lexeme
 lemma: "دِين"
 root: "[[03 Al-Quran/Akar Kata/Referensi/دين|دين]]"
 part_of_speech: "isim"
-meaning: "agama"
+meaning: "agama; pembalasan; peraturan"
 occurrences:
   - "[[03 Al-Quran/Ayat/109 Al-Kafirun/لكم دينكم ولي - 109-6#Teks ayat|Al-Kafirun 109:6]]"
   - "[[03 Al-Quran/Ayat/110 An-Nasr/ورأيت الناس يدخلون - 110-2#Teks ayat|An-Nasr 110:2]]"
@@ -49,6 +49,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وجاهدوا في الله - 22-78#Teks ayat|Al-Hajj 22:78]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/وإن عليك اللعنة - 15-35#Teks ayat|Al-Hijr 15:35]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وله ما في - 16-52#Teks ayat|An-Nahl 16:52]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/فبدأ بأوعيتهم قبل - 12-76#Teks ayat|Yusuf 12:76]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,7 +60,7 @@ cssclasses:
 > **Lafaz:** دِين
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/دين|دين]]
 > **Kedudukan:** <span class="pos-isim">isim</span>
-> **Arti ringkas:** agama
+> **Arti ringkas:** agama; pembalasan; peraturan
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -476,6 +477,13 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 16:52:7](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A52%3A7%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/فبدأ بأوعيتهم قبل - 12-76#Teks ayat|Yusuf 12:76]]
+  - Bentuk ayat: `دِينِ`
+  - Makna pada ayat: peraturan/undang-undang
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 12:76:19](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A76%3A19%29)
 
 ## Pertanyaan terbuka
 

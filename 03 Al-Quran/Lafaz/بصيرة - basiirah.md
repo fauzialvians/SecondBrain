@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "melihat terang (menjadi saksi)"
 occurrences:
   - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/بل الإنسان على - 75-14#Teks ayat|Al-Qiyamah 75:14]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قل هذه سبيلي - 12-108#Teks ayat|Yusuf 12:108]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative feminine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 75:14:5](https://corpus.quran.com/wordmorphology.jsp?location=%2875%3A14%3A5%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قل هذه سبيلي - 12-108#Teks ayat|Yusuf 12:108]]
+  - Bentuk ayat: `بَصِيرَةٍ`
+  - Makna pada ayat: pandangan/hujjah yang nyata
+  - Fungsi gramatikal: N – genitive feminine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 12:108:8](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A108%3A8%29)
 
 ## Pertanyaan terbuka
 

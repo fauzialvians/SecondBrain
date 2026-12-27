@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/قل أفغير الله - 39-64#Teks ayat|Az-Zumar 39:64]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وإذا سمعوا اللغو - 28-55#Teks ayat|Al-Qasas 28:55]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/وعباد الرحمن الذين - 25-63#Teks ayat|Al-Furqan 25:63]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قال هل علمتم - 12-89#Teks ayat|Yusuf 12:89]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,13 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
   - Sumber: [QAC 25:63:10](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A63%3A10%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قال هل علمتم - 12-89#Teks ayat|Yusuf 12:89]]
+  - Bentuk ayat: `جَاهِلُونَ`
+  - Makna pada ayat: orang-orang yang tidak mengetahui
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 12:89:10](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A89%3A10%29)
 
 ## Pertanyaan terbuka
 

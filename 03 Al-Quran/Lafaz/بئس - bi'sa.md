@@ -23,6 +23,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وقل الحق من - 18-29#Teks ayat|Al-Kahf 18:29]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وإذ قلنا للملائكة - 18-50#Teks ayat|Al-Kahf 18:50]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/فادخلوا أبواب جهنم - 16-29#Teks ayat|An-Nahl 16:29]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/للذين استجابوا لربهم - 13-18#Teks ayat|Ar-Ra'd 13:18]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/جهنم يصلونها وبئس - 14-29#Teks ayat|Ibrahim 14:29]]"
 cssclasses:
   - arabic-note
 ---
@@ -202,6 +204,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `REM – prefixed resumption particle ; EMPH – emphatic prefix lām ; V – 3rd person masculine singular perfect verb ; الفاء استئنافية ; اللام لام التوكيد ; فعل ماض`
   - Sumber: [QAC 16:29:6](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A29%3A6%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/للذين استجابوا لربهم - 13-18#Teks ayat|Ar-Ra'd 13:18]]
+  - Bentuk ayat: `وَبِئْسَ`
+  - Makna pada ayat: dan seburuk-buruk
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 13:18:26](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A18%3A26%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/جهنم يصلونها وبئس - 14-29#Teks ayat|Ibrahim 14:29]]
+  - Bentuk ayat: `وَبِئْسَ`
+  - Makna pada ayat: dan seburuk-buruk
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 14:29:3](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A29%3A3%29)
 
 ## Pertanyaan terbuka
 

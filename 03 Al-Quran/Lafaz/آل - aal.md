@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/019 Maryam/يرثني ويرث من - 19-6#Teks ayat|Maryam 19:6]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/إلا آل لوط - 15-59#Teks ayat|Al-Hijr 15:59]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/فلما جاء آل - 15-61#Teks ayat|Al-Hijr 15:61]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/وإذ قال موسى - 14-6#Teks ayat|Ibrahim 14:6]]"
 cssclasses:
   - arabic-note
 ---
@@ -121,6 +122,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 15:61:3](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A61%3A3%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/وإذ قال موسى - 14-6#Teks ayat|Ibrahim 14:6]]
+  - Bentuk ayat: `آلِ`
+  - Makna pada ayat: keluarga/pengikut
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 14:6:12](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A6%3A12%29)
 
 ## Pertanyaan terbuka
 

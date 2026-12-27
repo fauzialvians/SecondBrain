@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/أمن هو قانت - 39-9#Teks ayat|Az-Zumar 39:9]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/وهم يصطرخون فيها - 35-37#Teks ayat|Fatir 35:37]]"
   - "[[03 Al-Quran/Ayat/020 Taha/فقولا له قولا - 20-44#Teks ayat|Taha 20:44]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/أفمن يعلم أنما - 13-19#Teks ayat|Ar-Ra'd 13:19]]"
 cssclasses:
   - arabic-note
 ---
@@ -88,6 +89,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form V) imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular (form V) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 20:44:6](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A44%3A6%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/أفمن يعلم أنما - 13-19#Teks ayat|Ar-Ra'd 13:19]]
+  - Bentuk ayat: `يَتَذَكَّرُ`
+  - Makna pada ayat: mengambil pelajaran
+  - Fungsi gramatikal: V – 3rd person masculine singular (form V) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form V) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 13:19:13](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A19%3A13%29)
 
 ## Pertanyaan terbuka
 

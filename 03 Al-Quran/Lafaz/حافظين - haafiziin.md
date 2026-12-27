@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/083 Al-Mutaffifin/وما أرسلوا عليهم - 83-33#Teks ayat|Al-Mutaffifin 83:33]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/إن المسلمين والمسلمات - 33-35#Teks ayat|Al-Ahzab 33:35]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ومن الشياطين من - 21-82#Teks ayat|Al-Anbiya 21:82]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/ارجعوا إلى أبيكم - 12-81#Teks ayat|Yusuf 12:81]]"
 cssclasses:
   - arabic-note
 ---
@@ -66,6 +67,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
   - Sumber: [QAC 21:82:12](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A82%3A12%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/ارجعوا إلى أبيكم - 12-81#Teks ayat|Yusuf 12:81]]
+  - Bentuk ayat: `حَافِظِينَ`
+  - Makna pada ayat: orang-orang yang menjaga
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 12:81:17](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A81%3A17%29)
 
 ## Pertanyaan terbuka
 

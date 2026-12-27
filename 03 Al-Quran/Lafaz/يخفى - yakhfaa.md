@@ -7,6 +7,7 @@ meaning: "tersembunyi"
 occurrences:
   - "[[03 Al-Quran/Ayat/087 Al-Ala/إلا ما شاء - 87-7#Teks ayat|Al-A'la 87:7]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/يوم هم بارزون - 40-16#Teks ayat|Ghafir 40:16]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/ربنا إنك تعلم - 14-38#Teks ayat|Ibrahim 14:38]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
   - Sumber: [QAC 40:16:5](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A16%3A5%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/ربنا إنك تعلم - 14-38#Teks ayat|Ibrahim 14:38]]
+  - Bentuk ayat: `يَخْفَىٰ`
+  - Makna pada ayat: tersembunyi
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 14:38:9](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A38%3A9%29)
 
 ## Pertanyaan terbuka
 

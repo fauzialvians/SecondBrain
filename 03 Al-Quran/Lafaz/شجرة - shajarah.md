@@ -17,6 +17,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/الله نور السماوات - 24-35#Teks ayat|An-Nur 24:35]]"
   - "[[03 Al-Quran/Ayat/020 Taha/فوسوس إليه الشيطان - 20-120#Teks ayat|Taha 20:120]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وإذ قلنا لك - 17-60#Teks ayat|Al-Isra 17:60]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/ألم تر كيف - 14-24#Teks ayat|Ibrahim 14:24]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/ومثل كلمة خبيثة - 14-26#Teks ayat|Ibrahim 14:26]]"
 cssclasses:
   - arabic-note
 ---
@@ -139,6 +141,24 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative feminine noun → Tree ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 17:60:16](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A60%3A16%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/ألم تر كيف - 14-24#Teks ayat|Ibrahim 14:24]]
+  - Bentuk ayat: `كَشَجَرَةٍ`
+  - Makna pada ayat: seperti pohon
+  - Fungsi gramatikal: P – prefixed preposition ka ; N – genitive feminine indefinite noun → Tree ; جار ومجرور
+  - Imbuhan: `كَ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition ka ; N – genitive feminine indefinite noun → Tree ; جار ومجرور`
+  - Sumber: [QAC 14:24:9](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A24%3A9%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/ومثل كلمة خبيثة - 14-26#Teks ayat|Ibrahim 14:26]]
+  - Bentuk ayat: `كَشَجَرَةٍ`
+  - Makna pada ayat: seperti pohon
+  - Fungsi gramatikal: P – prefixed preposition ka ; N – genitive feminine indefinite noun → Tree ; جار ومجرور
+  - Imbuhan: `كَ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition ka ; N – genitive feminine indefinite noun → Tree ; جار ومجرور`
+  - Sumber: [QAC 14:26:4](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A26%3A4%29)
 
 ## Pertanyaan terbuka
 

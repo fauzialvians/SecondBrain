@@ -30,6 +30,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/ذرهم يأكلوا ويتمتعوا - 15-3#Teks ayat|Al-Hijr 15:3]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/الذين يجعلون مع - 15-96#Teks ayat|Al-Hijr 15:96]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ليكفروا بما آتيناهم - 16-55#Teks ayat|An-Nahl 16:55]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قال سوف أستغفر - 12-98#Teks ayat|Yusuf 12:98]]"
 cssclasses:
   - arabic-note
 ---
@@ -259,6 +260,13 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; FUT – future particle ; الفاء استئنافية ; حرف استقبال`
   - Sumber: [QAC 16:55:5](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A55%3A5%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قال سوف أستغفر - 12-98#Teks ayat|Yusuf 12:98]]
+  - Bentuk ayat: `سَوْفَ`
+  - Makna pada ayat: nanti
+  - Fungsi gramatikal: FUT – future particle ; حرف استقبال
+  - Morfologi QAC: `FUT – future particle ; حرف استقبال`
+  - Sumber: [QAC 12:98:2](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A98%3A2%29)
 
 ## Pertanyaan terbuka
 

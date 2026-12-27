@@ -19,6 +19,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/وقال الملأ من - 23-33#Teks ayat|Al-Mu'minun 23:33]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/أولئك الذين كفروا - 18-105#Teks ayat|Al-Kahf 18:105]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/قل إنما أنا - 18-110#Teks ayat|Al-Kahf 18:110]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/الله الذي رفع - 13-2#Teks ayat|Ar-Ra'd 13:2]]"
 cssclasses:
   - arabic-note
 ---
@@ -155,6 +156,14 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine (form III) verbal noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine (form III) verbal noun ; اسم منصوب`
   - Sumber: [QAC 18:110:15](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A110%3A15%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/الله الذي رفع - 13-2#Teks ayat|Ar-Ra'd 13:2]]
+  - Bentuk ayat: `بِلِقَاءِ`
+  - Makna pada ayat: dengan pertemuan
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine (form III) verbal noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine (form III) verbal noun ; جار ومجرور`
+  - Sumber: [QAC 13:2:24](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A2%3A24%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "sama"
 occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/ولا تستوي الحسنة - 41-34#Teks ayat|Fussilat 41:34]]"
+  - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/قل من رب - 13-16#Teks ayat|Ar-Ra'd 13:16]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person feminine singular (form VIII) imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person feminine singular (form VIII) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 41:34:2](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A34%3A2%29)
+
+- [[03 Al-Quran/Ayat/013 Ar-Ra'd/قل من رب - 13-16#Teks ayat|Ar-Ra'd 13:16]]
+  - Bentuk ayat: `تَسْتَوِي`
+  - Makna pada ayat: sama
+  - Fungsi gramatikal: V – 3rd person feminine singular (form VIII) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person feminine singular (form VIII) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 13:16:26](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A16%3A26%29)
 
 ## Pertanyaan terbuka
 

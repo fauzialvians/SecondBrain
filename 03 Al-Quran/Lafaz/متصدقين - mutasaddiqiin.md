@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "orang-orang yang bersedekah"
 occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/إن المسلمين والمسلمات - 33-35#Teks ayat|Al-Ahzab 33:35]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/فلما دخلوا عليه - 12-88#Teks ayat|Yusuf 12:88]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural (form V) active participle ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 33:35:14](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A35%3A14%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/فلما دخلوا عليه - 12-88#Teks ayat|Yusuf 12:88]]
+  - Bentuk ayat: `الْمُتَصَدِّقِينَ`
+  - Makna pada ayat: orang-orang yang bersedekah
+  - Fungsi gramatikal: N – accusative masculine plural (form V) active participle ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural (form V) active participle ; اسم منصوب`
+  - Sumber: [QAC 12:88:21](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A88%3A21%29)
 
 ## Pertanyaan terbuka
 

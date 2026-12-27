@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "(orang-orang berdosa) kembali"
 occurrences:
   - "[[03 Al-Quran/Ayat/083 Al-Mutaffifin/وإذا انقلبوا إلى - 83-31#Teks ayat|Al-Mutaffifin 83:31]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وقال لفتيانه اجعلوا - 12-62#Teks ayat|Yusuf 12:62]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,14 @@ cssclasses:
   - Imbuhan: `وا۟` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form VII) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 83:31:5](https://corpus.quran.com/wordmorphology.jsp?location=%2883%3A31%3A5%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وقال لفتيانه اجعلوا - 12-62#Teks ayat|Yusuf 12:62]]
+  - Bentuk ayat: `انقَلَبُوا`
+  - Makna pada ayat: mereka telah kembali
+  - Fungsi gramatikal: V – 3rd person masculine plural (form VII) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form VII) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 12:62:10](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A62%3A10%29)
 
 ## Pertanyaan terbuka
 

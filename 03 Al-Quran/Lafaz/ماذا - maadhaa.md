@@ -20,6 +20,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/قالوا نحن أولو - 27-33#Teks ayat|An-Naml 27:33]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وإذا قيل لهم - 16-24#Teks ayat|An-Nahl 16:24]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وقيل للذين اتقوا - 16-30#Teks ayat|An-Nahl 16:30]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/قالوا وأقبلوا عليهم - 12-71#Teks ayat|Yusuf 12:71]]"
 cssclasses:
   - arabic-note
 ---
@@ -153,6 +154,13 @@ cssclasses:
   - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
   - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
   - Sumber: [QAC 16:30:4](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A30%3A4%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/قالوا وأقبلوا عليهم - 12-71#Teks ayat|Yusuf 12:71]]
+  - Bentuk ayat: `مَّاذَا`
+  - Makna pada ayat: apa/barang apa
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 12:71:4](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A71%3A4%29)
 
 ## Pertanyaan terbuka
 

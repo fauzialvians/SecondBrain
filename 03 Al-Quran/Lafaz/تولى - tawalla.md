@@ -19,6 +19,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/كتب عليه أنه - 22-4#Teks ayat|Al-Hajj 22:4]]"
   - "[[03 Al-Quran/Ayat/020 Taha/إنا قد أوحي - 20-48#Teks ayat|Taha 20:48]]"
   - "[[03 Al-Quran/Ayat/020 Taha/فتولى فرعون فجمع - 20-60#Teks ayat|Taha 20:60]]"
+  - "[[03 Al-Quran/Ayat/012 Yusuf/وتولى عنهم وقال - 12-84#Teks ayat|Yusuf 12:84]]"
 cssclasses:
   - arabic-note
 ---
@@ -154,6 +155,14 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular (form V) perfect verb ; الفاء استئنافية ; فعل ماض`
   - Sumber: [QAC 20:60:1](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A60%3A1%29)
+
+- [[03 Al-Quran/Ayat/012 Yusuf/وتولى عنهم وقال - 12-84#Teks ayat|Yusuf 12:84]]
+  - Bentuk ayat: `وَتَوَلَّىٰ`
+  - Makna pada ayat: dan ia berpaling
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form V) perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form V) perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 12:84:1](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A84%3A1%29)
 
 ## Pertanyaan terbuka
 

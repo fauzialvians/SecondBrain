@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "belenggu"
 occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/وآخرين مقرنين في - 38-38#Teks ayat|Sad 38:38]]"
+  - "[[03 Al-Quran/Ayat/014 Ibrahim/وترى المجرمين يومئذ - 14-49#Teks ayat|Ibrahim 14:49]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
   - Sumber: [QAC 38:38:4](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A38%3A4%29)
+
+- [[03 Al-Quran/Ayat/014 Ibrahim/وترى المجرمين يومئذ - 14-49#Teks ayat|Ibrahim 14:49]]
+  - Bentuk ayat: `الْأَصْفَادِ`
+  - Makna pada ayat: belenggu
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 14:49:6](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A49%3A6%29)
 
 ## Pertanyaan terbuka
 
