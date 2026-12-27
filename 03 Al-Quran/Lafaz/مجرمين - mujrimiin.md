@@ -15,6 +15,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/أهم خير أم - 44-37#Teks ayat|Ad-Dukhan 44:37]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وأما الذين كفروا - 45-31#Teks ayat|Al-Jathiyah 45:31]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/إنا كذلك نفعل - 37-34#Teks ayat|As-Saffat 37:34]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/قال الذين استكبروا - 34-32#Teks ayat|Saba 34:32]]"
 cssclasses:
   - arabic-note
 ---
@@ -119,6 +120,13 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine plural (form IV) active participle ; جار ومجرور`
   - Sumber: [QAC 37:34:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A34%3A4%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/قال الذين استكبروا - 34-32#Teks ayat|Saba 34:32]]
+  - Bentuk ayat: `مُّجْرِمِينَ`
+  - Makna pada ayat: orang-orang yang berdosa
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
+  - Sumber: [QAC 34:32:15](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A32%3A15%29)
 
 ## Pertanyaan terbuka
 

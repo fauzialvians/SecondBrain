@@ -68,6 +68,23 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/قل إني أخاف - 39-13#Teks ayat|Az-Zumar 39:13]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/قل الله أعبد - 39-14#Teks ayat|Az-Zumar 39:14]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/فاعبدوا ما شئتم - 39-15#Teks ayat|Az-Zumar 39:15]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي قل - 33-59#Teks ayat|Al-Ahzab 33:59]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يسألك الناس عن - 33-63#Teks ayat|Al-Ahzab 33:63]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/وقال الذين كفروا - 34-3#Teks ayat|Saba 34:3]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/قل ادعوا الذين - 34-22#Teks ayat|Saba 34:22]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/قل من يرزقكم - 34-24#Teks ayat|Saba 34:24]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/قل لا تسألون - 34-25#Teks ayat|Saba 34:25]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/قل يجمع بيننا - 34-26#Teks ayat|Saba 34:26]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/قل أروني الذين - 34-27#Teks ayat|Saba 34:27]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/قل لكم ميعاد - 34-30#Teks ayat|Saba 34:30]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/قل إن ربي - 34-36#Teks ayat|Saba 34:36]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/قل إن ربي - 34-39#Teks ayat|Saba 34:39]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/قل إنما أعظكم - 34-46#Teks ayat|Saba 34:46]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/قل ما سألتكم - 34-47#Teks ayat|Saba 34:47]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/قل إن ربي - 34-48#Teks ayat|Saba 34:48]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/قل جاء الحق - 34-49#Teks ayat|Saba 34:49]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/قل إن ضللت - 34-50#Teks ayat|Saba 34:50]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/قل أرأيتم شركاءكم - 35-40#Teks ayat|Fatir 35:40]]"
 cssclasses:
   - arabic-note
 ---
@@ -548,6 +565,132 @@ cssclasses:
   - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
   - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
   - Sumber: [QAC 39:15:6](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A15%3A6%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي قل - 33-59#Teks ayat|Al-Ahzab 33:59]]
+  - Bentuk ayat: `قُل`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 33:59:3](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A59%3A3%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يسألك الناس عن - 33-63#Teks ayat|Al-Ahzab 33:63]]
+  - Bentuk ayat: `قُلْ`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 33:63:5](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A63%3A5%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/وقال الذين كفروا - 34-3#Teks ayat|Saba 34:3]]
+  - Bentuk ayat: `قُلْ`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 34:3:7](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A3%3A7%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/قل ادعوا الذين - 34-22#Teks ayat|Saba 34:22]]
+  - Bentuk ayat: `قُلِ`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 34:22:1](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A22%3A1%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/قل من يرزقكم - 34-24#Teks ayat|Saba 34:24]]
+  - Bentuk ayat: `۞ قُلْ`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 34:24:1](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A24%3A1%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/قل من يرزقكم - 34-24#Teks ayat|Saba 34:24]]
+  - Bentuk ayat: `قُلِ`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 34:24:7](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A24%3A7%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/قل لا تسألون - 34-25#Teks ayat|Saba 34:25]]
+  - Bentuk ayat: `قُل`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 34:25:1](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A25%3A1%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/قل يجمع بيننا - 34-26#Teks ayat|Saba 34:26]]
+  - Bentuk ayat: `قُلْ`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 34:26:1](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A26%3A1%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/قل أروني الذين - 34-27#Teks ayat|Saba 34:27]]
+  - Bentuk ayat: `قُلْ`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 34:27:1](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A27%3A1%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/قل لكم ميعاد - 34-30#Teks ayat|Saba 34:30]]
+  - Bentuk ayat: `قُل`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 34:30:1](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A30%3A1%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/قل إن ربي - 34-36#Teks ayat|Saba 34:36]]
+  - Bentuk ayat: `قُلْ`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 34:36:1](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A36%3A1%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/قل إن ربي - 34-39#Teks ayat|Saba 34:39]]
+  - Bentuk ayat: `قُلْ`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 34:39:1](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A39%3A1%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/قل إنما أعظكم - 34-46#Teks ayat|Saba 34:46]]
+  - Bentuk ayat: `۞ قُلْ`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 34:46:1](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A46%3A1%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/قل ما سألتكم - 34-47#Teks ayat|Saba 34:47]]
+  - Bentuk ayat: `قُلْ`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 34:47:1](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A47%3A1%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/قل إن ربي - 34-48#Teks ayat|Saba 34:48]]
+  - Bentuk ayat: `قُلْ`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 34:48:1](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A48%3A1%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/قل جاء الحق - 34-49#Teks ayat|Saba 34:49]]
+  - Bentuk ayat: `قُلْ`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 34:49:1](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A49%3A1%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/قل إن ضللت - 34-50#Teks ayat|Saba 34:50]]
+  - Bentuk ayat: `قُلْ`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 34:50:1](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A50%3A1%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/قل أرأيتم شركاءكم - 35-40#Teks ayat|Fatir 35:40]]
+  - Bentuk ayat: `قُلْ`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 35:40:1](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A40%3A1%29)
 
 ## Pertanyaan terbuka
 

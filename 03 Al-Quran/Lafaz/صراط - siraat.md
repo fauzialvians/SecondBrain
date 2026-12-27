@@ -18,6 +18,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/من دون الله - 37-23#Teks ayat|As-Saffat 37:23]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/وهديناهما الصراط المستقيم - 37-118#Teks ayat|As-Saffat 37:118]]"
   - "[[03 Al-Quran/Ayat/038 Sad/إذ دخلوا على - 38-22#Teks ayat|Sad 38:22]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/ويرى الذين أوتوا - 34-6#Teks ayat|Saba 34:6]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/على صراط مستقيم - 36-4#Teks ayat|Ya-Sin 36:4]]"
 cssclasses:
   - arabic-note
 ---
@@ -147,6 +149,21 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 38:22:23](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A22%3A23%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/ويرى الذين أوتوا - 34-6#Teks ayat|Saba 34:6]]
+  - Bentuk ayat: `صِرَاطِ`
+  - Makna pada ayat: jalan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 34:6:14](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A6%3A14%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/على صراط مستقيم - 36-4#Teks ayat|Ya-Sin 36:4]]
+  - Bentuk ayat: `صِرَاطٍ`
+  - Makna pada ayat: jalan
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 36:4:2](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A4%3A2%29)
 
 ## Pertanyaan terbuka
 

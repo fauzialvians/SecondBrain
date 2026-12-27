@@ -31,6 +31,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/إلا موتتنا الأولى - 37-59#Teks ayat|As-Saffat 37:59]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/وإنا لنحن الصافون - 37-165#Teks ayat|As-Saffat 37:165]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/وإنا لنحن المسبحون - 37-166#Teks ayat|As-Saffat 37:166]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/قال الذين استكبروا - 34-32#Teks ayat|Saba 34:32]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/وقالوا نحن أكثر - 34-35#Teks ayat|Saba 34:35]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/إنا نحن نحيي - 36-12#Teks ayat|Ya-Sin 36:12]]"
 cssclasses:
   - arabic-note
 ---
@@ -253,6 +256,35 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; PRON – 1st person plural personal pronoun ; اللام لام التوكيد ; ضمير منفصل`
   - Sumber: [QAC 37:166:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A166%3A2%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/قال الذين استكبروا - 34-32#Teks ayat|Saba 34:32]]
+  - Bentuk ayat: `أَنَحْنُ`
+  - Makna pada ayat: apakah kami
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; PRON – 1st person plural personal pronoun ; الهمزة همزة استفهام ; ضمير منفصل
+  - Imbuhan: `أَ` (segmen QAC INTG)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; PRON – 1st person plural personal pronoun ; الهمزة همزة استفهام ; ضمير منفصل`
+  - Sumber: [QAC 34:32:6](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A32%3A6%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/وقالوا نحن أكثر - 34-35#Teks ayat|Saba 34:35]]
+  - Bentuk ayat: `نَحْنُ`
+  - Makna pada ayat: kami
+  - Fungsi gramatikal: PRON – 1st person plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 1st person plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 34:35:2](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A35%3A2%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/وقالوا نحن أكثر - 34-35#Teks ayat|Saba 34:35]]
+  - Bentuk ayat: `نَحْنُ`
+  - Makna pada ayat: kami
+  - Fungsi gramatikal: PRON – 1st person plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 1st person plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 34:35:7](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A35%3A7%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/إنا نحن نحيي - 36-12#Teks ayat|Ya-Sin 36:12]]
+  - Bentuk ayat: `نَحْنُ`
+  - Makna pada ayat: Kami
+  - Fungsi gramatikal: PRON – 1st person plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 1st person plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 36:12:2](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A12%3A2%29)
 
 ## Pertanyaan terbuka
 

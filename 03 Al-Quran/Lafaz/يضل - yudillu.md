@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/من دون الله - 40-74#Teks ayat|Ghafir 40:74]]"
   - "[[03 Al-Quran/Ayat/038 Sad/يا داوود إنا جعلناك - 38-26#Teks ayat|Sad 38:26]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/وإذا مس الإنسان - 39-8#Teks ayat|Az-Zumar 39:8]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/أفمن زين له - 35-8#Teks ayat|Fatir 35:8]]"
 cssclasses:
   - arabic-note
 ---
@@ -83,6 +84,13 @@ cssclasses:
   - Imbuhan: `لِّ` (segmen QAC PRP)
   - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 3rd person masculine singular (form IV) imperfect verb, subjunctive mood ; اللام لام التعليل ; فعل مضارع منصوب`
   - Sumber: [QAC 39:8:24](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A8%3A24%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/أفمن زين له - 35-8#Teks ayat|Fatir 35:8]]
+  - Bentuk ayat: `يُضِلُّ`
+  - Makna pada ayat: menyesatkan (Kemenag; gloss Quran.com pada token ini tidak sesuai)
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 35:8:10](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A8%3A10%29)
 
 ## Pertanyaan terbuka
 

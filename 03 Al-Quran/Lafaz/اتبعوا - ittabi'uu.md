@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وإنه لعلم للساعة - 43-61#Teks ayat|Az-Zukhruf 43:61]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/واتبعوا أحسن ما - 39-55#Teks ayat|Az-Zumar 39:55]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/وقال الذي آمن - 40-38#Teks ayat|Ghafir 40:38]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/وجاء من أقصى - 36-20#Teks ayat|Ya-Sin 36:20]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/اتبعوا من لا - 36-21#Teks ayat|Ya-Sin 36:21]]"
 cssclasses:
   - arabic-note
 ---
@@ -61,6 +63,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; PRON – 1st person singular object pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل والياء المحذوفة ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 40:38:5](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A38%3A5%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/وجاء من أقصى - 36-20#Teks ayat|Ya-Sin 36:20]]
+  - Bentuk ayat: `اتَّبِعُوا`
+  - Makna pada ayat: ikutilah
+  - Fungsi gramatikal: V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 36:20:9](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A20%3A9%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/اتبعوا من لا - 36-21#Teks ayat|Ya-Sin 36:21]]
+  - Bentuk ayat: `اتَّبِعُوا`
+  - Makna pada ayat: ikutilah
+  - Fungsi gramatikal: V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 36:21:1](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A21%3A1%29)
 
 ## Pertanyaan terbuka
 

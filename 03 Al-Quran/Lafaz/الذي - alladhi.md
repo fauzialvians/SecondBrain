@@ -109,6 +109,19 @@ occurrences:
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/أوليس الذي خلق - 36-81#Teks ayat|Ya-Sin 36:81]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/فسبحان الذي بيده - 36-83#Teks ayat|Ya-Sin 36:83]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/هذا يوم الفصل - 37-21#Teks ayat|As-Saffat 37:21]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا نساء النبي لستن - 33-32#Teks ayat|Al-Ahzab 33:32]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وإذ تقول للذي - 33-37#Teks ayat|Al-Ahzab 33:37]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/هو الذي يصلي - 33-43#Teks ayat|Al-Ahzab 33:43]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/الحمد لله الذي - 34-1#Teks ayat|Saba 34:1]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/ويرى الذين أوتوا - 34-6#Teks ayat|Saba 34:6]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/وقال الذين كفروا - 34-31#Teks ayat|Saba 34:31]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/والله الذي أرسل - 35-9#Teks ayat|Fatir 35:9]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/والذي أوحينا إليك - 35-31#Teks ayat|Fatir 35:31]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/وقالوا الحمد لله - 35-34#Teks ayat|Fatir 35:34]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/الذي أحلنا دار - 35-35#Teks ayat|Fatir 35:35]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/وهم يصطرخون فيها - 35-37#Teks ayat|Fatir 35:37]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/هو الذي جعلكم - 35-39#Teks ayat|Fatir 35:39]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/وما لي لا - 36-22#Teks ayat|Ya-Sin 36:22]]"
 cssclasses:
   - arabic-note
 ---
@@ -872,6 +885,100 @@ cssclasses:
   - Fungsi gramatikal: REL – masculine singular relative pronoun ; اسم موصول
   - Morfologi QAC: `REL – masculine singular relative pronoun ; اسم موصول`
   - Sumber: [QAC 37:21:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A21%3A4%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يا نساء النبي لستن - 33-32#Teks ayat|Al-Ahzab 33:32]]
+  - Bentuk ayat: `الَّذِي`
+  - Makna pada ayat: orang yang
+  - Fungsi gramatikal: REL – masculine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 33:32:13](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A32%3A13%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/وإذ تقول للذي - 33-37#Teks ayat|Al-Ahzab 33:37]]
+  - Bentuk ayat: `لِلَّذِي`
+  - Makna pada ayat: kepada orang-orang
+  - Fungsi gramatikal: P – prefixed preposition lām ; REL – masculine singular relative pronoun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; REL – masculine singular relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 33:37:3](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A37%3A3%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/هو الذي يصلي - 33-43#Teks ayat|Al-Ahzab 33:43]]
+  - Bentuk ayat: `الَّذِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – masculine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 33:43:2](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A43%3A2%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/الحمد لله الذي - 34-1#Teks ayat|Saba 34:1]]
+  - Bentuk ayat: `الَّذِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – masculine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 34:1:3](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A1%3A3%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/ويرى الذين أوتوا - 34-6#Teks ayat|Saba 34:6]]
+  - Bentuk ayat: `الَّذِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – masculine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 34:6:5](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A6%3A5%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/وقال الذين كفروا - 34-31#Teks ayat|Saba 34:31]]
+  - Bentuk ayat: `بِالَّذِي`
+  - Makna pada ayat: dengan yang (Kitab)
+  - Fungsi gramatikal: P – prefixed preposition bi ; REL – masculine singular relative pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; REL – masculine singular relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 34:31:9](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A31%3A9%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/والله الذي أرسل - 35-9#Teks ayat|Fatir 35:9]]
+  - Bentuk ayat: `الَّذِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – masculine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 35:9:2](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A9%3A2%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/والذي أوحينا إليك - 35-31#Teks ayat|Fatir 35:31]]
+  - Bentuk ayat: `وَالَّذِي`
+  - Makna pada ayat: dan apa yang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – masculine singular relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – masculine singular relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 35:31:1](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A31%3A1%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/وقالوا الحمد لله - 35-34#Teks ayat|Fatir 35:34]]
+  - Bentuk ayat: `الَّذِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – masculine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 35:34:4](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A34%3A4%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/الذي أحلنا دار - 35-35#Teks ayat|Fatir 35:35]]
+  - Bentuk ayat: `الَّذِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – masculine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 35:35:1](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A35%3A1%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/وهم يصطرخون فيها - 35-37#Teks ayat|Fatir 35:37]]
+  - Bentuk ayat: `الَّذِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – masculine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 35:37:9](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A37%3A9%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/هو الذي جعلكم - 35-39#Teks ayat|Fatir 35:39]]
+  - Bentuk ayat: `الَّذِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – masculine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 35:39:2](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A39%3A2%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/وما لي لا - 36-22#Teks ayat|Ya-Sin 36:22]]
+  - Bentuk ayat: `الَّذِي`
+  - Makna pada ayat: (Tuhan) yang
+  - Fungsi gramatikal: REL – masculine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 36:22:5](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A22%3A5%29)
 
 ## Pertanyaan terbuka
 

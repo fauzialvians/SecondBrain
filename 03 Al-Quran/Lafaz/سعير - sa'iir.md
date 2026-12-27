@@ -12,6 +12,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/076 Al-Insan/إنا أعتدنا للكافرين - 76-4#Teks ayat|Al-Insan 76:4]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/ومن لم يؤمن - 48-13#Teks ayat|Al-Fath 48:13]]"
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وكذلك أوحينا إليك - 42-7#Teks ayat|Ash-Shuraa 42:7]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/إن الله لعن - 33-64#Teks ayat|Al-Ahzab 33:64]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/ولسليمان الريح غدوها - 34-12#Teks ayat|Saba 34:12]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/إن الشيطان لكم - 35-6#Teks ayat|Fatir 35:6]]"
 cssclasses:
   - arabic-note
 ---
@@ -96,6 +99,30 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 42:7:22](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A7%3A22%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/إن الله لعن - 33-64#Teks ayat|Al-Ahzab 33:64]]
+  - Bentuk ayat: `سَعِيرًا`
+  - Makna pada ayat: api yang menyala-nyala
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 33:64:7](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A64%3A7%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/ولسليمان الريح غدوها - 34-12#Teks ayat|Saba 34:12]]
+  - Bentuk ayat: `السَّعِيرِ`
+  - Makna pada ayat: api yang menyala-nyala
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 34:12:27](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A12%3A27%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/إن الشيطان لكم - 35-6#Teks ayat|Fatir 35:6]]
+  - Bentuk ayat: `السَّعِيرِ`
+  - Makna pada ayat: neraka yang menyala-nyala
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 35:6:13](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A6%3A13%29)
 
 ## Pertanyaan terbuka
 

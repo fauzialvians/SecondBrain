@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/فغفرنا له ذلك - 38-25#Teks ayat|Sad 38:25]]"
   - "[[03 Al-Quran/Ayat/038 Sad/وإن له عندنا - 38-40#Teks ayat|Sad 38:40]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/ألا لله الدين - 39-3#Teks ayat|Az-Zumar 39:3]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/وما أموالكم ولا - 34-37#Teks ayat|Saba 34:37]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
   - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
   - Sumber: [QAC 39:3:16](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A3%3A16%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/وما أموالكم ولا - 34-37#Teks ayat|Saba 34:37]]
+  - Bentuk ayat: `زُلْفَىٰ`
+  - Makna pada ayat: dekat
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 34:37:8](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A37%3A8%29)
 
 ## Pertanyaan terbuka
 

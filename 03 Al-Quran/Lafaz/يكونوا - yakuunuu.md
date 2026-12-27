@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/047 Muhammad/ها أنتم هؤلاء تدعون - 47-38#Teks ayat|Muhammad 47:38]]"
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/يا أيها الذين آمنوا - 49-11#Teks ayat|Al-Hujurat 49:11]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/ولو أن للذين - 39-47#Teks ayat|Az-Zumar 39:47]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/إن الشيطان لكم - 35-6#Teks ayat|Fatir 35:6]]"
 cssclasses:
   - arabic-note
 ---
@@ -77,6 +78,14 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع اسم «يكون»`
   - Sumber: [QAC 39:47:24](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A47%3A24%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/إن الشيطان لكم - 35-6#Teks ayat|Fatir 35:6]]
+  - Bentuk ayat: `لِيَكُونُوا`
+  - Makna pada ayat: supaya mereka menjadi
+  - Fungsi gramatikal: PRP – prefixed particle of purpose lām ; V – 3rd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; اللام لام التعليل ; فعل مضارع منصوب والواو ضمير متصل في محل رفع اسم «يكون»
+  - Imbuhan: `لِ` (segmen QAC PRP), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 3rd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; اللام لام التعليل ; فعل مضارع منصوب والواو ضمير متصل في محل رفع اسم «يكون»`
+  - Sumber: [QAC 35:6:10](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A6%3A10%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "memalingkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ولا يصدنكم الشيطان - 43-62#Teks ayat|Az-Zukhruf 43:62]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/وإذا تتلى عليهم - 34-43#Teks ayat|Saba 34:43]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; EMPH – emphatic suffix nūn ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع والنون للتوكيد والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 43:62:2](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A62%3A2%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/وإذا تتلى عليهم - 34-43#Teks ayat|Saba 34:43]]
+  - Bentuk ayat: `يَصُدَّكُمْ`
+  - Makna pada ayat: menghalang-halangi kamu
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, subjunctive mood ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع منصوب والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, subjunctive mood ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع منصوب والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 34:43:13](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A43%3A13%29)
 
 ## Pertanyaan terbuka
 

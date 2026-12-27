@@ -36,6 +36,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/وجعلنا ذريته هم - 37-77#Teks ayat|As-Saffat 37:77]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/فأرادوا به كيدا - 37-98#Teks ayat|As-Saffat 37:98]]"
   - "[[03 Al-Quran/Ayat/038 Sad/يا داوود إنا جعلناك - 38-26#Teks ayat|Sad 38:26]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/وجعلنا بينهم وبين - 34-18#Teks ayat|Saba 34:18]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/فقالوا ربنا باعد - 34-19#Teks ayat|Saba 34:19]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/وقال الذين استضعفوا - 34-33#Teks ayat|Saba 34:33]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/إنا جعلنا في - 36-8#Teks ayat|Ya-Sin 36:8]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/وجعلنا من بين - 36-9#Teks ayat|Ya-Sin 36:9]]"
 cssclasses:
   - arabic-note
 ---
@@ -338,6 +343,47 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; PRON – 2nd person masculine singular object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 38:26:3](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A26%3A3%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/وجعلنا بينهم وبين - 34-18#Teks ayat|Saba 34:18]]
+  - Bentuk ayat: `وَجَعَلْنَا`
+  - Makna pada ayat: dan Kami jadikan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 34:18:1](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A18%3A1%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/فقالوا ربنا باعد - 34-19#Teks ayat|Saba 34:19]]
+  - Bentuk ayat: `فَجَعَلْنَاهُمْ`
+  - Makna pada ayat: maka Kami jadikan mereka
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 1st person plural perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; الفاء استئنافية ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (segmen QAC REM), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 1st person plural perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; الفاء استئنافية ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 34:19:8](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A19%3A8%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/وقال الذين استضعفوا - 34-33#Teks ayat|Saba 34:33]]
+  - Bentuk ayat: `وَجَعَلْنَا`
+  - Makna pada ayat: dan Kami jadikan/pasang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 34:33:23](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A33%3A23%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/إنا جعلنا في - 36-8#Teks ayat|Ya-Sin 36:8]]
+  - Bentuk ayat: `جَعَلْنَا`
+  - Makna pada ayat: Kami telah menjadikan
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 36:8:2](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A8%3A2%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/وجعلنا من بين - 36-9#Teks ayat|Ya-Sin 36:9]]
+  - Bentuk ayat: `وَجَعَلْنَا`
+  - Makna pada ayat: dan Kami jadikan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 36:9:1](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A9%3A1%29)
 
 ## Pertanyaan terbuka
 

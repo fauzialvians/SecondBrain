@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/أمن هو قانت - 39-9#Teks ayat|Az-Zumar 39:9]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/الذين يستمعون القول - 39-18#Teks ayat|Az-Zumar 39:18]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/ألم تر أن - 39-21#Teks ayat|Az-Zumar 39:21]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/الحمد لله فاطر - 35-1#Teks ayat|Fatir 35:1]]"
 cssclasses:
   - arabic-note
 ---
@@ -133,6 +134,13 @@ cssclasses:
   - Imbuhan: `لِ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور`
   - Sumber: [QAC 39:21:30](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A21%3A30%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/الحمد لله فاطر - 35-1#Teks ayat|Fatir 35:1]]
+  - Bentuk ayat: `أُولِي`
+  - Makna pada ayat: mempunyai
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 35:1:9](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A1%3A9%29)
 
 ## Pertanyaan terbuka
 

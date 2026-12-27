@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "mensucikan"
 occurrences:
   - "[[03 Al-Quran/Ayat/092 Al-Layl/الذي يؤتي ماله - 92-18#Teks ayat|Al-Layl 92:18]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/ولا تزر وازرة - 35-18#Teks ayat|Fatir 35:18]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form V) imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular (form V) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 92:18:4](https://corpus.quran.com/wordmorphology.jsp?location=%2892%3A18%3A4%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/ولا تزر وازرة - 35-18#Teks ayat|Fatir 35:18]]
+  - Bentuk ayat: `يَتَزَكَّىٰ`
+  - Makna pada ayat: ia mensucikan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form V) imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 3rd person masculine singular (form V) imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 35:18:30](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A18%3A30%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "sangat sombong"
 occurrences:
   - "[[03 Al-Quran/Ayat/071 Nuh/وإني كلما دعوتهم - 71-7#Teks ayat|Nuh 71:7]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/استكبارا في الأرض - 35-43#Teks ayat|Fatir 35:43]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite (form X) verbal noun ; اسم منصوب`
   - Sumber: [QAC 71:7:14](https://corpus.quran.com/wordmorphology.jsp?location=%2871%3A7%3A14%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/استكبارا في الأرض - 35-43#Teks ayat|Fatir 35:43]]
+  - Bentuk ayat: `اسْتِكْبَارًا`
+  - Makna pada ayat: karena kesombongan
+  - Fungsi gramatikal: N – accusative masculine indefinite (form X) verbal noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite (form X) verbal noun ; اسم منصوب`
+  - Sumber: [QAC 35:43:1](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A43%3A1%29)
 
 ## Pertanyaan terbuka
 

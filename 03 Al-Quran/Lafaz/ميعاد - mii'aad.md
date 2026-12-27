@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "janji"
 occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/لكن الذين اتقوا - 39-20#Teks ayat|Az-Zumar 39:20]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/قل لكم ميعاد - 34-30#Teks ayat|Saba 34:30]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 39:20:20](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A20%3A20%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/قل لكم ميعاد - 34-30#Teks ayat|Saba 34:30]]
+  - Bentuk ayat: `مِّيعَادُ`
+  - Makna pada ayat: janji
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 34:30:3](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A30%3A3%29)
 
 ## Pertanyaan terbuka
 

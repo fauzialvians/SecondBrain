@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/وما جعلنا أصحاب - 74-31#Teks ayat|Al-Muddaththir 74:31]]"
   - "[[03 Al-Quran/Ayat/065 At-Talaq/يا أيها النبي إذا - 65-1#Teks ayat|At-Talaq 65:1]]"
   - "[[03 Al-Quran/Ayat/065 At-Talaq/واللائي يئسن من - 65-4#Teks ayat|At-Talaq 65:4]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها الذين آمنوا - 33-49#Teks ayat|Al-Ahzab 33:49]]"
 cssclasses:
   - arabic-note
 ---
@@ -70,6 +71,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `RSLT – prefixed result particle ; N – nominative feminine noun ; PRON – 3rd person feminine plural possessive pronoun ; الفاء واقعة في جواب الشرط ; اسم مرفوع و«هن» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 65:4:9](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A4%3A9%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها الذين آمنوا - 33-49#Teks ayat|Al-Ahzab 33:49]]
+  - Bentuk ayat: `عِدَّةٍ`
+  - Makna pada ayat: iddah
+  - Fungsi gramatikal: N – genitive feminine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 33:49:17](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A49%3A17%29)
 
 ## Pertanyaan terbuka
 

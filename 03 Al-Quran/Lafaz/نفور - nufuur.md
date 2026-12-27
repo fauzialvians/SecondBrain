@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "penjauhan diri"
 occurrences:
   - "[[03 Al-Quran/Ayat/067 Al-Mulk/أمن هذا الذي - 67-21#Teks ayat|Al-Mulk 67:21]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/وأقسموا بالله جهد - 35-42#Teks ayat|Fatir 35:42]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine indefinite noun ; الواو عاطفة ; اسم مجرور`
   - Sumber: [QAC 67:21:12](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A21%3A12%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/وأقسموا بالله جهد - 35-42#Teks ayat|Fatir 35:42]]
+  - Bentuk ayat: `نُفُورًا`
+  - Makna pada ayat: lari
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 35:42:19](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A42%3A19%29)
 
 ## Pertanyaan terbuka
 

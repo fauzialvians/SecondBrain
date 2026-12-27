@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "aku beriman"
 occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/فلذلك فادع واستقم - 42-15#Teks ayat|Ash-Shuraa 42:15]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/إني آمنت بربكم - 36-25#Teks ayat|Ya-Sin 36:25]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `تُ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 1st person singular (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 42:15:10](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A15%3A10%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/إني آمنت بربكم - 36-25#Teks ayat|Ya-Sin 36:25]]
+  - Bentuk ayat: `آمَنتُ`
+  - Makna pada ayat: aku telah beriman
+  - Fungsi gramatikal: V – 1st person singular (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل
+  - Imbuhan: `تُ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person singular (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 36:25:2](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A25%3A2%29)
 
 ## Pertanyaan terbuka
 

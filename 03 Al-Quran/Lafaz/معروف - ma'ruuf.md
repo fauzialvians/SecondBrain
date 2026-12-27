@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/065 At-Talaq/فإذا بلغن أجلهن - 65-2#Teks ayat|At-Talaq 65:2]]"
   - "[[03 Al-Quran/Ayat/065 At-Talaq/أسكنوهن من حيث - 65-6#Teks ayat|At-Talaq 65:6]]"
   - "[[03 Al-Quran/Ayat/047 Muhammad/طاعة وقول معروف - 47-21#Teks ayat|Muhammad 47:21]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا نساء النبي لستن - 33-32#Teks ayat|Al-Ahzab 33:32]]"
 cssclasses:
   - arabic-note
 ---
@@ -79,6 +80,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite passive participle ; اسم مرفوع`
   - Sumber: [QAC 47:21:3](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A21%3A3%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يا نساء النبي لستن - 33-32#Teks ayat|Al-Ahzab 33:32]]
+  - Bentuk ayat: `مَّعْرُوفًا`
+  - Makna pada ayat: yang baik
+  - Fungsi gramatikal: N – accusative masculine indefinite passive participle ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite passive participle ; اسم منصوب`
+  - Sumber: [QAC 33:32:19](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A32%3A19%29)
 
 ## Pertanyaan terbuka
 

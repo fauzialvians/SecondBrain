@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/أفنضرب عنكم الذكر - 43-5#Teks ayat|Az-Zukhruf 43:5]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/من فرعون إنه - 44-31#Teks ayat|Ad-Dukhan 44:31]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/لا جرم أنما - 40-43#Teks ayat|Ghafir 40:43]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/قالوا طائركم معكم - 36-19#Teks ayat|Ya-Sin 36:19]]"
 cssclasses:
   - arabic-note
 ---
@@ -67,6 +68,13 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
   - Sumber: [QAC 40:43:19](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A43%3A19%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/قالوا طائركم معكم - 36-19#Teks ayat|Ya-Sin 36:19]]
+  - Bentuk ayat: `مُّسْرِفُونَ`
+  - Makna pada ayat: orang-orang yang melampaui batas
+  - Fungsi gramatikal: ADJ – nominative masculine plural (form IV) active participle ; صفة مرفوعة
+  - Morfologi QAC: `ADJ – nominative masculine plural (form IV) active participle ; صفة مرفوعة`
+  - Sumber: [QAC 36:19:9](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A19%3A9%29)
 
 ## Pertanyaan terbuka
 

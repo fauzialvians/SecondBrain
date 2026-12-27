@@ -18,6 +18,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/وما قدروا الله - 39-67#Teks ayat|Az-Zumar 39:67]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/قالوا إنكم كنتم - 37-28#Teks ayat|As-Saffat 37:28]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/فراغ عليهم ضربا - 37-93#Teks ayat|As-Saffat 37:93]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي إنا - 33-50#Teks ayat|Al-Ahzab 33:50]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/لا يحل لك - 33-52#Teks ayat|Al-Ahzab 33:52]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/لقد كان لسبإ - 34-15#Teks ayat|Saba 34:15]]"
 cssclasses:
   - arabic-note
 ---
@@ -160,6 +163,32 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
   - Sumber: [QAC 37:93:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A93%3A4%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي إنا - 33-50#Teks ayat|Al-Ahzab 33:50]]
+  - Bentuk ayat: `يَمِينُكَ`
+  - Makna pada ayat: tangan kananmu (hamba sahaya)
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 33:50:12](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A50%3A12%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/لا يحل لك - 33-52#Teks ayat|Al-Ahzab 33:52]]
+  - Bentuk ayat: `يَمِينُكَ ۗ`
+  - Makna pada ayat: tangan kananmu
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 33:52:19](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A52%3A19%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/لقد كان لسبإ - 34-15#Teks ayat|Saba 34:15]]
+  - Bentuk ayat: `يَمِينٍ`
+  - Makna pada ayat: sebelah kanan
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 34:15:9](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A15%3A9%29)
 
 ## Pertanyaan terbuka
 

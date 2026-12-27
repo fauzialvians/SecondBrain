@@ -585,6 +585,82 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/الله نزل أحسن - 39-23#Teks ayat|Az-Zumar 39:23]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/كذب الذين من - 39-25#Teks ayat|Az-Zumar 39:25]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/ولقد ضربنا للناس - 39-27#Teks ayat|Az-Zumar 39:27]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ومن يقنت منكن - 33-31#Teks ayat|Al-Ahzab 33:31]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا نساء النبي لستن - 33-32#Teks ayat|Al-Ahzab 33:32]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/واذكرن ما يتلى - 33-34#Teks ayat|Al-Ahzab 33:34]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وما كان لمؤمن - 33-36#Teks ayat|Al-Ahzab 33:36]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وإذ تقول للذي - 33-37#Teks ayat|Al-Ahzab 33:37]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ما كان على - 33-38#Teks ayat|Al-Ahzab 33:38]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ما كان محمد - 33-40#Teks ayat|Al-Ahzab 33:40]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/هو الذي يصلي - 33-43#Teks ayat|Al-Ahzab 33:43]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وبشر المؤمنين بأن - 33-47#Teks ayat|Al-Ahzab 33:47]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها الذين آمنوا - 33-49#Teks ayat|Al-Ahzab 33:49]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي إنا - 33-50#Teks ayat|Al-Ahzab 33:50]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ترجي من تشاء - 33-51#Teks ayat|Al-Ahzab 33:51]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/لا يحل لك - 33-52#Teks ayat|Al-Ahzab 33:52]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها الذين آمنوا - 33-53#Teks ayat|Al-Ahzab 33:53]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي قل - 33-59#Teks ayat|Al-Ahzab 33:59]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/سنة الله في - 33-62#Teks ayat|Al-Ahzab 33:62]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ربنا آتهم ضعفين - 33-68#Teks ayat|Al-Ahzab 33:68]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها الذين آمنوا - 33-69#Teks ayat|Al-Ahzab 33:69]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/إنا عرضنا الأمانة - 33-72#Teks ayat|Al-Ahzab 33:72]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/يعلم ما يلج - 34-2#Teks ayat|Saba 34:2]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/وقال الذين كفروا - 34-3#Teks ayat|Saba 34:3]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/والذين سعوا في - 34-5#Teks ayat|Saba 34:5]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/ويرى الذين أوتوا - 34-6#Teks ayat|Saba 34:6]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/أفلم يروا إلى - 34-9#Teks ayat|Saba 34:9]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/ولقد آتينا داوود - 34-10#Teks ayat|Saba 34:10]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/ولسليمان الريح غدوها - 34-12#Teks ayat|Saba 34:12]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/يعملون له ما - 34-13#Teks ayat|Saba 34:13]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/لقد كان لسبإ - 34-15#Teks ayat|Saba 34:15]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/فأعرضوا فأرسلنا عليهم - 34-16#Teks ayat|Saba 34:16]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/ولقد صدق عليهم - 34-20#Teks ayat|Saba 34:20]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/وما كان له - 34-21#Teks ayat|Saba 34:21]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/قل ادعوا الذين - 34-22#Teks ayat|Saba 34:22]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/قل من يرزقكم - 34-24#Teks ayat|Saba 34:24]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/وما أرسلنا في - 34-34#Teks ayat|Saba 34:34]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/قل إن ربي - 34-39#Teks ayat|Saba 34:39]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/قالوا سبحانك أنت - 34-41#Teks ayat|Saba 34:41]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/وما آتيناهم من - 34-44#Teks ayat|Saba 34:44]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/وكذب الذين من - 34-45#Teks ayat|Saba 34:45]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/قل إنما أعظكم - 34-46#Teks ayat|Saba 34:46]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/قل ما سألتكم - 34-47#Teks ayat|Saba 34:47]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/ولو ترى إذ - 34-51#Teks ayat|Saba 34:51]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/وقالوا آمنا به - 34-52#Teks ayat|Saba 34:52]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/وقد كفروا به - 34-53#Teks ayat|Saba 34:53]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/وحيل بينهم وبين - 34-54#Teks ayat|Saba 34:54]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/ما يفتح الله - 35-2#Teks ayat|Fatir 35:2]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/يا أيها الناس اذكروا - 35-3#Teks ayat|Fatir 35:3]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/وإن يكذبوك فقد - 35-4#Teks ayat|Fatir 35:4]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/إن الشيطان لكم - 35-6#Teks ayat|Fatir 35:6]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/والله خلقكم من - 35-11#Teks ayat|Fatir 35:11]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/وما يستوي البحران - 35-12#Teks ayat|Fatir 35:12]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/يولج الليل في - 35-13#Teks ayat|Fatir 35:13]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/ولا تزر وازرة - 35-18#Teks ayat|Fatir 35:18]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/إنا أرسلناك بالحق - 35-24#Teks ayat|Fatir 35:24]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/وإن يكذبوك فقد - 35-25#Teks ayat|Fatir 35:25]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/ألم تر أن - 35-27#Teks ayat|Fatir 35:27]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/ومن الناس والدواب - 35-28#Teks ayat|Fatir 35:28]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/إن الذين يتلون - 35-29#Teks ayat|Fatir 35:29]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/ليوفيهم أجورهم ويزيدهم - 35-30#Teks ayat|Fatir 35:30]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/والذي أوحينا إليك - 35-31#Teks ayat|Fatir 35:31]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/ثم أورثنا الكتاب - 35-32#Teks ayat|Fatir 35:32]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/جنات عدن يدخلونها - 35-33#Teks ayat|Fatir 35:33]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/الذي أحلنا دار - 35-35#Teks ayat|Fatir 35:35]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/والذين كفروا لهم - 35-36#Teks ayat|Fatir 35:36]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/وهم يصطرخون فيها - 35-37#Teks ayat|Fatir 35:37]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/قل أرأيتم شركاءكم - 35-40#Teks ayat|Fatir 35:40]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/إن الله يمسك - 35-41#Teks ayat|Fatir 35:41]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/وأقسموا بالله جهد - 35-42#Teks ayat|Fatir 35:42]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/أولم يسيروا في - 35-44#Teks ayat|Fatir 35:44]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/ولو يؤاخذ الله - 35-45#Teks ayat|Fatir 35:45]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/إنك لمن المرسلين - 36-3#Teks ayat|Ya-Sin 36:3]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/وجعلنا من بين - 36-9#Teks ayat|Ya-Sin 36:9]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/قالوا ما أنتم - 36-15#Teks ayat|Ya-Sin 36:15]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/قالوا إنا تطيرنا - 36-18#Teks ayat|Ya-Sin 36:18]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/وجاء من أقصى - 36-20#Teks ayat|Ya-Sin 36:20]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/أأتخذ من دونه - 36-23#Teks ayat|Ya-Sin 36:23]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/بما غفر لي - 36-27#Teks ayat|Ya-Sin 36:27]]"
 cssclasses:
   - arabic-note
 ---
@@ -6249,6 +6325,875 @@ cssclasses:
   - Fungsi gramatikal: P – preposition ; حرف جر
   - Morfologi QAC: `P – preposition ; حرف جر`
   - Sumber: [QAC 39:27:7](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A27%3A7%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/ومن يقنت منكن - 33-31#Teks ayat|Al-Ahzab 33:31]]
+  - Bentuk ayat: `مِنكُنَّ`
+  - Makna pada ayat: diantara kamu sekalian
+  - Fungsi gramatikal: P – preposition ; PRON – 2nd person feminine plural object pronoun ; جار ومجرور
+  - Imbuhan: `كُنَّ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 2nd person feminine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 33:31:3](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A31%3A3%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يا نساء النبي لستن - 33-32#Teks ayat|Al-Ahzab 33:32]]
+  - Bentuk ayat: `مِّنَ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 33:32:5](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A32%3A5%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/واذكرن ما يتلى - 33-34#Teks ayat|Al-Ahzab 33:34]]
+  - Bentuk ayat: `مِنْ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 33:34:6](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A34%3A6%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/وما كان لمؤمن - 33-36#Teks ayat|Al-Ahzab 33:36]]
+  - Bentuk ayat: `مِنْ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 33:36:15](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A36%3A15%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/وإذ تقول للذي - 33-37#Teks ayat|Al-Ahzab 33:37]]
+  - Bentuk ayat: `مِّنْهَا`
+  - Makna pada ayat: dari padanya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 33:37:29](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A37%3A29%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/وإذ تقول للذي - 33-37#Teks ayat|Al-Ahzab 33:37]]
+  - Bentuk ayat: `مِنْهُنَّ`
+  - Makna pada ayat: diantara mereka
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine plural object pronoun ; جار ومجرور
+  - Imbuhan: `هُنَّ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 33:37:43](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A37%3A43%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/ما كان على - 33-38#Teks ayat|Al-Ahzab 33:38]]
+  - Bentuk ayat: `مِنْ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 33:38:5](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A38%3A5%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/ما كان على - 33-38#Teks ayat|Al-Ahzab 33:38]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 33:38:16](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A38%3A16%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/ما كان محمد - 33-40#Teks ayat|Al-Ahzab 33:40]]
+  - Bentuk ayat: `مِّن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 33:40:6](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A40%3A6%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/هو الذي يصلي - 33-43#Teks ayat|Al-Ahzab 33:43]]
+  - Bentuk ayat: `مِّنَ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 33:43:7](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A43%3A7%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/وبشر المؤمنين بأن - 33-47#Teks ayat|Al-Ahzab 33:47]]
+  - Bentuk ayat: `مِّنَ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 33:47:5](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A47%3A5%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها الذين آمنوا - 33-49#Teks ayat|Al-Ahzab 33:49]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 33:49:9](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A49%3A9%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها الذين آمنوا - 33-49#Teks ayat|Al-Ahzab 33:49]]
+  - Bentuk ayat: `مِنْ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 33:49:16](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A49%3A16%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي إنا - 33-50#Teks ayat|Al-Ahzab 33:50]]
+  - Bentuk ayat: `مِمَّا`
+  - Makna pada ayat: dari apa
+  - Fungsi gramatikal: P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول
+  - Morfologi QAC: `P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول`
+  - Sumber: [QAC 33:50:13](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A50%3A13%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي إنا - 33-50#Teks ayat|Al-Ahzab 33:50]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 33:50:41](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A50%3A41%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/ترجي من تشاء - 33-51#Teks ayat|Al-Ahzab 33:51]]
+  - Bentuk ayat: `مِنْهُنَّ`
+  - Makna pada ayat: dari/diantara mereka
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine plural object pronoun ; جار ومجرور
+  - Imbuhan: `هُنَّ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 33:51:4](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A51%3A4%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/ترجي من تشاء - 33-51#Teks ayat|Al-Ahzab 33:51]]
+  - Bentuk ayat: `مِمَّنْ`
+  - Makna pada ayat: dan siapa/orang
+  - Fungsi gramatikal: P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول
+  - Morfologi QAC: `P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول`
+  - Sumber: [QAC 33:51:11](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A51%3A11%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/لا يحل لك - 33-52#Teks ayat|Al-Ahzab 33:52]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 33:52:5](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A52%3A5%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/لا يحل لك - 33-52#Teks ayat|Al-Ahzab 33:52]]
+  - Bentuk ayat: `مِنْ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 33:52:11](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A52%3A11%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها الذين آمنوا - 33-53#Teks ayat|Al-Ahzab 33:53]]
+  - Bentuk ayat: `مِنكُمْ ۖ`
+  - Makna pada ayat: dari kamu/kepadamu
+  - Fungsi gramatikal: P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 33:53:33](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A53%3A33%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها الذين آمنوا - 33-53#Teks ayat|Al-Ahzab 33:53]]
+  - Bentuk ayat: `مِنَ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 33:53:37](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A53%3A37%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها الذين آمنوا - 33-53#Teks ayat|Al-Ahzab 33:53]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 33:53:43](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A53%3A43%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها الذين آمنوا - 33-53#Teks ayat|Al-Ahzab 33:53]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 33:53:61](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A53%3A61%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي قل - 33-59#Teks ayat|Al-Ahzab 33:59]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 33:59:10](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A59%3A10%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/سنة الله في - 33-62#Teks ayat|Al-Ahzab 33:62]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 33:62:6](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A62%3A6%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/ربنا آتهم ضعفين - 33-68#Teks ayat|Al-Ahzab 33:68]]
+  - Bentuk ayat: `مِنَ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 33:68:4](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A68%3A4%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها الذين آمنوا - 33-69#Teks ayat|Al-Ahzab 33:69]]
+  - Bentuk ayat: `مِمَّا`
+  - Makna pada ayat: dari apa
+  - Fungsi gramatikal: P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول
+  - Morfologi QAC: `P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول`
+  - Sumber: [QAC 33:69:11](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A69%3A11%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/إنا عرضنا الأمانة - 33-72#Teks ayat|Al-Ahzab 33:72]]
+  - Bentuk ayat: `مِنْهَا`
+  - Makna pada ayat: dari padanya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 33:72:12](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A72%3A12%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/يعلم ما يلج - 34-2#Teks ayat|Saba 34:2]]
+  - Bentuk ayat: `مِنْهَا`
+  - Makna pada ayat: dari padanya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 34:2:8](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A2%3A8%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/يعلم ما يلج - 34-2#Teks ayat|Saba 34:2]]
+  - Bentuk ayat: `مِنَ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 34:2:11](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A2%3A11%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/وقال الذين كفروا - 34-3#Teks ayat|Saba 34:3]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 34:3:25](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A3%3A25%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/والذين سعوا في - 34-5#Teks ayat|Saba 34:5]]
+  - Bentuk ayat: `مِّن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 34:5:9](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A5%3A9%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/ويرى الذين أوتوا - 34-6#Teks ayat|Saba 34:6]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 34:6:8](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A6%3A8%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/أفلم يروا إلى - 34-9#Teks ayat|Saba 34:9]]
+  - Bentuk ayat: `مِّنَ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 34:9:9](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A9%3A9%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/أفلم يروا إلى - 34-9#Teks ayat|Saba 34:9]]
+  - Bentuk ayat: `مِّنَ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 34:9:21](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A9%3A21%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/ولقد آتينا داوود - 34-10#Teks ayat|Saba 34:10]]
+  - Bentuk ayat: `مِنَّا`
+  - Makna pada ayat: dari Kami
+  - Fungsi gramatikal: P – preposition ; PRON – 1st person plural object pronoun ; جار ومجرور
+  - Imbuhan: `نَّا` (pronomina terikat; nun menyatu dengan nun partikel)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 1st person plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 34:10:4](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A10%3A4%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/ولسليمان الريح غدوها - 34-12#Teks ayat|Saba 34:12]]
+  - Bentuk ayat: `وَمِنَ`
+  - Makna pada ayat: dan dari sebagian
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; P – preposition ; الواو عاطفة ; حرف جر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – preposition ; الواو عاطفة ; حرف جر`
+  - Sumber: [QAC 34:12:11](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A12%3A11%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/ولسليمان الريح غدوها - 34-12#Teks ayat|Saba 34:12]]
+  - Bentuk ayat: `مِنْهُمْ`
+  - Makna pada ayat: diantara mereka
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 34:12:21](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A12%3A21%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/ولسليمان الريح غدوها - 34-12#Teks ayat|Saba 34:12]]
+  - Bentuk ayat: `مِنْ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 34:12:25](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A12%3A25%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/يعملون له ما - 34-13#Teks ayat|Saba 34:13]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 34:13:5](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A13%3A5%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/يعملون له ما - 34-13#Teks ayat|Saba 34:13]]
+  - Bentuk ayat: `مِّنْ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 34:13:17](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A13%3A17%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/لقد كان لسبإ - 34-15#Teks ayat|Saba 34:15]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 34:15:12](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A15%3A12%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/فأعرضوا فأرسلنا عليهم - 34-16#Teks ayat|Saba 34:16]]
+  - Bentuk ayat: `مِّن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 34:16:14](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A16%3A14%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/ولقد صدق عليهم - 34-20#Teks ayat|Saba 34:20]]
+  - Bentuk ayat: `مِّنَ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 34:20:9](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A20%3A9%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/وما كان له - 34-21#Teks ayat|Saba 34:21]]
+  - Bentuk ayat: `مِّن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 34:21:5](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A21%3A5%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/وما كان له - 34-21#Teks ayat|Saba 34:21]]
+  - Bentuk ayat: `مِمَّنْ`
+  - Makna pada ayat: daripada orang
+  - Fungsi gramatikal: P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول
+  - Morfologi QAC: `P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول`
+  - Sumber: [QAC 34:21:12](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A21%3A12%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/وما كان له - 34-21#Teks ayat|Saba 34:21]]
+  - Bentuk ayat: `مِنْهَا`
+  - Makna pada ayat: daripadanya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 34:21:14](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A21%3A14%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/قل ادعوا الذين - 34-22#Teks ayat|Saba 34:22]]
+  - Bentuk ayat: `مِّن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 34:22:5](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A22%3A5%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/قل ادعوا الذين - 34-22#Teks ayat|Saba 34:22]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 34:22:20](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A22%3A20%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/قل ادعوا الذين - 34-22#Teks ayat|Saba 34:22]]
+  - Bentuk ayat: `مِنْهُم`
+  - Makna pada ayat: diantara mereka
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `هُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 34:22:24](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A22%3A24%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/قل ادعوا الذين - 34-22#Teks ayat|Saba 34:22]]
+  - Bentuk ayat: `مِّن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 34:22:25](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A22%3A25%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/قل من يرزقكم - 34-24#Teks ayat|Saba 34:24]]
+  - Bentuk ayat: `مِّنَ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 34:24:4](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A24%3A4%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/وما أرسلنا في - 34-34#Teks ayat|Saba 34:34]]
+  - Bentuk ayat: `مِّن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 34:34:5](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A34%3A5%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/قل إن ربي - 34-39#Teks ayat|Saba 34:39]]
+  - Bentuk ayat: `مِنْ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 34:39:8](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A39%3A8%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/قل إن ربي - 34-39#Teks ayat|Saba 34:39]]
+  - Bentuk ayat: `مِّن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 34:39:14](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A39%3A14%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/قالوا سبحانك أنت - 34-41#Teks ayat|Saba 34:41]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 34:41:5](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A41%3A5%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/وما آتيناهم من - 34-44#Teks ayat|Saba 34:44]]
+  - Bentuk ayat: `مِّن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 34:44:3](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A44%3A3%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/وما آتيناهم من - 34-44#Teks ayat|Saba 34:44]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 34:44:10](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A44%3A10%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/وكذب الذين من - 34-45#Teks ayat|Saba 34:45]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 34:45:3](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A45%3A3%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/قل إنما أعظكم - 34-46#Teks ayat|Saba 34:46]]
+  - Bentuk ayat: `مِّن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 34:46:14](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A46%3A14%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/قل ما سألتكم - 34-47#Teks ayat|Saba 34:47]]
+  - Bentuk ayat: `مِّنْ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 34:47:4](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A47%3A4%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/ولو ترى إذ - 34-51#Teks ayat|Saba 34:51]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 34:51:8](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A51%3A8%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/وقالوا آمنا به - 34-52#Teks ayat|Saba 34:52]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 34:52:7](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A52%3A7%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/وقد كفروا به - 34-53#Teks ayat|Saba 34:53]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 34:53:4](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A53%3A4%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/وقد كفروا به - 34-53#Teks ayat|Saba 34:53]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 34:53:8](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A53%3A8%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/وحيل بينهم وبين - 34-54#Teks ayat|Saba 34:54]]
+  - Bentuk ayat: `مِّن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 34:54:9](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A54%3A9%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/ما يفتح الله - 35-2#Teks ayat|Fatir 35:2]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 35:2:5](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A2%3A5%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/ما يفتح الله - 35-2#Teks ayat|Fatir 35:2]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 35:2:15](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A2%3A15%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/يا أيها الناس اذكروا - 35-3#Teks ayat|Fatir 35:3]]
+  - Bentuk ayat: `مِنْ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 35:3:8](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A3%3A8%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/يا أيها الناس اذكروا - 35-3#Teks ayat|Fatir 35:3]]
+  - Bentuk ayat: `مِّنَ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 35:3:13](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A3%3A13%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/وإن يكذبوك فقد - 35-4#Teks ayat|Fatir 35:4]]
+  - Bentuk ayat: `مِّن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 35:4:6](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A4%3A6%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/إن الشيطان لكم - 35-6#Teks ayat|Fatir 35:6]]
+  - Bentuk ayat: `مِنْ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 35:6:11](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A6%3A11%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/والله خلقكم من - 35-11#Teks ayat|Fatir 35:11]]
+  - Bentuk ayat: `مِّن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 35:11:3](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A11%3A3%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/والله خلقكم من - 35-11#Teks ayat|Fatir 35:11]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 35:11:6](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A11%3A6%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/والله خلقكم من - 35-11#Teks ayat|Fatir 35:11]]
+  - Bentuk ayat: `مِنْ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 35:11:13](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A11%3A13%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/والله خلقكم من - 35-11#Teks ayat|Fatir 35:11]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 35:11:21](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A11%3A21%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/والله خلقكم من - 35-11#Teks ayat|Fatir 35:11]]
+  - Bentuk ayat: `مِنْ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 35:11:25](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A11%3A25%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/وما يستوي البحران - 35-12#Teks ayat|Fatir 35:12]]
+  - Bentuk ayat: `وَمِن`
+  - Makna pada ayat: dan dari
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; P – preposition ; الواو عاطفة ; حرف جر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – preposition ; الواو عاطفة ; حرف جر`
+  - Sumber: [QAC 35:12:12](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A12%3A12%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/وما يستوي البحران - 35-12#Teks ayat|Fatir 35:12]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 35:12:25](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A12%3A25%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/يولج الليل في - 35-13#Teks ayat|Fatir 35:13]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 35:13:23](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A13%3A23%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/يولج الليل في - 35-13#Teks ayat|Fatir 35:13]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 35:13:27](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A13%3A27%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/ولا تزر وازرة - 35-18#Teks ayat|Fatir 35:18]]
+  - Bentuk ayat: `مِنْهُ`
+  - Makna pada ayat: dari padanya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 35:18:13](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A18%3A13%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/إنا أرسلناك بالحق - 35-24#Teks ayat|Fatir 35:24]]
+  - Bentuk ayat: `مِّنْ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 35:24:7](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A24%3A7%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/وإن يكذبوك فقد - 35-25#Teks ayat|Fatir 35:25]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 35:25:6](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A25%3A6%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/ألم تر أن - 35-27#Teks ayat|Fatir 35:27]]
+  - Bentuk ayat: `مِنَ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 35:27:6](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A27%3A6%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/ألم تر أن - 35-27#Teks ayat|Fatir 35:27]]
+  - Bentuk ayat: `وَمِنَ`
+  - Makna pada ayat: dan dari
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; P – preposition ; الواو عاطفة ; حرف جر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – preposition ; الواو عاطفة ; حرف جر`
+  - Sumber: [QAC 35:27:14](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A27%3A14%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/ومن الناس والدواب - 35-28#Teks ayat|Fatir 35:28]]
+  - Bentuk ayat: `وَمِنَ`
+  - Makna pada ayat: dan diantara
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; P – preposition ; الواو عاطفة ; حرف جر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – preposition ; الواو عاطفة ; حرف جر`
+  - Sumber: [QAC 35:28:1](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A28%3A1%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/ومن الناس والدواب - 35-28#Teks ayat|Fatir 35:28]]
+  - Bentuk ayat: `مِنْ`
+  - Makna pada ayat: dari/diantara
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 35:28:11](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A28%3A11%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/إن الذين يتلون - 35-29#Teks ayat|Fatir 35:29]]
+  - Bentuk ayat: `مِمَّا`
+  - Makna pada ayat: sebagian apa
+  - Fungsi gramatikal: P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول
+  - Morfologi QAC: `P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول`
+  - Sumber: [QAC 35:29:9](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A29%3A9%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/ليوفيهم أجورهم ويزيدهم - 35-30#Teks ayat|Fatir 35:30]]
+  - Bentuk ayat: `مِّن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 35:30:4](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A30%3A4%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/والذي أوحينا إليك - 35-31#Teks ayat|Fatir 35:31]]
+  - Bentuk ayat: `مِنَ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 35:31:4](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A31%3A4%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/ثم أورثنا الكتاب - 35-32#Teks ayat|Fatir 35:32]]
+  - Bentuk ayat: `مِنْ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 35:32:6](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A32%3A6%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/ثم أورثنا الكتاب - 35-32#Teks ayat|Fatir 35:32]]
+  - Bentuk ayat: `فَمِنْهُمْ`
+  - Makna pada ayat: maka diantara mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; P – preposition ; PRON – 3rd person masculine plural object pronoun ; الفاء عاطفة ; جار ومجرور
+  - Imbuhan: `فَ` (partikel penghubung prefiks), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; P – preposition ; PRON – 3rd person masculine plural object pronoun ; الفاء عاطفة ; جار ومجرور`
+  - Sumber: [QAC 35:32:8](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A32%3A8%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/ثم أورثنا الكتاب - 35-32#Teks ayat|Fatir 35:32]]
+  - Bentuk ayat: `وَمِنْهُم`
+  - Makna pada ayat: dan diantara mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; P – preposition ; PRON – 3rd person masculine plural object pronoun ; الواو عاطفة ; جار ومجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – preposition ; PRON – 3rd person masculine plural object pronoun ; الواو عاطفة ; جار ومجرور`
+  - Sumber: [QAC 35:32:11](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A32%3A11%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/ثم أورثنا الكتاب - 35-32#Teks ayat|Fatir 35:32]]
+  - Bentuk ayat: `وَمِنْهُمْ`
+  - Makna pada ayat: dan diantara mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; P – preposition ; PRON – 3rd person masculine plural object pronoun ; الواو عاطفة ; جار ومجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – preposition ; PRON – 3rd person masculine plural object pronoun ; الواو عاطفة ; جار ومجرور`
+  - Sumber: [QAC 35:32:13](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A32%3A13%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/جنات عدن يدخلونها - 35-33#Teks ayat|Fatir 35:33]]
+  - Bentuk ayat: `مِنْ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 35:33:6](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A33%3A6%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/جنات عدن يدخلونها - 35-33#Teks ayat|Fatir 35:33]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 35:33:8](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A33%3A8%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/الذي أحلنا دار - 35-35#Teks ayat|Fatir 35:35]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 35:35:5](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A35%3A5%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/والذين كفروا لهم - 35-36#Teks ayat|Fatir 35:36]]
+  - Bentuk ayat: `مِّنْ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 35:36:13](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A36%3A13%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/وهم يصطرخون فيها - 35-37#Teks ayat|Fatir 35:37]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 35:37:24](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A37%3A24%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/قل أرأيتم شركاءكم - 35-40#Teks ayat|Fatir 35:40]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 35:40:6](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A40%3A6%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/قل أرأيتم شركاءكم - 35-40#Teks ayat|Fatir 35:40]]
+  - Bentuk ayat: `مِنَ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 35:40:12](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A40%3A12%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/قل أرأيتم شركاءكم - 35-40#Teks ayat|Fatir 35:40]]
+  - Bentuk ayat: `مِّنْهُ ۚ`
+  - Makna pada ayat: dari padanya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 35:40:25](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A40%3A25%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/إن الله يمسك - 35-41#Teks ayat|Fatir 35:41]]
+  - Bentuk ayat: `مِنْ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 35:41:12](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A41%3A12%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/إن الله يمسك - 35-41#Teks ayat|Fatir 35:41]]
+  - Bentuk ayat: `مِّن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 35:41:14](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A41%3A14%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/وأقسموا بالله جهد - 35-42#Teks ayat|Fatir 35:42]]
+  - Bentuk ayat: `مِنْ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 35:42:10](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A42%3A10%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/أولم يسيروا في - 35-44#Teks ayat|Fatir 35:44]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 35:44:10](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A44%3A10%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/أولم يسيروا في - 35-44#Teks ayat|Fatir 35:44]]
+  - Bentuk ayat: `مِنْهُمْ`
+  - Makna pada ayat: daripada mereka
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 35:44:14](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A44%3A14%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/أولم يسيروا في - 35-44#Teks ayat|Fatir 35:44]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 35:44:20](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A44%3A20%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/ولو يؤاخذ الله - 35-45#Teks ayat|Fatir 35:45]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 35:45:11](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A45%3A11%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/إنك لمن المرسلين - 36-3#Teks ayat|Ya-Sin 36:3]]
+  - Bentuk ayat: `لَمِنَ`
+  - Makna pada ayat: sungguh dari (salah seorang)
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; P – preposition ; اللام لام التوكيد ; حرف جر
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; P – preposition ; اللام لام التوكيد ; حرف جر`
+  - Sumber: [QAC 36:3:2](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A3%3A2%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/وجعلنا من بين - 36-9#Teks ayat|Ya-Sin 36:9]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 36:9:2](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A9%3A2%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/وجعلنا من بين - 36-9#Teks ayat|Ya-Sin 36:9]]
+  - Bentuk ayat: `وَمِنْ`
+  - Makna pada ayat: dan dari
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; P – preposition ; الواو عاطفة ; حرف جر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – preposition ; الواو عاطفة ; حرف جر`
+  - Sumber: [QAC 36:9:6](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A9%3A6%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/قالوا ما أنتم - 36-15#Teks ayat|Ya-Sin 36:15]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 36:15:10](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A15%3A10%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/قالوا إنا تطيرنا - 36-18#Teks ayat|Ya-Sin 36:18]]
+  - Bentuk ayat: `مِّنَّا`
+  - Makna pada ayat: dari kami
+  - Fungsi gramatikal: P – preposition ; PRON – 1st person plural object pronoun ; جار ومجرور
+  - Imbuhan: `نَّا` (pronomina terikat; nun menyatu dengan nun partikel)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 1st person plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 36:18:10](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A18%3A10%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/وجاء من أقصى - 36-20#Teks ayat|Ya-Sin 36:20]]
+  - Bentuk ayat: `مِنْ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 36:20:2](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A20%3A2%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/أأتخذ من دونه - 36-23#Teks ayat|Ya-Sin 36:23]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 36:23:2](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A23%3A2%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/بما غفر لي - 36-27#Teks ayat|Ya-Sin 36:27]]
+  - Bentuk ayat: `مِنَ`
+  - Makna pada ayat: dari/termasuk
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 36:27:6](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A27%3A6%29)
 
 ## Pertanyaan terbuka
 

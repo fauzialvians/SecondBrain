@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/قل أرأيتم إن - 46-10#Teks ayat|Al-Ahqaf 46:10]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/وقال الذي آمن - 40-30#Teks ayat|Ghafir 40:30]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/وقال الذي آمن - 40-38#Teks ayat|Ghafir 40:38]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/وما أموالكم ولا - 34-37#Teks ayat|Saba 34:37]]"
 cssclasses:
   - arabic-note
 ---
@@ -66,6 +67,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض`
   - Sumber: [QAC 40:38:3](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A38%3A3%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/وما أموالكم ولا - 34-37#Teks ayat|Saba 34:37]]
+  - Bentuk ayat: `آمَنَ`
+  - Makna pada ayat: beriman
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض`
+  - Sumber: [QAC 34:37:11](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A37%3A11%29)
 
 ## Pertanyaan terbuka
 

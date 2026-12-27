@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/قل لله الشفاعة - 39-44#Teks ayat|Az-Zumar 39:44]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/وقالوا لجلودهم لم - 41-21#Teks ayat|Fussilat 41:21]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/فسبحان الذي بيده - 36-83#Teks ayat|Ya-Sin 36:83]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/وما لي لا - 36-22#Teks ayat|Ya-Sin 36:22]]"
 cssclasses:
   - arabic-note
 ---
@@ -76,6 +77,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
   - Sumber: [QAC 36:83:8](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A83%3A8%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/وما لي لا - 36-22#Teks ayat|Ya-Sin 36:22]]
+  - Bentuk ayat: `تُرْجَعُونَ`
+  - Makna pada ayat: kalian dikembalikan
+  - Fungsi gramatikal: V – 2nd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
+  - Sumber: [QAC 36:22:8](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A22%3A8%29)
 
 ## Pertanyaan terbuka
 

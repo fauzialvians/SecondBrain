@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/065 At-Talaq/رسولا يتلو عليكم - 65-11#Teks ayat|At-Talaq 65:11]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/هو الذي ينزل - 57-9#Teks ayat|Al-Hadid 57:9]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/خلقكم من نفس - 39-6#Teks ayat|Az-Zumar 39:6]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/هو الذي يصلي - 33-43#Teks ayat|Al-Ahzab 33:43]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/ولا الظلمات ولا - 35-20#Teks ayat|Fatir 35:20]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +61,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive feminine plural indefinite noun ; اسم مجرور`
   - Sumber: [QAC 39:6:24](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A6%3A24%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/هو الذي يصلي - 33-43#Teks ayat|Al-Ahzab 33:43]]
+  - Bentuk ayat: `الظُّلُمَاتِ`
+  - Makna pada ayat: kegelapan
+  - Fungsi gramatikal: N – genitive feminine plural noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
+  - Sumber: [QAC 33:43:8](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A43%3A8%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/ولا الظلمات ولا - 35-20#Teks ayat|Fatir 35:20]]
+  - Bentuk ayat: `الظُّلُمَاتُ`
+  - Makna pada ayat: yang gelap
+  - Fungsi gramatikal: N – nominative feminine plural noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 35:20:2](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A20%3A2%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,9 @@ meaning: "tempat"
 occurrences:
   - "[[03 Al-Quran/Ayat/050 Qaf/واستمع يوم يناد - 50-41#Teks ayat|Qaf 50:41]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/ولو جعلناه قرآنا - 41-44#Teks ayat|Fussilat 41:44]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/ولو ترى إذ - 34-51#Teks ayat|Saba 34:51]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/وقالوا آمنا به - 34-52#Teks ayat|Saba 34:52]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/وقد كفروا به - 34-53#Teks ayat|Saba 34:53]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +52,30 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 41:44:29](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A44%3A29%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/ولو ترى إذ - 34-51#Teks ayat|Saba 34:51]]
+  - Bentuk ayat: `مَّكَانٍ`
+  - Makna pada ayat: tempat
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 34:51:9](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A51%3A9%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/وقالوا آمنا به - 34-52#Teks ayat|Saba 34:52]]
+  - Bentuk ayat: `مَّكَانٍ`
+  - Makna pada ayat: tempat
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 34:52:8](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A52%3A8%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/وقد كفروا به - 34-53#Teks ayat|Saba 34:53]]
+  - Bentuk ayat: `مَّكَانٍ`
+  - Makna pada ayat: tempat
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 34:53:9](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A53%3A9%29)
 
 ## Pertanyaan terbuka
 

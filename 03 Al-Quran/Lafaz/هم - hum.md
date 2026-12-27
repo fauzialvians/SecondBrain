@@ -227,6 +227,31 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/والذين اجتنبوا الطاغوت - 39-17#Teks ayat|Az-Zumar 39:17]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/الذين يستمعون القول - 39-18#Teks ayat|Az-Zumar 39:18]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/لكن الذين اتقوا - 39-20#Teks ayat|Az-Zumar 39:20]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/إن المسلمين والمسلمات - 33-35#Teks ayat|Al-Ahzab 33:35]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وما كان لمؤمن - 33-36#Teks ayat|Al-Ahzab 33:36]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/تحيتهم يوم يلقونه - 33-44#Teks ayat|Al-Ahzab 33:44]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وبشر المؤمنين بأن - 33-47#Teks ayat|Al-Ahzab 33:47]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/إن الذين يؤذون - 33-57#Teks ayat|Al-Ahzab 33:57]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/لئن لم ينته - 33-60#Teks ayat|Al-Ahzab 33:60]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/إن الله لعن - 33-64#Teks ayat|Al-Ahzab 33:64]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/ليجزي الذين آمنوا - 34-4#Teks ayat|Saba 34:4]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/والذين سعوا في - 34-5#Teks ayat|Saba 34:5]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/أفلم يروا إلى - 34-9#Teks ayat|Saba 34:9]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/قل ادعوا الذين - 34-22#Teks ayat|Saba 34:22]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/وما أموالكم ولا - 34-37#Teks ayat|Saba 34:37]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/قالوا سبحانك أنت - 34-41#Teks ayat|Saba 34:41]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/وقالوا آمنا به - 34-52#Teks ayat|Saba 34:52]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/الذين كفروا لهم - 35-7#Teks ayat|Fatir 35:7]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/من كان يريد - 35-10#Teks ayat|Fatir 35:10]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/والذين كفروا لهم - 35-36#Teks ayat|Fatir 35:36]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/وهم يصطرخون فيها - 35-37#Teks ayat|Fatir 35:37]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/قل أرأيتم شركاءكم - 35-40#Teks ayat|Fatir 35:40]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/لتنذر قوما ما - 36-6#Teks ayat|Ya-Sin 36:6]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/لقد حق القول - 36-7#Teks ayat|Ya-Sin 36:7]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/إنا جعلنا في - 36-8#Teks ayat|Ya-Sin 36:8]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/وجعلنا من بين - 36-9#Teks ayat|Ya-Sin 36:9]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/واضرب لهم مثلا - 36-13#Teks ayat|Ya-Sin 36:13]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/اتبعوا من لا - 36-21#Teks ayat|Ya-Sin 36:21]]"
 cssclasses:
   - arabic-note
 ---
@@ -2180,6 +2205,230 @@ cssclasses:
   - Imbuhan: `لَ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور`
   - Sumber: [QAC 39:20:5](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A20%3A5%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/إن المسلمين والمسلمات - 33-35#Teks ayat|Al-Ahzab 33:35]]
+  - Bentuk ayat: `لَهُم`
+  - Makna pada ayat: bagi mereka
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 33:35:27](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A35%3A27%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/وما كان لمؤمن - 33-36#Teks ayat|Al-Ahzab 33:36]]
+  - Bentuk ayat: `لَهُمُ`
+  - Makna pada ayat: bagi mereka
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 33:36:13](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A36%3A13%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/تحيتهم يوم يلقونه - 33-44#Teks ayat|Al-Ahzab 33:44]]
+  - Bentuk ayat: `لَهُمْ`
+  - Makna pada ayat: bagi mereka
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 33:44:6](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A44%3A6%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/وبشر المؤمنين بأن - 33-47#Teks ayat|Al-Ahzab 33:47]]
+  - Bentuk ayat: `لَهُم`
+  - Makna pada ayat: bagi mereka
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 33:47:4](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A47%3A4%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/إن الذين يؤذون - 33-57#Teks ayat|Al-Ahzab 33:57]]
+  - Bentuk ayat: `لَهُمْ`
+  - Makna pada ayat: bagi mereka
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 33:57:12](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A57%3A12%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/لئن لم ينته - 33-60#Teks ayat|Al-Ahzab 33:60]]
+  - Bentuk ayat: `بِهِمْ`
+  - Makna pada ayat: dengan mereka
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 33:60:13](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A60%3A13%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/إن الله لعن - 33-64#Teks ayat|Al-Ahzab 33:64]]
+  - Bentuk ayat: `لَهُمْ`
+  - Makna pada ayat: bagi mereka
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 33:64:6](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A64%3A6%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/ليجزي الذين آمنوا - 34-4#Teks ayat|Saba 34:4]]
+  - Bentuk ayat: `لَهُم`
+  - Makna pada ayat: bagi mereka
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 34:4:7](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A4%3A7%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/والذين سعوا في - 34-5#Teks ayat|Saba 34:5]]
+  - Bentuk ayat: `لَهُمْ`
+  - Makna pada ayat: bagi mereka
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 34:5:7](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A5%3A7%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/أفلم يروا إلى - 34-9#Teks ayat|Saba 34:9]]
+  - Bentuk ayat: `بِهِمُ`
+  - Makna pada ayat: dengan mereka
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 34:9:15](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A9%3A15%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/قل ادعوا الذين - 34-22#Teks ayat|Saba 34:22]]
+  - Bentuk ayat: `لَهُمْ`
+  - Makna pada ayat: bagi mereka
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 34:22:18](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A22%3A18%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/وما أموالكم ولا - 34-37#Teks ayat|Saba 34:37]]
+  - Bentuk ayat: `لَهُمْ`
+  - Makna pada ayat: bagi mereka
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 34:37:15](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A37%3A15%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/وما أموالكم ولا - 34-37#Teks ayat|Saba 34:37]]
+  - Bentuk ayat: `وَهُمْ`
+  - Makna pada ayat: dan mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine plural personal pronoun ; الواو عاطفة ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine plural personal pronoun ; الواو عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 34:37:20](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A37%3A20%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/قالوا سبحانك أنت - 34-41#Teks ayat|Saba 34:41]]
+  - Bentuk ayat: `بِهِم`
+  - Makna pada ayat: pada mereka (jin itu)
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 34:41:12](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A41%3A12%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/وقالوا آمنا به - 34-52#Teks ayat|Saba 34:52]]
+  - Bentuk ayat: `لَهُمُ`
+  - Makna pada ayat: bagi mereka
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 34:52:5](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A52%3A5%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/الذين كفروا لهم - 35-7#Teks ayat|Fatir 35:7]]
+  - Bentuk ayat: `لَهُمْ`
+  - Makna pada ayat: bagi mereka
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 35:7:3](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A7%3A3%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/الذين كفروا لهم - 35-7#Teks ayat|Fatir 35:7]]
+  - Bentuk ayat: `لَهُم`
+  - Makna pada ayat: bagi mereka
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 35:7:10](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A7%3A10%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/من كان يريد - 35-10#Teks ayat|Fatir 35:10]]
+  - Bentuk ayat: `لَهُمْ`
+  - Makna pada ayat: bagi mereka
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 35:10:18](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A10%3A18%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/والذين كفروا لهم - 35-36#Teks ayat|Fatir 35:36]]
+  - Bentuk ayat: `لَهُمْ`
+  - Makna pada ayat: bagi mereka
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 35:36:3](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A36%3A3%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/وهم يصطرخون فيها - 35-37#Teks ayat|Fatir 35:37]]
+  - Bentuk ayat: `وَهُمْ`
+  - Makna pada ayat: dan mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine plural personal pronoun ; الواو عاطفة ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine plural personal pronoun ; الواو عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 35:37:1](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A37%3A1%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/قل أرأيتم شركاءكم - 35-40#Teks ayat|Fatir 35:40]]
+  - Bentuk ayat: `لَهُمْ`
+  - Makna pada ayat: bagi mereka
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 35:40:15](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A40%3A15%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/قل أرأيتم شركاءكم - 35-40#Teks ayat|Fatir 35:40]]
+  - Bentuk ayat: `فَهُمْ`
+  - Makna pada ayat: lalu mereka
+  - Fungsi gramatikal: REM – prefixed resumption particle ; PRON – 3rd person masculine plural personal pronoun ; الفاء استئنافية ; ضمير منفصل
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; PRON – 3rd person masculine plural personal pronoun ; الفاء استئنافية ; ضمير منفصل`
+  - Sumber: [QAC 35:40:22](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A40%3A22%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/لتنذر قوما ما - 36-6#Teks ayat|Ya-Sin 36:6]]
+  - Bentuk ayat: `فَهُمْ`
+  - Makna pada ayat: maka mereka
+  - Fungsi gramatikal: REM – prefixed resumption particle ; PRON – 3rd person masculine plural personal pronoun ; الفاء استئنافية ; ضمير منفصل
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; PRON – 3rd person masculine plural personal pronoun ; الفاء استئنافية ; ضمير منفصل`
+  - Sumber: [QAC 36:6:6](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A6%3A6%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/لقد حق القول - 36-7#Teks ayat|Ya-Sin 36:7]]
+  - Bentuk ayat: `فَهُمْ`
+  - Makna pada ayat: maka mereka
+  - Fungsi gramatikal: REM – prefixed resumption particle ; PRON – 3rd person masculine plural personal pronoun ; الفاء استئنافية ; ضمير منفصل
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; PRON – 3rd person masculine plural personal pronoun ; الفاء استئنافية ; ضمير منفصل`
+  - Sumber: [QAC 36:7:6](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A7%3A6%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/إنا جعلنا في - 36-8#Teks ayat|Ya-Sin 36:8]]
+  - Bentuk ayat: `فَهُم`
+  - Makna pada ayat: maka mereka
+  - Fungsi gramatikal: REM – prefixed resumption particle ; PRON – 3rd person masculine plural personal pronoun ; الفاء استئنافية ; ضمير منفصل
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; PRON – 3rd person masculine plural personal pronoun ; الفاء استئنافية ; ضمير منفصل`
+  - Sumber: [QAC 36:8:9](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A8%3A9%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/وجعلنا من بين - 36-9#Teks ayat|Ya-Sin 36:9]]
+  - Bentuk ayat: `فَهُمْ`
+  - Makna pada ayat: maka mereka
+  - Fungsi gramatikal: REM – prefixed resumption particle ; PRON – 3rd person masculine plural personal pronoun ; الفاء استئنافية ; ضمير منفصل
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; PRON – 3rd person masculine plural personal pronoun ; الفاء استئنافية ; ضمير منفصل`
+  - Sumber: [QAC 36:9:10](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A9%3A10%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/واضرب لهم مثلا - 36-13#Teks ayat|Ya-Sin 36:13]]
+  - Bentuk ayat: `لَهُم`
+  - Makna pada ayat: bagi mereka
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 36:13:2](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A13%3A2%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/اتبعوا من لا - 36-21#Teks ayat|Ya-Sin 36:21]]
+  - Bentuk ayat: `وَهُم`
+  - Makna pada ayat: dan mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine plural personal pronoun ; الواو عاطفة ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine plural personal pronoun ; الواو عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 36:21:6](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A21%3A6%29)
 
 ## Pertanyaan terbuka
 

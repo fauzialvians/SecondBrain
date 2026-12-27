@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/واعلموا أن فيكم - 49-7#Teks ayat|Al-Hujurat 49:7]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/إن تكفروا فإن - 39-7#Teks ayat|Az-Zumar 39:7]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/وإذا مس الإنسان - 39-8#Teks ayat|Az-Zumar 39:8]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/هو الذي جعلكم - 35-39#Teks ayat|Fatir 35:39]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,33 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; جار ومجرور والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 39:8:29](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A8%3A29%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/هو الذي جعلكم - 35-39#Teks ayat|Fatir 35:39]]
+  - Bentuk ayat: `كُفْرُهُ ۖ`
+  - Makna pada ayat: kekafirannya
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 35:39:10](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A39%3A10%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/هو الذي جعلكم - 35-39#Teks ayat|Fatir 35:39]]
+  - Bentuk ayat: `كُفْرُهُمْ`
+  - Makna pada ayat: kekafiran mereka
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 35:39:14](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A39%3A14%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/هو الذي جعلكم - 35-39#Teks ayat|Fatir 35:39]]
+  - Bentuk ayat: `كُفْرُهُمْ`
+  - Makna pada ayat: kekafiran mereka
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 35:39:22](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A39%3A22%29)
 
 ## Pertanyaan terbuka
 

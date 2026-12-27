@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "segolongan"
 occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وكذلك أوحينا إليك - 42-7#Teks ayat|Ash-Shuraa 42:7]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/ولقد صدق عليهم - 34-20#Teks ayat|Saba 34:20]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine indefinite noun ; الواو عاطفة ; اسم مرفوع`
   - Sumber: [QAC 42:7:20](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A7%3A20%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/ولقد صدق عليهم - 34-20#Teks ayat|Saba 34:20]]
+  - Bentuk ayat: `فَرِيقًا`
+  - Makna pada ayat: segolongan/sebagian
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 34:20:8](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A20%3A8%29)
 
 ## Pertanyaan terbuka
 

@@ -21,6 +21,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/هو الذي يريكم - 40-13#Teks ayat|Ghafir 40:13]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/أولئك لهم رزق - 37-41#Teks ayat|As-Saffat 37:41]]"
   - "[[03 Al-Quran/Ayat/038 Sad/إن هذا لرزقنا - 38-54#Teks ayat|Sad 38:54]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ومن يقنت منكن - 33-31#Teks ayat|Al-Ahzab 33:31]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/ليجزي الذين آمنوا - 34-4#Teks ayat|Saba 34:4]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/لقد كان لسبإ - 34-15#Teks ayat|Saba 34:15]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/قل إن ربي - 34-36#Teks ayat|Saba 34:36]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/قل إن ربي - 34-39#Teks ayat|Saba 34:39]]"
 cssclasses:
   - arabic-note
 ---
@@ -183,6 +188,46 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine noun ; PRON – 1st person plural possessive pronoun ; اللام لام التوكيد ; اسم مرفوع و«نا» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 38:54:3](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A54%3A3%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/ومن يقنت منكن - 33-31#Teks ayat|Al-Ahzab 33:31]]
+  - Bentuk ayat: `رِزْقًا`
+  - Makna pada ayat: rizki
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 33:31:13](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A31%3A13%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/ليجزي الذين آمنوا - 34-4#Teks ayat|Saba 34:4]]
+  - Bentuk ayat: `وَرِزْقٌ`
+  - Makna pada ayat: dan rizki
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine indefinite noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine indefinite noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 34:4:9](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A4%3A9%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/لقد كان لسبإ - 34-15#Teks ayat|Saba 34:15]]
+  - Bentuk ayat: `رِّزْقِ`
+  - Makna pada ayat: rizki
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 34:15:13](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A15%3A13%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/قل إن ربي - 34-36#Teks ayat|Saba 34:36]]
+  - Bentuk ayat: `الرِّزْقَ`
+  - Makna pada ayat: rizki
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 34:36:5](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A36%3A5%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/قل إن ربي - 34-39#Teks ayat|Saba 34:39]]
+  - Bentuk ayat: `الرِّزْقَ`
+  - Makna pada ayat: rizki
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 34:39:5](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A39%3A5%29)
 
 ## Pertanyaan terbuka
 

@@ -19,6 +19,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وإنه لذكر لك - 43-44#Teks ayat|Az-Zukhruf 43:44]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وقالوا أآلهتنا خير - 43-58#Teks ayat|Az-Zukhruf 43:58]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/ما يقال لك - 41-43#Teks ayat|Fussilat 41:43]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي إنا - 33-50#Teks ayat|Al-Ahzab 33:50]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/لا يحل لك - 33-52#Teks ayat|Al-Ahzab 33:52]]"
 cssclasses:
   - arabic-note
 ---
@@ -166,6 +168,30 @@ cssclasses:
   - Imbuhan: `لَ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition lām ; PRON – 2nd person masculine singular personal pronoun ; جار ومجرور`
   - Sumber: [QAC 41:43:3](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A43%3A3%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي إنا - 33-50#Teks ayat|Al-Ahzab 33:50]]
+  - Bentuk ayat: `لَكَ`
+  - Makna pada ayat: bagimu
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 2nd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 2nd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 33:50:5](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A50%3A5%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي إنا - 33-50#Teks ayat|Al-Ahzab 33:50]]
+  - Bentuk ayat: `لَّكَ`
+  - Makna pada ayat: bagimu
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 2nd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لَّ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 2nd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 33:50:40](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A50%3A40%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/لا يحل لك - 33-52#Teks ayat|Al-Ahzab 33:52]]
+  - Bentuk ayat: `لَكَ`
+  - Makna pada ayat: bagimu
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 2nd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 2nd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 33:52:3](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A52%3A3%29)
 
 ## Pertanyaan terbuka
 

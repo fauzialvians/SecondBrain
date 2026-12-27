@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/073 Al-Muzzammil/وطعاما ذا غصة - 73-13#Teks ayat|Al-Muzzammil 73:13]]"
   - "[[03 Al-Quran/Ayat/076 Al-Insan/ويطعمون الطعام على - 76-8#Teks ayat|Al-Insan 76:8]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/طعام الأثيم - 44-44#Teks ayat|Ad-Dukhan 44:44]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها الذين آمنوا - 33-53#Teks ayat|Al-Ahzab 33:53]]"
 cssclasses:
   - arabic-note
 ---
@@ -111,6 +112,14 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 44:44:1](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A44%3A1%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها الذين آمنوا - 33-53#Teks ayat|Al-Ahzab 33:53]]
+  - Bentuk ayat: `طَعَامٍ`
+  - Makna pada ayat: makanan
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 33:53:13](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A53%3A13%29)
 
 ## Pertanyaan terbuka
 

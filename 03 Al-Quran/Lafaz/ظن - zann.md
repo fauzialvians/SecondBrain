@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/وذلكم ظنكم الذي - 41-23#Teks ayat|Fussilat 41:23]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/فما ظنكم برب - 37-87#Teks ayat|As-Saffat 37:87]]"
   - "[[03 Al-Quran/Ayat/038 Sad/وما خلقنا السماء - 38-27#Teks ayat|Sad 38:27]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/ولقد صدق عليهم - 34-20#Teks ayat|Saba 34:20]]"
 cssclasses:
   - arabic-note
 ---
@@ -128,6 +129,15 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 38:27:9](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A27%3A9%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/ولقد صدق عليهم - 34-20#Teks ayat|Saba 34:20]]
+  - Bentuk ayat: `ظَنَّهُ`
+  - Makna pada ayat: sangkaannya
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 34:20:5](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A20%3A5%29)
 
 ## Pertanyaan terbuka
 

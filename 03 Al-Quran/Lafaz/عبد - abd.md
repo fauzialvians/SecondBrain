@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/ووهبنا لداوود سليمان - 38-30#Teks ayat|Sad 38:30]]"
   - "[[03 Al-Quran/Ayat/038 Sad/واذكر عبدنا أيوب - 38-41#Teks ayat|Sad 38:41]]"
   - "[[03 Al-Quran/Ayat/038 Sad/وخذ بيدك ضغثا - 38-44#Teks ayat|Sad 38:44]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/أفلم يروا إلى - 34-9#Teks ayat|Saba 34:9]]"
 cssclasses:
   - arabic-note
 ---
@@ -141,6 +142,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 38:44:12](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A44%3A12%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/أفلم يروا إلى - 34-9#Teks ayat|Saba 34:9]]
+  - Bentuk ayat: `عَبْدٍ`
+  - Makna pada ayat: hamba
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 34:9:28](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A9%3A28%29)
 
 ## Pertanyaan terbuka
 

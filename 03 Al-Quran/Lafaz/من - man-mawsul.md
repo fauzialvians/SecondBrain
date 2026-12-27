@@ -142,6 +142,25 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/أفمن شرح الله - 39-22#Teks ayat|Az-Zumar 39:22]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/الله نزل أحسن - 39-23#Teks ayat|Az-Zumar 39:23]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/أفمن يتقي بوجهه - 39-24#Teks ayat|Az-Zumar 39:24]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ومن يقنت منكن - 33-31#Teks ayat|Al-Ahzab 33:31]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وما كان لمؤمن - 33-36#Teks ayat|Al-Ahzab 33:36]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ترجي من تشاء - 33-51#Teks ayat|Al-Ahzab 33:51]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يصلح لكم أعمالكم - 33-71#Teks ayat|Al-Ahzab 33:71]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/ولسليمان الريح غدوها - 34-12#Teks ayat|Saba 34:12]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/وما كان له - 34-21#Teks ayat|Saba 34:21]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/ولا تنفع الشفاعة - 34-23#Teks ayat|Saba 34:23]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/قل من يرزقكم - 34-24#Teks ayat|Saba 34:24]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/قل إن ربي - 34-36#Teks ayat|Saba 34:36]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/وما أموالكم ولا - 34-37#Teks ayat|Saba 34:37]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/قل إن ربي - 34-39#Teks ayat|Saba 34:39]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/أفمن زين له - 35-8#Teks ayat|Fatir 35:8]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/من كان يريد - 35-10#Teks ayat|Fatir 35:10]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/ولا تزر وازرة - 35-18#Teks ayat|Fatir 35:18]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/وما يستوي الأحياء - 35-22#Teks ayat|Fatir 35:22]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/وهم يصطرخون فيها - 35-37#Teks ayat|Fatir 35:37]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/هو الذي جعلكم - 35-39#Teks ayat|Fatir 35:39]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/إنما تنذر من - 36-11#Teks ayat|Ya-Sin 36:11]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/اتبعوا من لا - 36-21#Teks ayat|Ya-Sin 36:21]]"
 cssclasses:
   - arabic-note
 ---
@@ -1369,6 +1388,192 @@ cssclasses:
   - Imbuhan: `أَ` (segmen QAC INTG), `فَ` (segmen QAC SUP)
   - Morfologi QAC: `INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; REL – relative pronoun ; الهمزة همزة استفهام ; الفاء زائدة ; اسم موصول`
   - Sumber: [QAC 39:24:1](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A24%3A1%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/ومن يقنت منكن - 33-31#Teks ayat|Al-Ahzab 33:31]]
+  - Bentuk ayat: `۞ وَمَن`
+  - Makna pada ayat: dan siapa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 33:31:1](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A31%3A1%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/وما كان لمؤمن - 33-36#Teks ayat|Al-Ahzab 33:36]]
+  - Bentuk ayat: `وَمَن`
+  - Makna pada ayat: dan barang siapa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 33:36:17](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A36%3A17%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/ترجي من تشاء - 33-51#Teks ayat|Al-Ahzab 33:51]]
+  - Bentuk ayat: `مَن`
+  - Makna pada ayat: siapa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 33:51:2](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A51%3A2%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/ترجي من تشاء - 33-51#Teks ayat|Al-Ahzab 33:51]]
+  - Bentuk ayat: `مَن`
+  - Makna pada ayat: siapa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 33:51:7](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A51%3A7%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/ترجي من تشاء - 33-51#Teks ayat|Al-Ahzab 33:51]]
+  - Bentuk ayat: `وَمَنِ`
+  - Makna pada ayat: dan siapa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 33:51:9](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A51%3A9%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يصلح لكم أعمالكم - 33-71#Teks ayat|Al-Ahzab 33:71]]
+  - Bentuk ayat: `وَمَن`
+  - Makna pada ayat: dan siapa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 33:71:7](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A71%3A7%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/ولسليمان الريح غدوها - 34-12#Teks ayat|Saba 34:12]]
+  - Bentuk ayat: `مَن`
+  - Makna pada ayat: orang/jin
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 34:12:13](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A12%3A13%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/ولسليمان الريح غدوها - 34-12#Teks ayat|Saba 34:12]]
+  - Bentuk ayat: `وَمَن`
+  - Makna pada ayat: dan barang siapa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 34:12:19](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A12%3A19%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/وما كان له - 34-21#Teks ayat|Saba 34:21]]
+  - Bentuk ayat: `مَن`
+  - Makna pada ayat: siapa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 34:21:9](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A21%3A9%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/ولا تنفع الشفاعة - 34-23#Teks ayat|Saba 34:23]]
+  - Bentuk ayat: `لِمَنْ`
+  - Makna pada ayat: bagi orang
+  - Fungsi gramatikal: P – prefixed preposition lām ; REL – relative pronoun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; REL – relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 34:23:6](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A23%3A6%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/قل من يرزقكم - 34-24#Teks ayat|Saba 34:24]]
+  - Bentuk ayat: `مَن`
+  - Makna pada ayat: siapa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 34:24:2](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A24%3A2%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/قل إن ربي - 34-36#Teks ayat|Saba 34:36]]
+  - Bentuk ayat: `لِمَن`
+  - Makna pada ayat: bagi siapa
+  - Fungsi gramatikal: P – prefixed preposition lām ; REL – relative pronoun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; REL – relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 34:36:6](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A36%3A6%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/وما أموالكم ولا - 34-37#Teks ayat|Saba 34:37]]
+  - Bentuk ayat: `مَنْ`
+  - Makna pada ayat: orang
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 34:37:10](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A37%3A10%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/قل إن ربي - 34-39#Teks ayat|Saba 34:39]]
+  - Bentuk ayat: `لِمَن`
+  - Makna pada ayat: bagi siapa
+  - Fungsi gramatikal: P – prefixed preposition lām ; REL – relative pronoun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; REL – relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 34:39:6](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A39%3A6%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/أفمن زين له - 35-8#Teks ayat|Fatir 35:8]]
+  - Bentuk ayat: `أَفَمَن`
+  - Makna pada ayat: maka apakah orang
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; REL – relative pronoun ; الهمزة همزة استفهام ; الفاء زائدة ; اسم موصول
+  - Imbuhan: `أَ` (segmen QAC INTG), `فَ` (segmen QAC SUP)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; REL – relative pronoun ; الهمزة همزة استفهام ; الفاء زائدة ; اسم موصول`
+  - Sumber: [QAC 35:8:1](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A8%3A1%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/أفمن زين له - 35-8#Teks ayat|Fatir 35:8]]
+  - Bentuk ayat: `مَن`
+  - Makna pada ayat: siapa (yang) (Kemenag; gloss Quran.com pada token ini tidak sesuai)
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 35:8:11](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A8%3A11%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/أفمن زين له - 35-8#Teks ayat|Fatir 35:8]]
+  - Bentuk ayat: `مَن`
+  - Makna pada ayat: siapa (yang) (Kemenag; gloss Quran.com pada token ini tidak sesuai)
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 35:8:14](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A8%3A14%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/من كان يريد - 35-10#Teks ayat|Fatir 35:10]]
+  - Bentuk ayat: `مَن`
+  - Makna pada ayat: barang siapa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 35:10:1](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A10%3A1%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/ولا تزر وازرة - 35-18#Teks ayat|Fatir 35:18]]
+  - Bentuk ayat: `وَمَن`
+  - Makna pada ayat: dan barang siapa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 35:18:27](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A18%3A27%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/وما يستوي الأحياء - 35-22#Teks ayat|Fatir 35:22]]
+  - Bentuk ayat: `مَن`
+  - Makna pada ayat: orang/siapa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 35:22:9](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A22%3A9%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/وما يستوي الأحياء - 35-22#Teks ayat|Fatir 35:22]]
+  - Bentuk ayat: `مَّن`
+  - Makna pada ayat: orang/siapa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 35:22:14](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A22%3A14%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/وهم يصطرخون فيها - 35-37#Teks ayat|Fatir 35:37]]
+  - Bentuk ayat: `مَن`
+  - Makna pada ayat: orang/siapa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 35:37:17](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A37%3A17%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/هو الذي جعلكم - 35-39#Teks ayat|Fatir 35:39]]
+  - Bentuk ayat: `فَمَن`
+  - Makna pada ayat: maka barangsiapa
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; REL – relative pronoun ; الفاء عاطفة ; اسم موصول
+  - Imbuhan: `فَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; REL – relative pronoun ; الفاء عاطفة ; اسم موصول`
+  - Sumber: [QAC 35:39:7](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A39%3A7%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/إنما تنذر من - 36-11#Teks ayat|Ya-Sin 36:11]]
+  - Bentuk ayat: `مَنِ`
+  - Makna pada ayat: orang-orang
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 36:11:3](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A11%3A3%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/اتبعوا من لا - 36-21#Teks ayat|Ya-Sin 36:21]]
+  - Bentuk ayat: `مَن`
+  - Makna pada ayat: orang
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 36:21:2](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A21%3A2%29)
 
 ## Pertanyaan terbuka
 

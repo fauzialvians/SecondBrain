@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/053 An-Najm/إن هي إلا - 53-23#Teks ayat|An-Najm 53:23]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/أوآباؤنا الأولون - 56-48#Teks ayat|Al-Waqi'ah 56:48]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/أوآباؤنا الأولون - 37-17#Teks ayat|As-Saffat 37:17]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/وإذا تتلى عليهم - 34-43#Teks ayat|Saba 34:43]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/لتنذر قوما ما - 36-6#Teks ayat|Ya-Sin 36:6]]"
 cssclasses:
   - arabic-note
 ---
@@ -62,6 +64,24 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; N – nominative masculine plural noun ; PRON – 1st person plural possessive pronoun ; الهمزة همزة استفهام ; الواو زائدة ; اسم مرفوع و«نا» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 37:17:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A17%3A1%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/وإذا تتلى عليهم - 34-43#Teks ayat|Saba 34:43]]
+  - Bentuk ayat: `آبَاؤُكُمْ`
+  - Makna pada ayat: bapak-bapak kamu
+  - Fungsi gramatikal: N – nominative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 34:43:17](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A43%3A17%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/لتنذر قوما ما - 36-6#Teks ayat|Ya-Sin 36:6]]
+  - Bentuk ayat: `آبَاؤُهُمْ`
+  - Makna pada ayat: bapak-bapak mereka
+  - Fungsi gramatikal: N – nominative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 36:6:5](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A6%3A5%29)
 
 ## Pertanyaan terbuka
 

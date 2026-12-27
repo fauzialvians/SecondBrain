@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها الذين آمنوا - 60-10#Teks ayat|Al-Mumtahanah 60:10]]"
   - "[[03 Al-Quran/Ayat/065 At-Talaq/أسكنوهن من حيث - 65-6#Teks ayat|At-Talaq 65:6]]"
   - "[[03 Al-Quran/Ayat/047 Muhammad/إنما الحياة الدنيا - 47-36#Teks ayat|Muhammad 47:36]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي إنا - 33-50#Teks ayat|Al-Ahzab 33:50]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/ليوفيهم أجورهم ويزيدهم - 35-30#Teks ayat|Fatir 35:30]]"
 cssclasses:
   - arabic-note
 ---
@@ -62,6 +64,24 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 47:36:10](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A36%3A10%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي إنا - 33-50#Teks ayat|Al-Ahzab 33:50]]
+  - Bentuk ayat: `أُجُورَهُنَّ`
+  - Makna pada ayat: maskawin mereka
+  - Fungsi gramatikal: N – accusative masculine plural noun ; PRON – 3rd person feminine plural possessive pronoun ; اسم منصوب و«هن» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُنَّ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 3rd person feminine plural possessive pronoun ; اسم منصوب و«هن» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 33:50:9](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A50%3A9%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/ليوفيهم أجورهم ويزيدهم - 35-30#Teks ayat|Fatir 35:30]]
+  - Bentuk ayat: `أُجُورَهُمْ`
+  - Makna pada ayat: pahala mereka
+  - Fungsi gramatikal: N – accusative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 35:30:2](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A30%3A2%29)
 
 ## Pertanyaan terbuka
 

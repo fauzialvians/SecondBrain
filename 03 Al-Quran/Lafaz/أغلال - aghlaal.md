@@ -7,6 +7,8 @@ meaning: "belenggu-belenggu"
 occurrences:
   - "[[03 Al-Quran/Ayat/076 Al-Insan/إنا أعتدنا للكافرين - 76-4#Teks ayat|Al-Insan 76:4]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/إذ الأغلال في - 40-71#Teks ayat|Ghafir 40:71]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/وقال الذين استضعفوا - 34-33#Teks ayat|Saba 34:33]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/إنا جعلنا في - 36-8#Teks ayat|Ya-Sin 36:8]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +53,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
   - Sumber: [QAC 40:71:2](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A71%3A2%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/وقال الذين استضعفوا - 34-33#Teks ayat|Saba 34:33]]
+  - Bentuk ayat: `الْأَغْلَالَ`
+  - Makna pada ayat: belenggu-belenggu
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 34:33:24](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A33%3A24%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/إنا جعلنا في - 36-8#Teks ayat|Ya-Sin 36:8]]
+  - Bentuk ayat: `أَغْلَالًا`
+  - Makna pada ayat: belenggu
+  - Fungsi gramatikal: N – accusative masculine plural indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine plural indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 36:8:5](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A8%3A5%29)
 
 ## Pertanyaan terbuka
 

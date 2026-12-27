@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kamu mengira"
 occurrences:
   - "[[03 Al-Quran/Ayat/062 Al-Jumuah/قل يا أيها الذين - 62-6#Teks ayat|Al-Jumu'ah 62:6]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/قل ادعوا الذين - 34-22#Teks ayat|Saba 34:22]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `تُمْ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 62:6:6](https://corpus.quran.com/wordmorphology.jsp?location=%2862%3A6%3A6%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/قل ادعوا الذين - 34-22#Teks ayat|Saba 34:22]]
+  - Bentuk ayat: `زَعَمْتُم`
+  - Makna pada ayat: kamu anggap
+  - Fungsi gramatikal: V – 2nd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل
+  - Imbuhan: `تُم` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 34:22:4](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A22%3A4%29)
 
 ## Pertanyaan terbuka
 

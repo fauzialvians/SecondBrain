@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/والله يقضي بالحق - 40-20#Teks ayat|Ghafir 40:20]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/إن الذين يجادلون - 40-56#Teks ayat|Ghafir 40:56]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/وإما ينزغنك من - 41-36#Teks ayat|Fussilat 41:36]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/قل إن ضللت - 34-50#Teks ayat|Saba 34:50]]"
 cssclasses:
   - arabic-note
 ---
@@ -104,6 +105,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
   - Sumber: [QAC 41:36:10](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A36%3A10%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/قل إن ضللت - 34-50#Teks ayat|Saba 34:50]]
+  - Bentuk ayat: `سَمِيعٌ`
+  - Makna pada ayat: Maha Mendengar
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 34:50:15](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A50%3A15%29)
 
 ## Pertanyaan terbuka
 

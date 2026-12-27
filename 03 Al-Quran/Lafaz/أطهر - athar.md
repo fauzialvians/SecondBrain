@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "lebih bersih"
 occurrences:
   - "[[03 Al-Quran/Ayat/058 Al-Mujadila/يا أيها الذين آمنوا - 58-12#Teks ayat|Al-Mujadila 58:12]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها الذين آمنوا - 33-53#Teks ayat|Al-Ahzab 33:53]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,13 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine singular noun ; الواو عاطفة ; اسم مرفوع`
   - Sumber: [QAC 58:12:15](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A12%3A15%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها الذين آمنوا - 33-53#Teks ayat|Al-Ahzab 33:53]]
+  - Bentuk ayat: `أَطْهَرُ`
+  - Makna pada ayat: lebih mensucikan
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 33:53:47](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A53%3A47%29)
 
 ## Pertanyaan terbuka
 

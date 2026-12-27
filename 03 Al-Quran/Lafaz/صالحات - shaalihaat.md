@@ -23,6 +23,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/إن الذين آمنوا - 41-8#Teks ayat|Fussilat 41:8]]"
   - "[[03 Al-Quran/Ayat/038 Sad/قال لقد ظلمك - 38-24#Teks ayat|Sad 38:24]]"
   - "[[03 Al-Quran/Ayat/038 Sad/أم نجعل الذين - 38-28#Teks ayat|Sad 38:28]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/ليجزي الذين آمنوا - 34-4#Teks ayat|Saba 34:4]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/الذين كفروا لهم - 35-7#Teks ayat|Fatir 35:7]]"
 cssclasses:
   - arabic-note
 ---
@@ -193,6 +195,22 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – accusative feminine plural active participle ; اسم منصوب`
   - Sumber: [QAC 38:28:6](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A28%3A6%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/ليجزي الذين آمنوا - 34-4#Teks ayat|Saba 34:4]]
+  - Bentuk ayat: `الصَّالِحَاتِ ۚ`
+  - Makna pada ayat: kebajikan/saleh
+  - Fungsi gramatikal: N – genitive feminine plural active participle ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 34:4:5](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A4%3A5%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/الذين كفروا لهم - 35-7#Teks ayat|Fatir 35:7]]
+  - Bentuk ayat: `الصَّالِحَاتِ`
+  - Makna pada ayat: kebajikan/saleh
+  - Fungsi gramatikal: N – genitive feminine plural active participle ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 35:7:9](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A7%3A9%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "yang berbuat zalim"
 occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/وباركنا عليه وعلى - 37-113#Teks ayat|As-Saffat 37:113]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/ثم أورثنا الكتاب - 35-32#Teks ayat|Fatir 35:32]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine indefinite active participle ; الواو عاطفة ; اسم مرفوع`
   - Sumber: [QAC 37:113:8](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A113%3A8%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/ثم أورثنا الكتاب - 35-32#Teks ayat|Fatir 35:32]]
+  - Bentuk ayat: `ظَالِمٌ`
+  - Makna pada ayat: zalim/aniaya
+  - Fungsi gramatikal: N – nominative masculine indefinite active participle ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite active participle ; اسم مرفوع`
+  - Sumber: [QAC 35:32:9](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A32%3A9%29)
 
 ## Pertanyaan terbuka
 

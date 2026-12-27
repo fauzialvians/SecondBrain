@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/أولم يسيروا في - 40-21#Teks ayat|Ghafir 40:21]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/أفلم يسيروا في - 40-82#Teks ayat|Ghafir 40:82]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/فانظر كيف كان - 37-73#Teks ayat|As-Saffat 37:73]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/أولم يسيروا في - 35-44#Teks ayat|Fatir 35:44]]"
 cssclasses:
   - arabic-note
 ---
@@ -90,6 +91,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
   - Sumber: [QAC 37:73:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A73%3A4%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/أولم يسيروا في - 35-44#Teks ayat|Fatir 35:44]]
+  - Bentuk ayat: `عَاقِبَةُ`
+  - Makna pada ayat: akibat
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 35:44:8](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A44%3A8%29)
 
 ## Pertanyaan terbuka
 

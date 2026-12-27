@@ -9,6 +9,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/065 At-Talaq/يا أيها النبي إذا - 65-1#Teks ayat|At-Talaq 65:1]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ولولا أن يكون - 43-33#Teks ayat|Az-Zukhruf 43:33]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ولبيوتهم أبوابا وسررا - 43-34#Teks ayat|Az-Zukhruf 43:34]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وقرن في بيوتكن - 33-33#Teks ayat|Al-Ahzab 33:33]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/واذكرن ما يتلى - 33-34#Teks ayat|Al-Ahzab 33:34]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها الذين آمنوا - 33-53#Teks ayat|Al-Ahzab 33:53]]"
 cssclasses:
   - arabic-note
 ---
@@ -72,6 +75,31 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – prefixed preposition lām ; N – genitive masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; جار ومجرور و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 43:34:1](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A34%3A1%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/وقرن في بيوتكن - 33-33#Teks ayat|Al-Ahzab 33:33]]
+  - Bentuk ayat: `بُيُوتِكُنَّ`
+  - Makna pada ayat: rumahmu
+  - Fungsi gramatikal: N – genitive masculine plural noun ; PRON – 2nd person feminine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُنَّ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 2nd person feminine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 33:33:3](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A33%3A3%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/واذكرن ما يتلى - 33-34#Teks ayat|Al-Ahzab 33:34]]
+  - Bentuk ayat: `بُيُوتِكُنَّ`
+  - Makna pada ayat: rumahmu
+  - Fungsi gramatikal: N – genitive masculine plural noun ; PRON – 2nd person feminine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُنَّ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 2nd person feminine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 33:34:5](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A34%3A5%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها الذين آمنوا - 33-53#Teks ayat|Al-Ahzab 33:53]]
+  - Bentuk ayat: `بُيُوتَ`
+  - Makna pada ayat: rumah
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 33:53:6](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A53%3A6%29)
 
 ## Pertanyaan terbuka
 

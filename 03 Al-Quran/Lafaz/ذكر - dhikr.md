@@ -36,6 +36,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/إن هو إلا - 38-87#Teks ayat|Sad 38:87]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/أفمن شرح الله - 39-22#Teks ayat|Az-Zumar 39:22]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/الله نزل أحسن - 39-23#Teks ayat|Az-Zumar 39:23]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها الذين آمنوا - 33-41#Teks ayat|Al-Ahzab 33:41]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/إنما تنذر من - 36-11#Teks ayat|Ya-Sin 36:11]]"
 cssclasses:
   - arabic-note
 ---
@@ -315,6 +317,22 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine verbal noun ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine verbal noun ; اسم مجرور`
   - Sumber: [QAC 39:23:19](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A23%3A19%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها الذين آمنوا - 33-41#Teks ayat|Al-Ahzab 33:41]]
+  - Bentuk ayat: `ذِكْرًا`
+  - Makna pada ayat: ingat
+  - Fungsi gramatikal: N – accusative masculine indefinite verbal noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite verbal noun ; اسم منصوب`
+  - Sumber: [QAC 33:41:6](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A41%3A6%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/إنما تنذر من - 36-11#Teks ayat|Ya-Sin 36:11]]
+  - Bentuk ayat: `الذِّكْرَ`
+  - Makna pada ayat: peringatan/pengajaran
+  - Fungsi gramatikal: N – accusative masculine verbal noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine verbal noun ; اسم منصوب`
+  - Sumber: [QAC 36:11:5](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A11%3A5%29)
 
 ## Pertanyaan terbuka
 

@@ -1,0 +1,50 @@
+---
+type: quran-lexeme
+lemma: "عُمُر"
+root: "[[03 Al-Quran/Akar Kata/Referensi/عمر|عمر]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "umur"
+occurrences:
+  - "[[03 Al-Quran/Ayat/035 Fatir/والله خلقكم من - 35-11#Teks ayat|Fatir 35:11]]"
+cssclasses:
+  - arabic-note
+---
+
+# عُمُر — 'umur
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** عُمُر
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/عمر|عمر]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** umur
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** عُمُر  
+**Transliterasi:** 'umur  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/عمر|عمر]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/035 Fatir/والله خلقكم من - 35-11#Teks ayat|Fatir 35:11]]
+  - Bentuk ayat: `عُمُرِهِ`
+  - Makna pada ayat: umurnya
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 35:11:26](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A11%3A26%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/عمر|عمر]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "siksaan"
 occurrences:
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/هذا هدى والذين - 45-11#Teks ayat|Al-Jathiyah 45:11]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/والذين سعوا في - 34-5#Teks ayat|Saba 34:5]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 45:11:10](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A11%3A10%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/والذين سعوا في - 34-5#Teks ayat|Saba 34:5]]
+  - Bentuk ayat: `رِّجْزٍ`
+  - Makna pada ayat: kotor/buruk
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 34:5:10](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A5%3A10%29)
 
 ## Pertanyaan terbuka
 

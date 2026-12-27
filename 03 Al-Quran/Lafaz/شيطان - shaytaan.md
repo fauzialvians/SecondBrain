@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/ألم أعهد إليكم - 36-60#Teks ayat|Ya-Sin 36:60]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/وحفظا من كل - 37-7#Teks ayat|As-Saffat 37:7]]"
   - "[[03 Al-Quran/Ayat/038 Sad/واذكر عبدنا أيوب - 38-41#Teks ayat|Sad 38:41]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/إن الشيطان لكم - 35-6#Teks ayat|Fatir 35:6]]"
 cssclasses:
   - arabic-note
 ---
@@ -147,6 +148,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `PN – nominative masculine proper noun → Satan ; اسم علم مرفوع`
   - Sumber: [QAC 38:41:9](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A41%3A9%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/إن الشيطان لكم - 35-6#Teks ayat|Fatir 35:6]]
+  - Bentuk ayat: `الشَّيْطَانَ`
+  - Makna pada ayat: syaitan
+  - Fungsi gramatikal: PN – accusative masculine proper noun → Satan ; اسم علم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `PN – accusative masculine proper noun → Satan ; اسم علم منصوب`
+  - Sumber: [QAC 35:6:2](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A6%3A2%29)
 
 ## Pertanyaan terbuka
 

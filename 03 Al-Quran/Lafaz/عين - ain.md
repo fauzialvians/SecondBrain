@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/088 Al-Ghashiyah/فيها عين جارية - 88-12#Teks ayat|Al-Ghashiyah 88:12]]"
   - "[[03 Al-Quran/Ayat/076 Al-Insan/عينا يشرب بها - 76-6#Teks ayat|Al-Insan 76:6]]"
   - "[[03 Al-Quran/Ayat/076 Al-Insan/عينا فيها تسمى - 76-18#Teks ayat|Al-Insan 76:18]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/ولسليمان الريح غدوها - 34-12#Teks ayat|Saba 34:12]]"
 cssclasses:
   - arabic-note
 ---
@@ -86,6 +87,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 76:18:1](https://corpus.quran.com/wordmorphology.jsp?location=%2876%3A18%3A1%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/ولسليمان الريح غدوها - 34-12#Teks ayat|Saba 34:12]]
+  - Bentuk ayat: `عَيْنَ`
+  - Makna pada ayat: sumber/mata air
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 34:12:9](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A12%3A9%29)
 
 ## Pertanyaan terbuka
 

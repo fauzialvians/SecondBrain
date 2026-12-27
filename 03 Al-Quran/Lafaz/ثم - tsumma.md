@@ -87,6 +87,14 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/ألم تر أن - 39-21#Teks ayat|Az-Zumar 39:21]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/الله نزل أحسن - 39-23#Teks ayat|Az-Zumar 39:23]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/ثم إنكم يوم - 39-31#Teks ayat|Az-Zumar 39:31]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها الذين آمنوا - 33-49#Teks ayat|Al-Ahzab 33:49]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/لئن لم ينته - 33-60#Teks ayat|Al-Ahzab 33:60]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/قل يجمع بيننا - 34-26#Teks ayat|Saba 34:26]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/ويوم يحشرهم جميعا - 34-40#Teks ayat|Saba 34:40]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/قل إنما أعظكم - 34-46#Teks ayat|Saba 34:46]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/والله خلقكم من - 35-11#Teks ayat|Fatir 35:11]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/ثم أخذت الذين - 35-26#Teks ayat|Fatir 35:26]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/ثم أورثنا الكتاب - 35-32#Teks ayat|Fatir 35:32]]"
 cssclasses:
   - arabic-note
 ---
@@ -745,6 +753,69 @@ cssclasses:
   - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
   - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
   - Sumber: [QAC 39:31:1](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A31%3A1%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها الذين آمنوا - 33-49#Teks ayat|Al-Ahzab 33:49]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 33:49:7](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A49%3A7%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/لئن لم ينته - 33-60#Teks ayat|Al-Ahzab 33:60]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 33:60:14](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A60%3A14%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/قل يجمع بيننا - 34-26#Teks ayat|Saba 34:26]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 34:26:5](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A26%3A5%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/ويوم يحشرهم جميعا - 34-40#Teks ayat|Saba 34:40]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 34:40:4](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A40%3A4%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/قل إنما أعظكم - 34-46#Teks ayat|Saba 34:46]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 34:46:10](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A46%3A10%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/والله خلقكم من - 35-11#Teks ayat|Fatir 35:11]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 35:11:5](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A11%3A5%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/والله خلقكم من - 35-11#Teks ayat|Fatir 35:11]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 35:11:8](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A11%3A8%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/ثم أخذت الذين - 35-26#Teks ayat|Fatir 35:26]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 35:26:1](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A26%3A1%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/ثم أورثنا الكتاب - 35-32#Teks ayat|Fatir 35:32]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 35:32:1](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A32%3A1%29)
 
 ## Pertanyaan terbuka
 

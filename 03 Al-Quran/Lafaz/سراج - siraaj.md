@@ -7,6 +7,7 @@ meaning: "pelita"
 occurrences:
   - "[[03 Al-Quran/Ayat/078 An-Naba/وجعلنا سراجا وهاجا - 78-13#Teks ayat|An-Naba 78:13]]"
   - "[[03 Al-Quran/Ayat/071 Nuh/وجعل القمر فيهن - 71-16#Teks ayat|Nuh 71:16]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وداعيا إلى الله - 33-46#Teks ayat|Al-Ahzab 33:46]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun → Lamp ; اسم منصوب`
   - Sumber: [QAC 71:16:7](https://corpus.quran.com/wordmorphology.jsp?location=%2871%3A16%3A7%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/وداعيا إلى الله - 33-46#Teks ayat|Al-Ahzab 33:46]]
+  - Bentuk ayat: `وَسِرَاجًا`
+  - Makna pada ayat: dan pelita
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun → Lamp ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun → Lamp ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 33:46:5](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A46%3A5%29)
 
 ## Pertanyaan terbuka
 

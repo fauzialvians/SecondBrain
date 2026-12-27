@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/إن هي إلا - 44-35#Teks ayat|Ad-Dukhan 44:35]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/لا يذوقون فيها - 44-56#Teks ayat|Ad-Dukhan 44:56]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/إلا موتتنا الأولى - 37-59#Teks ayat|As-Saffat 37:59]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وقرن في بيوتكن - 33-33#Teks ayat|Al-Ahzab 33:33]]"
 cssclasses:
   - arabic-note
 ---
@@ -92,6 +93,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
   - Sumber: [QAC 37:59:3](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A59%3A3%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/وقرن في بيوتكن - 33-33#Teks ayat|Al-Ahzab 33:33]]
+  - Bentuk ayat: `الْأُولَىٰ ۖ`
+  - Makna pada ayat: pertama/dahulu
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 33:33:8](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A33%3A8%29)
 
 ## Pertanyaan terbuka
 

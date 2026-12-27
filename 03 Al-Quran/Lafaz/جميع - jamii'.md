@@ -17,6 +17,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/وما قدروا الله - 39-67#Teks ayat|Az-Zumar 39:67]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/وإن كل لما - 36-32#Teks ayat|Ya-Sin 36:32]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/إن كانت إلا - 36-53#Teks ayat|Ya-Sin 36:53]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/ويوم يحشرهم جميعا - 34-40#Teks ayat|Saba 34:40]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/من كان يريد - 35-10#Teks ayat|Fatir 35:10]]"
 cssclasses:
   - arabic-note
 ---
@@ -148,6 +150,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 36:53:8](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A53%3A8%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/ويوم يحشرهم جميعا - 34-40#Teks ayat|Saba 34:40]]
+  - Bentuk ayat: `جَمِيعًا`
+  - Makna pada ayat: semua
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 34:40:3](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A40%3A3%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/من كان يريد - 35-10#Teks ayat|Fatir 35:10]]
+  - Bentuk ayat: `جَمِيعًا ۚ`
+  - Makna pada ayat: semuanya
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 35:10:7](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A10%3A7%29)
 
 ## Pertanyaan terbuka
 

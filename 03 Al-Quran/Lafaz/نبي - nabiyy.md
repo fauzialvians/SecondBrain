@@ -15,6 +15,13 @@ occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وكم أرسلنا من - 43-6#Teks ayat|Az-Zukhruf 43:6]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وما يأتيهم من - 43-7#Teks ayat|Az-Zukhruf 43:7]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/وبشرناه بإسحاق نبيا - 37-112#Teks ayat|As-Saffat 37:112]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا نساء النبي لستن - 33-32#Teks ayat|Al-Ahzab 33:32]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ما كان على - 33-38#Teks ayat|Al-Ahzab 33:38]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي إنا - 33-45#Teks ayat|Al-Ahzab 33:45]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي إنا - 33-50#Teks ayat|Al-Ahzab 33:50]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها الذين آمنوا - 33-53#Teks ayat|Al-Ahzab 33:53]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/إن الله وملائكته - 33-56#Teks ayat|Al-Ahzab 33:56]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي قل - 33-59#Teks ayat|Al-Ahzab 33:59]]"
 cssclasses:
   - arabic-note
 ---
@@ -122,6 +129,86 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 37:112:3](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A112%3A3%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يا نساء النبي لستن - 33-32#Teks ayat|Al-Ahzab 33:32]]
+  - Bentuk ayat: `النَّبِيِّ`
+  - Makna pada ayat: Nabi
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 33:32:2](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A32%3A2%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/ما كان على - 33-38#Teks ayat|Al-Ahzab 33:38]]
+  - Bentuk ayat: `النَّبِيِّ`
+  - Makna pada ayat: nabi
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 33:38:4](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A38%3A4%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي إنا - 33-45#Teks ayat|Al-Ahzab 33:45]]
+  - Bentuk ayat: `النَّبِيُّ`
+  - Makna pada ayat: nabi
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 33:45:2](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A45%3A2%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي إنا - 33-50#Teks ayat|Al-Ahzab 33:50]]
+  - Bentuk ayat: `النَّبِيُّ`
+  - Makna pada ayat: Nabi
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 33:50:2](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A50%3A2%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي إنا - 33-50#Teks ayat|Al-Ahzab 33:50]]
+  - Bentuk ayat: `لِلنَّبِيِّ`
+  - Makna pada ayat: kepada nabi
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks), `ل` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 33:50:33](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A50%3A33%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي إنا - 33-50#Teks ayat|Al-Ahzab 33:50]]
+  - Bentuk ayat: `النَّبِيُّ`
+  - Makna pada ayat: nabi
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 33:50:36](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A50%3A36%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها الذين آمنوا - 33-53#Teks ayat|Al-Ahzab 33:53]]
+  - Bentuk ayat: `النَّبِيِّ`
+  - Makna pada ayat: nabi
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 33:53:7](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A53%3A7%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها الذين آمنوا - 33-53#Teks ayat|Al-Ahzab 33:53]]
+  - Bentuk ayat: `النَّبِيَّ`
+  - Makna pada ayat: nabi
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 33:53:31](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A53%3A31%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/إن الله وملائكته - 33-56#Teks ayat|Al-Ahzab 33:56]]
+  - Bentuk ayat: `النَّبِيِّ ۚ`
+  - Makna pada ayat: nabi
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 33:56:6](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A56%3A6%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي قل - 33-59#Teks ayat|Al-Ahzab 33:59]]
+  - Bentuk ayat: `النَّبِيُّ`
+  - Makna pada ayat: nabi
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 33:59:2](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A59%3A2%29)
 
 ## Pertanyaan terbuka
 

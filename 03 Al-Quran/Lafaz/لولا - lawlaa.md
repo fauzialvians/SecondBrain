@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/ولقد آتينا موسى - 41-45#Teks ayat|Fussilat 41:45]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/ولولا نعمة ربي - 37-57#Teks ayat|As-Saffat 37:57]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/فلولا أنه كان - 37-143#Teks ayat|As-Saffat 37:143]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/وقال الذين كفروا - 34-31#Teks ayat|Saba 34:31]]"
 cssclasses:
   - arabic-note
 ---
@@ -112,6 +113,13 @@ cssclasses:
   - Imbuhan: `فَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; COND – conditional particle ; الفاء عاطفة ; حرف شرط`
   - Sumber: [QAC 37:143:1](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A143%3A1%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/وقال الذين كفروا - 34-31#Teks ayat|Saba 34:31]]
+  - Bentuk ayat: `لَوْلَا`
+  - Makna pada ayat: kalau tidak
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 34:31:29](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A31%3A29%29)
 
 ## Pertanyaan terbuka
 

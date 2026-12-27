@@ -14,6 +14,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/ألم تر إلى - 40-69#Teks ayat|Ghafir 40:69]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/ولو نشاء لطمسنا - 36-66#Teks ayat|Ya-Sin 36:66]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/خلقكم من نفس - 39-6#Teks ayat|Az-Zumar 39:6]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/وقالوا آمنا به - 34-52#Teks ayat|Saba 34:52]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/يا أيها الناس اذكروا - 35-3#Teks ayat|Fatir 35:3]]"
 cssclasses:
   - arabic-note
 ---
@@ -110,6 +112,22 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; INTG – interrogative noun ; الفاء استئنافية ; اسم استفهام`
   - Sumber: [QAC 39:6:35](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A6%3A35%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/وقالوا آمنا به - 34-52#Teks ayat|Saba 34:52]]
+  - Bentuk ayat: `وَأَنَّىٰ`
+  - Makna pada ayat: dan bagaimana
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; INTG – interrogative noun ; الواو عاطفة ; اسم استفهام
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; INTG – interrogative noun ; الواو عاطفة ; اسم استفهام`
+  - Sumber: [QAC 34:52:4](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A52%3A4%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/يا أيها الناس اذكروا - 35-3#Teks ayat|Fatir 35:3]]
+  - Bentuk ayat: `فَأَنَّىٰ`
+  - Makna pada ayat: maka bagaimana/mengapa
+  - Fungsi gramatikal: REM – prefixed resumption particle ; INTG – interrogative noun ; الفاء استئنافية ; اسم استفهام
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; INTG – interrogative noun ; الفاء استئنافية ; اسم استفهام`
+  - Sumber: [QAC 35:3:20](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A3%3A20%29)
 
 ## Pertanyaan terbuka
 

@@ -23,6 +23,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/أم خلقنا الملائكة - 37-150#Teks ayat|As-Saffat 37:150]]"
   - "[[03 Al-Quran/Ayat/038 Sad/إذ قال ربك - 38-71#Teks ayat|Sad 38:71]]"
   - "[[03 Al-Quran/Ayat/038 Sad/فسجد الملائكة كلهم - 38-73#Teks ayat|Sad 38:73]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/هو الذي يصلي - 33-43#Teks ayat|Al-Ahzab 33:43]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/إن الله وملائكته - 33-56#Teks ayat|Al-Ahzab 33:56]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/ويوم يحشرهم جميعا - 34-40#Teks ayat|Saba 34:40]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/الحمد لله فاطر - 35-1#Teks ayat|Fatir 35:1]]"
 cssclasses:
   - arabic-note
 ---
@@ -195,6 +199,40 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
   - Sumber: [QAC 38:73:2](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A73%3A2%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/هو الذي يصلي - 33-43#Teks ayat|Al-Ahzab 33:43]]
+  - Bentuk ayat: `وَمَلَائِكَتُهُ`
+  - Makna pada ayat: dan malaikat-malaikat-Nya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; الواو عاطفة ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; الواو عاطفة ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 33:43:5](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A43%3A5%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/إن الله وملائكته - 33-56#Teks ayat|Al-Ahzab 33:56]]
+  - Bentuk ayat: `وَمَلَائِكَتَهُ`
+  - Makna pada ayat: dan malaikat-malaikatnya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; الواو عاطفة ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; الواو عاطفة ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 33:56:3](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A56%3A3%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/ويوم يحشرهم جميعا - 34-40#Teks ayat|Saba 34:40]]
+  - Bentuk ayat: `لِلْمَلَائِكَةِ`
+  - Makna pada ayat: kepada para malaikat
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks), `لْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور`
+  - Sumber: [QAC 34:40:6](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A40%3A6%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/الحمد لله فاطر - 35-1#Teks ayat|Fatir 35:1]]
+  - Bentuk ayat: `الْمَلَائِكَةِ`
+  - Makna pada ayat: malaikat
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 35:1:7](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A1%3A7%29)
 
 ## Pertanyaan terbuka
 

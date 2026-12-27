@@ -6,6 +6,7 @@ part_of_speech: "nomina khusus (QAC POS PN)"
 meaning: "Madinah"
 occurrences:
   - "[[03 Al-Quran/Ayat/063 Al-Munafiqun/يقولون لئن رجعنا - 63-8#Teks ayat|Al-Munafiqun 63:8]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/لئن لم ينته - 33-60#Teks ayat|Al-Ahzab 33:60]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `PN – genitive feminine singular proper noun → Medinah ; اسم علم مجرور`
   - Sumber: [QAC 63:8:5](https://corpus.quran.com/wordmorphology.jsp?location=%2863%3A8%3A5%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/لئن لم ينته - 33-60#Teks ayat|Al-Ahzab 33:60]]
+  - Bentuk ayat: `الْمَدِينَةِ`
+  - Makna pada ayat: Madinah/kota
+  - Fungsi gramatikal: PN – genitive feminine proper noun → Medinah ; اسم علم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `PN – genitive feminine proper noun → Medinah ; اسم علم مجرور`
+  - Sumber: [QAC 33:60:11](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A60%3A11%29)
 
 ## Pertanyaan terbuka
 

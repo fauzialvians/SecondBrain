@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وإذ قال إبراهيم - 43-26#Teks ayat|Az-Zukhruf 43:26]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/إذ قال لأبيه - 37-85#Teks ayat|As-Saffat 37:85]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/فلما بلغ معه - 37-102#Teks ayat|As-Saffat 37:102]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ما كان محمد - 33-40#Teks ayat|Al-Ahzab 33:40]]"
 cssclasses:
   - arabic-note
 ---
@@ -92,6 +93,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – nominative masculine singular noun ; PRON – 1st person singular possessive pronoun ; أداة نداء ; اسم مرفوع والياء المحذوفة ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 37:102:17](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A102%3A17%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/ما كان محمد - 33-40#Teks ayat|Al-Ahzab 33:40]]
+  - Bentuk ayat: `أَبَا`
+  - Makna pada ayat: bapak
+  - Fungsi gramatikal: N – genitive masculine singular noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine singular noun ; اسم مجرور`
+  - Sumber: [QAC 33:40:4](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A40%3A4%29)
 
 ## Pertanyaan terbuka
 

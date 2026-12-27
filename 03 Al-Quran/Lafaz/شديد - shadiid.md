@@ -25,6 +25,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/ذلك بأنهم كانت - 40-22#Teks ayat|Ghafir 40:22]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/فلنذيقن الذين كفروا - 41-27#Teks ayat|Fussilat 41:27]]"
   - "[[03 Al-Quran/Ayat/038 Sad/يا داوود إنا جعلناك - 38-26#Teks ayat|Sad 38:26]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/قل إنما أعظكم - 34-46#Teks ayat|Saba 34:46]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/الذين كفروا لهم - 35-7#Teks ayat|Fatir 35:7]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/من كان يريد - 35-10#Teks ayat|Fatir 35:10]]"
 cssclasses:
   - arabic-note
 ---
@@ -209,6 +212,30 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
   - Sumber: [QAC 38:26:26](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A26%3A26%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/قل إنما أعظكم - 34-46#Teks ayat|Saba 34:46]]
+  - Bentuk ayat: `شَدِيدٍ`
+  - Makna pada ayat: keras
+  - Fungsi gramatikal: ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
+  - Sumber: [QAC 34:46:24](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A46%3A24%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/الذين كفروا لهم - 35-7#Teks ayat|Fatir 35:7]]
+  - Bentuk ayat: `شَدِيدٌ ۖ`
+  - Makna pada ayat: sangat/keras
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 35:7:5](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A7%3A5%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/من كان يريد - 35-10#Teks ayat|Fatir 35:10]]
+  - Bentuk ayat: `شَدِيدٌ ۖ`
+  - Makna pada ayat: sangat/keras
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 35:10:20](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A10%3A20%29)
 
 ## Pertanyaan terbuka
 

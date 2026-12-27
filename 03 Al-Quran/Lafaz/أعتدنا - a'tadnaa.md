@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/067 Al-Mulk/ولقد زينا السماء - 67-5#Teks ayat|Al-Mulk 67:5]]"
   - "[[03 Al-Quran/Ayat/076 Al-Insan/إنا أعتدنا للكافرين - 76-4#Teks ayat|Al-Insan 76:4]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/ومن لم يؤمن - 48-13#Teks ayat|Al-Fath 48:13]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ومن يقنت منكن - 33-31#Teks ayat|Al-Ahzab 33:31]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,14 @@ cssclasses:
   - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 48:13:7](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A13%3A7%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/ومن يقنت منكن - 33-31#Teks ayat|Al-Ahzab 33:31]]
+  - Bentuk ayat: `وَأَعْتَدْنَا`
+  - Makna pada ayat: dan Kami sediakan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 33:31:11](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A31%3A11%29)
 
 ## Pertanyaan terbuka
 

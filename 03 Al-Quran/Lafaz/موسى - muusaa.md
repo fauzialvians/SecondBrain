@@ -22,6 +22,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/ولقد آتينا موسى - 41-45#Teks ayat|Fussilat 41:45]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/ولقد مننا على - 37-114#Teks ayat|As-Saffat 37:114]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/سلام على موسى - 37-120#Teks ayat|As-Saffat 37:120]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها الذين آمنوا - 33-69#Teks ayat|Al-Ahzab 33:69]]"
 cssclasses:
   - arabic-note
 ---
@@ -171,6 +172,13 @@ cssclasses:
   - Fungsi gramatikal: PN – genitive masculine proper noun → Musa ; اسم علم مجرور
   - Morfologi QAC: `PN – genitive masculine proper noun → Musa ; اسم علم مجرور`
   - Sumber: [QAC 37:120:3](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A120%3A3%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها الذين آمنوا - 33-69#Teks ayat|Al-Ahzab 33:69]]
+  - Bentuk ayat: `مُوسَىٰ`
+  - Makna pada ayat: Musa
+  - Fungsi gramatikal: PN – nominative masculine proper noun → Musa ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative masculine proper noun → Musa ; اسم علم مرفوع`
+  - Sumber: [QAC 33:69:8](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A69%3A8%29)
 
 ## Pertanyaan terbuka
 

@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/إنا كل شيء - 54-49#Teks ayat|Al-Qamar 54:49]]"
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/ولو بسط الله - 42-27#Teks ayat|Ash-Shuraa 42:27]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/والذي نزل من - 43-11#Teks ayat|Az-Zukhruf 43:11]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ما كان على - 33-38#Teks ayat|Al-Ahzab 33:38]]"
 cssclasses:
   - arabic-note
 ---
@@ -71,6 +72,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور`
   - Sumber: [QAC 43:11:6](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A11%3A6%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/ما كان على - 33-38#Teks ayat|Al-Ahzab 33:38]]
+  - Bentuk ayat: `قَدَرًا`
+  - Makna pada ayat: ketetapan/keputusan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 33:38:21](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A38%3A21%29)
 
 ## Pertanyaan terbuka
 

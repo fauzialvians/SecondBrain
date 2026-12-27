@@ -10,6 +10,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/063 Al-Munafiqun/يقولون لئن رجعنا - 63-8#Teks ayat|Al-Munafiqun 63:8]]"
   - "[[03 Al-Quran/Ayat/066 At-Tahrim/يا أيها النبي جاهد - 66-9#Teks ayat|At-Tahrim 66:9]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/ويعذب المنافقين والمنافقات - 48-6#Teks ayat|Al-Fath 48:6]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ولا تطع الكافرين - 33-48#Teks ayat|Al-Ahzab 33:48]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ليعذب الله المنافقين - 33-73#Teks ayat|Al-Ahzab 33:73]]"
 cssclasses:
   - arabic-note
 ---
@@ -77,6 +79,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine plural (form III) active participle ; اسم منصوب`
   - Sumber: [QAC 48:6:2](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A6%3A2%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/ولا تطع الكافرين - 33-48#Teks ayat|Al-Ahzab 33:48]]
+  - Bentuk ayat: `وَالْمُنَافِقِينَ`
+  - Makna pada ayat: dan orang-orang munafik
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural (form III) active participle ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural (form III) active participle ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 33:48:4](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A48%3A4%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/ليعذب الله المنافقين - 33-73#Teks ayat|Al-Ahzab 33:73]]
+  - Bentuk ayat: `الْمُنَافِقِينَ`
+  - Makna pada ayat: orang-orang munafik laki-laki
+  - Fungsi gramatikal: N – accusative masculine plural (form III) active participle ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural (form III) active participle ; اسم منصوب`
+  - Sumber: [QAC 33:73:3](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A73%3A3%29)
 
 ## Pertanyaan terbuka
 

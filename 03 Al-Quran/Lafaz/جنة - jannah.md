@@ -30,6 +30,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/من عمل سيئة - 40-40#Teks ayat|Ghafir 40:40]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/إن الذين قالوا - 41-30#Teks ayat|Fussilat 41:30]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/إن أصحاب الجنة - 36-55#Teks ayat|Ya-Sin 36:55]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/قيل ادخل الجنة - 36-26#Teks ayat|Ya-Sin 36:26]]"
 cssclasses:
   - arabic-note
 ---
@@ -265,6 +266,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `PN – genitive feminine proper noun → Paradise ; اسم علم مجرور`
   - Sumber: [QAC 36:55:3](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A55%3A3%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/قيل ادخل الجنة - 36-26#Teks ayat|Ya-Sin 36:26]]
+  - Bentuk ayat: `الْجَنَّةَ ۖ`
+  - Makna pada ayat: sorga
+  - Fungsi gramatikal: PN – accusative feminine proper noun → Paradise ; اسم علم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `PN – accusative feminine proper noun → Paradise ; اسم علم منصوب`
+  - Sumber: [QAC 36:26:3](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A26%3A3%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,8 @@ meaning: "berbeda-beda"
 occurrences:
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/إنكم لفي قول - 51-8#Teks ayat|Adh-Dhariyat 51:8]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/ألم تر أن - 39-21#Teks ayat|Az-Zumar 39:21]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/ألم تر أن - 35-27#Teks ayat|Fatir 35:27]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/ومن الناس والدواب - 35-28#Teks ayat|Fatir 35:28]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +51,30 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite (form VIII) active participle ; اسم منصوب`
   - Sumber: [QAC 39:21:17](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A21%3A17%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/ألم تر أن - 35-27#Teks ayat|Fatir 35:27]]
+  - Bentuk ayat: `مُّخْتَلِفًا`
+  - Makna pada ayat: bermacam-macam
+  - Fungsi gramatikal: N – accusative masculine indefinite (form VIII) active participle ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite (form VIII) active participle ; اسم منصوب`
+  - Sumber: [QAC 35:27:12](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A27%3A12%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/ألم تر أن - 35-27#Teks ayat|Fatir 35:27]]
+  - Bentuk ayat: `مُّخْتَلِفٌ`
+  - Makna pada ayat: bermacam-macam
+  - Fungsi gramatikal: N – nominative masculine indefinite (form VIII) active participle ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite (form VIII) active participle ; اسم مرفوع`
+  - Sumber: [QAC 35:27:19](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A27%3A19%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/ومن الناس والدواب - 35-28#Teks ayat|Fatir 35:28]]
+  - Bentuk ayat: `مُخْتَلِفٌ`
+  - Makna pada ayat: bermacam-macam
+  - Fungsi gramatikal: N – nominative masculine indefinite (form VIII) active participle ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite (form VIII) active participle ; اسم مرفوع`
+  - Sumber: [QAC 35:28:5](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A28%3A5%29)
 
 ## Pertanyaan terbuka
 

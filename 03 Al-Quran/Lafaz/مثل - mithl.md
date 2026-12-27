@@ -24,6 +24,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/أوليس الذي خلق - 36-81#Teks ayat|Ya-Sin 36:81]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/لمثل هذا فليعمل - 37-61#Teks ayat|As-Saffat 37:61]]"
   - "[[03 Al-Quran/Ayat/038 Sad/ووهبنا له أهله - 38-43#Teks ayat|Sad 38:43]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/إن تدعوهم لا - 35-14#Teks ayat|Fatir 35:14]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/قالوا ما أنتم - 36-15#Teks ayat|Ya-Sin 36:15]]"
 cssclasses:
   - arabic-note
 ---
@@ -209,6 +211,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 38:43:4](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A43%3A4%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/إن تدعوهم لا - 35-14#Teks ayat|Fatir 35:14]]
+  - Bentuk ayat: `مِثْلُ`
+  - Makna pada ayat: seperti/sebagaimana
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 35:14:17](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A14%3A17%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/قالوا ما أنتم - 36-15#Teks ayat|Ya-Sin 36:15]]
+  - Bentuk ayat: `مِّثْلُنَا`
+  - Makna pada ayat: seperti kami
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 1st person plural possessive pronoun ; اسم مرفوع و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 1st person plural possessive pronoun ; اسم مرفوع و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 36:15:6](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A15%3A6%29)
 
 ## Pertanyaan terbuka
 

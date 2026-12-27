@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "pukullah"
 occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/وخذ بيدك ضغثا - 38-44#Teks ayat|Sad 38:44]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/واضرب لهم مثلا - 36-13#Teks ayat|Ya-Sin 36:13]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `فَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 2nd person masculine singular imperative verb ; الفاء عاطفة ; فعل أمر`
   - Sumber: [QAC 38:44:4](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A44%3A4%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/واضرب لهم مثلا - 36-13#Teks ayat|Ya-Sin 36:13]]
+  - Bentuk ayat: `وَاضْرِبْ`
+  - Makna pada ayat: dan buatlah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; الواو عاطفة ; فعل أمر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; الواو عاطفة ; فعل أمر`
+  - Sumber: [QAC 36:13:1](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A13%3A1%29)
 
 ## Pertanyaan terbuka
 

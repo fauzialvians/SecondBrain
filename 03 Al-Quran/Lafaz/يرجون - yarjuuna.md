@@ -7,6 +7,7 @@ meaning: "mengharapkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/078 An-Naba/إنهم كانوا لا - 78-27#Teks ayat|An-Naba 78:27]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/قل للذين آمنوا - 45-14#Teks ayat|Al-Jathiyah 45:14]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/إن الذين يتلون - 35-29#Teks ayat|Fatir 35:29]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 45:14:7](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A14%3A7%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/إن الذين يتلون - 35-29#Teks ayat|Fatir 35:29]]
+  - Bentuk ayat: `يَرْجُونَ`
+  - Makna pada ayat: mereka mengharapkan
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 35:29:13](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A29%3A13%29)
 
 ## Pertanyaan terbuka
 

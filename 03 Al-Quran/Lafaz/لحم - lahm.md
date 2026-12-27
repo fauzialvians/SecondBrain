@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/052 At-Tur/وأمددناهم بفاكهة ولحم - 52-22#Teks ayat|At-Tur 52:22]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/ولحم طير مما - 56-21#Teks ayat|Al-Waqi'ah 56:21]]"
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/يا أيها الذين آمنوا - 49-12#Teks ayat|Al-Hujurat 49:12]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/وما يستوي البحران - 35-12#Teks ayat|Fatir 35:12]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,14 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 49:12:22](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A12%3A22%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/وما يستوي البحران - 35-12#Teks ayat|Fatir 35:12]]
+  - Bentuk ayat: `لَحْمًا`
+  - Makna pada ayat: daging
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 35:12:15](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A12%3A15%29)
 
 ## Pertanyaan terbuka
 

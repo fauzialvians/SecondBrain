@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "dikembalikan"
 occurrences:
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/له ملك السماوات - 57-5#Teks ayat|Al-Hadid 57:5]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/وإن يكذبوك فقد - 35-4#Teks ayat|Fatir 35:4]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person feminine singular passive imperfect verb ; فعل مضارع مبني للمجهول
   - Morfologi QAC: `V – 3rd person feminine singular passive imperfect verb ; فعل مضارع مبني للمجهول`
   - Sumber: [QAC 57:5:7](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A5%3A7%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/وإن يكذبوك فقد - 35-4#Teks ayat|Fatir 35:4]]
+  - Bentuk ayat: `تُرْجَعُ`
+  - Makna pada ayat: dikembalikan
+  - Fungsi gramatikal: V – 3rd person feminine singular passive imperfect verb ; فعل مضارع مبني للمجهول
+  - Morfologi QAC: `V – 3rd person feminine singular passive imperfect verb ; فعل مضارع مبني للمجهول`
+  - Sumber: [QAC 35:4:10](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A4%3A10%29)
 
 ## Pertanyaan terbuka
 

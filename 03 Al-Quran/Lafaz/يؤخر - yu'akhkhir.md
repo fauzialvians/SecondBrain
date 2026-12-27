@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "Dia menangguhkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/071 Nuh/يغفر لكم من - 71-4#Teks ayat|Nuh 71:4]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/ولو يؤاخذ الله - 35-45#Teks ayat|Fatir 35:45]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form II) imperfect verb, jussive mood ; PRON – 2nd person masculine plural object pronoun ; الواو عاطفة ; فعل مضارع مجزوم والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 71:4:5](https://corpus.quran.com/wordmorphology.jsp?location=%2871%3A4%3A5%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/ولو يؤاخذ الله - 35-45#Teks ayat|Fatir 35:45]]
+  - Bentuk ayat: `يُؤَخِّرُهُمْ`
+  - Makna pada ayat: Dia menangguhkan mereka
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) imperfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) imperfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 35:45:14](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A45%3A14%29)
 
 ## Pertanyaan terbuka
 

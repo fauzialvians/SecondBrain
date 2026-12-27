@@ -33,6 +33,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/وبالليل أفلا تعقلون - 37-138#Teks ayat|As-Saffat 37:138]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/خلق السماوات والأرض - 39-5#Teks ayat|Az-Zumar 39:5]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/أمن هو قانت - 39-9#Teks ayat|Az-Zumar 39:9]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/وقال الذين استضعفوا - 34-33#Teks ayat|Saba 34:33]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/يولج الليل في - 35-13#Teks ayat|Fatir 35:13]]"
 cssclasses:
   - arabic-note
 ---
@@ -317,6 +319,30 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 39:9:5](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A9%3A5%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/وقال الذين استضعفوا - 34-33#Teks ayat|Saba 34:33]]
+  - Bentuk ayat: `اللَّيْلِ`
+  - Makna pada ayat: di waktu malam
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 34:33:8](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A33%3A8%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/يولج الليل في - 35-13#Teks ayat|Fatir 35:13]]
+  - Bentuk ayat: `اللَّيْلَ`
+  - Makna pada ayat: malam
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 35:13:2](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A13%3A2%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/يولج الليل في - 35-13#Teks ayat|Fatir 35:13]]
+  - Bentuk ayat: `اللَّيْلِ`
+  - Makna pada ayat: malam
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 35:13:8](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A13%3A8%29)
 
 ## Pertanyaan terbuka
 

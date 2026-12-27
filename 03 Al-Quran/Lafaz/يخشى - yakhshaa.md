@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/079 An-Naziat/إنما أنت منذر - 79-45#Teks ayat|An-Nazi'at 79:45]]"
   - "[[03 Al-Quran/Ayat/080 Abasa/وهو يخشى - 80-9#Teks ayat|'Abasa 80:9]]"
   - "[[03 Al-Quran/Ayat/087 Al-Ala/سيذكر من يخشى - 87-10#Teks ayat|Al-A'la 87:10]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/ومن الناس والدواب - 35-28#Teks ayat|Fatir 35:28]]"
 cssclasses:
   - arabic-note
 ---
@@ -63,6 +64,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 87:10:3](https://corpus.quran.com/wordmorphology.jsp?location=%2887%3A10%3A3%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/ومن الناس والدواب - 35-28#Teks ayat|Fatir 35:28]]
+  - Bentuk ayat: `يَخْشَى`
+  - Makna pada ayat: takut
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 35:28:9](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A28%3A9%29)
 
 ## Pertanyaan terbuka
 

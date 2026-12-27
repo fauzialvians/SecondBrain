@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/082 Al-Infitar/وإذا القبور بعثرت - 82-4#Teks ayat|Al-Infitar 82:4]]"
   - "[[03 Al-Quran/Ayat/100 Al-Adiyat/۞ أفلا يعلم إذا - 100-9#Teks ayat|Al-'Adiyat 100:9]]"
   - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها الذين آمنوا - 60-13#Teks ayat|Al-Mumtahanah 60:13]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/وما يستوي الأحياء - 35-22#Teks ayat|Fatir 35:22]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
   - Sumber: [QAC 60:13:19](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A13%3A19%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/وما يستوي الأحياء - 35-22#Teks ayat|Fatir 35:22]]
+  - Bentuk ayat: `الْقُبُورِ`
+  - Makna pada ayat: kubur
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 35:22:16](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A22%3A16%29)
 
 ## Pertanyaan terbuka
 

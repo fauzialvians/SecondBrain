@@ -50,6 +50,13 @@ occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/واذكر عبدنا أيوب - 38-41#Teks ayat|Sad 38:41]]"
   - "[[03 Al-Quran/Ayat/038 Sad/ما كان لي - 38-69#Teks ayat|Sad 38:69]]"
   - "[[03 Al-Quran/Ayat/038 Sad/إذ قال ربك - 38-71#Teks ayat|Sad 38:71]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وإذ تقول للذي - 33-37#Teks ayat|Al-Ahzab 33:37]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/وقال الذين كفروا - 34-31#Teks ayat|Saba 34:31]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/قال الذين استكبروا - 34-32#Teks ayat|Saba 34:32]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/وقال الذين استضعفوا - 34-33#Teks ayat|Saba 34:33]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/ولو ترى إذ - 34-51#Teks ayat|Saba 34:51]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/واضرب لهم مثلا - 36-13#Teks ayat|Ya-Sin 36:13]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/إذ أرسلنا إليهم - 36-14#Teks ayat|Ya-Sin 36:14]]"
 cssclasses:
   - arabic-note
 ---
@@ -409,6 +416,56 @@ cssclasses:
   - Fungsi gramatikal: T – time adverb ; ظرف زمان
   - Morfologi QAC: `T – time adverb ; ظرف زمان`
   - Sumber: [QAC 38:71:1](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A71%3A1%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/وإذ تقول للذي - 33-37#Teks ayat|Al-Ahzab 33:37]]
+  - Bentuk ayat: `وَإِذْ`
+  - Makna pada ayat: dan ketika
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان`
+  - Sumber: [QAC 33:37:1](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A37%3A1%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/وقال الذين كفروا - 34-31#Teks ayat|Saba 34:31]]
+  - Bentuk ayat: `إِذِ`
+  - Makna pada ayat: ketika
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 34:31:14](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A31%3A14%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/قال الذين استكبروا - 34-32#Teks ayat|Saba 34:32]]
+  - Bentuk ayat: `إِذْ`
+  - Makna pada ayat: ketika/tatkala
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 34:32:11](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A32%3A11%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/وقال الذين استضعفوا - 34-33#Teks ayat|Saba 34:33]]
+  - Bentuk ayat: `إِذْ`
+  - Makna pada ayat: ketika/tatkala
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 34:33:10](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A33%3A10%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/ولو ترى إذ - 34-51#Teks ayat|Saba 34:51]]
+  - Bentuk ayat: `إِذْ`
+  - Makna pada ayat: ketika
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 34:51:3](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A51%3A3%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/واضرب لهم مثلا - 36-13#Teks ayat|Ya-Sin 36:13]]
+  - Bentuk ayat: `إِذْ`
+  - Makna pada ayat: ketika
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 36:13:6](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A13%3A6%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/إذ أرسلنا إليهم - 36-14#Teks ayat|Ya-Sin 36:14]]
+  - Bentuk ayat: `إِذْ`
+  - Makna pada ayat: ketika
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 36:14:1](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A14%3A1%29)
 
 ## Pertanyaan terbuka
 

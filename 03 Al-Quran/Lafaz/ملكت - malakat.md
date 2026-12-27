@@ -6,6 +6,9 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "yang dimiliki"
 occurrences:
   - "[[03 Al-Quran/Ayat/070 Al-Maarij/إلا على أزواجهم - 70-30#Teks ayat|Al-Ma'arij 70:30]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي إنا - 33-50#Teks ayat|Al-Ahzab 33:50]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/لا يحل لك - 33-52#Teks ayat|Al-Ahzab 33:52]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/لا جناح عليهن - 33-55#Teks ayat|Al-Ahzab 33:55]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +43,34 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 70:30:6](https://corpus.quran.com/wordmorphology.jsp?location=%2870%3A30%3A6%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي إنا - 33-50#Teks ayat|Al-Ahzab 33:50]]
+  - Bentuk ayat: `مَلَكَتْ`
+  - Makna pada ayat: yang dimiliki
+  - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 33:50:11](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A50%3A11%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي إنا - 33-50#Teks ayat|Al-Ahzab 33:50]]
+  - Bentuk ayat: `مَلَكَتْ`
+  - Makna pada ayat: yang dimiliki
+  - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 33:50:52](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A50%3A52%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/لا يحل لك - 33-52#Teks ayat|Al-Ahzab 33:52]]
+  - Bentuk ayat: `مَلَكَتْ`
+  - Makna pada ayat: yang dimiliki
+  - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 33:52:18](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A52%3A18%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/لا جناح عليهن - 33-55#Teks ayat|Al-Ahzab 33:55]]
+  - Bentuk ayat: `مَلَكَتْ`
+  - Makna pada ayat: yang dimiliki
+  - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 33:55:20](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A55%3A20%29)
 
 ## Pertanyaan terbuka
 

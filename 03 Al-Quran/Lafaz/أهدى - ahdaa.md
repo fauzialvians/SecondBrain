@@ -7,6 +7,7 @@ meaning: "lebih mendapat petunjuk"
 occurrences:
   - "[[03 Al-Quran/Ayat/067 Al-Mulk/أفمن يمشي مكبا - 67-22#Teks ayat|Al-Mulk 67:22]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/قال أولو جئتكم - 43-24#Teks ayat|Az-Zukhruf 43:24]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/وأقسموا بالله جهد - 35-42#Teks ayat|Fatir 35:42]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,13 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine singular noun ; جار ومجرور`
   - Sumber: [QAC 43:24:4](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A24%3A4%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/وأقسموا بالله جهد - 35-42#Teks ayat|Fatir 35:42]]
+  - Bentuk ayat: `أَهْدَىٰ`
+  - Makna pada ayat: lebih mendapat petunjuk
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 35:42:9](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A42%3A9%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,7 @@ meaning: "orang-orang yang dimuliakan"
 occurrences:
   - "[[03 Al-Quran/Ayat/070 Al-Maarij/أولئك في جنات - 70-35#Teks ayat|Al-Ma'arij 70:35]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/فواكه وهم مكرمون - 37-42#Teks ayat|As-Saffat 37:42]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/بما غفر لي - 36-27#Teks ayat|Ya-Sin 36:27]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,14 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural (form IV) passive participle ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural (form IV) passive participle ; اسم مرفوع`
   - Sumber: [QAC 37:42:3](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A42%3A3%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/بما غفر لي - 36-27#Teks ayat|Ya-Sin 36:27]]
+  - Bentuk ayat: `الْمُكْرَمِينَ`
+  - Makna pada ayat: orang-orang yang dimuliakan
+  - Fungsi gramatikal: N – genitive masculine plural (form IV) passive participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural (form IV) passive participle ; اسم مجرور`
+  - Sumber: [QAC 36:27:7](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A27%3A7%29)
 
 ## Pertanyaan terbuka
 

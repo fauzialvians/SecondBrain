@@ -18,6 +18,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/فأصابهم سيئات ما - 39-51#Teks ayat|Az-Zumar 39:51]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/وقهم السيئات ومن - 40-9#Teks ayat|Ghafir 40:9]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/فوقاه الله سيئات - 40-45#Teks ayat|Ghafir 40:45]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/من كان يريد - 35-10#Teks ayat|Fatir 35:10]]"
 cssclasses:
   - arabic-note
 ---
@@ -166,6 +167,14 @@ cssclasses:
   - Fungsi gramatikal: N – genitive feminine plural noun ; اسم مجرور
   - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
   - Sumber: [QAC 40:45:3](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A45%3A3%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/من كان يريد - 35-10#Teks ayat|Fatir 35:10]]
+  - Bentuk ayat: `السَّيِّئَاتِ`
+  - Makna pada ayat: kejahatan
+  - Fungsi gramatikal: N – accusative feminine plural noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine plural noun ; اسم منصوب`
+  - Sumber: [QAC 35:10:17](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A10%3A17%29)
 
 ## Pertanyaan terbuka
 

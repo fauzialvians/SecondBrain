@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "kitab yang tebal"
 occurrences:
   - "[[03 Al-Quran/Ayat/062 Al-Jumuah/مثل الذين حملوا - 62-5#Teks ayat|Al-Jumu'ah 62:5]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/فقالوا ربنا باعد - 34-19#Teks ayat|Saba 34:19]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine plural indefinite noun ; اسم منصوب`
   - Sumber: [QAC 62:5:11](https://corpus.quran.com/wordmorphology.jsp?location=%2862%3A5%3A11%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/فقالوا ربنا باعد - 34-19#Teks ayat|Saba 34:19]]
+  - Bentuk ayat: `أَسْفَارِنَا`
+  - Makna pada ayat: perjalanan kami
+  - Fungsi gramatikal: N – genitive masculine plural noun ; PRON – 1st person plural possessive pronoun ; اسم مجرور و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 1st person plural possessive pronoun ; اسم مجرور و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 34:19:5](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A19%3A5%29)
 
 ## Pertanyaan terbuka
 

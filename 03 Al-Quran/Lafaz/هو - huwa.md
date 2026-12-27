@@ -146,6 +146,24 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/أمن هو قانت - 39-9#Teks ayat|Az-Zumar 39:9]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/فاعبدوا ما شئتم - 39-15#Teks ayat|Az-Zumar 39:15]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/أفمن شرح الله - 39-22#Teks ayat|Az-Zumar 39:22]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/هو الذي يصلي - 33-43#Teks ayat|Al-Ahzab 33:43]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/الحمد لله الذي - 34-1#Teks ayat|Saba 34:1]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/يعلم ما يلج - 34-2#Teks ayat|Saba 34:2]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/ويرى الذين أوتوا - 34-6#Teks ayat|Saba 34:6]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/وما كان له - 34-21#Teks ayat|Saba 34:21]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/ولا تنفع الشفاعة - 34-23#Teks ayat|Saba 34:23]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/قل يجمع بيننا - 34-26#Teks ayat|Saba 34:26]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/قل أروني الذين - 34-27#Teks ayat|Saba 34:27]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/قل إن ربي - 34-39#Teks ayat|Saba 34:39]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/قل إنما أعظكم - 34-46#Teks ayat|Saba 34:46]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/قل ما سألتكم - 34-47#Teks ayat|Saba 34:47]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/ما يفتح الله - 35-2#Teks ayat|Fatir 35:2]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/يا أيها الناس اذكروا - 35-3#Teks ayat|Fatir 35:3]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/من كان يريد - 35-10#Teks ayat|Fatir 35:10]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/يا أيها الناس أنتم - 35-15#Teks ayat|Fatir 35:15]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/والذي أوحينا إليك - 35-31#Teks ayat|Fatir 35:31]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/ثم أورثنا الكتاب - 35-32#Teks ayat|Fatir 35:32]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/هو الذي جعلكم - 35-39#Teks ayat|Fatir 35:39]]"
 cssclasses:
   - arabic-note
 ---
@@ -1363,6 +1381,155 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; PRON – 3rd person masculine singular personal pronoun ; الفاء استئنافية ; ضمير منفصل`
   - Sumber: [QAC 39:22:6](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A22%3A6%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/هو الذي يصلي - 33-43#Teks ayat|Al-Ahzab 33:43]]
+  - Bentuk ayat: `هُوَ`
+  - Makna pada ayat: Dia
+  - Fungsi gramatikal: PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 33:43:1](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A43%3A1%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/الحمد لله الذي - 34-1#Teks ayat|Saba 34:1]]
+  - Bentuk ayat: `وَهُوَ`
+  - Makna pada ayat: dan Dia
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 34:1:15](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A1%3A15%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/يعلم ما يلج - 34-2#Teks ayat|Saba 34:2]]
+  - Bentuk ayat: `وَهُوَ`
+  - Makna pada ayat: dan Dia
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 34:2:16](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A2%3A16%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/ويرى الذين أوتوا - 34-6#Teks ayat|Saba 34:6]]
+  - Bentuk ayat: `هُوَ`
+  - Makna pada ayat: ia/itulah
+  - Fungsi gramatikal: PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 34:6:10](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A6%3A10%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/وما كان له - 34-21#Teks ayat|Saba 34:21]]
+  - Bentuk ayat: `هُوَ`
+  - Makna pada ayat: dia
+  - Fungsi gramatikal: PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 34:21:13](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A21%3A13%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/ولا تنفع الشفاعة - 34-23#Teks ayat|Saba 34:23]]
+  - Bentuk ayat: `وَهُوَ`
+  - Makna pada ayat: dan Dia
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 34:23:20](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A23%3A20%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/قل يجمع بيننا - 34-26#Teks ayat|Saba 34:26]]
+  - Bentuk ayat: `وَهُوَ`
+  - Makna pada ayat: dan Dia
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 34:26:9](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A26%3A9%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/قل أروني الذين - 34-27#Teks ayat|Saba 34:27]]
+  - Bentuk ayat: `هُوَ`
+  - Makna pada ayat: Dia
+  - Fungsi gramatikal: PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 34:27:9](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A27%3A9%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/قل إن ربي - 34-39#Teks ayat|Saba 34:39]]
+  - Bentuk ayat: `فَهُوَ`
+  - Makna pada ayat: maka Dia
+  - Fungsi gramatikal: REM – prefixed resumption particle ; PRON – 3rd person masculine singular personal pronoun ; الفاء استئنافية ; ضمير منفصل
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; PRON – 3rd person masculine singular personal pronoun ; الفاء استئنافية ; ضمير منفصل`
+  - Sumber: [QAC 34:39:16](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A39%3A16%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/قل إن ربي - 34-39#Teks ayat|Saba 34:39]]
+  - Bentuk ayat: `وَهُوَ`
+  - Makna pada ayat: dan Dia
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 34:39:18](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A39%3A18%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/قل إنما أعظكم - 34-46#Teks ayat|Saba 34:46]]
+  - Bentuk ayat: `هُوَ`
+  - Makna pada ayat: dia
+  - Fungsi gramatikal: PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 34:46:17](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A46%3A17%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/قل ما سألتكم - 34-47#Teks ayat|Saba 34:47]]
+  - Bentuk ayat: `فَهُوَ`
+  - Makna pada ayat: maka itu (upah)
+  - Fungsi gramatikal: REM – prefixed resumption particle ; PRON – 3rd person masculine singular personal pronoun ; الفاء استئنافية ; ضمير منفصل
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; PRON – 3rd person masculine singular personal pronoun ; الفاء استئنافية ; ضمير منفصل`
+  - Sumber: [QAC 34:47:6](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A47%3A6%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/قل ما سألتكم - 34-47#Teks ayat|Saba 34:47]]
+  - Bentuk ayat: `وَهُوَ`
+  - Makna pada ayat: dan Dia
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 34:47:13](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A47%3A13%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/ما يفتح الله - 35-2#Teks ayat|Fatir 35:2]]
+  - Bentuk ayat: `وَهُوَ`
+  - Makna pada ayat: dan Dia
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 35:2:17](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A2%3A17%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/يا أيها الناس اذكروا - 35-3#Teks ayat|Fatir 35:3]]
+  - Bentuk ayat: `هُوَ ۖ`
+  - Makna pada ayat: Dia
+  - Fungsi gramatikal: PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 35:3:19](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A3%3A19%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/من كان يريد - 35-10#Teks ayat|Fatir 35:10]]
+  - Bentuk ayat: `هُوَ`
+  - Makna pada ayat: ia
+  - Fungsi gramatikal: PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 35:10:23](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A10%3A23%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/يا أيها الناس أنتم - 35-15#Teks ayat|Fatir 35:15]]
+  - Bentuk ayat: `هُوَ`
+  - Makna pada ayat: Dia
+  - Fungsi gramatikal: PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 35:15:8](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A15%3A8%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/والذي أوحينا إليك - 35-31#Teks ayat|Fatir 35:31]]
+  - Bentuk ayat: `هُوَ`
+  - Makna pada ayat: dia
+  - Fungsi gramatikal: PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 35:31:6](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A31%3A6%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/ثم أورثنا الكتاب - 35-32#Teks ayat|Fatir 35:32]]
+  - Bentuk ayat: `هُوَ`
+  - Makna pada ayat: dia/adalah
+  - Fungsi gramatikal: PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 35:32:19](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A32%3A19%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/هو الذي جعلكم - 35-39#Teks ayat|Fatir 35:39]]
+  - Bentuk ayat: `هُوَ`
+  - Makna pada ayat: Dia
+  - Fungsi gramatikal: PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 35:39:1](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A39%3A1%29)
 
 ## Pertanyaan terbuka
 

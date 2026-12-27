@@ -147,6 +147,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/فاعبدوا ما شئتم - 39-15#Teks ayat|Az-Zumar 39:15]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/أفمن يتقي بوجهه - 39-24#Teks ayat|Az-Zumar 39:24]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/ثم إنكم يوم - 39-31#Teks ayat|Az-Zumar 39:31]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/تحيتهم يوم يلقونه - 33-44#Teks ayat|Al-Ahzab 33:44]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يوم تقلب وجوههم - 33-66#Teks ayat|Al-Ahzab 33:66]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/قل لكم ميعاد - 34-30#Teks ayat|Saba 34:30]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/ويوم يحشرهم جميعا - 34-40#Teks ayat|Saba 34:40]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/فاليوم لا يملك - 34-42#Teks ayat|Saba 34:42]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/إن تدعوهم لا - 35-14#Teks ayat|Fatir 35:14]]"
 cssclasses:
   - arabic-note
 ---
@@ -1300,6 +1306,52 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine noun → Day of Resurrection ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine noun → Day of Resurrection ; اسم منصوب`
   - Sumber: [QAC 39:31:3](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A31%3A3%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/تحيتهم يوم يلقونه - 33-44#Teks ayat|Al-Ahzab 33:44]]
+  - Bentuk ayat: `يَوْمَ`
+  - Makna pada ayat: hari
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 33:44:2](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A44%3A2%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يوم تقلب وجوههم - 33-66#Teks ayat|Al-Ahzab 33:66]]
+  - Bentuk ayat: `يَوْمَ`
+  - Makna pada ayat: hari
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 33:66:1](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A66%3A1%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/قل لكم ميعاد - 34-30#Teks ayat|Saba 34:30]]
+  - Bentuk ayat: `يَوْمٍ`
+  - Makna pada ayat: hari
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 34:30:4](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A30%3A4%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/ويوم يحشرهم جميعا - 34-40#Teks ayat|Saba 34:40]]
+  - Bentuk ayat: `وَيَوْمَ`
+  - Makna pada ayat: dan pada hari
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 34:40:1](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A40%3A1%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/فاليوم لا يملك - 34-42#Teks ayat|Saba 34:42]]
+  - Bentuk ayat: `فَالْيَوْمَ`
+  - Makna pada ayat: maka pada hari ini
+  - Fungsi gramatikal: REM – prefixed resumption particle ; N – accusative masculine noun ; الفاء استئنافية ; اسم منصوب
+  - Imbuhan: `فَ` (segmen QAC REM), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `REM – prefixed resumption particle ; N – accusative masculine noun ; الفاء استئنافية ; اسم منصوب`
+  - Sumber: [QAC 34:42:1](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A42%3A1%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/إن تدعوهم لا - 35-14#Teks ayat|Fatir 35:14]]
+  - Bentuk ayat: `وَيَوْمَ`
+  - Makna pada ayat: dan pada hari
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun → Day of Resurrection ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun → Day of Resurrection ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 35:14:11](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A14%3A11%29)
 
 ## Pertanyaan terbuka
 

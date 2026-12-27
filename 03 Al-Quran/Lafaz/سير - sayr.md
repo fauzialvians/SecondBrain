@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "sungguh-sungguh berjalan"
 occurrences:
   - "[[03 Al-Quran/Ayat/052 At-Tur/وتسير الجبال سيرا - 52-10#Teks ayat|At-Tur 52:10]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/وجعلنا بينهم وبين - 34-18#Teks ayat|Saba 34:18]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 52:10:3](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A10%3A3%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/وجعلنا بينهم وبين - 34-18#Teks ayat|Saba 34:18]]
+  - Bentuk ayat: `السَّيْرَ ۖ`
+  - Makna pada ayat: perjalanan
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 34:18:12](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A18%3A12%29)
 
 ## Pertanyaan terbuka
 

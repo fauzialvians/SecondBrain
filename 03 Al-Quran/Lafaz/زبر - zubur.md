@@ -7,6 +7,7 @@ meaning: "Kitab-Kitab terdahulu"
 occurrences:
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/أكفاركم خير من - 54-43#Teks ayat|Al-Qamar 54:43]]"
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/وكل شيء فعلوه - 54-52#Teks ayat|Al-Qamar 54:52]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/وإن يكذبوك فقد - 35-25#Teks ayat|Fatir 35:25]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
   - Sumber: [QAC 54:52:5](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A52%3A5%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/وإن يكذبوك فقد - 35-25#Teks ayat|Fatir 35:25]]
+  - Bentuk ayat: `وَبِالزُّبُرِ`
+  - Makna pada ayat: dan dengan zubur
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; P – prefixed preposition bi ; N – genitive masculine plural noun ; الواو عاطفة ; جار ومجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `بِ` (huruf jar prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – prefixed preposition bi ; N – genitive masculine plural noun ; الواو عاطفة ; جار ومجرور`
+  - Sumber: [QAC 35:25:11](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A25%3A11%29)
 
 ## Pertanyaan terbuka
 

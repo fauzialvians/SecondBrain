@@ -18,6 +18,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/هو الحي لا - 40-65#Teks ayat|Ghafir 40:65]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/والحمد لله رب - 37-182#Teks ayat|As-Saffat 37:182]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/ضرب الله مثلا - 39-29#Teks ayat|Az-Zumar 39:29]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/الحمد لله الذي - 34-1#Teks ayat|Saba 34:1]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/الحمد لله فاطر - 35-1#Teks ayat|Fatir 35:1]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/وقالوا الحمد لله - 35-34#Teks ayat|Fatir 35:34]]"
 cssclasses:
   - arabic-note
 ---
@@ -155,6 +158,38 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 39:29:14](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A29%3A14%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/الحمد لله الذي - 34-1#Teks ayat|Saba 34:1]]
+  - Bentuk ayat: `الْحَمْدُ`
+  - Makna pada ayat: segala puji
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 34:1:1](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A1%3A1%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/الحمد لله الذي - 34-1#Teks ayat|Saba 34:1]]
+  - Bentuk ayat: `الْحَمْدُ`
+  - Makna pada ayat: segala puji
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 34:1:12](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A1%3A12%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/الحمد لله فاطر - 35-1#Teks ayat|Fatir 35:1]]
+  - Bentuk ayat: `الْحَمْدُ`
+  - Makna pada ayat: segala puji
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 35:1:1](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A1%3A1%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/وقالوا الحمد لله - 35-34#Teks ayat|Fatir 35:34]]
+  - Bentuk ayat: `الْحَمْدُ`
+  - Makna pada ayat: segala puji
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 35:34:2](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A34%3A2%29)
 
 ## Pertanyaan terbuka
 

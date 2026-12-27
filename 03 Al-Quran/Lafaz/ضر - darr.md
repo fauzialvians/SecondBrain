@@ -7,6 +7,7 @@ meaning: "mudarat/bahaya"
 occurrences:
   - "[[03 Al-Quran/Ayat/072 Al-Jinn/قل إني لا - 72-21#Teks ayat|Al-Jinn 72:21]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/سيقول لك المخلفون - 48-11#Teks ayat|Al-Fath 48:11]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/فاليوم لا يملك - 34-42#Teks ayat|Saba 34:42]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 48:11:27](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A11%3A27%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/فاليوم لا يملك - 34-42#Teks ayat|Saba 34:42]]
+  - Bentuk ayat: `ضَرًّا`
+  - Makna pada ayat: memberi bahaya
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 34:42:8](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A42%3A8%29)
 
 ## Pertanyaan terbuka
 

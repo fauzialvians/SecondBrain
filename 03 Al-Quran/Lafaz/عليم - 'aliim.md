@@ -37,6 +37,13 @@ occurrences:
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/قل يحييها الذي - 36-79#Teks ayat|Ya-Sin 36:79]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/أوليس الذي خلق - 36-81#Teks ayat|Ya-Sin 36:81]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/إن تكفروا فإن - 39-7#Teks ayat|Az-Zumar 39:7]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ما كان محمد - 33-40#Teks ayat|Al-Ahzab 33:40]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ترجي من تشاء - 33-51#Teks ayat|Al-Ahzab 33:51]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/إن تبدوا شيئا - 33-54#Teks ayat|Al-Ahzab 33:54]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/قل يجمع بيننا - 34-26#Teks ayat|Saba 34:26]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/أفمن زين له - 35-8#Teks ayat|Fatir 35:8]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/إن الله عالم - 35-38#Teks ayat|Fatir 35:38]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/أولم يسيروا في - 35-44#Teks ayat|Fatir 35:44]]"
 cssclasses:
   - arabic-note
 ---
@@ -320,6 +327,62 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 39:7:29](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A7%3A29%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/ما كان محمد - 33-40#Teks ayat|Al-Ahzab 33:40]]
+  - Bentuk ayat: `عَلِيمًا`
+  - Makna pada ayat: Maha Mengetahui
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 33:40:17](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A40%3A17%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/ترجي من تشاء - 33-51#Teks ayat|Al-Ahzab 33:51]]
+  - Bentuk ayat: `عَلِيمًا`
+  - Makna pada ayat: Maha Mengetahui
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 33:51:34](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A51%3A34%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/إن تبدوا شيئا - 33-54#Teks ayat|Al-Ahzab 33:54]]
+  - Bentuk ayat: `عَلِيمًا`
+  - Makna pada ayat: Maha Mengetahui
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 33:54:11](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A54%3A11%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/قل يجمع بيننا - 34-26#Teks ayat|Saba 34:26]]
+  - Bentuk ayat: `الْعَلِيمُ`
+  - Makna pada ayat: Maha Mengetahui
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 34:26:11](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A26%3A11%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/أفمن زين له - 35-8#Teks ayat|Fatir 35:8]]
+  - Bentuk ayat: `عَلِيمٌ`
+  - Makna pada ayat: Maha Mengetahui
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 35:8:23](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A8%3A23%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/إن الله عالم - 35-38#Teks ayat|Fatir 35:38]]
+  - Bentuk ayat: `عَلِيمٌ`
+  - Makna pada ayat: Maha Mengetahui
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 35:38:8](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A38%3A8%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/أولم يسيروا في - 35-44#Teks ayat|Fatir 35:44]]
+  - Bentuk ayat: `عَلِيمًا`
+  - Makna pada ayat: Maha Mengetahui
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 35:44:29](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A44%3A29%29)
 
 ## Pertanyaan terbuka
 

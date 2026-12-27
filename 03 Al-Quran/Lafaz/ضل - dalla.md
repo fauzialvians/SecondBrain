@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/وضل عنهم ما - 41-48#Teks ayat|Fussilat 41:48]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/إنا أنزلنا عليك - 39-41#Teks ayat|Az-Zumar 39:41]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/ولقد ضل قبلهم - 37-71#Teks ayat|As-Saffat 37:71]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وما كان لمؤمن - 33-36#Teks ayat|Al-Ahzab 33:36]]"
 cssclasses:
   - arabic-note
 ---
@@ -89,6 +90,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 37:71:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A71%3A2%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/وما كان لمؤمن - 33-36#Teks ayat|Al-Ahzab 33:36]]
+  - Bentuk ayat: `ضَلَّ`
+  - Makna pada ayat: ia telah sesat
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 33:36:22](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A36%3A22%29)
 
 ## Pertanyaan terbuka
 

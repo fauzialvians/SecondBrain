@@ -95,6 +95,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/واذكر عبدنا أيوب - 38-41#Teks ayat|Sad 38:41]]"
   - "[[03 Al-Quran/Ayat/038 Sad/إن يوحى إلي - 38-70#Teks ayat|Sad 38:70]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/ألم تر أن - 39-21#Teks ayat|Az-Zumar 39:21]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وبشر المؤمنين بأن - 33-47#Teks ayat|Al-Ahzab 33:47]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/ألم تر أن - 35-27#Teks ayat|Fatir 35:27]]"
 cssclasses:
   - arabic-note
 ---
@@ -928,6 +930,21 @@ cssclasses:
   - Fungsi gramatikal: ACC – accusative particle ; حرف نصب من اخوات «ان»
   - Morfologi QAC: `ACC – accusative particle ; حرف نصب من اخوات «ان»`
   - Sumber: [QAC 39:21:3](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A21%3A3%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/وبشر المؤمنين بأن - 33-47#Teks ayat|Al-Ahzab 33:47]]
+  - Bentuk ayat: `بِأَنَّ`
+  - Makna pada ayat: bahwa sesungguhnya
+  - Fungsi gramatikal: P – prefixed preposition bi ; ACC – accusative particle ; حرف جر ; حرف نصب من اخوات «ان»
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; ACC – accusative particle ; حرف جر ; حرف نصب من اخوات «ان»`
+  - Sumber: [QAC 33:47:3](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A47%3A3%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/ألم تر أن - 35-27#Teks ayat|Fatir 35:27]]
+  - Bentuk ayat: `أَنَّ`
+  - Makna pada ayat: bahwasannya
+  - Fungsi gramatikal: ACC – accusative particle ; حرف نصب من اخوات «ان»
+  - Morfologi QAC: `ACC – accusative particle ; حرف نصب من اخوات «ان»`
+  - Sumber: [QAC 35:27:3](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A27%3A3%29)
 
 ## Pertanyaan terbuka
 

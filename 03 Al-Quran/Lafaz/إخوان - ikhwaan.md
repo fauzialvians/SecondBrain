@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/والذين جاءوا من - 59-10#Teks ayat|Al-Hashr 59:10]]"
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/۞ ألم تر إلى - 59-11#Teks ayat|Al-Hashr 59:11]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/وعاد وفرعون وإخوان - 50-13#Teks ayat|Qaf 50:13]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/لا جناح عليهن - 33-55#Teks ayat|Al-Ahzab 33:55]]"
 cssclasses:
   - arabic-note
 ---
@@ -71,6 +72,24 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural noun ; الواو عاطفة ; اسم مرفوع`
   - Sumber: [QAC 50:13:3](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A13%3A3%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/لا جناح عليهن - 33-55#Teks ayat|Al-Ahzab 33:55]]
+  - Bentuk ayat: `إِخْوَانِهِنَّ`
+  - Makna pada ayat: saudara laki-laki mereka
+  - Fungsi gramatikal: N – genitive masculine plural noun ; PRON – 3rd person feminine plural possessive pronoun ; اسم مجرور و«هن» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِنَّ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 3rd person feminine plural possessive pronoun ; اسم مجرور و«هن» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 33:55:9](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A55%3A9%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/لا جناح عليهن - 33-55#Teks ayat|Al-Ahzab 33:55]]
+  - Bentuk ayat: `إِخْوَانِهِنَّ`
+  - Makna pada ayat: saudara laki-laki mereka
+  - Fungsi gramatikal: N – genitive masculine plural noun ; PRON – 3rd person feminine plural possessive pronoun ; اسم مجرور و«هن» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِنَّ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 3rd person feminine plural possessive pronoun ; اسم مجرور و«هن» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 33:55:12](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A55%3A12%29)
 
 ## Pertanyaan terbuka
 

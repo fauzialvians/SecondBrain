@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/قل إني نهيت - 40-66#Teks ayat|Ghafir 40:66]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/قل إني أمرت - 39-11#Teks ayat|Az-Zumar 39:11]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/قل الله أعبد - 39-14#Teks ayat|Az-Zumar 39:14]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/وما لي لا - 36-22#Teks ayat|Ya-Sin 36:22]]"
 cssclasses:
   - arabic-note
 ---
@@ -88,6 +89,13 @@ cssclasses:
   - Fungsi gramatikal: V – 1st person singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 1st person singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 39:14:3](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A14%3A3%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/وما لي لا - 36-22#Teks ayat|Ya-Sin 36:22]]
+  - Bentuk ayat: `أَعْبُدُ`
+  - Makna pada ayat: aku menyembah
+  - Fungsi gramatikal: V – 1st person singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 1st person singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 36:22:4](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A22%3A4%29)
 
 ## Pertanyaan terbuka
 

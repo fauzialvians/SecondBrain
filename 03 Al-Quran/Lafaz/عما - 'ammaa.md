@@ -12,6 +12,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/وما قدروا الله - 39-67#Teks ayat|Az-Zumar 39:67]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/سبحان الله عما - 37-159#Teks ayat|As-Saffat 37:159]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/سبحان ربك رب - 37-180#Teks ayat|As-Saffat 37:180]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/قل لا تسألون - 34-25#Teks ayat|Saba 34:25]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/وإذا تتلى عليهم - 34-43#Teks ayat|Saba 34:43]]"
 cssclasses:
   - arabic-note
 ---
@@ -88,6 +90,27 @@ cssclasses:
   - Fungsi gramatikal: P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول
   - Morfologi QAC: `P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول`
   - Sumber: [QAC 37:180:5](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A180%3A5%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/قل لا تسألون - 34-25#Teks ayat|Saba 34:25]]
+  - Bentuk ayat: `عَمَّا`
+  - Makna pada ayat: dari/tentang apa
+  - Fungsi gramatikal: P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول
+  - Morfologi QAC: `P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول`
+  - Sumber: [QAC 34:25:4](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A25%3A4%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/قل لا تسألون - 34-25#Teks ayat|Saba 34:25]]
+  - Bentuk ayat: `عَمَّا`
+  - Makna pada ayat: dari/tentang apa
+  - Fungsi gramatikal: P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول
+  - Morfologi QAC: `P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول`
+  - Sumber: [QAC 34:25:8](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A25%3A8%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/وإذا تتلى عليهم - 34-43#Teks ayat|Saba 34:43]]
+  - Bentuk ayat: `عَمَّا`
+  - Makna pada ayat: dari apa
+  - Fungsi gramatikal: P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول
+  - Morfologi QAC: `P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول`
+  - Sumber: [QAC 34:43:14](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A43%3A14%29)
 
 ## Pertanyaan terbuka
 

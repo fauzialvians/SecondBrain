@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/وجعل فيها رواسي - 41-10#Teks ayat|Fussilat 41:10]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/فاطلع فرآه في - 37-55#Teks ayat|As-Saffat 37:55]]"
   - "[[03 Al-Quran/Ayat/038 Sad/إذ دخلوا على - 38-22#Teks ayat|Sad 38:22]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/وسواء عليهم أأنذرتهم - 36-10#Teks ayat|Ya-Sin 36:10]]"
 cssclasses:
   - arabic-note
 ---
@@ -100,6 +101,15 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 38:22:22](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A22%3A22%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/وسواء عليهم أأنذرتهم - 36-10#Teks ayat|Ya-Sin 36:10]]
+  - Bentuk ayat: `وَسَوَاءٌ`
+  - Makna pada ayat: dan sama saja
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine indefinite noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine indefinite noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 36:10:1](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A10%3A1%29)
 
 ## Pertanyaan terbuka
 

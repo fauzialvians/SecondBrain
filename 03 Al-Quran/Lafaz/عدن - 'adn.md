@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/061 As-Saf/يغفر لكم ذنوبكم - 61-12#Teks ayat|As-Saf 61:12]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/ربنا وأدخلهم جنات - 40-8#Teks ayat|Ghafir 40:8]]"
   - "[[03 Al-Quran/Ayat/038 Sad/جنات عدن مفتحة - 38-50#Teks ayat|Sad 38:50]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/جنات عدن يدخلونها - 35-33#Teks ayat|Fatir 35:33]]"
 cssclasses:
   - arabic-note
 ---
@@ -67,6 +68,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `PN – genitive proper noun ; اسم علم مجرور`
   - Sumber: [QAC 38:50:2](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A50%3A2%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/جنات عدن يدخلونها - 35-33#Teks ayat|Fatir 35:33]]
+  - Bentuk ayat: `عَدْنٍ`
+  - Makna pada ayat: 'Adn
+  - Fungsi gramatikal: PN – genitive proper noun ; اسم علم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `PN – genitive proper noun ; اسم علم مجرور`
+  - Sumber: [QAC 35:33:2](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A33%3A2%29)
 
 ## Pertanyaan terbuka
 

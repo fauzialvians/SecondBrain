@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/076 Al-Insan/عاليهم ثياب سندس - 76-21#Teks ayat|Al-Insan 76:21]]"
   - "[[03 Al-Quran/Ayat/038 Sad/اركض برجلك هذا - 38-42#Teks ayat|Sad 38:42]]"
   - "[[03 Al-Quran/Ayat/038 Sad/متكئين فيها يدعون - 38-51#Teks ayat|Sad 38:51]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/وما يستوي البحران - 35-12#Teks ayat|Fatir 35:12]]"
 cssclasses:
   - arabic-note
 ---
@@ -70,6 +71,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine indefinite noun ; الواو عاطفة ; اسم مجرور`
   - Sumber: [QAC 38:51:7](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A51%3A7%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/وما يستوي البحران - 35-12#Teks ayat|Fatir 35:12]]
+  - Bentuk ayat: `شَرَابُهُ`
+  - Makna pada ayat: diminumnya
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 35:12:8](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A12%3A8%29)
 
 ## Pertanyaan terbuka
 

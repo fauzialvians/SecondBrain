@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وكم أرسلنا من - 43-6#Teks ayat|Az-Zukhruf 43:6]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/فأهلكنا أشد منهم - 43-8#Teks ayat|Az-Zukhruf 43:8]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/لو أن عندنا - 37-168#Teks ayat|As-Saffat 37:168]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/استكبارا في الأرض - 35-43#Teks ayat|Fatir 35:43]]"
 cssclasses:
   - arabic-note
 ---
@@ -131,6 +132,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
   - Sumber: [QAC 37:168:6](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A168%3A6%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/استكبارا في الأرض - 35-43#Teks ayat|Fatir 35:43]]
+  - Bentuk ayat: `الْأَوَّلِينَ ۚ`
+  - Makna pada ayat: orang-orang terdahulu
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 35:43:16](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A43%3A16%29)
 
 ## Pertanyaan terbuka
 

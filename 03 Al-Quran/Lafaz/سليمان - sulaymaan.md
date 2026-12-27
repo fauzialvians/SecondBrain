@@ -7,6 +7,7 @@ meaning: "Sulaiman"
 occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/ووهبنا لداوود سليمان - 38-30#Teks ayat|Sad 38:30]]"
   - "[[03 Al-Quran/Ayat/038 Sad/ولقد فتنا سليمان - 38-34#Teks ayat|Sad 38:34]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/ولسليمان الريح غدوها - 34-12#Teks ayat|Saba 34:12]]"
 cssclasses:
   - arabic-note
 ---
@@ -47,6 +48,14 @@ cssclasses:
   - Fungsi gramatikal: PN – genitive proper noun → Solomon ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
   - Morfologi QAC: `PN – genitive proper noun → Solomon ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
   - Sumber: [QAC 38:34:3](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A34%3A3%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/ولسليمان الريح غدوها - 34-12#Teks ayat|Saba 34:12]]
+  - Bentuk ayat: `وَلِسُلَيْمَانَ`
+  - Makna pada ayat: dan untuk Sulaiman
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; P – prefixed preposition lām ; PN – genitive proper noun → Solomon ; الواو عاطفة ; جار ومجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – prefixed preposition lām ; PN – genitive proper noun → Solomon ; الواو عاطفة ; جار ومجرور`
+  - Sumber: [QAC 34:12:1](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A12%3A1%29)
 
 ## Pertanyaan terbuka
 

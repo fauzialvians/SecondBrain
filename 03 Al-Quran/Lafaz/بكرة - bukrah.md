@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/076 Al-Insan/واذكر اسم ربك - 76-25#Teks ayat|Al-Insan 76:25]]"
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/ولقد صبحهم بكرة - 54-38#Teks ayat|Al-Qamar 54:38]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/لتؤمنوا بالله ورسوله - 48-9#Teks ayat|Al-Fath 48:9]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وسبحوه بكرة وأصيلا - 33-42#Teks ayat|Al-Ahzab 33:42]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `T – accusative feminine indefinite time adverb ; ظرف زمان منصوب`
   - Sumber: [QAC 48:9:7](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A9%3A7%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/وسبحوه بكرة وأصيلا - 33-42#Teks ayat|Al-Ahzab 33:42]]
+  - Bentuk ayat: `بُكْرَةً`
+  - Makna pada ayat: diwaktu pagi
+  - Fungsi gramatikal: T – accusative feminine indefinite time adverb ; ظرف زمان منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `T – accusative feminine indefinite time adverb ; ظرف زمان منصوب`
+  - Sumber: [QAC 33:42:2](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A42%3A2%29)
 
 ## Pertanyaan terbuka
 

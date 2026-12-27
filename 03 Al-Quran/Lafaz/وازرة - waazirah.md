@@ -7,6 +7,7 @@ meaning: "orang yang berdosa"
 occurrences:
   - "[[03 Al-Quran/Ayat/053 An-Najm/ألا تزر وازرة - 53-38#Teks ayat|An-Najm 53:38]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/إن تكفروا فإن - 39-7#Teks ayat|Az-Zumar 39:7]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/ولا تزر وازرة - 35-18#Teks ayat|Fatir 35:18]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative feminine indefinite active participle ; اسم مرفوع`
   - Sumber: [QAC 39:7:17](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A7%3A17%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/ولا تزر وازرة - 35-18#Teks ayat|Fatir 35:18]]
+  - Bentuk ayat: `وَازِرَةٌ`
+  - Makna pada ayat: orang yang memikul beban (berdosa)
+  - Fungsi gramatikal: N – nominative feminine indefinite active participle ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative feminine indefinite active participle ; اسم مرفوع`
+  - Sumber: [QAC 35:18:3](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A18%3A3%29)
 
 ## Pertanyaan terbuka
 

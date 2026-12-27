@@ -9,6 +9,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/076 Al-Insan/فاصبر لحكم ربك - 76-24#Teks ayat|Al-Insan 76:24]]"
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/فإن أعرضوا فما - 42-48#Teks ayat|Ash-Shuraa 42:48]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وجعلوا له من - 43-15#Teks ayat|Az-Zukhruf 43:15]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/ذلك جزيناهم بما - 34-17#Teks ayat|Saba 34:17]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/والذين كفروا لهم - 35-36#Teks ayat|Fatir 35:36]]"
 cssclasses:
   - arabic-note
 ---
@@ -69,6 +71,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine singular indefinite noun ; اللام لام التوكيد ; اسم مرفوع`
   - Sumber: [QAC 43:15:8](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A15%3A8%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/ذلك جزيناهم بما - 34-17#Teks ayat|Saba 34:17]]
+  - Bentuk ayat: `الْكَفُورَ`
+  - Makna pada ayat: orang-orang yang sangat kafir
+  - Fungsi gramatikal: N – accusative masculine singular noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine singular noun ; اسم منصوب`
+  - Sumber: [QAC 34:17:8](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A17%3A8%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/والذين كفروا لهم - 35-36#Teks ayat|Fatir 35:36]]
+  - Bentuk ayat: `كَفُورٍ`
+  - Makna pada ayat: orang yang sangat kafir
+  - Fungsi gramatikal: ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
+  - Sumber: [QAC 35:36:18](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A36%3A18%29)
 
 ## Pertanyaan terbuka
 

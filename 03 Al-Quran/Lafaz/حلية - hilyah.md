@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "perhiasan"
 occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/أومن ينشأ في - 43-18#Teks ayat|Az-Zukhruf 43:18]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/وما يستوي البحران - 35-12#Teks ayat|Fatir 35:12]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
   - Sumber: [QAC 43:18:4](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A18%3A4%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/وما يستوي البحران - 35-12#Teks ayat|Fatir 35:12]]
+  - Bentuk ayat: `حِلْيَةً`
+  - Makna pada ayat: perhiasan
+  - Fungsi gramatikal: N – accusative feminine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 35:12:18](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A12%3A18%29)
 
 ## Pertanyaan terbuka
 

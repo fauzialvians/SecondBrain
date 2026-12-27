@@ -31,6 +31,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/أفلم يسيروا في - 40-82#Teks ayat|Ghafir 40:82]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/فانظر كيف كان - 37-73#Teks ayat|As-Saffat 37:73]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/ما لكم كيف - 37-154#Teks ayat|As-Saffat 37:154]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/وكذب الذين من - 34-45#Teks ayat|Saba 34:45]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/ثم أخذت الذين - 35-26#Teks ayat|Fatir 35:26]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/أولم يسيروا في - 35-44#Teks ayat|Fatir 35:44]]"
 cssclasses:
   - arabic-note
 ---
@@ -247,6 +250,29 @@ cssclasses:
   - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
   - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
   - Sumber: [QAC 37:154:3](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A154%3A3%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/وكذب الذين من - 34-45#Teks ayat|Saba 34:45]]
+  - Bentuk ayat: `فَكَيْفَ`
+  - Makna pada ayat: maka bagaimana/alangkah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; INTG – interrogative noun ; الفاء استئنافية ; اسم استفهام
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; INTG – interrogative noun ; الفاء استئنافية ; اسم استفهام`
+  - Sumber: [QAC 34:45:12](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A45%3A12%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/ثم أخذت الذين - 35-26#Teks ayat|Fatir 35:26]]
+  - Bentuk ayat: `فَكَيْفَ`
+  - Makna pada ayat: maka bagaimana
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; INTG – interrogative noun ; الفاء عاطفة ; اسم استفهام
+  - Imbuhan: `فَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; INTG – interrogative noun ; الفاء عاطفة ; اسم استفهام`
+  - Sumber: [QAC 35:26:5](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A26%3A5%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/أولم يسيروا في - 35-44#Teks ayat|Fatir 35:44]]
+  - Bentuk ayat: `كَيْفَ`
+  - Makna pada ayat: bagaimana
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 35:44:6](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A44%3A6%29)
 
 ## Pertanyaan terbuka
 

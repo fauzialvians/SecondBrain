@@ -32,6 +32,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/وما تجزون إلا - 37-39#Teks ayat|As-Saffat 37:39]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/والله خلقكم وما - 37-96#Teks ayat|As-Saffat 37:96]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/إن تكفروا فإن - 39-7#Teks ayat|Az-Zumar 39:7]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/أن اعمل سابغات - 34-11#Teks ayat|Saba 34:11]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/قل لا تسألون - 34-25#Teks ayat|Saba 34:25]]"
 cssclasses:
   - arabic-note
 ---
@@ -275,6 +277,22 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 39:7:27](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A7%3A27%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/أن اعمل سابغات - 34-11#Teks ayat|Saba 34:11]]
+  - Bentuk ayat: `تَعْمَلُونَ`
+  - Makna pada ayat: kamu kerjakan
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 34:11:11](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A11%3A11%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/قل لا تسألون - 34-25#Teks ayat|Saba 34:25]]
+  - Bentuk ayat: `تَعْمَلُونَ`
+  - Makna pada ayat: kamu kerjakan
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 34:25:9](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A25%3A9%29)
 
 ## Pertanyaan terbuka
 

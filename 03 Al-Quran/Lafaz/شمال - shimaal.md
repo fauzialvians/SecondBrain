@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/070 Al-Maarij/عن اليمين وعن - 70-37#Teks ayat|Al-Ma'arij 70:37]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/وأصحاب الشمال ما - 56-41#Teks ayat|Al-Waqi'ah 56:41]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/إذ يتلقى المتلقيان - 50-17#Teks ayat|Qaf 50:17]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/لقد كان لسبإ - 34-15#Teks ayat|Saba 34:15]]"
 cssclasses:
   - arabic-note
 ---
@@ -77,6 +78,15 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 50:17:7](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A17%3A7%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/لقد كان لسبإ - 34-15#Teks ayat|Saba 34:15]]
+  - Bentuk ayat: `وَشِمَالٍ ۖ`
+  - Makna pada ayat: dan sebelah kiri
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine indefinite noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine indefinite noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 34:15:10](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A15%3A10%29)
 
 ## Pertanyaan terbuka
 

@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/فغفرنا له ذلك - 38-25#Teks ayat|Sad 38:25]]"
   - "[[03 Al-Quran/Ayat/038 Sad/وإن له عندنا - 38-40#Teks ayat|Sad 38:40]]"
   - "[[03 Al-Quran/Ayat/038 Sad/هذا ذكر وإن - 38-49#Teks ayat|Sad 38:49]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/لا يحل لك - 33-52#Teks ayat|Al-Ahzab 33:52]]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +69,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; N – accusative masculine noun ; اللام لام التوكيد ; اسم منصوب`
   - Sumber: [QAC 38:49:5](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A49%3A5%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/لا يحل لك - 33-52#Teks ayat|Al-Ahzab 33:52]]
+  - Bentuk ayat: `حُسْنُهُنَّ`
+  - Makna pada ayat: kebaikan/kecantikan mereka
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 3rd person feminine plural possessive pronoun ; اسم مرفوع و«هن» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُنَّ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 3rd person feminine plural possessive pronoun ; اسم مرفوع و«هن» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 33:52:15](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A52%3A15%29)
 
 ## Pertanyaan terbuka
 

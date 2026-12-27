@@ -9,6 +9,10 @@
 
 ## Peta
 
+### Juz 22
+
+- [[03 Al-Quran/Surah/033 Al-Ahzab|33 Al-Ahzab]] (ayat 31–73) · [[03 Al-Quran/Surah/034 Saba|34 Saba]] · [[03 Al-Quran/Surah/035 Fatir|35 Fatir]] · [[03 Al-Quran/Surah/036 Ya-Sin|36 Ya-Sin]] (ayat 1–27)
+
 ### Juz 23
 
 - [[03 Al-Quran/Surah/036 Ya-Sin|36 Ya-Sin]] (ayat 28–83) · [[03 Al-Quran/Surah/037 As-Saffat|37 As-Saffat]] · [[03 Al-Quran/Surah/038 Sad|38 Sad]] · [[03 Al-Quran/Surah/039 Az-Zumar|39 Az-Zumar]] (ayat 1–31)

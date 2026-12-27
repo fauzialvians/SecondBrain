@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/وسيق الذين كفروا - 39-71#Teks ayat|Az-Zumar 39:71]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/قالوا أولم تك - 40-50#Teks ayat|Ghafir 40:50]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/أوليس الذي خلق - 36-81#Teks ayat|Ya-Sin 36:81]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/وقال الذين كفروا - 34-3#Teks ayat|Saba 34:3]]"
 cssclasses:
   - arabic-note
 ---
@@ -129,6 +130,13 @@ cssclasses:
   - Fungsi gramatikal: ANS – answer particle ; حرف جواب
   - Morfologi QAC: `ANS – answer particle ; حرف جواب`
   - Sumber: [QAC 36:81:11](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A81%3A11%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/وقال الذين كفروا - 34-3#Teks ayat|Saba 34:3]]
+  - Bentuk ayat: `بَلَىٰ`
+  - Makna pada ayat: ya
+  - Fungsi gramatikal: ANS – answer particle ; حرف جواب
+  - Morfologi QAC: `ANS – answer particle ; حرف جواب`
+  - Sumber: [QAC 34:3:8](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A3%3A8%29)
 
 ## Pertanyaan terbuka
 

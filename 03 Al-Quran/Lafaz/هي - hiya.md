@@ -27,6 +27,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/لا الشمس ينبغي - 36-40#Teks ayat|Ya-Sin 36:40]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/وضرب لنا مثلا - 36-78#Teks ayat|Ya-Sin 36:78]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/فإنما هي زجرة - 37-19#Teks ayat|As-Saffat 37:19]]"
+  - "[[03 Al-Quran/Ayat/036 Ya-Sin/إنا جعلنا في - 36-8#Teks ayat|Ya-Sin 36:8]]"
 cssclasses:
   - arabic-note
 ---
@@ -212,6 +213,14 @@ cssclasses:
   - Fungsi gramatikal: PRON – 3rd person feminine singular personal pronoun ; ضمير منفصل
   - Morfologi QAC: `PRON – 3rd person feminine singular personal pronoun ; ضمير منفصل`
   - Sumber: [QAC 37:19:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A19%3A2%29)
+
+- [[03 Al-Quran/Ayat/036 Ya-Sin/إنا جعلنا في - 36-8#Teks ayat|Ya-Sin 36:8]]
+  - Bentuk ayat: `فَهِيَ`
+  - Makna pada ayat: lalu ia
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; PRON – 3rd person feminine singular personal pronoun ; الفاء عاطفة ; ضمير منفصل
+  - Imbuhan: `فَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; PRON – 3rd person feminine singular personal pronoun ; الفاء عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 36:8:6](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A8%3A6%29)
 
 ## Pertanyaan terbuka
 

@@ -23,6 +23,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/وشددنا ملكه وآتيناه - 38-20#Teks ayat|Sad 38:20]]"
   - "[[03 Al-Quran/Ayat/038 Sad/قال رب اغفر - 38-35#Teks ayat|Sad 38:35]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/خلقكم من نفس - 39-6#Teks ayat|Az-Zumar 39:6]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/يولج الليل في - 35-13#Teks ayat|Fatir 35:13]]"
 cssclasses:
   - arabic-note
 ---
@@ -186,6 +187,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 39:6:30](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A6%3A30%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/يولج الليل في - 35-13#Teks ayat|Fatir 35:13]]
+  - Bentuk ayat: `الْمُلْكُ ۚ`
+  - Makna pada ayat: kerajaan
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 35:13:20](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A13%3A20%29)
 
 ## Pertanyaan terbuka
 

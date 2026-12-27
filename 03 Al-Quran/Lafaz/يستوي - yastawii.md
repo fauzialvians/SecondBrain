@@ -9,6 +9,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/وما لكم ألا - 57-10#Teks ayat|Al-Hadid 57:10]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/وما يستوي الأعمى - 40-58#Teks ayat|Ghafir 40:58]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/أمن هو قانت - 39-9#Teks ayat|Az-Zumar 39:9]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/وما يستوي البحران - 35-12#Teks ayat|Fatir 35:12]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/وما يستوي الأعمى - 35-19#Teks ayat|Fatir 35:19]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/وما يستوي الأحياء - 35-22#Teks ayat|Fatir 35:22]]"
 cssclasses:
   - arabic-note
 ---
@@ -64,6 +67,27 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form VIII) imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular (form VIII) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 39:9:15](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A9%3A15%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/وما يستوي البحران - 35-12#Teks ayat|Fatir 35:12]]
+  - Bentuk ayat: `يَسْتَوِي`
+  - Makna pada ayat: sama
+  - Fungsi gramatikal: V – 3rd person masculine singular (form VIII) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form VIII) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 35:12:2](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A12%3A2%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/وما يستوي الأعمى - 35-19#Teks ayat|Fatir 35:19]]
+  - Bentuk ayat: `يَسْتَوِي`
+  - Makna pada ayat: sama
+  - Fungsi gramatikal: V – 3rd person masculine singular (form VIII) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form VIII) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 35:19:2](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A19%3A2%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/وما يستوي الأحياء - 35-22#Teks ayat|Fatir 35:22]]
+  - Bentuk ayat: `يَسْتَوِي`
+  - Makna pada ayat: sama
+  - Fungsi gramatikal: V – 3rd person masculine singular (form VIII) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form VIII) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 35:22:2](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A22%3A2%29)
 
 ## Pertanyaan terbuka
 

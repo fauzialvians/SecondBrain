@@ -6,6 +6,7 @@ part_of_speech: "partikel negatif (QAC POS NEG)"
 meaning: "supaya jangan"
 occurrences:
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/لكيلا تأسوا على - 57-23#Teks ayat|Al-Hadid 57:23]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي إنا - 33-50#Teks ayat|Al-Ahzab 33:50]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `لِّ` (segmen QAC PRP)
   - Morfologi QAC: `PRP – prefixed particle of purpose lām ; NEG – negative particle ; اللام لام التعليل ; حرف نفي`
   - Sumber: [QAC 57:23:1](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A23%3A1%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي إنا - 33-50#Teks ayat|Al-Ahzab 33:50]]
+  - Bentuk ayat: `لِكَيْلَا`
+  - Makna pada ayat: supaya tidak
+  - Fungsi gramatikal: PRP – prefixed particle of purpose lām ; NEG – negative particle ; اللام لام التعليل ; حرف نفي
+  - Imbuhan: `لِ` (segmen QAC PRP)
+  - Morfologi QAC: `PRP – prefixed particle of purpose lām ; NEG – negative particle ; اللام لام التعليل ; حرف نفي`
+  - Sumber: [QAC 33:50:54](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A50%3A54%29)
 
 ## Pertanyaan terbuka
 

@@ -33,6 +33,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/وجعلنا فيها جنات - 36-34#Teks ayat|Ya-Sin 36:34]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/في جنات النعيم - 37-43#Teks ayat|As-Saffat 37:43]]"
   - "[[03 Al-Quran/Ayat/038 Sad/جنات عدن مفتحة - 38-50#Teks ayat|Sad 38:50]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/جنات عدن يدخلونها - 35-33#Teks ayat|Fatir 35:33]]"
 cssclasses:
   - arabic-note
 ---
@@ -286,6 +287,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative feminine plural noun → Garden of Eden ; اسم منصوب
   - Morfologi QAC: `N – accusative feminine plural noun → Garden of Eden ; اسم منصوب`
   - Sumber: [QAC 38:50:1](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A50%3A1%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/جنات عدن يدخلونها - 35-33#Teks ayat|Fatir 35:33]]
+  - Bentuk ayat: `جَنَّاتُ`
+  - Makna pada ayat: sorga
+  - Fungsi gramatikal: N – nominative feminine plural noun → Garden of Eden ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine plural noun → Garden of Eden ; اسم مرفوع`
+  - Sumber: [QAC 35:33:1](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A33%3A1%29)
 
 ## Pertanyaan terbuka
 

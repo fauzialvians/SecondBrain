@@ -1,0 +1,48 @@
+---
+type: quran-lexeme
+lemma: "تَرَكَ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/ترك|ترك]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "Dia meninggalkan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/035 Fatir/ولو يؤاخذ الله - 35-45#Teks ayat|Fatir 35:45]]"
+cssclasses:
+  - arabic-note
+---
+
+# تَرَكَ — taraka
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** تَرَكَ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/ترك|ترك]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** Dia meninggalkan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** تَرَكَ  
+**Transliterasi:** taraka  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/ترك|ترك]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/035 Fatir/ولو يؤاخذ الله - 35-45#Teks ayat|Fatir 35:45]]
+  - Bentuk ayat: `تَرَكَ`
+  - Makna pada ayat: Dia meninggalkan
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 35:45:8](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A45%3A8%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/ترك|ترك]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

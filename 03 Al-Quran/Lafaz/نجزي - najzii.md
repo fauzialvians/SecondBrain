@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/كذلك نجزي المحسنين - 37-110#Teks ayat|As-Saffat 37:110]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/إنا كذلك نجزي - 37-121#Teks ayat|As-Saffat 37:121]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/إنا كذلك نجزي - 37-131#Teks ayat|As-Saffat 37:131]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/والذين كفروا لهم - 35-36#Teks ayat|Fatir 35:36]]"
 cssclasses:
   - arabic-note
 ---
@@ -106,6 +107,13 @@ cssclasses:
   - Fungsi gramatikal: V – 1st person plural imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 1st person plural imperfect verb ; فعل مضارع`
   - Sumber: [QAC 37:131:3](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A131%3A3%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/والذين كفروا لهم - 35-36#Teks ayat|Fatir 35:36]]
+  - Bentuk ayat: `نَجْزِي`
+  - Makna pada ayat: Kami memberi balasan
+  - Fungsi gramatikal: V – 1st person plural imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 1st person plural imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 35:36:16](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A36%3A16%29)
 
 ## Pertanyaan terbuka
 

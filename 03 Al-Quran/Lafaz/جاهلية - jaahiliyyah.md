@@ -6,6 +6,7 @@ part_of_speech: "nama khusus (QAC POS PN)"
 meaning: "jahiliyah"
 occurrences:
   - "[[03 Al-Quran/Ayat/048 Al-Fath/إذ جعل الذين - 48-26#Teks ayat|Al-Fath 48:26]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وقرن في بيوتكن - 33-33#Teks ayat|Al-Ahzab 33:33]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `PN – genitive feminine proper noun → Al-Jahiliyah ; اسم علم مجرور`
   - Sumber: [QAC 48:26:9](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A26%3A9%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/وقرن في بيوتكن - 33-33#Teks ayat|Al-Ahzab 33:33]]
+  - Bentuk ayat: `الْجَاهِلِيَّةِ`
+  - Makna pada ayat: orang-orang jahiliyah
+  - Fungsi gramatikal: PN – genitive feminine proper noun → Al-Jahiliyah ; اسم علم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `PN – genitive feminine proper noun → Al-Jahiliyah ; اسم علم مجرور`
+  - Sumber: [QAC 33:33:7](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A33%3A7%29)
 
 ## Pertanyaan terbuka
 

@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/الذين آمنوا بآياتنا - 43-69#Teks ayat|Az-Zukhruf 43:69]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/ومن أحسن قولا - 41-33#Teks ayat|Fussilat 41:33]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/وأمرت لأن أكون - 39-12#Teks ayat|Az-Zumar 39:12]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/إن المسلمين والمسلمات - 33-35#Teks ayat|Al-Ahzab 33:35]]"
 cssclasses:
   - arabic-note
 ---
@@ -85,6 +86,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `PN – genitive masculine plural (form IV) active participle → Islam ; اسم علم مجرور`
   - Sumber: [QAC 39:12:5](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A12%3A5%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/إن المسلمين والمسلمات - 33-35#Teks ayat|Al-Ahzab 33:35]]
+  - Bentuk ayat: `الْمُسْلِمِينَ`
+  - Makna pada ayat: laki-laki muslim
+  - Fungsi gramatikal: PN – accusative masculine plural (form IV) active participle → Islam ; اسم علم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `PN – accusative masculine plural (form IV) active participle → Islam ; اسم علم منصوب`
+  - Sumber: [QAC 33:35:2](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A35%3A2%29)
 
 ## Pertanyaan terbuka
 

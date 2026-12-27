@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "dua lautan"
 occurrences:
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/مرج البحرين يلتقيان - 55-19#Teks ayat|Ar-Rahman 55:19]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/وما يستوي البحران - 35-12#Teks ayat|Fatir 35:12]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine dual noun ; اسم منصوب`
   - Sumber: [QAC 55:19:2](https://corpus.quran.com/wordmorphology.jsp?location=%2855%3A19%3A2%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/وما يستوي البحران - 35-12#Teks ayat|Fatir 35:12]]
+  - Bentuk ayat: `الْبَحْرَانِ`
+  - Makna pada ayat: dua laut
+  - Fungsi gramatikal: N – nominative masculine dual noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine dual noun ; اسم مرفوع`
+  - Sumber: [QAC 35:12:3](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A12%3A3%29)
 
 ## Pertanyaan terbuka
 

@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/أفرأيت من اتخذ - 45-23#Teks ayat|Al-Jathiyah 45:23]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/الذين يجادلون في - 40-35#Teks ayat|Ghafir 40:35]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/إذ جاء ربه - 37-84#Teks ayat|As-Saffat 37:84]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا نساء النبي لستن - 33-32#Teks ayat|Al-Ahzab 33:32]]"
 cssclasses:
   - arabic-note
 ---
@@ -99,6 +100,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine singular indefinite noun → Heart ; جار ومجرور`
   - Sumber: [QAC 37:84:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A84%3A4%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يا نساء النبي لستن - 33-32#Teks ayat|Al-Ahzab 33:32]]
+  - Bentuk ayat: `قَلْبِهِ`
+  - Makna pada ayat: hatinya
+  - Fungsi gramatikal: N – genitive feminine singular noun → Heart ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine singular noun → Heart ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 33:32:15](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A32%3A15%29)
 
 ## Pertanyaan terbuka
 

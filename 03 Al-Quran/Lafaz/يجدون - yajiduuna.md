@@ -7,6 +7,7 @@ meaning: "mendapati/menaruh"
 occurrences:
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/والذين تبوءوا الدار - 59-9#Teks ayat|Al-Hashr 59:9]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/ولو قاتلكم الذين - 48-22#Teks ayat|Al-Fath 48:22]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/خالدين فيها أبدا - 33-65#Teks ayat|Al-Ahzab 33:65]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 48:22:9](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A22%3A9%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/خالدين فيها أبدا - 33-65#Teks ayat|Al-Ahzab 33:65]]
+  - Bentuk ayat: `يَجِدُونَ`
+  - Makna pada ayat: mereka mengambil/mendapatkan
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 33:65:5](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A65%3A5%29)
 
 ## Pertanyaan terbuka
 

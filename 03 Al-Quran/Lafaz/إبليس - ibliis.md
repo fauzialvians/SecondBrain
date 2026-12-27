@@ -7,6 +7,7 @@ meaning: "Iblis"
 occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/إلا إبليس استكبر - 38-74#Teks ayat|Sad 38:74]]"
   - "[[03 Al-Quran/Ayat/038 Sad/قال يا إبليس ما - 38-75#Teks ayat|Sad 38:75]]"
+  - "[[03 Al-Quran/Ayat/034 Saba/ولقد صدق عليهم - 34-20#Teks ayat|Saba 34:20]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,13 @@ cssclasses:
   - Imbuhan: `يَا` (segmen QAC VOC)
   - Morfologi QAC: `VOC – prefixed vocative particle ya ; PN – nominative masculine proper noun → Iblis ; أداة نداء ; اسم علم مرفوع`
   - Sumber: [QAC 38:75:2](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A75%3A2%29)
+
+- [[03 Al-Quran/Ayat/034 Saba/ولقد صدق عليهم - 34-20#Teks ayat|Saba 34:20]]
+  - Bentuk ayat: `إِبْلِيسُ`
+  - Makna pada ayat: iblis
+  - Fungsi gramatikal: PN – nominative masculine proper noun → Iblis ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative masculine proper noun → Iblis ; اسم علم مرفوع`
+  - Sumber: [QAC 34:20:4](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A20%3A4%29)
 
 ## Pertanyaan terbuka
 

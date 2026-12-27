@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/052 At-Tur/۞ ويطوف عليهم غلمان - 52-24#Teks ayat|At-Tur 52:24]]"
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/يخرج منهما اللؤلؤ - 55-22#Teks ayat|Ar-Rahman 55:22]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/كأمثال اللؤلؤ المكنون - 56-23#Teks ayat|Al-Waqi'ah 56:23]]"
+  - "[[03 Al-Quran/Ayat/035 Fatir/جنات عدن يدخلونها - 35-33#Teks ayat|Fatir 35:33]]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +69,15 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun → Pearl ; اسم مجرور`
   - Sumber: [QAC 56:23:2](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A23%3A2%29)
+
+- [[03 Al-Quran/Ayat/035 Fatir/جنات عدن يدخلونها - 35-33#Teks ayat|Fatir 35:33]]
+  - Bentuk ayat: `وَلُؤْلُؤًا ۖ`
+  - Makna pada ayat: dan mutiara
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun → Pearl ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun → Pearl ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 35:33:10](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A33%3A10%29)
 
 ## Pertanyaan terbuka
 
