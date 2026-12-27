@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/092 Al-Layl/إلا ابتغاء وجه - 92-20#Teks ayat|Al-Layl 92:20]]"
   - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها الذين آمنوا - 60-1#Teks ayat|Al-Mumtahanah 60:1]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/ثم قفينا على - 57-27#Teks ayat|Al-Hadid 57:27]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/ومن آياته منامكم - 30-23#Teks ayat|Ar-Rum 30:23]]"
 cssclasses:
   - arabic-note
 ---
@@ -57,6 +58,15 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine (form VIII) verbal noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine (form VIII) verbal noun ; اسم منصوب`
   - Sumber: [QAC 57:27:25](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A27%3A25%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/ومن آياته منامكم - 30-23#Teks ayat|Ar-Rum 30:23]]
+  - Bentuk ayat: `وَابْتِغَاؤُكُم`
+  - Makna pada ayat: dan usaha pencarianmu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine (form VIII) verbal noun ; PRON – 2nd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `كُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine (form VIII) verbal noun ; PRON – 2nd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 30:23:6](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A23%3A6%29)
 
 ## Pertanyaan terbuka
 

@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/058 Al-Mujadila/لا تجد قوما - 58-22#Teks ayat|Al-Mujadila 58:22]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/فلما جاءهم بالحق - 40-25#Teks ayat|Ghafir 40:25]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/لا جناح عليهن - 33-55#Teks ayat|Al-Ahzab 33:55]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ما جعل الله - 33-4#Teks ayat|Al-Ahzab 33:4]]"
 cssclasses:
   - arabic-note
 ---
@@ -74,6 +75,15 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
   - Sumber: [QAC 33:55:14](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A55%3A14%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/ما جعل الله - 33-4#Teks ayat|Al-Ahzab 33:4]]
+  - Bentuk ayat: `أَبْنَاءَكُمْ ۚ`
+  - Makna pada ayat: anak-anak laki-laki kalian
+  - Fungsi gramatikal: N – accusative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 33:4:19](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A4%3A19%29)
 
 ## Pertanyaan terbuka
 

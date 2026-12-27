@@ -7,6 +7,7 @@ meaning: "tempat-tempat tinggal"
 occurrences:
   - "[[03 Al-Quran/Ayat/061 As-Saf/يغفر لكم ذنوبكم - 61-12#Teks ayat|As-Saf 61:12]]"
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/تدمر كل شيء - 46-25#Teks ayat|Al-Ahqaf 46:25]]"
+  - "[[03 Al-Quran/Ayat/032 As-Sajdah/أولم يهد لهم - 32-26#Teks ayat|As-Sajdah 32:26]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 46:25:10](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A25%3A10%29)
+
+- [[03 Al-Quran/Ayat/032 As-Sajdah/أولم يهد لهم - 32-26#Teks ayat|As-Sajdah 32:26]]
+  - Bentuk ayat: `مَسَاكِنِهِمْ ۚ`
+  - Makna pada ayat: tempat-tempat kediaman mereka
+  - Fungsi gramatikal: N – genitive masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 32:26:12](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A26%3A12%29)
 
 ## Pertanyaan terbuka
 

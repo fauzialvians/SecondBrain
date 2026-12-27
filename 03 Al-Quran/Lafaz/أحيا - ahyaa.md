@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/053 An-Najm/وأنه هو أمات - 53-44#Teks ayat|An-Najm 53:44]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/واختلاف الليل والنهار - 45-5#Teks ayat|Al-Jathiyah 45:5]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/ومن آياته أنك - 41-39#Teks ayat|Fussilat 41:39]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ولئن سألتهم من - 29-63#Teks ayat|Al-Ankabut 29:63]]"
 cssclasses:
   - arabic-note
 ---
@@ -60,6 +61,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; PRON – 3rd person feminine singular object pronoun ; فعل ماض و«ها» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 41:39:15](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A39%3A15%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/ولئن سألتهم من - 29-63#Teks ayat|Al-Ankabut 29:63]]
+  - Bentuk ayat: `فَأَحْيَا`
+  - Makna pada ayat: lalu menghidupkan
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular (form IV) perfect verb ; الفاء عاطفة ; فعل ماض
+  - Imbuhan: `فَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular (form IV) perfect verb ; الفاء عاطفة ; فعل ماض`
+  - Sumber: [QAC 29:63:8](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A63%3A8%29)
 
 ## Pertanyaan terbuka
 

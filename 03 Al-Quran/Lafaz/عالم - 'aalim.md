@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/قل اللهم فاطر - 39-46#Teks ayat|Az-Zumar 39:46]]"
   - "[[03 Al-Quran/Ayat/034 Saba/وقال الذين كفروا - 34-3#Teks ayat|Saba 34:3]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/إن الله عالم - 35-38#Teks ayat|Fatir 35:38]]"
+  - "[[03 Al-Quran/Ayat/032 As-Sajdah/ذلك عالم الغيب - 32-6#Teks ayat|As-Sajdah 32:6]]"
 cssclasses:
   - arabic-note
 ---
@@ -88,6 +89,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine active participle ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine active participle ; اسم مرفوع`
   - Sumber: [QAC 35:38:3](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A38%3A3%29)
+
+- [[03 Al-Quran/Ayat/032 As-Sajdah/ذلك عالم الغيب - 32-6#Teks ayat|As-Sajdah 32:6]]
+  - Bentuk ayat: `عَالِمُ`
+  - Makna pada ayat: yang mengetahui
+  - Fungsi gramatikal: N – nominative masculine active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine active participle ; اسم مرفوع`
+  - Sumber: [QAC 32:6:2](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A6%3A2%29)
 
 ## Pertanyaan terbuka
 

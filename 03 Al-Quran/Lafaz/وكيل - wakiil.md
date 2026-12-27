@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/إنا أنزلنا عليك - 39-41#Teks ayat|Az-Zumar 39:41]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/الله خالق كل - 39-62#Teks ayat|Az-Zumar 39:62]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ولا تطع الكافرين - 33-48#Teks ayat|Al-Ahzab 33:48]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وتوكل على الله - 33-3#Teks ayat|Al-Ahzab 33:3]]"
 cssclasses:
   - arabic-note
 ---
@@ -79,6 +80,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 33:48:12](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A48%3A12%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/وتوكل على الله - 33-3#Teks ayat|Al-Ahzab 33:3]]
+  - Bentuk ayat: `وَكِيلًا`
+  - Makna pada ayat: tempat mempercayakan diri/pemelihara
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 33:3:6](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A3%3A6%29)
 
 ## Pertanyaan terbuka
 

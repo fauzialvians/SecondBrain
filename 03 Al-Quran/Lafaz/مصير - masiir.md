@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/فلذلك فادع واستقم - 42-15#Teks ayat|Ash-Shuraa 42:15]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/غافر الذنب وقابل - 40-3#Teks ayat|Ghafir 40:3]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/ولا تزر وازرة - 35-18#Teks ayat|Fatir 35:18]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/ووصينا الإنسان بوالديه - 31-14#Teks ayat|Luqman 31:14]]"
 cssclasses:
   - arabic-note
 ---
@@ -140,6 +141,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative noun ; اسم مرفوع`
   - Sumber: [QAC 35:18:34](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A18%3A34%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/ووصينا الإنسان بوالديه - 31-14#Teks ayat|Luqman 31:14]]
+  - Bentuk ayat: `الْمَصِيرُ`
+  - Makna pada ayat: tempat kembali
+  - Fungsi gramatikal: N – nominative noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative noun ; اسم مرفوع`
+  - Sumber: [QAC 31:14:17](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A14%3A17%29)
 
 ## Pertanyaan terbuka
 

@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وما أصابكم من - 42-30#Teks ayat|Ash-Shuraa 42:30]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وخلق الله السماوات - 45-22#Teks ayat|Al-Jathiyah 45:22]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/اليوم تجزى كل - 40-17#Teks ayat|Ghafir 40:17]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/ظهر الفساد في - 30-41#Teks ayat|Ar-Rum 30:41]]"
 cssclasses:
   - arabic-note
 ---
@@ -64,6 +65,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 40:17:6](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A17%3A6%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/ظهر الفساد في - 30-41#Teks ayat|Ar-Rum 30:41]]
+  - Bentuk ayat: `كَسَبَتْ`
+  - Makna pada ayat: perbuatan
+  - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 30:41:7](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A41%3A7%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "mereka menzalimi"
 occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/إنما السبيل على - 42-42#Teks ayat|Ash-Shuraa 42:42]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/أولم يسيروا في - 30-9#Teks ayat|Ar-Rum 30:9]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 42:42:5](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A42%3A5%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/أولم يسيروا في - 30-9#Teks ayat|Ar-Rum 30:9]]
+  - Bentuk ayat: `يَظْلِمُونَ`
+  - Makna pada ayat: mereka menganiaya
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 30:9:32](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A9%3A32%29)
 
 ## Pertanyaan terbuka
 

@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/أهم خير أم - 44-37#Teks ayat|Ad-Dukhan 44:37]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/ألم يروا كم - 36-31#Teks ayat|Ya-Sin 36:31]]"
   - "[[03 Al-Quran/Ayat/038 Sad/كم أهلكنا من - 38-3#Teks ayat|Sad 38:3]]"
+  - "[[03 Al-Quran/Ayat/032 As-Sajdah/أولم يهد لهم - 32-26#Teks ayat|As-Sajdah 32:26]]"
 cssclasses:
   - arabic-note
 ---
@@ -106,6 +107,14 @@ cssclasses:
   - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 38:3:2](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A3%3A2%29)
+
+- [[03 Al-Quran/Ayat/032 As-Sajdah/أولم يهد لهم - 32-26#Teks ayat|As-Sajdah 32:26]]
+  - Bentuk ayat: `أَهْلَكْنَا`
+  - Makna pada ayat: telah Kami binasakan
+  - Fungsi gramatikal: V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 32:26:5](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A26%3A5%29)
 
 ## Pertanyaan terbuka
 

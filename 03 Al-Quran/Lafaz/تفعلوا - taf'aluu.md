@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kalian kerjakan"
 occurrences:
   - "[[03 Al-Quran/Ayat/058 Al-Mujadila/أأشفقتم أن تقدموا - 58-13#Teks ayat|Al-Mujadila 58:13]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/النبي أولى بالمؤمنين - 33-6#Teks ayat|Al-Ahzab 33:6]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `وا۟` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 58:13:10](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A13%3A10%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/النبي أولى بالمؤمنين - 33-6#Teks ayat|Al-Ahzab 33:6]]
+  - Bentuk ayat: `تَفْعَلُوا`
+  - Makna pada ayat: kalian kerjakan
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 33:6:21](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A6%3A21%29)
 
 ## Pertanyaan terbuka
 

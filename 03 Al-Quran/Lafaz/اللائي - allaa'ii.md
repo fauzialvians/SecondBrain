@@ -7,6 +7,7 @@ meaning: "yang (ibu-ibu)"
 occurrences:
   - "[[03 Al-Quran/Ayat/058 Al-Mujadila/الذين يظاهرون منكم - 58-2#Teks ayat|Al-Mujadila 58:2]]"
   - "[[03 Al-Quran/Ayat/065 At-Talaq/واللائي يئسن من - 65-4#Teks ayat|At-Talaq 65:4]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ما جعل الله - 33-4#Teks ayat|Al-Ahzab 33:4]]"
 cssclasses:
   - arabic-note
 ---
@@ -57,6 +58,13 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – feminine plural relative pronoun ; الواو عاطفة ; اسم موصول`
   - Sumber: [QAC 65:4:12](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A4%3A12%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/ما جعل الله - 33-4#Teks ayat|Al-Ahzab 33:4]]
+  - Bentuk ayat: `اللَّائِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – feminine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – feminine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 33:4:12](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A4%3A12%29)
 
 ## Pertanyaan terbuka
 

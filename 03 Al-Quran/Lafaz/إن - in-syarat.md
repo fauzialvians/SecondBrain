@@ -105,6 +105,18 @@ occurrences:
   - "[[03 Al-Quran/Ayat/035 Fatir/وأقسموا بالله جهد - 35-42#Teks ayat|Fatir 35:42]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/قالوا إنا تطيرنا - 36-18#Teks ayat|Ya-Sin 36:18]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/أأتخذ من دونه - 36-23#Teks ayat|Ya-Sin 36:23]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/وإذا أذقنا الناس - 30-36#Teks ayat|Ar-Rum 30:36]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/وإن كانوا من - 30-49#Teks ayat|Ar-Rum 30:49]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/وإن جاهداك على - 31-15#Teks ayat|Luqman 31:15]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/يا بني إنها إن - 31-16#Teks ayat|Luqman 31:16]]"
+  - "[[03 Al-Quran/Ayat/032 As-Sajdah/ويقولون متى هذا - 32-28#Teks ayat|As-Sajdah 32:28]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ادعوهم لآبائهم هو - 33-5#Teks ayat|Al-Ahzab 33:5]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/قل لن ينفعكم - 33-16#Teks ayat|Al-Ahzab 33:16]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/قل من ذا - 33-17#Teks ayat|Al-Ahzab 33:17]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يحسبون الأحزاب لم - 33-20#Teks ayat|Al-Ahzab 33:20]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ليجزي الله الصادقين - 33-24#Teks ayat|Al-Ahzab 33:24]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي قل - 33-28#Teks ayat|Al-Ahzab 33:28]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وإن كنتن تردن - 33-29#Teks ayat|Al-Ahzab 33:29]]"
 cssclasses:
   - arabic-note
 ---
@@ -972,6 +984,96 @@ cssclasses:
   - Fungsi gramatikal: COND – conditional particle ; حرف شرط
   - Morfologi QAC: `COND – conditional particle ; حرف شرط`
   - Sumber: [QAC 36:23:5](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A23%3A5%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/وإذا أذقنا الناس - 30-36#Teks ayat|Ar-Rum 30:36]]
+  - Bentuk ayat: `وَإِن`
+  - Makna pada ayat: dan jika
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط`
+  - Sumber: [QAC 30:36:7](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A36%3A7%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/وإن كانوا من - 30-49#Teks ayat|Ar-Rum 30:49]]
+  - Bentuk ayat: `وَإِن`
+  - Makna pada ayat: dan sesungguhnya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط`
+  - Sumber: [QAC 30:49:1](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A49%3A1%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/وإن جاهداك على - 31-15#Teks ayat|Luqman 31:15]]
+  - Bentuk ayat: `وَإِن`
+  - Makna pada ayat: dan jika
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط`
+  - Sumber: [QAC 31:15:1](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A15%3A1%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/يا بني إنها إن - 31-16#Teks ayat|Luqman 31:16]]
+  - Bentuk ayat: `إِن`
+  - Makna pada ayat: jika
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 31:16:3](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A16%3A3%29)
+
+- [[03 Al-Quran/Ayat/032 As-Sajdah/ويقولون متى هذا - 32-28#Teks ayat|As-Sajdah 32:28]]
+  - Bentuk ayat: `إِن`
+  - Makna pada ayat: jika
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 32:28:5](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A28%3A5%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/ادعوهم لآبائهم هو - 33-5#Teks ayat|Al-Ahzab 33:5]]
+  - Bentuk ayat: `فَإِن`
+  - Makna pada ayat: maka jika
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional particle ; الفاء استئنافية ; حرف شرط
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional particle ; الفاء استئنافية ; حرف شرط`
+  - Sumber: [QAC 33:5:7](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A5%3A7%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/قل لن ينفعكم - 33-16#Teks ayat|Al-Ahzab 33:16]]
+  - Bentuk ayat: `إِن`
+  - Makna pada ayat: jika
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 33:16:5](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A16%3A5%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/قل من ذا - 33-17#Teks ayat|Al-Ahzab 33:17]]
+  - Bentuk ayat: `إِنْ`
+  - Makna pada ayat: jika
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 33:17:8](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A17%3A8%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يحسبون الأحزاب لم - 33-20#Teks ayat|Al-Ahzab 33:20]]
+  - Bentuk ayat: `وَإِن`
+  - Makna pada ayat: dan jika
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط`
+  - Sumber: [QAC 33:20:5](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A20%3A5%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/ليجزي الله الصادقين - 33-24#Teks ayat|Al-Ahzab 33:24]]
+  - Bentuk ayat: `إِن`
+  - Makna pada ayat: jika
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 33:24:7](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A24%3A7%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي قل - 33-28#Teks ayat|Al-Ahzab 33:28]]
+  - Bentuk ayat: `إِن`
+  - Makna pada ayat: jika
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 33:28:5](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A28%3A5%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/وإن كنتن تردن - 33-29#Teks ayat|Al-Ahzab 33:29]]
+  - Bentuk ayat: `وَإِن`
+  - Makna pada ayat: dan jika
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط`
+  - Sumber: [QAC 33:29:1](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A29%3A1%29)
 
 ## Pertanyaan terbuka
 

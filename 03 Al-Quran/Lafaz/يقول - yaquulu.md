@@ -26,6 +26,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/يقول أإنك لمن - 37-52#Teks ayat|As-Saffat 37:52]]"
   - "[[03 Al-Quran/Ayat/034 Saba/وقال الذين كفروا - 34-31#Teks ayat|Saba 34:31]]"
   - "[[03 Al-Quran/Ayat/034 Saba/ويوم يحشرهم جميعا - 34-40#Teks ayat|Saba 34:40]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/يوم يغشاهم العذاب - 29-55#Teks ayat|Al-Ankabut 29:55]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/ولقد ضربنا للناس - 30-58#Teks ayat|Ar-Rum 30:58]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ما جعل الله - 33-4#Teks ayat|Al-Ahzab 33:4]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وإذ يقول المنافقون - 33-12#Teks ayat|Al-Ahzab 33:12]]"
 cssclasses:
   - arabic-note
 ---
@@ -212,6 +216,37 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 34:40:5](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A40%3A5%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/يوم يغشاهم العذاب - 29-55#Teks ayat|Al-Ankabut 29:55]]
+  - Bentuk ayat: `وَيَقُولُ`
+  - Makna pada ayat: dan (Allah) berkata
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb ; الواو عاطفة ; فعل مضارع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb ; الواو عاطفة ; فعل مضارع`
+  - Sumber: [QAC 29:55:9](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A55%3A9%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/ولقد ضربنا للناس - 30-58#Teks ayat|Ar-Rum 30:58]]
+  - Bentuk ayat: `لَّيَقُولَنَّ`
+  - Makna pada ayat: pasti akan berkata
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; V – 3rd person masculine singular imperfect verb ; EMPH – emphatic suffix nūn ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد
+  - Imbuhan: `لَّ` (penanda taukid), `نَّ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 3rd person masculine singular imperfect verb ; EMPH – emphatic suffix nūn ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد`
+  - Sumber: [QAC 30:58:13](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A58%3A13%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/ما جعل الله - 33-4#Teks ayat|Al-Ahzab 33:4]]
+  - Bentuk ayat: `يَقُولُ`
+  - Makna pada ayat: mengatakan
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 33:4:24](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A4%3A24%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/وإذ يقول المنافقون - 33-12#Teks ayat|Al-Ahzab 33:12]]
+  - Bentuk ayat: `يَقُولُ`
+  - Makna pada ayat: berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 33:12:2](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A12%3A2%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "Aku penuhi"
 occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/لأملأن جهنم منك - 38-85#Teks ayat|Sad 38:85]]"
+  - "[[03 Al-Quran/Ayat/032 As-Sajdah/ولو شئنا لآتينا - 32-13#Teks ayat|As-Sajdah 32:13]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 1st person singular imperfect verb ; EMPH – emphatic suffix nūn ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد`
   - Sumber: [QAC 38:85:1](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A85%3A1%29)
+
+- [[03 Al-Quran/Ayat/032 As-Sajdah/ولو شئنا لآتينا - 32-13#Teks ayat|As-Sajdah 32:13]]
+  - Bentuk ayat: `لَأَمْلَأَنَّ`
+  - Makna pada ayat: sungguh akan Aku penuhi
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; V – 1st person singular imperfect verb ; EMPH – emphatic suffix nūn ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد
+  - Imbuhan: `لَ` (penanda taukid), `نَّ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 1st person singular imperfect verb ; EMPH – emphatic suffix nūn ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد`
+  - Sumber: [QAC 32:13:11](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A13%3A11%29)
 
 ## Pertanyaan terbuka
 

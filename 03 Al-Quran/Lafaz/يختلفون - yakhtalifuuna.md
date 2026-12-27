@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وآتيناهم بينات من - 45-17#Teks ayat|Al-Jathiyah 45:17]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/قل اللهم فاطر - 39-46#Teks ayat|Az-Zumar 39:46]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/ألا لله الدين - 39-3#Teks ayat|Az-Zumar 39:3]]"
+  - "[[03 Al-Quran/Ayat/032 As-Sajdah/إن ربك هو - 32-25#Teks ayat|As-Sajdah 32:25]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 39:3:25](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A3%3A25%29)
+
+- [[03 Al-Quran/Ayat/032 As-Sajdah/إن ربك هو - 32-25#Teks ayat|As-Sajdah 32:25]]
+  - Bentuk ayat: `يَخْتَلِفُونَ`
+  - Makna pada ayat: mereka perselisihkan
+  - Fungsi gramatikal: V – 3rd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 32:25:11](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A25%3A11%29)
 
 ## Pertanyaan terbuka
 

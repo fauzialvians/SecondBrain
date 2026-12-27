@@ -1,0 +1,48 @@
+---
+type: quran-lexeme
+lemma: "سَبْعَة"
+root: "[[03 Al-Quran/Akar Kata/Referensi/سبع|سبع]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "tujuh"
+occurrences:
+  - "[[03 Al-Quran/Ayat/031 Luqman/ولو أنما في - 31-27#Teks ayat|Luqman 31:27]]"
+cssclasses:
+  - arabic-note
+---
+
+# سَبْعَة — sab'ah
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** سَبْعَة
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/سبع|سبع]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** tujuh
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** سَبْعَة  
+**Transliterasi:** sab'ah  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/سبع|سبع]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/031 Luqman/ولو أنما في - 31-27#Teks ayat|Luqman 31:27]]
+  - Bentuk ayat: `سَبْعَةُ`
+  - Makna pada ayat: tujuh
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 31:27:12](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A27%3A12%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/سبع|سبع]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

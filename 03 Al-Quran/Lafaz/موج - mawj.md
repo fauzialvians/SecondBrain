@@ -1,0 +1,49 @@
+---
+type: quran-lexeme
+lemma: "مَوْج"
+root: "[[03 Al-Quran/Akar Kata/Referensi/موج|موج]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "gelombang"
+occurrences:
+  - "[[03 Al-Quran/Ayat/031 Luqman/وإذا غشيهم موج - 31-32#Teks ayat|Luqman 31:32]]"
+cssclasses:
+  - arabic-note
+---
+
+# مَوْج — mawj
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** مَوْج
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/موج|موج]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** gelombang
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** مَوْج  
+**Transliterasi:** mawj  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/موج|موج]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/031 Luqman/وإذا غشيهم موج - 31-32#Teks ayat|Luqman 31:32]]
+  - Bentuk ayat: `مَّوْجٌ`
+  - Makna pada ayat: gelombang
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 31:32:3](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A32%3A3%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/موج|موج]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

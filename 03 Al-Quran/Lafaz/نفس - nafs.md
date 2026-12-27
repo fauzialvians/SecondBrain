@@ -41,6 +41,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/035 Fatir/أفمن زين له - 35-8#Teks ayat|Fatir 35:8]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/ولا تزر وازرة - 35-18#Teks ayat|Fatir 35:18]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/ثم أورثنا الكتاب - 35-32#Teks ayat|Fatir 35:32]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/كل نفس ذائقة - 29-57#Teks ayat|Al-Ankabut 29:57]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/ولقد آتينا لقمان - 31-12#Teks ayat|Luqman 31:12]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/ما خلقكم ولا - 31-28#Teks ayat|Luqman 31:28]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/إن الله عنده - 31-34#Teks ayat|Luqman 31:34]]"
+  - "[[03 Al-Quran/Ayat/032 As-Sajdah/ولو شئنا لآتينا - 32-13#Teks ayat|As-Sajdah 32:13]]"
+  - "[[03 Al-Quran/Ayat/032 As-Sajdah/فلا تعلم نفس - 32-17#Teks ayat|As-Sajdah 32:17]]"
 cssclasses:
   - arabic-note
 ---
@@ -383,6 +389,64 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `P – prefixed preposition lām ; N – genitive feminine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 35:32:10](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A32%3A10%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/كل نفس ذائقة - 29-57#Teks ayat|Al-Ankabut 29:57]]
+  - Bentuk ayat: `نَفْسٍ`
+  - Makna pada ayat: yang berjiwa
+  - Fungsi gramatikal: N – genitive feminine singular indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine singular indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 29:57:2](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A57%3A2%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/ولقد آتينا لقمان - 31-12#Teks ayat|Luqman 31:12]]
+  - Bentuk ayat: `لِنَفْسِهِ ۖ`
+  - Makna pada ayat: untuk dirinya sendiri
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive feminine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `لِ` (huruf jar prefiks), `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive feminine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 31:12:12](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A12%3A12%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/ما خلقكم ولا - 31-28#Teks ayat|Luqman 31:28]]
+  - Bentuk ayat: `كَنَفْسٍ`
+  - Makna pada ayat: seperti jiwa
+  - Fungsi gramatikal: P – prefixed preposition ka ; N – genitive feminine singular indefinite noun ; جار ومجرور
+  - Imbuhan: `كَ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition ka ; N – genitive feminine singular indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 31:28:6](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A28%3A6%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/إن الله عنده - 31-34#Teks ayat|Luqman 31:34]]
+  - Bentuk ayat: `نَفْسٌ`
+  - Makna pada ayat: jiwa/seorang
+  - Fungsi gramatikal: N – nominative feminine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative feminine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 31:34:14](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A34%3A14%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/إن الله عنده - 31-34#Teks ayat|Luqman 31:34]]
+  - Bentuk ayat: `نَفْسٌ`
+  - Makna pada ayat: jiwa/seorang
+  - Fungsi gramatikal: N – nominative feminine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative feminine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 31:34:20](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A34%3A20%29)
+
+- [[03 Al-Quran/Ayat/032 As-Sajdah/ولو شئنا لآتينا - 32-13#Teks ayat|As-Sajdah 32:13]]
+  - Bentuk ayat: `نَفْسٍ`
+  - Makna pada ayat: jiwa
+  - Fungsi gramatikal: N – genitive feminine singular indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine singular indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 32:13:5](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A13%3A5%29)
+
+- [[03 Al-Quran/Ayat/032 As-Sajdah/فلا تعلم نفس - 32-17#Teks ayat|As-Sajdah 32:17]]
+  - Bentuk ayat: `نَفْسٌ`
+  - Makna pada ayat: seseorang
+  - Fungsi gramatikal: N – nominative feminine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative feminine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 32:17:3](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A17%3A3%29)
 
 ## Pertanyaan terbuka
 

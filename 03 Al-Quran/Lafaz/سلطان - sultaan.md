@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/وما كان لنا - 37-30#Teks ayat|As-Saffat 37:30]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/أم لكم سلطان - 37-156#Teks ayat|As-Saffat 37:156]]"
   - "[[03 Al-Quran/Ayat/034 Saba/وما كان له - 34-21#Teks ayat|Saba 34:21]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/أم أنزلنا عليهم - 30-35#Teks ayat|Ar-Rum 30:35]]"
 cssclasses:
   - arabic-note
 ---
@@ -146,6 +147,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 34:21:6](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A21%3A6%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/أم أنزلنا عليهم - 30-35#Teks ayat|Ar-Rum 30:35]]
+  - Bentuk ayat: `سُلْطَانًا`
+  - Makna pada ayat: kekuasaan/keterangan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 30:35:4](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A35%3A4%29)
 
 ## Pertanyaan terbuka
 

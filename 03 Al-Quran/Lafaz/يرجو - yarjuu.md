@@ -7,6 +7,7 @@ meaning: "mereka mengharap"
 occurrences:
   - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/لقد كان لكم - 60-6#Teks ayat|Al-Mumtahanah 60:6]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/أمن هو قانت - 39-9#Teks ayat|Az-Zumar 39:9]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/لقد كان لكم - 33-21#Teks ayat|Al-Ahzab 33:21]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,13 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb ; الواو عاطفة ; فعل مضارع`
   - Sumber: [QAC 39:9:10](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A9%3A10%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/لقد كان لكم - 33-21#Teks ayat|Al-Ahzab 33:21]]
+  - Bentuk ayat: `يَرْجُو`
+  - Makna pada ayat: mengharap
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 33:21:11](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A21%3A11%29)
 
 ## Pertanyaan terbuka
 

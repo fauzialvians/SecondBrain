@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "mereka menunaikan"
 occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/الذين لا يؤتون - 41-7#Teks ayat|Fussilat 41:7]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/الذين يقيمون الصلاة - 31-4#Teks ayat|Luqman 31:4]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 41:7:3](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A7%3A3%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/الذين يقيمون الصلاة - 31-4#Teks ayat|Luqman 31:4]]
+  - Bentuk ayat: `وَيُؤْتُونَ`
+  - Makna pada ayat: dan mereka menunaikan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 31:4:4](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A4%3A4%29)
 
 ## Pertanyaan terbuka
 

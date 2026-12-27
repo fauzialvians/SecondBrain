@@ -57,6 +57,14 @@ occurrences:
   - "[[03 Al-Quran/Ayat/034 Saba/قالوا سبحانك أنت - 34-41#Teks ayat|Saba 34:41]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/قل أرأيتم شركاءكم - 35-40#Teks ayat|Fatir 35:40]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/قالوا طائركم معكم - 36-19#Teks ayat|Ya-Sin 36:19]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/بل هو آيات - 29-49#Teks ayat|Al-Ankabut 29:49]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ولئن سألتهم من - 29-63#Teks ayat|Al-Ankabut 29:63]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/بل اتبع الذين - 30-29#Teks ayat|Ar-Rum 30:29]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/هذا خلق الله - 31-11#Teks ayat|Luqman 31:11]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/وإذا قيل لهم - 31-21#Teks ayat|Luqman 31:21]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/ولئن سألتهم من - 31-25#Teks ayat|Luqman 31:25]]"
+  - "[[03 Al-Quran/Ayat/032 As-Sajdah/أم يقولون افتراه - 32-3#Teks ayat|As-Sajdah 32:3]]"
+  - "[[03 Al-Quran/Ayat/032 As-Sajdah/وقالوا أإذا ضللنا - 32-10#Teks ayat|As-Sajdah 32:10]]"
 cssclasses:
   - arabic-note
 ---
@@ -463,6 +471,62 @@ cssclasses:
   - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
   - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
   - Sumber: [QAC 36:19:6](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A19%3A6%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/بل هو آيات - 29-49#Teks ayat|Al-Ankabut 29:49]]
+  - Bentuk ayat: `بَلْ`
+  - Makna pada ayat: bahkan/tetapi
+  - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
+  - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
+  - Sumber: [QAC 29:49:1](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A49%3A1%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/ولئن سألتهم من - 29-63#Teks ayat|Al-Ankabut 29:63]]
+  - Bentuk ayat: `بَلْ`
+  - Makna pada ayat: bahkan/tetapi
+  - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
+  - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
+  - Sumber: [QAC 29:63:19](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A63%3A19%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/بل اتبع الذين - 30-29#Teks ayat|Ar-Rum 30:29]]
+  - Bentuk ayat: `بَلِ`
+  - Makna pada ayat: bahkan/tetapi
+  - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
+  - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
+  - Sumber: [QAC 30:29:1](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A29%3A1%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/هذا خلق الله - 31-11#Teks ayat|Luqman 31:11]]
+  - Bentuk ayat: `بَلِ`
+  - Makna pada ayat: bahkan
+  - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
+  - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
+  - Sumber: [QAC 31:11:10](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A11%3A10%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/وإذا قيل لهم - 31-21#Teks ayat|Luqman 31:21]]
+  - Bentuk ayat: `بَلْ`
+  - Makna pada ayat: bahkan
+  - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
+  - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
+  - Sumber: [QAC 31:21:9](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A21%3A9%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/ولئن سألتهم من - 31-25#Teks ayat|Luqman 31:25]]
+  - Bentuk ayat: `بَلْ`
+  - Makna pada ayat: tetapi
+  - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
+  - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
+  - Sumber: [QAC 31:25:12](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A25%3A12%29)
+
+- [[03 Al-Quran/Ayat/032 As-Sajdah/أم يقولون افتراه - 32-3#Teks ayat|As-Sajdah 32:3]]
+  - Bentuk ayat: `بَلْ`
+  - Makna pada ayat: bahkan
+  - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
+  - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
+  - Sumber: [QAC 32:3:4](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A3%3A4%29)
+
+- [[03 Al-Quran/Ayat/032 As-Sajdah/وقالوا أإذا ضللنا - 32-10#Teks ayat|As-Sajdah 32:10]]
+  - Bentuk ayat: `بَلْ`
+  - Makna pada ayat: bahkan
+  - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
+  - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
+  - Sumber: [QAC 32:10:10](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A10%3A10%29)
 
 ## Pertanyaan terbuka
 

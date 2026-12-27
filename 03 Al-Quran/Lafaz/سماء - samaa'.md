@@ -54,6 +54,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/034 Saba/أفلم يروا إلى - 34-9#Teks ayat|Saba 34:9]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/يا أيها الناس اذكروا - 35-3#Teks ayat|Fatir 35:3]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/ألم تر أن - 35-27#Teks ayat|Fatir 35:27]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ولئن سألتهم من - 29-63#Teks ayat|Al-Ankabut 29:63]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/ومن آياته يريكم - 30-24#Teks ayat|Ar-Rum 30:24]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/ومن آياته أن - 30-25#Teks ayat|Ar-Rum 30:25]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/الله الذي يرسل - 30-48#Teks ayat|Ar-Rum 30:48]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/خلق السماوات بغير - 31-10#Teks ayat|Luqman 31:10]]"
+  - "[[03 Al-Quran/Ayat/032 As-Sajdah/يدبر الأمر من - 32-5#Teks ayat|As-Sajdah 32:5]]"
 cssclasses:
   - arabic-note
 ---
@@ -489,6 +495,54 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
   - Sumber: [QAC 35:27:7](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A27%3A7%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/ولئن سألتهم من - 29-63#Teks ayat|Al-Ankabut 29:63]]
+  - Bentuk ayat: `السَّمَاءِ`
+  - Makna pada ayat: langit
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 29:63:6](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A63%3A6%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/ومن آياته يريكم - 30-24#Teks ayat|Ar-Rum 30:24]]
+  - Bentuk ayat: `السَّمَاءِ`
+  - Makna pada ayat: langit
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 30:24:9](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A24%3A9%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/ومن آياته أن - 30-25#Teks ayat|Ar-Rum 30:25]]
+  - Bentuk ayat: `السَّمَاءُ`
+  - Makna pada ayat: langit
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 30:25:5](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A25%3A5%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/الله الذي يرسل - 30-48#Teks ayat|Ar-Rum 30:48]]
+  - Bentuk ayat: `السَّمَاءِ`
+  - Makna pada ayat: langit
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 30:48:9](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A48%3A9%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/خلق السماوات بغير - 31-10#Teks ayat|Luqman 31:10]]
+  - Bentuk ayat: `السَّمَاءِ`
+  - Makna pada ayat: langit
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 31:10:20](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A10%3A20%29)
+
+- [[03 Al-Quran/Ayat/032 As-Sajdah/يدبر الأمر من - 32-5#Teks ayat|As-Sajdah 32:5]]
+  - Bentuk ayat: `السَّمَاءِ`
+  - Makna pada ayat: langit
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 32:5:4](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A5%3A4%29)
 
 ## Pertanyaan terbuka
 

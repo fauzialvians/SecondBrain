@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "mereka akan keluar"
 occurrences:
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/هو الذي أخرج - 59-2#Teks ayat|Al-Hashr 59:2]]"
+  - "[[03 Al-Quran/Ayat/032 As-Sajdah/وأما الذين فسقوا - 32-20#Teks ayat|As-Sajdah 32:20]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `وا۟` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 59:2:16](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A2%3A16%29)
+
+- [[03 Al-Quran/Ayat/032 As-Sajdah/وأما الذين فسقوا - 32-20#Teks ayat|As-Sajdah 32:20]]
+  - Bentuk ayat: `يَخْرُجُوا`
+  - Makna pada ayat: mereka akan keluar
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 32:20:9](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A20%3A9%29)
 
 ## Pertanyaan terbuka
 

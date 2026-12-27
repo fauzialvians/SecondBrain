@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/وإذا أنعمنا على - 41-51#Teks ayat|Fussilat 41:51]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/قالوا أولم تك - 40-50#Teks ayat|Ghafir 40:50]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/إن تدعوهم لا - 35-14#Teks ayat|Fatir 35:14]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/فإنك لا تسمع - 30-52#Teks ayat|Ar-Rum 30:52]]"
 cssclasses:
   - arabic-note
 ---
@@ -87,6 +88,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 35:14:5](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A14%3A5%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/فإنك لا تسمع - 30-52#Teks ayat|Ar-Rum 30:52]]
+  - Bentuk ayat: `الدُّعَاءَ`
+  - Makna pada ayat: seruan
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 30:52:8](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A52%3A8%29)
 
 ## Pertanyaan terbuka
 

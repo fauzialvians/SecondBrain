@@ -7,6 +7,7 @@ meaning: "yang akan mati"
 occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/إنك ميت وإنهم - 39-30#Teks ayat|Az-Zumar 39:30]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/والله الذي أرسل - 35-9#Teks ayat|Fatir 35:9]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/يخرج الحي من - 30-19#Teks ayat|Ar-Rum 30:19]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
   - Sumber: [QAC 35:9:10](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A9%3A10%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/يخرج الحي من - 30-19#Teks ayat|Ar-Rum 30:19]]
+  - Bentuk ayat: `الْمَيِّتِ`
+  - Makna pada ayat: yang mati
+  - Fungsi gramatikal: N – genitive masculine singular noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine singular noun ; اسم مجرور`
+  - Sumber: [QAC 30:19:4](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A19%3A4%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/يخرج الحي من - 30-19#Teks ayat|Ar-Rum 30:19]]
+  - Bentuk ayat: `الْمَيِّتَ`
+  - Makna pada ayat: yang mati
+  - Fungsi gramatikal: N – accusative masculine singular noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine singular noun ; اسم منصوب`
+  - Sumber: [QAC 30:19:6](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A19%3A6%29)
 
 ## Pertanyaan terbuka
 

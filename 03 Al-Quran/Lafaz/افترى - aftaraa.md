@@ -9,6 +9,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/أم يقولون افتراه - 46-8#Teks ayat|Al-Ahqaf 46:8]]"
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/أم يقولون افترى - 42-24#Teks ayat|Ash-Shuraa 42:24]]"
   - "[[03 Al-Quran/Ayat/034 Saba/أفترى على الله - 34-8#Teks ayat|Saba 34:8]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ومن أظلم ممن - 29-68#Teks ayat|Al-Ankabut 29:68]]"
+  - "[[03 Al-Quran/Ayat/032 As-Sajdah/أم يقولون افتراه - 32-3#Teks ayat|As-Sajdah 32:3]]"
 cssclasses:
   - arabic-note
 ---
@@ -67,6 +69,22 @@ cssclasses:
   - Imbuhan: `أَ` (segmen QAC INTG)
   - Morfologi QAC: `INTG – prefixed interrogative alif ; V – 3rd person masculine singular (form VIII) perfect verb ; الهمزة همزة استفهام ; فعل ماض`
   - Sumber: [QAC 34:8:1](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A8%3A1%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/ومن أظلم ممن - 29-68#Teks ayat|Al-Ankabut 29:68]]
+  - Bentuk ayat: `افْتَرَىٰ`
+  - Makna pada ayat: mengada-adakan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form VIII) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form VIII) perfect verb ; فعل ماض`
+  - Sumber: [QAC 29:68:4](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A68%3A4%29)
+
+- [[03 Al-Quran/Ayat/032 As-Sajdah/أم يقولون افتراه - 32-3#Teks ayat|As-Sajdah 32:3]]
+  - Bentuk ayat: `افْتَرَاهُ ۚ`
+  - Makna pada ayat: ia mengada-adakannya
+  - Fungsi gramatikal: V – 3rd person masculine singular (form VIII) perfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular (form VIII) perfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 32:3:3](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A3%3A3%29)
 
 ## Pertanyaan terbuka
 

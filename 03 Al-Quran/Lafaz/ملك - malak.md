@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/089 Al-Fajr/وجاء ربك والملك - 89-22#Teks ayat|Al-Fajr 89:22]]"
   - "[[03 Al-Quran/Ayat/069 Al-Haqqah/والملك على أرجائها - 69-17#Teks ayat|Al-Haqqah 69:17]]"
   - "[[03 Al-Quran/Ayat/053 An-Najm/۞ وكم من ملك - 53-26#Teks ayat|An-Najm 53:26]]"
+  - "[[03 Al-Quran/Ayat/032 As-Sajdah/قل يتوفاكم ملك - 32-11#Teks ayat|As-Sajdah 32:11]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 53:26:3](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A26%3A3%29)
+
+- [[03 Al-Quran/Ayat/032 As-Sajdah/قل يتوفاكم ملك - 32-11#Teks ayat|As-Sajdah 32:11]]
+  - Bentuk ayat: `مَّلَكُ`
+  - Makna pada ayat: malaikat
+  - Fungsi gramatikal: N – nominative masculine noun → Azrael ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun → Azrael ; اسم مرفوع`
+  - Sumber: [QAC 32:11:3](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A11%3A3%29)
 
 ## Pertanyaan terbuka
 

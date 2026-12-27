@@ -74,6 +74,16 @@ occurrences:
   - "[[03 Al-Quran/Ayat/035 Fatir/يا أيها الناس إن - 35-5#Teks ayat|Fatir 35:5]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/إنا أرسلناك بالحق - 35-24#Teks ayat|Fatir 35:24]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/والذي أوحينا إليك - 35-31#Teks ayat|Fatir 35:31]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ومن أظلم ممن - 29-68#Teks ayat|Al-Ankabut 29:68]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/أولم يتفكروا في - 30-8#Teks ayat|Ar-Rum 30:8]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/فآت ذا القربى - 30-38#Teks ayat|Ar-Rum 30:38]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/ولقد أرسلنا من - 30-47#Teks ayat|Ar-Rum 30:47]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/فاصبر إن وعد - 30-60#Teks ayat|Ar-Rum 30:60]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/خالدين فيها وعد - 31-9#Teks ayat|Luqman 31:9]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/ذلك بأن الله - 31-30#Teks ayat|Luqman 31:30]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/يا أيها الناس اتقوا - 31-33#Teks ayat|Luqman 31:33]]"
+  - "[[03 Al-Quran/Ayat/032 As-Sajdah/أم يقولون افتراه - 32-3#Teks ayat|As-Sajdah 32:3]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ما جعل الله - 33-4#Teks ayat|Al-Ahzab 33:4]]"
 cssclasses:
   - arabic-note
 ---
@@ -667,6 +677,87 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 35:31:7](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A31%3A7%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/ومن أظلم ممن - 29-68#Teks ayat|Al-Ankabut 29:68]]
+  - Bentuk ayat: `بِالْحَقِّ`
+  - Makna pada ayat: dengan yang hak
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 29:68:10](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A68%3A10%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/أولم يتفكروا في - 30-8#Teks ayat|Ar-Rum 30:8]]
+  - Bentuk ayat: `بِالْحَقِّ`
+  - Makna pada ayat: dengan benar
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 30:8:13](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A8%3A13%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/فآت ذا القربى - 30-38#Teks ayat|Ar-Rum 30:38]]
+  - Bentuk ayat: `حَقَّهُ`
+  - Makna pada ayat: haknya
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 30:38:4](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A38%3A4%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/ولقد أرسلنا من - 30-47#Teks ayat|Ar-Rum 30:47]]
+  - Bentuk ayat: `حَقًّا`
+  - Makna pada ayat: berhak/berkewajiban
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 30:47:15](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A47%3A15%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/فاصبر إن وعد - 30-60#Teks ayat|Ar-Rum 30:60]]
+  - Bentuk ayat: `حَقٌّ ۖ`
+  - Makna pada ayat: hak/benar
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 30:60:5](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A60%3A5%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/خالدين فيها وعد - 31-9#Teks ayat|Luqman 31:9]]
+  - Bentuk ayat: `حَقًّا ۚ`
+  - Makna pada ayat: benar
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 31:9:5](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A9%3A5%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/ذلك بأن الله - 31-30#Teks ayat|Luqman 31:30]]
+  - Bentuk ayat: `الْحَقُّ`
+  - Makna pada ayat: hak
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 31:30:5](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A30%3A5%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/يا أيها الناس اتقوا - 31-33#Teks ayat|Luqman 31:33]]
+  - Bentuk ayat: `حَقٌّ ۖ`
+  - Makna pada ayat: benar
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 31:33:22](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A33%3A22%29)
+
+- [[03 Al-Quran/Ayat/032 As-Sajdah/أم يقولون افتراه - 32-3#Teks ayat|As-Sajdah 32:3]]
+  - Bentuk ayat: `الْحَقُّ`
+  - Makna pada ayat: benar
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 32:3:6](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A3%3A6%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/ما جعل الله - 33-4#Teks ayat|Al-Ahzab 33:4]]
+  - Bentuk ayat: `الْحَقَّ`
+  - Makna pada ayat: benar
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 33:4:25](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A4%3A25%29)
 
 ## Pertanyaan terbuka
 

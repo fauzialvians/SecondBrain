@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي إنا - 33-50#Teks ayat|Al-Ahzab 33:50]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/لا يحل لك - 33-52#Teks ayat|Al-Ahzab 33:52]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/لا جناح عليهن - 33-55#Teks ayat|Al-Ahzab 33:55]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/ضرب لكم مثلا - 30-28#Teks ayat|Ar-Rum 30:28]]"
 cssclasses:
   - arabic-note
 ---
@@ -71,6 +72,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 33:55:20](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A55%3A20%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/ضرب لكم مثلا - 30-28#Teks ayat|Ar-Rum 30:28]]
+  - Bentuk ayat: `مَلَكَتْ`
+  - Makna pada ayat: memiliki
+  - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 30:28:10](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A28%3A10%29)
 
 ## Pertanyaan terbuka
 

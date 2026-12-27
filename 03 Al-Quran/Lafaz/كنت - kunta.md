@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وكذلك أوحينا إليك - 42-52#Teks ayat|Ash-Shuraa 42:52]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/بلى قد جاءتك - 39-59#Teks ayat|Az-Zumar 39:59]]"
   - "[[03 Al-Quran/Ayat/038 Sad/قال يا إبليس ما - 38-75#Teks ayat|Sad 38:75]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وما كنت تتلو - 29-48#Teks ayat|Al-Ankabut 29:48]]"
 cssclasses:
   - arabic-note
 ---
@@ -85,6 +86,14 @@ cssclasses:
   - Imbuhan: `تَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع اسم «كان»`
   - Sumber: [QAC 38:75:12](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A75%3A12%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/وما كنت تتلو - 29-48#Teks ayat|Al-Ankabut 29:48]]
+  - Bentuk ayat: `كُنتَ`
+  - Makna pada ayat: ada kamu
+  - Fungsi gramatikal: V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع اسم «كان»
+  - Imbuhan: `تَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 29:48:2](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A48%3A2%29)
 
 ## Pertanyaan terbuka
 

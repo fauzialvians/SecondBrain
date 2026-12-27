@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/ذلك الذي يبشر - 42-23#Teks ayat|Ash-Shuraa 42:23]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/ولا تستوي الحسنة - 41-34#Teks ayat|Fussilat 41:34]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/قل يا عباد الذين - 39-10#Teks ayat|Az-Zumar 39:10]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/لقد كان لكم - 33-21#Teks ayat|Al-Ahzab 33:21]]"
 cssclasses:
   - arabic-note
 ---
@@ -77,6 +78,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative feminine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 39:10:12](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A10%3A12%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/لقد كان لكم - 33-21#Teks ayat|Al-Ahzab 33:21]]
+  - Bentuk ayat: `حَسَنَةٌ`
+  - Makna pada ayat: baik
+  - Fungsi gramatikal: N – nominative feminine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative feminine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 33:21:8](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A21%3A8%29)
 
 ## Pertanyaan terbuka
 

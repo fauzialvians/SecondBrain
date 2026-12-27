@@ -7,6 +7,7 @@ meaning: "enam"
 occurrences:
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/هو الذي خلق - 57-4#Teks ayat|Al-Hadid 57:4]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/ولقد خلقنا السماوات - 50-38#Teks ayat|Qaf 50:38]]"
+  - "[[03 Al-Quran/Ayat/032 As-Sajdah/الله الذي خلق - 32-4#Teks ayat|As-Sajdah 32:4]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,13 @@ cssclasses:
   - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
   - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
   - Sumber: [QAC 50:38:8](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A38%3A8%29)
+
+- [[03 Al-Quran/Ayat/032 As-Sajdah/الله الذي خلق - 32-4#Teks ayat|As-Sajdah 32:4]]
+  - Bentuk ayat: `سِتَّةِ`
+  - Makna pada ayat: enam
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 32:4:9](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A4%3A9%29)
 
 ## Pertanyaan terbuka
 

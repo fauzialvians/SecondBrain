@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "mereka benar"
 occurrences:
   - "[[03 Al-Quran/Ayat/047 Muhammad/طاعة وقول معروف - 47-21#Teks ayat|Muhammad 47:21]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/من المؤمنين رجال - 33-23#Teks ayat|Al-Ahzab 33:23]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 47:21:8](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A21%3A8%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/من المؤمنين رجال - 33-23#Teks ayat|Al-Ahzab 33:23]]
+  - Bentuk ayat: `صَدَقُوا`
+  - Makna pada ayat: mereka benar (menepati)
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 33:23:4](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A23%3A4%29)
 
 ## Pertanyaan terbuka
 

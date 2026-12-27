@@ -71,6 +71,29 @@ occurrences:
   - "[[03 Al-Quran/Ayat/034 Saba/فقالوا ربنا باعد - 34-19#Teks ayat|Saba 34:19]]"
   - "[[03 Al-Quran/Ayat/034 Saba/والذين يسعون في - 34-38#Teks ayat|Saba 34:38]]"
   - "[[03 Al-Quran/Ayat/034 Saba/وإذا تتلى عليهم - 34-43#Teks ayat|Saba 34:43]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وكذلك أنزلنا إليك - 29-47#Teks ayat|Al-Ankabut 29:47]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/بل هو آيات - 29-49#Teks ayat|Al-Ankabut 29:49]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وقالوا لولا أنزل - 29-50#Teks ayat|Al-Ankabut 29:50]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/ثم كان عاقبة - 30-10#Teks ayat|Ar-Rum 30:10]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/وأما الذين كفروا - 30-16#Teks ayat|Ar-Rum 30:16]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/ومن آياته أن - 30-20#Teks ayat|Ar-Rum 30:20]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/ومن آياته أن - 30-21#Teks ayat|Ar-Rum 30:21]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/ومن آياته خلق - 30-22#Teks ayat|Ar-Rum 30:22]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/ومن آياته منامكم - 30-23#Teks ayat|Ar-Rum 30:23]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/ومن آياته يريكم - 30-24#Teks ayat|Ar-Rum 30:24]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/ومن آياته أن - 30-25#Teks ayat|Ar-Rum 30:25]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/ضرب لكم مثلا - 30-28#Teks ayat|Ar-Rum 30:28]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/أولم يروا أن - 30-37#Teks ayat|Ar-Rum 30:37]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/ومن آياته أن - 30-46#Teks ayat|Ar-Rum 30:46]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/وما أنت بهاد - 30-53#Teks ayat|Ar-Rum 30:53]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/تلك آيات الكتاب - 31-2#Teks ayat|Luqman 31:2]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/وإذا تتلى عليه - 31-7#Teks ayat|Luqman 31:7]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/ألم تر أن - 31-31#Teks ayat|Luqman 31:31]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/وإذا غشيهم موج - 31-32#Teks ayat|Luqman 31:32]]"
+  - "[[03 Al-Quran/Ayat/032 As-Sajdah/إنما يؤمن بآياتنا - 32-15#Teks ayat|As-Sajdah 32:15]]"
+  - "[[03 Al-Quran/Ayat/032 As-Sajdah/ومن أظلم ممن - 32-22#Teks ayat|As-Sajdah 32:22]]"
+  - "[[03 Al-Quran/Ayat/032 As-Sajdah/وجعلنا منهم أئمة - 32-24#Teks ayat|As-Sajdah 32:24]]"
+  - "[[03 Al-Quran/Ayat/032 As-Sajdah/أولم يهد لهم - 32-26#Teks ayat|As-Sajdah 32:26]]"
 cssclasses:
   - arabic-note
 ---
@@ -671,6 +694,268 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative feminine plural noun ; PRON – 1st person plural possessive pronoun ; اسم مرفوع و«نا» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 34:43:4](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A43%3A4%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/وكذلك أنزلنا إليك - 29-47#Teks ayat|Al-Ankabut 29:47]]
+  - Bentuk ayat: `بِآيَاتِنَا`
+  - Makna pada ayat: dengan ayat-ayat kami
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine plural noun ; PRON – 1st person plural possessive pronoun ; جار ومجرور و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِ` (huruf jar prefiks), `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine plural noun ; PRON – 1st person plural possessive pronoun ; جار ومجرور و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 29:47:17](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A47%3A17%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/بل هو آيات - 29-49#Teks ayat|Al-Ankabut 29:49]]
+  - Bentuk ayat: `آيَاتٌ`
+  - Makna pada ayat: ayat-ayat
+  - Fungsi gramatikal: N – nominative feminine plural indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative feminine plural indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 29:49:3](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A49%3A3%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/بل هو آيات - 29-49#Teks ayat|Al-Ankabut 29:49]]
+  - Bentuk ayat: `بِآيَاتِنَا`
+  - Makna pada ayat: pada ayat-ayat Kami
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine plural noun ; PRON – 1st person plural possessive pronoun ; جار ومجرور و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِ` (huruf jar prefiks), `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine plural noun ; PRON – 1st person plural possessive pronoun ; جار ومجرور و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 29:49:12](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A49%3A12%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/وقالوا لولا أنزل - 29-50#Teks ayat|Al-Ankabut 29:50]]
+  - Bentuk ayat: `آيَاتٌ`
+  - Makna pada ayat: ayat-ayat (mukjizat)
+  - Fungsi gramatikal: N – nominative feminine plural indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative feminine plural indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 29:50:5](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A50%3A5%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/وقالوا لولا أنزل - 29-50#Teks ayat|Al-Ankabut 29:50]]
+  - Bentuk ayat: `الْآيَاتُ`
+  - Makna pada ayat: ayat-ayat (mukjizat)
+  - Fungsi gramatikal: N – nominative feminine plural noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 29:50:10](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A50%3A10%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/ثم كان عاقبة - 30-10#Teks ayat|Ar-Rum 30:10]]
+  - Bentuk ayat: `بِآيَاتِ`
+  - Makna pada ayat: dengan ayat-ayat
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine plural noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine plural noun ; جار ومجرور`
+  - Sumber: [QAC 30:10:9](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A10%3A9%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/وأما الذين كفروا - 30-16#Teks ayat|Ar-Rum 30:16]]
+  - Bentuk ayat: `بِآيَاتِنَا`
+  - Makna pada ayat: dengan ayat-ayat Kami
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine plural noun ; PRON – 1st person plural possessive pronoun ; جار ومجرور و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِ` (huruf jar prefiks), `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine plural noun ; PRON – 1st person plural possessive pronoun ; جار ومجرور و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 30:16:5](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A16%3A5%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/ومن آياته أن - 30-20#Teks ayat|Ar-Rum 30:20]]
+  - Bentuk ayat: `آيَاتِهِ`
+  - Makna pada ayat: ayat-ayat-Nya
+  - Fungsi gramatikal: N – genitive feminine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 30:20:2](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A20%3A2%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/ومن آياته أن - 30-21#Teks ayat|Ar-Rum 30:21]]
+  - Bentuk ayat: `آيَاتِهِ`
+  - Makna pada ayat: ayat-ayat-Nya
+  - Fungsi gramatikal: N – genitive feminine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 30:21:2](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A21%3A2%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/ومن آياته أن - 30-21#Teks ayat|Ar-Rum 30:21]]
+  - Bentuk ayat: `لَآيَاتٍ`
+  - Makna pada ayat: benar-benar tanda-tanda
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – genitive feminine plural indefinite noun ; اللام لام التوكيد ; اسم مجرور
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – genitive feminine plural indefinite noun ; اللام لام التوكيد ; اسم مجرور`
+  - Sumber: [QAC 30:21:18](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A21%3A18%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/ومن آياته خلق - 30-22#Teks ayat|Ar-Rum 30:22]]
+  - Bentuk ayat: `آيَاتِهِ`
+  - Makna pada ayat: ayat-ayat-Nya
+  - Fungsi gramatikal: N – genitive feminine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 30:22:2](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A22%3A2%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/ومن آياته خلق - 30-22#Teks ayat|Ar-Rum 30:22]]
+  - Bentuk ayat: `لَآيَاتٍ`
+  - Makna pada ayat: benar-benar tanda-tanda
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – genitive feminine plural indefinite noun ; اللام لام التوكيد ; اسم مجرور
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – genitive feminine plural indefinite noun ; اللام لام التوكيد ; اسم مجرور`
+  - Sumber: [QAC 30:22:12](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A22%3A12%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/ومن آياته منامكم - 30-23#Teks ayat|Ar-Rum 30:23]]
+  - Bentuk ayat: `آيَاتِهِ`
+  - Makna pada ayat: ayat-ayat-Nya
+  - Fungsi gramatikal: N – genitive feminine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 30:23:2](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A23%3A2%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/ومن آياته منامكم - 30-23#Teks ayat|Ar-Rum 30:23]]
+  - Bentuk ayat: `لَآيَاتٍ`
+  - Makna pada ayat: benar-benar tanda-tanda
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – genitive feminine plural indefinite noun ; اللام لام التوكيد ; اسم مجرور
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – genitive feminine plural indefinite noun ; اللام لام التوكيد ; اسم مجرور`
+  - Sumber: [QAC 30:23:12](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A23%3A12%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/ومن آياته يريكم - 30-24#Teks ayat|Ar-Rum 30:24]]
+  - Bentuk ayat: `آيَاتِهِ`
+  - Makna pada ayat: ayat-ayatnya
+  - Fungsi gramatikal: N – genitive feminine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 30:24:2](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A24%3A2%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/ومن آياته يريكم - 30-24#Teks ayat|Ar-Rum 30:24]]
+  - Bentuk ayat: `لَآيَاتٍ`
+  - Makna pada ayat: benar-benar tanda-tanda
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – genitive feminine plural indefinite noun ; اللام لام التوكيد ; اسم مجرور
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – genitive feminine plural indefinite noun ; اللام لام التوكيد ; اسم مجرور`
+  - Sumber: [QAC 30:24:19](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A24%3A19%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/ومن آياته أن - 30-25#Teks ayat|Ar-Rum 30:25]]
+  - Bentuk ayat: `آيَاتِهِ`
+  - Makna pada ayat: ayat-ayat-Nya
+  - Fungsi gramatikal: N – genitive feminine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 30:25:2](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A25%3A2%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/ضرب لكم مثلا - 30-28#Teks ayat|Ar-Rum 30:28]]
+  - Bentuk ayat: `الْآيَاتِ`
+  - Makna pada ayat: ayat-ayat
+  - Fungsi gramatikal: N – genitive feminine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
+  - Sumber: [QAC 30:28:25](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A28%3A25%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/أولم يروا أن - 30-37#Teks ayat|Ar-Rum 30:37]]
+  - Bentuk ayat: `لَآيَاتٍ`
+  - Makna pada ayat: benar-benar tanda-tanda
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – genitive feminine plural indefinite noun ; اللام لام التوكيد ; اسم مجرور
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – genitive feminine plural indefinite noun ; اللام لام التوكيد ; اسم مجرور`
+  - Sumber: [QAC 30:37:13](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A37%3A13%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/ومن آياته أن - 30-46#Teks ayat|Ar-Rum 30:46]]
+  - Bentuk ayat: `آيَاتِهِ`
+  - Makna pada ayat: ayat-ayat-Nya
+  - Fungsi gramatikal: N – genitive feminine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 30:46:2](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A46%3A2%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/وما أنت بهاد - 30-53#Teks ayat|Ar-Rum 30:53]]
+  - Bentuk ayat: `بِآيَاتِنَا`
+  - Makna pada ayat: dengan ayat-ayat Kami
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine plural noun ; PRON – 1st person plural possessive pronoun ; جار ومجرور و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِ` (huruf jar prefiks), `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine plural noun ; PRON – 1st person plural possessive pronoun ; جار ومجرور و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 30:53:12](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A53%3A12%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/تلك آيات الكتاب - 31-2#Teks ayat|Luqman 31:2]]
+  - Bentuk ayat: `آيَاتُ`
+  - Makna pada ayat: ayat-ayat
+  - Fungsi gramatikal: N – nominative feminine plural noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 31:2:2](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A2%3A2%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/وإذا تتلى عليه - 31-7#Teks ayat|Luqman 31:7]]
+  - Bentuk ayat: `آيَاتُنَا`
+  - Makna pada ayat: ayat-ayat Kami
+  - Fungsi gramatikal: N – nominative feminine plural noun ; PRON – 1st person plural possessive pronoun ; اسم مرفوع و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative feminine plural noun ; PRON – 1st person plural possessive pronoun ; اسم مرفوع و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 31:7:4](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A7%3A4%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/ألم تر أن - 31-31#Teks ayat|Luqman 31:31]]
+  - Bentuk ayat: `آيَاتِهِ ۚ`
+  - Makna pada ayat: tanda-tanda-Nya
+  - Fungsi gramatikal: N – genitive feminine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 31:31:12](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A31%3A12%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/ألم تر أن - 31-31#Teks ayat|Luqman 31:31]]
+  - Bentuk ayat: `لَآيَاتٍ`
+  - Makna pada ayat: benar-benar tanda-tanda
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – genitive feminine plural indefinite noun ; اللام لام التوكيد ; اسم مجرور
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – genitive feminine plural indefinite noun ; اللام لام التوكيد ; اسم مجرور`
+  - Sumber: [QAC 31:31:16](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A31%3A16%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/وإذا غشيهم موج - 31-32#Teks ayat|Luqman 31:32]]
+  - Bentuk ayat: `بِآيَاتِنَا`
+  - Makna pada ayat: pada ayat-ayat Kami
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine plural noun ; PRON – 1st person plural possessive pronoun ; جار ومجرور و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِ` (huruf jar prefiks), `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine plural noun ; PRON – 1st person plural possessive pronoun ; جار ومجرور و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 31:32:18](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A32%3A18%29)
+
+- [[03 Al-Quran/Ayat/032 As-Sajdah/إنما يؤمن بآياتنا - 32-15#Teks ayat|As-Sajdah 32:15]]
+  - Bentuk ayat: `بِآيَاتِنَا`
+  - Makna pada ayat: dengan ayat-ayat Kami
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine plural noun ; PRON – 1st person plural possessive pronoun ; جار ومجرور و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِ` (huruf jar prefiks), `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine plural noun ; PRON – 1st person plural possessive pronoun ; جار ومجرور و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 32:15:3](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A15%3A3%29)
+
+- [[03 Al-Quran/Ayat/032 As-Sajdah/ومن أظلم ممن - 32-22#Teks ayat|As-Sajdah 32:22]]
+  - Bentuk ayat: `بِآيَاتِ`
+  - Makna pada ayat: dengan ayat-ayat
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine plural noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine plural noun ; جار ومجرور`
+  - Sumber: [QAC 32:22:5](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A22%3A5%29)
+
+- [[03 Al-Quran/Ayat/032 As-Sajdah/وجعلنا منهم أئمة - 32-24#Teks ayat|As-Sajdah 32:24]]
+  - Bentuk ayat: `بِآيَاتِنَا`
+  - Makna pada ayat: dengan ayat-ayat Kami
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine plural noun ; PRON – 1st person plural possessive pronoun ; جار ومجرور و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِ` (huruf jar prefiks), `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine plural noun ; PRON – 1st person plural possessive pronoun ; جار ومجرور و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 32:24:9](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A24%3A9%29)
+
+- [[03 Al-Quran/Ayat/032 As-Sajdah/أولم يهد لهم - 32-26#Teks ayat|As-Sajdah 32:26]]
+  - Bentuk ayat: `لَآيَاتٍ ۖ`
+  - Makna pada ayat: benar-benar tanda-tanda
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – genitive feminine plural indefinite noun ; اللام لام التوكيد ; اسم مجرور
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – genitive feminine plural indefinite noun ; اللام لام التوكيد ; اسم مجرور`
+  - Sumber: [QAC 32:26:16](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A26%3A16%29)
 
 ## Pertanyaan terbuka
 

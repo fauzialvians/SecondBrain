@@ -23,6 +23,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/لئن لم ينته - 33-60#Teks ayat|Al-Ahzab 33:60]]"
   - "[[03 Al-Quran/Ayat/034 Saba/يعملون له ما - 34-13#Teks ayat|Saba 34:13]]"
   - "[[03 Al-Quran/Ayat/034 Saba/فأعرضوا فأرسلنا عليهم - 34-16#Teks ayat|Saba 34:16]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/نمتعهم قليلا ثم - 31-24#Teks ayat|Luqman 31:24]]"
+  - "[[03 Al-Quran/Ayat/032 As-Sajdah/ثم سواه ونفخ - 32-9#Teks ayat|As-Sajdah 32:9]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/قل لن ينفعكم - 33-16#Teks ayat|Al-Ahzab 33:16]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/قد يعلم الله - 33-18#Teks ayat|Al-Ahzab 33:18]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يحسبون الأحزاب لم - 33-20#Teks ayat|Al-Ahzab 33:20]]"
 cssclasses:
   - arabic-note
 ---
@@ -197,6 +202,46 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
   - Sumber: [QAC 34:16:16](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A16%3A16%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/نمتعهم قليلا ثم - 31-24#Teks ayat|Luqman 31:24]]
+  - Bentuk ayat: `قَلِيلًا`
+  - Makna pada ayat: sebentar
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 31:24:2](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A24%3A2%29)
+
+- [[03 Al-Quran/Ayat/032 As-Sajdah/ثم سواه ونفخ - 32-9#Teks ayat|As-Sajdah 32:9]]
+  - Bentuk ayat: `قَلِيلًا`
+  - Makna pada ayat: sedikit sekali
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 32:9:12](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A9%3A12%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/قل لن ينفعكم - 33-16#Teks ayat|Al-Ahzab 33:16]]
+  - Bentuk ayat: `قَلِيلًا`
+  - Makna pada ayat: sedikit/sebentar
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 33:16:15](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A16%3A15%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/قد يعلم الله - 33-18#Teks ayat|Al-Ahzab 33:18]]
+  - Bentuk ayat: `قَلِيلًا`
+  - Makna pada ayat: sedikit/sebentar
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 33:18:14](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A18%3A14%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يحسبون الأحزاب لم - 33-20#Teks ayat|Al-Ahzab 33:20]]
+  - Bentuk ayat: `قَلِيلًا`
+  - Makna pada ayat: sedikit/sebentar
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 33:20:23](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A20%3A23%29)
 
 ## Pertanyaan terbuka
 

@@ -20,6 +20,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ما كان محمد - 33-40#Teks ayat|Al-Ahzab 33:40]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها الذين آمنوا - 33-53#Teks ayat|Al-Ahzab 33:53]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/ولو يؤاخذ الله - 35-45#Teks ayat|Fatir 35:45]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/أولم يسيروا في - 30-9#Teks ayat|Ar-Rum 30:9]]"
+  - "[[03 Al-Quran/Ayat/032 As-Sajdah/ولو شئنا لآتينا - 32-13#Teks ayat|As-Sajdah 32:13]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ادعوهم لآبائهم هو - 33-5#Teks ayat|Al-Ahzab 33:5]]"
 cssclasses:
   - arabic-note
 ---
@@ -166,6 +169,30 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; AMD – amendment particle ; الواو عاطفة ; حرف استدراك`
   - Sumber: [QAC 35:45:13](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A45%3A13%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/أولم يسيروا في - 30-9#Teks ayat|Ar-Rum 30:9]]
+  - Bentuk ayat: `وَلَٰكِن`
+  - Makna pada ayat: akan tetapi
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; AMD – amendment particle ; الواو عاطفة ; حرف استدراك
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; AMD – amendment particle ; الواو عاطفة ; حرف استدراك`
+  - Sumber: [QAC 30:9:29](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A9%3A29%29)
+
+- [[03 Al-Quran/Ayat/032 As-Sajdah/ولو شئنا لآتينا - 32-13#Teks ayat|As-Sajdah 32:13]]
+  - Bentuk ayat: `وَلَٰكِنْ`
+  - Makna pada ayat: akan tetapi
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; AMD – amendment particle ; الواو عاطفة ; حرف استدراك
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; AMD – amendment particle ; الواو عاطفة ; حرف استدراك`
+  - Sumber: [QAC 32:13:7](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A13%3A7%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/ادعوهم لآبائهم هو - 33-5#Teks ayat|Al-Ahzab 33:5]]
+  - Bentuk ayat: `وَلَٰكِن`
+  - Makna pada ayat: tetapi
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; AMD – amendment particle ; الواو عاطفة ; حرف استدراك
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; AMD – amendment particle ; الواو عاطفة ; حرف استدراك`
+  - Sumber: [QAC 33:5:21](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A5%3A21%29)
 
 ## Pertanyaan terbuka
 

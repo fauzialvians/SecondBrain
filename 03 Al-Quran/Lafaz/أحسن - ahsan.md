@@ -15,6 +15,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/أتدعون بعلا وتذرون - 37-125#Teks ayat|As-Saffat 37:125]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/الذين يستمعون القول - 39-18#Teks ayat|Az-Zumar 39:18]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/الله نزل أحسن - 39-23#Teks ayat|Az-Zumar 39:23]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ولا تجادلوا أهل - 29-46#Teks ayat|Al-Ankabut 29:46]]"
 cssclasses:
   - arabic-note
 ---
@@ -115,6 +116,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine singular noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine singular noun ; اسم منصوب`
   - Sumber: [QAC 39:23:3](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A23%3A3%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/ولا تجادلوا أهل - 29-46#Teks ayat|Al-Ankabut 29:46]]
+  - Bentuk ayat: `أَحْسَنُ`
+  - Makna pada ayat: lebih baik
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 29:46:8](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A46%3A8%29)
 
 ## Pertanyaan terbuka
 

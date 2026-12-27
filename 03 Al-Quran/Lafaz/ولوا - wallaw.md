@@ -7,6 +7,7 @@ meaning: "mereka kembali/berpaling"
 occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/وإذ صرفنا إليك - 46-29#Teks ayat|Al-Ahqaf 46:29]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/ولو قاتلكم الذين - 48-22#Teks ayat|Al-Fath 48:22]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/فإنك لا تسمع - 30-52#Teks ayat|Ar-Rum 30:52]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 3rd person masculine plural (form II) perfect verb ; PRON – subject pronoun ; اللام لام التوكيد ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 48:22:5](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A22%3A5%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/فإنك لا تسمع - 30-52#Teks ayat|Ar-Rum 30:52]]
+  - Bentuk ayat: `وَلَّوْا`
+  - Makna pada ayat: mereka berpaling
+  - Fungsi gramatikal: V – 3rd person masculine plural (form II) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وْا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form II) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 30:52:10](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A52%3A10%29)
 
 ## Pertanyaan terbuka
 

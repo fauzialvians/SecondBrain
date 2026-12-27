@@ -9,6 +9,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وفي خلقكم وما - 45-4#Teks ayat|Al-Jathiyah 45:4]]"
   - "[[03 Al-Quran/Ayat/034 Saba/فلما قضينا عليه - 34-14#Teks ayat|Saba 34:14]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/ولو يؤاخذ الله - 35-45#Teks ayat|Fatir 35:45]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وكأين من دابة - 29-60#Teks ayat|Al-Ankabut 29:60]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/خلق السماوات بغير - 31-10#Teks ayat|Luqman 31:10]]"
 cssclasses:
   - arabic-note
 ---
@@ -66,6 +68,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 35:45:12](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A45%3A12%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/وكأين من دابة - 29-60#Teks ayat|Al-Ankabut 29:60]]
+  - Bentuk ayat: `دَابَّةٍ`
+  - Makna pada ayat: binatang
+  - Fungsi gramatikal: N – genitive feminine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 29:60:3](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A60%3A3%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/خلق السماوات بغير - 31-10#Teks ayat|Luqman 31:10]]
+  - Bentuk ayat: `دَابَّةٍ ۚ`
+  - Makna pada ayat: binatang
+  - Fungsi gramatikal: N – genitive feminine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 31:10:17](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A10%3A17%29)
 
 ## Pertanyaan terbuka
 

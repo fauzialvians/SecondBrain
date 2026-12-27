@@ -9,6 +9,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/048 Al-Fath/وعدكم الله مغانم - 48-20#Teks ayat|Al-Fath 48:20]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/محمد رسول الله - 48-29#Teks ayat|Al-Fath 48:29]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/قالوا يا ويلنا من - 36-52#Teks ayat|Ya-Sin 36:52]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وإذ يقول المنافقون - 33-12#Teks ayat|Al-Ahzab 33:12]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ولما رأى المؤمنون - 33-22#Teks ayat|Al-Ahzab 33:22]]"
 cssclasses:
   - arabic-note
 ---
@@ -66,6 +68,24 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 36:52:9](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A52%3A9%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/وإذ يقول المنافقون - 33-12#Teks ayat|Al-Ahzab 33:12]]
+  - Bentuk ayat: `وَعَدَنَا`
+  - Makna pada ayat: menjanjikan kepada kami
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; PRON – 1st person plural object pronoun ; فعل ماض و«نا» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 1st person plural object pronoun ; فعل ماض و«نا» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 33:12:9](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A12%3A9%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/ولما رأى المؤمنون - 33-22#Teks ayat|Al-Ahzab 33:22]]
+  - Bentuk ayat: `وَعَدَنَا`
+  - Makna pada ayat: telah menjanjikan kepada kita
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; PRON – 1st person plural object pronoun ; فعل ماض و«نا» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 1st person plural object pronoun ; فعل ماض و«نا» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 33:22:8](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A22%3A8%29)
 
 ## Pertanyaan terbuka
 

@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/ولقد نادانا نوح - 37-75#Teks ayat|As-Saffat 37:75]]"
   - "[[03 Al-Quran/Ayat/038 Sad/ووهبنا لداوود سليمان - 38-30#Teks ayat|Sad 38:30]]"
   - "[[03 Al-Quran/Ayat/038 Sad/وخذ بيدك ضغثا - 38-44#Teks ayat|Sad 38:44]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/والذين آمنوا وعملوا - 29-58#Teks ayat|Al-Ankabut 29:58]]"
 cssclasses:
   - arabic-note
 ---
@@ -85,6 +86,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 38:44:11](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A44%3A11%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/والذين آمنوا وعملوا - 29-58#Teks ayat|Al-Ankabut 29:58]]
+  - Bentuk ayat: `نِعْمَ`
+  - Makna pada ayat: senikmat/sebaik-baik
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 29:58:15](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A58%3A15%29)
 
 ## Pertanyaan terbuka
 

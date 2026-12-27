@@ -7,6 +7,7 @@ meaning: "mulut-mulut"
 occurrences:
   - "[[03 Al-Quran/Ayat/061 As-Saf/يريدون ليطفئوا نور - 61-8#Teks ayat|As-Saf 61:8]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/اليوم نختم على - 36-65#Teks ayat|Ya-Sin 36:65]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ما جعل الله - 33-4#Teks ayat|Al-Ahzab 33:4]]"
 cssclasses:
   - arabic-note
 ---
@@ -52,6 +53,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 36:65:4](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A65%3A4%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/ما جعل الله - 33-4#Teks ayat|Al-Ahzab 33:4]]
+  - Bentuk ayat: `بِأَفْوَاهِكُمْ ۖ`
+  - Makna pada ayat: dengan mulutmu
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; جار ومجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِ` (huruf jar prefiks), `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; جار ومجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 33:4:22](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A4%3A22%29)
 
 ## Pertanyaan terbuka
 

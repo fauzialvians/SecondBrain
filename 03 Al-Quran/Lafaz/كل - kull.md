@@ -111,6 +111,20 @@ occurrences:
   - "[[03 Al-Quran/Ayat/035 Fatir/يولج الليل في - 35-13#Teks ayat|Fatir 35:13]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/والذين كفروا لهم - 35-36#Teks ayat|Fatir 35:36]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/إنا نحن نحيي - 36-12#Teks ayat|Ya-Sin 36:12]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/كل نفس ذائقة - 29-57#Teks ayat|Al-Ankabut 29:57]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/الله يبسط الرزق - 29-62#Teks ayat|Al-Ankabut 29:62]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/وله من في - 30-26#Teks ayat|Ar-Rum 30:26]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/من الذين فرقوا - 30-32#Teks ayat|Ar-Rum 30:32]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/فانظر إلى آثار - 30-50#Teks ayat|Ar-Rum 30:50]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/ولقد ضربنا للناس - 30-58#Teks ayat|Ar-Rum 30:58]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/خلق السماوات بغير - 31-10#Teks ayat|Luqman 31:10]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/ولا تصعر خدك - 31-18#Teks ayat|Luqman 31:18]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/ألم تر أن - 31-29#Teks ayat|Luqman 31:29]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/ألم تر أن - 31-31#Teks ayat|Luqman 31:31]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/وإذا غشيهم موج - 31-32#Teks ayat|Luqman 31:32]]"
+  - "[[03 Al-Quran/Ayat/032 As-Sajdah/الذي أحسن كل - 32-7#Teks ayat|As-Sajdah 32:7]]"
+  - "[[03 Al-Quran/Ayat/032 As-Sajdah/ولو شئنا لآتينا - 32-13#Teks ayat|As-Sajdah 32:13]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وأورثكم أرضهم وديارهم - 33-27#Teks ayat|Al-Ahzab 33:27]]"
 cssclasses:
   - arabic-note
 ---
@@ -964,6 +978,115 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 36:12:9](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A12%3A9%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/كل نفس ذائقة - 29-57#Teks ayat|Al-Ankabut 29:57]]
+  - Bentuk ayat: `كُلُّ`
+  - Makna pada ayat: tiap-tiap
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 29:57:1](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A57%3A1%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/الله يبسط الرزق - 29-62#Teks ayat|Al-Ankabut 29:62]]
+  - Bentuk ayat: `بِكُلِّ`
+  - Makna pada ayat: dengan segala
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 29:62:12](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A62%3A12%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/وله من في - 30-26#Teks ayat|Ar-Rum 30:26]]
+  - Bentuk ayat: `كُلٌّ`
+  - Makna pada ayat: semua
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 30:26:6](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A26%3A6%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/من الذين فرقوا - 30-32#Teks ayat|Ar-Rum 30:32]]
+  - Bentuk ayat: `كُلُّ`
+  - Makna pada ayat: tiap
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 30:32:7](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A32%3A7%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/فانظر إلى آثار - 30-50#Teks ayat|Ar-Rum 30:50]]
+  - Bentuk ayat: `كُلِّ`
+  - Makna pada ayat: segala
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 30:50:17](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A50%3A17%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/ولقد ضربنا للناس - 30-58#Teks ayat|Ar-Rum 30:58]]
+  - Bentuk ayat: `كُلِّ`
+  - Makna pada ayat: segala
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 30:58:8](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A58%3A8%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/خلق السماوات بغير - 31-10#Teks ayat|Luqman 31:10]]
+  - Bentuk ayat: `كُلِّ`
+  - Makna pada ayat: macam-macam
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 31:10:16](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A10%3A16%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/خلق السماوات بغير - 31-10#Teks ayat|Luqman 31:10]]
+  - Bentuk ayat: `كُلِّ`
+  - Makna pada ayat: macam-macam
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 31:10:25](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A10%3A25%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/ولا تصعر خدك - 31-18#Teks ayat|Luqman 31:18]]
+  - Bentuk ayat: `كُلَّ`
+  - Makna pada ayat: setiap
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 31:18:14](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A18%3A14%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/ألم تر أن - 31-29#Teks ayat|Luqman 31:29]]
+  - Bentuk ayat: `كُلٌّ`
+  - Makna pada ayat: masing-masing
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 31:29:16](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A29%3A16%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/ألم تر أن - 31-31#Teks ayat|Luqman 31:31]]
+  - Bentuk ayat: `لِّكُلِّ`
+  - Makna pada ayat: bagi setiap
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `لِّ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 31:31:17](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A31%3A17%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/وإذا غشيهم موج - 31-32#Teks ayat|Luqman 31:32]]
+  - Bentuk ayat: `كُلُّ`
+  - Makna pada ayat: tiap-tiap
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 31:32:20](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A32%3A20%29)
+
+- [[03 Al-Quran/Ayat/032 As-Sajdah/الذي أحسن كل - 32-7#Teks ayat|As-Sajdah 32:7]]
+  - Bentuk ayat: `كُلَّ`
+  - Makna pada ayat: setiap
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 32:7:3](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A7%3A3%29)
+
+- [[03 Al-Quran/Ayat/032 As-Sajdah/ولو شئنا لآتينا - 32-13#Teks ayat|As-Sajdah 32:13]]
+  - Bentuk ayat: `كُلَّ`
+  - Makna pada ayat: setiap
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 32:13:4](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A13%3A4%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/وأورثكم أرضهم وديارهم - 33-27#Teks ayat|Al-Ahzab 33:27]]
+  - Bentuk ayat: `كُلِّ`
+  - Makna pada ayat: segala
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 33:27:11](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A27%3A11%29)
 
 ## Pertanyaan terbuka
 

@@ -25,6 +25,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/فما ظنكم برب - 37-87#Teks ayat|As-Saffat 37:87]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/والحمد لله رب - 37-182#Teks ayat|As-Saffat 37:182]]"
   - "[[03 Al-Quran/Ayat/038 Sad/إن هو إلا - 38-87#Teks ayat|Sad 38:87]]"
+  - "[[03 Al-Quran/Ayat/032 As-Sajdah/تنزيل الكتاب لا - 32-2#Teks ayat|As-Sajdah 32:2]]"
 cssclasses:
   - arabic-note
 ---
@@ -212,6 +213,14 @@ cssclasses:
   - Imbuhan: `لِّ` (huruf jar prefiks), `لْ` (artikel penentu isim)
   - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور`
   - Sumber: [QAC 38:87:5](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A87%3A5%29)
+
+- [[03 Al-Quran/Ayat/032 As-Sajdah/تنزيل الكتاب لا - 32-2#Teks ayat|As-Sajdah 32:2]]
+  - Bentuk ayat: `الْعَالَمِينَ`
+  - Makna pada ayat: semesta alam
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 32:2:8](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A2%3A8%29)
 
 ## Pertanyaan terbuka
 

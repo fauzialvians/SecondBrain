@@ -22,6 +22,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/والشمس تجري لمستقر - 36-38#Teks ayat|Ya-Sin 36:38]]"
   - "[[03 Al-Quran/Ayat/038 Sad/فسخرنا له الريح - 38-36#Teks ayat|Sad 38:36]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/لكن الذين اتقوا - 39-20#Teks ayat|Az-Zumar 39:20]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/والذين آمنوا وعملوا - 29-58#Teks ayat|Al-Ankabut 29:58]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/ومن آياته أن - 30-46#Teks ayat|Ar-Rum 30:46]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/ألم تر أن - 31-31#Teks ayat|Luqman 31:31]]"
 cssclasses:
   - arabic-note
 ---
@@ -169,6 +172,28 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person feminine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person feminine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 39:20:11](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A20%3A11%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/والذين آمنوا وعملوا - 29-58#Teks ayat|Al-Ankabut 29:58]]
+  - Bentuk ayat: `تَجْرِي`
+  - Makna pada ayat: mengalir
+  - Fungsi gramatikal: V – 3rd person feminine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person feminine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 29:58:9](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A58%3A9%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/ومن آياته أن - 30-46#Teks ayat|Ar-Rum 30:46]]
+  - Bentuk ayat: `وَلِتَجْرِيَ`
+  - Makna pada ayat: dan supaya berlayar
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRP – prefixed particle of purpose lām ; V – 3rd person feminine singular imperfect verb, subjunctive mood ; الواو عاطفة ; اللام لام التعليل ; فعل مضارع منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `لِ` (segmen QAC PRP)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRP – prefixed particle of purpose lām ; V – 3rd person feminine singular imperfect verb, subjunctive mood ; الواو عاطفة ; اللام لام التعليل ; فعل مضارع منصوب`
+  - Sumber: [QAC 30:46:10](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A46%3A10%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/ألم تر أن - 31-31#Teks ayat|Luqman 31:31]]
+  - Bentuk ayat: `تَجْرِي`
+  - Makna pada ayat: berlayar
+  - Fungsi gramatikal: V – 3rd person feminine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person feminine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 31:31:5](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A31%3A5%29)
 
 ## Pertanyaan terbuka
 

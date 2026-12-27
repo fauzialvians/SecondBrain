@@ -7,6 +7,7 @@ meaning: "mereka bertanya"
 occurrences:
   - "[[03 Al-Quran/Ayat/079 An-Naziat/يسألونك عن الساعة - 79-42#Teks ayat|An-Nazi'at 79:42]]"
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/يسألون أيان يوم - 51-12#Teks ayat|Adh-Dhariyat 51:12]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يحسبون الأحزاب لم - 33-20#Teks ayat|Al-Ahzab 33:20]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 51:12:1](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A12%3A1%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يحسبون الأحزاب لم - 33-20#Teks ayat|Al-Ahzab 33:20]]
+  - Bentuk ayat: `يَسْأَلُونَ`
+  - Makna pada ayat: mereka menanyakan
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 33:20:14](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A20%3A14%29)
 
 ## Pertanyaan terbuka
 

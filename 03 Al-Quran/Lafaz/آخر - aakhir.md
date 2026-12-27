@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/لقد كان لكم - 60-6#Teks ayat|Al-Mumtahanah 60:6]]"
   - "[[03 Al-Quran/Ayat/065 At-Talaq/فإذا بلغن أجلهن - 65-2#Teks ayat|At-Talaq 65:2]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/هو الأول والآخر - 57-3#Teks ayat|Al-Hadid 57:3]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/لقد كان لكم - 33-21#Teks ayat|Al-Ahzab 33:21]]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +69,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine singular noun ; الواو عاطفة ; اسم مرفوع`
   - Sumber: [QAC 57:3:3](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A3%3A3%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/لقد كان لكم - 33-21#Teks ayat|Al-Ahzab 33:21]]
+  - Bentuk ayat: `الْآخِرَ`
+  - Makna pada ayat: akhir
+  - Fungsi gramatikal: N – accusative masculine singular noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine singular noun ; اسم منصوب`
+  - Sumber: [QAC 33:21:14](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A21%3A14%29)
 
 ## Pertanyaan terbuka
 

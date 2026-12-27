@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/للفقراء المهاجرين الذين - 59-8#Teks ayat|Al-Hashr 59:8]]"
   - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/لا ينهاكم الله - 60-8#Teks ayat|Al-Mumtahanah 60:8]]"
   - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/إنما ينهاكم الله - 60-9#Teks ayat|Al-Mumtahanah 60:9]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وأورثكم أرضهم وديارهم - 33-27#Teks ayat|Al-Ahzab 33:27]]"
 cssclasses:
   - arabic-note
 ---
@@ -72,6 +73,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive feminine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 60:9:11](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A9%3A11%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/وأورثكم أرضهم وديارهم - 33-27#Teks ayat|Al-Ahzab 33:27]]
+  - Bentuk ayat: `وَدِيَارَهُمْ`
+  - Makna pada ayat: dan rumah-rumah mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative feminine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative feminine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 33:27:3](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A27%3A3%29)
 
 ## Pertanyaan terbuka
 

@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/053 An-Najm/ولقد رآه نزلة - 53-13#Teks ayat|An-Najm 53:13]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/فاطلع فرآه في - 37-55#Teks ayat|As-Saffat 37:55]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/أفمن زين له - 35-8#Teks ayat|Fatir 35:8]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ولما رأى المؤمنون - 33-22#Teks ayat|Al-Ahzab 33:22]]"
 cssclasses:
   - arabic-note
 ---
@@ -82,6 +83,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine singular object pronoun ; الفاء استئنافية ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 35:8:6](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A8%3A6%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/ولما رأى المؤمنون - 33-22#Teks ayat|Al-Ahzab 33:22]]
+  - Bentuk ayat: `رَأَى`
+  - Makna pada ayat: melihat
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 33:22:2](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A22%3A2%29)
 
 ## Pertanyaan terbuka
 

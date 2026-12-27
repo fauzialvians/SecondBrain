@@ -9,6 +9,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/064 At-Taghabun/ألم يأتكم نبأ - 64-5#Teks ayat|At-Taghabun 64:5]]"
   - "[[03 Al-Quran/Ayat/052 At-Tur/أم لهم سلم - 52-38#Teks ayat|At-Tur 52:38]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/وسيق الذين كفروا - 39-71#Teks ayat|Az-Zumar 39:71]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/يا بني إنها إن - 31-16#Teks ayat|Luqman 31:16]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يحسبون الأحزاب لم - 33-20#Teks ayat|Al-Ahzab 33:20]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا نساء النبي من - 33-30#Teks ayat|Al-Ahzab 33:30]]"
 cssclasses:
   - arabic-note
 ---
@@ -71,6 +74,27 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, jussive mood ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع مجزوم والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 39:71:16](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A71%3A16%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/يا بني إنها إن - 31-16#Teks ayat|Luqman 31:16]]
+  - Bentuk ayat: `يَأْتِ`
+  - Makna pada ayat: mendatangkan
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 31:16:18](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A16%3A18%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يحسبون الأحزاب لم - 33-20#Teks ayat|Al-Ahzab 33:20]]
+  - Bentuk ayat: `يَأْتِ`
+  - Makna pada ayat: datang
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 33:20:6](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A20%3A6%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يا نساء النبي من - 33-30#Teks ayat|Al-Ahzab 33:30]]
+  - Bentuk ayat: `يَأْتِ`
+  - Makna pada ayat: mendatangkan/mengerjakan
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 33:30:4](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A30%3A4%29)
 
 ## Pertanyaan terbuka
 

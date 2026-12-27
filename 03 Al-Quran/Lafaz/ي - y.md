@@ -24,6 +24,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/ما كان لي - 38-69#Teks ayat|Sad 38:69]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/وما لي لا - 36-22#Teks ayat|Ya-Sin 36:22]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/بما غفر لي - 36-27#Teks ayat|Ya-Sin 36:27]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/ووصينا الإنسان بوالديه - 31-14#Teks ayat|Luqman 31:14]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/وإن جاهداك على - 31-15#Teks ayat|Luqman 31:15]]"
 cssclasses:
   - arabic-note
 ---
@@ -219,6 +221,22 @@ cssclasses:
   - Imbuhan: `لِ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition lām ; PRON – 1st person singular personal pronoun ; جار ومجرور`
   - Sumber: [QAC 36:27:3](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A27%3A3%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/ووصينا الإنسان بوالديه - 31-14#Teks ayat|Luqman 31:14]]
+  - Bentuk ayat: `لِي`
+  - Makna pada ayat: kepada-Ku
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 1st person singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 1st person singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 31:14:14](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A14%3A14%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/وإن جاهداك على - 31-15#Teks ayat|Luqman 31:15]]
+  - Bentuk ayat: `بِي`
+  - Makna pada ayat: dengan Aku
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 1st person singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 1st person singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 31:15:6](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A15%3A6%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,9 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "anakku (panggilan sayang)"
 occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/فلما بلغ معه - 37-102#Teks ayat|As-Saffat 37:102]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/وإذ قال لقمان - 31-13#Teks ayat|Luqman 31:13]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/يا بني إنها إن - 31-16#Teks ayat|Luqman 31:16]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/يا بني أقم الصلاة - 31-17#Teks ayat|Luqman 31:17]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +45,33 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; أداة نداء ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 37:102:6](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A102%3A6%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/وإذ قال لقمان - 31-13#Teks ayat|Luqman 31:13]]
+  - Bentuk ayat: `يَا بُنَيَّ`
+  - Makna pada ayat: wahai anakku (Kemenag; gloss Quran.com pada token ini tidak sesuai)
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – accusative masculine noun ; PRON – 1st person singular possessive pronoun ; أداة نداء ; اسم منصوب والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `يَا` (segmen QAC VOC), `يَّ` (pronomina terikat; ya’ menyatu dalam tasydid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – accusative masculine noun ; PRON – 1st person singular possessive pronoun ; أداة نداء ; اسم منصوب والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 31:13:7](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A13%3A7%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/يا بني إنها إن - 31-16#Teks ayat|Luqman 31:16]]
+  - Bentuk ayat: `يَا بُنَيَّ`
+  - Makna pada ayat: wahai anakku (Kemenag; gloss Quran.com pada token ini tidak sesuai)
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – accusative masculine noun ; PRON – 1st person singular possessive pronoun ; أداة نداء ; اسم منصوب والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `يَا` (segmen QAC VOC), `يَّ` (pronomina terikat; ya’ menyatu dalam tasydid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – accusative masculine noun ; PRON – 1st person singular possessive pronoun ; أداة نداء ; اسم منصوب والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 31:16:1](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A16%3A1%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/يا بني أقم الصلاة - 31-17#Teks ayat|Luqman 31:17]]
+  - Bentuk ayat: `يَا بُنَيَّ`
+  - Makna pada ayat: wahai anakku (Kemenag; gloss Quran.com pada token ini tidak sesuai)
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – accusative masculine noun ; PRON – 1st person singular possessive pronoun ; أداة نداء ; اسم منصوب والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `يَا` (segmen QAC VOC), `يَّ` (pronomina terikat; ya’ menyatu dalam tasydid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – accusative masculine noun ; PRON – 1st person singular possessive pronoun ; أداة نداء ; اسم منصوب والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 31:17:1](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A17%3A1%29)
 
 ## Pertanyaan terbuka
 

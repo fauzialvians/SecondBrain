@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/048 Al-Fath/قل للمخلفين من - 48-16#Teks ayat|Al-Fath 48:16]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/ليس على الأعمى - 48-17#Teks ayat|Al-Fath 48:17]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ليعذب الله المنافقين - 33-73#Teks ayat|Al-Ahzab 33:73]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ليجزي الله الصادقين - 33-24#Teks ayat|Al-Ahzab 33:24]]"
 cssclasses:
   - arabic-note
 ---
@@ -107,6 +108,14 @@ cssclasses:
   - Imbuhan: `لِّ` (segmen QAC PRP)
   - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 3rd person masculine singular (form II) imperfect verb, subjunctive mood ; اللام لام التعليل ; فعل مضارع منصوب`
   - Sumber: [QAC 33:73:1](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A73%3A1%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/ليجزي الله الصادقين - 33-24#Teks ayat|Al-Ahzab 33:24]]
+  - Bentuk ayat: `وَيُعَذِّبَ`
+  - Makna pada ayat: dan Dia menyiksa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form II) imperfect verb, subjunctive mood ; الواو عاطفة ; فعل مضارع منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form II) imperfect verb, subjunctive mood ; الواو عاطفة ; فعل مضارع منصوب`
+  - Sumber: [QAC 33:24:5](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A24%3A5%29)
 
 ## Pertanyaan terbuka
 

@@ -11,6 +11,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/ألم يروا كم - 36-31#Teks ayat|Ya-Sin 36:31]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/فلا يستطيعون توصية - 36-50#Teks ayat|Ya-Sin 36:50]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/ولو نشاء لمسخناهم - 36-67#Teks ayat|Ya-Sin 36:67]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/ظهر الفساد في - 30-41#Teks ayat|Ar-Rum 30:41]]"
+  - "[[03 Al-Quran/Ayat/032 As-Sajdah/ولنذيقنهم من العذاب - 32-21#Teks ayat|As-Sajdah 32:21]]"
 cssclasses:
   - arabic-note
 ---
@@ -85,6 +87,22 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 36:67:10](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A67%3A10%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/ظهر الفساد في - 30-41#Teks ayat|Ar-Rum 30:41]]
+  - Bentuk ayat: `يَرْجِعُونَ`
+  - Makna pada ayat: mereka kembali
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 30:41:15](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A41%3A15%29)
+
+- [[03 Al-Quran/Ayat/032 As-Sajdah/ولنذيقنهم من العذاب - 32-21#Teks ayat|As-Sajdah 32:21]]
+  - Bentuk ayat: `يَرْجِعُونَ`
+  - Makna pada ayat: mereka kembali
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 32:21:9](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A21%3A9%29)
 
 ## Pertanyaan terbuka
 

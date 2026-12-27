@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/047 Muhammad/فكيف إذا توفتهم - 47-27#Teks ayat|Muhammad 47:27]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/ولو قاتلكم الذين - 48-22#Teks ayat|Al-Fath 48:22]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/ومن الليل فسبحه - 50-40#Teks ayat|Qaf 50:40]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ولقد كانوا عاهدوا - 33-15#Teks ayat|Al-Ahzab 33:15]]"
 cssclasses:
   - arabic-note
 ---
@@ -79,6 +80,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural noun ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 50:40:4](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A40%3A4%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/ولقد كانوا عاهدوا - 33-15#Teks ayat|Al-Ahzab 33:15]]
+  - Bentuk ayat: `الْأَدْبَارَ ۚ`
+  - Makna pada ayat: kebelakang
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 33:15:9](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A15%3A9%29)
 
 ## Pertanyaan terbuka
 

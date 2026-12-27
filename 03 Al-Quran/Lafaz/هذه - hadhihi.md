@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/يا قوم إنما هذه - 40-39#Teks ayat|Ghafir 40:39]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/هذه جهنم التي - 36-63#Teks ayat|Ya-Sin 36:63]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/قل يا عباد الذين - 39-10#Teks ayat|Az-Zumar 39:10]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وما هذه الحياة - 29-64#Teks ayat|Al-Ankabut 29:64]]"
 cssclasses:
   - arabic-note
 ---
@@ -105,6 +106,13 @@ cssclasses:
   - Fungsi gramatikal: DEM – feminine singular demonstrative pronoun ; اسم اشارة
   - Morfologi QAC: `DEM – feminine singular demonstrative pronoun ; اسم اشارة`
   - Sumber: [QAC 39:10:10](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A10%3A10%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/وما هذه الحياة - 29-64#Teks ayat|Al-Ankabut 29:64]]
+  - Bentuk ayat: `هَٰذِهِ`
+  - Makna pada ayat: ini
+  - Fungsi gramatikal: DEM – feminine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – feminine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 29:64:2](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A64%3A2%29)
 
 ## Pertanyaan terbuka
 

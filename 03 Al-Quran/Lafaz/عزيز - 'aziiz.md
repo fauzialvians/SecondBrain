@@ -47,6 +47,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/035 Fatir/وما ذلك على - 35-17#Teks ayat|Fatir 35:17]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/ومن الناس والدواب - 35-28#Teks ayat|Fatir 35:28]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/تنزيل العزيز الرحيم - 36-5#Teks ayat|Ya-Sin 36:5]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/بنصر الله ينصر - 30-5#Teks ayat|Ar-Rum 30:5]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/وهو الذي يبدأ - 30-27#Teks ayat|Ar-Rum 30:27]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/خالدين فيها وعد - 31-9#Teks ayat|Luqman 31:9]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/ولو أنما في - 31-27#Teks ayat|Luqman 31:27]]"
+  - "[[03 Al-Quran/Ayat/032 As-Sajdah/ذلك عالم الغيب - 32-6#Teks ayat|As-Sajdah 32:6]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ورد الله الذين - 33-25#Teks ayat|Al-Ahzab 33:25]]"
 cssclasses:
   - arabic-note
 ---
@@ -412,6 +418,54 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `ADJ – genitive masculine singular adjective ; صفة مجرورة`
   - Sumber: [QAC 36:5:2](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A5%3A2%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/بنصر الله ينصر - 30-5#Teks ayat|Ar-Rum 30:5]]
+  - Bentuk ayat: `الْعَزِيزُ`
+  - Makna pada ayat: Maha Perkasa
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 30:5:7](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A5%3A7%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/وهو الذي يبدأ - 30-27#Teks ayat|Ar-Rum 30:27]]
+  - Bentuk ayat: `الْعَزِيزُ`
+  - Makna pada ayat: Maha Perkasa
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 30:27:17](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A27%3A17%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/خالدين فيها وعد - 31-9#Teks ayat|Luqman 31:9]]
+  - Bentuk ayat: `الْعَزِيزُ`
+  - Makna pada ayat: Maha Perkasa
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 31:9:7](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A9%3A7%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/ولو أنما في - 31-27#Teks ayat|Luqman 31:27]]
+  - Bentuk ayat: `عَزِيزٌ`
+  - Makna pada ayat: Maha Perkasa
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 31:27:20](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A27%3A20%29)
+
+- [[03 Al-Quran/Ayat/032 As-Sajdah/ذلك عالم الغيب - 32-6#Teks ayat|As-Sajdah 32:6]]
+  - Bentuk ayat: `الْعَزِيزُ`
+  - Makna pada ayat: Maha Perkasa
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 32:6:5](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A6%3A5%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/ورد الله الذين - 33-25#Teks ayat|Al-Ahzab 33:25]]
+  - Bentuk ayat: `عَزِيزًا`
+  - Makna pada ayat: Maha Perkasa
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 33:25:16](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A25%3A16%29)
 
 ## Pertanyaan terbuka
 

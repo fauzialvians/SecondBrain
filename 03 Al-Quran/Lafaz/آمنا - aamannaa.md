@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/قالت الأعراب آمنا - 49-14#Teks ayat|Al-Hujurat 49:14]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/فلما رأوا بأسنا - 40-84#Teks ayat|Ghafir 40:84]]"
   - "[[03 Al-Quran/Ayat/034 Saba/وقالوا آمنا به - 34-52#Teks ayat|Saba 34:52]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ولا تجادلوا أهل - 29-46#Teks ayat|Al-Ankabut 29:46]]"
 cssclasses:
   - arabic-note
 ---
@@ -86,6 +87,14 @@ cssclasses:
   - Imbuhan: `نَّا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 34:52:2](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A52%3A2%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/ولا تجادلوا أهل - 29-46#Teks ayat|Al-Ankabut 29:46]]
+  - Bentuk ayat: `آمَنَّا`
+  - Makna pada ayat: kami beriman
+  - Fungsi gramatikal: V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَّا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 29:46:14](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A46%3A14%29)
 
 ## Pertanyaan terbuka
 

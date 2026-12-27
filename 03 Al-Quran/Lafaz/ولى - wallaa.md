@@ -1,0 +1,48 @@
+---
+type: quran-lexeme
+lemma: "وَلَّىٰ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/ولي|ولي]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "dia berpaling"
+occurrences:
+  - "[[03 Al-Quran/Ayat/031 Luqman/وإذا تتلى عليه - 31-7#Teks ayat|Luqman 31:7]]"
+cssclasses:
+  - arabic-note
+---
+
+# وَلَّىٰ — wallaa
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** وَلَّىٰ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/ولي|ولي]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** dia berpaling
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** وَلَّىٰ  
+**Transliterasi:** wallaa  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/ولي|ولي]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/031 Luqman/وإذا تتلى عليه - 31-7#Teks ayat|Luqman 31:7]]
+  - Bentuk ayat: `وَلَّىٰ`
+  - Makna pada ayat: dia berpaling
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) perfect verb ; فعل ماض`
+  - Sumber: [QAC 31:7:5](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A7%3A5%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/ولي|ولي]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

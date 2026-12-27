@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/ألم تر أن - 39-21#Teks ayat|Az-Zumar 39:21]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/ألم تر أن - 35-27#Teks ayat|Fatir 35:27]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/ومن الناس والدواب - 35-28#Teks ayat|Fatir 35:28]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/ومن آياته خلق - 30-22#Teks ayat|Ar-Rum 30:22]]"
 cssclasses:
   - arabic-note
 ---
@@ -70,6 +71,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative masculine plural noun → Color ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 35:28:6](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A28%3A6%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/ومن آياته خلق - 30-22#Teks ayat|Ar-Rum 30:22]]
+  - Bentuk ayat: `وَأَلْوَانِكُمْ ۚ`
+  - Makna pada ayat: dan warnamu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural noun → Color ; PRON – 2nd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural noun → Color ; PRON – 2nd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 30:22:8](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A22%3A8%29)
 
 ## Pertanyaan terbuka
 

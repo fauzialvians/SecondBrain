@@ -7,6 +7,7 @@ meaning: "pemberi siksaan"
 occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/فإما نذهبن بك - 43-41#Teks ayat|Az-Zukhruf 43:41]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/يوم نبطش البطشة - 44-16#Teks ayat|Ad-Dukhan 44:16]]"
+  - "[[03 Al-Quran/Ayat/032 As-Sajdah/ومن أظلم ممن - 32-22#Teks ayat|As-Sajdah 32:22]]"
 cssclasses:
   - arabic-note
 ---
@@ -47,6 +48,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural (form VIII) active participle ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural (form VIII) active participle ; اسم مرفوع`
   - Sumber: [QAC 44:16:6](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A16%3A6%29)
+
+- [[03 Al-Quran/Ayat/032 As-Sajdah/ومن أظلم ممن - 32-22#Teks ayat|As-Sajdah 32:22]]
+  - Bentuk ayat: `مُنتَقِمُونَ`
+  - Makna pada ayat: yang menyiksa
+  - Fungsi gramatikal: N – nominative masculine plural (form VIII) active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural (form VIII) active participle ; اسم مرفوع`
+  - Sumber: [QAC 32:22:13](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A22%3A13%29)
 
 ## Pertanyaan terbuka
 

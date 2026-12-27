@@ -7,6 +7,7 @@ meaning: "Kami siksa/hukum"
 occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/فانتقمنا منهم فانظر - 43-25#Teks ayat|Az-Zukhruf 43:25]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/فلما آسفونا انتقمنا - 43-55#Teks ayat|Az-Zukhruf 43:55]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/ولقد أرسلنا من - 30-47#Teks ayat|Ar-Rum 30:47]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 1st person plural (form VIII) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 43:55:3](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A55%3A3%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/ولقد أرسلنا من - 30-47#Teks ayat|Ar-Rum 30:47]]
+  - Bentuk ayat: `فَانتَقَمْنَا`
+  - Makna pada ayat: lalu Kami menyiksa
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 1st person plural (form VIII) perfect verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `فَ` (segmen QAC REM), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 1st person plural (form VIII) perfect verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 30:47:10](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A47%3A10%29)
 
 ## Pertanyaan terbuka
 

@@ -28,6 +28,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/وضرب لنا مثلا - 36-78#Teks ayat|Ya-Sin 36:78]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/فإنما هي زجرة - 37-19#Teks ayat|As-Saffat 37:19]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/إنا جعلنا في - 36-8#Teks ayat|Ya-Sin 36:8]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ولا تجادلوا أهل - 29-46#Teks ayat|Al-Ankabut 29:46]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وما هذه الحياة - 29-64#Teks ayat|Al-Ankabut 29:64]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وإذ قالت طائفة - 33-13#Teks ayat|Al-Ahzab 33:13]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ولو دخلت عليهم - 33-14#Teks ayat|Al-Ahzab 33:14]]"
 cssclasses:
   - arabic-note
 ---
@@ -221,6 +225,37 @@ cssclasses:
   - Imbuhan: `فَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; PRON – 3rd person feminine singular personal pronoun ; الفاء عاطفة ; ضمير منفصل`
   - Sumber: [QAC 36:8:6](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A8%3A6%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/ولا تجادلوا أهل - 29-46#Teks ayat|Al-Ankabut 29:46]]
+  - Bentuk ayat: `هِيَ`
+  - Makna pada ayat: ia
+  - Fungsi gramatikal: PRON – 3rd person feminine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person feminine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 29:46:7](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A46%3A7%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/وما هذه الحياة - 29-64#Teks ayat|Al-Ankabut 29:64]]
+  - Bentuk ayat: `لَهِيَ`
+  - Makna pada ayat: sungguh ia
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; PRON – 3rd person feminine singular personal pronoun ; اللام لام التوكيد ; ضمير منفصل
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; PRON – 3rd person feminine singular personal pronoun ; اللام لام التوكيد ; ضمير منفصل`
+  - Sumber: [QAC 29:64:11](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A64%3A11%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/وإذ قالت طائفة - 33-13#Teks ayat|Al-Ahzab 33:13]]
+  - Bentuk ayat: `هِيَ`
+  - Makna pada ayat: padahal ia
+  - Fungsi gramatikal: PRON – 3rd person feminine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person feminine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 33:13:20](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A13%3A20%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/ولو دخلت عليهم - 33-14#Teks ayat|Al-Ahzab 33:14]]
+  - Bentuk ayat: `بِهَا`
+  - Makna pada ayat: dengannya
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person feminine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person feminine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 33:14:12](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A14%3A12%29)
 
 ## Pertanyaan terbuka
 

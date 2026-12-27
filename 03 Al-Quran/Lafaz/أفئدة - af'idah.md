@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/104 Al-Humazah/التي تطلع على - 104-7#Teks ayat|Al-Humazah 104:7]]"
   - "[[03 Al-Quran/Ayat/067 Al-Mulk/قل هو الذي - 67-23#Teks ayat|Al-Mulk 67:23]]"
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ولقد مكناهم فيما - 46-26#Teks ayat|Al-Ahqaf 46:26]]"
+  - "[[03 Al-Quran/Ayat/032 As-Sajdah/ثم سواه ونفخ - 32-9#Teks ayat|As-Sajdah 32:9]]"
 cssclasses:
   - arabic-note
 ---
@@ -69,6 +70,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 46:26:19](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A26%3A19%29)
+
+- [[03 Al-Quran/Ayat/032 As-Sajdah/ثم سواه ونفخ - 32-9#Teks ayat|As-Sajdah 32:9]]
+  - Bentuk ayat: `وَالْأَفْئِدَةَ ۚ`
+  - Makna pada ayat: dan hati
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 32:9:11](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A9%3A11%29)
 
 ## Pertanyaan terbuka
 

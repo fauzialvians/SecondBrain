@@ -9,6 +9,10 @@
 
 ## Peta
 
+### Juz 21
+
+- [[03 Al-Quran/Surah/029 Al-Ankabut|29 Al-Ankabut]] (ayat 46–69) · [[03 Al-Quran/Surah/030 Ar-Rum|30 Ar-Rum]] · [[03 Al-Quran/Surah/031 Luqman|31 Luqman]] · [[03 Al-Quran/Surah/032 As-Sajdah|32 As-Sajdah]] · [[03 Al-Quran/Surah/033 Al-Ahzab|33 Al-Ahzab]] (ayat 1–30)
+
 ### Juz 22
 
 - [[03 Al-Quran/Surah/033 Al-Ahzab|33 Al-Ahzab]] (ayat 31–73) · [[03 Al-Quran/Surah/034 Saba|34 Saba]] · [[03 Al-Quran/Surah/035 Fatir|35 Fatir]] · [[03 Al-Quran/Surah/036 Ya-Sin|36 Ya-Sin]] (ayat 1–27)

@@ -7,6 +7,7 @@ meaning: "bersinar/terang"
 occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وداعيا إلى الله - 33-46#Teks ayat|Al-Ahzab 33:46]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/وإن يكذبوك فقد - 35-25#Teks ayat|Fatir 35:25]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/ألم تروا أن - 31-20#Teks ayat|Luqman 31:20]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine (form IV) active participle ; اسم مجرور`
   - Sumber: [QAC 35:25:13](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A25%3A13%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/ألم تروا أن - 31-20#Teks ayat|Luqman 31:20]]
+  - Bentuk ayat: `مُّنِيرٍ`
+  - Makna pada ayat: memberi penerangan
+  - Fungsi gramatikal: N – genitive masculine indefinite (form IV) active participle ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite (form IV) active participle ; اسم مجرور`
+  - Sumber: [QAC 31:20:30](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A20%3A30%29)
 
 ## Pertanyaan terbuka
 

@@ -269,6 +269,40 @@ occurrences:
   - "[[03 Al-Quran/Ayat/035 Fatir/والذين كفروا لهم - 35-36#Teks ayat|Fatir 35:36]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/قل أرأيتم شركاءكم - 35-40#Teks ayat|Fatir 35:40]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/أولم يسيروا في - 35-44#Teks ayat|Fatir 35:44]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ولا تجادلوا أهل - 29-46#Teks ayat|Al-Ankabut 29:46]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وكذلك أنزلنا إليك - 29-47#Teks ayat|Al-Ankabut 29:47]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/بل هو آيات - 29-49#Teks ayat|Al-Ankabut 29:49]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/قل كفى بالله - 29-52#Teks ayat|Al-Ankabut 29:52]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/يا عبادي الذين آمنوا - 29-56#Teks ayat|Al-Ankabut 29:56]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/والذين آمنوا وعملوا - 29-58#Teks ayat|Al-Ankabut 29:58]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/الذين صبروا وعلى - 29-59#Teks ayat|Al-Ankabut 29:59]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/والذين جاهدوا فينا - 29-69#Teks ayat|Al-Ankabut 29:69]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/أولم يسيروا في - 30-9#Teks ayat|Ar-Rum 30:9]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/ثم كان عاقبة - 30-10#Teks ayat|Ar-Rum 30:10]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/فأما الذين آمنوا - 30-15#Teks ayat|Ar-Rum 30:15]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/وأما الذين كفروا - 30-16#Teks ayat|Ar-Rum 30:16]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/بل اتبع الذين - 30-29#Teks ayat|Ar-Rum 30:29]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/من الذين فرقوا - 30-32#Teks ayat|Ar-Rum 30:32]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/فآت ذا القربى - 30-38#Teks ayat|Ar-Rum 30:38]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/قل سيروا في - 30-42#Teks ayat|Ar-Rum 30:42]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/ليجزي الذين آمنوا - 30-45#Teks ayat|Ar-Rum 30:45]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/ولقد أرسلنا من - 30-47#Teks ayat|Ar-Rum 30:47]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/وقال الذين أوتوا - 30-56#Teks ayat|Ar-Rum 30:56]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/فيومئذ لا ينفع - 30-57#Teks ayat|Ar-Rum 30:57]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/ولقد ضربنا للناس - 30-58#Teks ayat|Ar-Rum 30:58]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/كذلك يطبع الله - 30-59#Teks ayat|Ar-Rum 30:59]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/فاصبر إن وعد - 30-60#Teks ayat|Ar-Rum 30:60]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/الذين يقيمون الصلاة - 31-4#Teks ayat|Luqman 31:4]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/إن الذين آمنوا - 31-8#Teks ayat|Luqman 31:8]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/هذا خلق الله - 31-11#Teks ayat|Luqman 31:11]]"
+  - "[[03 Al-Quran/Ayat/032 As-Sajdah/إنما يؤمن بآياتنا - 32-15#Teks ayat|As-Sajdah 32:15]]"
+  - "[[03 Al-Quran/Ayat/032 As-Sajdah/أما الذين آمنوا - 32-19#Teks ayat|As-Sajdah 32:19]]"
+  - "[[03 Al-Quran/Ayat/032 As-Sajdah/وأما الذين فسقوا - 32-20#Teks ayat|As-Sajdah 32:20]]"
+  - "[[03 Al-Quran/Ayat/032 As-Sajdah/قل يوم الفتح - 32-29#Teks ayat|As-Sajdah 32:29]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها الذين آمنوا - 33-9#Teks ayat|Al-Ahzab 33:9]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وإذ يقول المنافقون - 33-12#Teks ayat|Al-Ahzab 33:12]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ورد الله الذين - 33-25#Teks ayat|Al-Ahzab 33:25]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وأنزل الذين ظاهروهم - 33-26#Teks ayat|Al-Ahzab 33:26]]"
 cssclasses:
   - arabic-note
 ---
@@ -2546,6 +2580,250 @@ cssclasses:
   - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
   - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
   - Sumber: [QAC 35:44:9](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A44%3A9%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/ولا تجادلوا أهل - 29-46#Teks ayat|Al-Ankabut 29:46]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 29:46:10](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A46%3A10%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/وكذلك أنزلنا إليك - 29-47#Teks ayat|Al-Ankabut 29:47]]
+  - Bentuk ayat: `فَالَّذِينَ`
+  - Makna pada ayat: maka orang-orang yang
+  - Fungsi gramatikal: REM – prefixed resumption particle ; REL – masculine plural relative pronoun ; الفاء استئنافية ; اسم موصول
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; REL – masculine plural relative pronoun ; الفاء استئنافية ; اسم موصول`
+  - Sumber: [QAC 29:47:5](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A47%3A5%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/بل هو آيات - 29-49#Teks ayat|Al-Ankabut 29:49]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 29:49:7](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A49%3A7%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/قل كفى بالله - 29-52#Teks ayat|Al-Ankabut 29:52]]
+  - Bentuk ayat: `وَالَّذِينَ`
+  - Makna pada ayat: dan orang-orang yang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – masculine plural relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – masculine plural relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 29:52:12](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A52%3A12%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/يا عبادي الذين آمنوا - 29-56#Teks ayat|Al-Ankabut 29:56]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 29:56:2](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A56%3A2%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/والذين آمنوا وعملوا - 29-58#Teks ayat|Al-Ankabut 29:58]]
+  - Bentuk ayat: `وَالَّذِينَ`
+  - Makna pada ayat: dan orang-orang yang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – masculine plural relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – masculine plural relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 29:58:1](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A58%3A1%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/الذين صبروا وعلى - 29-59#Teks ayat|Al-Ankabut 29:59]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 29:59:1](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A59%3A1%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/والذين جاهدوا فينا - 29-69#Teks ayat|Al-Ankabut 29:69]]
+  - Bentuk ayat: `وَالَّذِينَ`
+  - Makna pada ayat: dan orang-orang yang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – masculine plural relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – masculine plural relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 29:69:1](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A69%3A1%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/أولم يسيروا في - 30-9#Teks ayat|Ar-Rum 30:9]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 30:9:9](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A9%3A9%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/ثم كان عاقبة - 30-10#Teks ayat|Ar-Rum 30:10]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 30:10:4](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A10%3A4%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/فأما الذين آمنوا - 30-15#Teks ayat|Ar-Rum 30:15]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: COND – masculine plural conditional noun ; اسم شرط
+  - Morfologi QAC: `COND – masculine plural conditional noun ; اسم شرط`
+  - Sumber: [QAC 30:15:2](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A15%3A2%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/وأما الذين كفروا - 30-16#Teks ayat|Ar-Rum 30:16]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: COND – masculine plural conditional noun ; اسم شرط
+  - Morfologi QAC: `COND – masculine plural conditional noun ; اسم شرط`
+  - Sumber: [QAC 30:16:2](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A16%3A2%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/بل اتبع الذين - 30-29#Teks ayat|Ar-Rum 30:29]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 30:29:3](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A29%3A3%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/من الذين فرقوا - 30-32#Teks ayat|Ar-Rum 30:32]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 30:32:2](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A32%3A2%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/فآت ذا القربى - 30-38#Teks ayat|Ar-Rum 30:38]]
+  - Bentuk ayat: `لِّلَّذِينَ`
+  - Makna pada ayat: kepada orang-orang
+  - Fungsi gramatikal: P – prefixed preposition lām ; REL – masculine plural relative pronoun ; جار ومجرور
+  - Imbuhan: `لِّ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; REL – masculine plural relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 30:38:10](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A38%3A10%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/قل سيروا في - 30-42#Teks ayat|Ar-Rum 30:42]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 30:42:9](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A42%3A9%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/ليجزي الذين آمنوا - 30-45#Teks ayat|Ar-Rum 30:45]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 30:45:2](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A45%3A2%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/ولقد أرسلنا من - 30-47#Teks ayat|Ar-Rum 30:47]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 30:47:12](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A47%3A12%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/وقال الذين أوتوا - 30-56#Teks ayat|Ar-Rum 30:56]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 30:56:2](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A56%3A2%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/فيومئذ لا ينفع - 30-57#Teks ayat|Ar-Rum 30:57]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 30:57:4](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A57%3A4%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/ولقد ضربنا للناس - 30-58#Teks ayat|Ar-Rum 30:58]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 30:58:14](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A58%3A14%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/كذلك يطبع الله - 30-59#Teks ayat|Ar-Rum 30:59]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 30:59:6](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A59%3A6%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/فاصبر إن وعد - 30-60#Teks ayat|Ar-Rum 30:60]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 30:60:8](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A60%3A8%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/الذين يقيمون الصلاة - 31-4#Teks ayat|Luqman 31:4]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 31:4:1](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A4%3A1%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/إن الذين آمنوا - 31-8#Teks ayat|Luqman 31:8]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 31:8:2](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A8%3A2%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/هذا خلق الله - 31-11#Teks ayat|Luqman 31:11]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 31:11:7](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A11%3A7%29)
+
+- [[03 Al-Quran/Ayat/032 As-Sajdah/إنما يؤمن بآياتنا - 32-15#Teks ayat|As-Sajdah 32:15]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 32:15:4](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A15%3A4%29)
+
+- [[03 Al-Quran/Ayat/032 As-Sajdah/أما الذين آمنوا - 32-19#Teks ayat|As-Sajdah 32:19]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: COND – masculine plural conditional noun ; اسم شرط
+  - Morfologi QAC: `COND – masculine plural conditional noun ; اسم شرط`
+  - Sumber: [QAC 32:19:2](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A19%3A2%29)
+
+- [[03 Al-Quran/Ayat/032 As-Sajdah/وأما الذين فسقوا - 32-20#Teks ayat|As-Sajdah 32:20]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: COND – masculine plural conditional noun ; اسم شرط
+  - Morfologi QAC: `COND – masculine plural conditional noun ; اسم شرط`
+  - Sumber: [QAC 32:20:2](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A20%3A2%29)
+
+- [[03 Al-Quran/Ayat/032 As-Sajdah/قل يوم الفتح - 32-29#Teks ayat|As-Sajdah 32:29]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 32:29:6](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A29%3A6%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها الذين آمنوا - 33-9#Teks ayat|Al-Ahzab 33:9]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 33:9:2](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A9%3A2%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/وإذ يقول المنافقون - 33-12#Teks ayat|Al-Ahzab 33:12]]
+  - Bentuk ayat: `وَالَّذِينَ`
+  - Makna pada ayat: dan orang-orang yang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – masculine plural relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – masculine plural relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 33:12:4](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A12%3A4%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/ورد الله الذين - 33-25#Teks ayat|Al-Ahzab 33:25]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 33:25:3](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A25%3A3%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/وأنزل الذين ظاهروهم - 33-26#Teks ayat|Al-Ahzab 33:26]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 33:26:2](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A26%3A2%29)
 
 ## Pertanyaan terbuka
 

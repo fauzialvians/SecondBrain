@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/ولقد آتينا بني - 45-16#Teks ayat|Al-Jathiyah 45:16]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/ولقد آتينا موسى - 40-53#Teks ayat|Ghafir 40:53]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/ألم أعهد إليكم - 36-60#Teks ayat|Ya-Sin 36:60]]"
+  - "[[03 Al-Quran/Ayat/032 As-Sajdah/ولقد آتينا موسى - 32-23#Teks ayat|As-Sajdah 32:23]]"
 cssclasses:
   - arabic-note
 ---
@@ -109,6 +110,14 @@ cssclasses:
   - Imbuhan: `يَا` (segmen QAC VOC)
   - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – nominative masculine plural noun → Children of Adam ; أداة نداء ; اسم مرفوع`
   - Sumber: [QAC 36:60:4](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A60%3A4%29)
+
+- [[03 Al-Quran/Ayat/032 As-Sajdah/ولقد آتينا موسى - 32-23#Teks ayat|As-Sajdah 32:23]]
+  - Bentuk ayat: `لِّبَنِي`
+  - Makna pada ayat: bagi Bani
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural noun → Children of Israel ; جار ومجرور
+  - Imbuhan: `لِّ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural noun → Children of Israel ; جار ومجرور`
+  - Sumber: [QAC 32:23:13](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A23%3A13%29)
 
 ## Pertanyaan terbuka
 

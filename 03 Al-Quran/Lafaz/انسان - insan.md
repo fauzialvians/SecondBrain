@@ -45,6 +45,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/أولم ير الإنسان - 36-77#Teks ayat|Ya-Sin 36:77]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/وإذا مس الإنسان - 39-8#Teks ayat|Az-Zumar 39:8]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/إنا عرضنا الأمانة - 33-72#Teks ayat|Al-Ahzab 33:72]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/ووصينا الإنسان بوالديه - 31-14#Teks ayat|Luqman 31:14]]"
+  - "[[03 Al-Quran/Ayat/032 As-Sajdah/الذي أحسن كل - 32-7#Teks ayat|As-Sajdah 32:7]]"
 cssclasses:
   - arabic-note
 ---
@@ -395,6 +397,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 33:72:14](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A72%3A14%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/ووصينا الإنسان بوالديه - 31-14#Teks ayat|Luqman 31:14]]
+  - Bentuk ayat: `الْإِنسَانَ`
+  - Makna pada ayat: manusia
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 31:14:2](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A14%3A2%29)
+
+- [[03 Al-Quran/Ayat/032 As-Sajdah/الذي أحسن كل - 32-7#Teks ayat|As-Sajdah 32:7]]
+  - Bentuk ayat: `الْإِنسَانِ`
+  - Makna pada ayat: manusia
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 32:7:8](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A7%3A8%29)
 
 ## Pertanyaan terbuka
 

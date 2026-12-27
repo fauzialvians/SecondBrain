@@ -7,6 +7,7 @@ meaning: "kalian akan melihat"
 occurrences:
   - "[[03 Al-Quran/Ayat/102 At-Takathur/لترون الجحيم - 102-6#Teks ayat|At-Takathur 102:6]]"
   - "[[03 Al-Quran/Ayat/102 At-Takathur/ثم لترونها عين - 102-7#Teks ayat|At-Takathur 102:7]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/خلق السماوات بغير - 31-10#Teks ayat|Luqman 31:10]]"
 cssclasses:
   - arabic-note
 ---
@@ -53,6 +54,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid|Lam dan nun taukid]] · [[03 Al-Quran/Kaidah/Pronoun Muttasil|Pronoun muttasil]]
   - Morfologi QAC: `EMPH – emphatic prefix lām; V – 2nd person masculine plural imperfect verb; EMPH – emphatic suffix nūn; PRON – 3rd person feminine singular object pronoun; اللام لام التوكيد; فعل مضارع والنون للتوكيد و«ها» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 102:7:2](https://corpus.quran.com/wordmorphology.jsp?location=%28102%3A7%3A2%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/خلق السماوات بغير - 31-10#Teks ayat|Luqman 31:10]]
+  - Bentuk ayat: `تَرَوْنَهَا ۖ`
+  - Makna pada ayat: kamu melihatnya
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; PRON – 3rd person feminine singular object pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل و«ها» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وْنَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; PRON – 3rd person feminine singular object pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل و«ها» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 31:10:5](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A10%3A5%29)
 
 ## Pertanyaan terbuka
 

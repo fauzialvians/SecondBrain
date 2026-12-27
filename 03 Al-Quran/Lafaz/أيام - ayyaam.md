@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/وجعل فيها رواسي - 41-10#Teks ayat|Fussilat 41:10]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/فأرسلنا عليهم ريحا - 41-16#Teks ayat|Fussilat 41:16]]"
   - "[[03 Al-Quran/Ayat/034 Saba/وجعلنا بينهم وبين - 34-18#Teks ayat|Saba 34:18]]"
+  - "[[03 Al-Quran/Ayat/032 As-Sajdah/الله الذي خلق - 32-4#Teks ayat|As-Sajdah 32:4]]"
 cssclasses:
   - arabic-note
 ---
@@ -104,6 +105,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural indefinite noun ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 34:18:16](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A18%3A16%29)
+
+- [[03 Al-Quran/Ayat/032 As-Sajdah/الله الذي خلق - 32-4#Teks ayat|As-Sajdah 32:4]]
+  - Bentuk ayat: `أَيَّامٍ`
+  - Makna pada ayat: masa
+  - Fungsi gramatikal: N – genitive masculine plural indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine plural indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 32:4:10](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A4%3A10%29)
 
 ## Pertanyaan terbuka
 

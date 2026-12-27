@@ -22,6 +22,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها الذين آمنوا - 33-53#Teks ayat|Al-Ahzab 33:53]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/إن الله وملائكته - 33-56#Teks ayat|Al-Ahzab 33:56]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي قل - 33-59#Teks ayat|Al-Ahzab 33:59]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي اتق - 33-1#Teks ayat|Al-Ahzab 33:1]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/النبي أولى بالمؤمنين - 33-6#Teks ayat|Al-Ahzab 33:6]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وإذ قالت طائفة - 33-13#Teks ayat|Al-Ahzab 33:13]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي قل - 33-28#Teks ayat|Al-Ahzab 33:28]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا نساء النبي من - 33-30#Teks ayat|Al-Ahzab 33:30]]"
 cssclasses:
   - arabic-note
 ---
@@ -209,6 +214,46 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 33:59:2](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A59%3A2%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي اتق - 33-1#Teks ayat|Al-Ahzab 33:1]]
+  - Bentuk ayat: `النَّبِيُّ`
+  - Makna pada ayat: Nabi
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 33:1:2](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A1%3A2%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/النبي أولى بالمؤمنين - 33-6#Teks ayat|Al-Ahzab 33:6]]
+  - Bentuk ayat: `النَّبِيُّ`
+  - Makna pada ayat: Nabi itu
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 33:6:1](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A6%3A1%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/وإذ قالت طائفة - 33-13#Teks ayat|Al-Ahzab 33:13]]
+  - Bentuk ayat: `النَّبِيَّ`
+  - Makna pada ayat: Nabi
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 33:13:14](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A13%3A14%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي قل - 33-28#Teks ayat|Al-Ahzab 33:28]]
+  - Bentuk ayat: `النَّبِيُّ`
+  - Makna pada ayat: nabi
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 33:28:2](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A28%3A2%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يا نساء النبي من - 33-30#Teks ayat|Al-Ahzab 33:30]]
+  - Bentuk ayat: `النَّبِيِّ`
+  - Makna pada ayat: nabi
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 33:30:2](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A30%3A2%29)
 
 ## Pertanyaan terbuka
 

@@ -19,6 +19,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/وسيق الذين اتقوا - 39-73#Teks ayat|Az-Zumar 39:73]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/ادخلوا أبواب جهنم - 40-76#Teks ayat|Ghafir 40:76]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/خالدين فيها أبدا - 33-65#Teks ayat|Al-Ahzab 33:65]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/والذين آمنوا وعملوا - 29-58#Teks ayat|Al-Ankabut 29:58]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/خالدين فيها وعد - 31-9#Teks ayat|Luqman 31:9]]"
 cssclasses:
   - arabic-note
 ---
@@ -144,6 +146,20 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
   - Sumber: [QAC 33:65:1](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A65%3A1%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/والذين آمنوا وعملوا - 29-58#Teks ayat|Al-Ankabut 29:58]]
+  - Bentuk ayat: `خَالِدِينَ`
+  - Makna pada ayat: mereka kekal
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 29:58:13](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A58%3A13%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/خالدين فيها وعد - 31-9#Teks ayat|Luqman 31:9]]
+  - Bentuk ayat: `خَالِدِينَ`
+  - Makna pada ayat: mereka kekal
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 31:9:1](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A9%3A1%29)
 
 ## Pertanyaan terbuka
 

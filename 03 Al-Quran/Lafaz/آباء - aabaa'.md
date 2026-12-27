@@ -17,6 +17,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/إنهم ألفوا آباءهم - 37-69#Teks ayat|As-Saffat 37:69]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/الله ربكم ورب - 37-126#Teks ayat|As-Saffat 37:126]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/لا جناح عليهن - 33-55#Teks ayat|Al-Ahzab 33:55]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/وإذا قيل لهم - 31-21#Teks ayat|Luqman 31:21]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ادعوهم لآبائهم هو - 33-5#Teks ayat|Al-Ahzab 33:5]]"
 cssclasses:
   - arabic-note
 ---
@@ -152,6 +154,33 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 3rd person feminine plural possessive pronoun ; اسم مجرور و«هن» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 33:55:5](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A55%3A5%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/وإذا قيل لهم - 31-21#Teks ayat|Luqman 31:21]]
+  - Bentuk ayat: `آبَاءَنَا ۚ`
+  - Makna pada ayat: bapak-bapak kami
+  - Fungsi gramatikal: N – accusative masculine plural noun ; PRON – 1st person plural possessive pronoun ; اسم منصوب و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 1st person plural possessive pronoun ; اسم منصوب و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 31:21:14](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A21%3A14%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/ادعوهم لآبائهم هو - 33-5#Teks ayat|Al-Ahzab 33:5]]
+  - Bentuk ayat: `لِآبَائِهِمْ`
+  - Makna pada ayat: dengan bapak-bapak mereka
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; جار ومجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `لِ` (huruf jar prefiks), `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; جار ومجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 33:5:2](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A5%3A2%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/ادعوهم لآبائهم هو - 33-5#Teks ayat|Al-Ahzab 33:5]]
+  - Bentuk ayat: `آبَاءَهُمْ`
+  - Makna pada ayat: bapak-bapak mereka
+  - Fungsi gramatikal: N – accusative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 33:5:10](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A5%3A10%29)
 
 ## Pertanyaan terbuka
 

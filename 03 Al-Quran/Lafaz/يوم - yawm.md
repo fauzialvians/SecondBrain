@@ -153,6 +153,18 @@ occurrences:
   - "[[03 Al-Quran/Ayat/034 Saba/ويوم يحشرهم جميعا - 34-40#Teks ayat|Saba 34:40]]"
   - "[[03 Al-Quran/Ayat/034 Saba/فاليوم لا يملك - 34-42#Teks ayat|Saba 34:42]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/إن تدعوهم لا - 35-14#Teks ayat|Fatir 35:14]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/يوم يغشاهم العذاب - 29-55#Teks ayat|Al-Ankabut 29:55]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/ويوم تقوم الساعة - 30-12#Teks ayat|Ar-Rum 30:12]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/ويوم تقوم الساعة - 30-14#Teks ayat|Ar-Rum 30:14]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/فأقم وجهك للدين - 30-43#Teks ayat|Ar-Rum 30:43]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/ويوم تقوم الساعة - 30-55#Teks ayat|Ar-Rum 30:55]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/وقال الذين أوتوا - 30-56#Teks ayat|Ar-Rum 30:56]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/يا أيها الناس اتقوا - 31-33#Teks ayat|Luqman 31:33]]"
+  - "[[03 Al-Quran/Ayat/032 As-Sajdah/يدبر الأمر من - 32-5#Teks ayat|As-Sajdah 32:5]]"
+  - "[[03 Al-Quran/Ayat/032 As-Sajdah/فذوقوا بما نسيتم - 32-14#Teks ayat|As-Sajdah 32:14]]"
+  - "[[03 Al-Quran/Ayat/032 As-Sajdah/إن ربك هو - 32-25#Teks ayat|As-Sajdah 32:25]]"
+  - "[[03 Al-Quran/Ayat/032 As-Sajdah/قل يوم الفتح - 32-29#Teks ayat|As-Sajdah 32:29]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/لقد كان لكم - 33-21#Teks ayat|Al-Ahzab 33:21]]"
 cssclasses:
   - arabic-note
 ---
@@ -1352,6 +1364,106 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun → Day of Resurrection ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 35:14:11](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A14%3A11%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/يوم يغشاهم العذاب - 29-55#Teks ayat|Al-Ankabut 29:55]]
+  - Bentuk ayat: `يَوْمَ`
+  - Makna pada ayat: pada hari
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 29:55:1](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A55%3A1%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/ويوم تقوم الساعة - 30-12#Teks ayat|Ar-Rum 30:12]]
+  - Bentuk ayat: `وَيَوْمَ`
+  - Makna pada ayat: dan pada hari
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 30:12:1](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A12%3A1%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/ويوم تقوم الساعة - 30-14#Teks ayat|Ar-Rum 30:14]]
+  - Bentuk ayat: `وَيَوْمَ`
+  - Makna pada ayat: dan pada hari
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 30:14:1](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A14%3A1%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/فأقم وجهك للدين - 30-43#Teks ayat|Ar-Rum 30:43]]
+  - Bentuk ayat: `يَوْمٌ`
+  - Makna pada ayat: suatu hari
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 30:43:9](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A43%3A9%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/ويوم تقوم الساعة - 30-55#Teks ayat|Ar-Rum 30:55]]
+  - Bentuk ayat: `وَيَوْمَ`
+  - Makna pada ayat: dan pada hari
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 30:55:1](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A55%3A1%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/وقال الذين أوتوا - 30-56#Teks ayat|Ar-Rum 30:56]]
+  - Bentuk ayat: `يَوْمِ`
+  - Makna pada ayat: hari
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 30:56:12](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A56%3A12%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/وقال الذين أوتوا - 30-56#Teks ayat|Ar-Rum 30:56]]
+  - Bentuk ayat: `يَوْمُ`
+  - Makna pada ayat: hari
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 30:56:15](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A56%3A15%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/يا أيها الناس اتقوا - 31-33#Teks ayat|Luqman 31:33]]
+  - Bentuk ayat: `يَوْمًا`
+  - Makna pada ayat: suatu hari
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 31:33:6](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A33%3A6%29)
+
+- [[03 Al-Quran/Ayat/032 As-Sajdah/يدبر الأمر من - 32-5#Teks ayat|As-Sajdah 32:5]]
+  - Bentuk ayat: `يَوْمٍ`
+  - Makna pada ayat: satu hari
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 32:5:11](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A5%3A11%29)
+
+- [[03 Al-Quran/Ayat/032 As-Sajdah/فذوقوا بما نسيتم - 32-14#Teks ayat|As-Sajdah 32:14]]
+  - Bentuk ayat: `يَوْمِكُمْ`
+  - Makna pada ayat: harimu
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 32:14:5](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A14%3A5%29)
+
+- [[03 Al-Quran/Ayat/032 As-Sajdah/إن ربك هو - 32-25#Teks ayat|As-Sajdah 32:25]]
+  - Bentuk ayat: `يَوْمَ`
+  - Makna pada ayat: hari
+  - Fungsi gramatikal: N – accusative masculine noun → Day of Resurrection ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun → Day of Resurrection ; اسم منصوب`
+  - Sumber: [QAC 32:25:6](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A25%3A6%29)
+
+- [[03 Al-Quran/Ayat/032 As-Sajdah/قل يوم الفتح - 32-29#Teks ayat|As-Sajdah 32:29]]
+  - Bentuk ayat: `يَوْمَ`
+  - Makna pada ayat: pada hari
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 32:29:2](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A29%3A2%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/لقد كان لكم - 33-21#Teks ayat|Al-Ahzab 33:21]]
+  - Bentuk ayat: `وَالْيَوْمَ`
+  - Makna pada ayat: dan hari
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun → Last Day ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun → Last Day ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 33:21:13](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A21%3A13%29)
 
 ## Pertanyaan terbuka
 

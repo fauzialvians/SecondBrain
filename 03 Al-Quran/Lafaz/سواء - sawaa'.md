@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/فاطلع فرآه في - 37-55#Teks ayat|As-Saffat 37:55]]"
   - "[[03 Al-Quran/Ayat/038 Sad/إذ دخلوا على - 38-22#Teks ayat|Sad 38:22]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/وسواء عليهم أأنذرتهم - 36-10#Teks ayat|Ya-Sin 36:10]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/ضرب لكم مثلا - 30-28#Teks ayat|Ar-Rum 30:28]]"
 cssclasses:
   - arabic-note
 ---
@@ -110,6 +111,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine indefinite noun ; الواو عاطفة ; اسم مرفوع`
   - Sumber: [QAC 36:10:1](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A10%3A1%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/ضرب لكم مثلا - 30-28#Teks ayat|Ar-Rum 30:28]]
+  - Bentuk ayat: `سَوَاءٌ`
+  - Makna pada ayat: sama
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 30:28:19](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A28%3A19%29)
 
 ## Pertanyaan terbuka
 

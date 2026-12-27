@@ -6,6 +6,8 @@ part_of_speech: "sifat (QAC POS ADJ)"
 meaning: "yang keras"
 occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/ولئن أذقناه رحمة - 41-50#Teks ayat|Fussilat 41:50]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/نمتعهم قليلا ثم - 31-24#Teks ayat|Luqman 31:24]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وإذ أخذنا من - 33-7#Teks ayat|Al-Ahzab 33:7]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +42,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
   - Sumber: [QAC 41:50:32](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A50%3A32%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/نمتعهم قليلا ثم - 31-24#Teks ayat|Luqman 31:24]]
+  - Bentuk ayat: `غَلِيظٍ`
+  - Makna pada ayat: yang keras
+  - Fungsi gramatikal: ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
+  - Sumber: [QAC 31:24:7](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A24%3A7%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/وإذ أخذنا من - 33-7#Teks ayat|Al-Ahzab 33:7]]
+  - Bentuk ayat: `غَلِيظًا`
+  - Makna pada ayat: yang teguh
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 33:7:17](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A7%3A17%29)
 
 ## Pertanyaan terbuka
 

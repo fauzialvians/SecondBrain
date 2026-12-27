@@ -38,6 +38,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها الذين آمنوا - 33-53#Teks ayat|Al-Ahzab 33:53]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/لئن لم ينته - 33-60#Teks ayat|Al-Ahzab 33:60]]"
   - "[[03 Al-Quran/Ayat/034 Saba/ولا تنفع الشفاعة - 34-23#Teks ayat|Saba 34:23]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/كذلك يطبع الله - 30-59#Teks ayat|Ar-Rum 30:59]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ادعوهم لآبائهم هو - 33-5#Teks ayat|Al-Ahzab 33:5]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/إذ جاءوكم من - 33-10#Teks ayat|Al-Ahzab 33:10]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وإذ يقول المنافقون - 33-12#Teks ayat|Al-Ahzab 33:12]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وأنزل الذين ظاهروهم - 33-26#Teks ayat|Al-Ahzab 33:26]]"
 cssclasses:
   - arabic-note
 ---
@@ -371,6 +376,48 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive feminine plural noun → Heart ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 34:23:13](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A23%3A13%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/كذلك يطبع الله - 30-59#Teks ayat|Ar-Rum 30:59]]
+  - Bentuk ayat: `قُلُوبِ`
+  - Makna pada ayat: hati-hati
+  - Fungsi gramatikal: N – genitive feminine plural noun → Heart ; اسم مجرور
+  - Morfologi QAC: `N – genitive feminine plural noun → Heart ; اسم مجرور`
+  - Sumber: [QAC 30:59:5](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A59%3A5%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/ادعوهم لآبائهم هو - 33-5#Teks ayat|Al-Ahzab 33:5]]
+  - Bentuk ayat: `قُلُوبُكُمْ ۚ`
+  - Makna pada ayat: hati-hati kamu
+  - Fungsi gramatikal: N – nominative feminine plural noun → Heart ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative feminine plural noun → Heart ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 33:5:24](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A5%3A24%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/إذ جاءوكم من - 33-10#Teks ayat|Al-Ahzab 33:10]]
+  - Bentuk ayat: `الْقُلُوبُ`
+  - Makna pada ayat: hati
+  - Fungsi gramatikal: N – nominative feminine plural noun → Heart ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine plural noun → Heart ; اسم مرفوع`
+  - Sumber: [QAC 33:10:12](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A10%3A12%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/وإذ يقول المنافقون - 33-12#Teks ayat|Al-Ahzab 33:12]]
+  - Bentuk ayat: `قُلُوبِهِم`
+  - Makna pada ayat: hati mereka
+  - Fungsi gramatikal: N – genitive feminine plural noun → Heart ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine plural noun → Heart ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 33:12:6](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A12%3A6%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/وأنزل الذين ظاهروهم - 33-26#Teks ayat|Al-Ahzab 33:26]]
+  - Bentuk ayat: `قُلُوبِهِمُ`
+  - Makna pada ayat: hati mereka
+  - Fungsi gramatikal: N – genitive feminine plural noun → Heart ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine plural noun → Heart ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 33:26:11](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A26%3A11%29)
 
 ## Pertanyaan terbuka
 

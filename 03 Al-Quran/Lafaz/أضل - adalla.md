@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/047 Muhammad/والذين كفروا فتعسا - 47-8#Teks ayat|Muhammad 47:8]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/أفرأيت من اتخذ - 45-23#Teks ayat|Al-Jathiyah 45:23]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/ولقد أضل منكم - 36-62#Teks ayat|Ya-Sin 36:62]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/بل اتبع الذين - 30-29#Teks ayat|Ar-Rum 30:29]]"
 cssclasses:
   - arabic-note
 ---
@@ -66,6 +67,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض`
   - Sumber: [QAC 36:62:2](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A62%3A2%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/بل اتبع الذين - 30-29#Teks ayat|Ar-Rum 30:29]]
+  - Bentuk ayat: `أَضَلَّ`
+  - Makna pada ayat: menyesatkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض`
+  - Sumber: [QAC 30:29:11](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A29%3A11%29)
 
 ## Pertanyaan terbuka
 

@@ -32,6 +32,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/034 Saba/الحمد لله الذي - 34-1#Teks ayat|Saba 34:1]]"
   - "[[03 Al-Quran/Ayat/034 Saba/أفترى على الله - 34-8#Teks ayat|Saba 34:8]]"
   - "[[03 Al-Quran/Ayat/034 Saba/وما كان له - 34-21#Teks ayat|Saba 34:21]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وما هذه الحياة - 29-64#Teks ayat|Al-Ankabut 29:64]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/يعلمون ظاهرا من - 30-7#Teks ayat|Ar-Rum 30:7]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/وأما الذين كفروا - 30-16#Teks ayat|Ar-Rum 30:16]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/الذين يقيمون الصلاة - 31-4#Teks ayat|Luqman 31:4]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وإن كنتن تردن - 33-29#Teks ayat|Al-Ahzab 33:29]]"
 cssclasses:
   - arabic-note
 ---
@@ -285,6 +290,46 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine singular noun ; جار ومجرور`
   - Sumber: [QAC 34:21:11](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A21%3A11%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/وما هذه الحياة - 29-64#Teks ayat|Al-Ankabut 29:64]]
+  - Bentuk ayat: `الْآخِرَةَ`
+  - Makna pada ayat: akhirat
+  - Fungsi gramatikal: N – accusative feminine singular noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine singular noun ; اسم منصوب`
+  - Sumber: [QAC 29:64:10](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A64%3A10%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/يعلمون ظاهرا من - 30-7#Teks ayat|Ar-Rum 30:7]]
+  - Bentuk ayat: `الْآخِرَةِ`
+  - Makna pada ayat: akhirat
+  - Fungsi gramatikal: N – genitive feminine singular noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine singular noun ; اسم مجرور`
+  - Sumber: [QAC 30:7:8](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A7%3A8%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/وأما الذين كفروا - 30-16#Teks ayat|Ar-Rum 30:16]]
+  - Bentuk ayat: `الْآخِرَةِ`
+  - Makna pada ayat: hari akhirat
+  - Fungsi gramatikal: N – genitive feminine singular noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine singular noun ; اسم مجرور`
+  - Sumber: [QAC 30:16:7](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A16%3A7%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/الذين يقيمون الصلاة - 31-4#Teks ayat|Luqman 31:4]]
+  - Bentuk ayat: `بِالْآخِرَةِ`
+  - Makna pada ayat: pada akhirat
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine singular noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine singular noun ; جار ومجرور`
+  - Sumber: [QAC 31:4:7](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A4%3A7%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/وإن كنتن تردن - 33-29#Teks ayat|Al-Ahzab 33:29]]
+  - Bentuk ayat: `الْآخِرَةَ`
+  - Makna pada ayat: akhirat
+  - Fungsi gramatikal: N – accusative feminine singular noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine singular noun ; اسم منصوب`
+  - Sumber: [QAC 33:29:7](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A29%3A7%29)
 
 ## Pertanyaan terbuka
 

@@ -34,6 +34,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/034 Saba/قال الذين استكبروا - 34-32#Teks ayat|Saba 34:32]]"
   - "[[03 Al-Quran/Ayat/034 Saba/وقالوا نحن أكثر - 34-35#Teks ayat|Saba 34:35]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/إنا نحن نحيي - 36-12#Teks ayat|Ya-Sin 36:12]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ولا تجادلوا أهل - 29-46#Teks ayat|Al-Ankabut 29:46]]"
 cssclasses:
   - arabic-note
 ---
@@ -285,6 +286,14 @@ cssclasses:
   - Fungsi gramatikal: PRON – 1st person plural personal pronoun ; ضمير منفصل
   - Morfologi QAC: `PRON – 1st person plural personal pronoun ; ضمير منفصل`
   - Sumber: [QAC 36:12:2](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A12%3A2%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/ولا تجادلوا أهل - 29-46#Teks ayat|Al-Ankabut 29:46]]
+  - Bentuk ayat: `وَنَحْنُ`
+  - Makna pada ayat: dan kami
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRON – 1st person plural personal pronoun ; الواو عاطفة ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 1st person plural personal pronoun ; الواو عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 29:46:23](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A46%3A23%29)
 
 ## Pertanyaan terbuka
 

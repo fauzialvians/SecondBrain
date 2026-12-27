@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "penghormatan"
 occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/إن الله وملائكته - 33-56#Teks ayat|Al-Ahzab 33:56]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ولما رأى المؤمنون - 33-22#Teks ayat|Al-Ahzab 33:22]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite (form II) verbal noun ; اسم منصوب`
   - Sumber: [QAC 33:56:13](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A56%3A13%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/ولما رأى المؤمنون - 33-22#Teks ayat|Al-Ahzab 33:22]]
+  - Bentuk ayat: `وَتَسْلِيمًا`
+  - Makna pada ayat: dan penyerahan diri
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite (form II) verbal noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite (form II) verbal noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 33:22:18](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A22%3A18%29)
 
 ## Pertanyaan terbuka
 

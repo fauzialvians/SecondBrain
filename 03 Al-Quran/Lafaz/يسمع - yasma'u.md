@@ -7,6 +7,7 @@ meaning: "mendengar"
 occurrences:
   - "[[03 Al-Quran/Ayat/058 Al-Mujadila/قد سمع الله - 58-1#Teks ayat|Al-Mujadila 58:1]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/يسمع آيات الله - 45-8#Teks ayat|Al-Jathiyah 45:8]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/وإذا تتلى عليه - 31-7#Teks ayat|Luqman 31:7]]"
 cssclasses:
   - arabic-note
 ---
@@ -57,6 +58,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, jussive mood ; PRON – 3rd person feminine singular object pronoun ; فعل مضارع مجزوم و«ها» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 45:8:11](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A8%3A11%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/وإذا تتلى عليه - 31-7#Teks ayat|Luqman 31:7]]
+  - Bentuk ayat: `يَسْمَعْهَا`
+  - Makna pada ayat: dia mendengarnya
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, jussive mood ; PRON – 3rd person feminine singular object pronoun ; فعل مضارع مجزوم و«ها» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, jussive mood ; PRON – 3rd person feminine singular object pronoun ; فعل مضارع مجزوم و«ها» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 31:7:9](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A7%3A9%29)
 
 ## Pertanyaan terbuka
 

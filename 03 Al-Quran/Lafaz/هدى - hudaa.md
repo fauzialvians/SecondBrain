@@ -21,6 +21,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/الله نزل أحسن - 39-23#Teks ayat|Az-Zumar 39:23]]"
   - "[[03 Al-Quran/Ayat/034 Saba/قل من يرزقكم - 34-24#Teks ayat|Saba 34:24]]"
   - "[[03 Al-Quran/Ayat/034 Saba/قال الذين استكبروا - 34-32#Teks ayat|Saba 34:32]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/هدى ورحمة للمحسنين - 31-3#Teks ayat|Luqman 31:3]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/أولئك على هدى - 31-5#Teks ayat|Luqman 31:5]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/ألم تروا أن - 31-20#Teks ayat|Luqman 31:20]]"
+  - "[[03 Al-Quran/Ayat/032 As-Sajdah/ولو شئنا لآتينا - 32-13#Teks ayat|As-Sajdah 32:13]]"
+  - "[[03 Al-Quran/Ayat/032 As-Sajdah/ولقد آتينا موسى - 32-23#Teks ayat|As-Sajdah 32:23]]"
 cssclasses:
   - arabic-note
 ---
@@ -176,6 +181,47 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 34:32:9](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A32%3A9%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/هدى ورحمة للمحسنين - 31-3#Teks ayat|Luqman 31:3]]
+  - Bentuk ayat: `هُدًى`
+  - Makna pada ayat: petunjuk
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 31:3:1](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A3%3A1%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/أولئك على هدى - 31-5#Teks ayat|Luqman 31:5]]
+  - Bentuk ayat: `هُدًى`
+  - Makna pada ayat: petunjuk
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 31:5:3](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A5%3A3%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/ألم تروا أن - 31-20#Teks ayat|Luqman 31:20]]
+  - Bentuk ayat: `هُدًى`
+  - Makna pada ayat: petunjuk
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 31:20:27](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A20%3A27%29)
+
+- [[03 Al-Quran/Ayat/032 As-Sajdah/ولو شئنا لآتينا - 32-13#Teks ayat|As-Sajdah 32:13]]
+  - Bentuk ayat: `هُدَاهَا`
+  - Makna pada ayat: petunjuknya
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مجرور و«ها» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مجرور و«ها» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 32:13:6](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A13%3A6%29)
+
+- [[03 Al-Quran/Ayat/032 As-Sajdah/ولقد آتينا موسى - 32-23#Teks ayat|As-Sajdah 32:23]]
+  - Bentuk ayat: `هُدًى`
+  - Makna pada ayat: petunjuk
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 32:23:12](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A23%3A12%29)
 
 ## Pertanyaan terbuka
 

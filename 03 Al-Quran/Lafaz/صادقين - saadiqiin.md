@@ -19,6 +19,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/فأتوا بكتابكم إن - 37-157#Teks ayat|As-Saffat 37:157]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/إن المسلمين والمسلمات - 33-35#Teks ayat|Al-Ahzab 33:35]]"
   - "[[03 Al-Quran/Ayat/034 Saba/ويقولون متى هذا - 34-29#Teks ayat|Saba 34:29]]"
+  - "[[03 Al-Quran/Ayat/032 As-Sajdah/ويقولون متى هذا - 32-28#Teks ayat|As-Sajdah 32:28]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ليسأل الصادقين عن - 33-8#Teks ayat|Al-Ahzab 33:8]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ليجزي الله الصادقين - 33-24#Teks ayat|Al-Ahzab 33:24]]"
 cssclasses:
   - arabic-note
 ---
@@ -146,6 +149,29 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
   - Sumber: [QAC 34:29:7](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A29%3A7%29)
+
+- [[03 Al-Quran/Ayat/032 As-Sajdah/ويقولون متى هذا - 32-28#Teks ayat|As-Sajdah 32:28]]
+  - Bentuk ayat: `صَادِقِينَ`
+  - Makna pada ayat: orang-orang yang benar
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 32:28:7](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A28%3A7%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/ليسأل الصادقين عن - 33-8#Teks ayat|Al-Ahzab 33:8]]
+  - Bentuk ayat: `الصَّادِقِينَ`
+  - Makna pada ayat: orang-orang yang benar
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 33:8:2](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A8%3A2%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/ليجزي الله الصادقين - 33-24#Teks ayat|Al-Ahzab 33:24]]
+  - Bentuk ayat: `الصَّادِقِينَ`
+  - Makna pada ayat: orang-orang yang benar
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 33:24:3](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A24%3A3%29)
 
 ## Pertanyaan terbuka
 

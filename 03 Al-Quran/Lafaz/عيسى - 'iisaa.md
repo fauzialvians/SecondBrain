@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/ثم قفينا على - 57-27#Teks ayat|Al-Hadid 57:27]]"
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/شرع لكم من - 42-13#Teks ayat|Ash-Shuraa 42:13]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ولما جاء عيسى - 43-63#Teks ayat|Az-Zukhruf 43:63]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وإذ أخذنا من - 33-7#Teks ayat|Al-Ahzab 33:7]]"
 cssclasses:
   - arabic-note
 ---
@@ -74,6 +75,14 @@ cssclasses:
   - Fungsi gramatikal: PN – genitive proper noun → Jesus ; اسم علم مجرور
   - Morfologi QAC: `PN – genitive proper noun → Jesus ; اسم علم مجرور`
   - Sumber: [QAC 43:63:3](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A63%3A3%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/وإذ أخذنا من - 33-7#Teks ayat|Al-Ahzab 33:7]]
+  - Bentuk ayat: `وَعِيسَى`
+  - Makna pada ayat: dan 'Isa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – genitive proper noun → Jesus ; الواو عاطفة ; اسم علم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – genitive proper noun → Jesus ; الواو عاطفة ; اسم علم مجرور`
+  - Sumber: [QAC 33:7:11](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A7%3A11%29)
 
 ## Pertanyaan terbuka
 

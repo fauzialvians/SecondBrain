@@ -10,6 +10,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/أم اتخذوا من - 42-9#Teks ayat|Ash-Shuraa 42:9]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/ومن آياته أنك - 41-39#Teks ayat|Fussilat 41:39]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/إنا نحن نحيي - 36-12#Teks ayat|Ya-Sin 36:12]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/فانظر إلى آثار - 30-50#Teks ayat|Ar-Rum 30:50]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/فإنك لا تسمع - 30-52#Teks ayat|Ar-Rum 30:52]]"
 cssclasses:
   - arabic-note
 ---
@@ -77,6 +79,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative plural noun ; اسم مرفوع`
   - Sumber: [QAC 36:12:4](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A12%3A4%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/فانظر إلى آثار - 30-50#Teks ayat|Ar-Rum 30:50]]
+  - Bentuk ayat: `الْمَوْتَىٰ ۖ`
+  - Makna pada ayat: orang mati
+  - Fungsi gramatikal: ADJ – nominative plural adjective ; صفة مرفوعة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – nominative plural adjective ; صفة مرفوعة`
+  - Sumber: [QAC 30:50:14](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A50%3A14%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/فإنك لا تسمع - 30-52#Teks ayat|Ar-Rum 30:52]]
+  - Bentuk ayat: `الْمَوْتَىٰ`
+  - Makna pada ayat: orang mati
+  - Fungsi gramatikal: N – nominative plural noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative plural noun ; اسم مرفوع`
+  - Sumber: [QAC 30:52:4](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A52%3A4%29)
 
 ## Pertanyaan terbuka
 

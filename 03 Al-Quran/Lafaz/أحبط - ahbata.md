@@ -7,6 +7,7 @@ meaning: "menghapus"
 occurrences:
   - "[[03 Al-Quran/Ayat/047 Muhammad/ذلك بأنهم كرهوا - 47-9#Teks ayat|Muhammad 47:9]]"
   - "[[03 Al-Quran/Ayat/047 Muhammad/ذلك بأنهم اتبعوا - 47-28#Teks ayat|Muhammad 47:28]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/أشحة عليكم فإذا - 33-19#Teks ayat|Al-Ahzab 33:19]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular (form IV) perfect verb ; الفاء استئنافية ; فعل ماض`
   - Sumber: [QAC 47:28:9](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A28%3A9%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/أشحة عليكم فإذا - 33-19#Teks ayat|Al-Ahzab 33:19]]
+  - Bentuk ayat: `فَأَحْبَطَ`
+  - Makna pada ayat: maka menghapus
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular (form IV) perfect verb ; الفاء استئنافية ; فعل ماض
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular (form IV) perfect verb ; الفاء استئنافية ; فعل ماض`
+  - Sumber: [QAC 33:19:28](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A19%3A28%29)
 
 ## Pertanyaan terbuka
 

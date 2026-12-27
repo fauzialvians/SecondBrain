@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/070 Al-Maarij/فاصبر صبرا جميلا - 70-5#Teks ayat|Al-Ma'arij 70:5]]"
   - "[[03 Al-Quran/Ayat/073 Al-Muzzammil/واصبر على ما - 73-10#Teks ayat|Al-Muzzammil 73:10]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها الذين آمنوا - 33-49#Teks ayat|Al-Ahzab 33:49]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي قل - 33-28#Teks ayat|Al-Ahzab 33:28]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
   - Sumber: [QAC 33:49:22](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A49%3A22%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي قل - 33-28#Teks ayat|Al-Ahzab 33:28]]
+  - Bentuk ayat: `جَمِيلًا`
+  - Makna pada ayat: yang baik
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 33:28:15](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A28%3A15%29)
 
 ## Pertanyaan terbuka
 

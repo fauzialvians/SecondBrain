@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ووصينا الإنسان بوالديه - 46-15#Teks ayat|Al-Ahqaf 46:15]]"
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وكذلك أوحينا إليك - 42-7#Teks ayat|Ash-Shuraa 42:7]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وإنه في أم - 43-4#Teks ayat|Az-Zukhruf 43:4]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/ووصينا الإنسان بوالديه - 31-14#Teks ayat|Luqman 31:14]]"
 cssclasses:
   - arabic-note
 ---
@@ -77,6 +78,15 @@ cssclasses:
   - Fungsi gramatikal: N – genitive feminine singular noun ; اسم مجرور
   - Morfologi QAC: `N – genitive feminine singular noun ; اسم مجرور`
   - Sumber: [QAC 43:4:3](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A4%3A3%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/ووصينا الإنسان بوالديه - 31-14#Teks ayat|Luqman 31:14]]
+  - Bentuk ayat: `أُمُّهُ`
+  - Makna pada ayat: ibunya
+  - Fungsi gramatikal: N – nominative feminine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative feminine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 31:14:5](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A14%3A5%29)
 
 ## Pertanyaan terbuka
 

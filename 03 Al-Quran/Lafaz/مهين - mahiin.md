@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/068 Al-Qalam/ولا تطع كل - 68-10#Teks ayat|Al-Qalam 68:10]]"
   - "[[03 Al-Quran/Ayat/077 Al-Mursalat/ألم نخلقكم من - 77-20#Teks ayat|Al-Mursalat 77:20]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/أم أنا خير - 43-52#Teks ayat|Az-Zukhruf 43:52]]"
+  - "[[03 Al-Quran/Ayat/032 As-Sajdah/ثم جعل نسله - 32-8#Teks ayat|As-Sajdah 32:8]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 43:52:8](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A52%3A8%29)
+
+- [[03 Al-Quran/Ayat/032 As-Sajdah/ثم جعل نسله - 32-8#Teks ayat|As-Sajdah 32:8]]
+  - Bentuk ayat: `مَّهِينٍ`
+  - Makna pada ayat: yang hina
+  - Fungsi gramatikal: ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
+  - Sumber: [QAC 32:8:8](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A8%3A8%29)
 
 ## Pertanyaan terbuka
 

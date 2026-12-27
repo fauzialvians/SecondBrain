@@ -6,6 +6,7 @@ part_of_speech: "zarf tempat (QAC POS LOC)"
 meaning: "paling rendah/rendah"
 occurrences:
   - "[[03 Al-Quran/Ayat/095 At-Tin/ثم رددناه أسفل - 95-5#Teks ayat|At-Tin 95:5]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/إذ جاءوكم من - 33-10#Teks ayat|Al-Ahzab 33:10]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Fungsi gramatikal: LOC – accusative masculine singular location adverb ; ظرف مكان منصوب
   - Morfologi QAC: `LOC – accusative masculine singular location adverb ; ظرف مكان منصوب`
   - Sumber: [QAC 95:5:3](https://corpus.quran.com/wordmorphology.jsp?location=%2895%3A5%3A3%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/إذ جاءوكم من - 33-10#Teks ayat|Al-Ahzab 33:10]]
+  - Bentuk ayat: `أَسْفَلَ`
+  - Makna pada ayat: bawah
+  - Fungsi gramatikal: N – genitive masculine singular noun ; اسم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `N – genitive masculine singular noun ; اسم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 33:10:6](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A10%3A6%29)
 
 ## Pertanyaan terbuka
 

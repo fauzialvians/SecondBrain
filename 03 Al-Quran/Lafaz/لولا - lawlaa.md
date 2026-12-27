@@ -15,6 +15,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/ولولا نعمة ربي - 37-57#Teks ayat|As-Saffat 37:57]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/فلولا أنه كان - 37-143#Teks ayat|As-Saffat 37:143]]"
   - "[[03 Al-Quran/Ayat/034 Saba/وقال الذين كفروا - 34-31#Teks ayat|Saba 34:31]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ويستعجلونك بالعذاب ولولا - 29-53#Teks ayat|Al-Ankabut 29:53]]"
 cssclasses:
   - arabic-note
 ---
@@ -120,6 +121,14 @@ cssclasses:
   - Fungsi gramatikal: COND – conditional particle ; حرف شرط
   - Morfologi QAC: `COND – conditional particle ; حرف شرط`
   - Sumber: [QAC 34:31:29](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A31%3A29%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/ويستعجلونك بالعذاب ولولا - 29-53#Teks ayat|Al-Ankabut 29:53]]
+  - Bentuk ayat: `وَلَوْلَا`
+  - Makna pada ayat: dan jika tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط`
+  - Sumber: [QAC 29:53:3](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A53%3A3%29)
 
 ## Pertanyaan terbuka
 

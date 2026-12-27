@@ -49,6 +49,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/ولله ملك السماوات - 45-27#Teks ayat|Al-Jathiyah 45:27]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/وقهم السيئات ومن - 40-9#Teks ayat|Ghafir 40:9]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/فإنهم يومئذ في - 37-33#Teks ayat|As-Saffat 37:33]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/في بضع سنين - 30-4#Teks ayat|Ar-Rum 30:4]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/ويوم تقوم الساعة - 30-14#Teks ayat|Ar-Rum 30:14]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/فأقم وجهك للدين - 30-43#Teks ayat|Ar-Rum 30:43]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/فيومئذ لا ينفع - 30-57#Teks ayat|Ar-Rum 30:57]]"
 cssclasses:
   - arabic-note
 ---
@@ -401,6 +405,40 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `T – time adverb ; ظرف زمان`
   - Sumber: [QAC 37:33:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A33%3A2%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/في بضع سنين - 30-4#Teks ayat|Ar-Rum 30:4]]
+  - Bentuk ayat: `وَيَوْمَئِذٍ`
+  - Makna pada ayat: dan pada hari itu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان`
+  - Sumber: [QAC 30:4:10](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A4%3A10%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/ويوم تقوم الساعة - 30-14#Teks ayat|Ar-Rum 30:14]]
+  - Bentuk ayat: `يَوْمَئِذٍ`
+  - Makna pada ayat: pada hari itu
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 30:14:4](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A14%3A4%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/فأقم وجهك للدين - 30-43#Teks ayat|Ar-Rum 30:43]]
+  - Bentuk ayat: `يَوْمَئِذٍ`
+  - Makna pada ayat: pada hari itu
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 30:43:15](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A43%3A15%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/فيومئذ لا ينفع - 30-57#Teks ayat|Ar-Rum 30:57]]
+  - Bentuk ayat: `فَيَوْمَئِذٍ`
+  - Makna pada ayat: maka pada hari itu
+  - Fungsi gramatikal: REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان`
+  - Sumber: [QAC 30:57:1](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A57%3A1%29)
 
 ## Pertanyaan terbuka
 

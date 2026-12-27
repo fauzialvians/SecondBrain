@@ -19,6 +19,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/وإذا رأوا آية - 37-14#Teks ayat|As-Saffat 37:14]]"
   - "[[03 Al-Quran/Ayat/034 Saba/أفلم يروا إلى - 34-9#Teks ayat|Saba 34:9]]"
   - "[[03 Al-Quran/Ayat/034 Saba/لقد كان لسبإ - 34-15#Teks ayat|Saba 34:15]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/ولقد ضربنا للناس - 30-58#Teks ayat|Ar-Rum 30:58]]"
 cssclasses:
   - arabic-note
 ---
@@ -163,6 +164,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative feminine singular indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 34:15:6](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A15%3A6%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/ولقد ضربنا للناس - 30-58#Teks ayat|Ar-Rum 30:58]]
+  - Bentuk ayat: `بِآيَةٍ`
+  - Makna pada ayat: dengan suatu ayat
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine singular indefinite noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine singular indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 30:58:12](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A58%3A12%29)
 
 ## Pertanyaan terbuka
 

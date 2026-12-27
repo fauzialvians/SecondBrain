@@ -16,6 +16,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/فاصبر إن وعد - 40-55#Teks ayat|Ghafir 40:55]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/فاصبر إن وعد - 40-77#Teks ayat|Ghafir 40:77]]"
   - "[[03 Al-Quran/Ayat/038 Sad/اصبر على ما - 38-17#Teks ayat|Sad 38:17]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/فاصبر إن وعد - 30-60#Teks ayat|Ar-Rum 30:60]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/يا بني أقم الصلاة - 31-17#Teks ayat|Luqman 31:17]]"
 cssclasses:
   - arabic-note
 ---
@@ -130,6 +132,22 @@ cssclasses:
   - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
   - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
   - Sumber: [QAC 38:17:1](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A17%3A1%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/فاصبر إن وعد - 30-60#Teks ayat|Ar-Rum 30:60]]
+  - Bentuk ayat: `فَاصْبِرْ`
+  - Makna pada ayat: maka bersabarlah kamu
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine singular imperative verb ; الفاء استئنافية ; فعل أمر
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular imperative verb ; الفاء استئنافية ; فعل أمر`
+  - Sumber: [QAC 30:60:1](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A60%3A1%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/يا بني أقم الصلاة - 31-17#Teks ayat|Luqman 31:17]]
+  - Bentuk ayat: `وَاصْبِرْ`
+  - Makna pada ayat: dan bersabarlah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; الواو عاطفة ; فعل أمر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; الواو عاطفة ; فعل أمر`
+  - Sumber: [QAC 31:17:9](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A17%3A9%29)
 
 ## Pertanyaan terbuka
 

@@ -12,6 +12,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/فلما رأوا بأسنا - 40-84#Teks ayat|Ghafir 40:84]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/قل إنما أنا - 41-6#Teks ayat|Fussilat 41:6]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ليعذب الله المنافقين - 33-73#Teks ayat|Al-Ahzab 33:73]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/منيبين إليه واتقوه - 30-31#Teks ayat|Ar-Rum 30:31]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/قل سيروا في - 30-42#Teks ayat|Ar-Rum 30:42]]"
 cssclasses:
   - arabic-note
 ---
@@ -93,6 +95,21 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural (form IV) active participle ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 33:73:5](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A73%3A5%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/منيبين إليه واتقوه - 30-31#Teks ayat|Ar-Rum 30:31]]
+  - Bentuk ayat: `الْمُشْرِكِينَ`
+  - Makna pada ayat: orang-orang yang mempersekutukan
+  - Fungsi gramatikal: N – genitive masculine plural (form IV) active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural (form IV) active participle ; اسم مجرور`
+  - Sumber: [QAC 30:31:9](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A31%3A9%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/قل سيروا في - 30-42#Teks ayat|Ar-Rum 30:42]]
+  - Bentuk ayat: `مُّشْرِكِينَ`
+  - Makna pada ayat: orang-orang yang mempersekutukan
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
+  - Sumber: [QAC 30:42:14](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A42%3A14%29)
 
 ## Pertanyaan terbuka
 

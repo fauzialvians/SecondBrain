@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "yang menyombongkan diri"
 occurrences:
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/يسمع آيات الله - 45-8#Teks ayat|Al-Jathiyah 45:8]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/وإذا تتلى عليه - 31-7#Teks ayat|Luqman 31:7]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite (form X) active participle ; اسم منصوب`
   - Sumber: [QAC 45:8:8](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A8%3A8%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/وإذا تتلى عليه - 31-7#Teks ayat|Luqman 31:7]]
+  - Bentuk ayat: `مُسْتَكْبِرًا`
+  - Makna pada ayat: menyombongkan diri
+  - Fungsi gramatikal: N – accusative masculine indefinite (form X) active participle ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite (form X) active participle ; اسم منصوب`
+  - Sumber: [QAC 31:7:6](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A7%3A6%29)
 
 ## Pertanyaan terbuka
 

@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/وترى الملائكة حافين - 39-75#Teks ayat|Az-Zumar 39:75]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/الذين يحملون العرش - 40-7#Teks ayat|Ghafir 40:7]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/رفيع الدرجات ذو - 40-15#Teks ayat|Ghafir 40:15]]"
+  - "[[03 Al-Quran/Ayat/032 As-Sajdah/الله الذي خلق - 32-4#Teks ayat|As-Sajdah 32:4]]"
 cssclasses:
   - arabic-note
 ---
@@ -103,6 +104,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun → Allah's Throne ; اسم مجرور`
   - Sumber: [QAC 40:15:4](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A15%3A4%29)
+
+- [[03 Al-Quran/Ayat/032 As-Sajdah/الله الذي خلق - 32-4#Teks ayat|As-Sajdah 32:4]]
+  - Bentuk ayat: `الْعَرْشِ ۖ`
+  - Makna pada ayat: 'Arsy
+  - Fungsi gramatikal: N – genitive masculine noun → Allah's Throne ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun → Allah's Throne ; اسم مجرور`
+  - Sumber: [QAC 32:4:14](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A4%3A14%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,7 @@ meaning: "orang-orang yang serupa/sejenis"
 occurrences:
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/ولقد أهلكنا أشياعكم - 54-51#Teks ayat|Al-Qamar 54:51]]"
   - "[[03 Al-Quran/Ayat/034 Saba/وحيل بينهم وبين - 34-54#Teks ayat|Saba 34:54]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/من الذين فرقوا - 30-32#Teks ayat|Ar-Rum 30:32]]"
 cssclasses:
   - arabic-note
 ---
@@ -52,6 +53,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; جار ومجرور و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 34:54:8](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A54%3A8%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/من الذين فرقوا - 30-32#Teks ayat|Ar-Rum 30:32]]
+  - Bentuk ayat: `شِيَعًا ۖ`
+  - Makna pada ayat: beberapa golongan
+  - Fungsi gramatikal: N – accusative masculine plural indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine plural indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 30:32:6](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A32%3A6%29)
 
 ## Pertanyaan terbuka
 

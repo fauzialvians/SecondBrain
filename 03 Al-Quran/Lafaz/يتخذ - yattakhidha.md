@@ -7,6 +7,7 @@ meaning: "mengambil"
 occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/أهم يقسمون رحمت - 43-32#Teks ayat|Az-Zukhruf 43:32]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/لو أراد الله - 39-4#Teks ayat|Az-Zumar 39:4]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/ومن الناس من - 31-6#Teks ayat|Luqman 31:6]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,15 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form VIII) imperfect verb, subjunctive mood ; فعل مضارع منصوب
   - Morfologi QAC: `V – 3rd person masculine singular (form VIII) imperfect verb, subjunctive mood ; فعل مضارع منصوب`
   - Sumber: [QAC 39:4:5](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A4%3A5%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/ومن الناس من - 31-6#Teks ayat|Luqman 31:6]]
+  - Bentuk ayat: `وَيَتَّخِذَهَا`
+  - Makna pada ayat: dan dia menjadikannya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form VIII) imperfect verb, subjunctive mood ; PRON – 3rd person feminine singular object pronoun ; الواو عاطفة ; فعل مضارع منصوب و«ها» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form VIII) imperfect verb, subjunctive mood ; PRON – 3rd person feminine singular object pronoun ; الواو عاطفة ; فعل مضارع منصوب و«ها» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 31:6:13](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A6%3A13%29)
 
 ## Pertanyaan terbuka
 

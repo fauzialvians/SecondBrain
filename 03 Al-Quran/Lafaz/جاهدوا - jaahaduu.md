@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "mereka berjihad"
 occurrences:
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/إنما المؤمنون الذين - 49-15#Teks ayat|Al-Hujurat 49:15]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/والذين جاهدوا فينا - 29-69#Teks ayat|Al-Ankabut 29:69]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural (form III) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 49:15:10](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A15%3A10%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/والذين جاهدوا فينا - 29-69#Teks ayat|Al-Ankabut 29:69]]
+  - Bentuk ayat: `جَاهَدُوا`
+  - Makna pada ayat: (mereka) berjuang
+  - Fungsi gramatikal: V – 3rd person masculine plural (form III) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form III) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 29:69:2](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A69%3A2%29)
 
 ## Pertanyaan terbuka
 

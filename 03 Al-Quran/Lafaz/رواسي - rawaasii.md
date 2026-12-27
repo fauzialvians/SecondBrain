@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/077 Al-Mursalat/وجعلنا فيها رواسي - 77-27#Teks ayat|Al-Mursalat 77:27]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/والأرض مددناها وألقينا - 50-7#Teks ayat|Qaf 50:7]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/وجعل فيها رواسي - 41-10#Teks ayat|Fussilat 41:10]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/خلق السماوات بغير - 31-10#Teks ayat|Luqman 31:10]]"
 cssclasses:
   - arabic-note
 ---
@@ -56,6 +57,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative feminine plural active participle ; اسم منصوب
   - Morfologi QAC: `N – accusative feminine plural active participle ; اسم منصوب`
   - Sumber: [QAC 41:10:3](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A10%3A3%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/خلق السماوات بغير - 31-10#Teks ayat|Luqman 31:10]]
+  - Bentuk ayat: `رَوَاسِيَ`
+  - Makna pada ayat: gunung-gunung
+  - Fungsi gramatikal: N – accusative feminine plural active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 31:10:9](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A10%3A9%29)
 
 ## Pertanyaan terbuka
 

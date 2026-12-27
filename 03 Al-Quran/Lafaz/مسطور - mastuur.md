@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "tertulis"
 occurrences:
   - "[[03 Al-Quran/Ayat/052 At-Tur/وكتاب مسطور - 52-2#Teks ayat|At-Tur 52:2]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/النبي أولى بالمؤمنين - 33-6#Teks ayat|Al-Ahzab 33:6]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite passive participle ; اسم مجرور`
   - Sumber: [QAC 52:2:2](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A2%3A2%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/النبي أولى بالمؤمنين - 33-6#Teks ayat|Al-Ahzab 33:6]]
+  - Bentuk ayat: `مَسْطُورًا`
+  - Makna pada ayat: yang tertulis
+  - Fungsi gramatikal: N – accusative masculine indefinite passive participle ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite passive participle ; اسم منصوب`
+  - Sumber: [QAC 33:6:29](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A6%3A29%29)
 
 ## Pertanyaan terbuka
 

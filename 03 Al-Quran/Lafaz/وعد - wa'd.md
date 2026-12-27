@@ -17,6 +17,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/لكن الذين اتقوا - 39-20#Teks ayat|Az-Zumar 39:20]]"
   - "[[03 Al-Quran/Ayat/034 Saba/ويقولون متى هذا - 34-29#Teks ayat|Saba 34:29]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/يا أيها الناس إن - 35-5#Teks ayat|Fatir 35:5]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/وعد الله لا - 30-6#Teks ayat|Ar-Rum 30:6]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/فاصبر إن وعد - 30-60#Teks ayat|Ar-Rum 30:60]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/خالدين فيها وعد - 31-9#Teks ayat|Luqman 31:9]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/يا أيها الناس اتقوا - 31-33#Teks ayat|Luqman 31:33]]"
 cssclasses:
   - arabic-note
 ---
@@ -135,6 +139,43 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 35:5:4](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A5%3A4%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/وعد الله لا - 30-6#Teks ayat|Ar-Rum 30:6]]
+  - Bentuk ayat: `وَعْدَ`
+  - Makna pada ayat: janji
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 30:6:1](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A6%3A1%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/وعد الله لا - 30-6#Teks ayat|Ar-Rum 30:6]]
+  - Bentuk ayat: `وَعْدَهُ`
+  - Makna pada ayat: janji-nya
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 30:6:6](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A6%3A6%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/فاصبر إن وعد - 30-60#Teks ayat|Ar-Rum 30:60]]
+  - Bentuk ayat: `وَعْدَ`
+  - Makna pada ayat: janji
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 30:60:3](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A60%3A3%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/خالدين فيها وعد - 31-9#Teks ayat|Luqman 31:9]]
+  - Bentuk ayat: `وَعْدَ`
+  - Makna pada ayat: janji
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 31:9:3](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A9%3A3%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/يا أيها الناس اتقوا - 31-33#Teks ayat|Luqman 31:33]]
+  - Bentuk ayat: `وَعْدَ`
+  - Makna pada ayat: janji
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 31:33:20](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A33%3A20%29)
 
 ## Pertanyaan terbuka
 

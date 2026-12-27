@@ -1,0 +1,50 @@
+---
+type: quran-lexeme
+lemma: "يَظْلِمَ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/ظلم|ظلم]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "menganiaya"
+occurrences:
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/أولم يسيروا في - 30-9#Teks ayat|Ar-Rum 30:9]]"
+cssclasses:
+  - arabic-note
+---
+
+# يَظْلِمَ — yazlima
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** يَظْلِمَ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/ظلم|ظلم]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** menganiaya
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** يَظْلِمَ  
+**Transliterasi:** yazlima  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/ظلم|ظلم]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/أولم يسيروا في - 30-9#Teks ayat|Ar-Rum 30:9]]
+  - Bentuk ayat: `لِيَظْلِمَهُمْ`
+  - Makna pada ayat: menganiaya mereka
+  - Fungsi gramatikal: PRP – prefixed particle of purpose lām ; V – 3rd person masculine singular imperfect verb, subjunctive mood ; PRON – 3rd person masculine plural object pronoun ; اللام لام التعليل ; فعل مضارع منصوب و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `لِ` (segmen QAC PRP), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 3rd person masculine singular imperfect verb, subjunctive mood ; PRON – 3rd person masculine plural object pronoun ; اللام لام التعليل ; فعل مضارع منصوب و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 30:9:28](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A9%3A28%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/ظلم|ظلم]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

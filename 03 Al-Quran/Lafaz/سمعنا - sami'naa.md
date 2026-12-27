@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/072 Al-Jinn/وأنا لما سمعنا - 72-13#Teks ayat|Al-Jinn 72:13]]"
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/قالوا يا قومنا إنا - 46-30#Teks ayat|Al-Ahqaf 46:30]]"
   - "[[03 Al-Quran/Ayat/038 Sad/ما سمعنا بهذا - 38-7#Teks ayat|Sad 38:7]]"
+  - "[[03 Al-Quran/Ayat/032 As-Sajdah/ولو ترى إذ - 32-12#Teks ayat|As-Sajdah 32:12]]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +69,14 @@ cssclasses:
   - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 38:7:2](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A7%3A2%29)
+
+- [[03 Al-Quran/Ayat/032 As-Sajdah/ولو ترى إذ - 32-12#Teks ayat|As-Sajdah 32:12]]
+  - Bentuk ayat: `وَسَمِعْنَا`
+  - Makna pada ayat: dan kami telah mendengar
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 32:12:11](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A12%3A11%29)
 
 ## Pertanyaan terbuka
 

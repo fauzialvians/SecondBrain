@@ -7,6 +7,7 @@ meaning: "jalan-jalan"
 occurrences:
   - "[[03 Al-Quran/Ayat/071 Nuh/لتسلكوا منها سبلا - 71-20#Teks ayat|Nuh 71:20]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/الذي جعل لكم - 43-10#Teks ayat|Az-Zukhruf 43:10]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/والذين جاهدوا فينا - 29-69#Teks ayat|Al-Ankabut 29:69]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine plural indefinite noun ; اسم منصوب`
   - Sumber: [QAC 43:10:9](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A10%3A9%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/والذين جاهدوا فينا - 29-69#Teks ayat|Al-Ankabut 29:69]]
+  - Bentuk ayat: `سُبُلَنَا ۚ`
+  - Makna pada ayat: jalan-jalan Kami
+  - Fungsi gramatikal: N – accusative masculine plural noun ; PRON – 1st person plural possessive pronoun ; اسم منصوب و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 1st person plural possessive pronoun ; اسم منصوب و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 29:69:5](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A69%3A5%29)
 
 ## Pertanyaan terbuka
 

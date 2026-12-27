@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/053 An-Najm/تلك إذا قسمة - 53-22#Teks ayat|An-Najm 53:22]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وتلك الجنة التي - 43-72#Teks ayat|Az-Zukhruf 43:72]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/تلك آيات الله - 45-6#Teks ayat|Al-Jathiyah 45:6]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/تلك آيات الكتاب - 31-2#Teks ayat|Luqman 31:2]]"
 cssclasses:
   - arabic-note
 ---
@@ -92,6 +93,13 @@ cssclasses:
   - Fungsi gramatikal: DEM – feminine singular demonstrative pronoun ; اسم اشارة
   - Morfologi QAC: `DEM – feminine singular demonstrative pronoun ; اسم اشارة`
   - Sumber: [QAC 45:6:1](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A6%3A1%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/تلك آيات الكتاب - 31-2#Teks ayat|Luqman 31:2]]
+  - Bentuk ayat: `تِلْكَ`
+  - Makna pada ayat: inilah
+  - Fungsi gramatikal: DEM – feminine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – feminine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 31:2:1](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A2%3A1%29)
 
 ## Pertanyaan terbuka
 

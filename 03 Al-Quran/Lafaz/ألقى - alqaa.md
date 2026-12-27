@@ -7,6 +7,7 @@ meaning: "dia lemparkan/kemukakan"
 occurrences:
   - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/ولو ألقى معاذيره - 75-15#Teks ayat|Al-Qiyamah 75:15]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/إن في ذلك - 50-37#Teks ayat|Qaf 50:37]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/خلق السماوات بغير - 31-10#Teks ayat|Luqman 31:10]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,14 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض`
   - Sumber: [QAC 50:37:10](https://corpus.quran.com/wordmorphology.jsp?location=%2850%3A37%3A10%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/خلق السماوات بغير - 31-10#Teks ayat|Luqman 31:10]]
+  - Bentuk ayat: `وَأَلْقَىٰ`
+  - Makna pada ayat: dan Dia meletakkan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form IV) perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form IV) perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 31:10:6](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A10%3A6%29)
 
 ## Pertanyaan terbuka
 

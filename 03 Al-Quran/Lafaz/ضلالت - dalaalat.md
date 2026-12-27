@@ -1,0 +1,50 @@
+---
+type: quran-lexeme
+lemma: "ضَلَالَت"
+root: "[[03 Al-Quran/Akar Kata/Referensi/ضلل|ضلل]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "kesesatan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/وما أنت بهاد - 30-53#Teks ayat|Ar-Rum 30:53]]"
+cssclasses:
+  - arabic-note
+---
+
+# ضَلَالَت — dalaalat
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** ضَلَالَت
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/ضلل|ضلل]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** kesesatan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** ضَلَالَت  
+**Transliterasi:** dalaalat  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/ضلل|ضلل]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/وما أنت بهاد - 30-53#Teks ayat|Ar-Rum 30:53]]
+  - Bentuk ayat: `ضَلَالَتِهِمْ ۖ`
+  - Makna pada ayat: kesesatan mereka
+  - Fungsi gramatikal: N – genitive feminine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 30:53:6](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A53%3A6%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/ضلل|ضلل]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

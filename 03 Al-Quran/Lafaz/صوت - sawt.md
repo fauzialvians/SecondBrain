@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "suara"
 occurrences:
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/يا أيها الذين آمنوا - 49-2#Teks ayat|Al-Hujurat 49:2]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/واقصد في مشيك - 31-19#Teks ayat|Luqman 31:19]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,24 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 49:2:8](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A2%3A8%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/واقصد في مشيك - 31-19#Teks ayat|Luqman 31:19]]
+  - Bentuk ayat: `صَوْتِكَ ۚ`
+  - Makna pada ayat: suara
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 31:19:6](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A19%3A6%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/واقصد في مشيك - 31-19#Teks ayat|Luqman 31:19]]
+  - Bentuk ayat: `لَصَوْتُ`
+  - Makna pada ayat: sungguh suara
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – nominative masculine noun ; اللام لام التوكيد ; اسم مرفوع
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine noun ; اللام لام التوكيد ; اسم مرفوع`
+  - Sumber: [QAC 31:19:10](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A19%3A10%29)
 
 ## Pertanyaan terbuka
 

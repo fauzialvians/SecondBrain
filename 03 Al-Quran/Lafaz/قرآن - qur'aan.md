@@ -36,6 +36,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/قرآنا عربيا غير - 39-28#Teks ayat|Az-Zumar 39:28]]"
   - "[[03 Al-Quran/Ayat/034 Saba/وقال الذين كفروا - 34-31#Teks ayat|Saba 34:31]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/والقرآن الحكيم - 36-2#Teks ayat|Ya-Sin 36:2]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/ولقد ضربنا للناس - 30-58#Teks ayat|Ar-Rum 30:58]]"
 cssclasses:
   - arabic-note
 ---
@@ -315,6 +316,14 @@ cssclasses:
   - Imbuhan: `وَ` (huruf jar prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `P – prefixed preposition wa (oath) ; PN – genitive masculine proper noun → Quran ; جار ومجرور`
   - Sumber: [QAC 36:2:1](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A2%3A1%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/ولقد ضربنا للناس - 30-58#Teks ayat|Ar-Rum 30:58]]
+  - Bentuk ayat: `الْقُرْآنِ`
+  - Makna pada ayat: Al-Qur'an
+  - Fungsi gramatikal: PN – genitive masculine proper noun → Quran ; اسم علم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `PN – genitive masculine proper noun → Quran ; اسم علم مجرور`
+  - Sumber: [QAC 30:58:6](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A58%3A6%29)
 
 ## Pertanyaan terbuka
 

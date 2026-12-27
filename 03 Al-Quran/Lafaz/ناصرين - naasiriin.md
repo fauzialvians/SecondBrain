@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "para penolong"
 occurrences:
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وقيل اليوم ننساكم - 45-34#Teks ayat|Al-Jathiyah 45:34]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/بل اتبع الذين - 30-29#Teks ayat|Ar-Rum 30:29]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,13 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
   - Sumber: [QAC 45:34:14](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A34%3A14%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/بل اتبع الذين - 30-29#Teks ayat|Ar-Rum 30:29]]
+  - Bentuk ayat: `نَّاصِرِينَ`
+  - Makna pada ayat: seorang penolong
+  - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 30:29:16](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A29%3A16%29)
 
 ## Pertanyaan terbuka
 

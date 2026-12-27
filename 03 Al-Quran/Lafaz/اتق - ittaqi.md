@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "bertakwalah"
 occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وإذ تقول للذي - 33-37#Teks ayat|Al-Ahzab 33:37]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي اتق - 33-1#Teks ayat|Al-Ahzab 33:1]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form VIII) imperative verb ; الواو عاطفة ; فعل أمر`
   - Sumber: [QAC 33:37:12](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A37%3A12%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي اتق - 33-1#Teks ayat|Al-Ahzab 33:1]]
+  - Bentuk ayat: `اتَّقِ`
+  - Makna pada ayat: bertakwalah
+  - Fungsi gramatikal: V – 2nd person masculine singular (form VIII) imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular (form VIII) imperative verb ; فعل أمر`
+  - Sumber: [QAC 33:1:3](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A1%3A3%29)
 
 ## Pertanyaan terbuka
 

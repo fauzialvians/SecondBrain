@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/048 Al-Fath/سيقول لك المخلفون - 48-11#Teks ayat|Al-Fath 48:11]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/قل للمخلفين من - 48-16#Teks ayat|Al-Fath 48:16]]"
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/قالت الأعراب آمنا - 49-14#Teks ayat|Al-Hujurat 49:14]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يحسبون الأحزاب لم - 33-20#Teks ayat|Al-Ahzab 33:20]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine plural noun → Bedouin ; اسم مرفوع`
   - Sumber: [QAC 49:14:2](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A14%3A2%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يحسبون الأحزاب لم - 33-20#Teks ayat|Al-Ahzab 33:20]]
+  - Bentuk ayat: `الْأَعْرَابِ`
+  - Makna pada ayat: orang-orang dusun
+  - Fungsi gramatikal: N – genitive masculine plural noun → Bedouin ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun → Bedouin ; اسم مجرور`
+  - Sumber: [QAC 33:20:13](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A20%3A13%29)
 
 ## Pertanyaan terbuka
 

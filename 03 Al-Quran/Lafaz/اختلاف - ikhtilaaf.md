@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "pergantian"
 occurrences:
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/واختلاف الليل والنهار - 45-5#Teks ayat|Al-Jathiyah 45:5]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/ومن آياته خلق - 30-22#Teks ayat|Ar-Rum 30:22]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine (form VIII) verbal noun ; الواو عاطفة ; اسم مجرور`
   - Sumber: [QAC 45:5:1](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A5%3A1%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/ومن آياته خلق - 30-22#Teks ayat|Ar-Rum 30:22]]
+  - Bentuk ayat: `وَاخْتِلَافُ`
+  - Makna pada ayat: dan perbedaan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine (form VIII) verbal noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine (form VIII) verbal noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 30:22:6](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A22%3A6%29)
 
 ## Pertanyaan terbuka
 

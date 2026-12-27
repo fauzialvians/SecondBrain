@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "dua kali lipat"
 occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ربنا آتهم ضعفين - 33-68#Teks ayat|Al-Ahzab 33:68]]"
+  - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا نساء النبي من - 33-30#Teks ayat|Al-Ahzab 33:30]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine dual noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine dual noun ; اسم مرفوع`
   - Sumber: [QAC 33:68:3](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A68%3A3%29)
+
+- [[03 Al-Quran/Ayat/033 Al-Ahzab/يا نساء النبي من - 33-30#Teks ayat|Al-Ahzab 33:30]]
+  - Bentuk ayat: `ضِعْفَيْنِ ۚ`
+  - Makna pada ayat: dua kali lipat
+  - Fungsi gramatikal: ADJ – nominative masculine dual adjective ; صفة مرفوعة
+  - Morfologi QAC: `ADJ – nominative masculine dual adjective ; صفة مرفوعة`
+  - Sumber: [QAC 33:30:11](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A30%3A11%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,7 @@ meaning: "kita mengikuti"
 occurrences:
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/فقالوا أبشرا منا - 54-24#Teks ayat|Al-Qamar 54:24]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/سيقول المخلفون إذا - 48-15#Teks ayat|Al-Fath 48:15]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/وإذا قيل لهم - 31-21#Teks ayat|Luqman 31:21]]"
 cssclasses:
   - arabic-note
 ---
@@ -52,6 +53,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 1st person plural (form VIII) imperfect verb, jussive mood ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع مجزوم والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 48:15:9](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A15%3A9%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/وإذا قيل لهم - 31-21#Teks ayat|Luqman 31:21]]
+  - Bentuk ayat: `نَتَّبِعُ`
+  - Makna pada ayat: kami mengikuti
+  - Fungsi gramatikal: V – 1st person plural (form VIII) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 1st person plural (form VIII) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 31:21:10](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A21%3A10%29)
 
 ## Pertanyaan terbuka
 

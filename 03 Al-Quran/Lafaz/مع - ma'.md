@@ -35,6 +35,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي إنا - 33-50#Teks ayat|Al-Ahzab 33:50]]"
   - "[[03 Al-Quran/Ayat/034 Saba/ولقد آتينا داوود - 34-10#Teks ayat|Saba 34:10]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/قالوا طائركم معكم - 36-19#Teks ayat|Ya-Sin 36:19]]"
+  - "[[03 Al-Quran/Ayat/029 Al-Ankabut/والذين جاهدوا فينا - 29-69#Teks ayat|Al-Ankabut 29:69]]"
 cssclasses:
   - arabic-note
 ---
@@ -320,6 +321,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `LOC – accusative location adverb ; PRON – 2nd person masculine plural possessive pronoun ; ظرف مكان منصوب والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 36:19:3](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A19%3A3%29)
+
+- [[03 Al-Quran/Ayat/029 Al-Ankabut/والذين جاهدوا فينا - 29-69#Teks ayat|Al-Ankabut 29:69]]
+  - Bentuk ayat: `لَمَعَ`
+  - Makna pada ayat: benar-benar beserta
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; LOC – accusative location adverb ; اللام لام التوكيد ; ظرف مكان منصوب
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; LOC – accusative location adverb ; اللام لام التوكيد ; ظرف مكان منصوب`
+  - Sumber: [QAC 29:69:8](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A69%3A8%29)
 
 ## Pertanyaan terbuka
 

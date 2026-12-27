@@ -13,6 +13,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/وأن اعبدوني هذا - 36-61#Teks ayat|Ya-Sin 36:61]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/وناديناه أن يا إبراهيم - 37-104#Teks ayat|As-Saffat 37:104]]"
   - "[[03 Al-Quran/Ayat/038 Sad/وانطلق الملأ منهم - 38-6#Teks ayat|Sad 38:6]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/ولقد آتينا لقمان - 31-12#Teks ayat|Luqman 31:12]]"
+  - "[[03 Al-Quran/Ayat/031 Luqman/ووصينا الإنسان بوالديه - 31-14#Teks ayat|Luqman 31:14]]"
 cssclasses:
   - arabic-note
 ---
@@ -98,6 +100,20 @@ cssclasses:
   - Fungsi gramatikal: INT – particle of interpretation ; حرف تفسير
   - Morfologi QAC: `INT – particle of interpretation ; حرف تفسير`
   - Sumber: [QAC 38:6:4](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A6%3A4%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/ولقد آتينا لقمان - 31-12#Teks ayat|Luqman 31:12]]
+  - Bentuk ayat: `أَنِ`
+  - Makna pada ayat: agar
+  - Fungsi gramatikal: INT – particle of interpretation ; حرف تفسير
+  - Morfologi QAC: `INT – particle of interpretation ; حرف تفسير`
+  - Sumber: [QAC 31:12:5](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A12%3A5%29)
+
+- [[03 Al-Quran/Ayat/031 Luqman/ووصينا الإنسان بوالديه - 31-14#Teks ayat|Luqman 31:14]]
+  - Bentuk ayat: `أَنِ`
+  - Makna pada ayat: agar
+  - Fungsi gramatikal: INT – particle of interpretation ; حرف تفسير
+  - Morfologi QAC: `INT – particle of interpretation ; حرف تفسير`
+  - Sumber: [QAC 31:14:12](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A14%3A12%29)
 
 ## Pertanyaan terbuka
 

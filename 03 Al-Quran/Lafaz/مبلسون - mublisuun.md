@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "orang-orang yang berputus asa"
 occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/لا يفتر عنهم - 43-75#Teks ayat|Az-Zukhruf 43:75]]"
+  - "[[03 Al-Quran/Ayat/030 Ar-Rum/وإن كانوا من - 30-49#Teks ayat|Ar-Rum 30:49]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,15 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural (form IV) active participle ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural (form IV) active participle ; اسم مرفوع`
   - Sumber: [QAC 43:75:6](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A75%3A6%29)
+
+- [[03 Al-Quran/Ayat/030 Ar-Rum/وإن كانوا من - 30-49#Teks ayat|Ar-Rum 30:49]]
+  - Bentuk ayat: `لَمُبْلِسِينَ`
+  - Makna pada ayat: benar-benar berputus asa
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – accusative masculine plural (form IV) active participle ; اللام لام التوكيد ; اسم منصوب
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – accusative masculine plural (form IV) active participle ; اللام لام التوكيد ; اسم منصوب`
+  - Sumber: [QAC 30:49:10](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A49%3A10%29)
 
 ## Pertanyaan terbuka
 
