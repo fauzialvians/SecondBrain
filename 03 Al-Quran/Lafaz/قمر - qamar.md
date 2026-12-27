@@ -21,6 +21,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ولئن سألتهم من - 29-61#Teks ayat|Al-Ankabut 29:61]]"
   - "[[03 Al-Quran/Ayat/031 Luqman/ألم تر أن - 31-29#Teks ayat|Luqman 31:29]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/تبارك الذي جعل - 25-61#Teks ayat|Al-Furqan 25:61]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وهو الذي خلق - 21-33#Teks ayat|Al-Anbiya 21:33]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/ألم تر أن - 22-18#Teks ayat|Al-Hajj 22:18]]"
 cssclasses:
   - arabic-note
 ---
@@ -185,6 +187,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun → Moon ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 25:61:10](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A61%3A10%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وهو الذي خلق - 21-33#Teks ayat|Al-Anbiya 21:33]]
+  - Bentuk ayat: `وَالْقَمَرَ ۖ`
+  - Makna pada ayat: dan bulan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun → Moon ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun → Moon ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 21:33:7](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A33%3A7%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/ألم تر أن - 22-18#Teks ayat|Al-Hajj 22:18]]
+  - Bentuk ayat: `وَالْقَمَرُ`
+  - Makna pada ayat: dan bulan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine noun → Moon ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine noun → Moon ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 22:18:14](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A18%3A14%29)
 
 ## Pertanyaan terbuka
 

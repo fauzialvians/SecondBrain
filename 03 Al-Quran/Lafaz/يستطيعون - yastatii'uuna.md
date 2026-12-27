@@ -10,6 +10,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/لا يستطيعون نصرهم - 36-75#Teks ayat|Ya-Sin 36:75]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما ينبغي لهم - 26-211#Teks ayat|Ash-Shu'ara 26:211]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/انظر كيف ضربوا - 25-9#Teks ayat|Al-Furqan 25:9]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/بل تأتيهم بغتة - 21-40#Teks ayat|Al-Anbiya 21:40]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/أم لهم آلهة - 21-43#Teks ayat|Al-Anbiya 21:43]]"
 cssclasses:
   - arabic-note
 ---
@@ -77,6 +79,22 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form X) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 25:9:8](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A9%3A8%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/بل تأتيهم بغتة - 21-40#Teks ayat|Al-Anbiya 21:40]]
+  - Bentuk ayat: `يَسْتَطِيعُونَ`
+  - Makna pada ayat: mereka kuasa/mampu
+  - Fungsi gramatikal: V – 3rd person masculine plural (form X) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form X) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 21:40:6](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A40%3A6%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/أم لهم آلهة - 21-43#Teks ayat|Al-Anbiya 21:43]]
+  - Bentuk ayat: `يَسْتَطِيعُونَ`
+  - Makna pada ayat: mereka sanggup/mampu
+  - Fungsi gramatikal: V – 3rd person masculine plural (form X) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form X) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 21:43:8](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A43%3A8%29)
 
 ## Pertanyaan terbuka
 

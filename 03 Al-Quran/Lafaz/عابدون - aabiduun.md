@@ -8,6 +8,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/109 Al-Kafirun/ولا أنتم عابدون - 109-3#Teks ayat|Al-Kafirun 109:3]]"
   - "[[03 Al-Quran/Ayat/109 Al-Kafirun/ولا أنتم عابدون - 109-5#Teks ayat|Al-Kafirun 109:5]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فقالوا أنؤمن لبشرين - 23-47#Teks ayat|Al-Mu'minun 23:47]]"
+  - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/قل إن كان - 43-81#Teks ayat|Az-Zukhruf 43:81]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قالوا وجدنا آباءنا - 21-53#Teks ayat|Al-Anbiya 21:53]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وجعلناهم أئمة يهدون - 21-73#Teks ayat|Al-Anbiya 21:73]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/فاستجبنا له فكشفنا - 21-84#Teks ayat|Al-Anbiya 21:84]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/إن في هذا - 21-106#Teks ayat|Al-Anbiya 21:106]]"
 cssclasses:
   - arabic-note
 ---
@@ -57,6 +62,43 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
   - Sumber: [QAC 23:47:7](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A47%3A7%29)
+
+- [[03 Al-Quran/Ayat/043 Az-Zukhruf/قل إن كان - 43-81#Teks ayat|Az-Zukhruf 43:81]]
+  - Bentuk ayat: `الْعَابِدِينَ`
+  - Makna pada ayat: orang yang menyembah
+  - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 43:81:8](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A81%3A8%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/قالوا وجدنا آباءنا - 21-53#Teks ayat|Al-Anbiya 21:53]]
+  - Bentuk ayat: `عَابِدِينَ`
+  - Makna pada ayat: orang-orang yang menyembah
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 21:53:5](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A53%3A5%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وجعلناهم أئمة يهدون - 21-73#Teks ayat|Al-Anbiya 21:73]]
+  - Bentuk ayat: `عَابِدِينَ`
+  - Makna pada ayat: mereka menyembah
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 21:73:15](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A73%3A15%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/فاستجبنا له فكشفنا - 21-84#Teks ayat|Al-Anbiya 21:84]]
+  - Bentuk ayat: `لِلْعَابِدِينَ`
+  - Makna pada ayat: bagi orang-orang yang beribadat
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural active participle ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks), `لْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural active participle ; جار ومجرور`
+  - Sumber: [QAC 21:84:16](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A84%3A16%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/إن في هذا - 21-106#Teks ayat|Al-Anbiya 21:106]]
+  - Bentuk ayat: `عَابِدِينَ`
+  - Makna pada ayat: orang-orang yang menyembah
+  - Fungsi gramatikal: ADJ – genitive masculine plural active participle ; صفة مجرورة
+  - Morfologi QAC: `ADJ – genitive masculine plural active participle ; صفة مجرورة`
+  - Sumber: [QAC 21:106:6](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A106%3A6%29)
 
 ## Pertanyaan terbuka
 

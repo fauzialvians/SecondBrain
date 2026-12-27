@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/وقدمنا إلى ما - 25-23#Teks ayat|Al-Furqan 25:23]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/إلا من تاب - 25-70#Teks ayat|Al-Furqan 25:70]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال إني لعملكم - 26-168#Teks ayat|Ash-Shu'ara 26:168]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ومن الشياطين من - 21-82#Teks ayat|Al-Anbiya 21:82]]"
 cssclasses:
   - arabic-note
 ---
@@ -146,6 +147,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; جار ومجرور والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 26:168:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A168%3A3%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/ومن الشياطين من - 21-82#Teks ayat|Al-Anbiya 21:82]]
+  - Bentuk ayat: `عَمَلًا`
+  - Makna pada ayat: pekerjaan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 21:82:7](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A82%3A7%29)
 
 ## Pertanyaan terbuka
 

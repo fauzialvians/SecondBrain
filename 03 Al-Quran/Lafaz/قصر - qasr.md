@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "istana"
 occurrences:
   - "[[03 Al-Quran/Ayat/077 Al-Mursalat/إنها ترمي بشرر - 77-32#Teks ayat|Al-Mursalat 77:32]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/فكأين من قرية - 22-45#Teks ayat|Al-Hajj 22:45]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,15 @@ cssclasses:
   - Imbuhan: `كَ` (huruf jar prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `P – prefixed preposition ka ; N – genitive masculine noun ; جار ومجرور`
   - Sumber: [QAC 77:32:4](https://corpus.quran.com/wordmorphology.jsp?location=%2877%3A32%3A4%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/فكأين من قرية - 22-45#Teks ayat|Al-Hajj 22:45]]
+  - Bentuk ayat: `وَقَصْرٍ`
+  - Makna pada ayat: dan istana
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine indefinite noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine indefinite noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 22:45:13](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A45%3A13%29)
 
 ## Pertanyaan terbuka
 

@@ -23,6 +23,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/وإنك لتدعوهم إلى - 23-73#Teks ayat|Al-Mu'minun 23:73]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/وإن الذين لا - 23-74#Teks ayat|Al-Mu'minun 23:74]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/لقد أنزلنا آيات - 24-46#Teks ayat|An-Nur 24:46]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/وهدوا إلى الطيب - 22-24#Teks ayat|Al-Hajj 22:24]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/وليعلم الذين أوتوا - 22-54#Teks ayat|Al-Hajj 22:54]]"
 cssclasses:
   - arabic-note
 ---
@@ -191,6 +193,21 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 24:46:10](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A46%3A10%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/وهدوا إلى الطيب - 22-24#Teks ayat|Al-Hajj 22:24]]
+  - Bentuk ayat: `صِرَاطِ`
+  - Makna pada ayat: jalan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 22:24:8](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A24%3A8%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/وليعلم الذين أوتوا - 22-54#Teks ayat|Al-Hajj 22:54]]
+  - Bentuk ayat: `صِرَاطٍ`
+  - Makna pada ayat: jalan
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 22:54:20](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A54%3A20%29)
 
 ## Pertanyaan terbuka
 

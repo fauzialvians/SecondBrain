@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/قل إنما أنا - 41-6#Teks ayat|Fussilat 41:6]]"
   - "[[03 Al-Quran/Ayat/038 Sad/إن يوحى إلي - 38-70#Teks ayat|Sad 38:70]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/واتبع ما يوحى - 33-2#Teks ayat|Al-Ahzab 33:2]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قل إنما يوحى - 21-108#Teks ayat|Al-Anbiya 21:108]]"
 cssclasses:
   - arabic-note
 ---
@@ -72,6 +73,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form IV) passive imperfect verb, subjunctive mood ; فعل مضارع مبني للمجهول منصوب
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) passive imperfect verb, subjunctive mood ; فعل مضارع مبني للمجهول منصوب`
   - Sumber: [QAC 33:2:3](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A2%3A3%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/قل إنما يوحى - 21-108#Teks ayat|Al-Anbiya 21:108]]
+  - Bentuk ayat: `يُوحَىٰ`
+  - Makna pada ayat: diwahyukan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) passive imperfect verb ; فعل مضارع مبني للمجهول
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) passive imperfect verb ; فعل مضارع مبني للمجهول`
+  - Sumber: [QAC 21:108:3](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A108%3A3%29)
 
 ## Pertanyaan terbuka
 

@@ -36,6 +36,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/035 Fatir/استكبارا في الأرض - 35-43#Teks ayat|Fatir 35:43]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/قل لن ينفعكم - 33-16#Teks ayat|Al-Ahzab 33:16]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/قال رب بما - 28-17#Teks ayat|Al-Qasas 28:17]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وذا النون إذ - 21-87#Teks ayat|Al-Anbiya 21:87]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/من كان يظن - 22-15#Teks ayat|Al-Hajj 22:15]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/لن ينال الله - 22-37#Teks ayat|Al-Hajj 22:37]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/ويستعجلونك بالعذاب ولن - 22-47#Teks ayat|Al-Hajj 22:47]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/يا أيها الناس ضرب - 22-73#Teks ayat|Al-Hajj 22:73]]"
 cssclasses:
   - arabic-note
 ---
@@ -315,6 +320,42 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; NEG – negative particle ; الفاء استئنافية ; حرف نفي`
   - Sumber: [QAC 28:17:6](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A17%3A6%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وذا النون إذ - 21-87#Teks ayat|Al-Anbiya 21:87]]
+  - Bentuk ayat: `لَّن`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 21:87:8](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A87%3A8%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/من كان يظن - 22-15#Teks ayat|Al-Hajj 22:15]]
+  - Bentuk ayat: `لَّن`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 22:15:5](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A15%3A5%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/لن ينال الله - 22-37#Teks ayat|Al-Hajj 22:37]]
+  - Bentuk ayat: `لَن`
+  - Makna pada ayat: tidak akan
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 22:37:1](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A37%3A1%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/ويستعجلونك بالعذاب ولن - 22-47#Teks ayat|Al-Hajj 22:47]]
+  - Bentuk ayat: `وَلَن`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 22:47:3](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A47%3A3%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/يا أيها الناس ضرب - 22-73#Teks ayat|Al-Hajj 22:73]]
+  - Bentuk ayat: `لَن`
+  - Makna pada ayat: mereka tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 22:73:13](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A73%3A13%29)
 
 ## Pertanyaan terbuka
 

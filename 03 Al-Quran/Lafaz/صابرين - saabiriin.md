@@ -10,6 +10,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/قل يا عباد الذين - 39-10#Teks ayat|Az-Zumar 39:10]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/إن المسلمين والمسلمات - 33-35#Teks ayat|Al-Ahzab 33:35]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وقال الذين أوتوا - 28-80#Teks ayat|Al-Qasas 28:80]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وإسماعيل وإدريس وذا - 21-85#Teks ayat|Al-Anbiya 21:85]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/الذين إذا ذكر - 22-35#Teks ayat|Al-Hajj 22:35]]"
 cssclasses:
   - arabic-note
 ---
@@ -76,6 +78,22 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
   - Sumber: [QAC 28:80:16](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A80%3A16%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وإسماعيل وإدريس وذا - 21-85#Teks ayat|Al-Anbiya 21:85]]
+  - Bentuk ayat: `الصَّابِرِينَ`
+  - Makna pada ayat: orang-orang yang sabar
+  - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 21:85:7](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A85%3A7%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/الذين إذا ذكر - 22-35#Teks ayat|Al-Hajj 22:35]]
+  - Bentuk ayat: `وَالصَّابِرِينَ`
+  - Makna pada ayat: dan orang-orang yang sabar
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural active participle ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural active participle ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 22:35:7](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A35%3A7%29)
 
 ## Pertanyaan terbuka
 

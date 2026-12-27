@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/ووهبنا لداوود سليمان - 38-30#Teks ayat|Sad 38:30]]"
   - "[[03 Al-Quran/Ayat/038 Sad/وخذ بيدك ضغثا - 38-44#Teks ayat|Sad 38:44]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/والذين آمنوا وعملوا - 29-58#Teks ayat|Al-Ankabut 29:58]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/وجاهدوا في الله - 22-78#Teks ayat|Al-Hajj 22:78]]"
 cssclasses:
   - arabic-note
 ---
@@ -93,6 +94,22 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 29:58:15](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A58%3A15%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/وجاهدوا في الله - 22-78#Teks ayat|Al-Hajj 22:78]]
+  - Bentuk ayat: `فَنِعْمَ`
+  - Makna pada ayat: maka sebaik-baik
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الفاء استئنافية ; فعل ماض
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الفاء استئنافية ; فعل ماض`
+  - Sumber: [QAC 22:78:41](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A78%3A41%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/وجاهدوا في الله - 22-78#Teks ayat|Al-Hajj 22:78]]
+  - Bentuk ayat: `وَنِعْمَ`
+  - Makna pada ayat: dan sebaik-baik
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 22:78:43](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A78%3A43%29)
 
 ## Pertanyaan terbuka
 

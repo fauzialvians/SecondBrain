@@ -13,6 +13,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وقرن في بيوتكن - 33-33#Teks ayat|Al-Ahzab 33:33]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وحرمنا عليه المراضع - 28-12#Teks ayat|Al-Qasas 28:12]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/مثل الذين اتخذوا - 29-41#Teks ayat|Al-Ankabut 29:41]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/وإذ بوأنا لإبراهيم - 22-26#Teks ayat|Al-Hajj 22:26]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/ثم ليقضوا تفثهم - 22-29#Teks ayat|Al-Hajj 22:29]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/لكم فيها منافع - 22-33#Teks ayat|Al-Hajj 22:33]]"
 cssclasses:
   - arabic-note
 ---
@@ -113,6 +116,39 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine noun ; اللام لام التوكيد ; اسم مرفوع`
   - Sumber: [QAC 29:41:15](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A41%3A15%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/وإذ بوأنا لإبراهيم - 22-26#Teks ayat|Al-Hajj 22:26]]
+  - Bentuk ayat: `الْبَيْتِ`
+  - Makna pada ayat: rumah/Baitullah
+  - Fungsi gramatikal: N – genitive masculine noun → Kaaba ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun → Kaaba ; اسم مجرور`
+  - Sumber: [QAC 22:26:5](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A26%3A5%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/وإذ بوأنا لإبراهيم - 22-26#Teks ayat|Al-Hajj 22:26]]
+  - Bentuk ayat: `بَيْتِيَ`
+  - Makna pada ayat: rumah-Ku
+  - Fungsi gramatikal: N – nominative masculine noun → Kaaba ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `يَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun → Kaaba ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 22:26:12](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A26%3A12%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/ثم ليقضوا تفثهم - 22-29#Teks ayat|Al-Hajj 22:29]]
+  - Bentuk ayat: `بِالْبَيْتِ`
+  - Makna pada ayat: di rumah
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 22:29:7](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A29%3A7%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/لكم فيها منافع - 22-33#Teks ayat|Al-Hajj 22:33]]
+  - Bentuk ayat: `الْبَيْتِ`
+  - Makna pada ayat: rumah
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 22:33:10](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A33%3A10%29)
 
 ## Pertanyaan terbuka
 

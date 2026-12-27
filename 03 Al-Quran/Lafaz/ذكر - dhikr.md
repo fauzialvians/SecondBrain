@@ -45,6 +45,15 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فاتخذتموهم سخريا حتى - 23-110#Teks ayat|Al-Mu'minun 23:110]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/رجال لا تلهيهم - 24-37#Teks ayat|An-Nur 24:37]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/قالوا سبحانك ما - 25-18#Teks ayat|Al-Furqan 25:18]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ما يأتيهم من - 21-2#Teks ayat|Al-Anbiya 21:2]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وما أرسلنا قبلك - 21-7#Teks ayat|Al-Anbiya 21:7]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/لقد أنزلنا إليكم - 21-10#Teks ayat|Al-Anbiya 21:10]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/أم اتخذوا من - 21-24#Teks ayat|Al-Anbiya 21:24]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وإذا رآك الذين - 21-36#Teks ayat|Al-Anbiya 21:36]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قل من يكلؤكم - 21-42#Teks ayat|Al-Anbiya 21:42]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ولقد آتينا موسى - 21-48#Teks ayat|Al-Anbiya 21:48]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وهذا ذكر مبارك - 21-50#Teks ayat|Al-Anbiya 21:50]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ولقد كتبنا في - 21-105#Teks ayat|Al-Anbiya 21:105]]"
 cssclasses:
   - arabic-note
 ---
@@ -407,6 +416,86 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine verbal noun ; اسم منصوب`
   - Sumber: [QAC 25:18:18](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A18%3A18%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/ما يأتيهم من - 21-2#Teks ayat|Al-Anbiya 21:2]]
+  - Bentuk ayat: `ذِكْرٍ`
+  - Makna pada ayat: peringatan/ayat
+  - Fungsi gramatikal: N – genitive masculine indefinite verbal noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite verbal noun ; اسم مجرور`
+  - Sumber: [QAC 21:2:4](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A2%3A4%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وما أرسلنا قبلك - 21-7#Teks ayat|Al-Anbiya 21:7]]
+  - Bentuk ayat: `الذِّكْرِ`
+  - Makna pada ayat: ilmu
+  - Fungsi gramatikal: N – genitive masculine verbal noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine verbal noun ; اسم مجرور`
+  - Sumber: [QAC 21:7:10](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A7%3A10%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/لقد أنزلنا إليكم - 21-10#Teks ayat|Al-Anbiya 21:10]]
+  - Bentuk ayat: `ذِكْرُكُمْ ۖ`
+  - Makna pada ayat: peringatan/pelajaran bagimu
+  - Fungsi gramatikal: N – nominative masculine verbal noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine verbal noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 21:10:6](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A10%3A6%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/أم اتخذوا من - 21-24#Teks ayat|Al-Anbiya 21:24]]
+  - Bentuk ayat: `ذِكْرُ`
+  - Makna pada ayat: peringatan
+  - Fungsi gramatikal: N – nominative masculine verbal noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine verbal noun ; اسم مرفوع`
+  - Sumber: [QAC 21:24:10](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A24%3A10%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/أم اتخذوا من - 21-24#Teks ayat|Al-Anbiya 21:24]]
+  - Bentuk ayat: `وَذِكْرُ`
+  - Makna pada ayat: dan peringatan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine verbal noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine verbal noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 21:24:13](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A24%3A13%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وإذا رآك الذين - 21-36#Teks ayat|Al-Anbiya 21:36]]
+  - Bentuk ayat: `بِذِكْرِ`
+  - Makna pada ayat: dengan menyebut
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine verbal noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine verbal noun ; جار ومجرور`
+  - Sumber: [QAC 21:36:14](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A36%3A14%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/قل من يكلؤكم - 21-42#Teks ayat|Al-Anbiya 21:42]]
+  - Bentuk ayat: `ذِكْرِ`
+  - Makna pada ayat: mengingat
+  - Fungsi gramatikal: N – genitive masculine verbal noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine verbal noun ; اسم مجرور`
+  - Sumber: [QAC 21:42:11](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A42%3A11%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/ولقد آتينا موسى - 21-48#Teks ayat|Al-Anbiya 21:48]]
+  - Bentuk ayat: `وَذِكْرًا`
+  - Makna pada ayat: dan peringatan/pengajaran
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite verbal noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite verbal noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 21:48:7](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A48%3A7%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وهذا ذكر مبارك - 21-50#Teks ayat|Al-Anbiya 21:50]]
+  - Bentuk ayat: `ذِكْرٌ`
+  - Makna pada ayat: peringatan/pengajaran
+  - Fungsi gramatikal: N – nominative masculine indefinite verbal noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite verbal noun ; اسم مرفوع`
+  - Sumber: [QAC 21:50:2](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A50%3A2%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/ولقد كتبنا في - 21-105#Teks ayat|Al-Anbiya 21:105]]
+  - Bentuk ayat: `الذِّكْرِ`
+  - Makna pada ayat: peringatan (Lauhul Mahfuz)
+  - Fungsi gramatikal: N – genitive masculine verbal noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine verbal noun ; اسم مجرور`
+  - Sumber: [QAC 21:105:7](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A105%3A7%29)
 
 ## Pertanyaan terbuka
 

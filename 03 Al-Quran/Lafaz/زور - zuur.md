@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/058 Al-Mujadila/الذين يظاهرون منكم - 58-2#Teks ayat|Al-Mujadila 58:2]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/والذين لا يشهدون - 25-72#Teks ayat|Al-Furqan 25:72]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/وقال الذين كفروا - 25-4#Teks ayat|Al-Furqan 25:4]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/ذلك ومن يعظم - 22-30#Teks ayat|Al-Hajj 22:30]]"
 cssclasses:
   - arabic-note
 ---
@@ -61,6 +62,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 25:4:16](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A4%3A16%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/ذلك ومن يعظم - 22-30#Teks ayat|Al-Hajj 22:30]]
+  - Bentuk ayat: `الزُّورِ`
+  - Makna pada ayat: dusta
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 22:30:24](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A30%3A24%29)
 
 ## Pertanyaan terbuka
 

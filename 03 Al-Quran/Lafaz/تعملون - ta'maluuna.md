@@ -49,6 +49,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/يا أيها الرسل كلوا - 23-51#Teks ayat|Al-Mu'minun 23:51]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/فإن لم تجدوا - 24-28#Teks ayat|An-Nur 24:28]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/وأقسموا بالله جهد - 24-53#Teks ayat|An-Nur 24:53]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/وإن جادلوك فقل - 22-68#Teks ayat|Al-Hajj 22:68]]"
 cssclasses:
   - arabic-note
 ---
@@ -428,6 +429,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 24:53:17](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A53%3A17%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/وإن جادلوك فقل - 22-68#Teks ayat|Al-Hajj 22:68]]
+  - Bentuk ayat: `تَعْمَلُونَ`
+  - Makna pada ayat: kamu kerjakan
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 22:68:7](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A68%3A7%29)
 
 ## Pertanyaan terbuka
 

@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/يوم يرون الملائكة - 25-22#Teks ayat|Al-Furqan 25:22]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/ولقد أتوا على - 25-40#Teks ayat|Al-Furqan 25:40]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/إن كاد ليضلنا - 25-42#Teks ayat|Al-Furqan 25:42]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/بل متعنا هؤلاء - 21-44#Teks ayat|Al-Anbiya 21:44]]"
 cssclasses:
   - arabic-note
 ---
@@ -98,6 +99,14 @@ cssclasses:
   - Imbuhan: `وْنَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 25:42:13](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A42%3A13%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/بل متعنا هؤلاء - 21-44#Teks ayat|Al-Anbiya 21:44]]
+  - Bentuk ayat: `يَرَوْنَ`
+  - Makna pada ayat: mereka melihat
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وْنَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 21:44:10](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A44%3A10%29)
 
 ## Pertanyaan terbuka
 

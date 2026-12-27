@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "Dia memilih"
 occurrences:
   - "[[03 Al-Quran/Ayat/068 Al-Qalam/فاجتباه ربه فجعله - 68-50#Teks ayat|Al-Qalam 68:50]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/وجاهدوا في الله - 22-78#Teks ayat|Al-Hajj 22:78]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular (form VIII) perfect verb ; PRON – 3rd person masculine singular object pronoun ; الفاء استئنافية ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 68:50:1](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A50%3A1%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/وجاهدوا في الله - 22-78#Teks ayat|Al-Hajj 22:78]]
+  - Bentuk ayat: `اجْتَبَاكُمْ`
+  - Makna pada ayat: memilih kamu
+  - Fungsi gramatikal: V – 3rd person masculine singular (form VIII) perfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular (form VIII) perfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 22:78:7](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A78%3A7%29)
 
 ## Pertanyaan terbuka
 

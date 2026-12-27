@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/070 Al-Maarij/والذين هم من - 70-27#Teks ayat|Al-Ma'arij 70:27]]"
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/يستعجل بها الذين - 42-18#Teks ayat|Ash-Shuraa 42:18]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/إن الذين هم - 23-57#Teks ayat|Al-Mu'minun 23:57]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/يعلم ما بين - 21-28#Teks ayat|Al-Anbiya 21:28]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/الذين يخشون ربهم - 21-49#Teks ayat|Al-Anbiya 21:49]]"
 cssclasses:
   - arabic-note
 ---
@@ -56,6 +58,20 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural (form IV) active participle ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural (form IV) active participle ; اسم مرفوع`
   - Sumber: [QAC 23:57:7](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A57%3A7%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/يعلم ما بين - 21-28#Teks ayat|Al-Anbiya 21:28]]
+  - Bentuk ayat: `مُشْفِقُونَ`
+  - Makna pada ayat: mereka selalu berhati-hati
+  - Fungsi gramatikal: N – nominative masculine plural (form IV) active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural (form IV) active participle ; اسم مرفوع`
+  - Sumber: [QAC 21:28:15](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A28%3A15%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/الذين يخشون ربهم - 21-49#Teks ayat|Al-Anbiya 21:49]]
+  - Bentuk ayat: `مُشْفِقُونَ`
+  - Makna pada ayat: mereka merasa takut
+  - Fungsi gramatikal: N – nominative masculine plural (form IV) active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural (form IV) active participle ; اسم مرفوع`
+  - Sumber: [QAC 21:49:8](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A49%3A8%29)
 
 ## Pertanyaan terbuka
 

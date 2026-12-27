@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "Kami meniupkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/066 At-Tahrim/ومريم ابنت عمران - 66-12#Teks ayat|At-Tahrim 66:12]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/والتي أحصنت فرجها - 21-91#Teks ayat|Al-Anbiya 21:91]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC CAUS), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CAUS – prefixed particle of cause ; V – 1st person plural perfect verb ; PRON – subject pronoun ; الفاء سببية ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 66:12:7](https://corpus.quran.com/wordmorphology.jsp?location=%2866%3A12%3A7%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/والتي أحصنت فرجها - 21-91#Teks ayat|Al-Anbiya 21:91]]
+  - Bentuk ayat: `فَنَفَخْنَا`
+  - Makna pada ayat: lalu Kami tiupkan
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 1st person plural perfect verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `فَ` (segmen QAC REM), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 1st person plural perfect verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 21:91:4](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A91%3A4%29)
 
 ## Pertanyaan terbuka
 

@@ -23,6 +23,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فيأتيهم بغتة وهم - 26-202#Teks ayat|Ash-Shu'ara 26:202]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/لأعذبنه عذابا شديدا - 27-21#Teks ayat|An-Naml 27:21]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/قال يا أيها الملأ - 27-38#Teks ayat|An-Naml 27:38]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ما يأتيهم من - 21-2#Teks ayat|Al-Anbiya 21:2]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/ولا يزال الذين - 22-55#Teks ayat|Al-Hajj 22:55]]"
 cssclasses:
   - arabic-note
 ---
@@ -209,6 +211,24 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; PRON – 1st person singular object pronoun ; فعل مضارع والياء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 27:38:5](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A38%3A5%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/ما يأتيهم من - 21-2#Teks ayat|Al-Anbiya 21:2]]
+  - Bentuk ayat: `يَأْتِيهِم`
+  - Makna pada ayat: datang kepada mereka
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هِم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 21:2:2](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A2%3A2%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/ولا يزال الذين - 22-55#Teks ayat|Al-Hajj 22:55]]
+  - Bentuk ayat: `يَأْتِيَهُمْ`
+  - Makna pada ayat: datang kepada mereka
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, subjunctive mood ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع منصوب و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, subjunctive mood ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع منصوب و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 22:55:13](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A55%3A13%29)
 
 ## Pertanyaan terbuka
 

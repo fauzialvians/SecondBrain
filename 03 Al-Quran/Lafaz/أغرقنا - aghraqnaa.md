@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/وقوم نوح لما - 25-37#Teks ayat|Al-Furqan 25:37]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ثم أغرقنا الآخرين - 26-66#Teks ayat|Ash-Shu'ara 26:66]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ثم أغرقنا بعد - 26-120#Teks ayat|Ash-Shu'ara 26:120]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ونصرناه من القوم - 21-77#Teks ayat|Al-Anbiya 21:77]]"
 cssclasses:
   - arabic-note
 ---
@@ -87,6 +88,15 @@ cssclasses:
   - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 26:120:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A120%3A2%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/ونصرناه من القوم - 21-77#Teks ayat|Al-Anbiya 21:77]]
+  - Bentuk ayat: `فَأَغْرَقْنَاهُمْ`
+  - Makna pada ayat: maka Kami tenggelamkan mereka
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; الفاء استئنافية ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (segmen QAC REM), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; الفاء استئنافية ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 21:77:11](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A77%3A11%29)
 
 ## Pertanyaan terbuka
 

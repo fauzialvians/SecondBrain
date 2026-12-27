@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/097 Al-Qadr/ليلة القدر خير - 97-3#Teks ayat|Al-Qadr 97:3]]"
   - "[[03 Al-Quran/Ayat/065 At-Talaq/ويرزقه من حيث - 65-3#Teks ayat|At-Talaq 65:3]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/وما قدروا الله - 39-67#Teks ayat|Az-Zumar 39:67]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/ما قدروا الله - 22-74#Teks ayat|Al-Hajj 22:74]]"
 cssclasses:
   - arabic-note
 ---
@@ -74,6 +75,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 39:67:5](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A67%3A5%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/ما قدروا الله - 22-74#Teks ayat|Al-Hajj 22:74]]
+  - Bentuk ayat: `قَدْرِهِ ۗ`
+  - Makna pada ayat: penghargaan kepada-Nya
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 22:74:5](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A74%3A5%29)
 
 ## Pertanyaan terbuka
 

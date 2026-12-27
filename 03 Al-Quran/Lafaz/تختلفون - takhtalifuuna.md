@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kamu perselisihkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ولما جاء عيسى - 43-63#Teks ayat|Az-Zukhruf 43:63]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/الله يحكم بينكم - 22-69#Teks ayat|Al-Hajj 22:69]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 43:63:13](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A63%3A13%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/الله يحكم بينكم - 22-69#Teks ayat|Al-Hajj 22:69]]
+  - Bentuk ayat: `تَخْتَلِفُونَ`
+  - Makna pada ayat: kamu perselisihkan
+  - Fungsi gramatikal: V – 2nd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 22:69:9](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A69%3A9%29)
 
 ## Pertanyaan terbuka
 

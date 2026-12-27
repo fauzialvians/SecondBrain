@@ -32,6 +32,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وقال إنما اتخذتم - 29-25#Teks ayat|Al-Ankabut 29:25]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/يضاعف له العذاب - 25-69#Teks ayat|Al-Furqan 25:69]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ثم إنكم يوم - 23-16#Teks ayat|Al-Mu'minun 23:16]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ونضع الموازين القسط - 21-47#Teks ayat|Al-Anbiya 21:47]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/ثاني عطفه ليضل - 22-9#Teks ayat|Al-Hajj 22:9]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/إن الذين آمنوا - 22-17#Teks ayat|Al-Hajj 22:17]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/الله يحكم بينكم - 22-69#Teks ayat|Al-Hajj 22:69]]"
 cssclasses:
   - arabic-note
 ---
@@ -275,6 +279,38 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
   - Sumber: [QAC 23:16:4](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A16%3A4%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/ونضع الموازين القسط - 21-47#Teks ayat|Al-Anbiya 21:47]]
+  - Bentuk ayat: `الْقِيَامَةِ`
+  - Makna pada ayat: kiamat
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 21:47:5](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A47%3A5%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/ثاني عطفه ليضل - 22-9#Teks ayat|Al-Hajj 22:9]]
+  - Bentuk ayat: `الْقِيَامَةِ`
+  - Makna pada ayat: kiamat
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 22:9:13](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A9%3A13%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/إن الذين آمنوا - 22-17#Teks ayat|Al-Hajj 22:17]]
+  - Bentuk ayat: `الْقِيَامَةِ ۚ`
+  - Makna pada ayat: kiamat
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 22:17:16](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A17%3A16%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/الله يحكم بينكم - 22-69#Teks ayat|Al-Hajj 22:69]]
+  - Bentuk ayat: `الْقِيَامَةِ`
+  - Makna pada ayat: kiamat
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 22:69:5](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A69%3A5%29)
 
 ## Pertanyaan terbuka
 

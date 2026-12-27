@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/واذكرن ما يتلى - 33-34#Teks ayat|Al-Ahzab 33:34]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/أولم يكفهم أنا - 29-51#Teks ayat|Al-Ankabut 29:51]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وإذا يتلى عليهم - 28-53#Teks ayat|Al-Qasas 28:53]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/ذلك ومن يعظم - 22-30#Teks ayat|Al-Hajj 22:30]]"
 cssclasses:
   - arabic-note
 ---
@@ -55,6 +56,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular passive imperfect verb, subjunctive mood ; فعل مضارع مبني للمجهول منصوب
   - Morfologi QAC: `V – 3rd person masculine singular passive imperfect verb, subjunctive mood ; فعل مضارع مبني للمجهول منصوب`
   - Sumber: [QAC 28:53:2](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A53%3A2%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/ذلك ومن يعظم - 22-30#Teks ayat|Al-Hajj 22:30]]
+  - Bentuk ayat: `يُتْلَىٰ`
+  - Makna pada ayat: dibacakan/diterangkan
+  - Fungsi gramatikal: V – 3rd person masculine singular passive imperfect verb, subjunctive mood ; فعل مضارع مبني للمجهول منصوب
+  - Morfologi QAC: `V – 3rd person masculine singular passive imperfect verb, subjunctive mood ; فعل مضارع مبني للمجهول منصوب`
+  - Sumber: [QAC 22:30:16](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A30%3A16%29)
 
 ## Pertanyaan terbuka
 

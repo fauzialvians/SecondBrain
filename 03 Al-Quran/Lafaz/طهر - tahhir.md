@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "bersihkanlah"
 occurrences:
   - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/وثيابك فطهر - 74-4#Teks ayat|Al-Muddaththir 74:4]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/وإذ بوأنا لإبراهيم - 22-26#Teks ayat|Al-Hajj 22:26]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `فَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 2nd person masculine singular (form II) imperative verb ; الفاء عاطفة ; فعل أمر`
   - Sumber: [QAC 74:4:2](https://corpus.quran.com/wordmorphology.jsp?location=%2874%3A4%3A2%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/وإذ بوأنا لإبراهيم - 22-26#Teks ayat|Al-Hajj 22:26]]
+  - Bentuk ayat: `وَطَهِّرْ`
+  - Makna pada ayat: dan sucikanlah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form II) imperative verb ; الواو عاطفة ; فعل أمر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form II) imperative verb ; الواو عاطفة ; فعل أمر`
+  - Sumber: [QAC 22:26:11](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A26%3A11%29)
 
 ## Pertanyaan terbuka
 

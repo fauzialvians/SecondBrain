@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/فإنهم لآكلون منها - 37-66#Teks ayat|As-Saffat 37:66]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/خلقكم من نفس - 39-6#Teks ayat|Az-Zumar 39:6]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/وإن لكم في - 23-21#Teks ayat|Al-Mu'minun 23:21]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/يصهر به ما - 22-20#Teks ayat|Al-Hajj 22:20]]"
 cssclasses:
   - arabic-note
 ---
@@ -85,6 +86,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مجرور و«ها» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 23:21:9](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A21%3A9%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/يصهر به ما - 22-20#Teks ayat|Al-Hajj 22:20]]
+  - Bentuk ayat: `بُطُونِهِمْ`
+  - Makna pada ayat: perut mereka
+  - Fungsi gramatikal: N – genitive masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 22:20:5](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A20%3A5%29)
 
 ## Pertanyaan terbuka
 

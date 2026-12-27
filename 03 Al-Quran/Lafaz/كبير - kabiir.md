@@ -24,6 +24,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/فلا تطع الكافرين - 25-52#Teks ayat|Al-Furqan 25:52]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال آمنتم له - 26-49#Teks ayat|Ash-Shu'ara 26:49]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/فقد كذبوكم بما - 25-19#Teks ayat|Al-Furqan 25:19]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/فجعلهم جذاذا إلا - 21-58#Teks ayat|Al-Anbiya 21:58]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قال بل فعله - 21-63#Teks ayat|Al-Anbiya 21:63]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/ذلك بأن الله - 22-62#Teks ayat|Al-Hajj 22:62]]"
 cssclasses:
   - arabic-note
 ---
@@ -205,6 +208,31 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
   - Sumber: [QAC 25:19:15](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A19%3A15%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/فجعلهم جذاذا إلا - 21-58#Teks ayat|Al-Anbiya 21:58]]
+  - Bentuk ayat: `كَبِيرًا`
+  - Makna pada ayat: yang terbesar
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 21:58:4](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A58%3A4%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/قال بل فعله - 21-63#Teks ayat|Al-Anbiya 21:63]]
+  - Bentuk ayat: `كَبِيرُهُمْ`
+  - Makna pada ayat: yang besar dari mereka
+  - Fungsi gramatikal: N – nominative masculine singular noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine singular noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 21:63:4](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A63%3A4%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/ذلك بأن الله - 22-62#Teks ayat|Al-Hajj 22:62]]
+  - Bentuk ayat: `الْكَبِيرُ`
+  - Makna pada ayat: Maha Besar
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 22:62:17](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A62%3A17%29)
 
 ## Pertanyaan terbuka
 

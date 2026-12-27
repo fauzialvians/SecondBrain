@@ -3,9 +3,8 @@ type: quran-lexeme
 lemma: "تَزَكَّىٰ"
 root: "[[03 Al-Quran/Akar Kata/Referensi/زكو|زكو]]"
 part_of_speech: "fiil (QAC POS V)"
-meaning: "kamu membersihkan diri"
+meaning: "membersihkan diri"
 occurrences:
-  - "[[03 Al-Quran/Ayat/079 An-Naziat/فقل هل لك - 79-18#Teks ayat|An-Nazi'at 79:18]]"
   - "[[03 Al-Quran/Ayat/087 Al-Ala/قد أفلح من - 87-14#Teks ayat|Al-A'la 87:14]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/ولا تزر وازرة - 35-18#Teks ayat|Fatir 35:18]]"
 cssclasses:
@@ -18,7 +17,7 @@ cssclasses:
 > **Lafaz:** تَزَكَّىٰ
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/زكو|زكو]]
 > **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
-> **Arti ringkas:** kamu membersihkan diri
+> **Arti ringkas:** membersihkan diri
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -36,12 +35,6 @@ cssclasses:
 
 ## Kemunculan dalam ayat
 
-- [[03 Al-Quran/Ayat/079 An-Naziat/فقل هل لك - 79-18#Teks ayat|An-Nazi'at 79:18]]
-  - Bentuk ayat: `تَزَكَّىٰ`
-  - Makna pada ayat: kamu membersihkan diri
-  - Fungsi gramatikal: V – 2nd person masculine singular (form V) imperfect verb, subjunctive mood ; فعل مضارع منصوب
-  - Morfologi QAC: `V – 2nd person masculine singular (form V) imperfect verb, subjunctive mood ; فعل مضارع منصوب`
-  - Sumber: [QAC 79:18:6](https://corpus.quran.com/wordmorphology.jsp?location=%2879%3A18%3A6%29)
 - [[03 Al-Quran/Ayat/087 Al-Ala/قد أفلح من - 87-14#Teks ayat|Al-A'la 87:14]]
   - Bentuk ayat: `تَزَكَّىٰ`
   - Makna pada ayat: dia membersihkan diri

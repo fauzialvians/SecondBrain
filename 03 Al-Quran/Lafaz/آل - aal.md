@@ -3,7 +3,7 @@ type: quran-lexeme
 lemma: "آل"
 root: "[[03 Al-Quran/Akar Kata/Referensi/أول|أول]]"
 part_of_speech: "isim (QAC POS N)"
-meaning: "atas"
+meaning: "keluarga/kaum"
 occurrences:
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/إنا أرسلنا عليهم - 54-34#Teks ayat|Al-Qamar 54:34]]"
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/ولقد جاء آل - 54-41#Teks ayat|Al-Qamar 54:41]]"
@@ -23,7 +23,7 @@ cssclasses:
 > **Lafaz:** آل
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/أول|أول]]
 > **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
-> **Arti ringkas:** atas
+> **Arti ringkas:** keluarga/kaum
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -43,7 +43,7 @@ cssclasses:
 
 - [[03 Al-Quran/Ayat/054 Al-Qamar/إنا أرسلنا عليهم - 54-34#Teks ayat|Al-Qamar 54:34]]
   - Bentuk ayat: `آلَ`
-  - Makna pada ayat: atas
+  - Makna pada ayat: pengikut (Kemenag; gloss Quran.com pada token ini tidak sesuai)
   - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 54:34:6](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A34%3A6%29)

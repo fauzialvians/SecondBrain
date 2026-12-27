@@ -25,6 +25,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/ولولا فضل الله - 24-14#Teks ayat|An-Nur 24:14]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/ولولا فضل الله - 24-20#Teks ayat|An-Nur 24:20]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/يا أيها الذين آمنوا - 24-21#Teks ayat|An-Nur 24:21]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/الذين أخرجوا من - 22-40#Teks ayat|Al-Hajj 22:40]]"
 cssclasses:
   - arabic-note
 ---
@@ -206,6 +207,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط`
   - Sumber: [QAC 24:21:16](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A21%3A16%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/الذين أخرجوا من - 22-40#Teks ayat|Al-Hajj 22:40]]
+  - Bentuk ayat: `وَلَوْلَا`
+  - Makna pada ayat: dan sekiranya tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط`
+  - Sumber: [QAC 22:40:12](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A40%3A12%29)
 
 ## Pertanyaan terbuka
 

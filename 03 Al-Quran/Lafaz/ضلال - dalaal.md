@@ -26,6 +26,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/031 Luqman/هذا خلق الله - 31-11#Teks ayat|Luqman 31:11]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/إن الذي فرض - 28-85#Teks ayat|Al-Qasas 28:85]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/تالله إن كنا - 26-97#Teks ayat|Ash-Shu'ara 26:97]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قال لقد كنتم - 21-54#Teks ayat|Al-Anbiya 21:54]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/يدعو من دون - 22-12#Teks ayat|Al-Hajj 22:12]]"
 cssclasses:
   - arabic-note
 ---
@@ -221,6 +223,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 26:97:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A97%3A5%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/قال لقد كنتم - 21-54#Teks ayat|Al-Anbiya 21:54]]
+  - Bentuk ayat: `ضَلَالٍ`
+  - Makna pada ayat: kesesatan
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 21:54:7](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A54%3A7%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/يدعو من دون - 22-12#Teks ayat|Al-Hajj 22:12]]
+  - Bentuk ayat: `الضَّلَالُ`
+  - Makna pada ayat: kesesatan
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 22:12:13](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A12%3A13%29)
 
 ## Pertanyaan terbuka
 

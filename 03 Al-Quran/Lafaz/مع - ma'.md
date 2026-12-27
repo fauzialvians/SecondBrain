@@ -63,6 +63,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ومن يدع مع - 23-117#Teks ayat|Al-Mu'minun 23:117]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/إنما المؤمنون الذين - 24-62#Teks ayat|An-Nur 24:62]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/وقالوا مال هذا - 25-7#Teks ayat|Al-Furqan 25:7]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/أم اتخذوا من - 21-24#Teks ayat|Al-Anbiya 21:24]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ففهمناها سليمان وكلا - 21-79#Teks ayat|Al-Anbiya 21:79]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/فاستجبنا له فكشفنا - 21-84#Teks ayat|Al-Anbiya 21:84]]"
 cssclasses:
   - arabic-note
 ---
@@ -576,6 +579,31 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `LOC – accusative location adverb ; PRON – 3rd person masculine singular possessive pronoun ; ظرف مكان منصوب والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 25:7:15](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A7%3A15%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/أم اتخذوا من - 21-24#Teks ayat|Al-Anbiya 21:24]]
+  - Bentuk ayat: `مَّعِيَ`
+  - Makna pada ayat: bersamaku
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 1st person singular possessive pronoun ; ظرف مكان منصوب والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `يَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 1st person singular possessive pronoun ; ظرف مكان منصوب والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 21:24:12](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A24%3A12%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/ففهمناها سليمان وكلا - 21-79#Teks ayat|Al-Anbiya 21:79]]
+  - Bentuk ayat: `مَعَ`
+  - Makna pada ayat: beserta
+  - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 21:79:8](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A79%3A8%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/فاستجبنا له فكشفنا - 21-84#Teks ayat|Al-Anbiya 21:84]]
+  - Bentuk ayat: `مَّعَهُمْ`
+  - Makna pada ayat: beserta mereka
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف مكان منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف مكان منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 21:84:11](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A84%3A11%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "yang keras/membatu"
 occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/أفمن شرح الله - 39-22#Teks ayat|Az-Zumar 39:22]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/ليجعل ما يلقي - 22-53#Teks ayat|Al-Hajj 22:53]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `لِّ` (huruf jar prefiks), `لْ` (artikel penentu isim)
   - Morfologi QAC: `P – prefixed preposition lām ; N – genitive feminine active participle ; جار ومجرور`
   - Sumber: [QAC 39:22:12](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A22%3A12%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/ليجعل ما يلقي - 22-53#Teks ayat|Al-Hajj 22:53]]
+  - Bentuk ayat: `وَالْقَاسِيَةِ`
+  - Makna pada ayat: dan keras
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive feminine active participle ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive feminine active participle ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 22:53:10](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A53%3A10%29)
 
 ## Pertanyaan terbuka
 

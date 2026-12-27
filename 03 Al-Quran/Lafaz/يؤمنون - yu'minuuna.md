@@ -35,6 +35,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/والذين هم بآيات - 23-58#Teks ayat|Al-Mu'minun 23:58]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/وإن الذين لا - 23-74#Teks ayat|Al-Mu'minun 23:74]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/إنما المؤمنون الذين - 24-62#Teks ayat|An-Nur 24:62]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ما آمنت قبلهم - 21-6#Teks ayat|Al-Anbiya 21:6]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/أولم ير الذين - 21-30#Teks ayat|Al-Anbiya 21:30]]"
 cssclasses:
   - arabic-note
 ---
@@ -302,6 +304,22 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 24:62:22](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A62%3A22%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/ما آمنت قبلهم - 21-6#Teks ayat|Al-Anbiya 21:6]]
+  - Bentuk ayat: `يُؤْمِنُونَ`
+  - Makna pada ayat: mereka beriman
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 21:6:8](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A6%3A8%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/أولم ير الذين - 21-30#Teks ayat|Al-Anbiya 21:30]]
+  - Bentuk ayat: `يُؤْمِنُونَ`
+  - Makna pada ayat: mereka beriman
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 21:30:18](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A30%3A18%29)
 
 ## Pertanyaan terbuka
 

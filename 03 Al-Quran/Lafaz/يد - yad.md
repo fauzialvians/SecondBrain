@@ -31,6 +31,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/وأدخل يدك في - 27-12#Teks ayat|An-Naml 27:12]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/قل من بيده - 23-88#Teks ayat|Al-Mu'minun 23:88]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/أو كظلمات في - 24-40#Teks ayat|An-Nur 24:40]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/ذلك بما قدمت - 22-10#Teks ayat|Al-Hajj 22:10]]"
 cssclasses:
   - arabic-note
 ---
@@ -276,6 +277,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative feminine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 24:40:20](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A40%3A20%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/ذلك بما قدمت - 22-10#Teks ayat|Al-Hajj 22:10]]
+  - Bentuk ayat: `يَدَاكَ`
+  - Makna pada ayat: kedua tangannya
+  - Fungsi gramatikal: N – nominative feminine dual noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative feminine dual noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 22:10:4](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A10%3A4%29)
 
 ## Pertanyaan terbuka
 

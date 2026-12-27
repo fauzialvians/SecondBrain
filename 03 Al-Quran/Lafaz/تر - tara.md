@@ -20,6 +20,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ألم تر أنهم - 26-225#Teks ayat|Ash-Shu'ara 26:225]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/ألم تر أن - 24-41#Teks ayat|An-Nur 24:41]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/ألم تر أن - 24-43#Teks ayat|An-Nur 24:43]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/ألم تر أن - 22-18#Teks ayat|Al-Hajj 22:18]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/ألم تر أن - 22-63#Teks ayat|Al-Hajj 22:63]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/ألم تر أن - 22-65#Teks ayat|Al-Hajj 22:65]]"
 cssclasses:
   - arabic-note
 ---
@@ -153,6 +156,27 @@ cssclasses:
   - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
   - Morfologi QAC: `V – 2nd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
   - Sumber: [QAC 24:43:2](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A43%3A2%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/ألم تر أن - 22-18#Teks ayat|Al-Hajj 22:18]]
+  - Bentuk ayat: `تَرَ`
+  - Makna pada ayat: kamu ketahui
+  - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 2nd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 22:18:2](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A18%3A2%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/ألم تر أن - 22-63#Teks ayat|Al-Hajj 22:63]]
+  - Bentuk ayat: `تَرَ`
+  - Makna pada ayat: kamu lihat
+  - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 2nd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 22:63:2](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A63%3A2%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/ألم تر أن - 22-65#Teks ayat|Al-Hajj 22:65]]
+  - Bentuk ayat: `تَرَ`
+  - Makna pada ayat: kamu melihat
+  - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 2nd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 22:65:2](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A65%3A2%29)
 
 ## Pertanyaan terbuka
 

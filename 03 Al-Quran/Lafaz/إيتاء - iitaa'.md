@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "membayarkan/menunaikan"
 occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/رجال لا تلهيهم - 24-37#Teks ayat|An-Nur 24:37]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وجعلناهم أئمة يهدون - 21-73#Teks ayat|Al-Anbiya 21:73]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine (form IV) verbal noun ; الواو عاطفة ; اسم مجرور`
   - Sumber: [QAC 24:37:12](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A37%3A12%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وجعلناهم أئمة يهدون - 21-73#Teks ayat|Al-Anbiya 21:73]]
+  - Bentuk ayat: `وَإِيتَاءَ`
+  - Makna pada ayat: dan menunaikan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine (form IV) verbal noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine (form IV) verbal noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 21:73:11](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A73%3A11%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "berserah dirilah kamu"
 occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/وأنيبوا إلى ربكم - 39-54#Teks ayat|Az-Zumar 39:54]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/ولكل أمة جعلنا - 22-34#Teks ayat|Al-Hajj 22:34]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 39:54:4](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A54%3A4%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/ولكل أمة جعلنا - 22-34#Teks ayat|Al-Hajj 22:34]]
+  - Bentuk ayat: `أَسْلِمُوا ۗ`
+  - Makna pada ayat: berserah dirilah kamu
+  - Fungsi gramatikal: V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 22:34:18](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A34%3A18%29)
 
 ## Pertanyaan terbuka
 

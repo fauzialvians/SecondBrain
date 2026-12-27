@@ -32,6 +32,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/لأعذبنه عذابا شديدا - 27-21#Teks ayat|An-Naml 27:21]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/قالوا نحن أولو - 27-33#Teks ayat|An-Naml 27:33]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/حتى إذا فتحنا - 23-77#Teks ayat|Al-Mu'minun 23:77]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/يوم ترونها تذهل - 22-2#Teks ayat|Al-Hajj 22:2]]"
 cssclasses:
   - arabic-note
 ---
@@ -272,6 +273,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
   - Sumber: [QAC 23:77:8](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A77%3A8%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/يوم ترونها تذهل - 22-2#Teks ayat|Al-Hajj 22:2]]
+  - Bentuk ayat: `شَدِيدٌ`
+  - Makna pada ayat: sangat keras
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 22:2:22](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A2%3A22%29)
 
 ## Pertanyaan terbuka
 

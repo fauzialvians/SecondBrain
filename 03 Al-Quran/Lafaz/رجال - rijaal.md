@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/أئنكم لتأتون الرجال - 27-55#Teks ayat|An-Naml 27:55]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/وقل للمؤمنات يغضضن - 24-31#Teks ayat|An-Nur 24:31]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/رجال لا تلهيهم - 24-37#Teks ayat|An-Nur 24:37]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وما أرسلنا قبلك - 21-7#Teks ayat|Al-Anbiya 21:7]]"
 cssclasses:
   - arabic-note
 ---
@@ -123,6 +124,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine plural indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 24:37:1](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A37%3A1%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وما أرسلنا قبلك - 21-7#Teks ayat|Al-Anbiya 21:7]]
+  - Bentuk ayat: `رِجَالًا`
+  - Makna pada ayat: orang-orang lelaki
+  - Fungsi gramatikal: N – accusative masculine plural indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine plural indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 21:7:5](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A7%3A5%29)
 
 ## Pertanyaan terbuka
 

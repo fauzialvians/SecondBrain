@@ -11,6 +11,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/035 Fatir/وإن يكذبوك فقد - 35-4#Teks ayat|Fatir 35:4]]"
   - "[[03 Al-Quran/Ayat/031 Luqman/يا بني أقم الصلاة - 31-17#Teks ayat|Luqman 31:17]]"
   - "[[03 Al-Quran/Ayat/031 Luqman/ومن يسلم وجهه - 31-22#Teks ayat|Luqman 31:22]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/الذين إن مكناهم - 22-41#Teks ayat|Al-Hajj 22:41]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/يعلم ما بين - 22-76#Teks ayat|Al-Hajj 22:76]]"
 cssclasses:
   - arabic-note
 ---
@@ -86,6 +88,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
   - Sumber: [QAC 31:22:15](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A22%3A15%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/الذين إن مكناهم - 22-41#Teks ayat|Al-Hajj 22:41]]
+  - Bentuk ayat: `الْأُمُورِ`
+  - Makna pada ayat: segala urusan
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 22:41:17](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A41%3A17%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/يعلم ما بين - 22-76#Teks ayat|Al-Hajj 22:76]]
+  - Bentuk ayat: `الْأُمُورُ`
+  - Makna pada ayat: segala urusan
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 22:76:10](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A76%3A10%29)
 
 ## Pertanyaan terbuka
 

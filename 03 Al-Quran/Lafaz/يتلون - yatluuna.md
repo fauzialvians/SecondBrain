@@ -7,6 +7,7 @@ meaning: "mereka membacakan"
 occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/وسيق الذين كفروا - 39-71#Teks ayat|Az-Zumar 39:71]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/إن الذين يتلون - 35-29#Teks ayat|Fatir 35:29]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/وإذا تتلى عليهم - 22-72#Teks ayat|Al-Hajj 22:72]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 35:29:3](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A29%3A3%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/وإذا تتلى عليهم - 22-72#Teks ayat|Al-Hajj 22:72]]
+  - Bentuk ayat: `يَتْلُونَ`
+  - Makna pada ayat: (mereka) membacakan
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 22:72:15](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A72%3A15%29)
 
 ## Pertanyaan terbuka
 

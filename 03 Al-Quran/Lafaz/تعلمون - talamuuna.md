@@ -27,6 +27,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/قل من بيده - 23-88#Teks ayat|Al-Mu'minun 23:88]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/قال إن لبثتم - 23-114#Teks ayat|Al-Mu'minun 23:114]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/إن الذين يحبون - 24-19#Teks ayat|An-Nur 24:19]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وما أرسلنا قبلك - 21-7#Teks ayat|Al-Anbiya 21:7]]"
 cssclasses:
   - arabic-note
 ---
@@ -235,6 +236,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 24:19:20](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A19%3A20%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وما أرسلنا قبلك - 21-7#Teks ayat|Al-Anbiya 21:7]]
+  - Bentuk ayat: `تَعْلَمُونَ`
+  - Makna pada ayat: (kalian) mengetahui
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 21:7:14](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A7%3A14%29)
 
 ## Pertanyaan terbuka
 

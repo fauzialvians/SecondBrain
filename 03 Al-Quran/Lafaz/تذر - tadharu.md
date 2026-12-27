@@ -5,7 +5,6 @@ root: "[[03 Al-Quran/Akar Kata/Referensi/وذر|وذر]]"
 part_of_speech: "fiil (QAC POS V)"
 meaning: "ia membiarkan"
 occurrences:
-  - "[[03 Al-Quran/Ayat/071 Nuh/وقالوا لا تذرن - 71-23#Teks ayat|Nuh 71:23]]"
   - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/لا تبقي ولا - 74-28#Teks ayat|Al-Muddaththir 74:28]]"
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/ما تذر من - 51-42#Teks ayat|Adh-Dhariyat 51:42]]"
 cssclasses:
@@ -36,24 +35,6 @@ cssclasses:
 
 ## Kemunculan dalam ayat
 
-- [[03 Al-Quran/Ayat/071 Nuh/وقالوا لا تذرن - 71-23#Teks ayat|Nuh 71:23]]
-  - Bentuk ayat: `تَذَرُنَّ`
-  - Makna pada ayat: kamu meninggalkan
-  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb ; EMPH – emphatic suffix nūn ; فعل مضارع والنون للتوكيد
-  - Imbuhan: `نَّ` (penanda taukid)
-  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
-  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; EMPH – emphatic suffix nūn ; فعل مضارع والنون للتوكيد`
-  - Sumber: [QAC 71:23:3](https://corpus.quran.com/wordmorphology.jsp?location=%2871%3A23%3A3%29)
-
-- [[03 Al-Quran/Ayat/071 Nuh/وقالوا لا تذرن - 71-23#Teks ayat|Nuh 71:23]]
-  - Bentuk ayat: `تَذَرُنَّ`
-  - Makna pada ayat: kamu tinggalkan
-  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb ; EMPH – emphatic suffix nūn ; فعل مضارع والنون للتوكيد
-  - Imbuhan: `نَّ` (penanda taukid)
-  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
-  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; EMPH – emphatic suffix nūn ; فعل مضارع والنون للتوكيد`
-  - Sumber: [QAC 71:23:6](https://corpus.quran.com/wordmorphology.jsp?location=%2871%3A23%3A6%29)
-
 - [[03 Al-Quran/Ayat/074 Al-Muddaththir/لا تبقي ولا - 74-28#Teks ayat|Al-Muddaththir 74:28]]
   - Bentuk ayat: `تَذَرُ`
   - Makna pada ayat: ia membiarkan
@@ -69,8 +50,6 @@ cssclasses:
   - Sumber: [QAC 51:42:2](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A42%3A2%29)
 
 ## Pertanyaan terbuka
-
-
 
 ## Tautan
 

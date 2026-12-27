@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/إلا الذي فطرني - 43-27#Teks ayat|Az-Zukhruf 43:27]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/وما لي لا - 36-22#Teks ayat|Ya-Sin 36:22]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/فأقم وجهك للدين - 30-30#Teks ayat|Ar-Rum 30:30]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قال بل ربكم - 21-56#Teks ayat|Al-Anbiya 21:56]]"
 cssclasses:
   - arabic-note
 ---
@@ -60,6 +61,15 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 30:30:8](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A30%3A8%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/قال بل ربكم - 21-56#Teks ayat|Al-Anbiya 21:56]]
+  - Bentuk ayat: `فَطَرَهُنَّ`
+  - Makna pada ayat: menciptakan mereka (langit dan bumi)
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; PRON – 3rd person feminine plural object pronoun ; فعل ماض و«هن» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُنَّ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 3rd person feminine plural object pronoun ; فعل ماض و«هن» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 21:56:8](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A56%3A8%29)
 
 ## Pertanyaan terbuka
 

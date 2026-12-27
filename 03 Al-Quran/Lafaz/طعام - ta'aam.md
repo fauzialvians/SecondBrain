@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها الذين آمنوا - 33-53#Teks ayat|Al-Ahzab 33:53]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/وقالوا مال هذا - 25-7#Teks ayat|Al-Furqan 25:7]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/وما أرسلنا قبلك - 25-20#Teks ayat|Al-Furqan 25:20]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وما جعلناهم جسدا - 21-8#Teks ayat|Al-Anbiya 21:8]]"
 cssclasses:
   - arabic-note
 ---
@@ -138,6 +139,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 25:20:9](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A20%3A9%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وما جعلناهم جسدا - 21-8#Teks ayat|Al-Anbiya 21:8]]
+  - Bentuk ayat: `الطَّعَامَ`
+  - Makna pada ayat: makanan
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 21:8:6](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A8%3A6%29)
 
 ## Pertanyaan terbuka
 

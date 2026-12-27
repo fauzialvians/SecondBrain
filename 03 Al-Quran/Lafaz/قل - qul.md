@@ -127,6 +127,14 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/قل أطيعوا الله - 24-54#Teks ayat|An-Nur 24:54]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/قل أنزله الذي - 25-6#Teks ayat|Al-Furqan 25:6]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/قل أذلك خير - 25-15#Teks ayat|Al-Furqan 25:15]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/أم اتخذوا من - 21-24#Teks ayat|Al-Anbiya 21:24]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قل من يكلؤكم - 21-42#Teks ayat|Al-Anbiya 21:42]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قل إنما أنذركم - 21-45#Teks ayat|Al-Anbiya 21:45]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قل إنما يوحى - 21-108#Teks ayat|Al-Anbiya 21:108]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/فإن تولوا فقل - 21-109#Teks ayat|Al-Anbiya 21:109]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/قل يا أيها الناس - 22-49#Teks ayat|Al-Hajj 22:49]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/وإن جادلوك فقل - 22-68#Teks ayat|Al-Hajj 22:68]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/وإذا تتلى عليهم - 22-72#Teks ayat|Al-Hajj 22:72]]"
 cssclasses:
   - arabic-note
 ---
@@ -1035,6 +1043,64 @@ cssclasses:
   - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
   - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
   - Sumber: [QAC 25:15:1](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A15%3A1%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/أم اتخذوا من - 21-24#Teks ayat|Al-Anbiya 21:24]]
+  - Bentuk ayat: `قُلْ`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 21:24:6](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A24%3A6%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/قل من يكلؤكم - 21-42#Teks ayat|Al-Anbiya 21:42]]
+  - Bentuk ayat: `قُلْ`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 21:42:1](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A42%3A1%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/قل إنما أنذركم - 21-45#Teks ayat|Al-Anbiya 21:45]]
+  - Bentuk ayat: `قُلْ`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 21:45:1](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A45%3A1%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/قل إنما يوحى - 21-108#Teks ayat|Al-Anbiya 21:108]]
+  - Bentuk ayat: `قُلْ`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 21:108:1](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A108%3A1%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/فإن تولوا فقل - 21-109#Teks ayat|Al-Anbiya 21:109]]
+  - Bentuk ayat: `فَقُلْ`
+  - Makna pada ayat: maka katakanlah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine singular imperative verb ; الفاء استئنافية ; فعل أمر
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular imperative verb ; الفاء استئنافية ; فعل أمر`
+  - Sumber: [QAC 21:109:3](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A109%3A3%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/قل يا أيها الناس - 22-49#Teks ayat|Al-Hajj 22:49]]
+  - Bentuk ayat: `قُلْ`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 22:49:1](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A49%3A1%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/وإن جادلوك فقل - 22-68#Teks ayat|Al-Hajj 22:68]]
+  - Bentuk ayat: `فَقُلِ`
+  - Makna pada ayat: maka katakanlah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine singular imperative verb ; الفاء استئنافية ; فعل أمر
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular imperative verb ; الفاء استئنافية ; فعل أمر`
+  - Sumber: [QAC 22:68:3](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A68%3A3%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/وإذا تتلى عليهم - 22-72#Teks ayat|Al-Hajj 22:72]]
+  - Bentuk ayat: `قُلْ`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 22:72:18](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A72%3A18%29)
 
 ## Pertanyaan terbuka
 

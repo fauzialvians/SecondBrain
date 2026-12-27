@@ -26,6 +26,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/سورة أنزلناها وفرضناها - 24-1#Teks ayat|An-Nur 24:1]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/ولقد أنزلنا إليكم - 24-34#Teks ayat|An-Nur 24:34]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/لقد أنزلنا آيات - 24-46#Teks ayat|An-Nur 24:46]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/لقد أنزلنا إليكم - 21-10#Teks ayat|Al-Anbiya 21:10]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وهذا ذكر مبارك - 21-50#Teks ayat|Al-Anbiya 21:50]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/يا أيها الناس إن - 22-5#Teks ayat|Al-Hajj 22:5]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/وكذلك أنزلناه آيات - 22-16#Teks ayat|Al-Hajj 22:16]]"
 cssclasses:
   - arabic-note
 ---
@@ -240,6 +244,40 @@ cssclasses:
   - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 24:46:2](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A46%3A2%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/لقد أنزلنا إليكم - 21-10#Teks ayat|Al-Anbiya 21:10]]
+  - Bentuk ayat: `أَنزَلْنَا`
+  - Makna pada ayat: Kami telah turunkan
+  - Fungsi gramatikal: V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 21:10:2](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A10%3A2%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وهذا ذكر مبارك - 21-50#Teks ayat|Al-Anbiya 21:50]]
+  - Bentuk ayat: `أَنزَلْنَاهُ ۚ`
+  - Makna pada ayat: telah Kami turunkannya
+  - Fungsi gramatikal: V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 21:50:4](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A50%3A4%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/يا أيها الناس إن - 22-5#Teks ayat|Al-Hajj 22:5]]
+  - Bentuk ayat: `أَنزَلْنَا`
+  - Makna pada ayat: Kami turunkan
+  - Fungsi gramatikal: V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 22:5:60](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A5%3A60%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/وكذلك أنزلناه آيات - 22-16#Teks ayat|Al-Hajj 22:16]]
+  - Bentuk ayat: `أَنزَلْنَاهُ`
+  - Makna pada ayat: Kami telah menurunkannya
+  - Fungsi gramatikal: V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 22:16:2](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A16%3A2%29)
 
 ## Pertanyaan terbuka
 

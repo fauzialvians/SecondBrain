@@ -25,6 +25,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/يوم يغشاهم العذاب - 29-55#Teks ayat|Al-Ankabut 29:55]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/والذين آمنوا وعملوا - 29-58#Teks ayat|Al-Ankabut 29:58]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/تبارك الذي إن - 25-10#Teks ayat|Al-Furqan 25:10]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/إن الله يدخل - 22-14#Teks ayat|Al-Hajj 22:14]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/إن الله يدخل - 22-23#Teks ayat|Al-Hajj 22:23]]"
 cssclasses:
   - arabic-note
 ---
@@ -224,6 +226,24 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مجرور و«ها» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 25:10:13](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A10%3A13%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/إن الله يدخل - 22-14#Teks ayat|Al-Hajj 22:14]]
+  - Bentuk ayat: `تَحْتِهَا`
+  - Makna pada ayat: bawahnya
+  - Fungsi gramatikal: N – genitive noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مجرور و«ها» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مجرور و«ها» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 22:14:11](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A14%3A11%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/إن الله يدخل - 22-23#Teks ayat|Al-Hajj 22:23]]
+  - Bentuk ayat: `تَحْتِهَا`
+  - Makna pada ayat: bawahnya
+  - Fungsi gramatikal: N – genitive noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مجرور و«ها» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مجرور و«ها» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 22:23:11](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A23%3A11%29)
 
 ## Pertanyaan terbuka
 

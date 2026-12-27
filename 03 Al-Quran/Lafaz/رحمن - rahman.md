@@ -32,6 +32,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/وعباد الرحمن الذين - 25-63#Teks ayat|Al-Furqan 25:63]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما يأتيهم من - 26-5#Teks ayat|Ash-Shu'ara 26:5]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/إنه من سليمان - 27-30#Teks ayat|An-Naml 27:30]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وقالوا اتخذ الرحمن - 21-26#Teks ayat|Al-Anbiya 21:26]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وإذا رآك الذين - 21-36#Teks ayat|Al-Anbiya 21:36]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قل من يكلؤكم - 21-42#Teks ayat|Al-Anbiya 21:42]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قال رب احكم - 21-112#Teks ayat|Al-Anbiya 21:112]]"
 cssclasses:
   - arabic-note
 ---
@@ -283,6 +287,38 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `ADJ – genitive masculine singular adjective ; صفة مجرورة`
   - Sumber: [QAC 27:30:7](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A30%3A7%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وقالوا اتخذ الرحمن - 21-26#Teks ayat|Al-Anbiya 21:26]]
+  - Bentuk ayat: `الرَّحْمَٰنُ`
+  - Makna pada ayat: Maha Pengasih
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 21:26:3](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A26%3A3%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وإذا رآك الذين - 21-36#Teks ayat|Al-Anbiya 21:36]]
+  - Bentuk ayat: `الرَّحْمَٰنِ`
+  - Makna pada ayat: Maha Pengasih
+  - Fungsi gramatikal: N – genitive masculine singular noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine singular noun ; اسم مجرور`
+  - Sumber: [QAC 21:36:15](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A36%3A15%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/قل من يكلؤكم - 21-42#Teks ayat|Al-Anbiya 21:42]]
+  - Bentuk ayat: `الرَّحْمَٰنِ ۗ`
+  - Makna pada ayat: Maha Pengasih
+  - Fungsi gramatikal: N – genitive masculine singular noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine singular noun ; اسم مجرور`
+  - Sumber: [QAC 21:42:7](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A42%3A7%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/قال رب احكم - 21-112#Teks ayat|Al-Anbiya 21:112]]
+  - Bentuk ayat: `الرَّحْمَٰنُ`
+  - Makna pada ayat: Maha Pengasih
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 21:112:6](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A112%3A6%29)
 
 ## Pertanyaan terbuka
 

@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/وفي عاد إذ - 51-41#Teks ayat|Adh-Dhariyat 51:41]]"
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/فأقبلت امرأته في - 51-29#Teks ayat|Adh-Dhariyat 51:29]]"
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/أو يزوجهم ذكرانا - 42-50#Teks ayat|Ash-Shuraa 42:50]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/ولا يزال الذين - 22-55#Teks ayat|Al-Hajj 22:55]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
   - Sumber: [QAC 42:50:8](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A50%3A8%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/ولا يزال الذين - 22-55#Teks ayat|Al-Hajj 22:55]]
+  - Bentuk ayat: `عَقِيمٍ`
+  - Makna pada ayat: tidak berubah/kiamat
+  - Fungsi gramatikal: ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
+  - Sumber: [QAC 22:55:16](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A55%3A16%29)
 
 ## Pertanyaan terbuka
 

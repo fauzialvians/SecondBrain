@@ -7,6 +7,7 @@ meaning: "mengikuti"
 occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/والشعراء يتبعهم الغاوون - 26-224#Teks ayat|Ash-Shu'ara 26:224]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/يا أيها الذين آمنوا - 24-21#Teks ayat|An-Nur 24:21]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/ومن الناس من - 22-3#Teks ayat|Al-Hajj 22:3]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form VIII) imperfect verb, jussive mood ; فعل مضارع مجزوم
   - Morfologi QAC: `V – 3rd person masculine singular (form VIII) imperfect verb, jussive mood ; فعل مضارع مجزوم`
   - Sumber: [QAC 24:21:9](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A21%3A9%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/ومن الناس من - 22-3#Teks ayat|Al-Hajj 22:3]]
+  - Bentuk ayat: `وَيَتَّبِعُ`
+  - Makna pada ayat: dan ia mengikuti
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form VIII) imperfect verb ; الواو عاطفة ; فعل مضارع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form VIII) imperfect verb ; الواو عاطفة ; فعل مضارع`
+  - Sumber: [QAC 22:3:9](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A3%3A9%29)
 
 ## Pertanyaan terbuka
 

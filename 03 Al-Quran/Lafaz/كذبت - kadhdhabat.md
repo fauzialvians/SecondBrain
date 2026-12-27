@@ -18,6 +18,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/كذبت عاد المرسلين - 26-123#Teks ayat|Ash-Shu'ara 26:123]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/كذبت ثمود المرسلين - 26-141#Teks ayat|Ash-Shu'ara 26:141]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/كذبت قوم لوط - 26-160#Teks ayat|Ash-Shu'ara 26:160]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/وإن يكذبوك فقد - 22-42#Teks ayat|Al-Hajj 22:42]]"
 cssclasses:
   - arabic-note
 ---
@@ -136,6 +137,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person feminine singular (form II) perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person feminine singular (form II) perfect verb ; فعل ماض`
   - Sumber: [QAC 26:160:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A160%3A1%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/وإن يكذبوك فقد - 22-42#Teks ayat|Al-Hajj 22:42]]
+  - Bentuk ayat: `كَذَّبَتْ`
+  - Makna pada ayat: telah mendustakan
+  - Fungsi gramatikal: V – 3rd person feminine singular (form II) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular (form II) perfect verb ; فعل ماض`
+  - Sumber: [QAC 22:42:4](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A42%3A4%29)
 
 ## Pertanyaan terbuka
 

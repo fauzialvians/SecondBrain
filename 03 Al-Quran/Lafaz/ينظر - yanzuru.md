@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/080 Abasa/فلينظر الإنسان إلى - 80-24#Teks ayat|'Abasa 80:24]]"
   - "[[03 Al-Quran/Ayat/086 At-Tariq/فلينظر الإنسان مم - 86-5#Teks ayat|At-Tariq 86:5]]"
   - "[[03 Al-Quran/Ayat/038 Sad/وما ينظر هؤلاء - 38-15#Teks ayat|Sad 38:15]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/من كان يظن - 22-15#Teks ayat|Al-Hajj 22:15]]"
 cssclasses:
   - arabic-note
 ---
@@ -67,6 +68,14 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 38:15:2](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A15%3A2%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/من كان يظن - 22-15#Teks ayat|Al-Hajj 22:15]]
+  - Bentuk ayat: `فَلْيَنظُرْ`
+  - Makna pada ayat: maka hendaklah ia memperhatikan
+  - Fungsi gramatikal: REM – prefixed resumption particle ; IMPV – prefixed imperative particle lām ; V – 3rd person masculine singular imperfect verb, jussive mood ; الفاء استئنافية ; اللام لام الامر ; فعل مضارع مجزوم
+  - Imbuhan: `فَ` (segmen QAC REM), `لْ` (segmen QAC IMPV)
+  - Morfologi QAC: `REM – prefixed resumption particle ; IMPV – prefixed imperative particle lām ; V – 3rd person masculine singular imperfect verb, jussive mood ; الفاء استئنافية ; اللام لام الامر ; فعل مضارع مجزوم`
+  - Sumber: [QAC 22:15:17](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A15%3A17%29)
 
 ## Pertanyaan terbuka
 

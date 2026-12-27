@@ -23,6 +23,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/حتى إذا فتحنا - 23-77#Teks ayat|Al-Mu'minun 23:77]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/حتى إذا جاء - 23-99#Teks ayat|Al-Mu'minun 23:99]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/والذين كفروا أعمالهم - 24-39#Teks ayat|An-Nur 24:39]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/حتى إذا فتحت - 21-96#Teks ayat|Al-Anbiya 21:96]]"
 cssclasses:
   - arabic-note
 ---
@@ -177,6 +178,13 @@ cssclasses:
   - Fungsi gramatikal: INC – inceptive particle ; حرف ابتداء
   - Morfologi QAC: `INC – inceptive particle ; حرف ابتداء`
   - Sumber: [QAC 24:39:9](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A39%3A9%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/حتى إذا فتحت - 21-96#Teks ayat|Al-Anbiya 21:96]]
+  - Bentuk ayat: `حَتَّىٰ`
+  - Makna pada ayat: sehingga
+  - Fungsi gramatikal: INC – inceptive particle ; حرف ابتداء
+  - Morfologi QAC: `INC – inceptive particle ; حرف ابتداء`
+  - Sumber: [QAC 21:96:1](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A96%3A1%29)
 
 ## Pertanyaan terbuka
 

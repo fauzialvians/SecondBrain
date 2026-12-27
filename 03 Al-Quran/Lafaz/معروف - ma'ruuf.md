@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/031 Luqman/وإن جاهداك على - 31-15#Teks ayat|Luqman 31:15]]"
   - "[[03 Al-Quran/Ayat/031 Luqman/يا بني أقم الصلاة - 31-17#Teks ayat|Luqman 31:17]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/النبي أولى بالمؤمنين - 33-6#Teks ayat|Al-Ahzab 33:6]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/الذين إن مكناهم - 22-41#Teks ayat|Al-Hajj 22:41]]"
 cssclasses:
   - arabic-note
 ---
@@ -115,6 +116,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite passive participle ; اسم منصوب`
   - Sumber: [QAC 33:6:24](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A6%3A24%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/الذين إن مكناهم - 22-41#Teks ayat|Al-Hajj 22:41]]
+  - Bentuk ayat: `بِالْمَعْرُوفِ`
+  - Makna pada ayat: dengan perbuatan baik
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine passive participle ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine passive participle ; جار ومجرور`
+  - Sumber: [QAC 22:41:11](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A41%3A11%29)
 
 ## Pertanyaan terbuka
 

@@ -80,6 +80,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/ومن يطع الله - 24-52#Teks ayat|An-Nur 24:52]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/وعد الله الذين - 24-55#Teks ayat|An-Nur 24:55]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/إنما المؤمنون الذين - 24-62#Teks ayat|An-Nur 24:62]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/إن الذين سبقت - 21-101#Teks ayat|Al-Anbiya 21:101]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/والذين سعوا في - 22-51#Teks ayat|Al-Hajj 22:51]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/والذين كفروا وكذبوا - 22-57#Teks ayat|Al-Hajj 22:57]]"
 cssclasses:
   - arabic-note
 ---
@@ -692,6 +695,28 @@ cssclasses:
   - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
   - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
   - Sumber: [QAC 24:62:20](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A62%3A20%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/إن الذين سبقت - 21-101#Teks ayat|Al-Anbiya 21:101]]
+  - Bentuk ayat: `أُولَٰئِكَ`
+  - Makna pada ayat: mereka itu
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 21:101:7](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A101%3A7%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/والذين سعوا في - 22-51#Teks ayat|Al-Hajj 22:51]]
+  - Bentuk ayat: `أُولَٰئِكَ`
+  - Makna pada ayat: mereka itu
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 22:51:6](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A51%3A6%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/والذين كفروا وكذبوا - 22-57#Teks ayat|Al-Hajj 22:57]]
+  - Bentuk ayat: `فَأُولَٰئِكَ`
+  - Makna pada ayat: maka mereka itu
+  - Fungsi gramatikal: REM – prefixed resumption particle ; DEM – plural demonstrative pronoun ; الفاء استئنافية ; اسم اشارة
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; DEM – plural demonstrative pronoun ; الفاء استئنافية ; اسم اشارة`
+  - Sumber: [QAC 22:57:5](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A57%3A5%29)
 
 ## Pertanyaan terbuka
 

@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/فتولوا عنه مدبرين - 37-90#Teks ayat|As-Saffat 37:90]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/فإنك لا تسمع - 30-52#Teks ayat|Ar-Rum 30:52]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/إنك لا تسمع - 27-80#Teks ayat|An-Naml 27:80]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وتالله لأكيدن أصنامكم - 21-57#Teks ayat|Al-Anbiya 21:57]]"
 cssclasses:
   - arabic-note
 ---
@@ -63,6 +64,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
   - Sumber: [QAC 27:80:11](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A80%3A11%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وتالله لأكيدن أصنامكم - 21-57#Teks ayat|Al-Anbiya 21:57]]
+  - Bentuk ayat: `مُدْبِرِينَ`
+  - Makna pada ayat: kebelakang
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
+  - Sumber: [QAC 21:57:7](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A57%3A7%29)
 
 ## Pertanyaan terbuka
 

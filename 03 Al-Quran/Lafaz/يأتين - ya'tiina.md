@@ -7,6 +7,7 @@ meaning: "datangkan/berbuat"
 occurrences:
   - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها النبي إذا - 60-12#Teks ayat|Al-Mumtahanah 60:12]]"
   - "[[03 Al-Quran/Ayat/065 At-Talaq/يا أيها النبي إذا - 65-1#Teks ayat|At-Talaq 65:1]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/وأذن في الناس - 22-27#Teks ayat|Al-Hajj 22:27]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Imbuhan: `نَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person feminine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والنون ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 65:1:21](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A1%3A21%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/وأذن في الناس - 22-27#Teks ayat|Al-Hajj 22:27]]
+  - Bentuk ayat: `يَأْتِينَ`
+  - Makna pada ayat: mereka datang
+  - Fungsi gramatikal: V – 3rd person feminine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والنون ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person feminine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والنون ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 22:27:10](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A27%3A10%29)
 
 ## Pertanyaan terbuka
 

@@ -31,6 +31,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/ولولا أن تصيبهم - 28-47#Teks ayat|Al-Qasas 28:47]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال آمنتم له - 26-49#Teks ayat|Ash-Shu'ara 26:49]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/يوم تشهد عليهم - 24-24#Teks ayat|An-Nur 24:24]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/يعلم ما بين - 21-28#Teks ayat|Al-Anbiya 21:28]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/يعلم ما بين - 22-76#Teks ayat|Al-Hajj 22:76]]"
 cssclasses:
   - arabic-note
 ---
@@ -303,6 +305,24 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative feminine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 24:24:5](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A24%3A5%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/يعلم ما بين - 21-28#Teks ayat|Al-Anbiya 21:28]]
+  - Bentuk ayat: `أَيْدِيهِمْ`
+  - Makna pada ayat: hadapan mereka
+  - Fungsi gramatikal: N – nominative feminine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative feminine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 21:28:4](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A28%3A4%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/يعلم ما بين - 22-76#Teks ayat|Al-Hajj 22:76]]
+  - Bentuk ayat: `أَيْدِيهِمْ`
+  - Makna pada ayat: tangan/hadapan mereka
+  - Fungsi gramatikal: N – nominative feminine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative feminine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 22:76:4](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A76%3A4%29)
 
 ## Pertanyaan terbuka
 

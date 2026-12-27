@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/071 Nuh/لتسلكوا منها سبلا - 71-20#Teks ayat|Nuh 71:20]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/الذي جعل لكم - 43-10#Teks ayat|Az-Zukhruf 43:10]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/والذين جاهدوا فينا - 29-69#Teks ayat|Al-Ankabut 29:69]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وجعلنا في الأرض - 21-31#Teks ayat|Al-Anbiya 21:31]]"
 cssclasses:
   - arabic-note
 ---
@@ -60,6 +61,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 1st person plural possessive pronoun ; اسم منصوب و«نا» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 29:69:5](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A69%3A5%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وجعلنا في الأرض - 21-31#Teks ayat|Al-Anbiya 21:31]]
+  - Bentuk ayat: `سُبُلًا`
+  - Makna pada ayat: jalan-jalan
+  - Fungsi gramatikal: N – accusative masculine plural indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine plural indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 21:31:11](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A31%3A11%29)
 
 ## Pertanyaan terbuka
 

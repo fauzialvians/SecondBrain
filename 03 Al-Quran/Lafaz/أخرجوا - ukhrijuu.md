@@ -7,6 +7,7 @@ meaning: "(mereka) diusir"
 occurrences:
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/للفقراء المهاجرين الذين - 59-8#Teks ayat|Al-Hashr 59:8]]"
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/لئن أخرجوا لا - 59-12#Teks ayat|Al-Hashr 59:12]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/الذين أخرجوا من - 22-40#Teks ayat|Al-Hajj 22:40]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Imbuhan: `وا۟` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form IV) passive perfect verb ; PRON – subject pronoun ; فعل ماض مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
   - Sumber: [QAC 59:12:2](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A12%3A2%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/الذين أخرجوا من - 22-40#Teks ayat|Al-Hajj 22:40]]
+  - Bentuk ayat: `أُخْرِجُوا`
+  - Makna pada ayat: (mereka) diusir
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) passive perfect verb ; PRON – subject pronoun ; فعل ماض مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) passive perfect verb ; PRON – subject pronoun ; فعل ماض مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
+  - Sumber: [QAC 22:40:2](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A40%3A2%29)
 
 ## Pertanyaan terbuka
 

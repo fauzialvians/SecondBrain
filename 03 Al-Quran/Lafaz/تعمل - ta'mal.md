@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "mengerjakan"
 occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ومن يقنت منكن - 33-31#Teks ayat|Al-Ahzab 33:31]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ولوطا آتيناه حكما - 21-74#Teks ayat|Al-Anbiya 21:74]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person feminine singular imperfect verb, jussive mood ; الواو عاطفة ; فعل مضارع مجزوم`
   - Sumber: [QAC 33:31:6](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A31%3A6%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/ولوطا آتيناه حكما - 21-74#Teks ayat|Al-Anbiya 21:74]]
+  - Bentuk ayat: `تَّعْمَلُ`
+  - Makna pada ayat: melakukan
+  - Fungsi gramatikal: V – 3rd person feminine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person feminine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 21:74:10](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A74%3A10%29)
 
 ## Pertanyaan terbuka
 

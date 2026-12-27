@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "berhala-berhala"
 occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قالوا نعبد أصناما - 26-71#Teks ayat|Ash-Shu'ara 26:71]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وتالله لأكيدن أصنامكم - 21-57#Teks ayat|Al-Anbiya 21:57]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine plural indefinite noun → Idol ; اسم منصوب`
   - Sumber: [QAC 26:71:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A71%3A3%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وتالله لأكيدن أصنامكم - 21-57#Teks ayat|Al-Anbiya 21:57]]
+  - Bentuk ayat: `أَصْنَامَكُم`
+  - Makna pada ayat: berhala-berhalamu
+  - Fungsi gramatikal: N – accusative masculine plural noun → Idol ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine plural noun → Idol ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 21:57:3](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A57%3A3%29)
 
 ## Pertanyaan terbuka
 

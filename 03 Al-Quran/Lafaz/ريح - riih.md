@@ -15,6 +15,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/034 Saba/ولسليمان الريح غدوها - 34-12#Teks ayat|Saba 34:12]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/ولئن أرسلنا ريحا - 30-51#Teks ayat|Ar-Rum 30:51]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها الذين آمنوا - 33-9#Teks ayat|Al-Ahzab 33:9]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ولسليمان الريح عاصفة - 21-81#Teks ayat|Al-Anbiya 21:81]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/حنفاء لله غير - 22-31#Teks ayat|Al-Hajj 22:31]]"
 cssclasses:
   - arabic-note
 ---
@@ -123,6 +125,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 33:9:13](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A9%3A13%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/ولسليمان الريح عاصفة - 21-81#Teks ayat|Al-Anbiya 21:81]]
+  - Bentuk ayat: `الرِّيحَ`
+  - Makna pada ayat: angin
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 21:81:2](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A81%3A2%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/حنفاء لله غير - 22-31#Teks ayat|Al-Hajj 22:31]]
+  - Bentuk ayat: `الرِّيحُ`
+  - Makna pada ayat: angin
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 22:31:18](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A31%3A18%29)
 
 ## Pertanyaan terbuka
 

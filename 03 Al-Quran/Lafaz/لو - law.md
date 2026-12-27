@@ -70,6 +70,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ولو رحمناهم وكشفنا - 23-75#Teks ayat|Al-Mu'minun 23:75]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/قال إن لبثتم - 23-114#Teks ayat|Al-Mu'minun 23:114]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/الله نور السماوات - 24-35#Teks ayat|An-Nur 24:35]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/لو أردنا أن - 21-17#Teks ayat|Al-Anbiya 21:17]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/لو كان فيهما - 21-22#Teks ayat|Al-Anbiya 21:22]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/لو يعلم الذين - 21-39#Teks ayat|Al-Anbiya 21:39]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/لو كان هؤلاء - 21-99#Teks ayat|Al-Anbiya 21:99]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/يا أيها الناس ضرب - 22-73#Teks ayat|Al-Hajj 22:73]]"
 cssclasses:
   - arabic-note
 ---
@@ -599,6 +604,42 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط`
   - Sumber: [QAC 24:35:29](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A35%3A29%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/لو أردنا أن - 21-17#Teks ayat|Al-Anbiya 21:17]]
+  - Bentuk ayat: `لَوْ`
+  - Makna pada ayat: sekiranya
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 21:17:1](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A17%3A1%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/لو كان فيهما - 21-22#Teks ayat|Al-Anbiya 21:22]]
+  - Bentuk ayat: `لَوْ`
+  - Makna pada ayat: sekiranya
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 21:22:1](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A22%3A1%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/لو يعلم الذين - 21-39#Teks ayat|Al-Anbiya 21:39]]
+  - Bentuk ayat: `لَوْ`
+  - Makna pada ayat: seandainya
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 21:39:1](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A39%3A1%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/لو كان هؤلاء - 21-99#Teks ayat|Al-Anbiya 21:99]]
+  - Bentuk ayat: `لَوْ`
+  - Makna pada ayat: sekiranya
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 21:99:1](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A99%3A1%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/يا أيها الناس ضرب - 22-73#Teks ayat|Al-Hajj 22:73]]
+  - Bentuk ayat: `وَلَوِ`
+  - Makna pada ayat: walaupun
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط`
+  - Sumber: [QAC 22:73:16](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A73%3A16%29)
 
 ## Pertanyaan terbuka
 

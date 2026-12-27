@@ -23,6 +23,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/031 Luqman/خالدين فيها وعد - 31-9#Teks ayat|Luqman 31:9]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/خالدين فيها حسنت - 25-76#Teks ayat|Al-Furqan 25:76]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/لهم فيها ما - 25-16#Teks ayat|Al-Furqan 25:16]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وما جعلناهم جسدا - 21-8#Teks ayat|Al-Anbiya 21:8]]"
 cssclasses:
   - arabic-note
 ---
@@ -176,6 +177,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
   - Sumber: [QAC 25:16:5](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A16%3A5%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وما جعلناهم جسدا - 21-8#Teks ayat|Al-Anbiya 21:8]]
+  - Bentuk ayat: `خَالِدِينَ`
+  - Makna pada ayat: orang-orang yang kekal
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 21:8:9](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A8%3A9%29)
 
 ## Pertanyaan terbuka
 

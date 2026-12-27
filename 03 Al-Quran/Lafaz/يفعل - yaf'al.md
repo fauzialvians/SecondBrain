@@ -9,6 +9,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/063 Al-Munafiqun/يا أيها الذين آمنوا - 63-9#Teks ayat|Al-Munafiqun 63:9]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/الله الذي خلقكم - 30-40#Teks ayat|Ar-Rum 30:40]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/والذين لا يدعون - 25-68#Teks ayat|Al-Furqan 25:68]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/لا يسأل عما - 21-23#Teks ayat|Al-Anbiya 21:23]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/إن الله يدخل - 22-14#Teks ayat|Al-Hajj 22:14]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/ألم تر أن - 22-18#Teks ayat|Al-Hajj 22:18]]"
 cssclasses:
   - arabic-note
 ---
@@ -66,6 +69,27 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
   - Sumber: [QAC 25:68:19](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A68%3A19%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/لا يسأل عما - 21-23#Teks ayat|Al-Anbiya 21:23]]
+  - Bentuk ayat: `يَفْعَلُ`
+  - Makna pada ayat: Dia berbuat
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 21:23:4](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A23%3A4%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/إن الله يدخل - 22-14#Teks ayat|Al-Hajj 22:14]]
+  - Bentuk ayat: `يَفْعَلُ`
+  - Makna pada ayat: Dia berbuat
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 22:14:15](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A14%3A15%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/ألم تر أن - 22-18#Teks ayat|Al-Hajj 22:18]]
+  - Bentuk ayat: `يَفْعَلُ`
+  - Makna pada ayat: Dia berbuat
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 22:18:35](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A18%3A35%29)
 
 ## Pertanyaan terbuka
 

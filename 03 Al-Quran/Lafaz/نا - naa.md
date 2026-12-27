@@ -32,6 +32,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/إنه كان فريق - 23-109#Teks ayat|Al-Mu'minun 23:109]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/ولولا إذ سمعتموه - 24-16#Teks ayat|An-Nur 24:16]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/قالوا سبحانك ما - 25-18#Teks ayat|Al-Furqan 25:18]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ونضع الموازين القسط - 21-47#Teks ayat|Al-Anbiya 21:47]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وجعلناهم أئمة يهدون - 21-73#Teks ayat|Al-Anbiya 21:73]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/فاستجبنا له ووهبنا - 21-90#Teks ayat|Al-Anbiya 21:90]]"
 cssclasses:
   - arabic-note
 ---
@@ -283,6 +286,30 @@ cssclasses:
   - Imbuhan: `لَ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition lām ; PRON – 1st person plural personal pronoun ; جار ومجرور`
   - Sumber: [QAC 25:18:6](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A18%3A6%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/ونضع الموازين القسط - 21-47#Teks ayat|Al-Anbiya 21:47]]
+  - Bentuk ayat: `بِنَا`
+  - Makna pada ayat: dengan Kami
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 1st person plural personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 1st person plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 21:47:19](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A47%3A19%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وجعلناهم أئمة يهدون - 21-73#Teks ayat|Al-Anbiya 21:73]]
+  - Bentuk ayat: `لَنَا`
+  - Makna pada ayat: kepada Kami
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 1st person plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 1st person plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 21:73:14](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A73%3A14%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/فاستجبنا له ووهبنا - 21-90#Teks ayat|Al-Anbiya 21:90]]
+  - Bentuk ayat: `لَنَا`
+  - Makna pada ayat: kepada Kami
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 1st person plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 1st person plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 21:90:18](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A90%3A18%29)
 
 ## Pertanyaan terbuka
 

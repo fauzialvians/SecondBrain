@@ -31,6 +31,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/يوم يرون الملائكة - 25-22#Teks ayat|Al-Furqan 25:22]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/ويوم تشقق السماء - 25-25#Teks ayat|Al-Furqan 25:25]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فقال الملأ الذين - 23-24#Teks ayat|Al-Mu'minun 23:24]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/لا يحزنهم الفزع - 21-103#Teks ayat|Al-Anbiya 21:103]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/الله يصطفي من - 22-75#Teks ayat|Al-Hajj 22:75]]"
 cssclasses:
   - arabic-note
 ---
@@ -269,6 +271,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine plural indefinite noun ; اسم منصوب`
   - Sumber: [QAC 23:24:20](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A24%3A20%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/لا يحزنهم الفزع - 21-103#Teks ayat|Al-Anbiya 21:103]]
+  - Bentuk ayat: `الْمَلَائِكَةُ`
+  - Makna pada ayat: malaikat
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 21:103:6](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A103%3A6%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/الله يصطفي من - 22-75#Teks ayat|Al-Hajj 22:75]]
+  - Bentuk ayat: `الْمَلَائِكَةِ`
+  - Makna pada ayat: Malaikat
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 22:75:4](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A75%3A4%29)
 
 ## Pertanyaan terbuka
 

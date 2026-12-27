@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "(mereka) berusaha"
 occurrences:
   - "[[03 Al-Quran/Ayat/034 Saba/والذين سعوا في - 34-5#Teks ayat|Saba 34:5]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/والذين سعوا في - 22-51#Teks ayat|Al-Hajj 22:51]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `وْا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 34:5:2](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A5%3A2%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/والذين سعوا في - 22-51#Teks ayat|Al-Hajj 22:51]]
+  - Bentuk ayat: `سَعَوْا`
+  - Makna pada ayat: (mereka) berusaha
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وْا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 22:51:2](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A51%3A2%29)
 
 ## Pertanyaan terbuka
 

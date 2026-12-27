@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/لآكلون من شجر - 56-52#Teks ayat|Al-Waqi'ah 56:52]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/الذي جعل لكم - 36-80#Teks ayat|Ya-Sin 36:80]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/أمن خلق السماوات - 27-60#Teks ayat|An-Naml 27:60]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/ألم تر أن - 22-18#Teks ayat|Al-Hajj 22:18]]"
 cssclasses:
   - arabic-note
 ---
@@ -69,6 +70,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative masculine noun → Tree ; PRON – 3rd person feminine singular possessive pronoun ; اسم منصوب و«ها» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 27:60:20](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A60%3A20%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/ألم تر أن - 22-18#Teks ayat|Al-Hajj 22:18]]
+  - Bentuk ayat: `وَالشَّجَرُ`
+  - Makna pada ayat: dan pohon-pohon
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine noun → Tree ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine noun → Tree ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 22:18:17](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A18%3A17%29)
 
 ## Pertanyaan terbuka
 

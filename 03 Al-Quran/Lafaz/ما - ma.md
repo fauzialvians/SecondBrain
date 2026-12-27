@@ -421,6 +421,43 @@ occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/لهم فيها ما - 25-16#Teks ayat|Al-Furqan 25:16]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/ويوم يحشرهم وما - 25-17#Teks ayat|Al-Furqan 25:17]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/فقد كذبوكم بما - 25-19#Teks ayat|Al-Furqan 25:19]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/لا تركضوا وارجعوا - 21-13#Teks ayat|Al-Anbiya 21:13]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وما خلقنا السماء - 21-16#Teks ayat|Al-Anbiya 21:16]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/يعلم ما بين - 21-28#Teks ayat|Al-Anbiya 21:28]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ولقد استهزئ برسل - 21-41#Teks ayat|Al-Anbiya 21:41]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قل إنما أنذركم - 21-45#Teks ayat|Al-Anbiya 21:45]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/إذ قال لأبيه - 21-52#Teks ayat|Al-Anbiya 21:52]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قال أفتعبدون من - 21-66#Teks ayat|Al-Anbiya 21:66]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/أف لكم ولما - 21-67#Teks ayat|Al-Anbiya 21:67]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/فاستجبنا له فكشفنا - 21-84#Teks ayat|Al-Anbiya 21:84]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/إنكم وما تعبدون - 21-98#Teks ayat|Al-Anbiya 21:98]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/لا يسمعون حسيسها - 21-102#Teks ayat|Al-Anbiya 21:102]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/يوم نطوي السماء - 21-104#Teks ayat|Al-Anbiya 21:104]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/فإن تولوا فقل - 21-109#Teks ayat|Al-Anbiya 21:109]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/إنه يعلم الجهر - 21-110#Teks ayat|Al-Anbiya 21:110]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قال رب احكم - 21-112#Teks ayat|Al-Anbiya 21:112]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/يا أيها الناس إن - 22-5#Teks ayat|Al-Hajj 22:5]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/ذلك بما قدمت - 22-10#Teks ayat|Al-Hajj 22:10]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/يدعو من دون - 22-12#Teks ayat|Al-Hajj 22:12]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/إن الله يدخل - 22-14#Teks ayat|Al-Hajj 22:14]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/من كان يظن - 22-15#Teks ayat|Al-Hajj 22:15]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/ألم تر أن - 22-18#Teks ayat|Al-Hajj 22:18]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/يصهر به ما - 22-20#Teks ayat|Al-Hajj 22:20]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/ليشهدوا منافع لهم - 22-28#Teks ayat|Al-Hajj 22:28]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/ذلك ومن يعظم - 22-30#Teks ayat|Al-Hajj 22:30]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/ولكل أمة جعلنا - 22-34#Teks ayat|Al-Hajj 22:34]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/الذين إذا ذكر - 22-35#Teks ayat|Al-Hajj 22:35]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/لن ينال الله - 22-37#Teks ayat|Al-Hajj 22:37]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/وما أرسلنا من - 22-52#Teks ayat|Al-Hajj 22:52]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/ليجعل ما يلقي - 22-53#Teks ayat|Al-Hajj 22:53]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/ذلك ومن عاقب - 22-60#Teks ayat|Al-Hajj 22:60]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/ذلك بأن الله - 22-62#Teks ayat|Al-Hajj 22:62]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/له ما في - 22-64#Teks ayat|Al-Hajj 22:64]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/ألم تر أن - 22-65#Teks ayat|Al-Hajj 22:65]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/وإن جادلوك فقل - 22-68#Teks ayat|Al-Hajj 22:68]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/ألم تعلم أن - 22-70#Teks ayat|Al-Hajj 22:70]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/ويعبدون من دون - 22-71#Teks ayat|Al-Hajj 22:71]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/يعلم ما بين - 22-76#Teks ayat|Al-Hajj 22:76]]"
 cssclasses:
   - arabic-note
 ---
@@ -4205,9 +4242,315 @@ cssclasses:
   - Morfologi QAC: `P – prefixed preposition bi ; REL – relative pronoun ; جار ومجرور`
   - Sumber: [QAC 25:19:3](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A19%3A3%29)
 
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/لا تركضوا وارجعوا - 21-13#Teks ayat|Al-Anbiya 21:13]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 21:13:5](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A13%3A5%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وما خلقنا السماء - 21-16#Teks ayat|Al-Anbiya 21:16]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan apa-apa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 21:16:5](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A16%3A5%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/يعلم ما بين - 21-28#Teks ayat|Al-Anbiya 21:28]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa-apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 21:28:2](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A28%3A2%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/يعلم ما بين - 21-28#Teks ayat|Al-Anbiya 21:28]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan apa-apa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 21:28:5](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A28%3A5%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/ولقد استهزئ برسل - 21-41#Teks ayat|Al-Anbiya 21:41]]
+  - Bentuk ayat: `مَّا`
+  - Makna pada ayat: apa (azab)
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 21:41:10](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A41%3A10%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/قل إنما أنذركم - 21-45#Teks ayat|Al-Anbiya 21:45]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa-apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 21:45:10](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A45%3A10%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/إذ قال لأبيه - 21-52#Teks ayat|Al-Anbiya 21:52]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apakah
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 21:52:5](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A52%3A5%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/قال أفتعبدون من - 21-66#Teks ayat|Al-Anbiya 21:66]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 21:66:6](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A66%3A6%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/أف لكم ولما - 21-67#Teks ayat|Al-Anbiya 21:67]]
+  - Bentuk ayat: `وَلِمَا`
+  - Makna pada ayat: dan bagi apa yang (Kemenag; gloss Quran.com pada token ini tidak sesuai)
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; P – prefixed preposition lām ; REL – relative pronoun ; الواو عاطفة ; جار ومجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – prefixed preposition lām ; REL – relative pronoun ; الواو عاطفة ; جار ومجرور`
+  - Sumber: [QAC 21:67:3](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A67%3A3%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/فاستجبنا له فكشفنا - 21-84#Teks ayat|Al-Anbiya 21:84]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa yang ada
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 21:84:4](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A84%3A4%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/إنكم وما تعبدون - 21-98#Teks ayat|Al-Anbiya 21:98]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan apa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 21:98:2](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A98%3A2%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/لا يسمعون حسيسها - 21-102#Teks ayat|Al-Anbiya 21:102]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 21:102:6](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A102%3A6%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/يوم نطوي السماء - 21-104#Teks ayat|Al-Anbiya 21:104]]
+  - Bentuk ayat: `كَمَا`
+  - Makna pada ayat: sebagaimana
+  - Fungsi gramatikal: P – prefixed preposition ka ; REL – relative pronoun ; جار ومجرور
+  - Imbuhan: `كَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition ka ; REL – relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 21:104:7](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A104%3A7%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/فإن تولوا فقل - 21-109#Teks ayat|Al-Anbiya 21:109]]
+  - Bentuk ayat: `مَّا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 21:109:12](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A109%3A12%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/إنه يعلم الجهر - 21-110#Teks ayat|Al-Anbiya 21:110]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 21:110:7](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A110%3A7%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/قال رب احكم - 21-112#Teks ayat|Al-Anbiya 21:112]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 21:112:9](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A112%3A9%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/يا أيها الناس إن - 22-5#Teks ayat|Al-Hajj 22:5]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa yang
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 22:5:30](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A5%3A30%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/ذلك بما قدمت - 22-10#Teks ayat|Al-Hajj 22:10]]
+  - Bentuk ayat: `بِمَا`
+  - Makna pada ayat: dengan apa/sebab
+  - Fungsi gramatikal: P – prefixed preposition bi ; REL – relative pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; REL – relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 22:10:2](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A10%3A2%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/يدعو من دون - 22-12#Teks ayat|Al-Hajj 22:12]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa/sesuatu
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 22:12:5](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A12%3A5%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/يدعو من دون - 22-12#Teks ayat|Al-Hajj 22:12]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan apa/sesuatu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 22:12:8](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A12%3A8%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/إن الله يدخل - 22-14#Teks ayat|Al-Hajj 22:14]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 22:14:16](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A14%3A16%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/من كان يظن - 22-15#Teks ayat|Al-Hajj 22:15]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa yang
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 22:15:21](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A15%3A21%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/ألم تر أن - 22-18#Teks ayat|Al-Hajj 22:18]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 22:18:36](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A18%3A36%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/يصهر به ما - 22-20#Teks ayat|Al-Hajj 22:20]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 22:20:3](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A20%3A3%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/ليشهدوا منافع لهم - 22-28#Teks ayat|Al-Hajj 22:28]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa (rezeki)
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 22:28:11](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A28%3A11%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/ذلك ومن يعظم - 22-30#Teks ayat|Al-Hajj 22:30]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa yang
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 22:30:15](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A30%3A15%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/ولكل أمة جعلنا - 22-34#Teks ayat|Al-Hajj 22:34]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 22:34:9](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A34%3A9%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/الذين إذا ذكر - 22-35#Teks ayat|Al-Hajj 22:35]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 22:35:9](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A35%3A9%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/لن ينال الله - 22-37#Teks ayat|Al-Hajj 22:37]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 22:37:17](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A37%3A17%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/وما أرسلنا من - 22-52#Teks ayat|Al-Hajj 22:52]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa yang
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 22:52:18](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A52%3A18%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/ليجعل ما يلقي - 22-53#Teks ayat|Al-Hajj 22:53]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa yang
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 22:53:2](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A53%3A2%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/ذلك ومن عاقب - 22-60#Teks ayat|Al-Hajj 22:60]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa yang
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 22:60:5](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A60%3A5%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/ذلك بأن الله - 22-62#Teks ayat|Al-Hajj 22:62]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 22:62:7](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A62%3A7%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/له ما في - 22-64#Teks ayat|Al-Hajj 22:64]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 22:64:2](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A64%3A2%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/له ما في - 22-64#Teks ayat|Al-Hajj 22:64]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan apa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 22:64:5](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A64%3A5%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/ألم تر أن - 22-65#Teks ayat|Al-Hajj 22:65]]
+  - Bentuk ayat: `مَّا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 22:65:7](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A65%3A7%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/وإن جادلوك فقل - 22-68#Teks ayat|Al-Hajj 22:68]]
+  - Bentuk ayat: `بِمَا`
+  - Makna pada ayat: dengan/tentang apa
+  - Fungsi gramatikal: P – prefixed preposition bi ; REL – relative pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; REL – relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 22:68:6](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A68%3A6%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/ألم تعلم أن - 22-70#Teks ayat|Al-Hajj 22:70]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 22:70:6](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A70%3A6%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/ويعبدون من دون - 22-71#Teks ayat|Al-Hajj 22:71]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa yang
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 22:71:5](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A71%3A5%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/ويعبدون من دون - 22-71#Teks ayat|Al-Hajj 22:71]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan apa yang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 22:71:10](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A71%3A10%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/يعلم ما بين - 22-76#Teks ayat|Al-Hajj 22:76]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa yang
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 22:76:2](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A76%3A2%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/يعلم ما بين - 22-76#Teks ayat|Al-Hajj 22:76]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan apa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 22:76:5](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A76%3A5%29)
+
 ## Pertanyaan terbuka
 
 - QAC menandai `وَمَا` (26:112:2) sebagai REL, gloss Quran.com memaknainya “dan tidak ada”, sedangkan terjemahan Kemenag memaknainya pertanyaan “apa”. Perlu dibandingkan dengan rujukan i‘rab.
+- QAC menandai `مَا` (21:52:5) sebagai REL (mawshul), sedangkan gloss Quran.com dan terjemahan Kemenag memaknainya pertanyaan “apakah”. Perlu dibandingkan dengan rujukan i‘rab.
 
 ## Tautan
 

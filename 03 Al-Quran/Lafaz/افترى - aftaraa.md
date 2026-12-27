@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/أم يقولون افتراه - 32-3#Teks ayat|As-Sajdah 32:3]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/إن هو إلا - 23-38#Teks ayat|Al-Mu'minun 23:38]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/وقال الذين كفروا - 25-4#Teks ayat|Al-Furqan 25:4]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/بل قالوا أضغاث - 21-5#Teks ayat|Al-Anbiya 21:5]]"
 cssclasses:
   - arabic-note
 ---
@@ -103,6 +104,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular (form VIII) perfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 25:4:8](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A4%3A8%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/بل قالوا أضغاث - 21-5#Teks ayat|Al-Anbiya 21:5]]
+  - Bentuk ayat: `افْتَرَاهُ`
+  - Makna pada ayat: diada-adakannya
+  - Fungsi gramatikal: V – 3rd person masculine singular (form VIII) perfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular (form VIII) perfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 21:5:6](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A5%3A6%29)
 
 ## Pertanyaan terbuka
 

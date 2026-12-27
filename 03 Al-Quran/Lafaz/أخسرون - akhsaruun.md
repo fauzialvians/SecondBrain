@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "orang-orang yang paling rugi"
 occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/أولئك الذين لهم - 27-5#Teks ayat|An-Naml 27:5]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وأرادوا به كيدا - 21-70#Teks ayat|Al-Anbiya 21:70]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
   - Sumber: [QAC 27:5:10](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A5%3A10%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وأرادوا به كيدا - 21-70#Teks ayat|Al-Anbiya 21:70]]
+  - Bentuk ayat: `الْأَخْسَرِينَ`
+  - Makna pada ayat: orang-orang yang merugi
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 21:70:5](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A70%3A5%29)
 
 ## Pertanyaan terbuka
 

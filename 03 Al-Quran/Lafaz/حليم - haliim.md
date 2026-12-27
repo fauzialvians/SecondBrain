@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/فبشرناه بغلام حليم - 37-101#Teks ayat|As-Saffat 37:101]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ترجي من تشاء - 33-51#Teks ayat|Al-Ahzab 33:51]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/إن الله يمسك - 35-41#Teks ayat|Fatir 35:41]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/ليدخلنهم مدخلا يرضونه - 22-59#Teks ayat|Al-Hajj 22:59]]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +69,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
   - Sumber: [QAC 35:41:18](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A41%3A18%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/ليدخلنهم مدخلا يرضونه - 22-59#Teks ayat|Al-Hajj 22:59]]
+  - Bentuk ayat: `حَلِيمٌ`
+  - Makna pada ayat: Maha Penyantun
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 22:59:7](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A59%3A7%29)
 
 ## Pertanyaan terbuka
 

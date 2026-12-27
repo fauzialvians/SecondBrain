@@ -86,6 +86,13 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/لولا جاءوا عليه - 24-13#Teks ayat|An-Nur 24:13]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/إذ تلقونه بألسنتكم - 24-15#Teks ayat|An-Nur 24:15]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/ولولا إذ سمعتموه - 24-16#Teks ayat|An-Nur 24:16]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/إذ قال لأبيه - 21-52#Teks ayat|Al-Anbiya 21:52]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ونوحا إذ نادى - 21-76#Teks ayat|Al-Anbiya 21:76]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وداوود وسليمان إذ - 21-78#Teks ayat|Al-Anbiya 21:78]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وأيوب إذ نادى - 21-83#Teks ayat|Al-Anbiya 21:83]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وذا النون إذ - 21-87#Teks ayat|Al-Anbiya 21:87]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وزكريا إذ نادى - 21-89#Teks ayat|Al-Anbiya 21:89]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/وإذ بوأنا لإبراهيم - 22-26#Teks ayat|Al-Hajj 22:26]]"
 cssclasses:
   - arabic-note
 ---
@@ -712,6 +719,63 @@ cssclasses:
   - Fungsi gramatikal: T – time adverb ; ظرف زمان
   - Morfologi QAC: `T – time adverb ; ظرف زمان`
   - Sumber: [QAC 24:16:2](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A16%3A2%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/إذ قال لأبيه - 21-52#Teks ayat|Al-Anbiya 21:52]]
+  - Bentuk ayat: `إِذْ`
+  - Makna pada ayat: ketika
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 21:52:1](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A52%3A1%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/ونوحا إذ نادى - 21-76#Teks ayat|Al-Anbiya 21:76]]
+  - Bentuk ayat: `إِذْ`
+  - Makna pada ayat: ketika
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 21:76:2](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A76%3A2%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وداوود وسليمان إذ - 21-78#Teks ayat|Al-Anbiya 21:78]]
+  - Bentuk ayat: `إِذْ`
+  - Makna pada ayat: tatkala
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 21:78:3](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A78%3A3%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وداوود وسليمان إذ - 21-78#Teks ayat|Al-Anbiya 21:78]]
+  - Bentuk ayat: `إِذْ`
+  - Makna pada ayat: ketika
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 21:78:7](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A78%3A7%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وأيوب إذ نادى - 21-83#Teks ayat|Al-Anbiya 21:83]]
+  - Bentuk ayat: `إِذْ`
+  - Makna pada ayat: tatkala
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 21:83:2](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A83%3A2%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وذا النون إذ - 21-87#Teks ayat|Al-Anbiya 21:87]]
+  - Bentuk ayat: `إِذ`
+  - Makna pada ayat: tatkala
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 21:87:3](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A87%3A3%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وزكريا إذ نادى - 21-89#Teks ayat|Al-Anbiya 21:89]]
+  - Bentuk ayat: `إِذْ`
+  - Makna pada ayat: tatkala
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 21:89:2](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A89%3A2%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/وإذ بوأنا لإبراهيم - 22-26#Teks ayat|Al-Hajj 22:26]]
+  - Bentuk ayat: `وَإِذْ`
+  - Makna pada ayat: dan ketika
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان`
+  - Sumber: [QAC 22:26:1](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A26%3A1%29)
 
 ## Pertanyaan terbuka
 

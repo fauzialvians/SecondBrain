@@ -43,6 +43,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/وعادا وثمود وأصحاب - 25-38#Teks ayat|Al-Furqan 25:38]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فلما تراءى الجمعان - 26-61#Teks ayat|Ash-Shu'ara 26:61]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/كذب أصحاب الأيكة - 26-176#Teks ayat|Ash-Shu'ara 26:176]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/وأصحاب مدين وكذب - 22-44#Teks ayat|Al-Hajj 22:44]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/والذين سعوا في - 22-51#Teks ayat|Al-Hajj 22:51]]"
 cssclasses:
   - arabic-note
 ---
@@ -392,6 +394,21 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural noun → Companions of the Wood ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural noun → Companions of the Wood ; اسم مرفوع`
   - Sumber: [QAC 26:176:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A176%3A2%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/وأصحاب مدين وكذب - 22-44#Teks ayat|Al-Hajj 22:44]]
+  - Bentuk ayat: `وَأَصْحَابُ`
+  - Makna pada ayat: dan penduduk
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 22:44:1](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A44%3A1%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/والذين سعوا في - 22-51#Teks ayat|Al-Hajj 22:51]]
+  - Bentuk ayat: `أَصْحَابُ`
+  - Makna pada ayat: penghuni
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 22:51:7](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A51%3A7%29)
 
 ## Pertanyaan terbuka
 

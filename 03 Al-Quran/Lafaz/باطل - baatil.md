@@ -14,6 +14,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/قل كفى بالله - 29-52#Teks ayat|Al-Ankabut 29:52]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/أولم يروا أنا - 29-67#Teks ayat|Al-Ankabut 29:67]]"
   - "[[03 Al-Quran/Ayat/031 Luqman/ذلك بأن الله - 31-30#Teks ayat|Luqman 31:30]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/بل نقذف بالحق - 21-18#Teks ayat|Al-Anbiya 21:18]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/ذلك بأن الله - 22-62#Teks ayat|Al-Hajj 22:62]]"
 cssclasses:
   - arabic-note
 ---
@@ -112,6 +114,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine active participle ; اسم مرفوع`
   - Sumber: [QAC 31:30:11](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A30%3A11%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/بل نقذف بالحق - 21-18#Teks ayat|Al-Anbiya 21:18]]
+  - Bentuk ayat: `الْبَاطِلِ`
+  - Makna pada ayat: yang batil
+  - Fungsi gramatikal: N – genitive masculine active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine active participle ; اسم مجرور`
+  - Sumber: [QAC 21:18:5](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A18%3A5%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/ذلك بأن الله - 22-62#Teks ayat|Al-Hajj 22:62]]
+  - Bentuk ayat: `الْبَاطِلُ`
+  - Makna pada ayat: palsu/batil
+  - Fungsi gramatikal: N – nominative masculine active participle ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine active participle ; اسم مرفوع`
+  - Sumber: [QAC 22:62:12](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A62%3A12%29)
 
 ## Pertanyaan terbuka
 

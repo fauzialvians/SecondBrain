@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/لا جرم أنما - 40-43#Teks ayat|Ghafir 40:43]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/قالوا طائركم معكم - 36-19#Teks ayat|Ya-Sin 36:19]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ولا تطيعوا أمر - 26-151#Teks ayat|Ash-Shu'ara 26:151]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ثم صدقناهم الوعد - 21-9#Teks ayat|Al-Anbiya 21:9]]"
 cssclasses:
   - arabic-note
 ---
@@ -84,6 +85,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural (form IV) active participle ; اسم مجرور`
   - Sumber: [QAC 26:151:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A151%3A4%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/ثم صدقناهم الوعد - 21-9#Teks ayat|Al-Anbiya 21:9]]
+  - Bentuk ayat: `الْمُسْرِفِينَ`
+  - Makna pada ayat: orang-orang yang melampaui batas
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
+  - Sumber: [QAC 21:9:8](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A9%3A8%29)
 
 ## Pertanyaan terbuka
 

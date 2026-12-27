@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "orang-orang yang kembali"
 occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/والذين يؤتون ما - 23-60#Teks ayat|Al-Mu'minun 23:60]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وتقطعوا أمرهم بينهم - 21-93#Teks ayat|Al-Anbiya 21:93]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
   - Sumber: [QAC 23:60:10](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A60%3A10%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وتقطعوا أمرهم بينهم - 21-93#Teks ayat|Al-Anbiya 21:93]]
+  - Bentuk ayat: `رَاجِعُونَ`
+  - Makna pada ayat: mereka kembali
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 21:93:6](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A93%3A6%29)
 
 ## Pertanyaan terbuka
 

@@ -10,6 +10,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/أئنكم لتأتون الرجال - 29-29#Teks ayat|Al-Ankabut 29:29]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/اتل ما أوحي - 29-45#Teks ayat|Al-Ankabut 29:45]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/يا أيها الذين آمنوا - 24-21#Teks ayat|An-Nur 24:21]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/الذين إن مكناهم - 22-41#Teks ayat|Al-Hajj 22:41]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/وإذا تتلى عليهم - 22-72#Teks ayat|Al-Hajj 22:72]]"
 cssclasses:
   - arabic-note
 ---
@@ -77,6 +79,22 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine (form IV) passive participle ; الواو عاطفة ; اسم مجرور`
   - Sumber: [QAC 24:21:15](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A21%3A15%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/الذين إن مكناهم - 22-41#Teks ayat|Al-Hajj 22:41]]
+  - Bentuk ayat: `الْمُنكَرِ ۗ`
+  - Makna pada ayat: kemungkaran
+  - Fungsi gramatikal: N – genitive masculine (form IV) passive participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine (form IV) passive participle ; اسم مجرور`
+  - Sumber: [QAC 22:41:14](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A41%3A14%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/وإذا تتلى عليهم - 22-72#Teks ayat|Al-Hajj 22:72]]
+  - Bentuk ayat: `الْمُنكَرَ ۖ`
+  - Makna pada ayat: keingkaran
+  - Fungsi gramatikal: N – accusative masculine (form IV) passive participle ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine (form IV) passive participle ; اسم منصوب`
+  - Sumber: [QAC 22:72:11](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A72%3A11%29)
 
 ## Pertanyaan terbuka
 

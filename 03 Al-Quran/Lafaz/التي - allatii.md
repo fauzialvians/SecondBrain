@@ -36,6 +36,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/فتبسم ضاحكا من - 27-19#Teks ayat|An-Naml 27:19]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ادفع بالتي هي - 23-96#Teks ayat|Al-Mu'minun 23:96]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/قل أذلك خير - 25-15#Teks ayat|Al-Furqan 25:15]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/إذ قال لأبيه - 21-52#Teks ayat|Al-Anbiya 21:52]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ونجيناه ولوطا إلى - 21-71#Teks ayat|Al-Anbiya 21:71]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ولوطا آتيناه حكما - 21-74#Teks ayat|Al-Anbiya 21:74]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ولسليمان الريح عاصفة - 21-81#Teks ayat|Al-Anbiya 21:81]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/والتي أحصنت فرجها - 21-91#Teks ayat|Al-Anbiya 21:91]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/أفلم يسيروا في - 22-46#Teks ayat|Al-Hajj 22:46]]"
 cssclasses:
   - arabic-note
 ---
@@ -292,6 +298,49 @@ cssclasses:
   - Fungsi gramatikal: REL – feminine singular relative pronoun ; اسم موصول
   - Morfologi QAC: `REL – feminine singular relative pronoun ; اسم موصول`
   - Sumber: [QAC 25:15:7](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A15%3A7%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/إذ قال لأبيه - 21-52#Teks ayat|Al-Anbiya 21:52]]
+  - Bentuk ayat: `الَّتِي`
+  - Makna pada ayat: yang gambar-gambar
+  - Fungsi gramatikal: REL – feminine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – feminine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 21:52:8](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A52%3A8%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/ونجيناه ولوطا إلى - 21-71#Teks ayat|Al-Anbiya 21:71]]
+  - Bentuk ayat: `الَّتِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – feminine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – feminine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 21:71:5](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A71%3A5%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/ولوطا آتيناه حكما - 21-74#Teks ayat|Al-Anbiya 21:74]]
+  - Bentuk ayat: `الَّتِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – feminine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – feminine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 21:74:8](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A74%3A8%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/ولسليمان الريح عاصفة - 21-81#Teks ayat|Al-Anbiya 21:81]]
+  - Bentuk ayat: `الَّتِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – feminine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – feminine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 21:81:8](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A81%3A8%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/والتي أحصنت فرجها - 21-91#Teks ayat|Al-Anbiya 21:91]]
+  - Bentuk ayat: `وَالَّتِي`
+  - Makna pada ayat: dan perempuan yang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – feminine singular relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – feminine singular relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 21:91:1](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A91%3A1%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/أفلم يسيروا في - 22-46#Teks ayat|Al-Hajj 22:46]]
+  - Bentuk ayat: `الَّتِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – feminine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – feminine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 22:46:21](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A46%3A21%29)
 
 ## Pertanyaan terbuka
 

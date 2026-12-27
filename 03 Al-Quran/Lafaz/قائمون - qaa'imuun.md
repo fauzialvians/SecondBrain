@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "orang-orang yang menegakkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/070 Al-Maarij/والذين هم بشهاداتهم - 70-33#Teks ayat|Al-Ma'arij 70:33]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/وإذ بوأنا لإبراهيم - 22-26#Teks ayat|Al-Hajj 22:26]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
   - Sumber: [QAC 70:33:4](https://corpus.quran.com/wordmorphology.jsp?location=%2870%3A33%3A4%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/وإذ بوأنا لإبراهيم - 22-26#Teks ayat|Al-Hajj 22:26]]
+  - Bentuk ayat: `وَالْقَائِمِينَ`
+  - Makna pada ayat: dan orang-orang yang berdiri/beribadat
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural active participle ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural active participle ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 22:26:14](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A26%3A14%29)
 
 ## Pertanyaan terbuka
 

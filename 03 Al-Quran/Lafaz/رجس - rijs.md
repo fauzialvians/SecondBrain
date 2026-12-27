@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "kotoran/dosa"
 occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وقرن في بيوتكن - 33-33#Teks ayat|Al-Ahzab 33:33]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/ذلك ومن يعظم - 22-30#Teks ayat|Al-Hajj 22:30]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 33:33:21](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A33%3A21%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/ذلك ومن يعظم - 22-30#Teks ayat|Al-Hajj 22:30]]
+  - Bentuk ayat: `الرِّجْسَ`
+  - Makna pada ayat: kekotoran/kenajisan
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 22:30:19](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A30%3A19%29)
 
 ## Pertanyaan terbuka
 

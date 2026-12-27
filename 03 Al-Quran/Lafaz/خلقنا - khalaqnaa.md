@@ -31,6 +31,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ثم خلقنا النطفة - 23-14#Teks ayat|Al-Mu'minun 23:14]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ولقد خلقنا فوقكم - 23-17#Teks ayat|Al-Mu'minun 23:17]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/أفحسبتم أنما خلقناكم - 23-115#Teks ayat|Al-Mu'minun 23:115]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وما خلقنا السماء - 21-16#Teks ayat|Al-Anbiya 21:16]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/يا أيها الناس إن - 22-5#Teks ayat|Al-Hajj 22:5]]"
 cssclasses:
   - arabic-note
 ---
@@ -300,6 +302,23 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; PRON – 2nd person masculine plural object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 23:115:3](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A115%3A3%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وما خلقنا السماء - 21-16#Teks ayat|Al-Anbiya 21:16]]
+  - Bentuk ayat: `خَلَقْنَا`
+  - Makna pada ayat: Kami menciptakan (Kemenag; gloss Quran.com pada token ini tidak sesuai)
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 21:16:2](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A16%3A2%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/يا أيها الناس إن - 22-5#Teks ayat|Al-Hajj 22:5]]
+  - Bentuk ayat: `خَلَقْنَاكُم`
+  - Makna pada ayat: Kami telah menciptakan kamu
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; PRON – 2nd person masculine plural object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `كُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; PRON – 2nd person masculine plural object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 22:5:10](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A5%3A10%29)
 
 ## Pertanyaan terbuka
 

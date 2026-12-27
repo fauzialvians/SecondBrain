@@ -21,6 +21,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/031 Luqman/ألم تر أن - 31-29#Teks ayat|Luqman 31:29]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/ألم تر إلى - 25-45#Teks ayat|Al-Furqan 25:45]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/وجدتها وقومها يسجدون - 27-24#Teks ayat|An-Naml 27:24]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وهو الذي خلق - 21-33#Teks ayat|Al-Anbiya 21:33]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/ألم تر أن - 22-18#Teks ayat|Al-Hajj 22:18]]"
 cssclasses:
   - arabic-note
 ---
@@ -184,6 +186,22 @@ cssclasses:
   - Imbuhan: `لِ` (huruf jar prefiks), `ل` (artikel penentu isim)
   - Morfologi QAC: `P – prefixed preposition lām ; N – genitive feminine noun → Sun ; جار ومجرور`
   - Sumber: [QAC 27:24:4](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A24%3A4%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وهو الذي خلق - 21-33#Teks ayat|Al-Anbiya 21:33]]
+  - Bentuk ayat: `وَالشَّمْسَ`
+  - Makna pada ayat: dan matahari
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative feminine noun → Sun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative feminine noun → Sun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 21:33:6](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A33%3A6%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/ألم تر أن - 22-18#Teks ayat|Al-Hajj 22:18]]
+  - Bentuk ayat: `وَالشَّمْسُ`
+  - Makna pada ayat: dan matahari
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative feminine noun → Sun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative feminine noun → Sun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 22:18:13](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A18%3A13%29)
 
 ## Pertanyaan terbuka
 

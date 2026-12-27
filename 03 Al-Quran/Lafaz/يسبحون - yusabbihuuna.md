@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/وترى الملائكة حافين - 39-75#Teks ayat|Az-Zumar 39:75]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/الذين يحملون العرش - 40-7#Teks ayat|Ghafir 40:7]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/فإن استكبروا فالذين - 41-38#Teks ayat|Fussilat 41:38]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/يسبحون الليل والنهار - 21-20#Teks ayat|Al-Anbiya 21:20]]"
 cssclasses:
   - arabic-note
 ---
@@ -67,6 +68,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form II) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 41:38:6](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A38%3A6%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/يسبحون الليل والنهار - 21-20#Teks ayat|Al-Anbiya 21:20]]
+  - Bentuk ayat: `يُسَبِّحُونَ`
+  - Makna pada ayat: mereka bertasbih
+  - Fungsi gramatikal: V – 3rd person masculine plural (form II) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form II) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 21:20:1](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A20%3A1%29)
 
 ## Pertanyaan terbuka
 

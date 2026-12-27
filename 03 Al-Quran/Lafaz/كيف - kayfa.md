@@ -46,6 +46,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/وجحدوا بها واستيقنتها - 27-14#Teks ayat|An-Naml 27:14]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/فانظر كيف كان - 27-51#Teks ayat|An-Naml 27:51]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/انظر كيف ضربوا - 25-9#Teks ayat|Al-Furqan 25:9]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/وأصحاب مدين وكذب - 22-44#Teks ayat|Al-Hajj 22:44]]"
 cssclasses:
   - arabic-note
 ---
@@ -369,6 +370,14 @@ cssclasses:
   - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
   - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
   - Sumber: [QAC 25:9:2](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A9%3A2%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/وأصحاب مدين وكذب - 22-44#Teks ayat|Al-Hajj 22:44]]
+  - Bentuk ayat: `فَكَيْفَ`
+  - Makna pada ayat: maka bagaimana
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; INTG – interrogative noun ; الفاء عاطفة ; اسم استفهام
+  - Imbuhan: `فَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; INTG – interrogative noun ; الفاء عاطفة ; اسم استفهام`
+  - Sumber: [QAC 22:44:9](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A44%3A9%29)
 
 ## Pertanyaan terbuka
 

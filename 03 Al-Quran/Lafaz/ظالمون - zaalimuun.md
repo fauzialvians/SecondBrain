@@ -18,6 +18,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ربنا أخرجنا منها - 23-107#Teks ayat|Al-Mu'minun 23:107]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/أفي قلوبهم مرض - 24-50#Teks ayat|An-Nur 24:50]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/أو يلقى إليه - 25-8#Teks ayat|Al-Furqan 25:8]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/فرجعوا إلى أنفسهم - 21-64#Teks ayat|Al-Anbiya 21:64]]"
 cssclasses:
   - arabic-note
 ---
@@ -146,6 +147,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
   - Sumber: [QAC 25:8:12](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A8%3A12%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/فرجعوا إلى أنفسهم - 21-64#Teks ayat|Al-Anbiya 21:64]]
+  - Bentuk ayat: `الظَّالِمُونَ`
+  - Makna pada ayat: orang-orang yang menganiaya
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 21:64:7](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A64%3A7%29)
 
 ## Pertanyaan terbuka
 

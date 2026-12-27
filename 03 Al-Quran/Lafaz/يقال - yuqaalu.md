@@ -7,6 +7,7 @@ meaning: "dikatakan"
 occurrences:
   - "[[03 Al-Quran/Ayat/083 Al-Mutaffifin/ثم يقال هذا - 83-17#Teks ayat|Al-Mutaffifin 83:17]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/ما يقال لك - 41-43#Teks ayat|Fussilat 41:43]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قالوا سمعنا فتى - 21-60#Teks ayat|Al-Anbiya 21:60]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular passive imperfect verb ; فعل مضارع مبني للمجهول
   - Morfologi QAC: `V – 3rd person masculine singular passive imperfect verb ; فعل مضارع مبني للمجهول`
   - Sumber: [QAC 41:43:2](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A43%3A2%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/قالوا سمعنا فتى - 21-60#Teks ayat|Al-Anbiya 21:60]]
+  - Bentuk ayat: `يُقَالُ`
+  - Makna pada ayat: dikatakan (bernama)
+  - Fungsi gramatikal: V – 3rd person masculine singular passive imperfect verb ; فعل مضارع مبني للمجهول
+  - Morfologi QAC: `V – 3rd person masculine singular passive imperfect verb ; فعل مضارع مبني للمجهول`
+  - Sumber: [QAC 21:60:5](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A60%3A5%29)
 
 ## Pertanyaan terbuka
 

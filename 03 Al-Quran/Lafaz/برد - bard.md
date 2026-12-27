@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "kesejukan"
 occurrences:
   - "[[03 Al-Quran/Ayat/078 An-Naba/لا يذوقون فيها - 78-24#Teks ayat|An-Naba 78:24]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قلنا يا نار كوني - 21-69#Teks ayat|Al-Anbiya 21:69]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 78:24:4](https://corpus.quran.com/wordmorphology.jsp?location=%2878%3A24%3A4%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/قلنا يا نار كوني - 21-69#Teks ayat|Al-Anbiya 21:69]]
+  - Bentuk ayat: `بَرْدًا`
+  - Makna pada ayat: dingin
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 21:69:4](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A69%3A4%29)
 
 ## Pertanyaan terbuka
 

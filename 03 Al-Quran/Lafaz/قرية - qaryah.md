@@ -18,6 +18,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/ولو شئنا لبعثنا - 25-51#Teks ayat|Al-Furqan 25:51]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما أهلكنا من - 26-208#Teks ayat|Ash-Shu'ara 26:208]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/قالت إن الملوك - 27-34#Teks ayat|An-Naml 27:34]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ما آمنت قبلهم - 21-6#Teks ayat|Al-Anbiya 21:6]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وكم قصمنا من - 21-11#Teks ayat|Al-Anbiya 21:11]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ولوطا آتيناه حكما - 21-74#Teks ayat|Al-Anbiya 21:74]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وحرام على قرية - 21-95#Teks ayat|Al-Anbiya 21:95]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/فكأين من قرية - 22-45#Teks ayat|Al-Hajj 22:45]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/وكأين من قرية - 22-48#Teks ayat|Al-Hajj 22:48]]"
 cssclasses:
   - arabic-note
 ---
@@ -159,6 +165,54 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 27:34:6](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A34%3A6%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/ما آمنت قبلهم - 21-6#Teks ayat|Al-Anbiya 21:6]]
+  - Bentuk ayat: `قَرْيَةٍ`
+  - Makna pada ayat: sesuatu negeri
+  - Fungsi gramatikal: N – genitive feminine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 21:6:5](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A6%3A5%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وكم قصمنا من - 21-11#Teks ayat|Al-Anbiya 21:11]]
+  - Bentuk ayat: `قَرْيَةٍ`
+  - Makna pada ayat: negeri-negeri
+  - Fungsi gramatikal: N – genitive feminine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 21:11:4](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A11%3A4%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/ولوطا آتيناه حكما - 21-74#Teks ayat|Al-Anbiya 21:74]]
+  - Bentuk ayat: `الْقَرْيَةِ`
+  - Makna pada ayat: negeri
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 21:74:7](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A74%3A7%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وحرام على قرية - 21-95#Teks ayat|Al-Anbiya 21:95]]
+  - Bentuk ayat: `قَرْيَةٍ`
+  - Makna pada ayat: suatu negeri
+  - Fungsi gramatikal: N – genitive feminine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 21:95:3](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A95%3A3%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/فكأين من قرية - 22-45#Teks ayat|Al-Hajj 22:45]]
+  - Bentuk ayat: `قَرْيَةٍ`
+  - Makna pada ayat: kota/negeri
+  - Fungsi gramatikal: N – genitive feminine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 22:45:3](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A45%3A3%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/وكأين من قرية - 22-48#Teks ayat|Al-Hajj 22:48]]
+  - Bentuk ayat: `قَرْيَةٍ`
+  - Makna pada ayat: kota/negeri
+  - Fungsi gramatikal: N – genitive feminine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 22:48:3](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A48%3A3%29)
 
 ## Pertanyaan terbuka
 

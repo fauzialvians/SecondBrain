@@ -7,6 +7,7 @@ meaning: "bencana"
 occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/ونجيناه وأهله من - 37-76#Teks ayat|As-Saffat 37:76]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/ونجيناهما وقومهما من - 37-115#Teks ayat|As-Saffat 37:115]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ونوحا إذ نادى - 21-76#Teks ayat|Al-Anbiya 21:76]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 37:115:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A115%3A4%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/ونوحا إذ نادى - 21-76#Teks ayat|Al-Anbiya 21:76]]
+  - Bentuk ayat: `الْكَرْبِ`
+  - Makna pada ayat: bencana
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 21:76:11](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A76%3A11%29)
 
 ## Pertanyaan terbuka
 

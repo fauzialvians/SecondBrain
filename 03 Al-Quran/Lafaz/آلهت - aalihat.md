@@ -19,6 +19,15 @@ occurrences:
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/أأتخذ من دونه - 36-23#Teks ayat|Ya-Sin 36:23]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/إن كاد ليضلنا - 25-42#Teks ayat|Al-Furqan 25:42]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/واتخذوا من دونه - 25-3#Teks ayat|Al-Furqan 25:3]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/أم اتخذوا آلهة - 21-21#Teks ayat|Al-Anbiya 21:21]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/لو كان فيهما - 21-22#Teks ayat|Al-Anbiya 21:22]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/أم اتخذوا من - 21-24#Teks ayat|Al-Anbiya 21:24]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وإذا رآك الذين - 21-36#Teks ayat|Al-Anbiya 21:36]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/أم لهم آلهة - 21-43#Teks ayat|Al-Anbiya 21:43]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قالوا من فعل - 21-59#Teks ayat|Al-Anbiya 21:59]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قالوا أأنت فعلت - 21-62#Teks ayat|Al-Anbiya 21:62]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قالوا حرقوه وانصروا - 21-68#Teks ayat|Al-Anbiya 21:68]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/لو كان هؤلاء - 21-99#Teks ayat|Al-Anbiya 21:99]]"
 cssclasses:
   - arabic-note
 ---
@@ -165,6 +174,82 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine plural indefinite noun ; اسم منصوب`
   - Sumber: [QAC 25:3:4](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A3%3A4%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/أم اتخذوا آلهة - 21-21#Teks ayat|Al-Anbiya 21:21]]
+  - Bentuk ayat: `آلِهَةً`
+  - Makna pada ayat: tuhan-tuhan
+  - Fungsi gramatikal: N – accusative masculine plural indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine plural indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 21:21:3](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A21%3A3%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/لو كان فيهما - 21-22#Teks ayat|Al-Anbiya 21:22]]
+  - Bentuk ayat: `آلِهَةٌ`
+  - Makna pada ayat: tuhan-tuhan
+  - Fungsi gramatikal: N – nominative masculine plural indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine plural indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 21:22:4](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A22%3A4%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/أم اتخذوا من - 21-24#Teks ayat|Al-Anbiya 21:24]]
+  - Bentuk ayat: `آلِهَةً ۖ`
+  - Makna pada ayat: tuhan-tuhan
+  - Fungsi gramatikal: N – accusative masculine plural indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine plural indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 21:24:5](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A24%3A5%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وإذا رآك الذين - 21-36#Teks ayat|Al-Anbiya 21:36]]
+  - Bentuk ayat: `آلِهَتَكُمْ`
+  - Makna pada ayat: Tuhan-Tuhanmu
+  - Fungsi gramatikal: N – accusative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 21:36:12](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A36%3A12%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/أم لهم آلهة - 21-43#Teks ayat|Al-Anbiya 21:43]]
+  - Bentuk ayat: `آلِهَةٌ`
+  - Makna pada ayat: tuhan-tuhan
+  - Fungsi gramatikal: N – nominative masculine plural indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine plural indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 21:43:3](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A43%3A3%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/قالوا من فعل - 21-59#Teks ayat|Al-Anbiya 21:59]]
+  - Bentuk ayat: `بِآلِهَتِنَا`
+  - Makna pada ayat: dengan/terhadap tuhan-tuhan kita
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine plural noun ; PRON – 1st person plural possessive pronoun ; جار ومجرور و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِ` (huruf jar prefiks), `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine plural noun ; PRON – 1st person plural possessive pronoun ; جار ومجرور و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 21:59:5](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A59%3A5%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/قالوا أأنت فعلت - 21-62#Teks ayat|Al-Anbiya 21:62]]
+  - Bentuk ayat: `بِآلِهَتِنَا`
+  - Makna pada ayat: dengan/terhadap tuhan-tuhan Kami
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine plural noun ; PRON – 1st person plural possessive pronoun ; جار ومجرور و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِ` (huruf jar prefiks), `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine plural noun ; PRON – 1st person plural possessive pronoun ; جار ومجرور و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 21:62:5](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A62%3A5%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/قالوا حرقوه وانصروا - 21-68#Teks ayat|Al-Anbiya 21:68]]
+  - Bentuk ayat: `آلِهَتَكُمْ`
+  - Makna pada ayat: Tuhan-Tuhanmu
+  - Fungsi gramatikal: N – accusative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 21:68:4](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A68%3A4%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/لو كان هؤلاء - 21-99#Teks ayat|Al-Anbiya 21:99]]
+  - Bentuk ayat: `آلِهَةً`
+  - Makna pada ayat: Tuhan
+  - Fungsi gramatikal: N – accusative masculine plural indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine plural indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 21:99:4](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A99%3A4%29)
 
 ## Pertanyaan terbuka
 

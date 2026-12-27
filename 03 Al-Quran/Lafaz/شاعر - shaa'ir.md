@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/069 Al-Haqqah/وما هو بقول - 69-41#Teks ayat|Al-Haqqah 69:41]]"
   - "[[03 Al-Quran/Ayat/052 At-Tur/أم يقولون شاعر - 52-30#Teks ayat|At-Tur 52:30]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/ويقولون أئنا لتاركو - 37-36#Teks ayat|As-Saffat 37:36]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/بل قالوا أضغاث - 21-5#Teks ayat|Al-Anbiya 21:5]]"
 cssclasses:
   - arabic-note
 ---
@@ -60,6 +61,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine singular indefinite noun ; جار ومجرور`
   - Sumber: [QAC 37:36:5](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A36%3A5%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/بل قالوا أضغاث - 21-5#Teks ayat|Al-Anbiya 21:5]]
+  - Bentuk ayat: `شَاعِرٌ`
+  - Makna pada ayat: seorang sya'ir
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 21:5:9](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A5%3A9%29)
 
 ## Pertanyaan terbuka
 

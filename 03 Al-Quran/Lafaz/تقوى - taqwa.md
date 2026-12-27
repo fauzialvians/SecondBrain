@@ -12,6 +12,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/047 Muhammad/والذين اهتدوا زادهم - 47-17#Teks ayat|Muhammad 47:17]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/إذ جعل الذين - 48-26#Teks ayat|Al-Fath 48:26]]"
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/إن الذين يغضون - 49-3#Teks ayat|Al-Hujurat 49:3]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/ذلك ومن يعظم - 22-32#Teks ayat|Al-Hajj 22:32]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/لن ينال الله - 22-37#Teks ayat|Al-Hajj 22:37]]"
 cssclasses:
   - arabic-note
 ---
@@ -93,6 +95,21 @@ cssclasses:
   - Imbuhan: `لِ` (huruf jar prefiks), `ل` (artikel penentu isim)
   - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine noun ; جار ومجرور`
   - Sumber: [QAC 49:3:13](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A3%3A13%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/ذلك ومن يعظم - 22-32#Teks ayat|Al-Hajj 22:32]]
+  - Bentuk ayat: `تَقْوَى`
+  - Makna pada ayat: ketakwaan
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 22:32:8](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A32%3A8%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/لن ينال الله - 22-37#Teks ayat|Al-Hajj 22:37]]
+  - Bentuk ayat: `التَّقْوَىٰ`
+  - Makna pada ayat: takwa
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 22:37:9](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A37%3A9%29)
 
 ## Pertanyaan terbuka
 

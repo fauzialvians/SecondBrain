@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "bakarlah"
 occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/فما كان جواب - 29-24#Teks ayat|Al-Ankabut 29:24]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قالوا حرقوه وانصروا - 21-68#Teks ayat|Al-Anbiya 21:68]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 2nd person masculine plural (form II) imperative verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 29:24:10](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A24%3A10%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/قالوا حرقوه وانصروا - 21-68#Teks ayat|Al-Anbiya 21:68]]
+  - Bentuk ayat: `حَرِّقُوهُ`
+  - Makna pada ayat: bakarlah dia
+  - Fungsi gramatikal: V – 2nd person masculine plural (form II) imperative verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `و` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 2nd person masculine plural (form II) imperative verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 21:68:2](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A68%3A2%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,8 @@ meaning: "dia berbuat"
 occurrences:
   - "[[03 Al-Quran/Ayat/105 Al-Fil/ألم تر كيف - 105-1#Teks ayat|Al-Fil 105:1]]"
   - "[[03 Al-Quran/Ayat/089 Al-Fajr/ألم تر كيف - 89-6#Teks ayat|Al-Fajr 89:6]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قالوا من فعل - 21-59#Teks ayat|Al-Anbiya 21:59]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قال بل فعله - 21-63#Teks ayat|Al-Anbiya 21:63]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +50,22 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 89:6:4](https://corpus.quran.com/wordmorphology.jsp?location=%2889%3A6%3A4%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/قالوا من فعل - 21-59#Teks ayat|Al-Anbiya 21:59]]
+  - Bentuk ayat: `فَعَلَ`
+  - Makna pada ayat: melakukan
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 21:59:3](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A59%3A3%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/قال بل فعله - 21-63#Teks ayat|Al-Anbiya 21:63]]
+  - Bentuk ayat: `فَعَلَهُ`
+  - Makna pada ayat: melakukannya
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 21:63:3](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A63%3A3%29)
 
 ## Pertanyaan terbuka
 

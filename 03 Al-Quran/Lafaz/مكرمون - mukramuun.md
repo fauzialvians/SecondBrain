@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/070 Al-Maarij/أولئك في جنات - 70-35#Teks ayat|Al-Ma'arij 70:35]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/فواكه وهم مكرمون - 37-42#Teks ayat|As-Saffat 37:42]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/بما غفر لي - 36-27#Teks ayat|Ya-Sin 36:27]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وقالوا اتخذ الرحمن - 21-26#Teks ayat|Al-Anbiya 21:26]]"
 cssclasses:
   - arabic-note
 ---
@@ -57,6 +58,13 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural (form IV) passive participle ; اسم مجرور`
   - Sumber: [QAC 36:27:7](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A27%3A7%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وقالوا اتخذ الرحمن - 21-26#Teks ayat|Al-Anbiya 21:26]]
+  - Bentuk ayat: `مُّكْرَمُونَ`
+  - Makna pada ayat: mereka dimuliakan
+  - Fungsi gramatikal: N – nominative masculine plural (form IV) passive participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural (form IV) passive participle ; اسم مرفوع`
+  - Sumber: [QAC 21:26:8](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A26%3A8%29)
 
 ## Pertanyaan terbuka
 

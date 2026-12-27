@@ -7,6 +7,7 @@ meaning: "orang-orang yang melemahkan/menentang"
 occurrences:
   - "[[03 Al-Quran/Ayat/034 Saba/والذين سعوا في - 34-5#Teks ayat|Saba 34:5]]"
   - "[[03 Al-Quran/Ayat/034 Saba/والذين يسعون في - 34-38#Teks ayat|Saba 34:38]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/والذين سعوا في - 22-51#Teks ayat|Al-Hajj 22:51]]"
 cssclasses:
   - arabic-note
 ---
@@ -47,6 +48,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural (form III) active participle ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural (form III) active participle ; اسم منصوب`
   - Sumber: [QAC 34:38:5](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A38%3A5%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/والذين سعوا في - 22-51#Teks ayat|Al-Hajj 22:51]]
+  - Bentuk ayat: `مُعَاجِزِينَ`
+  - Makna pada ayat: melemahkan
+  - Fungsi gramatikal: N – accusative masculine plural (form III) active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural (form III) active participle ; اسم منصوب`
+  - Sumber: [QAC 22:51:5](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A51%3A5%29)
 
 ## Pertanyaan terbuka
 

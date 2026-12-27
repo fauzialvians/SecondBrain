@@ -12,6 +12,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/ولقد نادانا نوح - 37-75#Teks ayat|As-Saffat 37:75]]"
   - "[[03 Al-Quran/Ayat/038 Sad/واذكر عبدنا أيوب - 38-41#Teks ayat|Sad 38:41]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإذ نادى ربك - 26-10#Teks ayat|Ash-Shu'ara 26:10]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ونوحا إذ نادى - 21-76#Teks ayat|Al-Anbiya 21:76]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وأيوب إذ نادى - 21-83#Teks ayat|Al-Anbiya 21:83]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وذا النون إذ - 21-87#Teks ayat|Al-Anbiya 21:87]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وزكريا إذ نادى - 21-89#Teks ayat|Al-Anbiya 21:89]]"
 cssclasses:
   - arabic-note
 ---
@@ -94,6 +98,35 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form III) perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular (form III) perfect verb ; فعل ماض`
   - Sumber: [QAC 26:10:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A10%3A2%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/ونوحا إذ نادى - 21-76#Teks ayat|Al-Anbiya 21:76]]
+  - Bentuk ayat: `نَادَىٰ`
+  - Makna pada ayat: dia berseru/berdo'a
+  - Fungsi gramatikal: V – 3rd person masculine singular (form III) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form III) perfect verb ; فعل ماض`
+  - Sumber: [QAC 21:76:3](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A76%3A3%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وأيوب إذ نادى - 21-83#Teks ayat|Al-Anbiya 21:83]]
+  - Bentuk ayat: `نَادَىٰ`
+  - Makna pada ayat: dia berseru/berdo'a
+  - Fungsi gramatikal: V – 3rd person masculine singular (form III) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form III) perfect verb ; فعل ماض`
+  - Sumber: [QAC 21:83:3](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A83%3A3%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وذا النون إذ - 21-87#Teks ayat|Al-Anbiya 21:87]]
+  - Bentuk ayat: `فَنَادَىٰ`
+  - Makna pada ayat: maka dia berseru/berdo'a
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular (form III) perfect verb ; الفاء استئنافية ; فعل ماض
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular (form III) perfect verb ; الفاء استئنافية ; فعل ماض`
+  - Sumber: [QAC 21:87:11](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A87%3A11%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/وزكريا إذ نادى - 21-89#Teks ayat|Al-Anbiya 21:89]]
+  - Bentuk ayat: `نَادَىٰ`
+  - Makna pada ayat: dia berseru/berdo'a
+  - Fungsi gramatikal: V – 3rd person masculine singular (form III) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form III) perfect verb ; فعل ماض`
+  - Sumber: [QAC 21:89:3](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A89%3A3%29)
 
 ## Pertanyaan terbuka
 

@@ -15,6 +15,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/أشحة عليكم فإذا - 33-19#Teks ayat|Al-Ahzab 33:19]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/والذين يقولون ربنا - 25-74#Teks ayat|Al-Furqan 25:74]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فأوحينا إليه أن - 23-27#Teks ayat|Al-Mu'minun 23:27]]"
+  - "[[03 Al-Quran/Ayat/032 As-Sajdah/فلا تعلم نفس - 32-17#Teks ayat|As-Sajdah 32:17]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قالوا فأتوا به - 21-61#Teks ayat|Al-Anbiya 21:61]]"
 cssclasses:
   - arabic-note
 ---
@@ -129,6 +131,21 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine plural noun → Eye ; PRON – 1st person plural possessive pronoun ; جار ومجرور و«نا» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 23:27:6](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A27%3A6%29)
+
+- [[03 Al-Quran/Ayat/032 As-Sajdah/فلا تعلم نفس - 32-17#Teks ayat|As-Sajdah 32:17]]
+  - Bentuk ayat: `أَعْيُنٍ`
+  - Makna pada ayat: pandangan mata
+  - Fungsi gramatikal: N – genitive feminine plural indefinite noun → Eye ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine plural indefinite noun → Eye ; اسم مجرور`
+  - Sumber: [QAC 32:17:9](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A17%3A9%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/قالوا فأتوا به - 21-61#Teks ayat|Al-Anbiya 21:61]]
+  - Bentuk ayat: `أَعْيُنِ`
+  - Makna pada ayat: mata
+  - Fungsi gramatikal: N – genitive feminine plural noun → Eye ; اسم مجرور
+  - Morfologi QAC: `N – genitive feminine plural noun → Eye ; اسم مجرور`
+  - Sumber: [QAC 21:61:5](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A61%3A5%29)
 
 ## Pertanyaan terbuka
 

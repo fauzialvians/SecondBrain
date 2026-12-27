@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "keduanya adalah"
 occurrences:
   - "[[03 Al-Quran/Ayat/066 At-Tahrim/ضرب الله مثلا - 66-10#Teks ayat|At-Tahrim 66:10]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/أولم ير الذين - 21-30#Teks ayat|Al-Anbiya 21:30]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `تَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person feminine dual perfect verb ; PRON – subject pronoun ; فعل ماض والألف ضمير متصل في محل رفع اسم «كان»`
   - Sumber: [QAC 66:10:10](https://corpus.quran.com/wordmorphology.jsp?location=%2866%3A10%3A10%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/أولم ير الذين - 21-30#Teks ayat|Al-Anbiya 21:30]]
+  - Bentuk ayat: `كَانَتَا`
+  - Makna pada ayat: adalah keduanya
+  - Fungsi gramatikal: V – 3rd person feminine dual perfect verb ; PRON – subject pronoun ; فعل ماض والألف ضمير متصل في محل رفع اسم «كان»
+  - Imbuhan: `تَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person feminine dual perfect verb ; PRON – subject pronoun ; فعل ماض والألف ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 21:30:8](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A30%3A8%29)
 
 ## Pertanyaan terbuka
 

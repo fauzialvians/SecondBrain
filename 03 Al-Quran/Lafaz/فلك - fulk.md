@@ -18,6 +18,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/وعليها وعلى الفلك - 23-22#Teks ayat|Al-Mu'minun 23:22]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فأوحينا إليه أن - 23-27#Teks ayat|Al-Mu'minun 23:27]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فإذا استويت أنت - 23-28#Teks ayat|Al-Mu'minun 23:28]]"
+  - "[[03 Al-Quran/Ayat/022 Al-Hajj/ألم تر أن - 22-65#Teks ayat|Al-Hajj 22:65]]"
 cssclasses:
   - arabic-note
 ---
@@ -148,6 +149,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun → Ship ; اسم مجرور`
   - Sumber: [QAC 23:28:7](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A28%3A7%29)
+
+- [[03 Al-Quran/Ayat/022 Al-Hajj/ألم تر أن - 22-65#Teks ayat|Al-Hajj 22:65]]
+  - Bentuk ayat: `وَالْفُلْكَ`
+  - Makna pada ayat: dan perahu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun → Ship ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun → Ship ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 22:65:10](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A65%3A10%29)
 
 ## Pertanyaan terbuka
 

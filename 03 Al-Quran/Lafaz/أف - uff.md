@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "hus/cis"
 occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/والذي قال لوالديه - 46-17#Teks ayat|Al-Ahqaf 46:17]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/أف لكم ولما - 21-67#Teks ayat|Al-Anbiya 21:67]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive indefinite noun ; اسم مجرور`
   - Sumber: [QAC 46:17:4](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A17%3A4%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/أف لكم ولما - 21-67#Teks ayat|Al-Anbiya 21:67]]
+  - Bentuk ayat: `أُفٍّ`
+  - Makna pada ayat: ah (celaka)
+  - Fungsi gramatikal: N – genitive indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 21:67:1](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A67%3A1%29)
 
 ## Pertanyaan terbuka
 

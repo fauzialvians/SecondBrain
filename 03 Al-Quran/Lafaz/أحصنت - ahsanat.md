@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "ia memelihara"
 occurrences:
   - "[[03 Al-Quran/Ayat/066 At-Tahrim/ومريم ابنت عمران - 66-12#Teks ayat|At-Tahrim 66:12]]"
+  - "[[03 Al-Quran/Ayat/021 Al-Anbiya/والتي أحصنت فرجها - 21-91#Teks ayat|Al-Anbiya 21:91]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person feminine singular (form IV) perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person feminine singular (form IV) perfect verb ; فعل ماض`
   - Sumber: [QAC 66:12:5](https://corpus.quran.com/wordmorphology.jsp?location=%2866%3A12%3A5%29)
+
+- [[03 Al-Quran/Ayat/021 Al-Anbiya/والتي أحصنت فرجها - 21-91#Teks ayat|Al-Anbiya 21:91]]
+  - Bentuk ayat: `أَحْصَنَتْ`
+  - Makna pada ayat: ia menjaga/memelihara
+  - Fungsi gramatikal: V – 3rd person feminine singular (form IV) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular (form IV) perfect verb ; فعل ماض`
+  - Sumber: [QAC 21:91:2](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A91%3A2%29)
 
 ## Pertanyaan terbuka
 
