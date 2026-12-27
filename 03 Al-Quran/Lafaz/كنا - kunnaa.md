@@ -56,6 +56,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ومن الشياطين من - 21-82#Teks ayat|Al-Anbiya 21:82]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/واقترب الوعد الحق - 21-97#Teks ayat|Al-Anbiya 21:97]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/يوم نطوي السماء - 21-104#Teks ayat|Al-Anbiya 21:104]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/من اهتدى فإنما - 17-15#Teks ayat|Al-Isra 17:15]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وقالوا أإذا كنا - 17-49#Teks ayat|Al-Isra 17:49]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ذلك جزاؤهم بأنهم - 17-98#Teks ayat|Al-Isra 17:98]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال ذلك ما - 18-64#Teks ayat|Al-Kahf 18:64]]"
 cssclasses:
   - arabic-note
 ---
@@ -509,6 +513,38 @@ cssclasses:
   - Imbuhan: `نَّا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع اسم «كان»`
   - Sumber: [QAC 21:104:15](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A104%3A15%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/من اهتدى فإنما - 17-15#Teks ayat|Al-Isra 17:15]]
+  - Bentuk ayat: `كُنَّا`
+  - Makna pada ayat: Kami
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع اسم «كان»
+  - Imbuhan: `نَّا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 17:15:17](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A15%3A17%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وقالوا أإذا كنا - 17-49#Teks ayat|Al-Isra 17:49]]
+  - Bentuk ayat: `كُنَّا`
+  - Makna pada ayat: adalah kami
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع اسم «كان»
+  - Imbuhan: `نَّا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 17:49:3](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A49%3A3%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ذلك جزاؤهم بأنهم - 17-98#Teks ayat|Al-Isra 17:98]]
+  - Bentuk ayat: `كُنَّا`
+  - Makna pada ayat: adalah kami
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع اسم «كان»
+  - Imbuhan: `نَّا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 17:98:8](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A98%3A8%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/قال ذلك ما - 18-64#Teks ayat|Al-Kahf 18:64]]
+  - Bentuk ayat: `كُنَّا`
+  - Makna pada ayat: adalah kita
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع اسم «كان»
+  - Imbuhan: `نَّا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 18:64:4](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A64%3A4%29)
 
 ## Pertanyaan terbuka
 

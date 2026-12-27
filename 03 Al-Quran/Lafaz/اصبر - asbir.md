@@ -19,6 +19,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/فاصبر إن وعد - 30-60#Teks ayat|Ar-Rum 30:60]]"
   - "[[03 Al-Quran/Ayat/031 Luqman/يا بني أقم الصلاة - 31-17#Teks ayat|Luqman 31:17]]"
   - "[[03 Al-Quran/Ayat/020 Taha/فاصبر على ما - 20-130#Teks ayat|Taha 20:130]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/واصبر نفسك مع - 18-28#Teks ayat|Al-Kahf 18:28]]"
 cssclasses:
   - arabic-note
 ---
@@ -157,6 +158,14 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular imperative verb ; الفاء استئنافية ; فعل أمر`
   - Sumber: [QAC 20:130:1](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A130%3A1%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/واصبر نفسك مع - 18-28#Teks ayat|Al-Kahf 18:28]]
+  - Bentuk ayat: `وَاصْبِرْ`
+  - Makna pada ayat: dan bersabarlah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; الواو عاطفة ; فعل أمر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; الواو عاطفة ; فعل أمر`
+  - Sumber: [QAC 18:28:1](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A28%3A1%29)
 
 ## Pertanyaan terbuka
 

@@ -39,6 +39,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/إني أنا ربك - 20-12#Teks ayat|Taha 20:12]]"
   - "[[03 Al-Quran/Ayat/020 Taha/وأنا اخترتك فاستمع - 20-13#Teks ayat|Taha 20:13]]"
   - "[[03 Al-Quran/Ayat/020 Taha/إنني أنا الله - 20-14#Teks ayat|Taha 20:14]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وكان له ثمر - 18-34#Teks ayat|Al-Kahf 18:34]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/ولولا إذ دخلت - 18-39#Teks ayat|Al-Kahf 18:39]]"
 cssclasses:
   - arabic-note
 ---
@@ -318,6 +320,20 @@ cssclasses:
   - Fungsi gramatikal: PRON – 1st person singular personal pronoun ; ضمير منفصل
   - Morfologi QAC: `PRON – 1st person singular personal pronoun ; ضمير منفصل`
   - Sumber: [QAC 20:14:7](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A14%3A7%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وكان له ثمر - 18-34#Teks ayat|Al-Kahf 18:34]]
+  - Bentuk ayat: `أَنَا`
+  - Makna pada ayat: aku
+  - Fungsi gramatikal: PRON – 1st person singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 1st person singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 18:34:8](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A34%3A8%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/ولولا إذ دخلت - 18-39#Teks ayat|Al-Kahf 18:39]]
+  - Bentuk ayat: `أَنَا`
+  - Makna pada ayat: aku
+  - Fungsi gramatikal: PRON – 1st person singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 1st person singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 18:39:15](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A39%3A15%29)
 
 ## Pertanyaan terbuka
 

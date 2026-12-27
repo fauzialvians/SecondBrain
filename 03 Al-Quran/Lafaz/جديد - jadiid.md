@@ -9,6 +9,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/034 Saba/وقال الذين كفروا - 34-7#Teks ayat|Saba 34:7]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/إن يشأ يذهبكم - 35-16#Teks ayat|Fatir 35:16]]"
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/وقالوا أإذا ضللنا - 32-10#Teks ayat|As-Sajdah 32:10]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وقالوا أإذا كنا - 17-49#Teks ayat|Al-Isra 17:49]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ذلك جزاؤهم بأنهم - 17-98#Teks ayat|Al-Isra 17:98]]"
 cssclasses:
   - arabic-note
 ---
@@ -67,6 +69,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
   - Sumber: [QAC 32:10:9](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A10%3A9%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وقالوا أإذا كنا - 17-49#Teks ayat|Al-Isra 17:49]]
+  - Bentuk ayat: `جَدِيدًا`
+  - Makna pada ayat: baru
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 17:49:9](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A49%3A9%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ذلك جزاؤهم بأنهم - 17-98#Teks ayat|Al-Isra 17:98]]
+  - Bentuk ayat: `جَدِيدًا`
+  - Makna pada ayat: baru
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 17:98:14](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A98%3A14%29)
 
 ## Pertanyaan terbuka
 

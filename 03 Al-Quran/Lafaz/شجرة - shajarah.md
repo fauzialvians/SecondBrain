@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/وشجرة تخرج من - 23-20#Teks ayat|Al-Mu'minun 23:20]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/الله نور السماوات - 24-35#Teks ayat|An-Nur 24:35]]"
   - "[[03 Al-Quran/Ayat/020 Taha/فوسوس إليه الشيطان - 20-120#Teks ayat|Taha 20:120]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وإذ قلنا لك - 17-60#Teks ayat|Al-Isra 17:60]]"
 cssclasses:
   - arabic-note
 ---
@@ -130,6 +131,14 @@ cssclasses:
   - Fungsi gramatikal: N – genitive feminine noun → Tree ; اسم مجرور
   - Morfologi QAC: `N – genitive feminine noun → Tree ; اسم مجرور`
   - Sumber: [QAC 20:120:9](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A120%3A9%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وإذ قلنا لك - 17-60#Teks ayat|Al-Isra 17:60]]
+  - Bentuk ayat: `وَالشَّجَرَةَ`
+  - Makna pada ayat: dan pohon
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative feminine noun → Tree ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative feminine noun → Tree ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 17:60:16](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A60%3A16%29)
 
 ## Pertanyaan terbuka
 

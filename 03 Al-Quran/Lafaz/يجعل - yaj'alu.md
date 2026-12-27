@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/الله الذي يرسل - 30-48#Teks ayat|Ar-Rum 30:48]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/أمن يجيب المضطر - 27-62#Teks ayat|An-Naml 27:62]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/ألم تر أن - 24-43#Teks ayat|An-Nur 24:43]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/الحمد لله الذي - 18-1#Teks ayat|Al-Kahf 18:1]]"
 cssclasses:
   - arabic-note
 ---
@@ -113,6 +114,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل مضارع والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 24:43:11](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A43%3A11%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/الحمد لله الذي - 18-1#Teks ayat|Al-Kahf 18:1]]
+  - Bentuk ayat: `يَجْعَل`
+  - Makna pada ayat: Dia menjadikan
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 18:1:9](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A1%3A9%29)
 
 ## Pertanyaan terbuka
 

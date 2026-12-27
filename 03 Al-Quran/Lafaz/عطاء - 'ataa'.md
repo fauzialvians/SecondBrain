@@ -7,6 +7,7 @@ meaning: "pemberian"
 occurrences:
   - "[[03 Al-Quran/Ayat/078 An-Naba/جزاء من ربك - 78-36#Teks ayat|An-Naba 78:36]]"
   - "[[03 Al-Quran/Ayat/038 Sad/هذا عطاؤنا فامنن - 38-39#Teks ayat|Sad 38:39]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/كلا نمد هؤلاء - 17-20#Teks ayat|Al-Isra 17:20]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,20 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative masculine noun ; PRON – 1st person plural possessive pronoun ; اسم مرفوع و«نا» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 38:39:2](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A39%3A2%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/كلا نمد هؤلاء - 17-20#Teks ayat|Al-Isra 17:20]]
+  - Bentuk ayat: `عَطَاءِ`
+  - Makna pada ayat: pemberian/kemurahan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 17:20:6](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A20%3A6%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/كلا نمد هؤلاء - 17-20#Teks ayat|Al-Isra 17:20]]
+  - Bentuk ayat: `عَطَاءُ`
+  - Makna pada ayat: pemberian/kemurahan
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 17:20:10](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A20%3A10%29)
 
 ## Pertanyaan terbuka
 

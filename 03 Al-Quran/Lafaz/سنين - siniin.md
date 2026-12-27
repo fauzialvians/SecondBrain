@@ -10,6 +10,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/أفرأيت إن متعناهم - 26-205#Teks ayat|Ash-Shu'ara 26:205]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/قال كم لبثتم - 23-112#Teks ayat|Al-Mu'minun 23:112]]"
   - "[[03 Al-Quran/Ayat/020 Taha/إذ تمشي أختك - 20-40#Teks ayat|Taha 20:40]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وجعلنا الليل والنهار - 17-12#Teks ayat|Al-Isra 17:12]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/فضربنا على آذانهم - 18-11#Teks ayat|Al-Kahf 18:11]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/ولبثوا في كهفهم - 18-25#Teks ayat|Al-Kahf 18:25]]"
 cssclasses:
   - arabic-note
 ---
@@ -71,6 +74,28 @@ cssclasses:
   - Fungsi gramatikal: T – accusative masculine plural time adverb ; ظرف زمان منصوب
   - Morfologi QAC: `T – accusative masculine plural time adverb ; ظرف زمان منصوب`
   - Sumber: [QAC 20:40:26](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A40%3A26%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وجعلنا الليل والنهار - 17-12#Teks ayat|Al-Isra 17:12]]
+  - Bentuk ayat: `السِّنِينَ`
+  - Makna pada ayat: tahun-tahun
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 17:12:18](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A12%3A18%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/فضربنا على آذانهم - 18-11#Teks ayat|Al-Kahf 18:11]]
+  - Bentuk ayat: `سِنِينَ`
+  - Makna pada ayat: beberapa tahun
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 18:11:6](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A11%3A6%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/ولبثوا في كهفهم - 18-25#Teks ayat|Al-Kahf 18:25]]
+  - Bentuk ayat: `سِنِينَ`
+  - Makna pada ayat: beberapa tahun
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 18:25:6](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A25%3A6%29)
 
 ## Pertanyaan terbuka
 

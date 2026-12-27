@@ -21,6 +21,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/واضمم يدك إلى - 20-22#Teks ayat|Taha 20:22]]"
   - "[[03 Al-Quran/Ayat/020 Taha/ولقد مننا عليك - 20-37#Teks ayat|Taha 20:37]]"
   - "[[03 Al-Quran/Ayat/020 Taha/منها خلقناكم وفيها - 20-55#Teks ayat|Taha 20:55]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/من اهتدى فإنما - 17-15#Teks ayat|Al-Isra 17:15]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/أم أمنتم أن - 17-69#Teks ayat|Al-Isra 17:69]]"
 cssclasses:
   - arabic-note
 ---
@@ -166,6 +168,20 @@ cssclasses:
   - Fungsi gramatikal: ADJ – accusative feminine singular adjective ; صفة منصوبة
   - Morfologi QAC: `ADJ – accusative feminine singular adjective ; صفة منصوبة`
   - Sumber: [QAC 20:55:8](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A55%3A8%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/من اهتدى فإنما - 17-15#Teks ayat|Al-Isra 17:15]]
+  - Bentuk ayat: `أُخْرَىٰ ۗ`
+  - Makna pada ayat: (orang) lain
+  - Fungsi gramatikal: N – nominative feminine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 17:15:15](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A15%3A15%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/أم أمنتم أن - 17-69#Teks ayat|Al-Isra 17:69]]
+  - Bentuk ayat: `أُخْرَىٰ`
+  - Makna pada ayat: lain/lagi
+  - Fungsi gramatikal: N – nominative feminine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 17:69:7](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A69%3A7%29)
 
 ## Pertanyaan terbuka
 

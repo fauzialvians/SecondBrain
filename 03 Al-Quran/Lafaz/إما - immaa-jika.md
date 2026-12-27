@@ -9,6 +9,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/فاصبر إن وعد - 40-77#Teks ayat|Ghafir 40:77]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/وإما ينزغنك من - 41-36#Teks ayat|Fussilat 41:36]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/فكلي واشربي وقري - 19-26#Teks ayat|Maryam 19:26]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وقضى ربك ألا - 17-23#Teks ayat|Al-Isra 17:23]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وإما تعرضن عنهم - 17-28#Teks ayat|Al-Isra 17:28]]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +70,21 @@ cssclasses:
   - Imbuhan: `فَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; EXL – explanation particle ; الفاء عاطفة ; حرف تفصيل`
   - Sumber: [QAC 19:26:5](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A26%3A5%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وقضى ربك ألا - 17-23#Teks ayat|Al-Isra 17:23]]
+  - Bentuk ayat: `إِمَّا`
+  - Makna pada ayat: adapun/jika
+  - Fungsi gramatikal: EXL – explanation particle ; حرف تفصيل
+  - Morfologi QAC: `EXL – explanation particle ; حرف تفصيل`
+  - Sumber: [QAC 17:23:9](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A23%3A9%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وإما تعرضن عنهم - 17-28#Teks ayat|Al-Isra 17:28]]
+  - Bentuk ayat: `وَإِمَّا`
+  - Makna pada ayat: dan jika
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; EXL – explanation particle ; الواو عاطفة ; حرف تفصيل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; EXL – explanation particle ; الواو عاطفة ; حرف تفصيل`
+  - Sumber: [QAC 17:28:1](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A28%3A1%29)
 
 ## Pertanyaan terbuka
 

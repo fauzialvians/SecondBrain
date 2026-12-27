@@ -25,6 +25,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/ليجزيهم الله أحسن - 24-38#Teks ayat|An-Nur 24:38]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/والذين كفروا أعمالهم - 24-39#Teks ayat|An-Nur 24:39]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/اقترب للناس حسابهم - 21-1#Teks ayat|Al-Anbiya 21:1]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وجعلنا الليل والنهار - 17-12#Teks ayat|Al-Isra 17:12]]"
 cssclasses:
   - arabic-note
 ---
@@ -227,6 +228,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative masculine (form III) verbal noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 21:1:3](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A1%3A3%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وجعلنا الليل والنهار - 17-12#Teks ayat|Al-Isra 17:12]]
+  - Bentuk ayat: `وَالْحِسَابَ ۚ`
+  - Makna pada ayat: dan perhitungan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine (form III) verbal noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine (form III) verbal noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 17:12:19](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A12%3A19%29)
 
 ## Pertanyaan terbuka
 

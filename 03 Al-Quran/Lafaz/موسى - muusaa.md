@@ -77,6 +77,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/فرجع موسى إلى - 20-86#Teks ayat|Taha 20:86]]"
   - "[[03 Al-Quran/Ayat/020 Taha/فأخرج لهم عجلا - 20-88#Teks ayat|Taha 20:88]]"
   - "[[03 Al-Quran/Ayat/020 Taha/قالوا لن نبرح - 20-91#Teks ayat|Taha 20:91]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وآتينا موسى الكتاب - 17-2#Teks ayat|Al-Isra 17:2]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ولقد آتينا موسى - 17-101#Teks ayat|Al-Isra 17:101]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وإذ قال موسى - 18-60#Teks ayat|Al-Kahf 18:60]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال له موسى - 18-66#Teks ayat|Al-Kahf 18:66]]"
 cssclasses:
   - arabic-note
 ---
@@ -635,6 +639,42 @@ cssclasses:
   - Fungsi gramatikal: PN – nominative masculine proper noun → Musa ; اسم علم مرفوع
   - Morfologi QAC: `PN – nominative masculine proper noun → Musa ; اسم علم مرفوع`
   - Sumber: [QAC 20:91:9](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A91%3A9%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وآتينا موسى الكتاب - 17-2#Teks ayat|Al-Isra 17:2]]
+  - Bentuk ayat: `مُوسَى`
+  - Makna pada ayat: Musa
+  - Fungsi gramatikal: PN – nominative masculine proper noun → Musa ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative masculine proper noun → Musa ; اسم علم مرفوع`
+  - Sumber: [QAC 17:2:2](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A2%3A2%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ولقد آتينا موسى - 17-101#Teks ayat|Al-Isra 17:101]]
+  - Bentuk ayat: `مُوسَىٰ`
+  - Makna pada ayat: Musa
+  - Fungsi gramatikal: PN – nominative masculine proper noun → Musa ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative masculine proper noun → Musa ; اسم علم مرفوع`
+  - Sumber: [QAC 17:101:3](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A101%3A3%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ولقد آتينا موسى - 17-101#Teks ayat|Al-Isra 17:101]]
+  - Bentuk ayat: `يَا مُوسَىٰ`
+  - Makna pada ayat: wahai musa
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; PN – nominative masculine proper noun → Musa ; أداة نداء ; اسم علم مرفوع
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; PN – nominative masculine proper noun → Musa ; أداة نداء ; اسم علم مرفوع`
+  - Sumber: [QAC 17:101:17](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A101%3A17%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وإذ قال موسى - 18-60#Teks ayat|Al-Kahf 18:60]]
+  - Bentuk ayat: `مُوسَىٰ`
+  - Makna pada ayat: Musa
+  - Fungsi gramatikal: PN – nominative masculine proper noun → Musa ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative masculine proper noun → Musa ; اسم علم مرفوع`
+  - Sumber: [QAC 18:60:3](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A60%3A3%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/قال له موسى - 18-66#Teks ayat|Al-Kahf 18:66]]
+  - Bentuk ayat: `مُوسَىٰ`
+  - Makna pada ayat: Musa
+  - Fungsi gramatikal: PN – nominative masculine proper noun → Musa ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative masculine proper noun → Musa ; اسم علم مرفوع`
+  - Sumber: [QAC 18:66:3](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A66%3A3%29)
 
 ## Pertanyaan terbuka
 

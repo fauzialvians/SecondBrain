@@ -39,6 +39,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/وأنكحوا الأيامى منكم - 24-32#Teks ayat|An-Nur 24:32]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/وليستعفف الذين لا - 24-33#Teks ayat|An-Nur 24:33]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/ليجزيهم الله أحسن - 24-38#Teks ayat|An-Nur 24:38]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وجعلنا الليل والنهار - 17-12#Teks ayat|Al-Isra 17:12]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ربكم الذي يزجي - 17-66#Teks ayat|Al-Isra 17:66]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/إلا رحمة من - 17-87#Teks ayat|Al-Isra 17:87]]"
 cssclasses:
   - arabic-note
 ---
@@ -372,6 +375,32 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 24:38:8](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A38%3A8%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وجعلنا الليل والنهار - 17-12#Teks ayat|Al-Isra 17:12]]
+  - Bentuk ayat: `فَضْلًا`
+  - Makna pada ayat: karunia
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 17:12:13](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A12%3A13%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ربكم الذي يزجي - 17-66#Teks ayat|Al-Isra 17:66]]
+  - Bentuk ayat: `فَضْلِهِ ۚ`
+  - Makna pada ayat: karunia-Nya
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 17:66:10](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A66%3A10%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/إلا رحمة من - 17-87#Teks ayat|Al-Isra 17:87]]
+  - Bentuk ayat: `فَضْلَهُ`
+  - Makna pada ayat: karunia-Nya
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 17:87:6](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A87%3A6%29)
 
 ## Pertanyaan terbuka
 

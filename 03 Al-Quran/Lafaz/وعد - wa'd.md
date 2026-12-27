@@ -34,6 +34,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/019 Maryam/واذكر في الكتاب - 19-54#Teks ayat|Maryam 19:54]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/جنات عدن التي - 19-61#Teks ayat|Maryam 19:61]]"
   - "[[03 Al-Quran/Ayat/020 Taha/فرجع موسى إلى - 20-86#Teks ayat|Taha 20:86]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/فإذا جاء وعد - 17-5#Teks ayat|Al-Isra 17:5]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/إن أحسنتم أحسنتم - 17-7#Teks ayat|Al-Isra 17:7]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وقلنا من بعده - 17-104#Teks ayat|Al-Isra 17:104]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ويقولون سبحان ربنا - 17-108#Teks ayat|Al-Isra 17:108]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وكذلك أعثرنا عليهم - 18-21#Teks ayat|Al-Kahf 18:21]]"
 cssclasses:
   - arabic-note
 ---
@@ -300,6 +305,49 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 20:86:12](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A86%3A12%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/فإذا جاء وعد - 17-5#Teks ayat|Al-Isra 17:5]]
+  - Bentuk ayat: `وَعْدُ`
+  - Makna pada ayat: janji (waktu)
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 17:5:3](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A5%3A3%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/فإذا جاء وعد - 17-5#Teks ayat|Al-Isra 17:5]]
+  - Bentuk ayat: `وَعْدًا`
+  - Makna pada ayat: janji/ketetapan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 17:5:16](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A5%3A16%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/إن أحسنتم أحسنتم - 17-7#Teks ayat|Al-Isra 17:7]]
+  - Bentuk ayat: `وَعْدُ`
+  - Makna pada ayat: janji
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 17:7:10](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A7%3A10%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وقلنا من بعده - 17-104#Teks ayat|Al-Isra 17:104]]
+  - Bentuk ayat: `وَعْدُ`
+  - Makna pada ayat: janji
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 17:104:10](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A104%3A10%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ويقولون سبحان ربنا - 17-108#Teks ayat|Al-Isra 17:108]]
+  - Bentuk ayat: `وَعْدُ`
+  - Makna pada ayat: janji
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 17:108:6](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A108%3A6%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وكذلك أعثرنا عليهم - 18-21#Teks ayat|Al-Kahf 18:21]]
+  - Bentuk ayat: `وَعْدَ`
+  - Makna pada ayat: janji
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 18:21:6](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A21%3A6%29)
 
 ## Pertanyaan terbuka
 

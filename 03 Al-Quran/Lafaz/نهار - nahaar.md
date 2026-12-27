@@ -36,6 +36,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قل من يكلؤكم - 21-42#Teks ayat|Al-Anbiya 21:42]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ذلك بأن الله - 22-61#Teks ayat|Al-Hajj 22:61]]"
   - "[[03 Al-Quran/Ayat/020 Taha/فاصبر على ما - 20-130#Teks ayat|Taha 20:130]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وجعلنا الليل والنهار - 17-12#Teks ayat|Al-Isra 17:12]]"
 cssclasses:
   - arabic-note
 ---
@@ -352,6 +353,22 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 20:130:18](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A130%3A18%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وجعلنا الليل والنهار - 17-12#Teks ayat|Al-Isra 17:12]]
+  - Bentuk ayat: `وَالنَّهَارَ`
+  - Makna pada ayat: dan siang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 17:12:3](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A12%3A3%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وجعلنا الليل والنهار - 17-12#Teks ayat|Al-Isra 17:12]]
+  - Bentuk ayat: `النَّهَارِ`
+  - Makna pada ayat: siang
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 17:12:10](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A12%3A10%29)
 
 ## Pertanyaan terbuka
 

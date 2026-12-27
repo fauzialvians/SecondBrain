@@ -7,6 +7,7 @@ meaning: "mendermakan"
 occurrences:
   - "[[03 Al-Quran/Ayat/092 Al-Layl/الذي يؤتي ماله - 92-18#Teks ayat|Al-Layl 92:18]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/إن الذين يبايعونك - 48-10#Teks ayat|Al-Fath 48:10]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/فعسى ربي أن - 18-40#Teks ayat|Al-Kahf 18:40]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `REM – prefixed resumption particle ; FUT – prefixed future particle sa ; V – 3rd person masculine singular (form IV) imperfect verb ; PRON – 3rd person masculine singular object pronoun ; الفاء استئنافية ; حرف استقبال ; فعل مضارع والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 48:10:23](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A10%3A23%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/فعسى ربي أن - 18-40#Teks ayat|Al-Kahf 18:40]]
+  - Bentuk ayat: `يُؤْتِيَنِ`
+  - Makna pada ayat: memberikan kepadaku
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb, subjunctive mood ; PRON – 1st person singular object pronoun ; فعل مضارع منصوب والياء المحذوفة ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb, subjunctive mood ; PRON – 1st person singular object pronoun ; فعل مضارع منصوب والياء المحذوفة ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 18:40:4](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A40%3A4%29)
 
 ## Pertanyaan terbuka
 

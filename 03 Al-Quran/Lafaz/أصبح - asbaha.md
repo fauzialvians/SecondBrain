@@ -9,6 +9,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وأصبح فؤاد أم - 28-10#Teks ayat|Al-Qasas 28:10]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فأصبح في المدينة - 28-18#Teks ayat|Al-Qasas 28:18]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وأصبح الذين تمنوا - 28-82#Teks ayat|Al-Qasas 28:82]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وأحيط بثمره فأصبح - 18-42#Teks ayat|Al-Kahf 18:42]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/واضرب لهم مثل - 18-45#Teks ayat|Al-Kahf 18:45]]"
 cssclasses:
   - arabic-note
 ---
@@ -67,6 +69,22 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form IV) perfect verb ; الواو عاطفة ; فعل ماض من اخوات «كان»`
   - Sumber: [QAC 28:82:1](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A82%3A1%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وأحيط بثمره فأصبح - 18-42#Teks ayat|Al-Kahf 18:42]]
+  - Bentuk ayat: `فَأَصْبَحَ`
+  - Makna pada ayat: maka jadilah dia
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular (form IV) perfect verb ; الفاء استئنافية ; فعل ماض من اخوات «كان»
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular (form IV) perfect verb ; الفاء استئنافية ; فعل ماض من اخوات «كان»`
+  - Sumber: [QAC 18:42:3](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A42%3A3%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/واضرب لهم مثل - 18-45#Teks ayat|Al-Kahf 18:45]]
+  - Bentuk ayat: `فَأَصْبَحَ`
+  - Makna pada ayat: maka/lalu ia menjadi
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular (form IV) perfect verb ; الفاء استئنافية ; فعل ماض من اخوات «كان»
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular (form IV) perfect verb ; الفاء استئنافية ; فعل ماض من اخوات «كان»`
+  - Sumber: [QAC 18:45:14](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A45%3A14%29)
 
 ## Pertanyaan terbuka
 

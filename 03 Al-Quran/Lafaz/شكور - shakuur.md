@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/035 Fatir/ليوفيهم أجورهم ويزيدهم - 35-30#Teks ayat|Fatir 35:30]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/وقالوا الحمد لله - 35-34#Teks ayat|Fatir 35:34]]"
   - "[[03 Al-Quran/Ayat/031 Luqman/ألم تر أن - 31-31#Teks ayat|Luqman 31:31]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ذرية من حملنا - 17-3#Teks ayat|Al-Isra 17:3]]"
 cssclasses:
   - arabic-note
 ---
@@ -104,6 +105,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
   - Sumber: [QAC 31:31:19](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A31%3A19%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ذرية من حملنا - 17-3#Teks ayat|Al-Isra 17:3]]
+  - Bentuk ayat: `شَكُورًا`
+  - Makna pada ayat: banyak bersyukur
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 17:3:9](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A3%3A9%29)
 
 ## Pertanyaan terbuka
 

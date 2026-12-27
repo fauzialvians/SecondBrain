@@ -31,6 +31,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/ولقد أنزلنا إليكم - 24-34#Teks ayat|An-Nur 24:34]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/الله نور السماوات - 24-35#Teks ayat|An-Nur 24:35]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/يا أيها الناس ضرب - 22-73#Teks ayat|Al-Hajj 22:73]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ولقد صرفنا للناس - 17-89#Teks ayat|Al-Isra 17:89]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/واضرب لهم مثلا - 18-32#Teks ayat|Al-Kahf 18:32]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/واضرب لهم مثل - 18-45#Teks ayat|Al-Kahf 18:45]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/ولقد صرفنا في - 18-54#Teks ayat|Al-Kahf 18:54]]"
 cssclasses:
   - arabic-note
 ---
@@ -305,6 +309,37 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 22:73:4](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A73%3A4%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ولقد صرفنا للناس - 17-89#Teks ayat|Al-Isra 17:89]]
+  - Bentuk ayat: `مَثَلٍ`
+  - Makna pada ayat: perumpamaan
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 17:89:9](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A89%3A9%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/واضرب لهم مثلا - 18-32#Teks ayat|Al-Kahf 18:32]]
+  - Bentuk ayat: `مَّثَلًا`
+  - Makna pada ayat: perumpamaan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 18:32:3](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A32%3A3%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/واضرب لهم مثل - 18-45#Teks ayat|Al-Kahf 18:45]]
+  - Bentuk ayat: `مَّثَلَ`
+  - Makna pada ayat: perumpamaan
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 18:45:3](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A45%3A3%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/ولقد صرفنا في - 18-54#Teks ayat|Al-Kahf 18:54]]
+  - Bentuk ayat: `مَثَلٍ ۚ`
+  - Makna pada ayat: perumpamaan
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 18:54:9](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A54%3A9%29)
 
 ## Pertanyaan terbuka
 

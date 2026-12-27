@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "Kami wafatkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/فإما نذهبن بك - 43-41#Teks ayat|Az-Zukhruf 43:41]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ولئن شئنا لنذهبن - 17-86#Teks ayat|Al-Isra 17:86]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `V – 1st person plural imperfect verb ; EMPH – emphatic suffix nūn ; فعل مضارع والنون للتوكيد`
   - Sumber: [QAC 43:41:2](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A41%3A2%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ولئن شئنا لنذهبن - 17-86#Teks ayat|Al-Isra 17:86]]
+  - Bentuk ayat: `لَنَذْهَبَنَّ`
+  - Makna pada ayat: sungguh Kami akan hilangkan
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; V – 1st person plural imperfect verb ; EMPH – emphatic suffix nūn ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد
+  - Imbuhan: `لَ` (penanda taukid), `نَّ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 1st person plural imperfect verb ; EMPH – emphatic suffix nūn ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد`
+  - Sumber: [QAC 17:86:3](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A86%3A3%29)
 
 ## Pertanyaan terbuka
 

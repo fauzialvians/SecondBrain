@@ -7,6 +7,7 @@ meaning: "berilah rahmat"
 occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/إنه كان فريق - 23-109#Teks ayat|Al-Mu'minun 23:109]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/وقل رب اغفر - 23-118#Teks ayat|Al-Mu'minun 23:118]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/واخفض لهما جناح - 17-24#Teks ayat|Al-Isra 17:24]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,15 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; الواو عاطفة ; فعل أمر`
   - Sumber: [QAC 23:118:4](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A118%3A4%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/واخفض لهما جناح - 17-24#Teks ayat|Al-Isra 17:24]]
+  - Bentuk ayat: `ارْحَمْهُمَا`
+  - Makna pada ayat: kasihanilah keduanya
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; PRON – 3rd person dual object pronoun ; فعل أمر والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُمَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; PRON – 3rd person dual object pronoun ; فعل أمر والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 17:24:9](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A24%3A9%29)
 
 ## Pertanyaan terbuka
 

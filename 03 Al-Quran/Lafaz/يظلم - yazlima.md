@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/أولم يسيروا في - 30-9#Teks ayat|Ar-Rum 30:9]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/فكلا أخذنا بذنبه - 29-40#Teks ayat|Al-Ankabut 29:40]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/فقد كذبوكم بما - 25-19#Teks ayat|Al-Furqan 25:19]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/ووضع الكتاب فترى - 18-49#Teks ayat|Al-Kahf 18:49]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
   - Sumber: [QAC 25:19:11](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A19%3A11%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/ووضع الكتاب فترى - 18-49#Teks ayat|Al-Kahf 18:49]]
+  - Bentuk ayat: `يَظْلِمُ`
+  - Makna pada ayat: menganiaya
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 18:49:25](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A49%3A25%29)
 
 ## Pertanyaan terbuka
 

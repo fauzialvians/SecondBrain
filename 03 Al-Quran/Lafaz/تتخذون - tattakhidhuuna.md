@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kamu menjadikan"
 occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وتتخذون مصانع لعلكم - 26-129#Teks ayat|Ash-Shu'ara 26:129]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وإذ قلنا للملائكة - 18-50#Teks ayat|Al-Kahf 18:50]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,15 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 26:129:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A129%3A1%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وإذ قلنا للملائكة - 18-50#Teks ayat|Al-Kahf 18:50]]
+  - Bentuk ayat: `أَفَتَتَّخِذُونَهُ`
+  - Makna pada ayat: patutkah kamu mengambil dia
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; V – 2nd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; الهمزة همزة استفهام ; الفاء زائدة ; فعل مضارع والواو ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `أَ` (segmen QAC INTG), `فَ` (segmen QAC SUP), `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; V – 2nd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; الهمزة همزة استفهام ; الفاء زائدة ; فعل مضارع والواو ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 18:50:16](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A50%3A16%29)
 
 ## Pertanyaan terbuka
 

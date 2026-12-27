@@ -83,6 +83,16 @@ occurrences:
   - "[[03 Al-Quran/Ayat/019 Maryam/وأعتزلكم وما تدعون - 19-48#Teks ayat|Maryam 19:48]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/فلما اعتزلهم وما - 19-49#Teks ayat|Maryam 19:49]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/واتخذوا من دون - 19-81#Teks ayat|Maryam 19:81]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وآتينا موسى الكتاب - 17-2#Teks ayat|Al-Isra 17:2]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/قل ادعوا الذين - 17-56#Teks ayat|Al-Isra 17:56]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ومن يهد الله - 17-97#Teks ayat|Al-Isra 17:97]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وربطنا على قلوبهم - 18-14#Teks ayat|Al-Kahf 18:14]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/هؤلاء قومنا اتخذوا - 18-15#Teks ayat|Al-Kahf 18:15]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/قل الله أعلم - 18-26#Teks ayat|Al-Kahf 18:26]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/واتل ما أوحي - 18-27#Teks ayat|Al-Kahf 18:27]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/ولم تكن له - 18-43#Teks ayat|Al-Kahf 18:43]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وإذ قلنا للملائكة - 18-50#Teks ayat|Al-Kahf 18:50]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وربك الغفور ذو - 18-58#Teks ayat|Al-Kahf 18:58]]"
 cssclasses:
   - arabic-note
 ---
@@ -721,6 +731,94 @@ cssclasses:
   - Fungsi gramatikal: N – genitive noun ; اسم مجرور
   - Morfologi QAC: `N – genitive noun ; اسم مجرور`
   - Sumber: [QAC 19:81:3](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A81%3A3%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وآتينا موسى الكتاب - 17-2#Teks ayat|Al-Isra 17:2]]
+  - Bentuk ayat: `دُونِي`
+  - Makna pada ayat: selain Aku
+  - Fungsi gramatikal: N – genitive noun ; PRON – 1st person singular possessive pronoun ; اسم مجرور والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 1st person singular possessive pronoun ; اسم مجرور والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 17:2:11](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A2%3A11%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/قل ادعوا الذين - 17-56#Teks ayat|Al-Isra 17:56]]
+  - Bentuk ayat: `دُونِهِ`
+  - Makna pada ayat: selain Dia
+  - Fungsi gramatikal: N – genitive noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 17:56:6](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A56%3A6%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ومن يهد الله - 17-97#Teks ayat|Al-Isra 17:97]]
+  - Bentuk ayat: `دُونِهِ ۖ`
+  - Makna pada ayat: selain Dia
+  - Fungsi gramatikal: N – genitive noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 17:97:13](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A97%3A13%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وربطنا على قلوبهم - 18-14#Teks ayat|Al-Kahf 18:14]]
+  - Bentuk ayat: `دُونِهِ`
+  - Makna pada ayat: selain Dia
+  - Fungsi gramatikal: N – genitive noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 18:14:14](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A14%3A14%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/هؤلاء قومنا اتخذوا - 18-15#Teks ayat|Al-Kahf 18:15]]
+  - Bentuk ayat: `دُونِهِ`
+  - Makna pada ayat: selain Dia
+  - Fungsi gramatikal: N – genitive noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 18:15:5](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A15%3A5%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/قل الله أعلم - 18-26#Teks ayat|Al-Kahf 18:26]]
+  - Bentuk ayat: `دُونِهِ`
+  - Makna pada ayat: selain Dia
+  - Fungsi gramatikal: N – genitive noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 18:26:16](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A26%3A16%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/واتل ما أوحي - 18-27#Teks ayat|Al-Kahf 18:27]]
+  - Bentuk ayat: `دُونِهِ`
+  - Makna pada ayat: selain-Nya
+  - Fungsi gramatikal: N – genitive noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 18:27:14](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A27%3A14%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/ولم تكن له - 18-43#Teks ayat|Al-Kahf 18:43]]
+  - Bentuk ayat: `دُونِ`
+  - Makna pada ayat: selain
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 18:43:7](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A43%3A7%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وإذ قلنا للملائكة - 18-50#Teks ayat|Al-Kahf 18:50]]
+  - Bentuk ayat: `دُونِي`
+  - Makna pada ayat: selainKU
+  - Fungsi gramatikal: N – genitive noun ; PRON – 1st person singular possessive pronoun ; اسم مجرور والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 1st person singular possessive pronoun ; اسم مجرور والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 18:50:20](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A50%3A20%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وربك الغفور ذو - 18-58#Teks ayat|Al-Kahf 18:58]]
+  - Bentuk ayat: `دُونِهِ`
+  - Makna pada ayat: selain-Nya
+  - Fungsi gramatikal: N – genitive noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 18:58:18](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A58%3A18%29)
 
 ## Pertanyaan terbuka
 

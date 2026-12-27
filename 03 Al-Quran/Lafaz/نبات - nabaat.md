@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/071 Nuh/والله أنبتكم من - 71-17#Teks ayat|Nuh 71:17]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/اعلموا أنما الحياة - 57-20#Teks ayat|Al-Hadid 57:20]]"
   - "[[03 Al-Quran/Ayat/020 Taha/الذي جعل لكم - 20-53#Teks ayat|Taha 20:53]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/واضرب لهم مثل - 18-45#Teks ayat|Al-Kahf 18:45]]"
 cssclasses:
   - arabic-note
 ---
@@ -70,6 +71,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 20:53:18](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A53%3A18%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/واضرب لهم مثل - 18-45#Teks ayat|Al-Kahf 18:45]]
+  - Bentuk ayat: `نَبَاتُ`
+  - Makna pada ayat: tumbuh-tumbuhan
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 18:45:12](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A45%3A12%29)
 
 ## Pertanyaan terbuka
 

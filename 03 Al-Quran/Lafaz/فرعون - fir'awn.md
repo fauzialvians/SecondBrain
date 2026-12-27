@@ -49,6 +49,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/فتولى فرعون فجمع - 20-60#Teks ayat|Taha 20:60]]"
   - "[[03 Al-Quran/Ayat/020 Taha/فأتبعهم فرعون بجنوده - 20-78#Teks ayat|Taha 20:78]]"
   - "[[03 Al-Quran/Ayat/020 Taha/وأضل فرعون قومه - 20-79#Teks ayat|Taha 20:79]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ولقد آتينا موسى - 17-101#Teks ayat|Al-Isra 17:101]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/قال لقد علمت - 17-102#Teks ayat|Al-Isra 17:102]]"
 cssclasses:
   - arabic-note
 ---
@@ -413,6 +415,21 @@ cssclasses:
   - Fungsi gramatikal: PN – nominative masculine proper noun → Pharaoh ; اسم علم مرفوع
   - Morfologi QAC: `PN – nominative masculine proper noun → Pharaoh ; اسم علم مرفوع`
   - Sumber: [QAC 20:79:2](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A79%3A2%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ولقد آتينا موسى - 17-101#Teks ayat|Al-Isra 17:101]]
+  - Bentuk ayat: `فِرْعَوْنُ`
+  - Makna pada ayat: Fir'aun
+  - Fungsi gramatikal: PN – nominative masculine proper noun → Pharaoh ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative masculine proper noun → Pharaoh ; اسم علم مرفوع`
+  - Sumber: [QAC 17:101:14](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A101%3A14%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/قال لقد علمت - 17-102#Teks ayat|Al-Isra 17:102]]
+  - Bentuk ayat: `يَا فِرْعَوْنُ`
+  - Makna pada ayat: hai fir'aun
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; PN – nominative masculine proper noun → Pharaoh ; أداة نداء ; اسم علم مرفوع
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; PN – nominative masculine proper noun → Pharaoh ; أداة نداء ; اسم علم مرفوع`
+  - Sumber: [QAC 17:102:14](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A102%3A14%29)
 
 ## Pertanyaan terbuka
 

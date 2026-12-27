@@ -143,6 +143,30 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/ويسألونك عن الجبال - 20-105#Teks ayat|Taha 20:105]]"
   - "[[03 Al-Quran/Ayat/020 Taha/فتعالى الله الملك - 20-114#Teks ayat|Taha 20:114]]"
   - "[[03 Al-Quran/Ayat/020 Taha/قل كل متربص - 20-135#Teks ayat|Taha 20:135]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وقضى ربك ألا - 17-23#Teks ayat|Al-Isra 17:23]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/واخفض لهما جناح - 17-24#Teks ayat|Al-Isra 17:24]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وإما تعرضن عنهم - 17-28#Teks ayat|Al-Isra 17:28]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/قل لو كان - 17-42#Teks ayat|Al-Isra 17:42]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/قل كونوا حجارة - 17-50#Teks ayat|Al-Isra 17:50]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/أو خلقا مما - 17-51#Teks ayat|Al-Isra 17:51]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وقل لعبادي يقولوا - 17-53#Teks ayat|Al-Isra 17:53]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/قل ادعوا الذين - 17-56#Teks ayat|Al-Isra 17:56]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وقل رب أدخلني - 17-80#Teks ayat|Al-Isra 17:80]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وقل جاء الحق - 17-81#Teks ayat|Al-Isra 17:81]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/قل كل يعمل - 17-84#Teks ayat|Al-Isra 17:84]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ويسألونك عن الروح - 17-85#Teks ayat|Al-Isra 17:85]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/قل لئن اجتمعت - 17-88#Teks ayat|Al-Isra 17:88]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/أو يكون لك - 17-93#Teks ayat|Al-Isra 17:93]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/قل لو كان - 17-95#Teks ayat|Al-Isra 17:95]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/قل كفى بالله - 17-96#Teks ayat|Al-Isra 17:96]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/قل لو أنتم - 17-100#Teks ayat|Al-Isra 17:100]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/قل آمنوا به - 17-107#Teks ayat|Al-Isra 17:107]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/قل ادعوا الله - 17-110#Teks ayat|Al-Isra 17:110]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وقل الحمد لله - 17-111#Teks ayat|Al-Isra 17:111]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/سيقولون ثلاثة رابعهم - 18-22#Teks ayat|Al-Kahf 18:22]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/إلا أن يشاء - 18-24#Teks ayat|Al-Kahf 18:24]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/قل الله أعلم - 18-26#Teks ayat|Al-Kahf 18:26]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وقل الحق من - 18-29#Teks ayat|Al-Kahf 18:29]]"
 cssclasses:
   - arabic-note
 ---
@@ -1167,6 +1191,190 @@ cssclasses:
   - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
   - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
   - Sumber: [QAC 20:135:1](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A135%3A1%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وقضى ربك ألا - 17-23#Teks ayat|Al-Isra 17:23]]
+  - Bentuk ayat: `وَقُل`
+  - Makna pada ayat: dan berkatalah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; الواو عاطفة ; فعل أمر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; الواو عاطفة ; فعل أمر`
+  - Sumber: [QAC 17:23:22](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A23%3A22%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/واخفض لهما جناح - 17-24#Teks ayat|Al-Isra 17:24]]
+  - Bentuk ayat: `وَقُل`
+  - Makna pada ayat: dan ucapkanlah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; الواو عاطفة ; فعل أمر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; الواو عاطفة ; فعل أمر`
+  - Sumber: [QAC 17:24:7](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A24%3A7%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وإما تعرضن عنهم - 17-28#Teks ayat|Al-Isra 17:28]]
+  - Bentuk ayat: `فَقُل`
+  - Makna pada ayat: maka katakanlah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine singular imperative verb ; الفاء استئنافية ; فعل أمر
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular imperative verb ; الفاء استئنافية ; فعل أمر`
+  - Sumber: [QAC 17:28:9](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A28%3A9%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/قل لو كان - 17-42#Teks ayat|Al-Isra 17:42]]
+  - Bentuk ayat: `قُل`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 17:42:1](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A42%3A1%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/قل كونوا حجارة - 17-50#Teks ayat|Al-Isra 17:50]]
+  - Bentuk ayat: `۞ قُلْ`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 17:50:1](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A50%3A1%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/أو خلقا مما - 17-51#Teks ayat|Al-Isra 17:51]]
+  - Bentuk ayat: `قُلِ`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 17:51:10](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A51%3A10%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/أو خلقا مما - 17-51#Teks ayat|Al-Isra 17:51]]
+  - Bentuk ayat: `قُلْ`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 17:51:21](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A51%3A21%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وقل لعبادي يقولوا - 17-53#Teks ayat|Al-Isra 17:53]]
+  - Bentuk ayat: `وَقُل`
+  - Makna pada ayat: dan katakanlah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; الواو عاطفة ; فعل أمر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; الواو عاطفة ; فعل أمر`
+  - Sumber: [QAC 17:53:1](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A53%3A1%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/قل ادعوا الذين - 17-56#Teks ayat|Al-Isra 17:56]]
+  - Bentuk ayat: `قُلِ`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 17:56:1](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A56%3A1%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وقل رب أدخلني - 17-80#Teks ayat|Al-Isra 17:80]]
+  - Bentuk ayat: `وَقُل`
+  - Makna pada ayat: dan katakanlah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; الواو عاطفة ; فعل أمر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; الواو عاطفة ; فعل أمر`
+  - Sumber: [QAC 17:80:1](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A80%3A1%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وقل جاء الحق - 17-81#Teks ayat|Al-Isra 17:81]]
+  - Bentuk ayat: `وَقُلْ`
+  - Makna pada ayat: dan katakanlah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; الواو عاطفة ; فعل أمر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; الواو عاطفة ; فعل أمر`
+  - Sumber: [QAC 17:81:1](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A81%3A1%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/قل كل يعمل - 17-84#Teks ayat|Al-Isra 17:84]]
+  - Bentuk ayat: `قُلْ`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 17:84:1](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A84%3A1%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ويسألونك عن الروح - 17-85#Teks ayat|Al-Isra 17:85]]
+  - Bentuk ayat: `قُلِ`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 17:85:4](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A85%3A4%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/قل لئن اجتمعت - 17-88#Teks ayat|Al-Isra 17:88]]
+  - Bentuk ayat: `قُل`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 17:88:1](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A88%3A1%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/أو يكون لك - 17-93#Teks ayat|Al-Isra 17:93]]
+  - Bentuk ayat: `قُلْ`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 17:93:19](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A93%3A19%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/قل لو كان - 17-95#Teks ayat|Al-Isra 17:95]]
+  - Bentuk ayat: `قُل`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 17:95:1](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A95%3A1%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/قل كفى بالله - 17-96#Teks ayat|Al-Isra 17:96]]
+  - Bentuk ayat: `قُلْ`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 17:96:1](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A96%3A1%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/قل لو أنتم - 17-100#Teks ayat|Al-Isra 17:100]]
+  - Bentuk ayat: `قُل`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 17:100:1](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A100%3A1%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/قل آمنوا به - 17-107#Teks ayat|Al-Isra 17:107]]
+  - Bentuk ayat: `قُلْ`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 17:107:1](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A107%3A1%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/قل ادعوا الله - 17-110#Teks ayat|Al-Isra 17:110]]
+  - Bentuk ayat: `قُلِ`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 17:110:1](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A110%3A1%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وقل الحمد لله - 17-111#Teks ayat|Al-Isra 17:111]]
+  - Bentuk ayat: `وَقُلِ`
+  - Makna pada ayat: dan katakanlah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; الواو عاطفة ; فعل أمر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; الواو عاطفة ; فعل أمر`
+  - Sumber: [QAC 17:111:1](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A111%3A1%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/سيقولون ثلاثة رابعهم - 18-22#Teks ayat|Al-Kahf 18:22]]
+  - Bentuk ayat: `قُل`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 18:22:15](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A22%3A15%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/إلا أن يشاء - 18-24#Teks ayat|Al-Kahf 18:24]]
+  - Bentuk ayat: `وَقُلْ`
+  - Makna pada ayat: dan katakanlah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; الواو عاطفة ; فعل أمر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; الواو عاطفة ; فعل أمر`
+  - Sumber: [QAC 18:24:9](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A24%3A9%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/قل الله أعلم - 18-26#Teks ayat|Al-Kahf 18:26]]
+  - Bentuk ayat: `قُلِ`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 18:26:1](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A26%3A1%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وقل الحق من - 18-29#Teks ayat|Al-Kahf 18:29]]
+  - Bentuk ayat: `وَقُلِ`
+  - Makna pada ayat: dan katakanlah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; الواو عاطفة ; فعل أمر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; الواو عاطفة ; فعل أمر`
+  - Sumber: [QAC 18:29:1](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A29%3A1%29)
 
 ## Pertanyaan terbuka
 

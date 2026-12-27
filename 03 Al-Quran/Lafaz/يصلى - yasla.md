@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/084 Al-Inshiqaq/ويصلى سعيرا - 84-12#Teks ayat|Al-Inshiqaq 84:12]]"
   - "[[03 Al-Quran/Ayat/087 Al-Ala/الذي يصلى النار - 87-12#Teks ayat|Al-A'la 87:12]]"
   - "[[03 Al-Quran/Ayat/092 Al-Layl/لا يصلاها إلا - 92-15#Teks ayat|Al-Layl 92:15]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/من كان يريد - 17-18#Teks ayat|Al-Isra 17:18]]"
 cssclasses:
   - arabic-note
 ---
@@ -69,6 +70,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; PRON – 3rd person feminine singular object pronoun ; فعل مضارع و«ها» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 92:15:2](https://corpus.quran.com/wordmorphology.jsp?location=%2892%3A15%3A2%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/من كان يريد - 17-18#Teks ayat|Al-Isra 17:18]]
+  - Bentuk ayat: `يَصْلَاهَا`
+  - Makna pada ayat: dia memasukinya
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, subjunctive mood ; PRON – 3rd person feminine singular object pronoun ; فعل مضارع منصوب و«ها» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, subjunctive mood ; PRON – 3rd person feminine singular object pronoun ; فعل مضارع منصوب و«ها» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 17:18:16](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A18%3A16%29)
 
 ## Pertanyaan terbuka
 

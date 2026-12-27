@@ -6,6 +6,8 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "pembunuhan"
 occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/قل لن ينفعكم - 33-16#Teks ayat|Al-Ahzab 33:16]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ولا تقتلوا أولادكم - 17-31#Teks ayat|Al-Isra 17:31]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ولا تقتلوا النفس - 17-33#Teks ayat|Al-Isra 17:33]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +42,23 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine verbal noun ; اسم مجرور`
   - Sumber: [QAC 33:16:10](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A16%3A10%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ولا تقتلوا أولادكم - 17-31#Teks ayat|Al-Isra 17:31]]
+  - Bentuk ayat: `قَتْلَهُمْ`
+  - Makna pada ayat: membunuh mereka
+  - Fungsi gramatikal: N – accusative masculine verbal noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine verbal noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 17:31:10](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A31%3A10%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ولا تقتلوا النفس - 17-33#Teks ayat|Al-Isra 17:33]]
+  - Bentuk ayat: `الْقَتْلِ ۖ`
+  - Makna pada ayat: pembunuhan
+  - Fungsi gramatikal: N – genitive masculine verbal noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine verbal noun ; اسم مجرور`
+  - Sumber: [QAC 17:33:19](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A33%3A19%29)
 
 ## Pertanyaan terbuka
 

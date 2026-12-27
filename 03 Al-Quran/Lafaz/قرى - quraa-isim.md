@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وكذلك أوحينا إليك - 42-7#Teks ayat|Ash-Shuraa 42:7]]"
   - "[[03 Al-Quran/Ayat/034 Saba/وجعلنا بينهم وبين - 34-18#Teks ayat|Saba 34:18]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وما كان ربك - 28-59#Teks ayat|Al-Qasas 28:59]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وتلك القرى أهلكناهم - 18-59#Teks ayat|Al-Kahf 18:59]]"
 cssclasses:
   - arabic-note
 ---
@@ -85,6 +86,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive plural noun ; اسم مجرور`
   - Sumber: [QAC 28:59:17](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A59%3A17%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وتلك القرى أهلكناهم - 18-59#Teks ayat|Al-Kahf 18:59]]
+  - Bentuk ayat: `الْقُرَىٰ`
+  - Makna pada ayat: negeri
+  - Fungsi gramatikal: N – nominative plural noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative plural noun ; اسم مرفوع`
+  - Sumber: [QAC 18:59:2](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A59%3A2%29)
 
 ## Pertanyaan terbuka
 

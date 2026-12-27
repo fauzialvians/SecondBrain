@@ -42,6 +42,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/قل لو كان - 18-109#Teks ayat|Al-Kahf 18:109]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/قل إنما أنا - 18-110#Teks ayat|Al-Kahf 18:110]]"
   - "[[03 Al-Quran/Ayat/020 Taha/فلنأتينك بسحر مثله - 20-58#Teks ayat|Taha 20:58]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/قل لئن اجتمعت - 17-88#Teks ayat|Al-Isra 17:88]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/أولم يروا أن - 17-99#Teks ayat|Al-Isra 17:99]]"
 cssclasses:
   - arabic-note
 ---
@@ -380,6 +382,32 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 20:58:3](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A58%3A3%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/قل لئن اجتمعت - 17-88#Teks ayat|Al-Isra 17:88]]
+  - Bentuk ayat: `بِمِثْلِ`
+  - Makna pada ayat: dengan yang serupa
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 17:88:9](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A88%3A9%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/قل لئن اجتمعت - 17-88#Teks ayat|Al-Isra 17:88]]
+  - Bentuk ayat: `بِمِثْلِهِ`
+  - Makna pada ayat: dengan yang serupa
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِ` (huruf jar prefiks), `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 17:88:14](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A88%3A14%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/أولم يروا أن - 17-99#Teks ayat|Al-Isra 17:99]]
+  - Bentuk ayat: `مِثْلَهُمْ`
+  - Makna pada ayat: serupa dengan mereka
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 17:99:13](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A99%3A13%29)
 
 ## Pertanyaan terbuka
 

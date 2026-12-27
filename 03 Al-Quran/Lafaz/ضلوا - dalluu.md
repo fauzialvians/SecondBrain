@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/انظر كيف ضربوا - 25-9#Teks ayat|Al-Furqan 25:9]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/ويوم يحشرهم وما - 25-17#Teks ayat|Al-Furqan 25:17]]"
   - "[[03 Al-Quran/Ayat/020 Taha/قال يا هارون ما - 20-92#Teks ayat|Taha 20:92]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/انظر كيف ضربوا - 17-48#Teks ayat|Al-Isra 17:48]]"
 cssclasses:
   - arabic-note
 ---
@@ -76,6 +77,14 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 20:92:7](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A92%3A7%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/انظر كيف ضربوا - 17-48#Teks ayat|Al-Isra 17:48]]
+  - Bentuk ayat: `فَضَلُّوا`
+  - Makna pada ayat: maka mereka tersesat
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `فَ` (segmen QAC REM), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 17:48:6](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A48%3A6%29)
 
 ## Pertanyaan terbuka
 

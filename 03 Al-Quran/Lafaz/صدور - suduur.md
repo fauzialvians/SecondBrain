@@ -24,6 +24,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وربك يعلم ما - 28-69#Teks ayat|Al-Qasas 28:69]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ومن الناس من - 29-10#Teks ayat|Al-Ankabut 29:10]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/أفلم يسيروا في - 22-46#Teks ayat|Al-Hajj 22:46]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/أو خلقا مما - 17-51#Teks ayat|Al-Isra 17:51]]"
 cssclasses:
   - arabic-note
 ---
@@ -207,6 +208,15 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
   - Sumber: [QAC 22:46:23](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A46%3A23%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/أو خلقا مما - 17-51#Teks ayat|Al-Isra 17:51]]
+  - Bentuk ayat: `صُدُورِكُمْ ۚ`
+  - Makna pada ayat: dadamu/menurut fikiranmu
+  - Fungsi gramatikal: N – genitive masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 17:51:6](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A51%3A6%29)
 
 ## Pertanyaan terbuka
 

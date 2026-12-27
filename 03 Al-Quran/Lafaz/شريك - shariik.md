@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "sekutu"
 occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/الذي له ملك - 25-2#Teks ayat|Al-Furqan 25:2]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وقل الحمد لله - 17-111#Teks ayat|Al-Isra 17:111]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 25:2:12](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A2%3A12%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وقل الحمد لله - 17-111#Teks ayat|Al-Isra 17:111]]
+  - Bentuk ayat: `شَرِيكٌ`
+  - Makna pada ayat: sekutu
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 17:111:11](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A111%3A11%29)
 
 ## Pertanyaan terbuka
 

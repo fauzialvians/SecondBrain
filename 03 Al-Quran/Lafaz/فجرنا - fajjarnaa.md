@@ -7,6 +7,7 @@ meaning: "Kami membuat air menyembur"
 occurrences:
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/وفجرنا الأرض عيونا - 54-12#Teks ayat|Al-Qamar 54:12]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/وجعلنا فيها جنات - 36-34#Teks ayat|Ya-Sin 36:34]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/كلتا الجنتين آتت - 18-33#Teks ayat|Al-Kahf 18:33]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural (form II) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 36:34:7](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A34%3A7%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/كلتا الجنتين آتت - 18-33#Teks ayat|Al-Kahf 18:33]]
+  - Bentuk ayat: `وَفَجَّرْنَا`
+  - Makna pada ayat: dan Kami pancarkan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person plural (form II) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural (form II) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 18:33:9](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A33%3A9%29)
 
 ## Pertanyaan terbuka
 

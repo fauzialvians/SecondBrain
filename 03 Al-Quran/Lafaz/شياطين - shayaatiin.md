@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ومن الشياطين من - 21-82#Teks ayat|Al-Anbiya 21:82]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/فوربك لنحشرنهم والشياطين - 19-68#Teks ayat|Maryam 19:68]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/ألم تر أنا - 19-83#Teks ayat|Maryam 19:83]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/إن المبذرين كانوا - 17-27#Teks ayat|Al-Isra 17:27]]"
 cssclasses:
   - arabic-note
 ---
@@ -113,6 +114,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `PN – accusative masculine plural proper noun → Satan ; اسم علم منصوب`
   - Sumber: [QAC 19:83:5](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A83%3A5%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/إن المبذرين كانوا - 17-27#Teks ayat|Al-Isra 17:27]]
+  - Bentuk ayat: `الشَّيَاطِينِ ۖ`
+  - Makna pada ayat: syaitan
+  - Fungsi gramatikal: PN – genitive masculine plural proper noun → Satan ; اسم علم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `PN – genitive masculine plural proper noun → Satan ; اسم علم مجرور`
+  - Sumber: [QAC 17:27:5](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A27%3A5%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "fasik"
 occurrences:
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/وأما الذين فسقوا - 32-20#Teks ayat|As-Sajdah 32:20]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وإذا أردنا أن - 17-16#Teks ayat|Al-Isra 17:16]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 32:20:3](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A20%3A3%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وإذا أردنا أن - 17-16#Teks ayat|Al-Isra 17:16]]
+  - Bentuk ayat: `فَفَسَقُوا`
+  - Makna pada ayat: maka/tetapi mereka durhaka
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `فَ` (segmen QAC REM), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 17:16:8](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A16%3A8%29)
 
 ## Pertanyaan terbuka
 

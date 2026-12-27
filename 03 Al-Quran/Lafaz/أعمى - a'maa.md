@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/ليس على الأعمى - 24-61#Teks ayat|An-Nur 24:61]]"
   - "[[03 Al-Quran/Ayat/020 Taha/ومن أعرض عن - 20-124#Teks ayat|Taha 20:124]]"
   - "[[03 Al-Quran/Ayat/020 Taha/قال رب لم - 20-125#Teks ayat|Taha 20:125]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ومن كان في - 17-72#Teks ayat|Al-Isra 17:72]]"
 cssclasses:
   - arabic-note
 ---
@@ -93,6 +94,20 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 20:125:5](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A125%3A5%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ومن كان في - 17-72#Teks ayat|Al-Isra 17:72]]
+  - Bentuk ayat: `أَعْمَىٰ`
+  - Makna pada ayat: buta
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 17:72:5](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A72%3A5%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ومن كان في - 17-72#Teks ayat|Al-Isra 17:72]]
+  - Bentuk ayat: `أَعْمَىٰ`
+  - Makna pada ayat: lebih buta
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 17:72:9](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A72%3A9%29)
 
 ## Pertanyaan terbuka
 

@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها الذين آمنوا - 33-9#Teks ayat|Al-Ahzab 33:9]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ولسليمان الريح عاصفة - 21-81#Teks ayat|Al-Anbiya 21:81]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/حنفاء لله غير - 22-31#Teks ayat|Al-Hajj 22:31]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/أم أمنتم أن - 17-69#Teks ayat|Al-Isra 17:69]]"
 cssclasses:
   - arabic-note
 ---
@@ -141,6 +142,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
   - Sumber: [QAC 22:31:18](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A31%3A18%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/أم أمنتم أن - 17-69#Teks ayat|Al-Isra 17:69]]
+  - Bentuk ayat: `الرِّيحِ`
+  - Makna pada ayat: angin
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 17:69:12](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A69%3A12%29)
 
 ## Pertanyaan terbuka
 

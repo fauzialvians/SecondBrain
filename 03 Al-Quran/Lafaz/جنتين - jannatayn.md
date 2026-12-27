@@ -7,6 +7,8 @@ meaning: "dua surga"
 occurrences:
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/متكئين على فرش - 55-54#Teks ayat|Ar-Rahman 55:54]]"
   - "[[03 Al-Quran/Ayat/034 Saba/فأعرضوا فأرسلنا عليهم - 34-16#Teks ayat|Saba 34:16]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/واضرب لهم مثلا - 18-32#Teks ayat|Al-Kahf 18:32]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/كلتا الجنتين آتت - 18-33#Teks ayat|Al-Kahf 18:33]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +60,21 @@ cssclasses:
   - Fungsi gramatikal: N – nominative feminine dual noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative feminine dual noun ; اسم مرفوع`
   - Sumber: [QAC 34:16:8](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A16%3A8%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/واضرب لهم مثلا - 18-32#Teks ayat|Al-Kahf 18:32]]
+  - Bentuk ayat: `جَنَّتَيْنِ`
+  - Makna pada ayat: dua kebun
+  - Fungsi gramatikal: N – nominative feminine dual noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine dual noun ; اسم مرفوع`
+  - Sumber: [QAC 18:32:7](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A32%3A7%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/كلتا الجنتين آتت - 18-33#Teks ayat|Al-Kahf 18:33]]
+  - Bentuk ayat: `الْجَنَّتَيْنِ`
+  - Makna pada ayat: kedua kebun
+  - Fungsi gramatikal: N – nominative feminine dual noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine dual noun ; اسم مرفوع`
+  - Sumber: [QAC 18:33:2](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A33%3A2%29)
 
 ## Pertanyaan terbuka
 

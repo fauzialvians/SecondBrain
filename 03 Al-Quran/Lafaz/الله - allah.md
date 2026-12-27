@@ -767,6 +767,30 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/إنا آمنا بربنا - 20-73#Teks ayat|Taha 20:73]]"
   - "[[03 Al-Quran/Ayat/020 Taha/إنما إلهكم الله - 20-98#Teks ayat|Taha 20:98]]"
   - "[[03 Al-Quran/Ayat/020 Taha/فتعالى الله الملك - 20-114#Teks ayat|Taha 20:114]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/لا تجعل مع - 17-22#Teks ayat|Al-Isra 17:22]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ولا تقتلوا النفس - 17-33#Teks ayat|Al-Isra 17:33]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ذلك مما أوحى - 17-39#Teks ayat|Al-Isra 17:39]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/أو تسقط السماء - 17-92#Teks ayat|Al-Isra 17:92]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وما منع الناس - 17-94#Teks ayat|Al-Isra 17:94]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/قل كفى بالله - 17-96#Teks ayat|Al-Isra 17:96]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ومن يهد الله - 17-97#Teks ayat|Al-Isra 17:97]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/أولم يروا أن - 17-99#Teks ayat|Al-Isra 17:99]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/قل ادعوا الله - 17-110#Teks ayat|Al-Isra 17:110]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وقل الحمد لله - 17-111#Teks ayat|Al-Isra 17:111]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/الحمد لله الذي - 18-1#Teks ayat|Al-Kahf 18:1]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وينذر الذين قالوا - 18-4#Teks ayat|Al-Kahf 18:4]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/هؤلاء قومنا اتخذوا - 18-15#Teks ayat|Al-Kahf 18:15]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وإذ اعتزلتموهم وما - 18-16#Teks ayat|Al-Kahf 18:16]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وترى الشمس إذا - 18-17#Teks ayat|Al-Kahf 18:17]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وكذلك أعثرنا عليهم - 18-21#Teks ayat|Al-Kahf 18:21]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/إلا أن يشاء - 18-24#Teks ayat|Al-Kahf 18:24]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/قل الله أعلم - 18-26#Teks ayat|Al-Kahf 18:26]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/لكنا هو الله - 18-38#Teks ayat|Al-Kahf 18:38]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/ولولا إذ دخلت - 18-39#Teks ayat|Al-Kahf 18:39]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/ولم تكن له - 18-43#Teks ayat|Al-Kahf 18:43]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/هنالك الولاية لله - 18-44#Teks ayat|Al-Kahf 18:44]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/واضرب لهم مثل - 18-45#Teks ayat|Al-Kahf 18:45]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال ستجدني إن - 18-69#Teks ayat|Al-Kahf 18:69]]"
 cssclasses:
   - arabic-note
 ---
@@ -8557,6 +8581,194 @@ cssclasses:
   - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
   - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
   - Sumber: [QAC 20:114:2](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A114%3A2%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/لا تجعل مع - 17-22#Teks ayat|Al-Isra 17:22]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 17:22:4](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A22%3A4%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ولا تقتلوا النفس - 17-33#Teks ayat|Al-Isra 17:33]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 17:33:6](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A33%3A6%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ذلك مما أوحى - 17-39#Teks ayat|Al-Isra 17:39]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 17:39:11](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A39%3A11%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/أو تسقط السماء - 17-92#Teks ayat|Al-Isra 17:92]]
+  - Bentuk ayat: `بِاللَّهِ`
+  - Makna pada ayat: dengan Allah
+  - Fungsi gramatikal: P – prefixed preposition bi ; PN – genitive proper noun → Allah ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PN – genitive proper noun → Allah ; جار ومجرور`
+  - Sumber: [QAC 17:92:10](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A92%3A10%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وما منع الناس - 17-94#Teks ayat|Al-Isra 17:94]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 17:94:13](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A94%3A13%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/قل كفى بالله - 17-96#Teks ayat|Al-Isra 17:96]]
+  - Bentuk ayat: `بِاللَّهِ`
+  - Makna pada ayat: dengan Allah
+  - Fungsi gramatikal: P – prefixed preposition bi ; PN – genitive proper noun → Allah ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PN – genitive proper noun → Allah ; جار ومجرور`
+  - Sumber: [QAC 17:96:3](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A96%3A3%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ومن يهد الله - 17-97#Teks ayat|Al-Isra 17:97]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 17:97:3](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A97%3A3%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/أولم يروا أن - 17-99#Teks ayat|Al-Isra 17:99]]
+  - Bentuk ayat: `اللَّهَ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – accusative proper noun → Allah ; لفظ الجلالة منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Allah ; لفظ الجلالة منصوب`
+  - Sumber: [QAC 17:99:4](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A99%3A4%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/قل ادعوا الله - 17-110#Teks ayat|Al-Isra 17:110]]
+  - Bentuk ayat: `اللَّهَ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – accusative proper noun → Allah ; لفظ الجلالة منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Allah ; لفظ الجلالة منصوب`
+  - Sumber: [QAC 17:110:3](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A110%3A3%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وقل الحمد لله - 17-111#Teks ayat|Al-Isra 17:111]]
+  - Bentuk ayat: `لِلَّهِ`
+  - Makna pada ayat: bagi Allah
+  - Fungsi gramatikal: P – prefixed preposition lām ; PN – genitive proper noun → Allah ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PN – genitive proper noun → Allah ; جار ومجرور`
+  - Sumber: [QAC 17:111:3](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A111%3A3%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/الحمد لله الذي - 18-1#Teks ayat|Al-Kahf 18:1]]
+  - Bentuk ayat: `لِلَّهِ`
+  - Makna pada ayat: bagi Allah
+  - Fungsi gramatikal: P – prefixed preposition lām ; PN – genitive proper noun → Allah ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PN – genitive proper noun → Allah ; جار ومجرور`
+  - Sumber: [QAC 18:1:2](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A1%3A2%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وينذر الذين قالوا - 18-4#Teks ayat|Al-Kahf 18:4]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 18:4:5](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A4%3A5%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/هؤلاء قومنا اتخذوا - 18-15#Teks ayat|Al-Kahf 18:15]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 18:15:17](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A15%3A17%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وإذ اعتزلتموهم وما - 18-16#Teks ayat|Al-Kahf 18:16]]
+  - Bentuk ayat: `اللَّهَ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – accusative proper noun → Allah ; لفظ الجلالة منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Allah ; لفظ الجلالة منصوب`
+  - Sumber: [QAC 18:16:6](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A16%3A6%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وترى الشمس إذا - 18-17#Teks ayat|Al-Kahf 18:17]]
+  - Bentuk ayat: `اللَّهِ ۗ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 18:17:22](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A17%3A22%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وترى الشمس إذا - 18-17#Teks ayat|Al-Kahf 18:17]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 18:17:25](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A17%3A25%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وكذلك أعثرنا عليهم - 18-21#Teks ayat|Al-Kahf 18:21]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 18:21:7](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A21%3A7%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/إلا أن يشاء - 18-24#Teks ayat|Al-Kahf 18:24]]
+  - Bentuk ayat: `اللَّهُ ۚ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 18:24:4](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A24%3A4%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/قل الله أعلم - 18-26#Teks ayat|Al-Kahf 18:26]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 18:26:2](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A26%3A2%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/لكنا هو الله - 18-38#Teks ayat|Al-Kahf 18:38]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 18:38:3](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A38%3A3%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/ولولا إذ دخلت - 18-39#Teks ayat|Al-Kahf 18:39]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 18:39:8](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A39%3A8%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/ولولا إذ دخلت - 18-39#Teks ayat|Al-Kahf 18:39]]
+  - Bentuk ayat: `بِاللَّهِ ۚ`
+  - Makna pada ayat: dengan Allah
+  - Fungsi gramatikal: P – prefixed preposition bi ; PN – genitive proper noun → Allah ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PN – genitive proper noun → Allah ; جار ومجرور`
+  - Sumber: [QAC 18:39:12](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A39%3A12%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/ولم تكن له - 18-43#Teks ayat|Al-Kahf 18:43]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 18:43:8](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A43%3A8%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/هنالك الولاية لله - 18-44#Teks ayat|Al-Kahf 18:44]]
+  - Bentuk ayat: `لِلَّهِ`
+  - Makna pada ayat: bagi Allah
+  - Fungsi gramatikal: P – prefixed preposition lām ; PN – genitive proper noun → Allah ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PN – genitive proper noun → Allah ; جار ومجرور`
+  - Sumber: [QAC 18:44:3](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A44%3A3%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/واضرب لهم مثل - 18-45#Teks ayat|Al-Kahf 18:45]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 18:45:19](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A45%3A19%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/قال ستجدني إن - 18-69#Teks ayat|Al-Kahf 18:69]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 18:69:5](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A69%3A5%29)
 
 ## Pertanyaan terbuka
 

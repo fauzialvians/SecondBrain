@@ -15,6 +15,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/فمن يعمل من - 21-94#Teks ayat|Al-Anbiya 21:94]]"
   - "[[03 Al-Quran/Ayat/020 Taha/ومن يأته مؤمنا - 20-75#Teks ayat|Taha 20:75]]"
   - "[[03 Al-Quran/Ayat/020 Taha/ومن يعمل من - 20-112#Teks ayat|Taha 20:112]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ومن أراد الآخرة - 17-19#Teks ayat|Al-Isra 17:19]]"
 cssclasses:
   - arabic-note
 ---
@@ -123,6 +124,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite (form IV) active participle ; اسم مرفوع`
   - Sumber: [QAC 20:112:6](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A112%3A6%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ومن أراد الآخرة - 17-19#Teks ayat|Al-Isra 17:19]]
+  - Bentuk ayat: `مُؤْمِنٌ`
+  - Makna pada ayat: orang mukmin
+  - Fungsi gramatikal: N – nominative masculine indefinite (form IV) active participle ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite (form IV) active participle ; اسم مرفوع`
+  - Sumber: [QAC 17:19:8](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A19%3A8%29)
 
 ## Pertanyaan terbuka
 

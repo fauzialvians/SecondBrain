@@ -62,6 +62,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/كذلك نقص عليك - 20-99#Teks ayat|Taha 20:99]]"
   - "[[03 Al-Quran/Ayat/020 Taha/وكذلك أنزلناه قرآنا - 20-113#Teks ayat|Taha 20:113]]"
   - "[[03 Al-Quran/Ayat/020 Taha/ومن أعرض عن - 20-124#Teks ayat|Taha 20:124]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/واصبر نفسك مع - 18-28#Teks ayat|Al-Kahf 18:28]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال فإن اتبعتني - 18-70#Teks ayat|Al-Kahf 18:70]]"
 cssclasses:
   - arabic-note
 ---
@@ -571,6 +573,23 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive masculine verbal noun ; PRON – 1st person singular possessive pronoun ; اسم مجرور والياء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 20:124:4](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A124%3A4%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/واصبر نفسك مع - 18-28#Teks ayat|Al-Kahf 18:28]]
+  - Bentuk ayat: `ذِكْرِنَا`
+  - Makna pada ayat: mengingat Kami
+  - Fungsi gramatikal: N – genitive masculine verbal noun ; PRON – 1st person plural possessive pronoun ; اسم مجرور و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine verbal noun ; PRON – 1st person plural possessive pronoun ; اسم مجرور و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 18:28:25](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A28%3A25%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/قال فإن اتبعتني - 18-70#Teks ayat|Al-Kahf 18:70]]
+  - Bentuk ayat: `ذِكْرًا`
+  - Makna pada ayat: pelajaran
+  - Fungsi gramatikal: N – accusative masculine indefinite verbal noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite verbal noun ; اسم منصوب`
+  - Sumber: [QAC 18:70:12](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A70%3A12%29)
 
 ## Pertanyaan terbuka
 

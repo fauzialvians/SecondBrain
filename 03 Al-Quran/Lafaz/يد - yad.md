@@ -33,6 +33,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/أو كظلمات في - 24-40#Teks ayat|An-Nur 24:40]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ذلك بما قدمت - 22-10#Teks ayat|Al-Hajj 22:10]]"
   - "[[03 Al-Quran/Ayat/020 Taha/واضمم يدك إلى - 20-22#Teks ayat|Taha 20:22]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ولا تجعل يدك - 17-29#Teks ayat|Al-Isra 17:29]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/ومن أظلم ممن - 18-57#Teks ayat|Al-Kahf 18:57]]"
 cssclasses:
   - arabic-note
 ---
@@ -296,6 +298,24 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative feminine singular noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 20:22:2](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A22%3A2%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ولا تجعل يدك - 17-29#Teks ayat|Al-Isra 17:29]]
+  - Bentuk ayat: `يَدَكَ`
+  - Makna pada ayat: tanganmu
+  - Fungsi gramatikal: N – accusative feminine singular noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative feminine singular noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 17:29:3](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A29%3A3%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/ومن أظلم ممن - 18-57#Teks ayat|Al-Kahf 18:57]]
+  - Bentuk ayat: `يَدَاهُ ۚ`
+  - Makna pada ayat: tangannya
+  - Fungsi gramatikal: N – nominative feminine dual noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative feminine dual noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 18:57:12](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A57%3A12%29)
 
 ## Pertanyaan terbuka
 

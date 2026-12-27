@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/يا أيها الرسل كلوا - 23-51#Teks ayat|Al-Mu'minun 23:51]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/الخبيثات للخبيثين والخبيثون - 24-26#Teks ayat|An-Nur 24:26]]"
   - "[[03 Al-Quran/Ayat/020 Taha/كلوا من طيبات - 20-81#Teks ayat|Taha 20:81]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ولقد كرمنا بني - 17-70#Teks ayat|Al-Isra 17:70]]"
 cssclasses:
   - arabic-note
 ---
@@ -93,6 +94,14 @@ cssclasses:
   - Fungsi gramatikal: N – genitive feminine plural noun ; اسم مجرور
   - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
   - Sumber: [QAC 20:81:3](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A81%3A3%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ولقد كرمنا بني - 17-70#Teks ayat|Al-Isra 17:70]]
+  - Bentuk ayat: `الطَّيِّبَاتِ`
+  - Makna pada ayat: yang baik-baik
+  - Fungsi gramatikal: N – genitive feminine plural noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
+  - Sumber: [QAC 17:70:11](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A70%3A11%29)
 
 ## Pertanyaan terbuka
 

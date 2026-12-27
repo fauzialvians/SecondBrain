@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "pengalaman/pengetahuan"
 occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/كذلك وقد أحطنا - 18-91#Teks ayat|Al-Kahf 18:91]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وكيف تصبر على - 18-68#Teks ayat|Al-Kahf 18:68]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 18:91:6](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A91%3A6%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وكيف تصبر على - 18-68#Teks ayat|Al-Kahf 18:68]]
+  - Bentuk ayat: `خُبْرًا`
+  - Makna pada ayat: pengalaman/pengetahuan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 18:68:8](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A68%3A8%29)
 
 ## Pertanyaan terbuka
 

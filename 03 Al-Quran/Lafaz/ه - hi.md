@@ -29,6 +29,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/اشدد به أزري - 20-31#Teks ayat|Taha 20:31]]"
   - "[[03 Al-Quran/Ayat/020 Taha/الذي جعل لكم - 20-53#Teks ayat|Taha 20:53]]"
   - "[[03 Al-Quran/Ayat/020 Taha/ولا تمدن عينيك - 20-131#Teks ayat|Taha 20:131]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/نحن أعلم بما - 17-47#Teks ayat|Al-Isra 17:47]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/قل آمنوا به - 17-107#Teks ayat|Al-Isra 17:107]]"
 cssclasses:
   - arabic-note
 ---
@@ -256,6 +258,22 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
   - Sumber: [QAC 20:131:7](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A131%3A7%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/نحن أعلم بما - 17-47#Teks ayat|Al-Isra 17:47]]
+  - Bentuk ayat: `بِهِ`
+  - Makna pada ayat: dengannya
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 17:47:5](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A47%3A5%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/قل آمنوا به - 17-107#Teks ayat|Al-Isra 17:107]]
+  - Bentuk ayat: `بِهِ`
+  - Makna pada ayat: dengannya/kepadanya
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 17:107:3](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A107%3A3%29)
 
 ## Pertanyaan terbuka
 

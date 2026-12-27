@@ -114,6 +114,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/019 Maryam/واذكر في الكتاب - 19-54#Teks ayat|Maryam 19:54]]"
   - "[[03 Al-Quran/Ayat/020 Taha/قال بصرت بما - 20-96#Teks ayat|Taha 20:96]]"
   - "[[03 Al-Quran/Ayat/020 Taha/ولو أنا أهلكناهم - 20-134#Teks ayat|Taha 20:134]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/من اهتدى فإنما - 17-15#Teks ayat|Al-Isra 17:15]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/أو يكون لك - 17-93#Teks ayat|Al-Isra 17:93]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وما منع الناس - 17-94#Teks ayat|Al-Isra 17:94]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/قل لو كان - 17-95#Teks ayat|Al-Isra 17:95]]"
 cssclasses:
   - arabic-note
 ---
@@ -1129,6 +1133,38 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 20:134:12](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A134%3A12%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/من اهتدى فإنما - 17-15#Teks ayat|Al-Isra 17:15]]
+  - Bentuk ayat: `رَسُولًا`
+  - Makna pada ayat: seorang Rasul
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 17:15:21](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A15%3A21%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/أو يكون لك - 17-93#Teks ayat|Al-Isra 17:93]]
+  - Bentuk ayat: `رَّسُولًا`
+  - Makna pada ayat: Rasul
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 17:93:26](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A93%3A26%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وما منع الناس - 17-94#Teks ayat|Al-Isra 17:94]]
+  - Bentuk ayat: `رَّسُولًا`
+  - Makna pada ayat: Rasul
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 17:94:15](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A94%3A15%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/قل لو كان - 17-95#Teks ayat|Al-Isra 17:95]]
+  - Bentuk ayat: `رَّسُولًا`
+  - Makna pada ayat: Rasul
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 17:95:14](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A95%3A14%29)
 
 ## Pertanyaan terbuka
 

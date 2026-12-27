@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "mereka saling mengedarkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/052 At-Tur/يتنازعون فيها كأسا - 52-23#Teks ayat|At-Tur 52:23]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وكذلك أعثرنا عليهم - 18-21#Teks ayat|Al-Kahf 18:21]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form VI) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 52:23:1](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A23%3A1%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وكذلك أعثرنا عليهم - 18-21#Teks ayat|Al-Kahf 18:21]]
+  - Bentuk ayat: `يَتَنَازَعُونَ`
+  - Makna pada ayat: mereka berbantah/berselisih
+  - Fungsi gramatikal: V – 3rd person masculine plural (form VI) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form VI) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 18:21:15](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A21%3A15%29)
 
 ## Pertanyaan terbuka
 

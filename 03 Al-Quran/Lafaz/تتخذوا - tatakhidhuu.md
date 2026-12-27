@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kamu mengambil/menjadikan"
 occurrences:
   - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها الذين آمنوا - 60-1#Teks ayat|Al-Mumtahanah 60:1]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وآتينا موسى الكتاب - 17-2#Teks ayat|Al-Isra 17:2]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `وا۟` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural (form VIII) imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 60:1:5](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A1%3A5%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وآتينا موسى الكتاب - 17-2#Teks ayat|Al-Isra 17:2]]
+  - Bentuk ayat: `تَتَّخِذُوا`
+  - Makna pada ayat: kamu mengambil/menjadikan
+  - Fungsi gramatikal: V – 2nd person masculine plural (form VIII) imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural (form VIII) imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 17:2:9](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A2%3A9%29)
 
 ## Pertanyaan terbuka
 

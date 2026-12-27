@@ -28,6 +28,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قال بل فعله - 21-63#Teks ayat|Al-Anbiya 21:63]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ذلك بأن الله - 22-62#Teks ayat|Al-Hajj 22:62]]"
   - "[[03 Al-Quran/Ayat/020 Taha/قال آمنتم له - 20-71#Teks ayat|Taha 20:71]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وقضينا إلى بني - 17-4#Teks ayat|Al-Isra 17:4]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/إن هذا القرآن - 17-9#Teks ayat|Al-Isra 17:9]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ولا تقتلوا أولادكم - 17-31#Teks ayat|Al-Isra 17:31]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/سبحانه وتعالى عما - 17-43#Teks ayat|Al-Isra 17:43]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وإذ قلنا لك - 17-60#Teks ayat|Al-Isra 17:60]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/إلا رحمة من - 17-87#Teks ayat|Al-Isra 17:87]]"
 cssclasses:
   - arabic-note
 ---
@@ -243,6 +249,54 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine singular noun ; PRON – 2nd person masculine plural possessive pronoun ; اللام لام التوكيد ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 20:71:9](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A71%3A9%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وقضينا إلى بني - 17-4#Teks ayat|Al-Isra 17:4]]
+  - Bentuk ayat: `كَبِيرًا`
+  - Makna pada ayat: yang besar
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 17:4:13](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A4%3A13%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/إن هذا القرآن - 17-9#Teks ayat|Al-Isra 17:9]]
+  - Bentuk ayat: `كَبِيرًا`
+  - Makna pada ayat: yang besar
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 17:9:16](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A9%3A16%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ولا تقتلوا أولادكم - 17-31#Teks ayat|Al-Isra 17:31]]
+  - Bentuk ayat: `كَبِيرًا`
+  - Makna pada ayat: besar
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 17:31:13](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A31%3A13%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/سبحانه وتعالى عما - 17-43#Teks ayat|Al-Isra 17:43]]
+  - Bentuk ayat: `كَبِيرًا`
+  - Makna pada ayat: besar
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 17:43:6](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A43%3A6%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وإذ قلنا لك - 17-60#Teks ayat|Al-Isra 17:60]]
+  - Bentuk ayat: `كَبِيرًا`
+  - Makna pada ayat: besar
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 17:60:25](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A60%3A25%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/إلا رحمة من - 17-87#Teks ayat|Al-Isra 17:87]]
+  - Bentuk ayat: `كَبِيرًا`
+  - Makna pada ayat: besar
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 17:87:9](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A87%3A9%29)
 
 ## Pertanyaan terbuka
 

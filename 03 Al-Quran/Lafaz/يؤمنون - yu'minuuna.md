@@ -38,6 +38,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ما آمنت قبلهم - 21-6#Teks ayat|Al-Anbiya 21:6]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/أولم ير الذين - 21-30#Teks ayat|Al-Anbiya 21:30]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/وأنذرهم يوم الحسرة - 19-39#Teks ayat|Maryam 19:39]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وأن الذين لا - 17-10#Teks ayat|Al-Isra 17:10]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وإذا قرأت القرآن - 17-45#Teks ayat|Al-Isra 17:45]]"
 cssclasses:
   - arabic-note
 ---
@@ -329,6 +331,22 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 19:39:12](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A39%3A12%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وأن الذين لا - 17-10#Teks ayat|Al-Isra 17:10]]
+  - Bentuk ayat: `يُؤْمِنُونَ`
+  - Makna pada ayat: beriman
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 17:10:4](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A10%3A4%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وإذا قرأت القرآن - 17-45#Teks ayat|Al-Isra 17:45]]
+  - Bentuk ayat: `يُؤْمِنُونَ`
+  - Makna pada ayat: beriman
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 17:45:9](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A45%3A9%29)
 
 ## Pertanyaan terbuka
 

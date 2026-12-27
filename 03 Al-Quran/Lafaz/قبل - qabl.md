@@ -134,6 +134,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/أفلم يهد لهم - 20-128#Teks ayat|Taha 20:128]]"
   - "[[03 Al-Quran/Ayat/020 Taha/فاصبر على ما - 20-130#Teks ayat|Taha 20:130]]"
   - "[[03 Al-Quran/Ayat/020 Taha/ولو أنا أهلكناهم - 20-134#Teks ayat|Taha 20:134]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وإن من قرية - 17-58#Teks ayat|Al-Isra 17:58]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/سنة من قد - 17-77#Teks ayat|Al-Isra 17:77]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/قل آمنوا به - 17-107#Teks ayat|Al-Isra 17:107]]"
 cssclasses:
   - arabic-note
 ---
@@ -1230,6 +1233,31 @@ cssclasses:
   - Fungsi gramatikal: N – genitive noun ; اسم مجرور
   - Morfologi QAC: `N – genitive noun ; اسم مجرور`
   - Sumber: [QAC 20:134:16](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A134%3A16%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وإن من قرية - 17-58#Teks ayat|Al-Isra 17:58]]
+  - Bentuk ayat: `قَبْلَ`
+  - Makna pada ayat: sebelum
+  - Fungsi gramatikal: T – accusative time adverb ; ظرف زمان منصوب
+  - Morfologi QAC: `T – accusative time adverb ; ظرف زمان منصوب`
+  - Sumber: [QAC 17:58:7](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A58%3A7%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/سنة من قد - 17-77#Teks ayat|Al-Isra 17:77]]
+  - Bentuk ayat: `قَبْلَكَ`
+  - Makna pada ayat: sebelum kamu
+  - Fungsi gramatikal: T – accusative time adverb ; PRON – 2nd person masculine singular possessive pronoun ; ظرف زمان منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `T – accusative time adverb ; PRON – 2nd person masculine singular possessive pronoun ; ظرف زمان منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 17:77:5](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A77%3A5%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/قل آمنوا به - 17-107#Teks ayat|Al-Isra 17:107]]
+  - Bentuk ayat: `قَبْلِهِ`
+  - Makna pada ayat: sebelumnya
+  - Fungsi gramatikal: N – genitive noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 17:107:12](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A107%3A12%29)
 
 ## Pertanyaan terbuka
 

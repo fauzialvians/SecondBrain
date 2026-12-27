@@ -54,6 +54,13 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ومن الناس من - 22-11#Teks ayat|Al-Hajj 22:11]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/من كان يظن - 22-15#Teks ayat|Al-Hajj 22:15]]"
   - "[[03 Al-Quran/Ayat/020 Taha/وكذلك نجزي من - 20-127#Teks ayat|Taha 20:127]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/إن أحسنتم أحسنتم - 17-7#Teks ayat|Al-Isra 17:7]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وأن الذين لا - 17-10#Teks ayat|Al-Isra 17:10]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ومن أراد الآخرة - 17-19#Teks ayat|Al-Isra 17:19]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/انظر كيف فضلنا - 17-21#Teks ayat|Al-Isra 17:21]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وإذا قرأت القرآن - 17-45#Teks ayat|Al-Isra 17:45]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ومن كان في - 17-72#Teks ayat|Al-Isra 17:72]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وقلنا من بعده - 17-104#Teks ayat|Al-Isra 17:104]]"
 cssclasses:
   - arabic-note
 ---
@@ -483,6 +490,63 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive feminine singular noun ; اسم مجرور`
   - Sumber: [QAC 20:127:10](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A127%3A10%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/إن أحسنتم أحسنتم - 17-7#Teks ayat|Al-Isra 17:7]]
+  - Bentuk ayat: `الْآخِرَةِ`
+  - Makna pada ayat: terakhir
+  - Fungsi gramatikal: N – genitive feminine singular noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine singular noun ; اسم مجرور`
+  - Sumber: [QAC 17:7:11](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A7%3A11%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وأن الذين لا - 17-10#Teks ayat|Al-Isra 17:10]]
+  - Bentuk ayat: `بِالْآخِرَةِ`
+  - Makna pada ayat: dengan/kepada hari akhirat
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine singular noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine singular noun ; جار ومجرور`
+  - Sumber: [QAC 17:10:5](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A10%3A5%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ومن أراد الآخرة - 17-19#Teks ayat|Al-Isra 17:19]]
+  - Bentuk ayat: `الْآخِرَةَ`
+  - Makna pada ayat: kehidupan akhirat
+  - Fungsi gramatikal: N – accusative feminine singular noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine singular noun ; اسم منصوب`
+  - Sumber: [QAC 17:19:3](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A19%3A3%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/انظر كيف فضلنا - 17-21#Teks ayat|Al-Isra 17:21]]
+  - Bentuk ayat: `وَلَلْآخِرَةُ`
+  - Makna pada ayat: dan sungguh kehidupan akhirat
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; N – nominative feminine singular noun ; الواو عاطفة ; اللام لام التوكيد ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `لَ` (penanda taukid), `لْ` (artikel penentu isim)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; N – nominative feminine singular noun ; الواو عاطفة ; اللام لام التوكيد ; اسم مرفوع`
+  - Sumber: [QAC 17:21:7](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A21%3A7%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وإذا قرأت القرآن - 17-45#Teks ayat|Al-Isra 17:45]]
+  - Bentuk ayat: `بِالْآخِرَةِ`
+  - Makna pada ayat: dengan kehidupan akhirat
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine singular noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine singular noun ; جار ومجرور`
+  - Sumber: [QAC 17:45:10](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A45%3A10%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ومن كان في - 17-72#Teks ayat|Al-Isra 17:72]]
+  - Bentuk ayat: `الْآخِرَةِ`
+  - Makna pada ayat: akhirat
+  - Fungsi gramatikal: N – genitive feminine singular noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine singular noun ; اسم مجرور`
+  - Sumber: [QAC 17:72:8](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A72%3A8%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وقلنا من بعده - 17-104#Teks ayat|Al-Isra 17:104]]
+  - Bentuk ayat: `الْآخِرَةِ`
+  - Makna pada ayat: akhirat
+  - Fungsi gramatikal: N – genitive feminine singular noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine singular noun ; اسم مجرور`
+  - Sumber: [QAC 17:104:11](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A104%3A11%29)
 
 ## Pertanyaan terbuka
 

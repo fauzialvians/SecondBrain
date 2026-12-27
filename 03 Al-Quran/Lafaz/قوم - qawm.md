@@ -162,6 +162,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/فرجع موسى إلى - 20-86#Teks ayat|Taha 20:86]]"
   - "[[03 Al-Quran/Ayat/020 Taha/قالوا ما أخلفنا - 20-87#Teks ayat|Taha 20:87]]"
   - "[[03 Al-Quran/Ayat/020 Taha/ولقد قال لهم - 20-90#Teks ayat|Taha 20:90]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/هؤلاء قومنا اتخذوا - 18-15#Teks ayat|Al-Kahf 18:15]]"
 cssclasses:
   - arabic-note
 ---
@@ -1632,6 +1633,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – accusative masculine noun ; PRON – 1st person singular possessive pronoun ; أداة نداء ; اسم منصوب والياء المحذوفة ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 20:90:7](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A90%3A7%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/هؤلاء قومنا اتخذوا - 18-15#Teks ayat|Al-Kahf 18:15]]
+  - Bentuk ayat: `قَوْمُنَا`
+  - Makna pada ayat: kaum kami
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 1st person plural possessive pronoun ; اسم مرفوع و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 1st person plural possessive pronoun ; اسم مرفوع و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 18:15:2](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A15%3A2%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,8 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kamu membunuh"
 occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وقالت امرأت فرعون - 28-9#Teks ayat|Al-Qasas 28:9]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ولا تقتلوا أولادكم - 17-31#Teks ayat|Al-Isra 17:31]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ولا تقتلوا النفس - 17-33#Teks ayat|Al-Isra 17:33]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +43,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 2nd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 28:9:9](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A9%3A9%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ولا تقتلوا أولادكم - 17-31#Teks ayat|Al-Isra 17:31]]
+  - Bentuk ayat: `تَقْتُلُوا`
+  - Makna pada ayat: kamu membunuh
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 17:31:2](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A31%3A2%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ولا تقتلوا النفس - 17-33#Teks ayat|Al-Isra 17:33]]
+  - Bentuk ayat: `تَقْتُلُوا`
+  - Makna pada ayat: kamu membunuh
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 17:33:2](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A33%3A2%29)
 
 ## Pertanyaan terbuka
 

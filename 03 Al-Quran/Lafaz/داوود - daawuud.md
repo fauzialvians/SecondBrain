@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/وورث سليمان داوود - 27-16#Teks ayat|An-Naml 27:16]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وداوود وسليمان إذ - 21-78#Teks ayat|Al-Anbiya 21:78]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ففهمناها سليمان وكلا - 21-79#Teks ayat|Al-Anbiya 21:79]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وربك أعلم بمن - 17-55#Teks ayat|Al-Isra 17:55]]"
 cssclasses:
   - arabic-note
 ---
@@ -122,6 +123,13 @@ cssclasses:
   - Fungsi gramatikal: PN – genitive proper noun → David ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
   - Morfologi QAC: `PN – genitive proper noun → David ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
   - Sumber: [QAC 21:79:9](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A79%3A9%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وربك أعلم بمن - 17-55#Teks ayat|Al-Isra 17:55]]
+  - Bentuk ayat: `دَاوُودَ`
+  - Makna pada ayat: Daud
+  - Fungsi gramatikal: PN – genitive proper noun → David ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive proper noun → David ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 17:55:14](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A55%3A14%29)
 
 ## Pertanyaan terbuka
 

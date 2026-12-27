@@ -10,6 +10,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/053 An-Najm/ما ضل صاحبكم - 53-2#Teks ayat|An-Najm 53:2]]"
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/فنادوا صاحبهم فتعاطى - 54-29#Teks ayat|Al-Qamar 54:29]]"
   - "[[03 Al-Quran/Ayat/034 Saba/قل إنما أعظكم - 34-46#Teks ayat|Saba 34:46]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وكان له ثمر - 18-34#Teks ayat|Al-Kahf 18:34]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال له صاحبه - 18-37#Teks ayat|Al-Kahf 18:37]]"
 cssclasses:
   - arabic-note
 ---
@@ -81,6 +83,24 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive noun ; PRON – 2nd person masculine plural possessive pronoun ; جار ومجرور والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 34:46:13](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A46%3A13%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وكان له ثمر - 18-34#Teks ayat|Al-Kahf 18:34]]
+  - Bentuk ayat: `لِصَاحِبِهِ`
+  - Makna pada ayat: kepada kawannya
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `لِ` (huruf jar prefiks), `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 18:34:5](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A34%3A5%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/قال له صاحبه - 18-37#Teks ayat|Al-Kahf 18:37]]
+  - Bentuk ayat: `صَاحِبُهُ`
+  - Makna pada ayat: kawannya
+  - Fungsi gramatikal: N – nominative noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 18:37:3](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A37%3A3%29)
 
 ## Pertanyaan terbuka
 

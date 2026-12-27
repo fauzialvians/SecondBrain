@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "makanan/buah"
 occurrences:
   - "[[03 Al-Quran/Ayat/034 Saba/فأعرضوا فأرسلنا عليهم - 34-16#Teks ayat|Saba 34:16]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/كلتا الجنتين آتت - 18-33#Teks ayat|Al-Kahf 18:33]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 34:16:10](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A16%3A10%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/كلتا الجنتين آتت - 18-33#Teks ayat|Al-Kahf 18:33]]
+  - Bentuk ayat: `أُكُلَهَا`
+  - Makna pada ayat: makanannya/buahnya
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم منصوب و«ها» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم منصوب و«ها» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 18:33:4](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A33%3A4%29)
 
 ## Pertanyaan terbuka
 

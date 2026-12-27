@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/وله الحمد في - 30-18#Teks ayat|Ar-Rum 30:18]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/فخرج على قومه - 19-11#Teks ayat|Maryam 19:11]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/لا يسمعون فيها - 19-62#Teks ayat|Maryam 19:62]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/واصبر نفسك مع - 18-28#Teks ayat|Al-Kahf 18:28]]"
 cssclasses:
   - arabic-note
 ---
@@ -98,6 +99,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; T – accusative masculine indefinite time adverb ; الواو عاطفة ; ظرف زمان منصوب`
   - Sumber: [QAC 19:62:11](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A62%3A11%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/واصبر نفسك مع - 18-28#Teks ayat|Al-Kahf 18:28]]
+  - Bentuk ayat: `وَالْعَشِيِّ`
+  - Makna pada ayat: dan petang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 18:28:8](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A28%3A8%29)
 
 ## Pertanyaan terbuka
 

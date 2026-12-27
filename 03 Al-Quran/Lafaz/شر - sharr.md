@@ -24,6 +24,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/كل نفس ذائقة - 21-35#Teks ayat|Al-Anbiya 21:35]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وإذا تتلى عليهم - 22-72#Teks ayat|Al-Hajj 22:72]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/قل من كان - 19-75#Teks ayat|Maryam 19:75]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ويدع الإنسان بالشر - 17-11#Teks ayat|Al-Isra 17:11]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وإذا أنعمنا على - 17-83#Teks ayat|Al-Isra 17:83]]"
 cssclasses:
   - arabic-note
 ---
@@ -199,6 +201,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 19:75:22](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A75%3A22%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ويدع الإنسان بالشر - 17-11#Teks ayat|Al-Isra 17:11]]
+  - Bentuk ayat: `بِالشَّرِّ`
+  - Makna pada ayat: dengan/untuk kejahatan
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine singular noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine singular noun ; جار ومجرور`
+  - Sumber: [QAC 17:11:3](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A11%3A3%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وإذا أنعمنا على - 17-83#Teks ayat|Al-Isra 17:83]]
+  - Bentuk ayat: `الشَّرُّ`
+  - Makna pada ayat: kejahatan/kesusahan
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 17:83:10](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A83%3A10%29)
 
 ## Pertanyaan terbuka
 

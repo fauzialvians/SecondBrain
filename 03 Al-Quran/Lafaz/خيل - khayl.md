@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "seekor kuda"
 occurrences:
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/وما أفاء الله - 59-6#Teks ayat|Al-Hashr 59:6]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/واستفزز من استطعت - 17-64#Teks ayat|Al-Isra 17:64]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun → Horse ; اسم مجرور`
   - Sumber: [QAC 59:6:11](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A6%3A11%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/واستفزز من استطعت - 17-64#Teks ayat|Al-Isra 17:64]]
+  - Bentuk ayat: `بِخَيْلِكَ`
+  - Makna pada ayat: dengan pasukan kudamu
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; جار ومجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِ` (huruf jar prefiks), `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; جار ومجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 17:64:8](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A64%3A8%29)
 
 ## Pertanyaan terbuka
 

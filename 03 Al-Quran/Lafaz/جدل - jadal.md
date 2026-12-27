@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "bantahan"
 occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وقالوا أآلهتنا خير - 43-58#Teks ayat|Az-Zukhruf 43:58]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/ولقد صرفنا في - 18-54#Teks ayat|Al-Kahf 18:54]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 43:58:10](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A58%3A10%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/ولقد صرفنا في - 18-54#Teks ayat|Al-Kahf 18:54]]
+  - Bentuk ayat: `جَدَلًا`
+  - Makna pada ayat: bantahan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 18:54:14](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A54%3A14%29)
 
 ## Pertanyaan terbuka
 

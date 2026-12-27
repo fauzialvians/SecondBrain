@@ -301,6 +301,40 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/يومئذ يتبعون الداعي - 20-108#Teks ayat|Taha 20:108]]"
   - "[[03 Al-Quran/Ayat/020 Taha/يومئذ لا تنفع - 20-109#Teks ayat|Taha 20:109]]"
   - "[[03 Al-Quran/Ayat/020 Taha/وإذ قلنا للملائكة - 20-116#Teks ayat|Taha 20:116]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وقضى ربك ألا - 17-23#Teks ayat|Al-Isra 17:23]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ولا تقتلوا النفس - 17-33#Teks ayat|Al-Isra 17:33]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ولا تقربوا مال - 17-34#Teks ayat|Al-Isra 17:34]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ولقد صرفنا في - 17-41#Teks ayat|Al-Isra 17:41]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/تسبح له السماوات - 17-44#Teks ayat|Al-Isra 17:44]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/نحن أعلم بما - 17-47#Teks ayat|Al-Isra 17:47]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/يوم يدعوكم فتستجيبون - 17-52#Teks ayat|Al-Isra 17:52]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وإن من قرية - 17-58#Teks ayat|Al-Isra 17:58]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وما منعنا أن - 17-59#Teks ayat|Al-Isra 17:59]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وإذ قلنا لك - 17-60#Teks ayat|Al-Isra 17:60]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وإذ قلنا للملائكة - 17-61#Teks ayat|Al-Isra 17:61]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/قال أرأيتك هذا - 17-62#Teks ayat|Al-Isra 17:62]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/واستفزز من استطعت - 17-64#Teks ayat|Al-Isra 17:64]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وإذا مسكم الضر - 17-67#Teks ayat|Al-Isra 17:67]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وإن كادوا ليستفزونك - 17-76#Teks ayat|Al-Isra 17:76]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وننزل من القرآن - 17-82#Teks ayat|Al-Isra 17:82]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ويسألونك عن الروح - 17-85#Teks ayat|Al-Isra 17:85]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/إلا رحمة من - 17-87#Teks ayat|Al-Isra 17:87]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ولقد صرفنا للناس - 17-89#Teks ayat|Al-Isra 17:89]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/أو يكون لك - 17-93#Teks ayat|Al-Isra 17:93]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وما منع الناس - 17-94#Teks ayat|Al-Isra 17:94]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/أولم يروا أن - 17-99#Teks ayat|Al-Isra 17:99]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/قال لقد علمت - 17-102#Teks ayat|Al-Isra 17:102]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وبالحق أنزلناه وبالحق - 17-105#Teks ayat|Al-Isra 17:105]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/ما لهم به - 18-5#Teks ayat|Al-Kahf 18:5]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وإذ اعتزلتموهم وما - 18-16#Teks ayat|Al-Kahf 18:16]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/سيقولون ثلاثة رابعهم - 18-22#Teks ayat|Al-Kahf 18:22]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/إلا أن يشاء - 18-24#Teks ayat|Al-Kahf 18:24]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/ولولا إذ دخلت - 18-39#Teks ayat|Al-Kahf 18:39]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/ووضع الكتاب فترى - 18-49#Teks ayat|Al-Kahf 18:49]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وإذ قلنا للملائكة - 18-50#Teks ayat|Al-Kahf 18:50]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وما منع الناس - 18-55#Teks ayat|Al-Kahf 18:55]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وما نرسل المرسلين - 18-56#Teks ayat|Al-Kahf 18:56]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال أرأيت إذ - 18-63#Teks ayat|Al-Kahf 18:63]]"
 cssclasses:
   - arabic-note
 ---
@@ -2562,6 +2596,265 @@ cssclasses:
   - Fungsi gramatikal: RES – restriction particle ; أداة حصر
   - Morfologi QAC: `RES – restriction particle ; أداة حصر`
   - Sumber: [QAC 20:116:7](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A116%3A7%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وقضى ربك ألا - 17-23#Teks ayat|Al-Isra 17:23]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: melainkan
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 17:23:5](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A23%3A5%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ولا تقتلوا النفس - 17-33#Teks ayat|Al-Isra 17:33]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 17:33:7](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A33%3A7%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ولا تقربوا مال - 17-34#Teks ayat|Al-Isra 17:34]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: melainkan
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 17:34:5](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A34%3A5%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ولقد صرفنا في - 17-41#Teks ayat|Al-Isra 17:41]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: melainkan
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 17:41:9](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A41%3A9%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/تسبح له السماوات - 17-44#Teks ayat|Al-Isra 17:44]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: melainkan
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 17:44:11](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A44%3A11%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/نحن أعلم بما - 17-47#Teks ayat|Al-Isra 17:47]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: melainkan/hanyalah
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 17:47:17](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A47%3A17%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/يوم يدعوكم فتستجيبون - 17-52#Teks ayat|Al-Isra 17:52]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: melainkan/hanya
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 17:52:8](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A52%3A8%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وإن من قرية - 17-58#Teks ayat|Al-Isra 17:58]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: melainkan
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 17:58:4](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A58%3A4%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وما منعنا أن - 17-59#Teks ayat|Al-Isra 17:59]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: melainkan
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 17:59:6](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A59%3A6%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وما منعنا أن - 17-59#Teks ayat|Al-Isra 17:59]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: melainkan
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 17:59:20](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A59%3A20%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وإذ قلنا لك - 17-60#Teks ayat|Al-Isra 17:60]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: melainkan
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 17:60:13](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A60%3A13%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وإذ قلنا لك - 17-60#Teks ayat|Al-Isra 17:60]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: melainkan
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 17:60:23](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A60%3A23%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وإذ قلنا للملائكة - 17-61#Teks ayat|Al-Isra 17:61]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 17:61:7](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A61%3A7%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/قال أرأيتك هذا - 17-62#Teks ayat|Al-Isra 17:62]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 17:62:14](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A62%3A14%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/واستفزز من استطعت - 17-64#Teks ayat|Al-Isra 17:64]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: melainkan
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 17:64:18](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A64%3A18%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وإذا مسكم الضر - 17-67#Teks ayat|Al-Isra 17:67]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 17:67:9](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A67%3A9%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وإن كادوا ليستفزونك - 17-76#Teks ayat|Al-Isra 17:76]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: melainkan
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 17:76:12](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A76%3A12%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وننزل من القرآن - 17-82#Teks ayat|Al-Isra 17:82]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: selain
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 17:82:12](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A82%3A12%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ويسألونك عن الروح - 17-85#Teks ayat|Al-Isra 17:85]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: melainkan
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 17:85:13](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A85%3A13%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/إلا رحمة من - 17-87#Teks ayat|Al-Isra 17:87]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 17:87:1](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A87%3A1%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ولقد صرفنا للناس - 17-89#Teks ayat|Al-Isra 17:89]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 17:89:13](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A89%3A13%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/أو يكون لك - 17-93#Teks ayat|Al-Isra 17:93]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali/hanya
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 17:93:24](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A93%3A24%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وما منع الناس - 17-94#Teks ayat|Al-Isra 17:94]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 17:94:9](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A94%3A9%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/أولم يروا أن - 17-99#Teks ayat|Al-Isra 17:99]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 17:99:22](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A99%3A22%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/قال لقد علمت - 17-102#Teks ayat|Al-Isra 17:102]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: melainkan
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 17:102:7](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A102%3A7%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وبالحق أنزلناه وبالحق - 17-105#Teks ayat|Al-Isra 17:105]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: melainkan
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 17:105:7](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A105%3A7%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/ما لهم به - 18-5#Teks ayat|Al-Kahf 18:5]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 18:5:15](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A5%3A15%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وإذ اعتزلتموهم وما - 18-16#Teks ayat|Al-Kahf 18:16]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: melainkan
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 18:16:5](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A16%3A5%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/سيقولون ثلاثة رابعهم - 18-22#Teks ayat|Al-Kahf 18:22]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 18:22:21](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A22%3A21%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/سيقولون ثلاثة رابعهم - 18-22#Teks ayat|Al-Kahf 18:22]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 18:22:26](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A22%3A26%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/إلا أن يشاء - 18-24#Teks ayat|Al-Kahf 18:24]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: melainkan
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 18:24:1](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A24%3A1%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/ولولا إذ دخلت - 18-39#Teks ayat|Al-Kahf 18:39]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 18:39:11](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A39%3A11%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/ووضع الكتاب فترى - 18-49#Teks ayat|Al-Kahf 18:49]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 18:49:18](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A49%3A18%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وإذ قلنا للملائكة - 18-50#Teks ayat|Al-Kahf 18:50]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 18:50:7](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A50%3A7%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وما منع الناس - 18-55#Teks ayat|Al-Kahf 18:55]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 18:55:11](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A55%3A11%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وما نرسل المرسلين - 18-56#Teks ayat|Al-Kahf 18:56]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 18:56:4](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A56%3A4%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/قال أرأيت إذ - 18-63#Teks ayat|Al-Kahf 18:63]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 18:63:12](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A63%3A12%29)
 
 ## Pertanyaan terbuka
 

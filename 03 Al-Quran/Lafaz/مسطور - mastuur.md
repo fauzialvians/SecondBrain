@@ -7,6 +7,7 @@ meaning: "tertulis"
 occurrences:
   - "[[03 Al-Quran/Ayat/052 At-Tur/وكتاب مسطور - 52-2#Teks ayat|At-Tur 52:2]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/النبي أولى بالمؤمنين - 33-6#Teks ayat|Al-Ahzab 33:6]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وإن من قرية - 17-58#Teks ayat|Al-Isra 17:58]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite passive participle ; اسم منصوب`
   - Sumber: [QAC 33:6:29](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A6%3A29%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وإن من قرية - 17-58#Teks ayat|Al-Isra 17:58]]
+  - Bentuk ayat: `مَسْطُورًا`
+  - Makna pada ayat: tertulis
+  - Fungsi gramatikal: N – accusative masculine indefinite passive participle ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite passive participle ; اسم منصوب`
+  - Sumber: [QAC 17:58:18](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A58%3A18%29)
 
 ## Pertanyaan terbuka
 

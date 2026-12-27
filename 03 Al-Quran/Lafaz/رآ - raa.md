@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/قال الذي عنده - 27-40#Teks ayat|An-Naml 27:40]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وإذا رآك الذين - 21-36#Teks ayat|Al-Anbiya 21:36]]"
   - "[[03 Al-Quran/Ayat/020 Taha/إذ رأى نارا - 20-10#Teks ayat|Taha 20:10]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/ورأى المجرمون النار - 18-53#Teks ayat|Al-Kahf 18:53]]"
 cssclasses:
   - arabic-note
 ---
@@ -138,6 +139,14 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 20:10:2](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A10%3A2%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/ورأى المجرمون النار - 18-53#Teks ayat|Al-Kahf 18:53]]
+  - Bentuk ayat: `وَرَأَى`
+  - Makna pada ayat: dan melihat
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 18:53:1](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A53%3A1%29)
 
 ## Pertanyaan terbuka
 

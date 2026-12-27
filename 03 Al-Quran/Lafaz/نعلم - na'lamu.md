@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/050 Qaf/ولقد خلقنا الإنسان - 50-16#Teks ayat|Qaf 50:16]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/فلا يحزنك قولهم - 36-76#Teks ayat|Ya-Sin 36:76]]"
   - "[[03 Al-Quran/Ayat/034 Saba/وما كان له - 34-21#Teks ayat|Saba 34:21]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/ثم بعثناهم لنعلم - 18-12#Teks ayat|Al-Kahf 18:12]]"
 cssclasses:
   - arabic-note
 ---
@@ -76,6 +77,14 @@ cssclasses:
   - Imbuhan: `لِ` (segmen QAC PRP)
   - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 1st person plural imperfect verb, subjunctive mood ; اللام لام التعليل ; فعل مضارع منصوب`
   - Sumber: [QAC 34:21:8](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A21%3A8%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/ثم بعثناهم لنعلم - 18-12#Teks ayat|Al-Kahf 18:12]]
+  - Bentuk ayat: `لِنَعْلَمَ`
+  - Makna pada ayat: karena Kami hendak mengetahui
+  - Fungsi gramatikal: PRP – prefixed particle of purpose lām ; V – 1st person plural imperfect verb, subjunctive mood ; اللام لام التعليل ; فعل مضارع منصوب
+  - Imbuhan: `لِ` (segmen QAC PRP)
+  - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 1st person plural imperfect verb, subjunctive mood ; اللام لام التعليل ; فعل مضارع منصوب`
+  - Sumber: [QAC 18:12:3](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A12%3A3%29)
 
 ## Pertanyaan terbuka
 

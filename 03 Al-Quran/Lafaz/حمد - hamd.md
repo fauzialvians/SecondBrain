@@ -32,6 +32,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/ولقد آتينا داوود - 27-15#Teks ayat|An-Naml 27:15]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فإذا استويت أنت - 23-28#Teks ayat|Al-Mu'minun 23:28]]"
   - "[[03 Al-Quran/Ayat/020 Taha/فاصبر على ما - 20-130#Teks ayat|Taha 20:130]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/تسبح له السماوات - 17-44#Teks ayat|Al-Isra 17:44]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/يوم يدعوكم فتستجيبون - 17-52#Teks ayat|Al-Isra 17:52]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وقل الحمد لله - 17-111#Teks ayat|Al-Isra 17:111]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/الحمد لله الذي - 18-1#Teks ayat|Al-Kahf 18:1]]"
 cssclasses:
   - arabic-note
 ---
@@ -290,6 +294,40 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
   - Sumber: [QAC 20:130:6](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A130%3A6%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/تسبح له السماوات - 17-44#Teks ayat|Al-Isra 17:44]]
+  - Bentuk ayat: `بِحَمْدِهِ`
+  - Makna pada ayat: dengan memuji-Nya
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِ` (huruf jar prefiks), `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 17:44:13](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A44%3A13%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/يوم يدعوكم فتستجيبون - 17-52#Teks ayat|Al-Isra 17:52]]
+  - Bentuk ayat: `بِحَمْدِهِ`
+  - Makna pada ayat: dengan memuji-Nya
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِ` (huruf jar prefiks), `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 17:52:4](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A52%3A4%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وقل الحمد لله - 17-111#Teks ayat|Al-Isra 17:111]]
+  - Bentuk ayat: `الْحَمْدُ`
+  - Makna pada ayat: segala puji
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 17:111:2](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A111%3A2%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/الحمد لله الذي - 18-1#Teks ayat|Al-Kahf 18:1]]
+  - Bentuk ayat: `الْحَمْدُ`
+  - Makna pada ayat: segala puji
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 18:1:1](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A1%3A1%29)
 
 ## Pertanyaan terbuka
 

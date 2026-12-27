@@ -136,6 +136,16 @@ occurrences:
   - "[[03 Al-Quran/Ayat/019 Maryam/لقد جئتم شيئا - 19-89#Teks ayat|Maryam 19:89]]"
   - "[[03 Al-Quran/Ayat/020 Taha/قال ربنا الذي - 20-50#Teks ayat|Taha 20:50]]"
   - "[[03 Al-Quran/Ayat/020 Taha/إنما إلهكم الله - 20-98#Teks ayat|Taha 20:98]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وجعلنا الليل والنهار - 17-12#Teks ayat|Al-Isra 17:12]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/تسبح له السماوات - 17-44#Teks ayat|Al-Isra 17:44]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ولولا أن ثبتناك - 17-74#Teks ayat|Al-Isra 17:74]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/ولا تقولن لشيء - 18-23#Teks ayat|Al-Kahf 18:23]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/كلتا الجنتين آتت - 18-33#Teks ayat|Al-Kahf 18:33]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/واضرب لهم مثل - 18-45#Teks ayat|Al-Kahf 18:45]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/ولقد صرفنا في - 18-54#Teks ayat|Al-Kahf 18:54]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال فإن اتبعتني - 18-70#Teks ayat|Al-Kahf 18:70]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/فانطلقا حتى إذا - 18-71#Teks ayat|Al-Kahf 18:71]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/فانطلقا حتى إذا - 18-74#Teks ayat|Al-Kahf 18:74]]"
 cssclasses:
   - arabic-note
 ---
@@ -1240,6 +1250,87 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 20:98:11](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A98%3A11%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وجعلنا الليل والنهار - 17-12#Teks ayat|Al-Isra 17:12]]
+  - Bentuk ayat: `شَيْءٍ`
+  - Makna pada ayat: sesuatu
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 17:12:21](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A12%3A21%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/تسبح له السماوات - 17-44#Teks ayat|Al-Isra 17:44]]
+  - Bentuk ayat: `شَيْءٍ`
+  - Makna pada ayat: sesuatu
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 17:44:10](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A44%3A10%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ولولا أن ثبتناك - 17-74#Teks ayat|Al-Isra 17:74]]
+  - Bentuk ayat: `شَيْئًا`
+  - Makna pada ayat: sesuatu/sedikit
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 17:74:8](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A74%3A8%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/ولا تقولن لشيء - 18-23#Teks ayat|Al-Kahf 18:23]]
+  - Bentuk ayat: `لِشَيْءٍ`
+  - Makna pada ayat: kepada sesuatu
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine indefinite noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 18:23:3](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A23%3A3%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/كلتا الجنتين آتت - 18-33#Teks ayat|Al-Kahf 18:33]]
+  - Bentuk ayat: `شَيْئًا ۚ`
+  - Makna pada ayat: sesuatu/sedikitpun
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 18:33:8](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A33%3A8%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/واضرب لهم مثل - 18-45#Teks ayat|Al-Kahf 18:45]]
+  - Bentuk ayat: `شَيْءٍ`
+  - Makna pada ayat: sesuatu
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 18:45:22](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A45%3A22%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/ولقد صرفنا في - 18-54#Teks ayat|Al-Kahf 18:54]]
+  - Bentuk ayat: `شَيْءٍ`
+  - Makna pada ayat: sesuatu
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 18:54:13](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A54%3A13%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/قال فإن اتبعتني - 18-70#Teks ayat|Al-Kahf 18:70]]
+  - Bentuk ayat: `شَيْءٍ`
+  - Makna pada ayat: sesuatu
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 18:70:7](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A70%3A7%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/فانطلقا حتى إذا - 18-71#Teks ayat|Al-Kahf 18:71]]
+  - Bentuk ayat: `شَيْئًا`
+  - Makna pada ayat: sesuatu
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 18:71:14](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A71%3A14%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/فانطلقا حتى إذا - 18-74#Teks ayat|Al-Kahf 18:74]]
+  - Bentuk ayat: `شَيْئًا`
+  - Makna pada ayat: sesuatu
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 18:74:15](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A74%3A15%29)
 
 ## Pertanyaan terbuka
 

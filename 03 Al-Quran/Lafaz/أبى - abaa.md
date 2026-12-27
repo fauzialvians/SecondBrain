@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/ولقد صرفناه بينهم - 25-50#Teks ayat|Al-Furqan 25:50]]"
   - "[[03 Al-Quran/Ayat/020 Taha/ولقد أريناه آياتنا - 20-56#Teks ayat|Taha 20:56]]"
   - "[[03 Al-Quran/Ayat/020 Taha/وإذ قلنا للملائكة - 20-116#Teks ayat|Taha 20:116]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ولقد صرفنا للناس - 17-89#Teks ayat|Al-Isra 17:89]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/أولم يروا أن - 17-99#Teks ayat|Al-Isra 17:99]]"
 cssclasses:
   - arabic-note
 ---
@@ -57,6 +59,22 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 20:116:9](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A116%3A9%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ولقد صرفنا للناس - 17-89#Teks ayat|Al-Isra 17:89]]
+  - Bentuk ayat: `فَأَبَىٰ`
+  - Makna pada ayat: maka/tetapi enggan
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الفاء استئنافية ; فعل ماض
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الفاء استئنافية ; فعل ماض`
+  - Sumber: [QAC 17:89:10](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A89%3A10%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/أولم يروا أن - 17-99#Teks ayat|Al-Isra 17:99]]
+  - Bentuk ayat: `فَأَبَى`
+  - Makna pada ayat: maka/tetapi enggan
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الفاء استئنافية ; فعل ماض
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الفاء استئنافية ; فعل ماض`
+  - Sumber: [QAC 17:99:20](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A99%3A20%29)
 
 ## Pertanyaan terbuka
 

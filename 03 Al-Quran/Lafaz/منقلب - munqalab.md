@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "tempat kembali"
 occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إلا الذين آمنوا - 26-227#Teks ayat|Ash-Shu'ara 26:227]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وما أظن الساعة - 18-36#Teks ayat|Al-Kahf 18:36]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite (form VII) passive participle ; اسم مجرور`
   - Sumber: [QAC 26:227:18](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A227%3A18%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وما أظن الساعة - 18-36#Teks ayat|Al-Kahf 18:36]]
+  - Bentuk ayat: `مُنقَلَبًا`
+  - Makna pada ayat: tempat kembali
+  - Fungsi gramatikal: N – accusative masculine indefinite (form VII) passive participle ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite (form VII) passive participle ; اسم منصوب`
+  - Sumber: [QAC 18:36:12](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A36%3A12%29)
 
 ## Pertanyaan terbuka
 

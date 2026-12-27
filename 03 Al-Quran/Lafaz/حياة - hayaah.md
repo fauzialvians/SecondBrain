@@ -40,6 +40,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/قالوا لن نؤثرك - 20-72#Teks ayat|Taha 20:72]]"
   - "[[03 Al-Quran/Ayat/020 Taha/قال فاذهب فإن - 20-97#Teks ayat|Taha 20:97]]"
   - "[[03 Al-Quran/Ayat/020 Taha/ولا تمدن عينيك - 20-131#Teks ayat|Taha 20:131]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/إذا لأذقناك ضعف - 17-75#Teks ayat|Al-Isra 17:75]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/واصبر نفسك مع - 18-28#Teks ayat|Al-Kahf 18:28]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/واضرب لهم مثل - 18-45#Teks ayat|Al-Kahf 18:45]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/المال والبنون زينة - 18-46#Teks ayat|Al-Kahf 18:46]]"
 cssclasses:
   - arabic-note
 ---
@@ -360,6 +364,38 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
   - Sumber: [QAC 20:131:11](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A131%3A11%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/إذا لأذقناك ضعف - 17-75#Teks ayat|Al-Isra 17:75]]
+  - Bentuk ayat: `الْحَيَاةِ`
+  - Makna pada ayat: waktu hidup
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 17:75:4](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A75%3A4%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/واصبر نفسك مع - 18-28#Teks ayat|Al-Kahf 18:28]]
+  - Bentuk ayat: `الْحَيَاةِ`
+  - Makna pada ayat: kehidupan
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 18:28:17](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A28%3A17%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/واضرب لهم مثل - 18-45#Teks ayat|Al-Kahf 18:45]]
+  - Bentuk ayat: `الْحَيَاةِ`
+  - Makna pada ayat: kehidupan
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 18:45:4](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A45%3A4%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/المال والبنون زينة - 18-46#Teks ayat|Al-Kahf 18:46]]
+  - Bentuk ayat: `الْحَيَاةِ`
+  - Makna pada ayat: kehidupan
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 18:46:4](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A46%3A4%29)
 
 ## Pertanyaan terbuka
 

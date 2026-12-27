@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/034 Saba/وقال الذين استضعفوا - 34-33#Teks ayat|Saba 34:33]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/ونريد أن نمن - 28-5#Teks ayat|Al-Qasas 28:5]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/قال كذلك قال - 19-21#Teks ayat|Maryam 19:21]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وعرضوا على ربك - 18-48#Teks ayat|Al-Kahf 18:48]]"
 cssclasses:
   - arabic-note
 ---
@@ -90,6 +91,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRP – prefixed particle of purpose lām ; V – 1st person plural imperfect verb, subjunctive mood ; PRON – 3rd person masculine singular object pronoun ; الواو عاطفة ; اللام لام التعليل ; فعل مضارع منصوب والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 19:21:8](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A21%3A8%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وعرضوا على ربك - 18-48#Teks ayat|Al-Kahf 18:48]]
+  - Bentuk ayat: `نَّجْعَلَ`
+  - Makna pada ayat: Kami menjadikan
+  - Fungsi gramatikal: V – 1st person plural imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 1st person plural imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 18:48:14](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A48%3A14%29)
 
 ## Pertanyaan terbuka
 

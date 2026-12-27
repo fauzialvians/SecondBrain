@@ -25,6 +25,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/لو كان فيهما - 21-22#Teks ayat|Al-Anbiya 21:22]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/لا يسأل عما - 21-23#Teks ayat|Al-Anbiya 21:23]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/يوم ترونها تذهل - 22-2#Teks ayat|Al-Hajj 22:2]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/سبحانه وتعالى عما - 17-43#Teks ayat|Al-Isra 17:43]]"
 cssclasses:
   - arabic-note
 ---
@@ -199,6 +200,13 @@ cssclasses:
   - Fungsi gramatikal: P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول
   - Morfologi QAC: `P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول`
   - Sumber: [QAC 22:2:6](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A2%3A6%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/سبحانه وتعالى عما - 17-43#Teks ayat|Al-Isra 17:43]]
+  - Bentuk ayat: `عَمَّا`
+  - Makna pada ayat: dari apa
+  - Fungsi gramatikal: P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول
+  - Morfologi QAC: `P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول`
+  - Sumber: [QAC 17:43:3](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A43%3A3%29)
 
 ## Pertanyaan terbuka
 

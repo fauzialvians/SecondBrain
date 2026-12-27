@@ -14,6 +14,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ثم خلقنا النطفة - 23-14#Teks ayat|Al-Mu'minun 23:14]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/أيعدكم أنكم إذا - 23-35#Teks ayat|Al-Mu'minun 23:35]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/قالوا أإذا متنا - 23-82#Teks ayat|Al-Mu'minun 23:82]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وقالوا أإذا كنا - 17-49#Teks ayat|Al-Isra 17:49]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ذلك جزاؤهم بأنهم - 17-98#Teks ayat|Al-Isra 17:98]]"
 cssclasses:
   - arabic-note
 ---
@@ -127,6 +129,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural indefinite noun → Bone ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 23:82:6](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A82%3A6%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وقالوا أإذا كنا - 17-49#Teks ayat|Al-Isra 17:49]]
+  - Bentuk ayat: `عِظَامًا`
+  - Makna pada ayat: tulang belulang
+  - Fungsi gramatikal: N – accusative masculine plural indefinite noun → Bone ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine plural indefinite noun → Bone ; اسم منصوب`
+  - Sumber: [QAC 17:49:4](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A49%3A4%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ذلك جزاؤهم بأنهم - 17-98#Teks ayat|Al-Isra 17:98]]
+  - Bentuk ayat: `عِظَامًا`
+  - Makna pada ayat: tulang-belulang
+  - Fungsi gramatikal: N – accusative masculine plural indefinite noun → Bone ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine plural indefinite noun → Bone ; اسم منصوب`
+  - Sumber: [QAC 17:98:9](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A98%3A9%29)
 
 ## Pertanyaan terbuka
 

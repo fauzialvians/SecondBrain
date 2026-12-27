@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/072 Al-Jinn/وأنا لا ندري - 72-10#Teks ayat|Al-Jinn 72:10]]"
   - "[[03 Al-Quran/Ayat/072 Al-Jinn/وأنا منا المسلمون - 72-14#Teks ayat|Al-Jinn 72:14]]"
   - "[[03 Al-Quran/Ayat/072 Al-Jinn/قل إني لا - 72-21#Teks ayat|Al-Jinn 72:21]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/إذ أوى الفتية - 18-10#Teks ayat|Al-Kahf 18:10]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/إلا أن يشاء - 18-24#Teks ayat|Al-Kahf 18:24]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +61,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 72:21:8](https://corpus.quran.com/wordmorphology.jsp?location=%2872%3A21%3A8%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/إذ أوى الفتية - 18-10#Teks ayat|Al-Kahf 18:10]]
+  - Bentuk ayat: `رَشَدًا`
+  - Makna pada ayat: petunjuk yang lurus
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 18:10:16](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A10%3A16%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/إلا أن يشاء - 18-24#Teks ayat|Al-Kahf 18:24]]
+  - Bentuk ayat: `رَشَدًا`
+  - Makna pada ayat: petunjuk/kebenaran
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 18:24:17](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A24%3A17%29)
 
 ## Pertanyaan terbuka
 

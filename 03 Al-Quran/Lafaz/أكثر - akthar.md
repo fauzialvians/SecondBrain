@@ -49,6 +49,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/يلقون السمع وأكثرهم - 26-223#Teks ayat|Ash-Shu'ara 26:223]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/أم يقولون به - 23-70#Teks ayat|Al-Mu'minun 23:70]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/أم اتخذوا من - 21-24#Teks ayat|Al-Anbiya 21:24]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ثم رددنا لكم - 17-6#Teks ayat|Al-Isra 17:6]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ولقد صرفنا للناس - 17-89#Teks ayat|Al-Isra 17:89]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وكان له ثمر - 18-34#Teks ayat|Al-Kahf 18:34]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/ولقد صرفنا في - 18-54#Teks ayat|Al-Kahf 18:54]]"
 cssclasses:
   - arabic-note
 ---
@@ -441,6 +445,34 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative masculine singular noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 21:24:17](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A24%3A17%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ثم رددنا لكم - 17-6#Teks ayat|Al-Isra 17:6]]
+  - Bentuk ayat: `أَكْثَرَ`
+  - Makna pada ayat: lebih banyak/besar
+  - Fungsi gramatikal: N – accusative masculine singular noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine singular noun ; اسم منصوب`
+  - Sumber: [QAC 17:6:10](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A6%3A10%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ولقد صرفنا للناس - 17-89#Teks ayat|Al-Isra 17:89]]
+  - Bentuk ayat: `أَكْثَرُ`
+  - Makna pada ayat: kebanyakan
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 17:89:11](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A89%3A11%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وكان له ثمر - 18-34#Teks ayat|Al-Kahf 18:34]]
+  - Bentuk ayat: `أَكْثَرُ`
+  - Makna pada ayat: lebih banyak
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 18:34:9](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A34%3A9%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/ولقد صرفنا في - 18-54#Teks ayat|Al-Kahf 18:54]]
+  - Bentuk ayat: `أَكْثَرَ`
+  - Makna pada ayat: paling banyak
+  - Fungsi gramatikal: ADJ – accusative masculine singular adjective ; صفة منصوبة
+  - Morfologi QAC: `ADJ – accusative masculine singular adjective ; صفة منصوبة`
+  - Sumber: [QAC 18:54:12](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A54%3A12%29)
 
 ## Pertanyaan terbuka
 

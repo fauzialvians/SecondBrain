@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وقالت امرأت فرعون - 28-9#Teks ayat|Al-Qasas 28:9]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/قالوا سبحانك ما - 25-18#Teks ayat|Al-Furqan 25:18]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/لو أردنا أن - 21-17#Teks ayat|Al-Anbiya 21:17]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وكذلك أعثرنا عليهم - 18-21#Teks ayat|Al-Kahf 18:21]]"
 cssclasses:
   - arabic-note
 ---
@@ -57,6 +58,15 @@ cssclasses:
   - Fungsi gramatikal: V – 1st person plural (form VIII) imperfect verb, subjunctive mood ; فعل مضارع منصوب
   - Morfologi QAC: `V – 1st person plural (form VIII) imperfect verb, subjunctive mood ; فعل مضارع منصوب`
   - Sumber: [QAC 21:17:4](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A17%3A4%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وكذلك أعثرنا عليهم - 18-21#Teks ayat|Al-Kahf 18:21]]
+  - Bentuk ayat: `لَنَتَّخِذَنَّ`
+  - Makna pada ayat: sungguh pasti akan jadikan
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; V – 1st person plural (form VIII) imperfect verb ; EMPH – emphatic suffix nūn ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد
+  - Imbuhan: `لَ` (penanda taukid), `نَّ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 1st person plural (form VIII) imperfect verb ; EMPH – emphatic suffix nūn ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد`
+  - Sumber: [QAC 18:21:30](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A21%3A30%29)
 
 ## Pertanyaan terbuka
 

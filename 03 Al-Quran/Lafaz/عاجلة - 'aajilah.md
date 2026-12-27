@@ -7,6 +7,7 @@ meaning: "yang cepat"
 occurrences:
   - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/كلا بل تحبون - 75-20#Teks ayat|Al-Qiyamah 75:20]]"
   - "[[03 Al-Quran/Ayat/076 Al-Insan/إن هؤلاء يحبون - 76-27#Teks ayat|Al-Insan 76:27]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/من كان يريد - 17-18#Teks ayat|Al-Isra 17:18]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative feminine active participle ; اسم منصوب`
   - Sumber: [QAC 76:27:4](https://corpus.quran.com/wordmorphology.jsp?location=%2876%3A27%3A4%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/من كان يريد - 17-18#Teks ayat|Al-Isra 17:18]]
+  - Bentuk ayat: `الْعَاجِلَةَ`
+  - Makna pada ayat: kesegaran (kehidupan sekarang)
+  - Fungsi gramatikal: N – accusative feminine active participle ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine active participle ; اسم منصوب`
+  - Sumber: [QAC 17:18:4](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A18%3A4%29)
 
 ## Pertanyaan terbuka
 

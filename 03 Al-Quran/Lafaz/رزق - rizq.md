@@ -38,6 +38,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/019 Maryam/لا يسمعون فيها - 19-62#Teks ayat|Maryam 19:62]]"
   - "[[03 Al-Quran/Ayat/020 Taha/ولا تمدن عينيك - 20-131#Teks ayat|Taha 20:131]]"
   - "[[03 Al-Quran/Ayat/020 Taha/وأمر أهلك بالصلاة - 20-132#Teks ayat|Taha 20:132]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/إن ربك يبسط - 17-30#Teks ayat|Al-Isra 17:30]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وكذلك بعثناهم ليتساءلوا - 18-19#Teks ayat|Al-Kahf 18:19]]"
 cssclasses:
   - arabic-note
 ---
@@ -348,6 +350,23 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 20:132:8](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A132%3A8%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/إن ربك يبسط - 17-30#Teks ayat|Al-Isra 17:30]]
+  - Bentuk ayat: `الرِّزْقَ`
+  - Makna pada ayat: rezeki
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 17:30:4](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A30%3A4%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وكذلك بعثناهم ليتساءلوا - 18-19#Teks ayat|Al-Kahf 18:19]]
+  - Bentuk ayat: `بِرِزْقٍ`
+  - Makna pada ayat: dengan/sebagian rezki
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 18:19:32](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A19%3A32%29)
 
 ## Pertanyaan terbuka
 

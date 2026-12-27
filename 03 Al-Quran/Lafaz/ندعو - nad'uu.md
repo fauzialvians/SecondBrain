@@ -7,6 +7,8 @@ meaning: "kami menyeru; kami menyembah/berdoa (kepada)"
 occurrences:
   - "[[03 Al-Quran/Ayat/052 At-Tur/إنا كنا من - 52-28#Teks ayat|At-Tur 52:28]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/من دون الله - 40-74#Teks ayat|Ghafir 40:74]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/يوم ندعو كل - 17-71#Teks ayat|Al-Isra 17:71]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وربطنا على قلوبهم - 18-14#Teks ayat|Al-Kahf 18:14]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +52,20 @@ cssclasses:
   - Fungsi gramatikal: V – 1st person plural imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 1st person plural imperfect verb ; فعل مضارع`
   - Sumber: [QAC 40:74:10](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A74%3A10%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/يوم ندعو كل - 17-71#Teks ayat|Al-Isra 17:71]]
+  - Bentuk ayat: `نَدْعُو`
+  - Makna pada ayat: Kami memanggil
+  - Fungsi gramatikal: V – 1st person plural imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 1st person plural imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 17:71:2](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A71%3A2%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وربطنا على قلوبهم - 18-14#Teks ayat|Al-Kahf 18:14]]
+  - Bentuk ayat: `نَّدْعُوَ`
+  - Makna pada ayat: kami menyeru
+  - Fungsi gramatikal: V – 1st person plural imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 1st person plural imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 18:14:12](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A14%3A12%29)
 
 ## Pertanyaan terbuka
 

@@ -35,6 +35,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/يا أيها الناس إن - 22-5#Teks ayat|Al-Hajj 22:5]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/أولا يذكر الإنسان - 19-67#Teks ayat|Maryam 19:67]]"
   - "[[03 Al-Quran/Ayat/020 Taha/منها خلقناكم وفيها - 20-55#Teks ayat|Taha 20:55]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ولقد كرمنا بني - 17-70#Teks ayat|Al-Isra 17:70]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وعرضوا على ربك - 18-48#Teks ayat|Al-Kahf 18:48]]"
 cssclasses:
   - arabic-note
 ---
@@ -339,6 +341,23 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; PRON – 2nd person masculine plural object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 20:55:2](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A55%3A2%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ولقد كرمنا بني - 17-70#Teks ayat|Al-Isra 17:70]]
+  - Bentuk ayat: `خَلَقْنَا`
+  - Makna pada ayat: Kami telah ciptakan
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 17:70:16](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A70%3A16%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وعرضوا على ربك - 18-48#Teks ayat|Al-Kahf 18:48]]
+  - Bentuk ayat: `خَلَقْنَاكُمْ`
+  - Makna pada ayat: Kami menciptakan kamu
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; PRON – 2nd person masculine plural object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; PRON – 2nd person masculine plural object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 18:48:8](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A48%3A8%29)
 
 ## Pertanyaan terbuka
 

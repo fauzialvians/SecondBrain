@@ -23,6 +23,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/كذبت ثمود المرسلين - 26-141#Teks ayat|Ash-Shu'ara 26:141]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/ولقد أرسلنا إلى - 27-45#Teks ayat|An-Naml 27:45]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وإن يكذبوك فقد - 22-42#Teks ayat|Al-Hajj 22:42]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وما منعنا أن - 17-59#Teks ayat|Al-Isra 17:59]]"
 cssclasses:
   - arabic-note
 ---
@@ -187,6 +188,13 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – nominative proper noun → Thamud ; الواو عاطفة ; اسم علم مرفوع`
   - Sumber: [QAC 22:42:9](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A42%3A9%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وما منعنا أن - 17-59#Teks ayat|Al-Isra 17:59]]
+  - Bentuk ayat: `ثَمُودَ`
+  - Makna pada ayat: Tsamud
+  - Fungsi gramatikal: PN – genitive proper noun → Thamud ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive proper noun → Thamud ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 17:59:12](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A59%3A12%29)
 
 ## Pertanyaan terbuka
 

@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/نتلو عليك من - 28-3#Teks ayat|Al-Qasas 28:3]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/واتل عليهم نبأ - 26-69#Teks ayat|Ash-Shu'ara 26:69]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/فمكث غير بعيد - 27-22#Teks ayat|An-Naml 27:22]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/نحن نقص عليك - 18-13#Teks ayat|Al-Kahf 18:13]]"
 cssclasses:
   - arabic-note
 ---
@@ -103,6 +104,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور`
   - Sumber: [QAC 27:22:13](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A22%3A13%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/نحن نقص عليك - 18-13#Teks ayat|Al-Kahf 18:13]]
+  - Bentuk ayat: `نَبَأَهُم`
+  - Makna pada ayat: cerita mereka
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 18:13:4](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A13%3A4%29)
 
 ## Pertanyaan terbuka
 

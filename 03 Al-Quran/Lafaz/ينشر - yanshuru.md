@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "menyebarkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وهو الذي ينزل - 42-28#Teks ayat|Ash-Shuraa 42:28]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وإذ اعتزلتموهم وما - 18-16#Teks ayat|Al-Kahf 18:16]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb ; الواو عاطفة ; فعل مضارع`
   - Sumber: [QAC 42:28:9](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A28%3A9%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وإذ اعتزلتموهم وما - 18-16#Teks ayat|Al-Kahf 18:16]]
+  - Bentuk ayat: `يَنشُرْ`
+  - Makna pada ayat: akan menyebarkan/melimpahkan
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 18:16:10](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A16%3A10%29)
 
 ## Pertanyaan terbuka
 

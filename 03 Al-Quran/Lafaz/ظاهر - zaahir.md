@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/هو الأول والآخر - 57-3#Teks ayat|Al-Hadid 57:3]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/يوم يقول المنافقون - 57-13#Teks ayat|Al-Hadid 57:13]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/يعلمون ظاهرا من - 30-7#Teks ayat|Ar-Rum 30:7]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/سيقولون ثلاثة رابعهم - 18-22#Teks ayat|Al-Kahf 18:22]]"
 cssclasses:
   - arabic-note
 ---
@@ -60,6 +61,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite active participle ; اسم منصوب`
   - Sumber: [QAC 30:7:2](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A7%3A2%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/سيقولون ثلاثة رابعهم - 18-22#Teks ayat|Al-Kahf 18:22]]
+  - Bentuk ayat: `ظَاهِرًا`
+  - Makna pada ayat: lahir
+  - Fungsi gramatikal: N – accusative masculine indefinite active participle ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite active participle ; اسم منصوب`
+  - Sumber: [QAC 18:22:28](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A22%3A28%29)
 
 ## Pertanyaan terbuka
 

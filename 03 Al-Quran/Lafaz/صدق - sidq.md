@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ليجزي الله الصادقين - 33-24#Teks ayat|Al-Ahzab 33:24]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/واجعل لي لسان - 26-84#Teks ayat|Ash-Shu'ara 26:84]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/ووهبنا لهم من - 19-50#Teks ayat|Maryam 19:50]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وقل رب أدخلني - 17-80#Teks ayat|Al-Isra 17:80]]"
 cssclasses:
   - arabic-note
 ---
@@ -106,6 +107,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 19:50:8](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A50%3A8%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وقل رب أدخلني - 17-80#Teks ayat|Al-Isra 17:80]]
+  - Bentuk ayat: `صِدْقٍ`
+  - Makna pada ayat: benar
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 17:80:5](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A80%3A5%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وقل رب أدخلني - 17-80#Teks ayat|Al-Isra 17:80]]
+  - Bentuk ayat: `صِدْقٍ`
+  - Makna pada ayat: benar
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 17:80:8](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A80%3A8%29)
 
 ## Pertanyaan terbuka
 

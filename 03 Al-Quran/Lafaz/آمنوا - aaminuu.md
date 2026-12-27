@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/آمنوا بالله ورسوله - 57-7#Teks ayat|Al-Hadid 57:7]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/يا أيها الذين آمنوا - 57-28#Teks ayat|Al-Hadid 57:28]]"
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/يا قومنا أجيبوا داعي - 46-31#Teks ayat|Al-Ahqaf 46:31]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/قل آمنوا به - 17-107#Teks ayat|Al-Isra 17:107]]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +69,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 46:31:5](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A31%3A5%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/قل آمنوا به - 17-107#Teks ayat|Al-Isra 17:107]]
+  - Bentuk ayat: `آمِنُوا`
+  - Makna pada ayat: berimanlah kamu
+  - Fungsi gramatikal: V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 17:107:2](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A107%3A2%29)
 
 ## Pertanyaan terbuka
 

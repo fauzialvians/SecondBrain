@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/وما أمرنا إلا - 54-50#Teks ayat|Al-Qamar 54:50]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/لقد كنت في - 50-22#Teks ayat|Qaf 50:22]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/أفرأيت من اتخذ - 45-23#Teks ayat|Al-Jathiyah 45:23]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ولا تقف ما - 17-36#Teks ayat|Al-Isra 17:36]]"
 cssclasses:
   - arabic-note
 ---
@@ -105,6 +106,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 45:23:16](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A23%3A16%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ولا تقف ما - 17-36#Teks ayat|Al-Isra 17:36]]
+  - Bentuk ayat: `وَالْبَصَرَ`
+  - Makna pada ayat: dan penglihatan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 17:36:10](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A36%3A10%29)
 
 ## Pertanyaan terbuka
 

@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/أهم يقسمون رحمت - 43-32#Teks ayat|Az-Zukhruf 43:32]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/رفيع الدرجات ذو - 40-15#Teks ayat|Ghafir 40:15]]"
   - "[[03 Al-Quran/Ayat/020 Taha/ومن يأته مؤمنا - 20-75#Teks ayat|Taha 20:75]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/انظر كيف فضلنا - 17-21#Teks ayat|Al-Isra 17:21]]"
 cssclasses:
   - arabic-note
 ---
@@ -77,6 +78,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – nominative feminine plural noun ; اسم مرفوع`
   - Sumber: [QAC 20:75:9](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A75%3A9%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/انظر كيف فضلنا - 17-21#Teks ayat|Al-Isra 17:21]]
+  - Bentuk ayat: `دَرَجَاتٍ`
+  - Makna pada ayat: derajat/tingkatan
+  - Fungsi gramatikal: N – genitive feminine plural indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine plural indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 17:21:9](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A21%3A9%29)
 
 ## Pertanyaan terbuka
 

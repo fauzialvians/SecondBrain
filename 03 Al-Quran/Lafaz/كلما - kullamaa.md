@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/071 Nuh/وإني كلما دعوتهم - 71-7#Teks ayat|Nuh 71:7]]"
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/وأما الذين فسقوا - 32-20#Teks ayat|As-Sajdah 32:20]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/كلما أرادوا أن - 22-22#Teks ayat|Al-Hajj 22:22]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ومن يهد الله - 17-97#Teks ayat|Al-Isra 17:97]]"
 cssclasses:
   - arabic-note
 ---
@@ -64,6 +65,13 @@ cssclasses:
   - Fungsi gramatikal: T – time adverb ; ظرف زمان
   - Morfologi QAC: `T – time adverb ; ظرف زمان`
   - Sumber: [QAC 22:22:1](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A22%3A1%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ومن يهد الله - 17-97#Teks ayat|Al-Isra 17:97]]
+  - Bentuk ayat: `كُلَّمَا`
+  - Makna pada ayat: setiap kali
+  - Fungsi gramatikal: T – accusative time adverb ; SUB – subordinating conjunction ; ظرف زمان منصوب ; حرف مصدري
+  - Morfologi QAC: `T – accusative time adverb ; SUB – subordinating conjunction ; ظرف زمان منصوب ; حرف مصدري`
+  - Sumber: [QAC 17:97:24](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A97%3A24%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "carilah"
 occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وابتغ فيما آتاك - 28-77#Teks ayat|Al-Qasas 28:77]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/قل ادعوا الله - 17-110#Teks ayat|Al-Isra 17:110]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form VIII) imperative verb ; الواو عاطفة ; فعل أمر`
   - Sumber: [QAC 28:77:1](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A77%3A1%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/قل ادعوا الله - 17-110#Teks ayat|Al-Isra 17:110]]
+  - Bentuk ayat: `وَابْتَغِ`
+  - Makna pada ayat: dan carilah olehmu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form VIII) imperative verb ; الواو عاطفة ; فعل أمر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form VIII) imperative verb ; الواو عاطفة ; فعل أمر`
+  - Sumber: [QAC 17:110:19](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A110%3A19%29)
 
 ## Pertanyaan terbuka
 

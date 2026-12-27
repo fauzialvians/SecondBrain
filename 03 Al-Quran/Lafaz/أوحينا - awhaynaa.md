@@ -16,6 +16,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وجعلناهم أئمة يهدون - 21-73#Teks ayat|Al-Anbiya 21:73]]"
   - "[[03 Al-Quran/Ayat/020 Taha/إذ أوحينا إلى - 20-38#Teks ayat|Taha 20:38]]"
   - "[[03 Al-Quran/Ayat/020 Taha/ولقد أوحينا إلى - 20-77#Teks ayat|Taha 20:77]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وإن كادوا ليفتنونك - 17-73#Teks ayat|Al-Isra 17:73]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ولئن شئنا لنذهبن - 17-86#Teks ayat|Al-Isra 17:86]]"
 cssclasses:
   - arabic-note
 ---
@@ -130,6 +132,22 @@ cssclasses:
   - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 20:77:2](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A77%3A2%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وإن كادوا ليفتنونك - 17-73#Teks ayat|Al-Isra 17:73]]
+  - Bentuk ayat: `أَوْحَيْنَا`
+  - Makna pada ayat: Kami wahyukan
+  - Fungsi gramatikal: V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 17:73:6](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A73%3A6%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ولئن شئنا لنذهبن - 17-86#Teks ayat|Al-Isra 17:86]]
+  - Bentuk ayat: `أَوْحَيْنَا`
+  - Makna pada ayat: telah Kami wahyukan
+  - Fungsi gramatikal: V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 17:86:5](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A86%3A5%29)
 
 ## Pertanyaan terbuka
 

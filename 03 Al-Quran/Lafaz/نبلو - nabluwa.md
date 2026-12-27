@@ -7,6 +7,7 @@ meaning: "Kami menguji"
 occurrences:
   - "[[03 Al-Quran/Ayat/047 Muhammad/ولنبلونكم حتى نعلم - 47-31#Teks ayat|Muhammad 47:31]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/كل نفس ذائقة - 21-35#Teks ayat|Al-Anbiya 21:35]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/إنا جعلنا ما - 18-7#Teks ayat|Al-Kahf 18:7]]"
 cssclasses:
   - arabic-note
 ---
@@ -60,6 +61,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural imperfect verb ; PRON – 2nd person masculine plural object pronoun ; الواو عاطفة ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 21:35:5](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A35%3A5%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/إنا جعلنا ما - 18-7#Teks ayat|Al-Kahf 18:7]]
+  - Bentuk ayat: `لِنَبْلُوَهُمْ`
+  - Makna pada ayat: Kami hendak menguji mereka
+  - Fungsi gramatikal: PRP – prefixed particle of purpose lām ; V – 1st person plural imperfect verb, subjunctive mood ; PRON – 3rd person masculine plural object pronoun ; اللام لام التعليل ; فعل مضارع منصوب و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `لِ` (segmen QAC PRP), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 1st person plural imperfect verb, subjunctive mood ; PRON – 3rd person masculine plural object pronoun ; اللام لام التعليل ; فعل مضارع منصوب و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 18:7:8](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A7%3A8%29)
 
 ## Pertanyaan terbuka
 

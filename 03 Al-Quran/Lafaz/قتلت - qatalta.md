@@ -7,6 +7,7 @@ meaning: "kamu telah membunuh"
 occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فلما أن أراد - 28-19#Teks ayat|Al-Qasas 28:19]]"
   - "[[03 Al-Quran/Ayat/020 Taha/إذ تمشي أختك - 20-40#Teks ayat|Taha 20:40]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/فانطلقا حتى إذا - 18-74#Teks ayat|Al-Kahf 18:74]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `تَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 20:40:18](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A40%3A18%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/فانطلقا حتى إذا - 18-74#Teks ayat|Al-Kahf 18:74]]
+  - Bentuk ayat: `أَقَتَلْتَ`
+  - Makna pada ayat: mengapa kamu membunuhnya
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; الهمزة همزة استفهام ; فعل ماض والتاء ضمير متصل في محل رفع فاعل
+  - Imbuhan: `أَ` (segmen QAC INTG), `تَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; الهمزة همزة استفهام ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 18:74:8](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A74%3A8%29)
 
 ## Pertanyaan terbuka
 

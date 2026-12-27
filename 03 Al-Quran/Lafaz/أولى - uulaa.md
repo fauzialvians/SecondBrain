@@ -22,6 +22,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/قال خذها ولا - 20-21#Teks ayat|Taha 20:21]]"
   - "[[03 Al-Quran/Ayat/020 Taha/قال فما بال - 20-51#Teks ayat|Taha 20:51]]"
   - "[[03 Al-Quran/Ayat/020 Taha/وقالوا لولا يأتينا - 20-133#Teks ayat|Taha 20:133]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/فإذا جاء وعد - 17-5#Teks ayat|Al-Isra 17:5]]"
 cssclasses:
   - arabic-note
 ---
@@ -182,6 +183,15 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `ADJ – genitive feminine adjective ; صفة مجرورة`
   - Sumber: [QAC 20:133:13](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A133%3A13%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/فإذا جاء وعد - 17-5#Teks ayat|Al-Isra 17:5]]
+  - Bentuk ayat: `أُولَاهُمَا`
+  - Makna pada ayat: yang pertama dari keduanya
+  - Fungsi gramatikal: N – genitive noun ; PRON – 3rd person masculine dual possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 3rd person masculine dual possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 17:5:4](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A5%3A4%29)
 
 ## Pertanyaan terbuka
 

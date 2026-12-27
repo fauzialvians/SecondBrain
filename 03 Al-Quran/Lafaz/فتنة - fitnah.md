@@ -20,6 +20,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وإن أدري لعله - 21-111#Teks ayat|Al-Anbiya 21:111]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ومن الناس من - 22-11#Teks ayat|Al-Hajj 22:11]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ليجعل ما يلقي - 22-53#Teks ayat|Al-Hajj 22:53]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وإذ قلنا لك - 17-60#Teks ayat|Al-Isra 17:60]]"
 cssclasses:
   - arabic-note
 ---
@@ -167,6 +168,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 22:53:5](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A53%3A5%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وإذ قلنا لك - 17-60#Teks ayat|Al-Isra 17:60]]
+  - Bentuk ayat: `فِتْنَةً`
+  - Makna pada ayat: ujian
+  - Fungsi gramatikal: N – accusative feminine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 17:60:14](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A60%3A14%29)
 
 ## Pertanyaan terbuka
 

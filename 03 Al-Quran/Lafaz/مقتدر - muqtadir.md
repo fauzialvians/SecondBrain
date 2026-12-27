@@ -7,6 +7,7 @@ meaning: "Maha Kuasa"
 occurrences:
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/كذبوا بآياتنا كلها - 54-42#Teks ayat|Al-Qamar 54:42]]"
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/في مقعد صدق - 54-55#Teks ayat|Al-Qamar 54:55]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/واضرب لهم مثل - 18-45#Teks ayat|Al-Kahf 18:45]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite (form VIII) active participle ; اسم مجرور`
   - Sumber: [QAC 54:55:6](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A55%3A6%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/واضرب لهم مثل - 18-45#Teks ayat|Al-Kahf 18:45]]
+  - Bentuk ayat: `مُّقْتَدِرًا`
+  - Makna pada ayat: berkuasa
+  - Fungsi gramatikal: N – accusative masculine indefinite (form VIII) active participle ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite (form VIII) active participle ; اسم منصوب`
+  - Sumber: [QAC 18:45:23](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A45%3A23%29)
 
 ## Pertanyaan terbuka
 

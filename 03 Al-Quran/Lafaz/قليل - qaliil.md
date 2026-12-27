@@ -33,6 +33,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/قال عما قليل - 23-40#Teks ayat|Al-Mu'minun 23:40]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/وهو الذي أنشأ - 23-78#Teks ayat|Al-Mu'minun 23:78]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/قال إن لبثتم - 23-114#Teks ayat|Al-Mu'minun 23:114]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/يوم يدعوكم فتستجيبون - 17-52#Teks ayat|Al-Isra 17:52]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/قال أرأيتك هذا - 17-62#Teks ayat|Al-Isra 17:62]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ولولا أن ثبتناك - 17-74#Teks ayat|Al-Isra 17:74]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وإن كادوا ليستفزونك - 17-76#Teks ayat|Al-Isra 17:76]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ويسألونك عن الروح - 17-85#Teks ayat|Al-Isra 17:85]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/سيقولون ثلاثة رابعهم - 18-22#Teks ayat|Al-Kahf 18:22]]"
 cssclasses:
   - arabic-note
 ---
@@ -287,6 +293,54 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
   - Sumber: [QAC 23:114:5](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A114%3A5%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/يوم يدعوكم فتستجيبون - 17-52#Teks ayat|Al-Isra 17:52]]
+  - Bentuk ayat: `قَلِيلًا`
+  - Makna pada ayat: sedikit/sebentar
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 17:52:9](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A52%3A9%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/قال أرأيتك هذا - 17-62#Teks ayat|Al-Isra 17:62]]
+  - Bentuk ayat: `قَلِيلًا`
+  - Makna pada ayat: sedikit
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 17:62:15](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A62%3A15%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ولولا أن ثبتناك - 17-74#Teks ayat|Al-Isra 17:74]]
+  - Bentuk ayat: `قَلِيلًا`
+  - Makna pada ayat: sedikit
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 17:74:9](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A74%3A9%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وإن كادوا ليستفزونك - 17-76#Teks ayat|Al-Isra 17:76]]
+  - Bentuk ayat: `قَلِيلًا`
+  - Makna pada ayat: sedikit/sebentar
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 17:76:13](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A76%3A13%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ويسألونك عن الروح - 17-85#Teks ayat|Al-Isra 17:85]]
+  - Bentuk ayat: `قَلِيلًا`
+  - Makna pada ayat: sedikit
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 17:85:14](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A85%3A14%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/سيقولون ثلاثة رابعهم - 18-22#Teks ayat|Al-Kahf 18:22]]
+  - Bentuk ayat: `قَلِيلٌ ۗ`
+  - Makna pada ayat: sedikit
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 18:22:22](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A22%3A22%29)
 
 ## Pertanyaan terbuka
 

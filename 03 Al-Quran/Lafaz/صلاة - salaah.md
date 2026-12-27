@@ -32,6 +32,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/019 Maryam/فخلف من بعدهم - 19-59#Teks ayat|Maryam 19:59]]"
   - "[[03 Al-Quran/Ayat/020 Taha/إنني أنا الله - 20-14#Teks ayat|Taha 20:14]]"
   - "[[03 Al-Quran/Ayat/020 Taha/وأمر أهلك بالصلاة - 20-132#Teks ayat|Taha 20:132]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/أقم الصلاة لدلوك - 17-78#Teks ayat|Al-Isra 17:78]]"
 cssclasses:
   - arabic-note
 ---
@@ -290,6 +291,14 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks), `ال` (artikel penentu isim)
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine noun ; جار ومجرور`
   - Sumber: [QAC 20:132:3](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A132%3A3%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/أقم الصلاة لدلوك - 17-78#Teks ayat|Al-Isra 17:78]]
+  - Bentuk ayat: `الصَّلَاةَ`
+  - Makna pada ayat: sholat
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 17:78:2](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A78%3A2%29)
 
 ## Pertanyaan terbuka
 

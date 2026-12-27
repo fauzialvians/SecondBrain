@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "mengikuti"
 occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/لأملأن جهنم منك - 38-85#Teks ayat|Sad 38:85]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/قال اذهب فمن - 17-63#Teks ayat|Al-Isra 17:63]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 2nd person masculine singular object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 38:85:5](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A85%3A5%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/قال اذهب فمن - 17-63#Teks ayat|Al-Isra 17:63]]
+  - Bentuk ayat: `تَبِعَكَ`
+  - Makna pada ayat: mengikuti kamu
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; PRON – 2nd person masculine singular object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 2nd person masculine singular object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 17:63:4](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A63%3A4%29)
 
 ## Pertanyaan terbuka
 

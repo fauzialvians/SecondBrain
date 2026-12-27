@@ -8,6 +8,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/الله الذي يرسل - 30-48#Teks ayat|Ar-Rum 30:48]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/أمن جعل الأرض - 27-61#Teks ayat|An-Naml 27:61]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/ألم تر أن - 24-43#Teks ayat|An-Nur 24:43]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/فإذا جاء وعد - 17-5#Teks ayat|Al-Isra 17:5]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/أو تكون لك - 17-91#Teks ayat|Al-Isra 17:91]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/كلتا الجنتين آتت - 18-33#Teks ayat|Al-Kahf 18:33]]"
 cssclasses:
   - arabic-note
 ---
@@ -61,6 +64,31 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 24:43:17](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A43%3A17%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/فإذا جاء وعد - 17-5#Teks ayat|Al-Isra 17:5]]
+  - Bentuk ayat: `خِلَالَ`
+  - Makna pada ayat: di celah-celah
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 17:5:13](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A5%3A13%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/أو تكون لك - 17-91#Teks ayat|Al-Isra 17:91]]
+  - Bentuk ayat: `خِلَالَهَا`
+  - Makna pada ayat: di celah-celahnya
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم منصوب و«ها» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم منصوب و«ها» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 17:91:10](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A91%3A10%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/كلتا الجنتين آتت - 18-33#Teks ayat|Al-Kahf 18:33]]
+  - Bentuk ayat: `خِلَالَهُمَا`
+  - Makna pada ayat: sela-sela keduanya
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 3rd person masculine dual possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person masculine dual possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 18:33:10](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A33%3A10%29)
 
 ## Pertanyaan terbuka
 

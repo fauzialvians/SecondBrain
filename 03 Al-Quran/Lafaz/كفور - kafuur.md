@@ -14,6 +14,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/031 Luqman/وإذا غشيهم موج - 31-32#Teks ayat|Luqman 31:32]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/إن الله يدافع - 22-38#Teks ayat|Al-Hajj 22:38]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وهو الذي أحياكم - 22-66#Teks ayat|Al-Hajj 22:66]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/إن المبذرين كانوا - 17-27#Teks ayat|Al-Isra 17:27]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وإذا مسكم الضر - 17-67#Teks ayat|Al-Isra 17:67]]"
 cssclasses:
   - arabic-note
 ---
@@ -115,6 +117,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine singular indefinite noun ; اللام لام التوكيد ; اسم مرفوع`
   - Sumber: [QAC 22:66:10](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A66%3A10%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/إن المبذرين كانوا - 17-27#Teks ayat|Al-Isra 17:27]]
+  - Bentuk ayat: `كَفُورًا`
+  - Makna pada ayat: ingkar
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 17:27:9](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A27%3A9%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وإذا مسكم الضر - 17-67#Teks ayat|Al-Isra 17:67]]
+  - Bentuk ayat: `كَفُورًا`
+  - Makna pada ayat: ingkar/kufur
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 17:67:18](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A67%3A18%29)
 
 ## Pertanyaan terbuka
 

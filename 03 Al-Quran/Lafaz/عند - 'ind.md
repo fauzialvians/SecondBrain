@@ -91,6 +91,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/019 Maryam/أطلع الغيب أم - 19-78#Teks ayat|Maryam 19:78]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/لا يملكون الشفاعة - 19-87#Teks ayat|Maryam 19:87]]"
   - "[[03 Al-Quran/Ayat/020 Taha/قال علمها عند - 20-52#Teks ayat|Taha 20:52]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وقضى ربك ألا - 17-23#Teks ayat|Al-Isra 17:23]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/كل ذلك كان - 17-38#Teks ayat|Al-Isra 17:38]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/المال والبنون زينة - 18-46#Teks ayat|Al-Kahf 18:46]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/فوجدا عبدا من - 18-65#Teks ayat|Al-Kahf 18:65]]"
 cssclasses:
   - arabic-note
 ---
@@ -809,6 +813,38 @@ cssclasses:
   - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
   - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
   - Sumber: [QAC 20:52:3](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A52%3A3%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وقضى ربك ألا - 17-23#Teks ayat|Al-Isra 17:23]]
+  - Bentuk ayat: `عِندَكَ`
+  - Makna pada ayat: di sisimu/dalam pemeliharaanmu
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 2nd person masculine singular possessive pronoun ; ظرف مكان منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 2nd person masculine singular possessive pronoun ; ظرف مكان منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 17:23:11](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A23%3A11%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/كل ذلك كان - 17-38#Teks ayat|Al-Isra 17:38]]
+  - Bentuk ayat: `عِندَ`
+  - Makna pada ayat: di sisi
+  - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 17:38:5](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A38%3A5%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/المال والبنون زينة - 18-46#Teks ayat|Al-Kahf 18:46]]
+  - Bentuk ayat: `عِندَ`
+  - Makna pada ayat: di sisi
+  - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 18:46:9](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A46%3A9%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/فوجدا عبدا من - 18-65#Teks ayat|Al-Kahf 18:65]]
+  - Bentuk ayat: `عِندِنَا`
+  - Makna pada ayat: sisi Kami
+  - Fungsi gramatikal: N – genitive noun ; PRON – 1st person plural possessive pronoun ; اسم مجرور و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 1st person plural possessive pronoun ; اسم مجرور و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 18:65:8](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A65%3A8%29)
 
 ## Pertanyaan terbuka
 

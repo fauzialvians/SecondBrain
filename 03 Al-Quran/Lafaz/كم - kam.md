@@ -19,6 +19,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/019 Maryam/وكم أهلكنا قبلهم - 19-74#Teks ayat|Maryam 19:74]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/وكم أهلكنا قبلهم - 19-98#Teks ayat|Maryam 19:98]]"
   - "[[03 Al-Quran/Ayat/020 Taha/أفلم يهد لهم - 20-128#Teks ayat|Taha 20:128]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وكم أهلكنا من - 17-17#Teks ayat|Al-Isra 17:17]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وكذلك بعثناهم ليتساءلوا - 18-19#Teks ayat|Al-Kahf 18:19]]"
 cssclasses:
   - arabic-note
 ---
@@ -151,6 +153,21 @@ cssclasses:
   - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
   - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
   - Sumber: [QAC 20:128:4](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A128%3A4%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وكم أهلكنا من - 17-17#Teks ayat|Al-Isra 17:17]]
+  - Bentuk ayat: `وَكَمْ`
+  - Makna pada ayat: dan berapa banyaknya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; INTG – interrogative noun ; الواو عاطفة ; اسم استفهام
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; INTG – interrogative noun ; الواو عاطفة ; اسم استفهام`
+  - Sumber: [QAC 17:17:1](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A17%3A1%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وكذلك بعثناهم ليتساءلوا - 18-19#Teks ayat|Al-Kahf 18:19]]
+  - Bentuk ayat: `كَمْ`
+  - Makna pada ayat: berapa
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 18:19:8](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A19%3A8%29)
 
 ## Pertanyaan terbuka
 

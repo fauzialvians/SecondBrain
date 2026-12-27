@@ -178,6 +178,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/قال آمنتم له - 20-71#Teks ayat|Taha 20:71]]"
   - "[[03 Al-Quran/Ayat/020 Taha/وكذلك نجزي من - 20-127#Teks ayat|Taha 20:127]]"
   - "[[03 Al-Quran/Ayat/020 Taha/ولو أنا أهلكناهم - 20-134#Teks ayat|Taha 20:134]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وأن الذين لا - 17-10#Teks ayat|Al-Isra 17:10]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/أولئك الذين يدعون - 17-57#Teks ayat|Al-Isra 17:57]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وإن من قرية - 17-58#Teks ayat|Al-Isra 17:58]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وما منع الناس - 18-55#Teks ayat|Al-Kahf 18:55]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وربك الغفور ذو - 18-58#Teks ayat|Al-Kahf 18:58]]"
 cssclasses:
   - arabic-note
 ---
@@ -1642,6 +1647,54 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور`
   - Sumber: [QAC 20:134:4](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A134%3A4%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وأن الذين لا - 17-10#Teks ayat|Al-Isra 17:10]]
+  - Bentuk ayat: `عَذَابًا`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 17:10:8](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A10%3A8%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/أولئك الذين يدعون - 17-57#Teks ayat|Al-Isra 17:57]]
+  - Bentuk ayat: `عَذَابَهُ ۚ`
+  - Makna pada ayat: azab-Nya
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 17:57:13](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A57%3A13%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/أولئك الذين يدعون - 17-57#Teks ayat|Al-Isra 17:57]]
+  - Bentuk ayat: `عَذَابَ`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 17:57:15](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A57%3A15%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وإن من قرية - 17-58#Teks ayat|Al-Isra 17:58]]
+  - Bentuk ayat: `عَذَابًا`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 17:58:12](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A58%3A12%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وما منع الناس - 18-55#Teks ayat|Al-Kahf 18:55]]
+  - Bentuk ayat: `الْعَذَابُ`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 18:55:18](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A55%3A18%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وربك الغفور ذو - 18-58#Teks ayat|Al-Kahf 18:58]]
+  - Bentuk ayat: `الْعَذَابَ ۚ`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 18:58:11](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A58%3A11%29)
 
 ## Pertanyaan terbuka
 

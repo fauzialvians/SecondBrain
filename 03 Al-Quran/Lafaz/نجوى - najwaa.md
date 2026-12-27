@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/أم يحسبون أنا - 43-80#Teks ayat|Az-Zukhruf 43:80]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/لاهية قلوبهم وأسروا - 21-3#Teks ayat|Al-Anbiya 21:3]]"
   - "[[03 Al-Quran/Ayat/020 Taha/فتنازعوا أمرهم بينهم - 20-62#Teks ayat|Taha 20:62]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/نحن أعلم بما - 17-47#Teks ayat|Al-Isra 17:47]]"
 cssclasses:
   - arabic-note
 ---
@@ -106,6 +107,13 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 20:62:5](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A62%3A5%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/نحن أعلم بما - 17-47#Teks ayat|Al-Isra 17:47]]
+  - Bentuk ayat: `نَجْوَىٰ`
+  - Makna pada ayat: berbisik-bisik
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 17:47:11](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A47%3A11%29)
 
 ## Pertanyaan terbuka
 

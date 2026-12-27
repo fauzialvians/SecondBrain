@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/فقضاهن سبع سماوات - 41-12#Teks ayat|Fussilat 41:12]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ولقد خلقنا فوقكم - 23-17#Teks ayat|Al-Mu'minun 23:17]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/قل من رب - 23-86#Teks ayat|Al-Mu'minun 23:86]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/تسبح له السماوات - 17-44#Teks ayat|Al-Isra 17:44]]"
 cssclasses:
   - arabic-note
 ---
@@ -98,6 +99,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 23:86:5](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A86%3A5%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/تسبح له السماوات - 17-44#Teks ayat|Al-Isra 17:44]]
+  - Bentuk ayat: `السَّبْعُ`
+  - Makna pada ayat: tujuh
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 17:44:4](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A44%3A4%29)
 
 ## Pertanyaan terbuka
 

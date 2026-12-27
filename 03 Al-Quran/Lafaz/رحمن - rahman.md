@@ -56,6 +56,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/ولقد قال لهم - 20-90#Teks ayat|Taha 20:90]]"
   - "[[03 Al-Quran/Ayat/020 Taha/يومئذ يتبعون الداعي - 20-108#Teks ayat|Taha 20:108]]"
   - "[[03 Al-Quran/Ayat/020 Taha/يومئذ لا تنفع - 20-109#Teks ayat|Taha 20:109]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/قل ادعوا الله - 17-110#Teks ayat|Al-Isra 17:110]]"
 cssclasses:
   - arabic-note
 ---
@@ -499,6 +500,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
   - Sumber: [QAC 20:109:9](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A109%3A9%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/قل ادعوا الله - 17-110#Teks ayat|Al-Isra 17:110]]
+  - Bentuk ayat: `الرَّحْمَٰنَ ۖ`
+  - Makna pada ayat: ar-rahman
+  - Fungsi gramatikal: N – accusative masculine singular noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine singular noun ; اسم منصوب`
+  - Sumber: [QAC 17:110:6](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A110%3A6%29)
 
 ## Pertanyaan terbuka
 

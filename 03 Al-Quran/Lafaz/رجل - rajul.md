@@ -16,6 +16,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/إن هو إلا - 23-25#Teks ayat|Al-Mu'minun 23:25]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/إن هو إلا - 23-38#Teks ayat|Al-Mu'minun 23:38]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/أو يلقى إليه - 25-8#Teks ayat|Al-Furqan 25:8]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/نحن أعلم بما - 17-47#Teks ayat|Al-Isra 17:47]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال له صاحبه - 18-37#Teks ayat|Al-Kahf 18:37]]"
 cssclasses:
   - arabic-note
 ---
@@ -157,6 +159,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 25:8:16](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A8%3A16%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/نحن أعلم بما - 17-47#Teks ayat|Al-Isra 17:47]]
+  - Bentuk ayat: `رَجُلًا`
+  - Makna pada ayat: seorang laki-laki
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 17:47:18](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A47%3A18%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/قال له صاحبه - 18-37#Teks ayat|Al-Kahf 18:37]]
+  - Bentuk ayat: `رَجُلًا`
+  - Makna pada ayat: seorang laki-laki
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 18:37:16](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A37%3A16%29)
 
 ## Pertanyaan terbuka
 

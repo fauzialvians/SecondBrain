@@ -62,6 +62,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/فقولا له قولا - 20-44#Teks ayat|Taha 20:44]]"
   - "[[03 Al-Quran/Ayat/020 Taha/وكذلك أنزلناه قرآنا - 20-113#Teks ayat|Taha 20:113]]"
   - "[[03 Al-Quran/Ayat/020 Taha/فاصبر على ما - 20-130#Teks ayat|Taha 20:130]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/فلعلك باخع نفسك - 18-6#Teks ayat|Al-Kahf 18:6]]"
 cssclasses:
   - arabic-note
 ---
@@ -605,6 +606,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `ACC – accusative particle ; PRON – 2nd person masculine singular object pronoun ; حرف نصب من اخوات «ان» والكاف ضمير متصل في محل نصب اسم «لعل»`
   - Sumber: [QAC 20:130:19](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A130%3A19%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/فلعلك باخع نفسك - 18-6#Teks ayat|Al-Kahf 18:6]]
+  - Bentuk ayat: `فَلَعَلَّكَ`
+  - Makna pada ayat: maka barangkali kamu
+  - Fungsi gramatikal: REM – prefixed resumption particle ; ACC – accusative particle ; PRON – 2nd person masculine singular object pronoun ; الفاء استئنافية ; حرف نصب من اخوات «ان» والكاف ضمير متصل في محل نصب اسم «لعل»
+  - Imbuhan: `فَ` (segmen QAC REM), `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; ACC – accusative particle ; PRON – 2nd person masculine singular object pronoun ; الفاء استئنافية ; حرف نصب من اخوات «ان» والكاف ضمير متصل في محل نصب اسم «لعل»`
+  - Sumber: [QAC 18:6:1](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A6%3A1%29)
 
 ## Pertanyaan terbuka
 

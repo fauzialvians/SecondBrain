@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/جند ما هنالك - 38-11#Teks ayat|Sad 38:11]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/هنالك ابتلي المؤمنون - 33-11#Teks ayat|Al-Ahzab 33:11]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/وإذا ألقوا منها - 25-13#Teks ayat|Al-Furqan 25:13]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/هنالك الولاية لله - 18-44#Teks ayat|Al-Kahf 18:44]]"
 cssclasses:
   - arabic-note
 ---
@@ -71,6 +72,13 @@ cssclasses:
   - Fungsi gramatikal: T – time adverb ; ظرف زمان
   - Morfologi QAC: `T – time adverb ; ظرف زمان`
   - Sumber: [QAC 25:13:8](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A13%3A8%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/هنالك الولاية لله - 18-44#Teks ayat|Al-Kahf 18:44]]
+  - Bentuk ayat: `هُنَالِكَ`
+  - Makna pada ayat: di sana
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 18:44:1](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A44%3A1%29)
 
 ## Pertanyaan terbuka
 

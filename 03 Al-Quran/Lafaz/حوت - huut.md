@@ -7,6 +7,8 @@ meaning: "ikan"
 occurrences:
   - "[[03 Al-Quran/Ayat/068 Al-Qalam/فاصبر لحكم ربك - 68-48#Teks ayat|Al-Qalam 68:48]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/فالتقمه الحوت وهو - 37-142#Teks ayat|As-Saffat 37:142]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/فلما بلغا مجمع - 18-61#Teks ayat|Al-Kahf 18:61]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال أرأيت إذ - 18-63#Teks ayat|Al-Kahf 18:63]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +52,23 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine noun → Fish ; اسم مرفوع`
   - Sumber: [QAC 37:142:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A142%3A2%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/فلما بلغا مجمع - 18-61#Teks ayat|Al-Kahf 18:61]]
+  - Bentuk ayat: `حُوتَهُمَا`
+  - Makna pada ayat: ikan keduanya
+  - Fungsi gramatikal: N – accusative masculine noun → Fish ; PRON – 3rd person masculine dual possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun → Fish ; PRON – 3rd person masculine dual possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 18:61:6](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A61%3A6%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/قال أرأيت إذ - 18-63#Teks ayat|Al-Kahf 18:63]]
+  - Bentuk ayat: `الْحُوتَ`
+  - Makna pada ayat: ikan
+  - Fungsi gramatikal: N – accusative masculine noun → Fish ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun → Fish ; اسم منصوب`
+  - Sumber: [QAC 18:63:9](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A63%3A9%29)
 
 ## Pertanyaan terbuka
 

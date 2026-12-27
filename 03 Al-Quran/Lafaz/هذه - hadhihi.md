@@ -24,6 +24,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/إذ قال لأبيه - 21-52#Teks ayat|Al-Anbiya 21:52]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/إن هذه أمتكم - 21-92#Teks ayat|Al-Anbiya 21:92]]"
   - "[[03 Al-Quran/Ayat/020 Taha/قالوا لن نؤثرك - 20-72#Teks ayat|Taha 20:72]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ومن كان في - 17-72#Teks ayat|Al-Isra 17:72]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وكذلك بعثناهم ليتساءلوا - 18-19#Teks ayat|Al-Kahf 18:19]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/ودخل جنته وهو - 18-35#Teks ayat|Al-Kahf 18:35]]"
 cssclasses:
   - arabic-note
 ---
@@ -185,6 +188,27 @@ cssclasses:
   - Fungsi gramatikal: DEM – feminine singular demonstrative pronoun ; اسم اشارة
   - Morfologi QAC: `DEM – feminine singular demonstrative pronoun ; اسم اشارة`
   - Sumber: [QAC 20:72:17](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A72%3A17%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ومن كان في - 17-72#Teks ayat|Al-Isra 17:72]]
+  - Bentuk ayat: `هَٰذِهِ`
+  - Makna pada ayat: (dunia) ini
+  - Fungsi gramatikal: DEM – feminine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – feminine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 17:72:4](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A72%3A4%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وكذلك بعثناهم ليتساءلوا - 18-19#Teks ayat|Al-Kahf 18:19]]
+  - Bentuk ayat: `هَٰذِهِ`
+  - Makna pada ayat: ini
+  - Fungsi gramatikal: DEM – feminine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – feminine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 18:19:24](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A19%3A24%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/ودخل جنته وهو - 18-35#Teks ayat|Al-Kahf 18:35]]
+  - Bentuk ayat: `هَٰذِهِ`
+  - Makna pada ayat: ini
+  - Fungsi gramatikal: DEM – feminine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – feminine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 18:35:11](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A35%3A11%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "Kami berikan/panjangkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/أيحسبون أنما نمدهم - 23-55#Teks ayat|Al-Mu'minun 23:55]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/كلا نمد هؤلاء - 17-20#Teks ayat|Al-Isra 17:20]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 1st person plural (form IV) imperfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 23:55:3](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A55%3A3%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/كلا نمد هؤلاء - 17-20#Teks ayat|Al-Isra 17:20]]
+  - Bentuk ayat: `نُّمِدُّ`
+  - Makna pada ayat: Kami berikan bantuan
+  - Fungsi gramatikal: V – 1st person plural (form IV) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 1st person plural (form IV) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 17:20:2](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A20%3A2%29)
 
 ## Pertanyaan terbuka
 

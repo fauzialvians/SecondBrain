@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/067 Al-Mulk/أم أمنتم من - 67-17#Teks ayat|Al-Mulk 67:17]]"
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/إنا أرسلنا عليهم - 54-34#Teks ayat|Al-Qamar 54:34]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/فكلا أخذنا بذنبه - 29-40#Teks ayat|Al-Ankabut 29:40]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/أفأمنتم أن يخسف - 17-68#Teks ayat|Al-Isra 17:68]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite active participle ; اسم منصوب`
   - Sumber: [QAC 29:40:8](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A40%3A8%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/أفأمنتم أن يخسف - 17-68#Teks ayat|Al-Isra 17:68]]
+  - Bentuk ayat: `حَاصِبًا`
+  - Makna pada ayat: angin keras yang mengandung pasir
+  - Fungsi gramatikal: N – accusative masculine indefinite active participle ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite active participle ; اسم منصوب`
+  - Sumber: [QAC 17:68:10](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A68%3A10%29)
 
 ## Pertanyaan terbuka
 

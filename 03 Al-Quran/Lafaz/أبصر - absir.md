@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/وأبصرهم فسوف يبصرون - 37-175#Teks ayat|As-Saffat 37:175]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/وأبصر فسوف يبصرون - 37-179#Teks ayat|As-Saffat 37:179]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/أسمع بهم وأبصر - 19-38#Teks ayat|Maryam 19:38]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/قل الله أعلم - 18-26#Teks ayat|Al-Kahf 18:26]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,13 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form IV) imperative verb ; الواو عاطفة ; فعل أمر`
   - Sumber: [QAC 19:38:3](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A38%3A3%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/قل الله أعلم - 18-26#Teks ayat|Al-Kahf 18:26]]
+  - Bentuk ayat: `أَبْصِرْ`
+  - Makna pada ayat: alangkah terang penglihatan
+  - Fungsi gramatikal: V – 2nd person masculine singular (form IV) imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular (form IV) imperative verb ; فعل أمر`
+  - Sumber: [QAC 18:26:10](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A26%3A10%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "sungai"
 occurrences:
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/إن المتقين في - 54-54#Teks ayat|Al-Qamar 54:54]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/كلتا الجنتين آتت - 18-33#Teks ayat|Al-Kahf 18:33]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine indefinite noun ; الواو عاطفة ; اسم مجرور`
   - Sumber: [QAC 54:54:5](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A54%3A5%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/كلتا الجنتين آتت - 18-33#Teks ayat|Al-Kahf 18:33]]
+  - Bentuk ayat: `نَهَرًا`
+  - Makna pada ayat: sungai
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 18:33:11](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A33%3A11%29)
 
 ## Pertanyaan terbuka
 

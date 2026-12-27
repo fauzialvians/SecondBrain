@@ -188,6 +188,17 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/ولقد أريناه آياتنا - 20-56#Teks ayat|Taha 20:56]]"
   - "[[03 Al-Quran/Ayat/020 Taha/إنما إلهكم الله - 20-98#Teks ayat|Taha 20:98]]"
   - "[[03 Al-Quran/Ayat/020 Taha/قل كل متربص - 20-135#Teks ayat|Taha 20:135]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وجعلنا الليل والنهار - 17-12#Teks ayat|Al-Isra 17:12]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وكل إنسان ألزمناه - 17-13#Teks ayat|Al-Isra 17:13]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/كلا نمد هؤلاء - 17-20#Teks ayat|Al-Isra 17:20]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ولا تجعل يدك - 17-29#Teks ayat|Al-Isra 17:29]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ولا تقف ما - 17-36#Teks ayat|Al-Isra 17:36]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/كل ذلك كان - 17-38#Teks ayat|Al-Isra 17:38]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/يوم ندعو كل - 17-71#Teks ayat|Al-Isra 17:71]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/قل كل يعمل - 17-84#Teks ayat|Al-Isra 17:84]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ولقد صرفنا للناس - 17-89#Teks ayat|Al-Isra 17:89]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/واضرب لهم مثل - 18-45#Teks ayat|Al-Kahf 18:45]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/ولقد صرفنا في - 18-54#Teks ayat|Al-Kahf 18:54]]"
 cssclasses:
   - arabic-note
 ---
@@ -1656,6 +1667,87 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 20:135:2](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A135%3A2%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وجعلنا الليل والنهار - 17-12#Teks ayat|Al-Isra 17:12]]
+  - Bentuk ayat: `وَكُلَّ`
+  - Makna pada ayat: dan tiap-tiap/segala
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 17:12:20](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A12%3A20%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وكل إنسان ألزمناه - 17-13#Teks ayat|Al-Isra 17:13]]
+  - Bentuk ayat: `وَكُلَّ`
+  - Makna pada ayat: dan tiap-tiap
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 17:13:1](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A13%3A1%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/كلا نمد هؤلاء - 17-20#Teks ayat|Al-Isra 17:20]]
+  - Bentuk ayat: `كُلًّا`
+  - Makna pada ayat: masing-masing
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 17:20:1](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A20%3A1%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ولا تجعل يدك - 17-29#Teks ayat|Al-Isra 17:29]]
+  - Bentuk ayat: `كُلَّ`
+  - Makna pada ayat: segala/habis-habis
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 17:29:9](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A29%3A9%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ولا تقف ما - 17-36#Teks ayat|Al-Isra 17:36]]
+  - Bentuk ayat: `كُلُّ`
+  - Makna pada ayat: tiap-tiap/semuanya
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 17:36:12](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A36%3A12%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/كل ذلك كان - 17-38#Teks ayat|Al-Isra 17:38]]
+  - Bentuk ayat: `كُلُّ`
+  - Makna pada ayat: tiap-tiap/semua
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 17:38:1](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A38%3A1%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/يوم ندعو كل - 17-71#Teks ayat|Al-Isra 17:71]]
+  - Bentuk ayat: `كُلَّ`
+  - Makna pada ayat: tiap-tiap
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 17:71:3](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A71%3A3%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/قل كل يعمل - 17-84#Teks ayat|Al-Isra 17:84]]
+  - Bentuk ayat: `كُلٌّ`
+  - Makna pada ayat: tiap-tiap (orang)
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 17:84:2](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A84%3A2%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ولقد صرفنا للناس - 17-89#Teks ayat|Al-Isra 17:89]]
+  - Bentuk ayat: `كُلِّ`
+  - Makna pada ayat: tiap-tiap
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 17:89:8](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A89%3A8%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/واضرب لهم مثل - 18-45#Teks ayat|Al-Kahf 18:45]]
+  - Bentuk ayat: `كُلِّ`
+  - Makna pada ayat: segala
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 18:45:21](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A45%3A21%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/ولقد صرفنا في - 18-54#Teks ayat|Al-Kahf 18:54]]
+  - Bentuk ayat: `كُلِّ`
+  - Makna pada ayat: setiap
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 18:54:8](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A54%3A8%29)
 
 ## Pertanyaan terbuka
 

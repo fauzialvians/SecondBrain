@@ -18,6 +18,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ووهبنا له إسحاق - 21-72#Teks ayat|Al-Anbiya 21:72]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وأدخلناه في رحمتنا - 21-75#Teks ayat|Al-Anbiya 21:75]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وأدخلناهم في رحمتنا - 21-86#Teks ayat|Al-Anbiya 21:86]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ربكم أعلم بما - 17-25#Teks ayat|Al-Isra 17:25]]"
 cssclasses:
   - arabic-note
 ---
@@ -148,6 +149,13 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
   - Sumber: [QAC 21:86:6](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A86%3A6%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ربكم أعلم بما - 17-25#Teks ayat|Al-Isra 17:25]]
+  - Bentuk ayat: `صَالِحِينَ`
+  - Makna pada ayat: orang-orang yang baik
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 17:25:8](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A25%3A8%29)
 
 ## Pertanyaan terbuka
 

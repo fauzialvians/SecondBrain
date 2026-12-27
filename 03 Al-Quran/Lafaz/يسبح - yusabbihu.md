@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/064 At-Taghabun/يسبح لله ما - 64-1#Teks ayat|At-Taghabun 64:1]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/في بيوت أذن - 24-36#Teks ayat|An-Nur 24:36]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/ألم تر أن - 24-41#Teks ayat|An-Nur 24:41]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/تسبح له السماوات - 17-44#Teks ayat|Al-Isra 17:44]]"
 cssclasses:
   - arabic-note
 ---
@@ -72,6 +73,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form II) imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular (form II) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 24:41:5](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A41%3A5%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/تسبح له السماوات - 17-44#Teks ayat|Al-Isra 17:44]]
+  - Bentuk ayat: `يُسَبِّحُ`
+  - Makna pada ayat: bertasbih
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 17:44:12](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A44%3A12%29)
 
 ## Pertanyaan terbuka
 

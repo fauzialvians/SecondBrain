@@ -6,6 +6,7 @@ part_of_speech: "sifat (QAC POS ADJ)"
 meaning: "tandus"
 occurrences:
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/أولم يروا أنا - 32-27#Teks ayat|As-Sajdah 32:27]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وإنا لجاعلون ما - 18-8#Teks ayat|Al-Kahf 18:8]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `ADJ – genitive masculine singular adjective ; صفة مجرورة`
   - Sumber: [QAC 32:27:8](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A27%3A8%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وإنا لجاعلون ما - 18-8#Teks ayat|Al-Kahf 18:8]]
+  - Bentuk ayat: `جُرُزًا`
+  - Makna pada ayat: tandus/gersang
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 18:8:6](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A8%3A6%29)
 
 ## Pertanyaan terbuka
 

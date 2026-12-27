@@ -44,6 +44,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/019 Maryam/إن الذين آمنوا - 19-96#Teks ayat|Maryam 19:96]]"
   - "[[03 Al-Quran/Ayat/020 Taha/ومن يأته مؤمنا - 20-75#Teks ayat|Taha 20:75]]"
   - "[[03 Al-Quran/Ayat/020 Taha/ومن يعمل من - 20-112#Teks ayat|Taha 20:112]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/إن هذا القرآن - 17-9#Teks ayat|Al-Isra 17:9]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/قيما لينذر بأسا - 18-2#Teks ayat|Al-Kahf 18:2]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/إن الذين آمنوا - 18-30#Teks ayat|Al-Kahf 18:30]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/المال والبنون زينة - 18-46#Teks ayat|Al-Kahf 18:46]]"
 cssclasses:
   - arabic-note
 ---
@@ -382,6 +386,38 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive feminine plural active participle ; اسم مجرور`
   - Sumber: [QAC 20:112:4](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A112%3A4%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/إن هذا القرآن - 17-9#Teks ayat|Al-Isra 17:9]]
+  - Bentuk ayat: `الصَّالِحَاتِ`
+  - Makna pada ayat: kebajikan/amal saleh
+  - Fungsi gramatikal: N – genitive feminine plural active participle ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 17:9:12](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A9%3A12%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/قيما لينذر بأسا - 18-2#Teks ayat|Al-Kahf 18:2]]
+  - Bentuk ayat: `الصَّالِحَاتِ`
+  - Makna pada ayat: kebajikan/saleh
+  - Fungsi gramatikal: N – accusative feminine plural active participle ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 18:2:11](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A2%3A11%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/إن الذين آمنوا - 18-30#Teks ayat|Al-Kahf 18:30]]
+  - Bentuk ayat: `الصَّالِحَاتِ`
+  - Makna pada ayat: kebajikan/saleh
+  - Fungsi gramatikal: N – genitive feminine plural active participle ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 18:30:5](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A30%3A5%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/المال والبنون زينة - 18-46#Teks ayat|Al-Kahf 18:46]]
+  - Bentuk ayat: `الصَّالِحَاتُ`
+  - Makna pada ayat: kebajikan(amal saleh)
+  - Fungsi gramatikal: N – genitive feminine plural active participle ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 18:46:7](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A46%3A7%29)
 
 ## Pertanyaan terbuka
 

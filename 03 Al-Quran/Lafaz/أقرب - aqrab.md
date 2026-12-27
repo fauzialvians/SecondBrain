@@ -9,6 +9,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/050 Qaf/ولقد خلقنا الإنسان - 50-16#Teks ayat|Qaf 50:16]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/يدعو لمن ضره - 22-13#Teks ayat|Al-Hajj 22:13]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/فأردنا أن يبدلهما - 18-81#Teks ayat|Al-Kahf 18:81]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/أولئك الذين يدعون - 17-57#Teks ayat|Al-Isra 17:57]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/إلا أن يشاء - 18-24#Teks ayat|Al-Kahf 18:24]]"
 cssclasses:
   - arabic-note
 ---
@@ -65,6 +67,21 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine singular noun ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 18:81:8](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A81%3A8%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/أولئك الذين يدعون - 17-57#Teks ayat|Al-Isra 17:57]]
+  - Bentuk ayat: `أَقْرَبُ`
+  - Makna pada ayat: lebih dekat
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 17:57:9](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A57%3A9%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/إلا أن يشاء - 18-24#Teks ayat|Al-Kahf 18:24]]
+  - Bentuk ayat: `لِأَقْرَبَ`
+  - Makna pada ayat: untuk yang lebih dekat
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine singular noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine singular noun ; جار ومجرور`
+  - Sumber: [QAC 18:24:14](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A24%3A14%29)
 
 ## Pertanyaan terbuka
 

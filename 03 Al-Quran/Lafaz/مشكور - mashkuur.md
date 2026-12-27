@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "disyukuri"
 occurrences:
   - "[[03 Al-Quran/Ayat/076 Al-Insan/إن هذا كان - 76-22#Teks ayat|Al-Insan 76:22]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ومن أراد الآخرة - 17-19#Teks ayat|Al-Isra 17:19]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite passive participle ; اسم منصوب`
   - Sumber: [QAC 76:22:8](https://corpus.quran.com/wordmorphology.jsp?location=%2876%3A22%3A8%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ومن أراد الآخرة - 17-19#Teks ayat|Al-Isra 17:19]]
+  - Bentuk ayat: `مَّشْكُورًا`
+  - Makna pada ayat: disyukuri (dibalas dengan baik)
+  - Fungsi gramatikal: N – accusative masculine indefinite passive participle ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite passive participle ; اسم منصوب`
+  - Sumber: [QAC 17:19:12](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A19%3A12%29)
 
 ## Pertanyaan terbuka
 

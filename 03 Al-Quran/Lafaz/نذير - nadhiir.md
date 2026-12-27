@@ -37,6 +37,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/تبارك الذي نزل - 25-1#Teks ayat|Al-Furqan 25:1]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/وقالوا مال هذا - 25-7#Teks ayat|Al-Furqan 25:7]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/قل يا أيها الناس - 22-49#Teks ayat|Al-Hajj 22:49]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وبالحق أنزلناه وبالحق - 17-105#Teks ayat|Al-Isra 17:105]]"
 cssclasses:
   - arabic-note
 ---
@@ -342,6 +343,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 22:49:7](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A49%3A7%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وبالحق أنزلناه وبالحق - 17-105#Teks ayat|Al-Isra 17:105]]
+  - Bentuk ayat: `وَنَذِيرًا`
+  - Makna pada ayat: dan pemberi peringatan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 17:105:9](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A105%3A9%29)
 
 ## Pertanyaan terbuka
 

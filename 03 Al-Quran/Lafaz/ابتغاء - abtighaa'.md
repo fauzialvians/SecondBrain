@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها الذين آمنوا - 60-1#Teks ayat|Al-Mumtahanah 60:1]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/ثم قفينا على - 57-27#Teks ayat|Al-Hadid 57:27]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/ومن آياته منامكم - 30-23#Teks ayat|Ar-Rum 30:23]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وإما تعرضن عنهم - 17-28#Teks ayat|Al-Isra 17:28]]"
 cssclasses:
   - arabic-note
 ---
@@ -67,6 +68,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine (form VIII) verbal noun ; PRON – 2nd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 30:23:6](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A23%3A6%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وإما تعرضن عنهم - 17-28#Teks ayat|Al-Isra 17:28]]
+  - Bentuk ayat: `ابْتِغَاءَ`
+  - Makna pada ayat: mencari
+  - Fungsi gramatikal: N – accusative masculine (form VIII) verbal noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine (form VIII) verbal noun ; اسم منصوب`
+  - Sumber: [QAC 17:28:4](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A28%3A4%29)
 
 ## Pertanyaan terbuka
 

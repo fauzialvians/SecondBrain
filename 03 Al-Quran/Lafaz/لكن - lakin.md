@@ -29,6 +29,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/لن ينال الله - 22-37#Teks ayat|Al-Hajj 22:37]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/أفلم يسيروا في - 22-46#Teks ayat|Al-Hajj 22:46]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/أسمع بهم وأبصر - 19-38#Teks ayat|Maryam 19:38]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/تسبح له السماوات - 17-44#Teks ayat|Al-Isra 17:44]]"
 cssclasses:
   - arabic-note
 ---
@@ -246,6 +247,14 @@ cssclasses:
   - Fungsi gramatikal: AMD – amendment particle ; حرف استدراك
   - Morfologi QAC: `AMD – amendment particle ; حرف استدراك`
   - Sumber: [QAC 19:38:6](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A38%3A6%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/تسبح له السماوات - 17-44#Teks ayat|Al-Isra 17:44]]
+  - Bentuk ayat: `وَلَٰكِن`
+  - Makna pada ayat: akan tetapi
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; AMD – amendment particle ; الواو عاطفة ; حرف استدراك
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; AMD – amendment particle ; الواو عاطفة ; حرف استدراك`
+  - Sumber: [QAC 17:44:14](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A44%3A14%29)
 
 ## Pertanyaan terbuka
 

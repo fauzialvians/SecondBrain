@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/اركض برجلك هذا - 38-42#Teks ayat|Sad 38:42]]"
   - "[[03 Al-Quran/Ayat/038 Sad/متكئين فيها يدعون - 38-51#Teks ayat|Sad 38:51]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/وما يستوي البحران - 35-12#Teks ayat|Fatir 35:12]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وقل الحق من - 18-29#Teks ayat|Al-Kahf 18:29]]"
 cssclasses:
   - arabic-note
 ---
@@ -80,6 +81,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 35:12:8](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A12%3A8%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وقل الحق من - 18-29#Teks ayat|Al-Kahf 18:29]]
+  - Bentuk ayat: `الشَّرَابُ`
+  - Makna pada ayat: minuman
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 18:29:26](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A29%3A26%29)
 
 ## Pertanyaan terbuka
 

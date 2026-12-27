@@ -22,6 +22,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وليعلم الذين أوتوا - 22-54#Teks ayat|Al-Hajj 22:54]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/لكل أمة جعلنا - 22-67#Teks ayat|Al-Hajj 22:67]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/وإن الله ربي - 19-36#Teks ayat|Maryam 19:36]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وأوفوا الكيل إذا - 17-35#Teks ayat|Al-Isra 17:35]]"
 cssclasses:
   - arabic-note
 ---
@@ -185,6 +186,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite (form X) active participle ; اسم مرفوع`
   - Sumber: [QAC 19:36:8](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A36%3A8%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وأوفوا الكيل إذا - 17-35#Teks ayat|Al-Isra 17:35]]
+  - Bentuk ayat: `الْمُسْتَقِيمِ ۚ`
+  - Makna pada ayat: lurus/benar
+  - Fungsi gramatikal: N – genitive masculine (form X) active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine (form X) active participle ; اسم مجرور`
+  - Sumber: [QAC 17:35:7](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A35%3A7%29)
 
 ## Pertanyaan terbuka
 

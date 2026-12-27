@@ -19,6 +19,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/019 Maryam/وقالوا اتخذ الرحمن - 19-88#Teks ayat|Maryam 19:88]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/أن دعوا للرحمن - 19-91#Teks ayat|Maryam 19:91]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/وما ينبغي للرحمن - 19-92#Teks ayat|Maryam 19:92]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وقل الحمد لله - 17-111#Teks ayat|Al-Isra 17:111]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وينذر الذين قالوا - 18-4#Teks ayat|Al-Kahf 18:4]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/ولولا إذ دخلت - 18-39#Teks ayat|Al-Kahf 18:39]]"
 cssclasses:
   - arabic-note
 ---
@@ -161,6 +164,31 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 19:92:6](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A92%3A6%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وقل الحمد لله - 17-111#Teks ayat|Al-Isra 17:111]]
+  - Bentuk ayat: `وَلَدًا`
+  - Makna pada ayat: seorang anak
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 17:111:7](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A111%3A7%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وينذر الذين قالوا - 18-4#Teks ayat|Al-Kahf 18:4]]
+  - Bentuk ayat: `وَلَدًا`
+  - Makna pada ayat: seorang anak
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 18:4:6](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A4%3A6%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/ولولا إذ دخلت - 18-39#Teks ayat|Al-Kahf 18:39]]
+  - Bentuk ayat: `وَوَلَدًا`
+  - Makna pada ayat: dan anak-anak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 18:39:19](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A39%3A19%29)
 
 ## Pertanyaan terbuka
 

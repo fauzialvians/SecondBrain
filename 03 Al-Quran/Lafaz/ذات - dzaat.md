@@ -24,6 +24,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/أمن خلق السماوات - 27-60#Teks ayat|An-Naml 27:60]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/وجعلنا ابن مريم - 23-50#Teks ayat|Al-Mu'minun 23:50]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/يوم ترونها تذهل - 22-2#Teks ayat|Al-Hajj 22:2]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وترى الشمس إذا - 18-17#Teks ayat|Al-Kahf 18:17]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وتحسبهم أيقاظا وهم - 18-18#Teks ayat|Al-Kahf 18:18]]"
 cssclasses:
   - arabic-note
 ---
@@ -194,6 +196,35 @@ cssclasses:
   - Fungsi gramatikal: N – genitive feminine singular noun ; اسم مجرور
   - Morfologi QAC: `N – genitive feminine singular noun ; اسم مجرور`
   - Sumber: [QAC 22:2:10](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A2%3A10%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وترى الشمس إذا - 18-17#Teks ayat|Al-Kahf 18:17]]
+  - Bentuk ayat: `ذَاتَ`
+  - Makna pada ayat: disebelah
+  - Fungsi gramatikal: LOC – accusative feminine singular location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative feminine singular location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 18:17:8](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A17%3A8%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وترى الشمس إذا - 18-17#Teks ayat|Al-Kahf 18:17]]
+  - Bentuk ayat: `ذَاتَ`
+  - Makna pada ayat: disebelah
+  - Fungsi gramatikal: LOC – accusative feminine singular location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative feminine singular location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 18:17:13](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A17%3A13%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وتحسبهم أيقاظا وهم - 18-18#Teks ayat|Al-Kahf 18:18]]
+  - Bentuk ayat: `ذَاتَ`
+  - Makna pada ayat: sebelah
+  - Fungsi gramatikal: N – nominative feminine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 18:18:6](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A18%3A6%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وتحسبهم أيقاظا وهم - 18-18#Teks ayat|Al-Kahf 18:18]]
+  - Bentuk ayat: `وَذَاتَ`
+  - Makna pada ayat: dan sebelah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative feminine singular noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative feminine singular noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 18:18:8](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A18%3A8%29)
 
 ## Pertanyaan terbuka
 

@@ -37,6 +37,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/واقترب الوعد الحق - 21-97#Teks ayat|Al-Anbiya 21:97]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/فاختلف الأحزاب من - 19-37#Teks ayat|Maryam 19:37]]"
   - "[[03 Al-Quran/Ayat/020 Taha/قال لهم موسى - 20-61#Teks ayat|Taha 20:61]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/ووضع الكتاب فترى - 18-49#Teks ayat|Al-Kahf 18:49]]"
 cssclasses:
   - arabic-note
 ---
@@ -341,6 +342,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 20:61:4](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A61%3A4%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/ووضع الكتاب فترى - 18-49#Teks ayat|Al-Kahf 18:49]]
+  - Bentuk ayat: `يَا وَيْلَتَنَا`
+  - Makna pada ayat: aduh celakalah kami
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – nominative noun ; PRON – 1st person plural possessive pronoun ; أداة نداء ; اسم مرفوع و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `يَا` (segmen QAC VOC), `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – nominative noun ; PRON – 1st person plural possessive pronoun ; أداة نداء ; اسم مرفوع و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 18:49:9](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A49%3A9%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,8 @@ meaning: "terlaksana"
 occurrences:
   - "[[03 Al-Quran/Ayat/073 Al-Muzzammil/السماء منفطر به - 73-18#Teks ayat|Al-Muzzammil 73:18]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وإذ تقول للذي - 33-37#Teks ayat|Al-Ahzab 33:37]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/فإذا جاء وعد - 17-5#Teks ayat|Al-Isra 17:5]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ويقولون سبحان ربنا - 17-108#Teks ayat|Al-Isra 17:108]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +52,23 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite passive participle ; اسم منصوب`
   - Sumber: [QAC 33:37:48](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A37%3A48%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/فإذا جاء وعد - 17-5#Teks ayat|Al-Isra 17:5]]
+  - Bentuk ayat: `مَّفْعُولًا`
+  - Makna pada ayat: terlaksana
+  - Fungsi gramatikal: N – accusative masculine indefinite passive participle ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite passive participle ; اسم منصوب`
+  - Sumber: [QAC 17:5:17](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A5%3A17%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ويقولون سبحان ربنا - 17-108#Teks ayat|Al-Isra 17:108]]
+  - Bentuk ayat: `لَمَفْعُولًا`
+  - Makna pada ayat: pasti dilaksanakan
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – accusative masculine indefinite passive participle ; اللام لام التوكيد ; اسم منصوب
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – accusative masculine indefinite passive participle ; اللام لام التوكيد ; اسم منصوب`
+  - Sumber: [QAC 17:108:8](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A108%3A8%29)
 
 ## Pertanyaan terbuka
 

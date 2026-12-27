@@ -6,6 +6,8 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kami mengirimkan/menurunkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/لنرسل عليهم حجارة - 51-33#Teks ayat|Adh-Dhariyat 51:33]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وما منعنا أن - 17-59#Teks ayat|Al-Isra 17:59]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وما نرسل المرسلين - 18-56#Teks ayat|Al-Kahf 18:56]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +43,27 @@ cssclasses:
   - Imbuhan: `لِ` (segmen QAC PRP)
   - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 1st person plural (form IV) imperfect verb, subjunctive mood ; اللام لام التعليل ; فعل مضارع منصوب`
   - Sumber: [QAC 51:33:1](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A33%3A1%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وما منعنا أن - 17-59#Teks ayat|Al-Isra 17:59]]
+  - Bentuk ayat: `نُّرْسِلَ`
+  - Makna pada ayat: kami mengirimkan
+  - Fungsi gramatikal: V – 1st person plural (form IV) imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 1st person plural (form IV) imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 17:59:4](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A59%3A4%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وما منعنا أن - 17-59#Teks ayat|Al-Isra 17:59]]
+  - Bentuk ayat: `نُرْسِلُ`
+  - Makna pada ayat: Kami mengirim
+  - Fungsi gramatikal: V – 1st person plural (form IV) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 1st person plural (form IV) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 17:59:18](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A59%3A18%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وما نرسل المرسلين - 18-56#Teks ayat|Al-Kahf 18:56]]
+  - Bentuk ayat: `نُرْسِلُ`
+  - Makna pada ayat: Kami mengutus
+  - Fungsi gramatikal: V – 1st person plural (form IV) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 1st person plural (form IV) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 18:56:2](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A56%3A2%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "nama khusus (QAC POS PN)"
 meaning: "Zabur"
 occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ولقد كتبنا في - 21-105#Teks ayat|Al-Anbiya 21:105]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وربك أعلم بمن - 17-55#Teks ayat|Al-Isra 17:55]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `PN – genitive masculine proper noun → Zabur ; اسم علم مجرور`
   - Sumber: [QAC 21:105:4](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A105%3A4%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وربك أعلم بمن - 17-55#Teks ayat|Al-Isra 17:55]]
+  - Bentuk ayat: `زَبُورًا`
+  - Makna pada ayat: Zabur
+  - Fungsi gramatikal: PN – accusative masculine indefinite proper noun → Zabur ; اسم علم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `PN – accusative masculine indefinite proper noun → Zabur ; اسم علم منصوب`
+  - Sumber: [QAC 17:55:15](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A55%3A15%29)
 
 ## Pertanyaan terbuka
 

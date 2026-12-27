@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kamu berjalan"
 occurrences:
   - "[[03 Al-Quran/Ayat/031 Luqman/ولا تصعر خدك - 31-18#Teks ayat|Luqman 31:18]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ولا تمش في - 17-37#Teks ayat|Al-Isra 17:37]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,13 @@ cssclasses:
   - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
   - Morfologi QAC: `V – 2nd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
   - Sumber: [QAC 31:18:6](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A18%3A6%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ولا تمش في - 17-37#Teks ayat|Al-Isra 17:37]]
+  - Bentuk ayat: `تَمْشِ`
+  - Makna pada ayat: kamu berjalan
+  - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 2nd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 17:37:2](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A37%3A2%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,8 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "dagu"
 occurrences:
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/إنا جعلنا في - 36-8#Teks ayat|Ya-Sin 36:8]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/قل آمنوا به - 17-107#Teks ayat|Al-Isra 17:107]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ويخرون للأذقان يبكون - 17-109#Teks ayat|Al-Isra 17:109]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +42,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
   - Sumber: [QAC 36:8:8](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A8%3A8%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/قل آمنوا به - 17-107#Teks ayat|Al-Isra 17:107]]
+  - Bentuk ayat: `لِلْأَذْقَانِ`
+  - Makna pada ayat: atas dagu/muka (Kemenag; gloss Quran.com pada token ini tidak sesuai)
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks), `لْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور`
+  - Sumber: [QAC 17:107:17](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A107%3A17%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ويخرون للأذقان يبكون - 17-109#Teks ayat|Al-Isra 17:109]]
+  - Bentuk ayat: `لِلْأَذْقَانِ`
+  - Makna pada ayat: atas dagu/muka (Kemenag; gloss Quran.com pada token ini tidak sesuai)
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks), `لْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور`
+  - Sumber: [QAC 17:109:2](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A109%3A2%29)
 
 ## Pertanyaan terbuka
 

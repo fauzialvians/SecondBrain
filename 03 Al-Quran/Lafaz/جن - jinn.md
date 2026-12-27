@@ -19,6 +19,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/034 Saba/قالوا سبحانك أنت - 34-41#Teks ayat|Saba 34:41]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/وحشر لسليمان جنوده - 27-17#Teks ayat|An-Naml 27:17]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/قال عفريت من - 27-39#Teks ayat|An-Naml 27:39]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/قل لئن اجتمعت - 17-88#Teks ayat|Al-Isra 17:88]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وإذ قلنا للملائكة - 18-50#Teks ayat|Al-Kahf 18:50]]"
 cssclasses:
   - arabic-note
 ---
@@ -158,6 +160,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun → Jinn ; اسم مجرور`
   - Sumber: [QAC 27:39:4](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A39%3A4%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/قل لئن اجتمعت - 17-88#Teks ayat|Al-Isra 17:88]]
+  - Bentuk ayat: `وَالْجِنُّ`
+  - Makna pada ayat: dan jin
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine noun → Jinn ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine noun → Jinn ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 17:88:5](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A88%3A5%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وإذ قلنا للملائكة - 18-50#Teks ayat|Al-Kahf 18:50]]
+  - Bentuk ayat: `الْجِنِّ`
+  - Makna pada ayat: jin
+  - Fungsi gramatikal: N – genitive masculine noun → Jinn ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun → Jinn ; اسم مجرور`
+  - Sumber: [QAC 18:50:11](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A50%3A11%29)
 
 ## Pertanyaan terbuka
 

@@ -36,6 +36,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ولقد خلقنا فوقكم - 23-17#Teks ayat|Al-Mu'minun 23:17]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/يوم نطوي السماء - 21-104#Teks ayat|Al-Anbiya 21:104]]"
   - "[[03 Al-Quran/Ayat/020 Taha/قال ربنا الذي - 20-50#Teks ayat|Taha 20:50]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وقالوا أإذا كنا - 17-49#Teks ayat|Al-Isra 17:49]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/أو خلقا مما - 17-51#Teks ayat|Al-Isra 17:51]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ذلك جزاؤهم بأنهم - 17-98#Teks ayat|Al-Isra 17:98]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/ما أشهدتهم خلق - 18-51#Teks ayat|Al-Kahf 18:51]]"
 cssclasses:
   - arabic-note
 ---
@@ -337,6 +341,44 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 20:50:7](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A50%3A7%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وقالوا أإذا كنا - 17-49#Teks ayat|Al-Isra 17:49]]
+  - Bentuk ayat: `خَلْقًا`
+  - Makna pada ayat: makhluk
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 17:49:8](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A49%3A8%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/أو خلقا مما - 17-51#Teks ayat|Al-Isra 17:51]]
+  - Bentuk ayat: `خَلْقًا`
+  - Makna pada ayat: suatu makhluk
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 17:51:2](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A51%3A2%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ذلك جزاؤهم بأنهم - 17-98#Teks ayat|Al-Isra 17:98]]
+  - Bentuk ayat: `خَلْقًا`
+  - Makna pada ayat: makhluk
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 17:98:13](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A98%3A13%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/ما أشهدتهم خلق - 18-51#Teks ayat|Al-Kahf 18:51]]
+  - Bentuk ayat: `خَلْقَ`
+  - Makna pada ayat: ciptaan
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 18:51:3](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A51%3A3%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/ما أشهدتهم خلق - 18-51#Teks ayat|Al-Kahf 18:51]]
+  - Bentuk ayat: `خَلْقَ`
+  - Makna pada ayat: ciptaan
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 18:51:7](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A51%3A7%29)
 
 ## Pertanyaan terbuka
 

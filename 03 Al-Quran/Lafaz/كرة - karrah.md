@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/079 An-Naziat/قالوا تلك إذا - 79-12#Teks ayat|An-Nazi'at 79:12]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/أو تقول حين - 39-58#Teks ayat|Az-Zumar 39:58]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فلو أن لنا - 26-102#Teks ayat|Ash-Shu'ara 26:102]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ثم رددنا لكم - 17-6#Teks ayat|Al-Isra 17:6]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 26:102:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A102%3A4%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ثم رددنا لكم - 17-6#Teks ayat|Al-Isra 17:6]]
+  - Bentuk ayat: `الْكَرَّةَ`
+  - Makna pada ayat: giliran
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 17:6:4](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A6%3A4%29)
 
 ## Pertanyaan terbuka
 

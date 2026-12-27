@@ -7,6 +7,7 @@ meaning: "bangunan"
 occurrences:
   - "[[03 Al-Quran/Ayat/061 As-Saf/إن الله يحب - 61-4#Teks ayat|As-Saf 61:4]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/قالوا ابنوا له - 37-97#Teks ayat|As-Saffat 37:97]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وكذلك أعثرنا عليهم - 18-21#Teks ayat|Al-Kahf 18:21]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 37:97:4](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A97%3A4%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وكذلك أعثرنا عليهم - 18-21#Teks ayat|Al-Kahf 18:21]]
+  - Bentuk ayat: `بُنْيَانًا ۖ`
+  - Makna pada ayat: bangunan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 18:21:21](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A21%3A21%29)
 
 ## Pertanyaan terbuka
 

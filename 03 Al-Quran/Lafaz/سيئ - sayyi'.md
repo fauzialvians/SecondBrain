@@ -6,6 +6,7 @@ part_of_speech: "sifat (QAC POS ADJ)"
 meaning: "jelek/jahat"
 occurrences:
   - "[[03 Al-Quran/Ayat/035 Fatir/استكبارا في الأرض - 35-43#Teks ayat|Fatir 35:43]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/كل ذلك كان - 17-38#Teks ayat|Al-Isra 17:38]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,15 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
   - Sumber: [QAC 35:43:9](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A43%3A9%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/كل ذلك كان - 17-38#Teks ayat|Al-Isra 17:38]]
+  - Bentuk ayat: `سَيِّئُهُ`
+  - Makna pada ayat: kejahatannya
+  - Fungsi gramatikal: N – nominative masculine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 17:38:4](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A38%3A4%29)
 
 ## Pertanyaan terbuka
 

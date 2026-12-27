@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/اذهب إلى فرعون - 20-24#Teks ayat|Taha 20:24]]"
   - "[[03 Al-Quran/Ayat/020 Taha/اذهب أنت وأخوك - 20-42#Teks ayat|Taha 20:42]]"
   - "[[03 Al-Quran/Ayat/020 Taha/قال فاذهب فإن - 20-97#Teks ayat|Taha 20:97]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/قال اذهب فمن - 17-63#Teks ayat|Al-Isra 17:63]]"
 cssclasses:
   - arabic-note
 ---
@@ -73,6 +74,13 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular imperative verb ; الفاء استئنافية ; فعل أمر`
   - Sumber: [QAC 20:97:2](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A97%3A2%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/قال اذهب فمن - 17-63#Teks ayat|Al-Isra 17:63]]
+  - Bentuk ayat: `اذْهَبْ`
+  - Makna pada ayat: pergilah kamu
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 17:63:2](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A63%3A2%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,7 @@ meaning: "orang-orang yang takut"
 occurrences:
   - "[[03 Al-Quran/Ayat/052 At-Tur/قالوا إنا كنا - 52-26#Teks ayat|At-Tur 52:26]]"
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/ترى الظالمين مشفقين - 42-22#Teks ayat|Ash-Shuraa 42:22]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/ووضع الكتاب فترى - 18-49#Teks ayat|Al-Kahf 18:49]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
   - Sumber: [QAC 42:22:3](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A22%3A3%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/ووضع الكتاب فترى - 18-49#Teks ayat|Al-Kahf 18:49]]
+  - Bentuk ayat: `مُشْفِقِينَ`
+  - Makna pada ayat: mereka ketakutan
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
+  - Sumber: [QAC 18:49:5](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A49%3A5%29)
 
 ## Pertanyaan terbuka
 

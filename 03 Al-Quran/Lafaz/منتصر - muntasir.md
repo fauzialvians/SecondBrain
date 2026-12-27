@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "dapat menolong/menang"
 occurrences:
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/أم يقولون نحن - 54-44#Teks ayat|Al-Qamar 54:44]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/ولم تكن له - 18-43#Teks ayat|Al-Kahf 18:43]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite (form VIII) active participle ; اسم مرفوع`
   - Sumber: [QAC 54:44:5](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A44%3A5%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/ولم تكن له - 18-43#Teks ayat|Al-Kahf 18:43]]
+  - Bentuk ayat: `مُنتَصِرًا`
+  - Makna pada ayat: pertolongan
+  - Fungsi gramatikal: N – accusative masculine indefinite (form VIII) active participle ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite (form VIII) active participle ; اسم منصوب`
+  - Sumber: [QAC 18:43:11](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A43%3A11%29)
 
 ## Pertanyaan terbuka
 

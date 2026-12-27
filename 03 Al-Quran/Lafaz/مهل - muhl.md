@@ -7,6 +7,7 @@ meaning: "zat lebur kental"
 occurrences:
   - "[[03 Al-Quran/Ayat/070 Al-Maarij/يوم تكون السماء - 70-8#Teks ayat|Al-Ma'arij 70:8]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/كالمهل يغلي في - 44-45#Teks ayat|Ad-Dukhan 44:45]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وقل الحق من - 18-29#Teks ayat|Al-Kahf 18:29]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Imbuhan: `كَ` (huruf jar prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `P – prefixed preposition ka ; N – genitive masculine noun ; جار ومجرور`
   - Sumber: [QAC 44:45:1](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A45%3A1%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وقل الحق من - 18-29#Teks ayat|Al-Kahf 18:29]]
+  - Bentuk ayat: `كَالْمُهْلِ`
+  - Makna pada ayat: seperti logam yang mendidih
+  - Fungsi gramatikal: P – prefixed preposition ka ; N – genitive masculine noun → Brass ; جار ومجرور
+  - Imbuhan: `كَ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition ka ; N – genitive masculine noun → Brass ; جار ومجرور`
+  - Sumber: [QAC 18:29:22](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A29%3A22%29)
 
 ## Pertanyaan terbuka
 

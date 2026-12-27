@@ -11,6 +11,13 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/سنة الله في - 33-62#Teks ayat|Al-Ahzab 33:62]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/استكبارا في الأرض - 35-43#Teks ayat|Fatir 35:43]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/قال إني أريد - 28-27#Teks ayat|Al-Qasas 28:27]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/إذا لأذقناك ضعف - 17-75#Teks ayat|Al-Isra 17:75]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/سنة من قد - 17-77#Teks ayat|Al-Isra 17:77]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ولئن شئنا لنذهبن - 17-86#Teks ayat|Al-Isra 17:86]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ومن يهد الله - 17-97#Teks ayat|Al-Isra 17:97]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وترى الشمس إذا - 18-17#Teks ayat|Al-Kahf 18:17]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/واتل ما أوحي - 18-27#Teks ayat|Al-Kahf 18:27]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال ستجدني إن - 18-69#Teks ayat|Al-Kahf 18:69]]"
 cssclasses:
   - arabic-note
 ---
@@ -91,6 +98,57 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `FUT – prefixed future particle sa ; V – 2nd person masculine singular imperfect verb ; PRON – 1st person singular object pronoun ; حرف استقبال ; فعل مضارع والياء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 28:27:24](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A27%3A24%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/إذا لأذقناك ضعف - 17-75#Teks ayat|Al-Isra 17:75]]
+  - Bentuk ayat: `تَجِدُ`
+  - Makna pada ayat: kamu mendapatkan
+  - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 2nd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 17:75:9](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A75%3A9%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/سنة من قد - 17-77#Teks ayat|Al-Isra 17:77]]
+  - Bentuk ayat: `تَجِدُ`
+  - Makna pada ayat: kamu mendapatkan
+  - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 2nd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 17:77:9](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A77%3A9%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ولئن شئنا لنذهبن - 17-86#Teks ayat|Al-Isra 17:86]]
+  - Bentuk ayat: `تَجِدُ`
+  - Makna pada ayat: kamu mendapatkan
+  - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 2nd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 17:86:9](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A86%3A9%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ومن يهد الله - 17-97#Teks ayat|Al-Isra 17:97]]
+  - Bentuk ayat: `تَجِدَ`
+  - Makna pada ayat: kamu mendapat
+  - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 2nd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 17:97:9](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A97%3A9%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وترى الشمس إذا - 18-17#Teks ayat|Al-Kahf 18:17]]
+  - Bentuk ayat: `تَجِدَ`
+  - Makna pada ayat: kamu mendapatkan
+  - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 2nd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 18:17:31](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A17%3A31%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/واتل ما أوحي - 18-27#Teks ayat|Al-Kahf 18:27]]
+  - Bentuk ayat: `تَجِدَ`
+  - Makna pada ayat: kamu mendapatkan
+  - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 2nd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 18:27:12](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A27%3A12%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/قال ستجدني إن - 18-69#Teks ayat|Al-Kahf 18:69]]
+  - Bentuk ayat: `سَتَجِدُنِي`
+  - Makna pada ayat: kamu akan mendapati aku
+  - Fungsi gramatikal: FUT – prefixed future particle sa ; V – 2nd person masculine singular imperfect verb ; PRON – 1st person singular object pronoun ; حرف استقبال ; فعل مضارع والياء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `سَ` (segmen QAC FUT), `نِي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `FUT – prefixed future particle sa ; V – 2nd person masculine singular imperfect verb ; PRON – 1st person singular object pronoun ; حرف استقبال ; فعل مضارع والياء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 18:69:2](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A69%3A2%29)
 
 ## Pertanyaan terbuka
 

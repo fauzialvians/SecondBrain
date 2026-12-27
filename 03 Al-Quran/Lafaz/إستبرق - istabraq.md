@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/076 Al-Insan/عاليهم ثياب سندس - 76-21#Teks ayat|Al-Insan 76:21]]"
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/متكئين على فرش - 55-54#Teks ayat|Ar-Rahman 55:54]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/يلبسون من سندس - 44-53#Teks ayat|Ad-Dukhan 44:53]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/أولئك لهم جنات - 18-31#Teks ayat|Al-Kahf 18:31]]"
 cssclasses:
   - arabic-note
 ---
@@ -61,6 +62,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive indefinite noun → Silk ; الواو عاطفة ; اسم مجرور`
   - Sumber: [QAC 44:53:4](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A53%3A4%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/أولئك لهم جنات - 18-31#Teks ayat|Al-Kahf 18:31]]
+  - Bentuk ayat: `وَإِسْتَبْرَقٍ`
+  - Makna pada ayat: dan sutra tebal
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive indefinite noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive indefinite noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 18:31:20](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A31%3A20%29)
 
 ## Pertanyaan terbuka
 

@@ -37,6 +37,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/فاستجبنا له ووهبنا - 21-90#Teks ayat|Al-Anbiya 21:90]]"
   - "[[03 Al-Quran/Ayat/020 Taha/إنك كنت بنا - 20-35#Teks ayat|Taha 20:35]]"
   - "[[03 Al-Quran/Ayat/020 Taha/إنا آمنا بربنا - 20-73#Teks ayat|Taha 20:73]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/فإذا جاء وعد - 17-5#Teks ayat|Al-Isra 17:5]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وقالوا لن نؤمن - 17-90#Teks ayat|Al-Isra 17:90]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/إذ أوى الفتية - 18-10#Teks ayat|Al-Kahf 18:10]]"
 cssclasses:
   - arabic-note
 ---
@@ -328,6 +331,30 @@ cssclasses:
   - Imbuhan: `لَ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition lām ; PRON – 1st person plural personal pronoun ; جار ومجرور`
   - Sumber: [QAC 20:73:5](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A73%3A5%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/فإذا جاء وعد - 17-5#Teks ayat|Al-Isra 17:5]]
+  - Bentuk ayat: `لَّنَا`
+  - Makna pada ayat: bagi Kami
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 1st person plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَّ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 1st person plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 17:5:8](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A5%3A8%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وقالوا لن نؤمن - 17-90#Teks ayat|Al-Isra 17:90]]
+  - Bentuk ayat: `لَنَا`
+  - Makna pada ayat: untuk kami
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 1st person plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 1st person plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 17:90:7](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A90%3A7%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/إذ أوى الفتية - 18-10#Teks ayat|Al-Kahf 18:10]]
+  - Bentuk ayat: `لَنَا`
+  - Makna pada ayat: bagi kami
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 1st person plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 1st person plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 18:10:13](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A10%3A13%29)
 
 ## Pertanyaan terbuka
 

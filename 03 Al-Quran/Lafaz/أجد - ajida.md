@@ -7,6 +7,7 @@ meaning: "aku mendapatkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/072 Al-Jinn/قل إني لن - 72-22#Teks ayat|Al-Jinn 72:22]]"
   - "[[03 Al-Quran/Ayat/020 Taha/إذ رأى نارا - 20-10#Teks ayat|Taha 20:10]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وما أظن الساعة - 18-36#Teks ayat|Al-Kahf 18:36]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,15 @@ cssclasses:
   - Fungsi gramatikal: V – 1st person singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 1st person singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 20:10:15](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A10%3A15%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وما أظن الساعة - 18-36#Teks ayat|Al-Kahf 18:36]]
+  - Bentuk ayat: `لَأَجِدَنَّ`
+  - Makna pada ayat: pasti aku akan mendapat
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; V – 1st person singular imperfect verb ; EMPH – emphatic suffix nūn ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد
+  - Imbuhan: `لَ` (penanda taukid), `نَّ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 1st person singular imperfect verb ; EMPH – emphatic suffix nūn ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد`
+  - Sumber: [QAC 18:36:9](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A36%3A9%29)
 
 ## Pertanyaan terbuka
 

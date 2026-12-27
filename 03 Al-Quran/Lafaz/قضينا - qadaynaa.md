@@ -7,6 +7,7 @@ meaning: "Kami telah menetapkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/034 Saba/فلما قضينا عليه - 34-14#Teks ayat|Saba 34:14]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وما كنت بجانب - 28-44#Teks ayat|Al-Qasas 28:44]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وقضينا إلى بني - 17-4#Teks ayat|Al-Isra 17:4]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 28:44:6](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A44%3A6%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وقضينا إلى بني - 17-4#Teks ayat|Al-Isra 17:4]]
+  - Bentuk ayat: `وَقَضَيْنَا`
+  - Makna pada ayat: dan Kami telah tetapkan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 17:4:1](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A4%3A1%29)
 
 ## Pertanyaan terbuka
 

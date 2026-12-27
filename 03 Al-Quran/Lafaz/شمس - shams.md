@@ -26,6 +26,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/حتى إذا بلغ - 18-86#Teks ayat|Al-Kahf 18:86]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/حتى إذا بلغ - 18-90#Teks ayat|Al-Kahf 18:90]]"
   - "[[03 Al-Quran/Ayat/020 Taha/فاصبر على ما - 20-130#Teks ayat|Taha 20:130]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/أقم الصلاة لدلوك - 17-78#Teks ayat|Al-Isra 17:78]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وترى الشمس إذا - 18-17#Teks ayat|Al-Kahf 18:17]]"
 cssclasses:
   - arabic-note
 ---
@@ -229,6 +231,22 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive feminine noun → Sun ; اسم مجرور`
   - Sumber: [QAC 20:130:10](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A130%3A10%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/أقم الصلاة لدلوك - 17-78#Teks ayat|Al-Isra 17:78]]
+  - Bentuk ayat: `الشَّمْسِ`
+  - Makna pada ayat: matahari
+  - Fungsi gramatikal: N – genitive feminine noun → Sun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun → Sun ; اسم مجرور`
+  - Sumber: [QAC 17:78:4](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A78%3A4%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وترى الشمس إذا - 18-17#Teks ayat|Al-Kahf 18:17]]
+  - Bentuk ayat: `الشَّمْسَ`
+  - Makna pada ayat: matahari
+  - Fungsi gramatikal: N – accusative feminine noun → Sun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine noun → Sun ; اسم منصوب`
+  - Sumber: [QAC 18:17:2](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A17%3A2%29)
 
 ## Pertanyaan terbuka
 

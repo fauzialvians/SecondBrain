@@ -1,0 +1,49 @@
+---
+type: quran-lexeme
+lemma: "تَأْتِيَ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/أتي|أتي]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "kamu mendatangkan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/أو تسقط السماء - 17-92#Teks ayat|Al-Isra 17:92]]"
+cssclasses:
+  - arabic-note
+---
+
+# تَأْتِيَ — ta'tiya-2ms
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** تَأْتِيَ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/أتي|أتي]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** kamu mendatangkan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** تَأْتِيَ  
+**Transliterasi:** ta'tiya-2ms  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/أتي|أتي]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: Pelaku orang kedua maskulin; dipisah dari [[03 Al-Quran/Lafaz/تأتي - ta'tii]] (orang ketiga feminin).
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/أو تسقط السماء - 17-92#Teks ayat|Al-Isra 17:92]]
+  - Bentuk ayat: `تَأْتِيَ`
+  - Makna pada ayat: kamu mendatangkan
+  - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 2nd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 17:92:9](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A92%3A9%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/أتي|أتي]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

@@ -24,6 +24,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/فأتياه فقولا إنا - 20-47#Teks ayat|Taha 20:47]]"
   - "[[03 Al-Quran/Ayat/020 Taha/يا بني إسرائيل قد - 20-80#Teks ayat|Taha 20:80]]"
   - "[[03 Al-Quran/Ayat/020 Taha/قال يا ابن أم لا - 20-94#Teks ayat|Taha 20:94]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وآتينا موسى الكتاب - 17-2#Teks ayat|Al-Isra 17:2]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وقضينا إلى بني - 17-4#Teks ayat|Al-Isra 17:4]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ولقد كرمنا بني - 17-70#Teks ayat|Al-Isra 17:70]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ولقد آتينا موسى - 17-101#Teks ayat|Al-Isra 17:101]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وقلنا من بعده - 17-104#Teks ayat|Al-Isra 17:104]]"
 cssclasses:
   - arabic-note
 ---
@@ -198,6 +203,43 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine plural noun → Children of Israel ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine plural noun → Children of Israel ; اسم مجرور`
   - Sumber: [QAC 20:94:14](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A94%3A14%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وآتينا موسى الكتاب - 17-2#Teks ayat|Al-Isra 17:2]]
+  - Bentuk ayat: `لِّبَنِي`
+  - Makna pada ayat: bagi Bani
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural noun → Children of Israel ; جار ومجرور
+  - Imbuhan: `لِّ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural noun → Children of Israel ; جار ومجرور`
+  - Sumber: [QAC 17:2:6](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A2%3A6%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وقضينا إلى بني - 17-4#Teks ayat|Al-Isra 17:4]]
+  - Bentuk ayat: `بَنِي`
+  - Makna pada ayat: Bani
+  - Fungsi gramatikal: N – genitive masculine plural noun → Children of Israel ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural noun → Children of Israel ; اسم مجرور`
+  - Sumber: [QAC 17:4:3](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A4%3A3%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ولقد كرمنا بني - 17-70#Teks ayat|Al-Isra 17:70]]
+  - Bentuk ayat: `بَنِي`
+  - Makna pada ayat: anak
+  - Fungsi gramatikal: N – nominative masculine plural noun → Children of Adam ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural noun → Children of Adam ; اسم مرفوع`
+  - Sumber: [QAC 17:70:3](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A70%3A3%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ولقد آتينا موسى - 17-101#Teks ayat|Al-Isra 17:101]]
+  - Bentuk ayat: `بَنِي`
+  - Makna pada ayat: Bani
+  - Fungsi gramatikal: N – nominative masculine plural noun → Children of Israel ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural noun → Children of Israel ; اسم مرفوع`
+  - Sumber: [QAC 17:101:8](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A101%3A8%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وقلنا من بعده - 17-104#Teks ayat|Al-Isra 17:104]]
+  - Bentuk ayat: `لِبَنِي`
+  - Makna pada ayat: bagi Bani
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural noun → Children of Israel ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural noun → Children of Israel ; جار ومجرور`
+  - Sumber: [QAC 17:104:4](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A104%3A4%29)
 
 ## Pertanyaan terbuka
 

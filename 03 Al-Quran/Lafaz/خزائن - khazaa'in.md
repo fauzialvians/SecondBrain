@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/063 Al-Munafiqun/هم الذين يقولون - 63-7#Teks ayat|Al-Munafiqun 63:7]]"
   - "[[03 Al-Quran/Ayat/052 At-Tur/أم عندهم خزائن - 52-37#Teks ayat|At-Tur 52:37]]"
   - "[[03 Al-Quran/Ayat/038 Sad/أم عندهم خزائن - 38-9#Teks ayat|Sad 38:9]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/قل لو أنتم - 17-100#Teks ayat|Al-Isra 17:100]]"
 cssclasses:
   - arabic-note
 ---
@@ -56,6 +57,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
   - Sumber: [QAC 38:9:3](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A9%3A3%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/قل لو أنتم - 17-100#Teks ayat|Al-Isra 17:100]]
+  - Bentuk ayat: `خَزَائِنَ`
+  - Makna pada ayat: perbendaharaan
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 17:100:5](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A100%3A5%29)
 
 ## Pertanyaan terbuka
 

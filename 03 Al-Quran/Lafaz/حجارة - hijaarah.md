@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/105 Al-Fil/ترميهم بحجارة من - 105-4#Teks ayat|Al-Fil 105:4]]"
   - "[[03 Al-Quran/Ayat/066 At-Tahrim/يا أيها الذين آمنوا - 66-6#Teks ayat|At-Tahrim 66:6]]"
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/لنرسل عليهم حجارة - 51-33#Teks ayat|Adh-Dhariyat 51:33]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/قل كونوا حجارة - 17-50#Teks ayat|Al-Isra 17:50]]"
 cssclasses:
   - arabic-note
 ---
@@ -57,6 +58,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 51:33:3](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A33%3A3%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/قل كونوا حجارة - 17-50#Teks ayat|Al-Isra 17:50]]
+  - Bentuk ayat: `حِجَارَةً`
+  - Makna pada ayat: batu
+  - Fungsi gramatikal: N – accusative feminine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 17:50:3](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A50%3A3%29)
 
 ## Pertanyaan terbuka
 

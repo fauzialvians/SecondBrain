@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/نزل به الروح - 26-193#Teks ayat|Ash-Shu'ara 26:193]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/والتي أحصنت فرجها - 21-91#Teks ayat|Al-Anbiya 21:91]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/فاتخذت من دونهم - 19-17#Teks ayat|Maryam 19:17]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ويسألونك عن الروح - 17-85#Teks ayat|Al-Isra 17:85]]"
 cssclasses:
   - arabic-note
 ---
@@ -145,6 +146,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative masculine noun ; PRON – 1st person plural possessive pronoun ; اسم منصوب و«نا» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 19:17:7](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A17%3A7%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ويسألونك عن الروح - 17-85#Teks ayat|Al-Isra 17:85]]
+  - Bentuk ayat: `الرُّوحِ ۖ`
+  - Makna pada ayat: roh
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 17:85:3](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A85%3A3%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ويسألونك عن الروح - 17-85#Teks ayat|Al-Isra 17:85]]
+  - Bentuk ayat: `الرُّوحُ`
+  - Makna pada ayat: roh
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 17:85:5](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A85%3A5%29)
 
 ## Pertanyaan terbuka
 

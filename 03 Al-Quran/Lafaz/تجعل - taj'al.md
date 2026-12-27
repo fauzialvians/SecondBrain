@@ -9,6 +9,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/ربنا لا تجعلنا - 60-5#Teks ayat|Al-Mumtahanah 60:5]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/رب فلا تجعلني - 23-94#Teks ayat|Al-Mu'minun 23:94]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/قالوا يا ذا القرنين - 18-94#Teks ayat|Al-Kahf 18:94]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/لا تجعل مع - 17-22#Teks ayat|Al-Isra 17:22]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ولا تجعل يدك - 17-29#Teks ayat|Al-Isra 17:29]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ذلك مما أوحى - 17-39#Teks ayat|Al-Isra 17:39]]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +71,27 @@ cssclasses:
   - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
   - Morfologi QAC: `V – 2nd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
   - Sumber: [QAC 18:94:16](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A94%3A16%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/لا تجعل مع - 17-22#Teks ayat|Al-Isra 17:22]]
+  - Bentuk ayat: `تَجْعَلْ`
+  - Makna pada ayat: kamu menjadikan
+  - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 2nd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 17:22:2](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A22%3A2%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ولا تجعل يدك - 17-29#Teks ayat|Al-Isra 17:29]]
+  - Bentuk ayat: `تَجْعَلْ`
+  - Makna pada ayat: kamu jadikan
+  - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 2nd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 17:29:2](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A29%3A2%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ذلك مما أوحى - 17-39#Teks ayat|Al-Isra 17:39]]
+  - Bentuk ayat: `تَجْعَلْ`
+  - Makna pada ayat: kamu menjadikan
+  - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 2nd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 17:39:9](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A39%3A9%29)
 
 ## Pertanyaan terbuka
 

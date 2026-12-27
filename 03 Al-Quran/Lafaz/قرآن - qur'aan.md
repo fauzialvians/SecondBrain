@@ -47,6 +47,17 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/ما أنزلنا عليك - 20-2#Teks ayat|Taha 20:2]]"
   - "[[03 Al-Quran/Ayat/020 Taha/وكذلك أنزلناه قرآنا - 20-113#Teks ayat|Taha 20:113]]"
   - "[[03 Al-Quran/Ayat/020 Taha/فتعالى الله الملك - 20-114#Teks ayat|Taha 20:114]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/إن هذا القرآن - 17-9#Teks ayat|Al-Isra 17:9]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ولقد صرفنا في - 17-41#Teks ayat|Al-Isra 17:41]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وإذا قرأت القرآن - 17-45#Teks ayat|Al-Isra 17:45]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وجعلنا على قلوبهم - 17-46#Teks ayat|Al-Isra 17:46]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وإذ قلنا لك - 17-60#Teks ayat|Al-Isra 17:60]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/أقم الصلاة لدلوك - 17-78#Teks ayat|Al-Isra 17:78]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وننزل من القرآن - 17-82#Teks ayat|Al-Isra 17:82]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/قل لئن اجتمعت - 17-88#Teks ayat|Al-Isra 17:88]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/ولقد صرفنا للناس - 17-89#Teks ayat|Al-Isra 17:89]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وقرآنا فرقناه لتقرأه - 17-106#Teks ayat|Al-Isra 17:106]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/ولقد صرفنا في - 18-54#Teks ayat|Al-Kahf 18:54]]"
 cssclasses:
   - arabic-note
 ---
@@ -414,6 +425,102 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `P – prefixed preposition bi ; PN – genitive masculine proper noun → Quran ; جار ومجرور`
   - Sumber: [QAC 20:114:7](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A114%3A7%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/إن هذا القرآن - 17-9#Teks ayat|Al-Isra 17:9]]
+  - Bentuk ayat: `الْقُرْآنَ`
+  - Makna pada ayat: Al-Qur'an
+  - Fungsi gramatikal: PN – accusative masculine proper noun → Quran ; اسم علم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `PN – accusative masculine proper noun → Quran ; اسم علم منصوب`
+  - Sumber: [QAC 17:9:3](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A9%3A3%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ولقد صرفنا في - 17-41#Teks ayat|Al-Isra 17:41]]
+  - Bentuk ayat: `الْقُرْآنِ`
+  - Makna pada ayat: Al Qur'an
+  - Fungsi gramatikal: PN – genitive masculine proper noun → Quran ; اسم علم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `PN – genitive masculine proper noun → Quran ; اسم علم مجرور`
+  - Sumber: [QAC 17:41:5](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A41%3A5%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وإذا قرأت القرآن - 17-45#Teks ayat|Al-Isra 17:45]]
+  - Bentuk ayat: `الْقُرْآنَ`
+  - Makna pada ayat: Al Quran
+  - Fungsi gramatikal: PN – accusative masculine proper noun → Quran ; اسم علم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `PN – accusative masculine proper noun → Quran ; اسم علم منصوب`
+  - Sumber: [QAC 17:45:3](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A45%3A3%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وجعلنا على قلوبهم - 17-46#Teks ayat|Al-Isra 17:46]]
+  - Bentuk ayat: `الْقُرْآنِ`
+  - Makna pada ayat: Al-Qur'an
+  - Fungsi gramatikal: PN – genitive masculine proper noun → Quran ; اسم علم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `PN – genitive masculine proper noun → Quran ; اسم علم مجرور`
+  - Sumber: [QAC 17:46:14](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A46%3A14%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وإذ قلنا لك - 17-60#Teks ayat|Al-Isra 17:60]]
+  - Bentuk ayat: `الْقُرْآنِ ۚ`
+  - Makna pada ayat: Al-Qur'an
+  - Fungsi gramatikal: PN – genitive masculine proper noun → Quran ; اسم علم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `PN – genitive masculine proper noun → Quran ; اسم علم مجرور`
+  - Sumber: [QAC 17:60:19](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A60%3A19%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/أقم الصلاة لدلوك - 17-78#Teks ayat|Al-Isra 17:78]]
+  - Bentuk ayat: `وَقُرْآنَ`
+  - Makna pada ayat: dan bacaan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – accusative masculine proper noun → Quran ; الواو عاطفة ; اسم علم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – accusative masculine proper noun → Quran ; الواو عاطفة ; اسم علم منصوب`
+  - Sumber: [QAC 17:78:8](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A78%3A8%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/أقم الصلاة لدلوك - 17-78#Teks ayat|Al-Isra 17:78]]
+  - Bentuk ayat: `قُرْآنَ`
+  - Makna pada ayat: bacaan
+  - Fungsi gramatikal: PN – accusative masculine proper noun → Quran ; اسم علم منصوب
+  - Morfologi QAC: `PN – accusative masculine proper noun → Quran ; اسم علم منصوب`
+  - Sumber: [QAC 17:78:11](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A78%3A11%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وننزل من القرآن - 17-82#Teks ayat|Al-Isra 17:82]]
+  - Bentuk ayat: `الْقُرْآنِ`
+  - Makna pada ayat: Al-Qur'an
+  - Fungsi gramatikal: PN – genitive masculine proper noun → Quran ; اسم علم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `PN – genitive masculine proper noun → Quran ; اسم علم مجرور`
+  - Sumber: [QAC 17:82:3](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A82%3A3%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/قل لئن اجتمعت - 17-88#Teks ayat|Al-Isra 17:88]]
+  - Bentuk ayat: `الْقُرْآنِ`
+  - Makna pada ayat: Al-Qur'an
+  - Fungsi gramatikal: PN – genitive masculine proper noun → Quran ; اسم علم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `PN – genitive masculine proper noun → Quran ; اسم علم مجرور`
+  - Sumber: [QAC 17:88:11](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A88%3A11%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/ولقد صرفنا للناس - 17-89#Teks ayat|Al-Isra 17:89]]
+  - Bentuk ayat: `الْقُرْآنِ`
+  - Makna pada ayat: Al-Qur'an
+  - Fungsi gramatikal: PN – genitive masculine proper noun → Quran ; اسم علم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `PN – genitive masculine proper noun → Quran ; اسم علم مجرور`
+  - Sumber: [QAC 17:89:6](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A89%3A6%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وقرآنا فرقناه لتقرأه - 17-106#Teks ayat|Al-Isra 17:106]]
+  - Bentuk ayat: `وَقُرْآنًا`
+  - Makna pada ayat: dan Al-Qur'an
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – accusative masculine indefinite proper noun → Quran ; الواو عاطفة ; اسم علم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – accusative masculine indefinite proper noun → Quran ; الواو عاطفة ; اسم علم منصوب`
+  - Sumber: [QAC 17:106:1](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A106%3A1%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/ولقد صرفنا في - 18-54#Teks ayat|Al-Kahf 18:54]]
+  - Bentuk ayat: `الْقُرْآنِ`
+  - Makna pada ayat: Al Qur'an
+  - Fungsi gramatikal: PN – genitive masculine proper noun → Quran ; اسم علم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `PN – genitive masculine proper noun → Quran ; اسم علم مجرور`
+  - Sumber: [QAC 18:54:5](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A54%3A5%29)
 
 ## Pertanyaan terbuka
 

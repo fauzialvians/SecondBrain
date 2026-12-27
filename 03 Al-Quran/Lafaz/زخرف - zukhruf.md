@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "perhiasan"
 occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وزخرفا وإن كل - 43-35#Teks ayat|Az-Zukhruf 43:35]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/أو يكون لك - 17-93#Teks ayat|Al-Isra 17:93]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun → Gold ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 43:35:1](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A35%3A1%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/أو يكون لك - 17-93#Teks ayat|Al-Isra 17:93]]
+  - Bentuk ayat: `زُخْرُفٍ`
+  - Makna pada ayat: perhiasan (emas)
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 17:93:6](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A93%3A6%29)
 
 ## Pertanyaan terbuka
 

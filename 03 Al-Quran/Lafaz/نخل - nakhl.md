@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/050 Qaf/والنخل باسقات لها - 50-10#Teks ayat|Qaf 50:10]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وزروع ونخل طلعها - 26-148#Teks ayat|Ash-Shu'ara 26:148]]"
   - "[[03 Al-Quran/Ayat/020 Taha/قال آمنتم له - 20-71#Teks ayat|Taha 20:71]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/واضرب لهم مثلا - 18-32#Teks ayat|Al-Kahf 18:32]]"
 cssclasses:
   - arabic-note
 ---
@@ -107,6 +108,15 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun → Date Palm ; اسم مجرور`
   - Sumber: [QAC 20:71:21](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A71%3A21%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/واضرب لهم مثلا - 18-32#Teks ayat|Al-Kahf 18:32]]
+  - Bentuk ayat: `بِنَخْلٍ`
+  - Makna pada ayat: dengan pohon kurma
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine indefinite noun → Date Palm ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine indefinite noun → Date Palm ; جار ومجرور`
+  - Sumber: [QAC 18:32:11](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A32%3A11%29)
 
 ## Pertanyaan terbuka
 

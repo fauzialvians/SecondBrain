@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/ويوم يعض الظالم - 25-27#Teks ayat|Al-Furqan 25:27]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/يا ويلتى ليتني لم - 25-28#Teks ayat|Al-Furqan 25:28]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/فأجاءها المخاض إلى - 19-23#Teks ayat|Maryam 19:23]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وأحيط بثمره فأصبح - 18-42#Teks ayat|Al-Kahf 18:42]]"
 cssclasses:
   - arabic-note
 ---
@@ -140,6 +141,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `VOC – prefixed vocative particle ya ; ACC – accusative particle ; PRON – 1st person singular object pronoun ; أداة نداء ; حرف نصب من اخوات «ان» والياء ضمير متصل في محل نصب اسم «ليت»`
   - Sumber: [QAC 19:23:7](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A23%3A7%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وأحيط بثمره فأصبح - 18-42#Teks ayat|Al-Kahf 18:42]]
+  - Bentuk ayat: `يَا لَيْتَنِي`
+  - Makna pada ayat: kiranya dulu
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; ACC – accusative particle ; PRON – 1st person singular object pronoun ; أداة نداء ; حرف نصب من اخوات «ان» والياء ضمير متصل في محل نصب اسم «ليت»
+  - Imbuhan: `يَا` (segmen QAC VOC), `نِي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; ACC – accusative particle ; PRON – 1st person singular object pronoun ; أداة نداء ; حرف نصب من اخوات «ان» والياء ضمير متصل في محل نصب اسم «ليت»`
+  - Sumber: [QAC 18:42:15](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A42%3A15%29)
 
 ## Pertanyaan terbuka
 

@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/094 Ash-Sharh/فإن مع العسر - 94-5#Teks ayat|Ash-Sharh 94:5]]"
   - "[[03 Al-Quran/Ayat/094 Ash-Sharh/إن مع العسر - 94-6#Teks ayat|Ash-Sharh 94:6]]"
   - "[[03 Al-Quran/Ayat/065 At-Talaq/لينفق ذو سعة - 65-7#Teks ayat|At-Talaq 65:7]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال لا تؤاخذني - 18-73#Teks ayat|Al-Kahf 18:73]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 65:7:24](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A7%3A24%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/قال لا تؤاخذني - 18-73#Teks ayat|Al-Kahf 18:73]]
+  - Bentuk ayat: `عُسْرًا`
+  - Makna pada ayat: kesulitan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 18:73:10](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A73%3A10%29)
 
 ## Pertanyaan terbuka
 

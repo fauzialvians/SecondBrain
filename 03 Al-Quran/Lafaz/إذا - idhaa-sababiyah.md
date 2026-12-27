@@ -13,6 +13,13 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال نعم وإنكم - 26-42#Teks ayat|Ash-Shu'ara 26:42]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ولئن أطعتم بشرا - 23-34#Teks ayat|Al-Mu'minun 23:34]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ما اتخذ الله - 23-91#Teks ayat|Al-Mu'minun 23:91]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/قل لو كان - 17-42#Teks ayat|Al-Isra 17:42]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وإن كادوا ليفتنونك - 17-73#Teks ayat|Al-Isra 17:73]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/إذا لأذقناك ضعف - 17-75#Teks ayat|Al-Isra 17:75]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/وإن كادوا ليستفزونك - 17-76#Teks ayat|Al-Isra 17:76]]"
+  - "[[03 Al-Quran/Ayat/017 Al-Isra/قل لو أنتم - 17-100#Teks ayat|Al-Isra 17:100]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وربطنا على قلوبهم - 18-14#Teks ayat|Al-Kahf 18:14]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/ومن أظلم ممن - 18-57#Teks ayat|Al-Kahf 18:57]]"
 cssclasses:
   - arabic-note
 ---
@@ -103,6 +110,64 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `SUR – surprise particle ; حرف فجاءة`
   - Sumber: [QAC 23:91:11](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A91%3A11%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/قل لو كان - 17-42#Teks ayat|Al-Isra 17:42]]
+  - Bentuk ayat: `إِذًا`
+  - Makna pada ayat: jika demikian
+  - Fungsi gramatikal: SUR – surprise particle ; حرف فجاءة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `SUR – surprise particle ; حرف فجاءة`
+  - Sumber: [QAC 17:42:8](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A42%3A8%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وإن كادوا ليفتنونك - 17-73#Teks ayat|Al-Isra 17:73]]
+  - Bentuk ayat: `وَإِذًا`
+  - Makna pada ayat: dan jika demikian
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; SUR – surprise particle ; الواو عاطفة ; حرف فجاءة
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; SUR – surprise particle ; الواو عاطفة ; حرف فجاءة`
+  - Sumber: [QAC 17:73:11](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A73%3A11%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/إذا لأذقناك ضعف - 17-75#Teks ayat|Al-Isra 17:75]]
+  - Bentuk ayat: `إِذًا`
+  - Makna pada ayat: jika demikian
+  - Fungsi gramatikal: SUR – surprise particle ; حرف فجاءة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `SUR – surprise particle ; حرف فجاءة`
+  - Sumber: [QAC 17:75:1](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A75%3A1%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/وإن كادوا ليستفزونك - 17-76#Teks ayat|Al-Isra 17:76]]
+  - Bentuk ayat: `وَإِذًا`
+  - Makna pada ayat: dan jika demikian
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; SUR – surprise particle ; الواو عاطفة ; حرف فجاءة
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; SUR – surprise particle ; الواو عاطفة ; حرف فجاءة`
+  - Sumber: [QAC 17:76:8](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A76%3A8%29)
+
+- [[03 Al-Quran/Ayat/017 Al-Isra/قل لو أنتم - 17-100#Teks ayat|Al-Isra 17:100]]
+  - Bentuk ayat: `إِذًا`
+  - Makna pada ayat: jika demikian
+  - Fungsi gramatikal: SUR – surprise particle ; حرف فجاءة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `SUR – surprise particle ; حرف فجاءة`
+  - Sumber: [QAC 17:100:8](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A100%3A8%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وربطنا على قلوبهم - 18-14#Teks ayat|Al-Kahf 18:14]]
+  - Bentuk ayat: `إِذًا`
+  - Makna pada ayat: jika demikian
+  - Fungsi gramatikal: SUR – surprise particle ; حرف فجاءة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `SUR – surprise particle ; حرف فجاءة`
+  - Sumber: [QAC 18:14:18](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A14%3A18%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/ومن أظلم ممن - 18-57#Teks ayat|Al-Kahf 18:57]]
+  - Bentuk ayat: `إِذًا`
+  - Makna pada ayat: jika demikian
+  - Fungsi gramatikal: SUR – surprise particle ; حرف فجاءة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `SUR – surprise particle ; حرف فجاءة`
+  - Sumber: [QAC 18:57:29](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A57%3A29%29)
 
 ## Pertanyaan terbuka
 

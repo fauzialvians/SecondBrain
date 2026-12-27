@@ -9,6 +9,10 @@
 
 ## Peta
 
+### Juz 15
+
+- [[03 Al-Quran/Surah/017 Al-Isra|17 Al-Isra]] · [[03 Al-Quran/Surah/018 Al-Kahf|18 Al-Kahf]] (ayat 1–74)
+
 ### Juz 16
 
 - [[03 Al-Quran/Surah/018 Al-Kahf|18 Al-Kahf]] (ayat 75–110) · [[03 Al-Quran/Surah/019 Maryam|19 Maryam]] · [[03 Al-Quran/Surah/020 Taha|20 Taha]]

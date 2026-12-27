@@ -7,6 +7,7 @@ meaning: "kapal/bahtera"
 occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/فأنجيناه وأصحاب السفينة - 29-15#Teks ayat|Al-Ankabut 29:15]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/أما السفينة فكانت - 18-79#Teks ayat|Al-Kahf 18:79]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/فانطلقا حتى إذا - 18-71#Teks ayat|Al-Kahf 18:71]]"
 cssclasses:
   - arabic-note
 ---
@@ -57,6 +58,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 18:79:16](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A79%3A16%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/فانطلقا حتى إذا - 18-71#Teks ayat|Al-Kahf 18:71]]
+  - Bentuk ayat: `السَّفِينَةِ`
+  - Makna pada ayat: perahu
+  - Fungsi gramatikal: N – genitive feminine noun → Boat ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun → Boat ; اسم مجرور`
+  - Sumber: [QAC 18:71:6](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A71%3A6%29)
 
 ## Pertanyaan terbuka
 

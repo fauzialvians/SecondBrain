@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "rumput/tumbuhan kering yang hancur (lapuk)"
 occurrences:
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/إنا أرسلنا عليهم - 54-31#Teks ayat|Al-Qamar 54:31]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/واضرب لهم مثل - 18-45#Teks ayat|Al-Kahf 18:45]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `كَ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition ka ; N – genitive masculine singular noun ; جار ومجرور`
   - Sumber: [QAC 54:31:7](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A31%3A7%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/واضرب لهم مثل - 18-45#Teks ayat|Al-Kahf 18:45]]
+  - Bentuk ayat: `هَشِيمًا`
+  - Makna pada ayat: kering
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 18:45:15](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A45%3A15%29)
 
 ## Pertanyaan terbuka
 

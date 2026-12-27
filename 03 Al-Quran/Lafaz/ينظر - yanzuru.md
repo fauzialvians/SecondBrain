@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/086 At-Tariq/فلينظر الإنسان مم - 86-5#Teks ayat|At-Tariq 86:5]]"
   - "[[03 Al-Quran/Ayat/038 Sad/وما ينظر هؤلاء - 38-15#Teks ayat|Sad 38:15]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/من كان يظن - 22-15#Teks ayat|Al-Hajj 22:15]]"
+  - "[[03 Al-Quran/Ayat/018 Al-Kahf/وكذلك بعثناهم ليتساءلوا - 18-19#Teks ayat|Al-Kahf 18:19]]"
 cssclasses:
   - arabic-note
 ---
@@ -76,6 +77,14 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM), `لْ` (segmen QAC IMPV)
   - Morfologi QAC: `REM – prefixed resumption particle ; IMPV – prefixed imperative particle lām ; V – 3rd person masculine singular imperfect verb, jussive mood ; الفاء استئنافية ; اللام لام الامر ; فعل مضارع مجزوم`
   - Sumber: [QAC 22:15:17](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A15%3A17%29)
+
+- [[03 Al-Quran/Ayat/018 Al-Kahf/وكذلك بعثناهم ليتساءلوا - 18-19#Teks ayat|Al-Kahf 18:19]]
+  - Bentuk ayat: `فَلْيَنظُرْ`
+  - Makna pada ayat: maka hendaklah dia melihat (Kemenag; gloss Quran.com pada token ini tidak sesuai)
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; IMPV – prefixed imperative particle lām ; V – 3rd person masculine singular imperfect verb, jussive mood ; الفاء عاطفة ; اللام لام الامر ; فعل مضارع مجزوم
+  - Imbuhan: `فَ` (partikel penghubung prefiks), `لْ` (segmen QAC IMPV)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; IMPV – prefixed imperative particle lām ; V – 3rd person masculine singular imperfect verb, jussive mood ; الفاء عاطفة ; اللام لام الامر ; فعل مضارع مجزوم`
+  - Sumber: [QAC 18:19:27](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A19%3A27%29)
 
 ## Pertanyaan terbuka
 
