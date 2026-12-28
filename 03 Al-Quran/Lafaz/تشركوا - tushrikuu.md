@@ -7,6 +7,7 @@ meaning: "kamu mempersekutukan"
 occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قل تعالوا أتل - 6-151#Teks ayat|Al-An'am 6:151]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قل إنما حرم - 7-33#Teks ayat|Al-A'raf 7:33]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/واعبدوا الله ولا - 4-36#Teks ayat|An-Nisa 4:36]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural (form IV) imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 7:33:16](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A33%3A16%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/واعبدوا الله ولا - 4-36#Teks ayat|An-Nisa 4:36]]
+  - Bentuk ayat: `تُشْرِكُوا`
+  - Makna pada ayat: kamu mempersekutukan
+  - Fungsi gramatikal: V – 2nd person masculine plural (form IV) imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural (form IV) imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 4:36:4](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A36%3A4%29)
 
 ## Pertanyaan terbuka
 

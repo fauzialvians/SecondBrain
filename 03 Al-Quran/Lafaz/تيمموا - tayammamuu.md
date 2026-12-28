@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "bertayamumlah"
 occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-6#Teks ayat|Al-Ma'idah 5:6]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-43#Teks ayat|An-Nisa 4:43]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC RSLT), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `RSLT – prefixed result particle ; V – 2nd person masculine plural (form V) imperative verb ; PRON – subject pronoun ; الفاء واقعة في جواب الشرط ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 5:6:40](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A6%3A40%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-43#Teks ayat|An-Nisa 4:43]]
+  - Bentuk ayat: `فَتَيَمَّمُوا`
+  - Makna pada ayat: maka bertayamumlah kamu
+  - Fungsi gramatikal: RSLT – prefixed result particle ; V – 2nd person masculine plural (form V) imperative verb ; PRON – subject pronoun ; الفاء واقعة في جواب الشرط ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `فَ` (segmen QAC RSLT), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `RSLT – prefixed result particle ; V – 2nd person masculine plural (form V) imperative verb ; PRON – subject pronoun ; الفاء واقعة في جواب الشرط ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 4:43:38](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A43%3A38%29)
 
 ## Pertanyaan terbuka
 

@@ -170,6 +170,19 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ولو أن أهل - 5-65#Teks ayat|Al-Ma'idah 5:65]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قل يا أهل الكتاب - 5-68#Teks ayat|Al-Ma'idah 5:68]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قل يا أهل الكتاب - 5-77#Teks ayat|Al-Ma'idah 5:77]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/والمحصنات من النساء - 4-24#Teks ayat|An-Nisa 4:24]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-44#Teks ayat|An-Nisa 4:44]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين أوتوا - 4-47#Teks ayat|An-Nisa 4:47]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-51#Teks ayat|An-Nisa 4:51]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/أم يحسدون الناس - 4-54#Teks ayat|An-Nisa 4:54]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/فإذا قضيتم الصلاة - 4-103#Teks ayat|An-Nisa 4:103]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إنا أنزلنا إليك - 4-105#Teks ayat|An-Nisa 4:105]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ولولا فضل الله - 4-113#Teks ayat|An-Nisa 4:113]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ليس بأمانيكم ولا - 4-123#Teks ayat|An-Nisa 4:123]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ويستفتونك في النساء - 4-127#Teks ayat|An-Nisa 4:127]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ولله ما في - 4-131#Teks ayat|An-Nisa 4:131]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-136#Teks ayat|An-Nisa 4:136]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وقد نزل عليكم - 4-140#Teks ayat|An-Nisa 4:140]]"
 cssclasses:
   - arabic-note
 ---
@@ -1636,6 +1649,117 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 5:77:3](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A77%3A3%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/والمحصنات من النساء - 4-24#Teks ayat|An-Nisa 4:24]]
+  - Bentuk ayat: `كِتَابَ`
+  - Makna pada ayat: ketetapan
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 4:24:8](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A24%3A8%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-44#Teks ayat|An-Nisa 4:44]]
+  - Bentuk ayat: `الْكِتَابِ`
+  - Makna pada ayat: Al Kitab
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 4:44:8](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A44%3A8%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين أوتوا - 4-47#Teks ayat|An-Nisa 4:47]]
+  - Bentuk ayat: `الْكِتَابَ`
+  - Makna pada ayat: Al Kitab
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 4:47:4](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A47%3A4%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-51#Teks ayat|An-Nisa 4:51]]
+  - Bentuk ayat: `الْكِتَابِ`
+  - Makna pada ayat: Al Kitab
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 4:51:8](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A51%3A8%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/أم يحسدون الناس - 4-54#Teks ayat|An-Nisa 4:54]]
+  - Bentuk ayat: `الْكِتَابَ`
+  - Makna pada ayat: kitab
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 4:54:14](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A54%3A14%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/فإذا قضيتم الصلاة - 4-103#Teks ayat|An-Nisa 4:103]]
+  - Bentuk ayat: `كِتَابًا`
+  - Makna pada ayat: suatu kewajiban
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 4:103:19](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A103%3A19%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إنا أنزلنا إليك - 4-105#Teks ayat|An-Nisa 4:105]]
+  - Bentuk ayat: `الْكِتَابَ`
+  - Makna pada ayat: Kitab
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 4:105:4](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A105%3A4%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ولولا فضل الله - 4-113#Teks ayat|An-Nisa 4:113]]
+  - Bentuk ayat: `الْكِتَابَ`
+  - Makna pada ayat: Kitab
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 4:113:22](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A113%3A22%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ليس بأمانيكم ولا - 4-123#Teks ayat|An-Nisa 4:123]]
+  - Bentuk ayat: `الْكِتَابِ ۗ`
+  - Makna pada ayat: kitab
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 4:123:6](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A123%3A6%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ويستفتونك في النساء - 4-127#Teks ayat|An-Nisa 4:127]]
+  - Bentuk ayat: `الْكِتَابِ`
+  - Makna pada ayat: Kitab
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 4:127:12](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A127%3A12%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ولله ما في - 4-131#Teks ayat|An-Nisa 4:131]]
+  - Bentuk ayat: `الْكِتَابَ`
+  - Makna pada ayat: Kitab
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 4:131:12](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A131%3A12%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-136#Teks ayat|An-Nisa 4:136]]
+  - Bentuk ayat: `وَالْكِتَابِ`
+  - Makna pada ayat: dan Kitab
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 4:136:7](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A136%3A7%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-136#Teks ayat|An-Nisa 4:136]]
+  - Bentuk ayat: `وَالْكِتَابِ`
+  - Makna pada ayat: dan Kitab
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 4:136:12](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A136%3A12%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وقد نزل عليكم - 4-140#Teks ayat|An-Nisa 4:140]]
+  - Bentuk ayat: `الْكِتَابِ`
+  - Makna pada ayat: Kitab/Al Quran
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 4:140:5](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A140%3A5%29)
 
 ## Pertanyaan terbuka
 

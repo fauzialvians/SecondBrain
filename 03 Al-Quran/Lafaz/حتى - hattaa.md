@@ -76,6 +76,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وإذا رأيت الذين - 6-68#Teks ayat|Al-An'am 6:68]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قالوا يا موسى إن - 5-22#Teks ayat|Al-Ma'idah 5:22]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قل يا أهل الكتاب - 5-68#Teks ayat|Al-Ma'idah 5:68]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-43#Teks ayat|An-Nisa 4:43]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/فلا وربك لا - 4-65#Teks ayat|An-Nisa 4:65]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ودوا لو تكفرون - 4-89#Teks ayat|An-Nisa 4:89]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وقد نزل عليكم - 4-140#Teks ayat|An-Nisa 4:140]]"
 cssclasses:
   - arabic-note
 ---
@@ -599,6 +603,41 @@ cssclasses:
   - Fungsi gramatikal: P – preposition ; حرف جر
   - Morfologi QAC: `P – preposition ; حرف جر`
   - Sumber: [QAC 5:68:7](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A68%3A7%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-43#Teks ayat|An-Nisa 4:43]]
+  - Bentuk ayat: `حَتَّىٰ`
+  - Makna pada ayat: sehingga
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 4:43:9](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A43%3A9%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-43#Teks ayat|An-Nisa 4:43]]
+  - Bentuk ayat: `حَتَّىٰ`
+  - Makna pada ayat: sehingga
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 4:43:18](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A43%3A18%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/فلا وربك لا - 4-65#Teks ayat|An-Nisa 4:65]]
+  - Bentuk ayat: `حَتَّىٰ`
+  - Makna pada ayat: hingga
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 4:65:5](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A65%3A5%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ودوا لو تكفرون - 4-89#Teks ayat|An-Nisa 4:89]]
+  - Bentuk ayat: `حَتَّىٰ`
+  - Makna pada ayat: sehingga
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 4:89:12](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A89%3A12%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وقد نزل عليكم - 4-140#Teks ayat|An-Nisa 4:140]]
+  - Bentuk ayat: `حَتَّىٰ`
+  - Makna pada ayat: sehingga
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 4:140:18](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A140%3A18%29)
 
 ## Pertanyaan terbuka
 

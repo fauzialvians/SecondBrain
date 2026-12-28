@@ -12,6 +12,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإذ نتقنا الجبل - 7-171#Teks ayat|Al-A'raf 7:171]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/يا بني آدم خذوا - 7-31#Teks ayat|Al-A'raf 7:31]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الرسول لا - 5-41#Teks ayat|Al-Ma'idah 5:41]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-71#Teks ayat|An-Nisa 4:71]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ودوا لو تكفرون - 4-89#Teks ayat|An-Nisa 4:89]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ستجدون آخرين يريدون - 4-91#Teks ayat|An-Nisa 4:91]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وإذا كنت فيهم - 4-102#Teks ayat|An-Nisa 4:102]]"
 cssclasses:
   - arabic-note
 ---
@@ -100,6 +104,40 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `RSLT – prefixed result particle ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; الفاء واقعة في جواب الشرط ; فعل أمر والواو ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 5:41:36](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A41%3A36%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-71#Teks ayat|An-Nisa 4:71]]
+  - Bentuk ayat: `خُذُوا`
+  - Makna pada ayat: ambillah olehmu
+  - Fungsi gramatikal: V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 4:71:4](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A71%3A4%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ودوا لو تكفرون - 4-89#Teks ayat|An-Nisa 4:89]]
+  - Bentuk ayat: `فَخُذُوهُمْ`
+  - Makna pada ayat: maka ambillah/tawanlah mereka
+  - Fungsi gramatikal: RSLT – prefixed result particle ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; الفاء واقعة في جواب الشرط ; فعل أمر والواو ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (segmen QAC RSLT), `و` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `RSLT – prefixed result particle ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; الفاء واقعة في جواب الشرط ; فعل أمر والواو ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 4:89:19](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A89%3A19%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ستجدون آخرين يريدون - 4-91#Teks ayat|An-Nisa 4:91]]
+  - Bentuk ayat: `فَخُذُوهُمْ`
+  - Makna pada ayat: maka tawanlah mereka
+  - Fungsi gramatikal: RSLT – prefixed result particle ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; الفاء واقعة في جواب الشرط ; فعل أمر والواو ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (segmen QAC RSLT), `و` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `RSLT – prefixed result particle ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; الفاء واقعة في جواب الشرط ; فعل أمر والواو ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 4:91:23](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A91%3A23%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وإذا كنت فيهم - 4-102#Teks ayat|An-Nisa 4:102]]
+  - Bentuk ayat: `وَخُذُوا`
+  - Makna pada ayat: dan ambillah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 4:102:55](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A102%3A55%29)
 
 ## Pertanyaan terbuka
 

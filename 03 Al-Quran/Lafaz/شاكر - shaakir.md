@@ -7,6 +7,7 @@ meaning: "bersyukur"
 occurrences:
   - "[[03 Al-Quran/Ayat/076 Al-Insan/إنا هديناه السبيل - 76-3#Teks ayat|Al-Insan 76:3]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/شاكرا لأنعمه اجتباه - 16-121#Teks ayat|An-Nahl 16:121]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ما يفعل الله - 4-147#Teks ayat|An-Nisa 4:147]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite active participle ; اسم منصوب`
   - Sumber: [QAC 16:121:1](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A121%3A1%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ما يفعل الله - 4-147#Teks ayat|An-Nisa 4:147]]
+  - Bentuk ayat: `شَاكِرًا`
+  - Makna pada ayat: Maha Mensyukuri
+  - Fungsi gramatikal: N – accusative masculine indefinite active participle ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite active participle ; اسم منصوب`
+  - Sumber: [QAC 4:147:10](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A147%3A10%29)
 
 ## Pertanyaan terbuka
 

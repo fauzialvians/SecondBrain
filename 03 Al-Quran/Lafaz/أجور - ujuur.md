@@ -3,7 +3,7 @@ type: quran-lexeme
 lemma: "أُجُور"
 root: "[[03 Al-Quran/Akar Kata/Referensi/أجر|أجر]]"
 part_of_speech: "isim (QAC POS N)"
-meaning: "upah/imbalan"
+meaning: "upah/imbalan; mahar/maskawin"
 occurrences:
   - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها الذين آمنوا - 60-10#Teks ayat|Al-Mumtahanah 60:10]]"
   - "[[03 Al-Quran/Ayat/065 At-Talaq/أسكنوهن من حيث - 65-6#Teks ayat|At-Talaq 65:6]]"
@@ -13,6 +13,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/والذين آمنوا بالله - 4-152#Teks ayat|An-Nisa 4:152]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/فأما الذين آمنوا - 4-173#Teks ayat|An-Nisa 4:173]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/اليوم أحل لكم - 5-5#Teks ayat|Al-Ma'idah 5:5]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/والمحصنات من النساء - 4-24#Teks ayat|An-Nisa 4:24]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن لم يستطع - 4-25#Teks ayat|An-Nisa 4:25]]"
 cssclasses:
   - arabic-note
 ---
@@ -23,7 +25,7 @@ cssclasses:
 > **Lafaz:** أُجُور
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/أجر|أجر]]
 > **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
-> **Arti ringkas:** upah/imbalan
+> **Arti ringkas:** upah/imbalan; mahar/maskawin
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -112,6 +114,24 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 3rd person feminine plural possessive pronoun ; اسم منصوب و«هن» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 5:5:26](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A5%3A26%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/والمحصنات من النساء - 4-24#Teks ayat|An-Nisa 4:24]]
+  - Bentuk ayat: `أُجُورَهُنَّ`
+  - Makna pada ayat: mahar/maskawin
+  - Fungsi gramatikal: N – accusative masculine plural noun ; PRON – 3rd person feminine plural possessive pronoun ; اسم منصوب و«هن» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُنَّ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 3rd person feminine plural possessive pronoun ; اسم منصوب و«هن» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 4:24:27](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A24%3A27%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ومن لم يستطع - 4-25#Teks ayat|An-Nisa 4:25]]
+  - Bentuk ayat: `أُجُورَهُنَّ`
+  - Makna pada ayat: mahar mereka
+  - Fungsi gramatikal: N – accusative masculine plural noun ; PRON – 3rd person feminine plural possessive pronoun ; اسم منصوب و«هن» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُنَّ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 3rd person feminine plural possessive pronoun ; اسم منصوب و«هن» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 4:25:27](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A25%3A27%29)
 
 ## Pertanyaan terbuka
 

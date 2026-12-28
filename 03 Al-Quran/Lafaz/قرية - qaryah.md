@@ -38,6 +38,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وكذلك جعلنا في - 6-123#Teks ayat|Al-An'am 6:123]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وكم من قرية - 7-4#Teks ayat|Al-A'raf 7:4]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وما كان جواب - 7-82#Teks ayat|Al-A'raf 7:82]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وما لكم لا - 4-75#Teks ayat|An-Nisa 4:75]]"
 cssclasses:
   - arabic-note
 ---
@@ -341,6 +342,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive feminine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 7:82:10](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A82%3A10%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وما لكم لا - 4-75#Teks ayat|An-Nisa 4:75]]
+  - Bentuk ayat: `الْقَرْيَةِ`
+  - Makna pada ayat: negeri
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 4:75:19](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A75%3A19%29)
 
 ## Pertanyaan terbuka
 

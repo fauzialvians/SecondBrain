@@ -7,6 +7,8 @@ meaning: "menimpa"
 occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ومن الناس من - 22-11#Teks ayat|Al-Hajj 22:11]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-106#Teks ayat|Al-Ma'idah 5:106]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/فكيف إذا أصابتهم - 4-62#Teks ayat|An-Nisa 4:62]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وإن منكم لمن - 4-72#Teks ayat|An-Nisa 4:72]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +53,24 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 3rd person feminine singular (form IV) perfect verb ; PRON – 2nd person masculine plural object pronoun ; الفاء عاطفة ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 5:106:25](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A106%3A25%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/فكيف إذا أصابتهم - 4-62#Teks ayat|An-Nisa 4:62]]
+  - Bentuk ayat: `أَصَابَتْهُم`
+  - Makna pada ayat: menimpa mereka
+  - Fungsi gramatikal: V – 3rd person feminine singular (form IV) perfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person feminine singular (form IV) perfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 4:62:3](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A62%3A3%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وإن منكم لمن - 4-72#Teks ayat|An-Nisa 4:72]]
+  - Bentuk ayat: `أَصَابَتْكُم`
+  - Makna pada ayat: menimpa kamu
+  - Fungsi gramatikal: V – 3rd person feminine singular (form IV) perfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person feminine singular (form IV) perfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 4:72:6](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A72%3A6%29)
 
 ## Pertanyaan terbuka
 

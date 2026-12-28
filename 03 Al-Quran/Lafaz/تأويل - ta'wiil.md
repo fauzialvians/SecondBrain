@@ -3,7 +3,7 @@ type: quran-lexeme
 lemma: "تَأْوِيل"
 root: "[[03 Al-Quran/Akar Kata/Referensi/أول|أول]]"
 part_of_speech: "isim (QAC POS N)"
-meaning: "takwil/maksud kejadian"
+meaning: "takwil/maksud kejadian; kesudahan/akibat"
 occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال هذا فراق - 18-78#Teks ayat|Al-Kahf 18:78]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وأما الجدار فكان - 18-82#Teks ayat|Al-Kahf 18:82]]"
@@ -18,6 +18,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/وقال الذي نجا - 12-45#Teks ayat|Yusuf 12:45]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/بل كذبوا بما - 10-39#Teks ayat|Yunus 10:39]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/هل ينظرون إلا - 7-53#Teks ayat|Al-A'raf 7:53]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-59#Teks ayat|An-Nisa 4:59]]"
 cssclasses:
   - arabic-note
 ---
@@ -28,7 +29,7 @@ cssclasses:
 > **Lafaz:** تَأْوِيل
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/أول|أول]]
 > **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
-> **Arti ringkas:** takwil/maksud kejadian
+> **Arti ringkas:** takwil/maksud kejadian; kesudahan/akibat
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -157,6 +158,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative masculine (form II) verbal noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 7:53:7](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A53%3A7%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-59#Teks ayat|An-Nisa 4:59]]
+  - Bentuk ayat: `تَأْوِيلًا`
+  - Makna pada ayat: kesudahan/akibatnya
+  - Fungsi gramatikal: N – accusative masculine indefinite (form II) verbal noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite (form II) verbal noun ; اسم منصوب`
+  - Sumber: [QAC 4:59:28](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A59%3A28%29)
 
 ## Pertanyaan terbuka
 

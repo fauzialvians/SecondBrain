@@ -273,6 +273,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قل يا أهل الكتاب - 5-59#Teks ayat|Al-Ma'idah 5:59]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ولو أن أهل - 5-65#Teks ayat|Al-Ma'idah 5:65]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ولو أنهم أقاموا - 5-66#Teks ayat|Al-Ma'idah 5:66]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/من الذين هادوا - 4-46#Teks ayat|An-Nisa 4:46]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-60#Teks ayat|An-Nisa 4:60]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وما أرسلنا من - 4-64#Teks ayat|An-Nisa 4:64]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ولو أنا كتبنا - 4-66#Teks ayat|An-Nisa 4:66]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/بشر المنافقين بأن - 4-138#Teks ayat|An-Nisa 4:138]]"
 cssclasses:
   - arabic-note
 ---
@@ -2799,6 +2804,59 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; حرف نصب من اخوات «ان» و«هم» ضمير متصل في محل نصب اسم «ان»`
   - Sumber: [QAC 5:66:2](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A66%3A2%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/من الذين هادوا - 4-46#Teks ayat|An-Nisa 4:46]]
+  - Bentuk ayat: `أَنَّهُمْ`
+  - Makna pada ayat: bahwasanya mereka
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; حرف نصب من اخوات «ان» و«هم» ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; حرف نصب من اخوات «ان» و«هم» ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 4:46:21](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A46%3A21%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-60#Teks ayat|An-Nisa 4:60]]
+  - Bentuk ayat: `أَنَّهُمْ`
+  - Makna pada ayat: sesungguhnya mereka
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; حرف نصب من اخوات «ان» و«هم» ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; حرف نصب من اخوات «ان» و«هم» ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 4:60:6](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A60%3A6%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وما أرسلنا من - 4-64#Teks ayat|An-Nisa 4:64]]
+  - Bentuk ayat: `أَنَّهُمْ`
+  - Makna pada ayat: sesungguhnya mereka
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; حرف نصب من اخوات «ان» و«هم» ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; حرف نصب من اخوات «ان» و«هم» ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 4:64:10](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A64%3A10%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ولو أنا كتبنا - 4-66#Teks ayat|An-Nisa 4:66]]
+  - Bentuk ayat: `أَنَّا`
+  - Makna pada ayat: sesungguhnya
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 1st person plural object pronoun ; حرف نصب من اخوات «ان» و«نا» ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `نَّا` (pronomina terikat; nun menyatu dengan nun partikel)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 1st person plural object pronoun ; حرف نصب من اخوات «ان» و«نا» ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 4:66:2](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A66%3A2%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ولو أنا كتبنا - 4-66#Teks ayat|An-Nisa 4:66]]
+  - Bentuk ayat: `أَنَّهُمْ`
+  - Makna pada ayat: sesungguhnya mereka
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; حرف نصب من اخوات «ان» و«هم» ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; حرف نصب من اخوات «ان» و«هم» ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 4:66:18](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A66%3A18%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/بشر المنافقين بأن - 4-138#Teks ayat|An-Nisa 4:138]]
+  - Bentuk ayat: `بِأَنَّ`
+  - Makna pada ayat: bahwasanya
+  - Fungsi gramatikal: P – prefixed preposition bi ; ACC – accusative particle ; حرف جر ; حرف نصب من اخوات «ان»
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; ACC – accusative particle ; حرف جر ; حرف نصب من اخوات «ان»`
+  - Sumber: [QAC 4:138:3](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A138%3A3%29)
 
 ## Pertanyaan terbuka
 

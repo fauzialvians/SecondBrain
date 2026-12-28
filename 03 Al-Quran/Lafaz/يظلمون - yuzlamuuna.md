@@ -15,6 +15,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/ولكل أمة رسول - 10-47#Teks ayat|Yunus 10:47]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/ولو أن لكل - 10-54#Teks ayat|Yunus 10:54]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/من جاء بالحسنة - 6-160#Teks ayat|Al-An'am 6:160]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-49#Teks ayat|An-Nisa 4:49]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن يعمل من - 4-124#Teks ayat|An-Nisa 4:124]]"
 cssclasses:
   - arabic-note
 ---
@@ -121,6 +123,22 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural passive imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مبني للمجهول مجزوم والواو ضمير متصل في محل رفع نائب فاعل`
   - Sumber: [QAC 6:160:16](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A160%3A16%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-49#Teks ayat|An-Nisa 4:49]]
+  - Bentuk ayat: `يُظْلَمُونَ`
+  - Makna pada ayat: mereka dianiaya
+  - Fungsi gramatikal: V – 3rd person masculine plural passive imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مبني للمجهول مجزوم والواو ضمير متصل في محل رفع نائب فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural passive imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مبني للمجهول مجزوم والواو ضمير متصل في محل رفع نائب فاعل`
+  - Sumber: [QAC 4:49:13](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A49%3A13%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ومن يعمل من - 4-124#Teks ayat|An-Nisa 4:124]]
+  - Bentuk ayat: `يُظْلَمُونَ`
+  - Makna pada ayat: mereka dianiaya
+  - Fungsi gramatikal: V – 3rd person masculine plural passive imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مبني للمجهول مجزوم والواو ضمير متصل في محل رفع نائب فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural passive imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مبني للمجهول مجزوم والواو ضمير متصل في محل رفع نائب فاعل`
+  - Sumber: [QAC 4:124:15](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A124%3A15%29)
 
 ## Pertanyaan terbuka
 

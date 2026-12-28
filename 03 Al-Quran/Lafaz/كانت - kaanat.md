@@ -32,6 +32,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/الذين يتبعون الرسول - 7-157#Teks ayat|Al-A'raf 7:157]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/واسألهم عن القرية - 7-163#Teks ayat|Al-A'raf 7:163]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فأنجيناه وأهله إلا - 7-83#Teks ayat|Al-A'raf 7:83]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/فإذا قضيتم الصلاة - 4-103#Teks ayat|An-Nisa 4:103]]"
 cssclasses:
   - arabic-note
 ---
@@ -261,6 +262,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 7:83:5](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A83%3A5%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/فإذا قضيتم الصلاة - 4-103#Teks ayat|An-Nisa 4:103]]
+  - Bentuk ayat: `كَانَتْ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 4:103:16](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A103%3A16%29)
 
 ## Pertanyaan terbuka
 

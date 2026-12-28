@@ -59,6 +59,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ومن أظلم ممن - 6-93#Teks ayat|Al-An'am 6:93]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/لكن الله يشهد - 4-166#Teks ayat|An-Nisa 4:166]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/لن يستنكف المسيح - 4-172#Teks ayat|An-Nisa 4:172]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إن الذين توفاهم - 4-97#Teks ayat|An-Nisa 4:97]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-136#Teks ayat|An-Nisa 4:136]]"
 cssclasses:
   - arabic-note
 ---
@@ -521,6 +523,23 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
   - Sumber: [QAC 4:172:9](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A172%3A9%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إن الذين توفاهم - 4-97#Teks ayat|An-Nisa 4:97]]
+  - Bentuk ayat: `الْمَلَائِكَةُ`
+  - Makna pada ayat: Malaikat
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 4:97:4](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A97%3A4%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-136#Teks ayat|An-Nisa 4:136]]
+  - Bentuk ayat: `وَمَلَائِكَتِهِ`
+  - Makna pada ayat: dan Malaikat-MalaikatNya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; الواو عاطفة ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; الواو عاطفة ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 4:136:20](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A136%3A20%29)
 
 ## Pertanyaan terbuka
 

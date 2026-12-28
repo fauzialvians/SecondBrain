@@ -7,6 +7,7 @@ meaning: "pemerdekaan"
 occurrences:
   - "[[03 Al-Quran/Ayat/058 Al-Mujadila/والذين يظاهرون من - 58-3#Teks ayat|Al-Mujadila 58:3]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لا يؤاخذكم الله - 5-89#Teks ayat|Al-Ma'idah 5:89]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وما كان لمؤمن - 4-92#Teks ayat|An-Nisa 4:92]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,30 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine (form II) verbal noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine (form II) verbal noun ; اسم مرفوع`
   - Sumber: [QAC 5:89:24](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A89%3A24%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وما كان لمؤمن - 4-92#Teks ayat|An-Nisa 4:92]]
+  - Bentuk ayat: `فَتَحْرِيرُ`
+  - Makna pada ayat: maka hendaklah memerdekakan
+  - Fungsi gramatikal: REM – prefixed resumption particle ; N – nominative masculine (form II) verbal noun ; الفاء استئنافية ; اسم مرفوع
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; N – nominative masculine (form II) verbal noun ; الفاء استئنافية ; اسم مرفوع`
+  - Sumber: [QAC 4:92:13](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A92%3A13%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وما كان لمؤمن - 4-92#Teks ayat|An-Nisa 4:92]]
+  - Bentuk ayat: `فَتَحْرِيرُ`
+  - Makna pada ayat: maka hendaklah memerdekakan
+  - Fungsi gramatikal: RSLT – prefixed result particle ; N – nominative masculine (form II) verbal noun ; الفاء واقعة في جواب الشرط ; اسم مرفوع
+  - Imbuhan: `فَ` (segmen QAC RSLT)
+  - Morfologi QAC: `RSLT – prefixed result particle ; N – nominative masculine (form II) verbal noun ; الفاء واقعة في جواب الشرط ; اسم مرفوع`
+  - Sumber: [QAC 4:92:31](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A92%3A31%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وما كان لمؤمن - 4-92#Teks ayat|An-Nisa 4:92]]
+  - Bentuk ayat: `وَتَحْرِيرُ`
+  - Makna pada ayat: dan memerdekakan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine (form II) verbal noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine (form II) verbal noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 4:92:45](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A92%3A45%29)
 
 ## Pertanyaan terbuka
 

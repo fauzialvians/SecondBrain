@@ -34,6 +34,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/يا أيها الذين آمنوا - 8-29#Teks ayat|Al-Anfal 8:29]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ولقد أخذ الله - 5-12#Teks ayat|Al-Ma'idah 5:12]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ولو أن أهل - 5-65#Teks ayat|Al-Ma'idah 5:65]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إن تجتنبوا كبائر - 4-31#Teks ayat|An-Nisa 4:31]]"
 cssclasses:
   - arabic-note
 ---
@@ -314,6 +315,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative feminine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 5:65:9](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A65%3A9%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إن تجتنبوا كبائر - 4-31#Teks ayat|An-Nisa 4:31]]
+  - Bentuk ayat: `سَيِّئَاتِكُمْ`
+  - Makna pada ayat: kesalahan-kesalahanmu
+  - Fungsi gramatikal: N – accusative feminine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative feminine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 4:31:9](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A31%3A9%29)
 
 ## Pertanyaan terbuka
 

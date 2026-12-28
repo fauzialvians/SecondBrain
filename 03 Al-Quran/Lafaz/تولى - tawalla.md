@@ -22,6 +22,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/وتولى عنهم وقال - 12-84#Teks ayat|Yusuf 12:84]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فتولى عنهم وقال - 7-93#Teks ayat|Al-A'raf 7:93]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فتولى عنهم وقال - 7-79#Teks ayat|Al-A'raf 7:79]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/من يطع الرسول - 4-80#Teks ayat|An-Nisa 4:80]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن يشاقق الرسول - 4-115#Teks ayat|An-Nisa 4:115]]"
 cssclasses:
   - arabic-note
 ---
@@ -182,7 +184,23 @@ cssclasses:
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular (form V) perfect verb ; الفاء استئنافية ; فعل ماض`
   - Sumber: [QAC 7:79:1](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A79%3A1%29)
 
+- [[03 Al-Quran/Ayat/004 An-Nisa/من يطع الرسول - 4-80#Teks ayat|An-Nisa 4:80]]
+  - Bentuk ayat: `تَوَلَّىٰ`
+  - Makna pada ayat: dia berpaling
+  - Fungsi gramatikal: V – 3rd person masculine singular (form V) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form V) perfect verb ; فعل ماض`
+  - Sumber: [QAC 4:80:8](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A80%3A8%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ومن يشاقق الرسول - 4-115#Teks ayat|An-Nisa 4:115]]
+  - Bentuk ayat: `تَوَلَّىٰ`
+  - Makna pada ayat: dia kuasai
+  - Fungsi gramatikal: V – 3rd person masculine singular (form V) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form V) perfect verb ; فعل ماض`
+  - Sumber: [QAC 4:115:16](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A115%3A16%29)
+
 ## Pertanyaan terbuka
+
+- Gloss Quran.com untuk `تَوَلَّىٰ` (4:115:16) adalah “dia kuasai”, sedangkan terjemahan Kemenag memakai “kesesatannya”. Perlu dibandingkan dengan rujukan leksikal.
 
 ## Tautan
 

@@ -57,6 +57,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ولقد أخذ الله - 5-12#Teks ayat|Al-Ma'idah 5:12]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إنما وليكم الله - 5-55#Teks ayat|Al-Ma'idah 5:55]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذا ناديتم إلى - 5-58#Teks ayat|Al-Ma'idah 5:58]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-43#Teks ayat|An-Nisa 4:43]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-77#Teks ayat|An-Nisa 4:77]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وإذا ضربتم في - 4-101#Teks ayat|An-Nisa 4:101]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وإذا كنت فيهم - 4-102#Teks ayat|An-Nisa 4:102]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/فإذا قضيتم الصلاة - 4-103#Teks ayat|An-Nisa 4:103]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إن المنافقين يخادعون - 4-142#Teks ayat|An-Nisa 4:142]]"
 cssclasses:
   - arabic-note
 ---
@@ -518,6 +524,70 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
   - Sumber: [QAC 5:58:4](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A58%3A4%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-43#Teks ayat|An-Nisa 4:43]]
+  - Bentuk ayat: `الصَّلَاةَ`
+  - Makna pada ayat: sholat
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 4:43:6](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A43%3A6%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-77#Teks ayat|An-Nisa 4:77]]
+  - Bentuk ayat: `الصَّلَاةَ`
+  - Makna pada ayat: sholat
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 4:77:10](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A77%3A10%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وإذا ضربتم في - 4-101#Teks ayat|An-Nisa 4:101]]
+  - Bentuk ayat: `الصَّلَاةِ`
+  - Makna pada ayat: sholat
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 4:101:11](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A101%3A11%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وإذا كنت فيهم - 4-102#Teks ayat|An-Nisa 4:102]]
+  - Bentuk ayat: `الصَّلَاةَ`
+  - Makna pada ayat: sholat
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 4:102:6](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A102%3A6%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/فإذا قضيتم الصلاة - 4-103#Teks ayat|An-Nisa 4:103]]
+  - Bentuk ayat: `الصَّلَاةَ`
+  - Makna pada ayat: sholat
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 4:103:3](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A103%3A3%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/فإذا قضيتم الصلاة - 4-103#Teks ayat|An-Nisa 4:103]]
+  - Bentuk ayat: `الصَّلَاةَ ۚ`
+  - Makna pada ayat: sholat
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 4:103:13](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A103%3A13%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/فإذا قضيتم الصلاة - 4-103#Teks ayat|An-Nisa 4:103]]
+  - Bentuk ayat: `الصَّلَاةَ`
+  - Makna pada ayat: sholat
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 4:103:15](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A103%3A15%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إن المنافقين يخادعون - 4-142#Teks ayat|An-Nisa 4:142]]
+  - Bentuk ayat: `الصَّلَاةِ`
+  - Makna pada ayat: sholat
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 4:142:10](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A142%3A10%29)
 
 ## Pertanyaan terbuka
 

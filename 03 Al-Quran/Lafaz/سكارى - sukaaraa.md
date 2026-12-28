@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "mabuk (jamak)"
 occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/يوم ترونها تذهل - 22-2#Teks ayat|Al-Hajj 22:2]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-43#Teks ayat|An-Nisa 4:43]]"
 cssclasses:
   - arabic-note
 ---
@@ -47,6 +48,13 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine plural noun ; جار ومجرور`
   - Sumber: [QAC 22:2:18](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A2%3A18%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-43#Teks ayat|An-Nisa 4:43]]
+  - Bentuk ayat: `سُكَارَىٰ`
+  - Makna pada ayat: mabuk
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 4:43:8](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A43%3A8%29)
 
 ## Pertanyaan terbuka
 

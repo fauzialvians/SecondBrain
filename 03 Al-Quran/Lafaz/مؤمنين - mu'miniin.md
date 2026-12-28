@@ -119,6 +119,14 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وكيف يحكمونك وعندهم - 5-43#Teks ayat|Al-Ma'idah 5:43]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-54#Teks ayat|Al-Ma'idah 5:54]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-57#Teks ayat|Al-Ma'idah 5:57]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/فقاتل في سبيل - 4-84#Teks ayat|An-Nisa 4:84]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/لا يستوي القاعدون - 4-95#Teks ayat|An-Nisa 4:95]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/فإذا قضيتم الصلاة - 4-103#Teks ayat|An-Nisa 4:103]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن يشاقق الرسول - 4-115#Teks ayat|An-Nisa 4:115]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/الذين يتخذون الكافرين - 4-139#Teks ayat|An-Nisa 4:139]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/الذين يتربصون بكم - 4-141#Teks ayat|An-Nisa 4:141]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-144#Teks ayat|An-Nisa 4:144]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إلا الذين تابوا - 4-146#Teks ayat|An-Nisa 4:146]]"
 cssclasses:
   - arabic-note
 ---
@@ -1040,6 +1048,86 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
   - Sumber: [QAC 5:57:23](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A57%3A23%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/فقاتل في سبيل - 4-84#Teks ayat|An-Nisa 4:84]]
+  - Bentuk ayat: `الْمُؤْمِنِينَ ۖ`
+  - Makna pada ayat: orang-orang mukmin
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
+  - Sumber: [QAC 4:84:10](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A84%3A10%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/لا يستوي القاعدون - 4-95#Teks ayat|An-Nisa 4:95]]
+  - Bentuk ayat: `الْمُؤْمِنِينَ`
+  - Makna pada ayat: orang-orang mukmin
+  - Fungsi gramatikal: N – genitive masculine plural (form IV) active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural (form IV) active participle ; اسم مجرور`
+  - Sumber: [QAC 4:95:5](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A95%3A5%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/فإذا قضيتم الصلاة - 4-103#Teks ayat|An-Nisa 4:103]]
+  - Bentuk ayat: `الْمُؤْمِنِينَ`
+  - Makna pada ayat: orang-orang yang beriman
+  - Fungsi gramatikal: N – genitive masculine plural (form IV) active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural (form IV) active participle ; اسم مجرور`
+  - Sumber: [QAC 4:103:18](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A103%3A18%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ومن يشاقق الرسول - 4-115#Teks ayat|An-Nisa 4:115]]
+  - Bentuk ayat: `الْمُؤْمِنِينَ`
+  - Makna pada ayat: orang-orang mukmin
+  - Fungsi gramatikal: N – genitive masculine plural (form IV) active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural (form IV) active participle ; اسم مجرور`
+  - Sumber: [QAC 4:115:13](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A115%3A13%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/الذين يتخذون الكافرين - 4-139#Teks ayat|An-Nisa 4:139]]
+  - Bentuk ayat: `الْمُؤْمِنِينَ ۚ`
+  - Makna pada ayat: orang-orang mukmin
+  - Fungsi gramatikal: N – genitive masculine plural (form IV) active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural (form IV) active participle ; اسم مجرور`
+  - Sumber: [QAC 4:139:7](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A139%3A7%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/الذين يتربصون بكم - 4-141#Teks ayat|An-Nisa 4:141]]
+  - Bentuk ayat: `الْمُؤْمِنِينَ ۚ`
+  - Makna pada ayat: orang-orang mukmin
+  - Fungsi gramatikal: N – genitive masculine plural (form IV) active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural (form IV) active participle ; اسم مجرور`
+  - Sumber: [QAC 4:141:24](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A141%3A24%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/الذين يتربصون بكم - 4-141#Teks ayat|An-Nisa 4:141]]
+  - Bentuk ayat: `الْمُؤْمِنِينَ`
+  - Makna pada ayat: orang-orang mukmin
+  - Fungsi gramatikal: N – genitive masculine plural (form IV) active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural (form IV) active participle ; اسم مجرور`
+  - Sumber: [QAC 4:141:35](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A141%3A35%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-144#Teks ayat|An-Nisa 4:144]]
+  - Bentuk ayat: `الْمُؤْمِنِينَ ۚ`
+  - Makna pada ayat: orang-orang mukmin
+  - Fungsi gramatikal: N – genitive masculine plural (form IV) active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural (form IV) active participle ; اسم مجرور`
+  - Sumber: [QAC 4:144:10](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A144%3A10%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إلا الذين تابوا - 4-146#Teks ayat|An-Nisa 4:146]]
+  - Bentuk ayat: `الْمُؤْمِنِينَ ۖ`
+  - Makna pada ayat: orang-orang yang beriman
+  - Fungsi gramatikal: N – genitive masculine plural (form IV) active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural (form IV) active participle ; اسم مجرور`
+  - Sumber: [QAC 4:146:12](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A146%3A12%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إلا الذين تابوا - 4-146#Teks ayat|An-Nisa 4:146]]
+  - Bentuk ayat: `الْمُؤْمِنِينَ`
+  - Makna pada ayat: orang-orang mukmin
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
+  - Sumber: [QAC 4:146:16](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A146%3A16%29)
 
 ## Pertanyaan terbuka
 

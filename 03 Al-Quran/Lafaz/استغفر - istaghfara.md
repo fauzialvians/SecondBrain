@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "minta ampun"
 occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/قال لقد ظلمك - 38-24#Teks ayat|Sad 38:24]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وما أرسلنا من - 4-64#Teks ayat|An-Nisa 4:64]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `فَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular (form X) perfect verb ; الفاء عاطفة ; فعل ماض`
   - Sumber: [QAC 38:24:28](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A24%3A28%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وما أرسلنا من - 4-64#Teks ayat|An-Nisa 4:64]]
+  - Bentuk ayat: `وَاسْتَغْفَرَ`
+  - Makna pada ayat: dan memohonkan ampun
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form X) perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form X) perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 4:64:17](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A64%3A17%29)
 
 ## Pertanyaan terbuka
 

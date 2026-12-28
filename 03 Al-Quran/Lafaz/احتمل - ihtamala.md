@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "membawa"
 occurrences:
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/أنزل من السماء - 13-17#Teks ayat|Ar-Ra'd 13:17]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن يكسب خطيئة - 4-112#Teks ayat|An-Nisa 4:112]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Imbuhan: `فَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular (form VIII) perfect verb ; الفاء عاطفة ; فعل ماض`
   - Sumber: [QAC 13:17:8](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A17%3A8%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ومن يكسب خطيئة - 4-112#Teks ayat|An-Nisa 4:112]]
+  - Bentuk ayat: `احْتَمَلَ`
+  - Makna pada ayat: ia menanggung
+  - Fungsi gramatikal: V – 3rd person masculine singular (form VIII) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form VIII) perfect verb ; فعل ماض`
+  - Sumber: [QAC 4:112:11](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A112%3A11%29)
 
 ## Pertanyaan terbuka
 

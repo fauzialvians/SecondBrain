@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kamu berbantah-bantahan"
 occurrences:
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/إذ يريكهم الله - 8-43#Teks ayat|Al-Anfal 8:43]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-59#Teks ayat|An-Nisa 4:59]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; V – 2nd person masculine plural (form VI) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; اللام لام التوكيد ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 8:43:11](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A43%3A11%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-59#Teks ayat|An-Nisa 4:59]]
+  - Bentuk ayat: `تَنَازَعْتُمْ`
+  - Makna pada ayat: kamu berselisih
+  - Fungsi gramatikal: V – 2nd person masculine plural (form VI) perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل
+  - Imbuhan: `تُمْ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural (form VI) perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 4:59:12](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A59%3A12%29)
 
 ## Pertanyaan terbuka
 

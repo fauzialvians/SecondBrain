@@ -336,6 +336,18 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لقد كفر الذين - 5-73#Teks ayat|Al-Ma'idah 5:73]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ما المسيح ابن - 5-75#Teks ayat|Al-Ma'idah 5:75]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قل يا أهل الكتاب - 5-77#Teks ayat|Al-Ma'idah 5:77]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إن الله لا - 4-48#Teks ayat|An-Nisa 4:48]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/أم يحسدون الناس - 4-54#Teks ayat|An-Nisa 4:54]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-60#Teks ayat|An-Nisa 4:60]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وإن منكم لمن - 4-72#Teks ayat|An-Nisa 4:72]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/من يطع الرسول - 4-80#Teks ayat|An-Nisa 4:80]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن يهاجر في - 4-100#Teks ayat|An-Nisa 4:100]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن يكسب خطيئة - 4-112#Teks ayat|An-Nisa 4:112]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إن الله لا - 4-116#Teks ayat|An-Nisa 4:116]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ولأضلنهم ولأمنينهم ولآمرنهم - 4-119#Teks ayat|An-Nisa 4:119]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ولله ما في - 4-131#Teks ayat|An-Nisa 4:131]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-136#Teks ayat|An-Nisa 4:136]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وقد نزل عليكم - 4-140#Teks ayat|An-Nisa 4:140]]"
 cssclasses:
   - arabic-note
 ---
@@ -3189,6 +3201,102 @@ cssclasses:
   - Fungsi gramatikal: CERT – particle of certainty ; حرف تحقيق
   - Morfologi QAC: `CERT – particle of certainty ; حرف تحقيق`
   - Sumber: [QAC 5:77:14](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A77%3A14%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إن الله لا - 4-48#Teks ayat|An-Nisa 4:48]]
+  - Bentuk ayat: `فَقَدِ`
+  - Makna pada ayat: maka sungguh
+  - Fungsi gramatikal: RSLT – prefixed result particle ; CERT – particle of certainty ; الفاء واقعة في جواب الشرط ; حرف تحقيق
+  - Imbuhan: `فَ` (segmen QAC RSLT)
+  - Morfologi QAC: `RSLT – prefixed result particle ; CERT – particle of certainty ; الفاء واقعة في جواب الشرط ; حرف تحقيق`
+  - Sumber: [QAC 4:48:17](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A48%3A17%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/أم يحسدون الناس - 4-54#Teks ayat|An-Nisa 4:54]]
+  - Bentuk ayat: `فَقَدْ`
+  - Makna pada ayat: maka sungguh
+  - Fungsi gramatikal: SUP – prefixed supplemental particle ; CERT – particle of certainty ; الفاء زائدة ; حرف تحقيق
+  - Imbuhan: `فَ` (segmen QAC SUP)
+  - Morfologi QAC: `SUP – prefixed supplemental particle ; CERT – particle of certainty ; الفاء زائدة ; حرف تحقيق`
+  - Sumber: [QAC 4:54:10](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A54%3A10%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-60#Teks ayat|An-Nisa 4:60]]
+  - Bentuk ayat: `وَقَدْ`
+  - Makna pada ayat: dan sungguh
+  - Fungsi gramatikal: REM – prefixed resumption particle ; CERT – particle of certainty ; الواو استئنافية ; حرف تحقيق
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; CERT – particle of certainty ; الواو استئنافية ; حرف تحقيق`
+  - Sumber: [QAC 4:60:20](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A60%3A20%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وإن منكم لمن - 4-72#Teks ayat|An-Nisa 4:72]]
+  - Bentuk ayat: `قَدْ`
+  - Makna pada ayat: sungguh
+  - Fungsi gramatikal: CERT – particle of certainty ; حرف تحقيق
+  - Morfologi QAC: `CERT – particle of certainty ; حرف تحقيق`
+  - Sumber: [QAC 4:72:9](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A72%3A9%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/من يطع الرسول - 4-80#Teks ayat|An-Nisa 4:80]]
+  - Bentuk ayat: `فَقَدْ`
+  - Makna pada ayat: maka sesungguhnya
+  - Fungsi gramatikal: RSLT – prefixed result particle ; CERT – particle of certainty ; الفاء واقعة في جواب الشرط ; حرف تحقيق
+  - Imbuhan: `فَ` (segmen QAC RSLT)
+  - Morfologi QAC: `RSLT – prefixed result particle ; CERT – particle of certainty ; الفاء واقعة في جواب الشرط ; حرف تحقيق`
+  - Sumber: [QAC 4:80:4](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A80%3A4%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ومن يهاجر في - 4-100#Teks ayat|An-Nisa 4:100]]
+  - Bentuk ayat: `فَقَدْ`
+  - Makna pada ayat: maka sungguh
+  - Fungsi gramatikal: RSLT – prefixed result particle ; CERT – particle of certainty ; الفاء واقعة في جواب الشرط ; حرف تحقيق
+  - Imbuhan: `فَ` (segmen QAC RSLT)
+  - Morfologi QAC: `RSLT – prefixed result particle ; CERT – particle of certainty ; الفاء واقعة في جواب الشرط ; حرف تحقيق`
+  - Sumber: [QAC 4:100:23](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A100%3A23%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ومن يكسب خطيئة - 4-112#Teks ayat|An-Nisa 4:112]]
+  - Bentuk ayat: `فَقَدِ`
+  - Makna pada ayat: maka sesungguhnya
+  - Fungsi gramatikal: RSLT – prefixed result particle ; CERT – particle of certainty ; الفاء واقعة في جواب الشرط ; حرف تحقيق
+  - Imbuhan: `فَ` (segmen QAC RSLT)
+  - Morfologi QAC: `RSLT – prefixed result particle ; CERT – particle of certainty ; الفاء واقعة في جواب الشرط ; حرف تحقيق`
+  - Sumber: [QAC 4:112:10](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A112%3A10%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إن الله لا - 4-116#Teks ayat|An-Nisa 4:116]]
+  - Bentuk ayat: `فَقَدْ`
+  - Makna pada ayat: maka sesungguhnya
+  - Fungsi gramatikal: RSLT – prefixed result particle ; CERT – particle of certainty ; الفاء واقعة في جواب الشرط ; حرف تحقيق
+  - Imbuhan: `فَ` (segmen QAC RSLT)
+  - Morfologi QAC: `RSLT – prefixed result particle ; CERT – particle of certainty ; الفاء واقعة في جواب الشرط ; حرف تحقيق`
+  - Sumber: [QAC 4:116:17](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A116%3A17%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ولأضلنهم ولأمنينهم ولآمرنهم - 4-119#Teks ayat|An-Nisa 4:119]]
+  - Bentuk ayat: `فَقَدْ`
+  - Makna pada ayat: maka sesungguhnya
+  - Fungsi gramatikal: RSLT – prefixed result particle ; CERT – particle of certainty ; الفاء واقعة في جواب الشرط ; حرف تحقيق
+  - Imbuhan: `فَ` (segmen QAC RSLT)
+  - Morfologi QAC: `RSLT – prefixed result particle ; CERT – particle of certainty ; الفاء واقعة في جواب الشرط ; حرف تحقيق`
+  - Sumber: [QAC 4:119:18](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A119%3A18%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ولله ما في - 4-131#Teks ayat|An-Nisa 4:131]]
+  - Bentuk ayat: `وَلَقَدْ`
+  - Makna pada ayat: dan sesungguhnya
+  - Fungsi gramatikal: REM – prefixed resumption particle ; EMPH – emphatic prefix lām ; CERT – particle of certainty ; الواو استئنافية ; اللام لام التوكيد ; حرف تحقيق
+  - Imbuhan: `وَ` (segmen QAC REM), `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; EMPH – emphatic prefix lām ; CERT – particle of certainty ; الواو استئنافية ; اللام لام التوكيد ; حرف تحقيق`
+  - Sumber: [QAC 4:131:8](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A131%3A8%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-136#Teks ayat|An-Nisa 4:136]]
+  - Bentuk ayat: `فَقَدْ`
+  - Makna pada ayat: maka sesungguhnya
+  - Fungsi gramatikal: RSLT – prefixed result particle ; CERT – particle of certainty ; الفاء واقعة في جواب الشرط ; حرف تحقيق
+  - Imbuhan: `فَ` (segmen QAC RSLT)
+  - Morfologi QAC: `RSLT – prefixed result particle ; CERT – particle of certainty ; الفاء واقعة في جواب الشرط ; حرف تحقيق`
+  - Sumber: [QAC 4:136:25](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A136%3A25%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وقد نزل عليكم - 4-140#Teks ayat|An-Nisa 4:140]]
+  - Bentuk ayat: `وَقَدْ`
+  - Makna pada ayat: dan sungguh
+  - Fungsi gramatikal: REM – prefixed resumption particle ; CERT – particle of certainty ; الواو استئنافية ; حرف تحقيق
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; CERT – particle of certainty ; الواو استئنافية ; حرف تحقيق`
+  - Sumber: [QAC 4:140:1](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A140%3A1%29)
 
 ## Pertanyaan terbuka
 

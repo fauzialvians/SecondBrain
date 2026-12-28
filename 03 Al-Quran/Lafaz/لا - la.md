@@ -877,6 +877,41 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/أفلا يتوبون إلى - 5-74#Teks ayat|Al-Ma'idah 5:74]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قل أتعبدون من - 5-76#Teks ayat|Al-Ma'idah 5:76]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/كانوا لا يتناهون - 5-79#Teks ayat|Al-Ma'idah 5:79]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/والمحصنات من النساء - 4-24#Teks ayat|An-Nisa 4:24]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن لم يستطع - 4-25#Teks ayat|An-Nisa 4:25]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/واعبدوا الله ولا - 4-36#Teks ayat|An-Nisa 4:36]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/والذين ينفقون أموالهم - 4-38#Teks ayat|An-Nisa 4:38]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إن الله لا - 4-40#Teks ayat|An-Nisa 4:40]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يومئذ يود الذين - 4-42#Teks ayat|An-Nisa 4:42]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-43#Teks ayat|An-Nisa 4:43]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/من الذين هادوا - 4-46#Teks ayat|An-Nisa 4:46]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إن الله لا - 4-48#Teks ayat|An-Nisa 4:48]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-49#Teks ayat|An-Nisa 4:49]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/أم لهم نصيب - 4-53#Teks ayat|An-Nisa 4:53]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/فلا وربك لا - 4-65#Teks ayat|An-Nisa 4:65]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وما لكم لا - 4-75#Teks ayat|An-Nisa 4:75]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/أينما تكونوا يدرككم - 4-78#Teks ayat|An-Nisa 4:78]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/أفلا يتدبرون القرآن - 4-82#Teks ayat|An-Nisa 4:82]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/فقاتل في سبيل - 4-84#Teks ayat|An-Nisa 4:84]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/الله لا إله - 4-87#Teks ayat|An-Nisa 4:87]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ودوا لو تكفرون - 4-89#Teks ayat|An-Nisa 4:89]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/لا يستوي القاعدون - 4-95#Teks ayat|An-Nisa 4:95]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إلا المستضعفين من - 4-98#Teks ayat|An-Nisa 4:98]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وإذا كنت فيهم - 4-102#Teks ayat|An-Nisa 4:102]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ولا تهنوا في - 4-104#Teks ayat|An-Nisa 4:104]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إنا أنزلنا إليك - 4-105#Teks ayat|An-Nisa 4:105]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ولا تجادل عن - 4-107#Teks ayat|An-Nisa 4:107]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يستخفون من الناس - 4-108#Teks ayat|An-Nisa 4:108]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/لا خير في - 4-114#Teks ayat|An-Nisa 4:114]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إن الله لا - 4-116#Teks ayat|An-Nisa 4:116]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/أولئك مأواهم جهنم - 4-121#Teks ayat|An-Nisa 4:121]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ليس بأمانيكم ولا - 4-123#Teks ayat|An-Nisa 4:123]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن يعمل من - 4-124#Teks ayat|An-Nisa 4:124]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ويستفتونك في النساء - 4-127#Teks ayat|An-Nisa 4:127]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وإن امرأة خافت - 4-128#Teks ayat|An-Nisa 4:128]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إن الذين آمنوا - 4-137#Teks ayat|An-Nisa 4:137]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إن المنافقين يخادعون - 4-142#Teks ayat|An-Nisa 4:142]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/مذبذبين بين ذلك - 4-143#Teks ayat|An-Nisa 4:143]]"
 cssclasses:
   - arabic-note
 ---
@@ -9317,6 +9352,346 @@ cssclasses:
   - Fungsi gramatikal: NEG – negative particle ; حرف نفي
   - Morfologi QAC: `NEG – negative particle ; حرف نفي`
   - Sumber: [QAC 5:79:2](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A79%3A2%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/والمحصنات من النساء - 4-24#Teks ayat|An-Nisa 4:24]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: REM – prefixed resumption particle ; NEG – negative particle ; الواو استئنافية ; نافية تعمل عمل «أن»
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; NEG – negative particle ; الواو استئنافية ; نافية تعمل عمل «أن»`
+  - Sumber: [QAC 4:24:29](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A24%3A29%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ومن لم يستطع - 4-25#Teks ayat|An-Nisa 4:25]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan bukan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 4:25:32](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A25%3A32%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/واعبدوا الله ولا - 4-36#Teks ayat|An-Nisa 4:36]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 4:36:27](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A36%3A27%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/والذين ينفقون أموالهم - 4-38#Teks ayat|An-Nisa 4:38]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 4:38:6](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A38%3A6%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/والذين ينفقون أموالهم - 4-38#Teks ayat|An-Nisa 4:38]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 4:38:9](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A38%3A9%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إن الله لا - 4-40#Teks ayat|An-Nisa 4:40]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 4:40:3](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A40%3A3%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يومئذ يود الذين - 4-42#Teks ayat|An-Nisa 4:42]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 4:42:11](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A42%3A11%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-43#Teks ayat|An-Nisa 4:43]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan janganlah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 4:43:13](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A43%3A13%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/من الذين هادوا - 4-46#Teks ayat|An-Nisa 4:46]]
+  - Bentuk ayat: `فَلَا`
+  - Makna pada ayat: maka tidak
+  - Fungsi gramatikal: REM – prefixed resumption particle ; NEG – negative particle ; الفاء استئنافية ; حرف نفي
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; NEG – negative particle ; الفاء استئنافية ; حرف نفي`
+  - Sumber: [QAC 4:46:35](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A46%3A35%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إن الله لا - 4-48#Teks ayat|An-Nisa 4:48]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 4:48:3](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A48%3A3%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-49#Teks ayat|An-Nisa 4:49]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CIRC – prefixed circumstantial particle ; NEG – negative particle ; الواو حالية ; حرف نفي
+  - Imbuhan: `وَ` (segmen QAC CIRC)
+  - Morfologi QAC: `CIRC – prefixed circumstantial particle ; NEG – negative particle ; الواو حالية ; حرف نفي`
+  - Sumber: [QAC 4:49:12](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A49%3A12%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/أم لهم نصيب - 4-53#Teks ayat|An-Nisa 4:53]]
+  - Bentuk ayat: `لَّا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 4:53:7](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A53%3A7%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/فلا وربك لا - 4-65#Teks ayat|An-Nisa 4:65]]
+  - Bentuk ayat: `فَلَا`
+  - Makna pada ayat: maka
+  - Fungsi gramatikal: REM – prefixed resumption particle ; NEG – negative particle ; الفاء استئنافية ; حرف نفي
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; NEG – negative particle ; الفاء استئنافية ; حرف نفي`
+  - Sumber: [QAC 4:65:1](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A65%3A1%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/فلا وربك لا - 4-65#Teks ayat|An-Nisa 4:65]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 4:65:3](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A65%3A3%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/فلا وربك لا - 4-65#Teks ayat|An-Nisa 4:65]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 4:65:11](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A65%3A11%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وما لكم لا - 4-75#Teks ayat|An-Nisa 4:75]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 4:75:3](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A75%3A3%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/أينما تكونوا يدرككم - 4-78#Teks ayat|An-Nisa 4:78]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 4:78:33](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A78%3A33%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/أفلا يتدبرون القرآن - 4-82#Teks ayat|An-Nisa 4:82]]
+  - Bentuk ayat: `أَفَلَا`
+  - Makna pada ayat: maka apakah tidak
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; NEG – negative particle ; الهمزة همزة استفهام ; الفاء زائدة ; حرف نفي
+  - Imbuhan: `أَ` (segmen QAC INTG), `فَ` (segmen QAC SUP)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; NEG – negative particle ; الهمزة همزة استفهام ; الفاء زائدة ; حرف نفي`
+  - Sumber: [QAC 4:82:1](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A82%3A1%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/فقاتل في سبيل - 4-84#Teks ayat|An-Nisa 4:84]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 4:84:5](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A84%3A5%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/الله لا إله - 4-87#Teks ayat|An-Nisa 4:87]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak ada
+  - Fungsi gramatikal: NEG – negative particle ; نافية تعمل عمل «أن»
+  - Morfologi QAC: `NEG – negative particle ; نافية تعمل عمل «أن»`
+  - Sumber: [QAC 4:87:2](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A87%3A2%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/الله لا إله - 4-87#Teks ayat|An-Nisa 4:87]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak ada
+  - Fungsi gramatikal: NEG – negative particle ; نافية تعمل عمل «أن»
+  - Morfologi QAC: `NEG – negative particle ; نافية تعمل عمل «أن»`
+  - Sumber: [QAC 4:87:10](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A87%3A10%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ودوا لو تكفرون - 4-89#Teks ayat|An-Nisa 4:89]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan jangan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 4:89:27](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A89%3A27%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/لا يستوي القاعدون - 4-95#Teks ayat|An-Nisa 4:95]]
+  - Bentuk ayat: `لَّا`
+  - Makna pada ayat: tidaklah
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 4:95:1](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A95%3A1%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إلا المستضعفين من - 4-98#Teks ayat|An-Nisa 4:98]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 4:98:7](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A98%3A7%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إلا المستضعفين من - 4-98#Teks ayat|An-Nisa 4:98]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 4:98:10](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A98%3A10%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وإذا كنت فيهم - 4-102#Teks ayat|An-Nisa 4:102]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: REM – prefixed resumption particle ; NEG – negative particle ; الواو استئنافية ; نافية تعمل عمل «أن»
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; NEG – negative particle ; الواو استئنافية ; نافية تعمل عمل «أن»`
+  - Sumber: [QAC 4:102:40](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A102%3A40%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ولا تهنوا في - 4-104#Teks ayat|An-Nisa 4:104]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 4:104:17](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A104%3A17%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إنا أنزلنا إليك - 4-105#Teks ayat|An-Nisa 4:105]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan jangan
+  - Fungsi gramatikal: REM – prefixed resumption particle ; NEG – negative particle ; الواو استئنافية ; حرف نفي
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; NEG – negative particle ; الواو استئنافية ; حرف نفي`
+  - Sumber: [QAC 4:105:12](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A105%3A12%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ولا تجادل عن - 4-107#Teks ayat|An-Nisa 4:107]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan janganlah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 4:107:1](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A107%3A1%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ولا تجادل عن - 4-107#Teks ayat|An-Nisa 4:107]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 4:107:9](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A107%3A9%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يستخفون من الناس - 4-108#Teks ayat|An-Nisa 4:108]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 4:108:4](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A108%3A4%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يستخفون من الناس - 4-108#Teks ayat|An-Nisa 4:108]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 4:108:13](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A108%3A13%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/لا خير في - 4-114#Teks ayat|An-Nisa 4:114]]
+  - Bentuk ayat: `۞ لَّا`
+  - Makna pada ayat: tidak ada
+  - Fungsi gramatikal: NEG – negative particle ; نافية تعمل عمل «أن»
+  - Morfologi QAC: `NEG – negative particle ; نافية تعمل عمل «أن»`
+  - Sumber: [QAC 4:114:1](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A114%3A1%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إن الله لا - 4-116#Teks ayat|An-Nisa 4:116]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 4:116:3](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A116%3A3%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/أولئك مأواهم جهنم - 4-121#Teks ayat|An-Nisa 4:121]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: REM – prefixed resumption particle ; NEG – negative particle ; الواو استئنافية ; حرف نفي
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; NEG – negative particle ; الواو استئنافية ; حرف نفي`
+  - Sumber: [QAC 4:121:4](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A121%3A4%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ليس بأمانيكم ولا - 4-123#Teks ayat|An-Nisa 4:123]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 4:123:3](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A123%3A3%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ليس بأمانيكم ولا - 4-123#Teks ayat|An-Nisa 4:123]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 4:123:12](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A123%3A12%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ليس بأمانيكم ولا - 4-123#Teks ayat|An-Nisa 4:123]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 4:123:19](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A123%3A19%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ومن يعمل من - 4-124#Teks ayat|An-Nisa 4:124]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 4:124:14](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A124%3A14%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ويستفتونك في النساء - 4-127#Teks ayat|An-Nisa 4:127]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 4:127:17](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A127%3A17%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وإن امرأة خافت - 4-128#Teks ayat|An-Nisa 4:128]]
+  - Bentuk ayat: `فَلَا`
+  - Makna pada ayat: maka tidak
+  - Fungsi gramatikal: RSLT – prefixed result particle ; NEG – negative particle ; الفاء واقعة في جواب الشرط ; نافية تعمل عمل «أن»
+  - Imbuhan: `فَ` (segmen QAC RSLT)
+  - Morfologi QAC: `RSLT – prefixed result particle ; NEG – negative particle ; الفاء واقعة في جواب الشرط ; نافية تعمل عمل «أن»`
+  - Sumber: [QAC 4:128:9](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A128%3A9%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إن الذين آمنوا - 4-137#Teks ayat|An-Nisa 4:137]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 4:137:18](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A137%3A18%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إن المنافقين يخادعون - 4-142#Teks ayat|An-Nisa 4:142]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 4:142:15](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A142%3A15%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/مذبذبين بين ذلك - 4-143#Teks ayat|An-Nisa 4:143]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 4:143:4](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A143%3A4%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/مذبذبين بين ذلك - 4-143#Teks ayat|An-Nisa 4:143]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 4:143:7](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A143%3A7%29)
 
 ## Pertanyaan terbuka
 

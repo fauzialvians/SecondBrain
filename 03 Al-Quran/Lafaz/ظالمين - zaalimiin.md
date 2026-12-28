@@ -85,6 +85,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إني أريد أن - 5-29#Teks ayat|Al-Ma'idah 5:29]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-51#Teks ayat|Al-Ma'idah 5:51]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لقد كفر الذين - 5-72#Teks ayat|Al-Ma'idah 5:72]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إن الذين توفاهم - 4-97#Teks ayat|An-Nisa 4:97]]"
 cssclasses:
   - arabic-note
 ---
@@ -743,6 +744,13 @@ cssclasses:
   - Imbuhan: `لِ` (huruf jar prefiks), `ل` (artikel penentu isim)
   - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural active participle ; جار ومجرور`
   - Sumber: [QAC 5:72:31](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A72%3A31%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إن الذين توفاهم - 4-97#Teks ayat|An-Nisa 4:97]]
+  - Bentuk ayat: `ظَالِمِي`
+  - Makna pada ayat: (keadaan) menganiaya
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 4:97:5](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A97%3A5%29)
 
 ## Pertanyaan terbuka
 

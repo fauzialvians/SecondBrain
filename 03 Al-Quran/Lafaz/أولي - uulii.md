@@ -35,6 +35,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/والذين آمنوا من - 8-75#Teks ayat|Al-Anfal 8:75]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/وإذا أنزلت سورة - 9-86#Teks ayat|At-Tawbah 9:86]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قل لا يستوي - 5-100#Teks ayat|Al-Ma'idah 5:100]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-59#Teks ayat|An-Nisa 4:59]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وإذا جاءهم أمر - 4-83#Teks ayat|An-Nisa 4:83]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/لا يستوي القاعدون - 4-95#Teks ayat|An-Nisa 4:95]]"
 cssclasses:
   - arabic-note
 ---
@@ -299,6 +302,28 @@ cssclasses:
   - Imbuhan: `يَا` (segmen QAC VOC)
   - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – accusative masculine plural noun ; أداة نداء ; اسم منصوب`
   - Sumber: [QAC 5:100:12](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A100%3A12%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-59#Teks ayat|An-Nisa 4:59]]
+  - Bentuk ayat: `وَأُولِي`
+  - Makna pada ayat: dan ulil
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 4:59:8](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A59%3A8%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وإذا جاءهم أمر - 4-83#Teks ayat|An-Nisa 4:83]]
+  - Bentuk ayat: `أُولِي`
+  - Makna pada ayat: ulil
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 4:83:15](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A83%3A15%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/لا يستوي القاعدون - 4-95#Teks ayat|An-Nisa 4:95]]
+  - Bentuk ayat: `أُولِي`
+  - Makna pada ayat: mempunyai
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 4:95:7](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A95%3A7%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "(mereka) kikir"
 occurrences:
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/الذين يبخلون ويأمرون - 57-24#Teks ayat|Al-Hadid 57:24]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/الذين يبخلون ويأمرون - 4-37#Teks ayat|An-Nisa 4:37]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 57:24:2](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A24%3A2%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/الذين يبخلون ويأمرون - 4-37#Teks ayat|An-Nisa 4:37]]
+  - Bentuk ayat: `يَبْخَلُونَ`
+  - Makna pada ayat: (mereka) kikir
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 4:37:2](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A37%3A2%29)
 
 ## Pertanyaan terbuka
 

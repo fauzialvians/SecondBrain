@@ -73,6 +73,13 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/أولئك الذين هدى - 6-90#Teks ayat|Al-An'am 6:90]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/لكن الراسخون في - 4-162#Teks ayat|An-Nisa 4:162]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وعد الله الذين - 5-9#Teks ayat|Al-Ma'idah 5:9]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إن الله لا - 4-40#Teks ayat|An-Nisa 4:40]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وإذا لآتيناهم من - 4-67#Teks ayat|An-Nisa 4:67]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/فليقاتل في سبيل - 4-74#Teks ayat|An-Nisa 4:74]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/لا يستوي القاعدون - 4-95#Teks ayat|An-Nisa 4:95]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن يهاجر في - 4-100#Teks ayat|An-Nisa 4:100]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/لا خير في - 4-114#Teks ayat|An-Nisa 4:114]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إلا الذين تابوا - 4-146#Teks ayat|An-Nisa 4:146]]"
 cssclasses:
   - arabic-note
 ---
@@ -731,6 +738,63 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine indefinite noun ; الواو عاطفة ; اسم مرفوع`
   - Sumber: [QAC 5:9:9](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A9%3A9%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إن الله لا - 4-40#Teks ayat|An-Nisa 4:40]]
+  - Bentuk ayat: `أَجْرًا`
+  - Makna pada ayat: pahala
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 4:40:14](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A40%3A14%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وإذا لآتيناهم من - 4-67#Teks ayat|An-Nisa 4:67]]
+  - Bentuk ayat: `أَجْرًا`
+  - Makna pada ayat: pahala
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 4:67:5](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A67%3A5%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/فليقاتل في سبيل - 4-74#Teks ayat|An-Nisa 4:74]]
+  - Bentuk ayat: `أَجْرًا`
+  - Makna pada ayat: pahala
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 4:74:20](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A74%3A20%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/لا يستوي القاعدون - 4-95#Teks ayat|An-Nisa 4:95]]
+  - Bentuk ayat: `أَجْرًا`
+  - Makna pada ayat: pahala
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 4:95:32](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A95%3A32%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ومن يهاجر في - 4-100#Teks ayat|An-Nisa 4:100]]
+  - Bentuk ayat: `أَجْرُهُ`
+  - Makna pada ayat: pahalanya
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 4:100:25](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A100%3A25%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/لا خير في - 4-114#Teks ayat|An-Nisa 4:114]]
+  - Bentuk ayat: `أَجْرًا`
+  - Makna pada ayat: pahala
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 4:114:25](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A114%3A25%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إلا الذين تابوا - 4-146#Teks ayat|An-Nisa 4:146]]
+  - Bentuk ayat: `أَجْرًا`
+  - Makna pada ayat: pahala
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 4:146:17](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A146%3A17%29)
 
 ## Pertanyaan terbuka
 

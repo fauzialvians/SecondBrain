@@ -54,6 +54,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قل يا أهل الكتاب - 5-77#Teks ayat|Al-Ma'idah 5:77]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ترى كثيرا منهم - 5-80#Teks ayat|Al-Ma'idah 5:80]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ولو كانوا يؤمنون - 5-81#Teks ayat|Al-Ma'idah 5:81]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/أفلا يتدبرون القرآن - 4-82#Teks ayat|An-Nisa 4:82]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن يهاجر في - 4-100#Teks ayat|An-Nisa 4:100]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/لا خير في - 4-114#Teks ayat|An-Nisa 4:114]]"
 cssclasses:
   - arabic-note
 ---
@@ -496,6 +499,30 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
   - Sumber: [QAC 5:81:13](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A81%3A13%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/أفلا يتدبرون القرآن - 4-82#Teks ayat|An-Nisa 4:82]]
+  - Bentuk ayat: `كَثِيرًا`
+  - Makna pada ayat: banyak
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 4:82:13](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A82%3A13%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ومن يهاجر في - 4-100#Teks ayat|An-Nisa 4:100]]
+  - Bentuk ayat: `كَثِيرًا`
+  - Makna pada ayat: banyak
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 4:100:10](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A100%3A10%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/لا خير في - 4-114#Teks ayat|An-Nisa 4:114]]
+  - Bentuk ayat: `كَثِيرٍ`
+  - Makna pada ayat: kebanyakan
+  - Fungsi gramatikal: N – genitive masculine singular indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine singular indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 4:114:4](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A114%3A4%29)
 
 ## Pertanyaan terbuka
 

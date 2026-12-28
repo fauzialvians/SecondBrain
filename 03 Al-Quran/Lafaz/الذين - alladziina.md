@@ -738,6 +738,48 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لقد كفر الذين - 5-73#Teks ayat|Al-Ma'idah 5:73]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لعن الذين كفروا - 5-78#Teks ayat|Al-Ma'idah 5:78]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ترى كثيرا منهم - 5-80#Teks ayat|Al-Ma'idah 5:80]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يريد الله ليبين - 4-26#Teks ayat|An-Nisa 4:26]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/والله يريد أن - 4-27#Teks ayat|An-Nisa 4:27]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-29#Teks ayat|An-Nisa 4:29]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ولكل جعلنا موالي - 4-33#Teks ayat|An-Nisa 4:33]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/الذين يبخلون ويأمرون - 4-37#Teks ayat|An-Nisa 4:37]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/والذين ينفقون أموالهم - 4-38#Teks ayat|An-Nisa 4:38]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يومئذ يود الذين - 4-42#Teks ayat|An-Nisa 4:42]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-43#Teks ayat|An-Nisa 4:43]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-44#Teks ayat|An-Nisa 4:44]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/من الذين هادوا - 4-46#Teks ayat|An-Nisa 4:46]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين أوتوا - 4-47#Teks ayat|An-Nisa 4:47]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-49#Teks ayat|An-Nisa 4:49]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-51#Teks ayat|An-Nisa 4:51]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/أولئك الذين لعنهم - 4-52#Teks ayat|An-Nisa 4:52]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إن الذين كفروا - 4-56#Teks ayat|An-Nisa 4:56]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/والذين آمنوا وعملوا - 4-57#Teks ayat|An-Nisa 4:57]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-59#Teks ayat|An-Nisa 4:59]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-60#Teks ayat|An-Nisa 4:60]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/أولئك الذين يعلم - 4-63#Teks ayat|An-Nisa 4:63]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن يطع الله - 4-69#Teks ayat|An-Nisa 4:69]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-71#Teks ayat|An-Nisa 4:71]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/فليقاتل في سبيل - 4-74#Teks ayat|An-Nisa 4:74]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وما لكم لا - 4-75#Teks ayat|An-Nisa 4:75]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/الذين آمنوا يقاتلون - 4-76#Teks ayat|An-Nisa 4:76]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-77#Teks ayat|An-Nisa 4:77]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وإذا جاءهم أمر - 4-83#Teks ayat|An-Nisa 4:83]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/فقاتل في سبيل - 4-84#Teks ayat|An-Nisa 4:84]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إلا الذين يصلون - 4-90#Teks ayat|An-Nisa 4:90]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-94#Teks ayat|An-Nisa 4:94]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إن الذين توفاهم - 4-97#Teks ayat|An-Nisa 4:97]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وإذا ضربتم في - 4-101#Teks ayat|An-Nisa 4:101]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وإذا كنت فيهم - 4-102#Teks ayat|An-Nisa 4:102]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ولا تجادل عن - 4-107#Teks ayat|An-Nisa 4:107]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/والذين آمنوا وعملوا - 4-122#Teks ayat|An-Nisa 4:122]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ولله ما في - 4-131#Teks ayat|An-Nisa 4:131]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-135#Teks ayat|An-Nisa 4:135]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-136#Teks ayat|An-Nisa 4:136]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إن الذين آمنوا - 4-137#Teks ayat|An-Nisa 4:137]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/الذين يتخذون الكافرين - 4-139#Teks ayat|An-Nisa 4:139]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/الذين يتربصون بكم - 4-141#Teks ayat|An-Nisa 4:141]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-144#Teks ayat|An-Nisa 4:144]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إلا الذين تابوا - 4-146#Teks ayat|An-Nisa 4:146]]"
 cssclasses:
   - arabic-note
 ---
@@ -6971,6 +7013,327 @@ cssclasses:
   - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
   - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
   - Sumber: [QAC 5:80:5](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A80%3A5%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يريد الله ليبين - 4-26#Teks ayat|An-Nisa 4:26]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 4:26:7](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A26%3A7%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/والله يريد أن - 4-27#Teks ayat|An-Nisa 4:27]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 4:27:7](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A27%3A7%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-29#Teks ayat|An-Nisa 4:29]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 4:29:2](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A29%3A2%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ولكل جعلنا موالي - 4-33#Teks ayat|An-Nisa 4:33]]
+  - Bentuk ayat: `وَالَّذِينَ`
+  - Makna pada ayat: dan orang-orang yang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; COND – masculine plural conditional noun ; الواو عاطفة ; اسم شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – masculine plural conditional noun ; الواو عاطفة ; اسم شرط`
+  - Sumber: [QAC 4:33:8](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A33%3A8%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/الذين يبخلون ويأمرون - 4-37#Teks ayat|An-Nisa 4:37]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 4:37:1](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A37%3A1%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/والذين ينفقون أموالهم - 4-38#Teks ayat|An-Nisa 4:38]]
+  - Bentuk ayat: `وَالَّذِينَ`
+  - Makna pada ayat: dan orang-orang yang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – masculine plural relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – masculine plural relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 4:38:1](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A38%3A1%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يومئذ يود الذين - 4-42#Teks ayat|An-Nisa 4:42]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 4:42:3](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A42%3A3%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-43#Teks ayat|An-Nisa 4:43]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 4:43:2](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A43%3A2%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-44#Teks ayat|An-Nisa 4:44]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 4:44:4](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A44%3A4%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/من الذين هادوا - 4-46#Teks ayat|An-Nisa 4:46]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 4:46:2](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A46%3A2%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين أوتوا - 4-47#Teks ayat|An-Nisa 4:47]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 4:47:2](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A47%3A2%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-49#Teks ayat|An-Nisa 4:49]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 4:49:4](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A49%3A4%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-51#Teks ayat|An-Nisa 4:51]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 4:51:4](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A51%3A4%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-51#Teks ayat|An-Nisa 4:51]]
+  - Bentuk ayat: `لِلَّذِينَ`
+  - Makna pada ayat: kepada orang-orang yang
+  - Fungsi gramatikal: P – prefixed preposition lām ; REL – masculine plural relative pronoun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; REL – masculine plural relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 4:51:13](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A51%3A13%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-51#Teks ayat|An-Nisa 4:51]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 4:51:18](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A51%3A18%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/أولئك الذين لعنهم - 4-52#Teks ayat|An-Nisa 4:52]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 4:52:2](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A52%3A2%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إن الذين كفروا - 4-56#Teks ayat|An-Nisa 4:56]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 4:56:2](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A56%3A2%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/والذين آمنوا وعملوا - 4-57#Teks ayat|An-Nisa 4:57]]
+  - Bentuk ayat: `وَالَّذِينَ`
+  - Makna pada ayat: dan orang-orang yang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – masculine plural relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – masculine plural relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 4:57:1](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A57%3A1%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-59#Teks ayat|An-Nisa 4:59]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 4:59:2](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A59%3A2%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-60#Teks ayat|An-Nisa 4:60]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 4:60:4](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A60%3A4%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/أولئك الذين يعلم - 4-63#Teks ayat|An-Nisa 4:63]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 4:63:2](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A63%3A2%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ومن يطع الله - 4-69#Teks ayat|An-Nisa 4:69]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 4:69:7](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A69%3A7%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-71#Teks ayat|An-Nisa 4:71]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 4:71:2](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A71%3A2%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/فليقاتل في سبيل - 4-74#Teks ayat|An-Nisa 4:74]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 4:74:5](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A74%3A5%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وما لكم لا - 4-75#Teks ayat|An-Nisa 4:75]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 4:75:13](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A75%3A13%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/الذين آمنوا يقاتلون - 4-76#Teks ayat|An-Nisa 4:76]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 4:76:1](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A76%3A1%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/الذين آمنوا يقاتلون - 4-76#Teks ayat|An-Nisa 4:76]]
+  - Bentuk ayat: `وَالَّذِينَ`
+  - Makna pada ayat: dan orang-orang yang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – masculine plural relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – masculine plural relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 4:76:7](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A76%3A7%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-77#Teks ayat|An-Nisa 4:77]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 4:77:4](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A77%3A4%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وإذا جاءهم أمر - 4-83#Teks ayat|An-Nisa 4:83]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 4:83:19](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A83%3A19%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/فقاتل في سبيل - 4-84#Teks ayat|An-Nisa 4:84]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 4:84:16](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A84%3A16%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إلا الذين يصلون - 4-90#Teks ayat|An-Nisa 4:90]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 4:90:2](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A90%3A2%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-94#Teks ayat|An-Nisa 4:94]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 4:94:2](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A94%3A2%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إن الذين توفاهم - 4-97#Teks ayat|An-Nisa 4:97]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 4:97:2](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A97%3A2%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وإذا ضربتم في - 4-101#Teks ayat|An-Nisa 4:101]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 4:101:16](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A101%3A16%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وإذا كنت فيهم - 4-102#Teks ayat|An-Nisa 4:102]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 4:102:29](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A102%3A29%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ولا تجادل عن - 4-107#Teks ayat|An-Nisa 4:107]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 4:107:4](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A107%3A4%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/والذين آمنوا وعملوا - 4-122#Teks ayat|An-Nisa 4:122]]
+  - Bentuk ayat: `وَالَّذِينَ`
+  - Makna pada ayat: dan orang-orang yang
+  - Fungsi gramatikal: REM – prefixed resumption particle ; REL – masculine plural relative pronoun ; الواو استئنافية ; اسم موصول
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; REL – masculine plural relative pronoun ; الواو استئنافية ; اسم موصول`
+  - Sumber: [QAC 4:122:1](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A122%3A1%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ولله ما في - 4-131#Teks ayat|An-Nisa 4:131]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 4:131:10](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A131%3A10%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-135#Teks ayat|An-Nisa 4:135]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 4:135:2](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A135%3A2%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-136#Teks ayat|An-Nisa 4:136]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 4:136:2](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A136%3A2%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إن الذين آمنوا - 4-137#Teks ayat|An-Nisa 4:137]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 4:137:2](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A137%3A2%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/الذين يتخذون الكافرين - 4-139#Teks ayat|An-Nisa 4:139]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 4:139:1](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A139%3A1%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/الذين يتربصون بكم - 4-141#Teks ayat|An-Nisa 4:141]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 4:141:1](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A141%3A1%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-144#Teks ayat|An-Nisa 4:144]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 4:144:2](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A144%3A2%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إلا الذين تابوا - 4-146#Teks ayat|An-Nisa 4:146]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 4:146:2](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A146%3A2%29)
 
 ## Pertanyaan terbuka
 

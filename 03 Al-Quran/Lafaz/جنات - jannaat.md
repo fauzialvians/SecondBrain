@@ -64,6 +64,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي أنزل - 6-99#Teks ayat|Al-An'am 6:99]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ولقد أخذ الله - 5-12#Teks ayat|Al-Ma'idah 5:12]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ولو أن أهل - 5-65#Teks ayat|Al-Ma'idah 5:65]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/والذين آمنوا وعملوا - 4-57#Teks ayat|An-Nisa 4:57]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/والذين آمنوا وعملوا - 4-122#Teks ayat|An-Nisa 4:122]]"
 cssclasses:
   - arabic-note
 ---
@@ -564,6 +566,22 @@ cssclasses:
   - Fungsi gramatikal: N – accusative feminine plural noun ; اسم منصوب
   - Morfologi QAC: `N – accusative feminine plural noun ; اسم منصوب`
   - Sumber: [QAC 5:65:11](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A65%3A11%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/والذين آمنوا وعملوا - 4-57#Teks ayat|An-Nisa 4:57]]
+  - Bentuk ayat: `جَنَّاتٍ`
+  - Makna pada ayat: surga
+  - Fungsi gramatikal: N – accusative feminine plural indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine plural indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 4:57:6](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A57%3A6%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/والذين آمنوا وعملوا - 4-122#Teks ayat|An-Nisa 4:122]]
+  - Bentuk ayat: `جَنَّاتٍ`
+  - Makna pada ayat: surga
+  - Fungsi gramatikal: N – accusative feminine plural indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine plural indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 4:122:6](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A122%3A6%29)
 
 ## Pertanyaan terbuka
 

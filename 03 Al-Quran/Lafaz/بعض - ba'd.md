@@ -72,6 +72,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/إن الذين يكفرون - 4-150#Teks ayat|An-Nisa 4:150]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وأن احكم بينهم - 5-49#Teks ayat|Al-Ma'idah 5:49]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-51#Teks ayat|Al-Ma'idah 5:51]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن لم يستطع - 4-25#Teks ayat|An-Nisa 4:25]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ولا تتمنوا ما - 4-32#Teks ayat|An-Nisa 4:32]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/الرجال قوامون على - 4-34#Teks ayat|An-Nisa 4:34]]"
 cssclasses:
   - arabic-note
 ---
@@ -1125,6 +1128,57 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 5:51:11](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A51%3A11%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ومن لم يستطع - 4-25#Teks ayat|An-Nisa 4:25]]
+  - Bentuk ayat: `بَعْضُكُم`
+  - Makna pada ayat: sebagian kamu
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 4:25:20](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A25%3A20%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ومن لم يستطع - 4-25#Teks ayat|An-Nisa 4:25]]
+  - Bentuk ayat: `بَعْضٍ ۚ`
+  - Makna pada ayat: sebagian lain
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 4:25:22](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A25%3A22%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ولا تتمنوا ما - 4-32#Teks ayat|An-Nisa 4:32]]
+  - Bentuk ayat: `بَعْضَكُمْ`
+  - Makna pada ayat: sebagian kamu
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 4:32:7](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A32%3A7%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ولا تتمنوا ما - 4-32#Teks ayat|An-Nisa 4:32]]
+  - Bentuk ayat: `بَعْضٍ ۚ`
+  - Makna pada ayat: sebagian yang lain
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 4:32:9](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A32%3A9%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/الرجال قوامون على - 4-34#Teks ayat|An-Nisa 4:34]]
+  - Bentuk ayat: `بَعْضَهُمْ`
+  - Makna pada ayat: sebagian mereka
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 4:34:8](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A34%3A8%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/الرجال قوامون على - 4-34#Teks ayat|An-Nisa 4:34]]
+  - Bentuk ayat: `بَعْضٍ`
+  - Makna pada ayat: sebagian yang lain
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 4:34:10](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A34%3A10%29)
 
 ## Pertanyaan terbuka
 

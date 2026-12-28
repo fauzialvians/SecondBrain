@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/ولولا فضل الله - 24-10#Teks ayat|An-Nur 24:10]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/ألم يعلموا أن - 9-104#Teks ayat|At-Tawbah 9:104]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/وعلى الثلاثة الذين - 9-118#Teks ayat|At-Tawbah 9:118]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وما أرسلنا من - 4-64#Teks ayat|An-Nisa 4:64]]"
 cssclasses:
   - arabic-note
 ---
@@ -75,6 +76,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine singular active participle ; اسم مرفوع`
   - Sumber: [QAC 9:118:30](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A118%3A30%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وما أرسلنا من - 4-64#Teks ayat|An-Nisa 4:64]]
+  - Bentuk ayat: `تَوَّابًا`
+  - Makna pada ayat: Maha Penerima Taubat
+  - Fungsi gramatikal: N – accusative masculine singular indefinite active participle ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite active participle ; اسم منصوب`
+  - Sumber: [QAC 4:64:22](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A64%3A22%29)
 
 ## Pertanyaan terbuka
 

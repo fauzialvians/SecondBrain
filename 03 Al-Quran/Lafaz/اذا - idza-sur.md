@@ -21,6 +21,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فلما كشفنا عنهم - 7-135#Teks ayat|Al-A'raf 7:135]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/إن الذين اتقوا - 7-201#Teks ayat|Al-A'raf 7:201]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/فلما نسوا ما - 6-44#Teks ayat|Al-An'am 6:44]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-77#Teks ayat|An-Nisa 4:77]]"
 cssclasses:
   - arabic-note
 ---
@@ -170,6 +171,13 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; SUR – surprise particle ; الفاء استئنافية ; حرف فجاءة`
   - Sumber: [QAC 6:44:18](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A44%3A18%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-77#Teks ayat|An-Nisa 4:77]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: tiba-tiba
+  - Fungsi gramatikal: SUR – surprise particle ; حرف فجاءة
+  - Morfologi QAC: `SUR – surprise particle ; حرف فجاءة`
+  - Sumber: [QAC 4:77:17](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A77%3A17%29)
 
 ## Pertanyaan terbuka
 

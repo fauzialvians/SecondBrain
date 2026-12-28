@@ -28,6 +28,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/انظر كيف كذبوا - 6-24#Teks ayat|Al-An'am 6:24]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ولقد جئتمونا فرادى - 6-94#Teks ayat|Al-An'am 6:94]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ولقد أخذ الله - 5-12#Teks ayat|Al-Ma'idah 5:12]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إن الله لا - 4-116#Teks ayat|An-Nisa 4:116]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-136#Teks ayat|An-Nisa 4:136]]"
 cssclasses:
   - arabic-note
 ---
@@ -224,6 +226,20 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 5:12:43](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A12%3A43%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إن الله لا - 4-116#Teks ayat|An-Nisa 4:116]]
+  - Bentuk ayat: `ضَلَّ`
+  - Makna pada ayat: ia telah sesat
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 4:116:18](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A116%3A18%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-136#Teks ayat|An-Nisa 4:136]]
+  - Bentuk ayat: `ضَلَّ`
+  - Makna pada ayat: ia telah sesat
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 4:136:26](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A136%3A26%29)
 
 ## Pertanyaan terbuka
 

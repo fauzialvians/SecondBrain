@@ -66,6 +66,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولما وقع عليهم - 7-134#Teks ayat|Al-A'raf 7:134]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/وإذ يمكر بك - 8-30#Teks ayat|Al-Anfal 8:30]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال فاهبط منها - 7-13#Teks ayat|Al-A'raf 7:13]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/فكيف إذا جئنا - 4-41#Teks ayat|An-Nisa 4:41]]"
 cssclasses:
   - arabic-note
 ---
@@ -621,6 +622,14 @@ cssclasses:
   - Imbuhan: `لَ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition lām ; PRON – 2nd person masculine singular personal pronoun ; جار ومجرور`
   - Sumber: [QAC 7:13:6](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A13%3A6%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/فكيف إذا جئنا - 4-41#Teks ayat|An-Nisa 4:41]]
+  - Bentuk ayat: `بِكَ`
+  - Makna pada ayat: dengan engkau
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 2nd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 2nd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 4:41:9](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A41%3A9%29)
 
 ## Pertanyaan terbuka
 

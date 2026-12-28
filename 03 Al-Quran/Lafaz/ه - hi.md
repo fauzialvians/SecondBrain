@@ -48,6 +48,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وحاجه قومه قال - 6-80#Teks ayat|Al-An'am 6:80]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ونقلب أفئدتهم وأبصارهم - 6-110#Teks ayat|Al-An'am 6:110]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/واذكروا نعمة الله - 5-7#Teks ayat|Al-Ma'idah 5:7]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/انظر كيف يفترون - 4-50#Teks ayat|An-Nisa 4:50]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إن الله يأمركم - 4-58#Teks ayat|An-Nisa 4:58]]"
 cssclasses:
   - arabic-note
 ---
@@ -427,6 +429,22 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
   - Sumber: [QAC 5:7:8](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A7%3A8%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/انظر كيف يفترون - 4-50#Teks ayat|An-Nisa 4:50]]
+  - Bentuk ayat: `بِهِ`
+  - Makna pada ayat: dengannya/perbuatan itu
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 4:50:8](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A50%3A8%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إن الله يأمركم - 4-58#Teks ayat|An-Nisa 4:58]]
+  - Bentuk ayat: `بِهِ ۗ`
+  - Makna pada ayat: dengannya
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 4:58:20](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A58%3A20%29)
 
 ## Pertanyaan terbuka
 

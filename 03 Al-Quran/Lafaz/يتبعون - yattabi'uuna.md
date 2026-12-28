@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/ألا إن لله - 10-66#Teks ayat|Yunus 10:66]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/الذين يتبعون الرسول - 7-157#Teks ayat|Al-A'raf 7:157]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وإن تطع أكثر - 6-116#Teks ayat|Al-An'am 6:116]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/والله يريد أن - 4-27#Teks ayat|An-Nisa 4:27]]"
 cssclasses:
   - arabic-note
 ---
@@ -104,6 +105,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 6:116:12](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A116%3A12%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/والله يريد أن - 4-27#Teks ayat|An-Nisa 4:27]]
+  - Bentuk ayat: `يَتَّبِعُونَ`
+  - Makna pada ayat: (mereka) mengikuti
+  - Fungsi gramatikal: V – 3rd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 4:27:8](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A27%3A8%29)
 
 ## Pertanyaan terbuka
 

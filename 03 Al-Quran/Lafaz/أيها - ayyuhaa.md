@@ -122,6 +122,16 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-54#Teks ayat|Al-Ma'idah 5:54]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-57#Teks ayat|Al-Ma'idah 5:57]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الرسول بلغ - 5-67#Teks ayat|Al-Ma'idah 5:67]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-29#Teks ayat|An-Nisa 4:29]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-43#Teks ayat|An-Nisa 4:43]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين أوتوا - 4-47#Teks ayat|An-Nisa 4:47]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-59#Teks ayat|An-Nisa 4:59]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-71#Teks ayat|An-Nisa 4:71]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-94#Teks ayat|An-Nisa 4:94]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إن يشأ يذهبكم - 4-133#Teks ayat|An-Nisa 4:133]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-135#Teks ayat|An-Nisa 4:135]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-136#Teks ayat|An-Nisa 4:136]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-144#Teks ayat|An-Nisa 4:144]]"
 cssclasses:
   - arabic-note
 ---
@@ -1079,6 +1089,85 @@ cssclasses:
   - Imbuhan: `يَا` (segmen QAC VOC)
   - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – nominative noun ; أداة نداء ; اسم مرفوع`
   - Sumber: [QAC 5:67:1](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A67%3A1%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-29#Teks ayat|An-Nisa 4:29]]
+  - Bentuk ayat: `يَا أَيُّهَا`
+  - Makna pada ayat: wahai
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – nominative noun ; أداة نداء ; اسم مرفوع
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – nominative noun ; أداة نداء ; اسم مرفوع`
+  - Sumber: [QAC 4:29:1](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A29%3A1%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-43#Teks ayat|An-Nisa 4:43]]
+  - Bentuk ayat: `يَا أَيُّهَا`
+  - Makna pada ayat: wahai
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – nominative noun ; أداة نداء ; اسم مرفوع
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – nominative noun ; أداة نداء ; اسم مرفوع`
+  - Sumber: [QAC 4:43:1](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A43%3A1%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين أوتوا - 4-47#Teks ayat|An-Nisa 4:47]]
+  - Bentuk ayat: `يَا أَيُّهَا`
+  - Makna pada ayat: wahai
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – nominative noun ; أداة نداء ; اسم مرفوع
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – nominative noun ; أداة نداء ; اسم مرفوع`
+  - Sumber: [QAC 4:47:1](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A47%3A1%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-59#Teks ayat|An-Nisa 4:59]]
+  - Bentuk ayat: `يَا أَيُّهَا`
+  - Makna pada ayat: wahai
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – nominative noun ; أداة نداء ; اسم مرفوع
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – nominative noun ; أداة نداء ; اسم مرفوع`
+  - Sumber: [QAC 4:59:1](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A59%3A1%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-71#Teks ayat|An-Nisa 4:71]]
+  - Bentuk ayat: `يَا أَيُّهَا`
+  - Makna pada ayat: wahai
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – nominative noun ; أداة نداء ; اسم مرفوع
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – nominative noun ; أداة نداء ; اسم مرفوع`
+  - Sumber: [QAC 4:71:1](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A71%3A1%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-94#Teks ayat|An-Nisa 4:94]]
+  - Bentuk ayat: `يَا أَيُّهَا`
+  - Makna pada ayat: wahai
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – nominative noun ; أداة نداء ; اسم مرفوع
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – nominative noun ; أداة نداء ; اسم مرفوع`
+  - Sumber: [QAC 4:94:1](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A94%3A1%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إن يشأ يذهبكم - 4-133#Teks ayat|An-Nisa 4:133]]
+  - Bentuk ayat: `أَيُّهَا`
+  - Makna pada ayat: hai
+  - Fungsi gramatikal: N – nominative noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative noun ; اسم مرفوع`
+  - Sumber: [QAC 4:133:4](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A133%3A4%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-135#Teks ayat|An-Nisa 4:135]]
+  - Bentuk ayat: `۞ يَا أَيُّهَا`
+  - Makna pada ayat: wahai
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – nominative noun ; أداة نداء ; اسم مرفوع
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – nominative noun ; أداة نداء ; اسم مرفوع`
+  - Sumber: [QAC 4:135:1](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A135%3A1%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-136#Teks ayat|An-Nisa 4:136]]
+  - Bentuk ayat: `يَا أَيُّهَا`
+  - Makna pada ayat: wahai
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – nominative noun ; أداة نداء ; اسم مرفوع
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – nominative noun ; أداة نداء ; اسم مرفوع`
+  - Sumber: [QAC 4:136:1](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A136%3A1%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-144#Teks ayat|An-Nisa 4:144]]
+  - Bentuk ayat: `يَا أَيُّهَا`
+  - Makna pada ayat: wahai
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – nominative noun ; أداة نداء ; اسم مرفوع
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – nominative noun ; أداة نداء ; اسم مرفوع`
+  - Sumber: [QAC 4:144:1](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A144%3A1%29)
 
 ## Pertanyaan terbuka
 

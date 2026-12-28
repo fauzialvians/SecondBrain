@@ -12,6 +12,14 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/فلا تك في - 11-109#Teks ayat|Hud 11:109]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وجعلوا لله مما - 6-136#Teks ayat|Al-An'am 6:136]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فمن أظلم ممن - 7-37#Teks ayat|Al-A'raf 7:37]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ولا تتمنوا ما - 4-32#Teks ayat|An-Nisa 4:32]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ولكل جعلنا موالي - 4-33#Teks ayat|An-Nisa 4:33]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-44#Teks ayat|An-Nisa 4:44]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-51#Teks ayat|An-Nisa 4:51]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/أم لهم نصيب - 4-53#Teks ayat|An-Nisa 4:53]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/من يشفع شفاعة - 4-85#Teks ayat|An-Nisa 4:85]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/لعنه الله وقال - 4-118#Teks ayat|An-Nisa 4:118]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/الذين يتربصون بكم - 4-141#Teks ayat|An-Nisa 4:141]]"
 cssclasses:
   - arabic-note
 ---
@@ -97,6 +105,79 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 7:37:13](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A37%3A13%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ولا تتمنوا ما - 4-32#Teks ayat|An-Nisa 4:32]]
+  - Bentuk ayat: `نَصِيبٌ`
+  - Makna pada ayat: bagian
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 4:32:11](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A32%3A11%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ولا تتمنوا ما - 4-32#Teks ayat|An-Nisa 4:32]]
+  - Bentuk ayat: `نَصِيبٌ`
+  - Makna pada ayat: bagian
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 4:32:15](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A32%3A15%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ولكل جعلنا موالي - 4-33#Teks ayat|An-Nisa 4:33]]
+  - Bentuk ayat: `نَصِيبَهُمْ ۚ`
+  - Makna pada ayat: bagian mereka
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 4:33:12](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A33%3A12%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-44#Teks ayat|An-Nisa 4:44]]
+  - Bentuk ayat: `نَصِيبًا`
+  - Makna pada ayat: bagian
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 4:44:6](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A44%3A6%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-51#Teks ayat|An-Nisa 4:51]]
+  - Bentuk ayat: `نَصِيبًا`
+  - Makna pada ayat: bagian
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 4:51:6](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A51%3A6%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/أم لهم نصيب - 4-53#Teks ayat|An-Nisa 4:53]]
+  - Bentuk ayat: `نَصِيبٌ`
+  - Makna pada ayat: bagian
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 4:53:3](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A53%3A3%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/من يشفع شفاعة - 4-85#Teks ayat|An-Nisa 4:85]]
+  - Bentuk ayat: `نَصِيبٌ`
+  - Makna pada ayat: bagian
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 4:85:7](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A85%3A7%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/لعنه الله وقال - 4-118#Teks ayat|An-Nisa 4:118]]
+  - Bentuk ayat: `نَصِيبًا`
+  - Makna pada ayat: bagian
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 4:118:7](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A118%3A7%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/الذين يتربصون بكم - 4-141#Teks ayat|An-Nisa 4:141]]
+  - Bentuk ayat: `نَصِيبٌ`
+  - Makna pada ayat: bagian/kemenangan
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 4:141:17](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A141%3A17%29)
 
 ## Pertanyaan terbuka
 

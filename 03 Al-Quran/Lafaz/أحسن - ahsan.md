@@ -37,6 +37,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وكتبنا له في - 7-145#Teks ayat|Al-A'raf 7:145]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ولا تقربوا مال - 6-152#Teks ayat|Al-An'am 6:152]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/أفحكم الجاهلية يبغون - 5-50#Teks ayat|Al-Ma'idah 5:50]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-59#Teks ayat|An-Nisa 4:59]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وإذا حييتم بتحية - 4-86#Teks ayat|An-Nisa 4:86]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن أحسن دينا - 4-125#Teks ayat|An-Nisa 4:125]]"
 cssclasses:
   - arabic-note
 ---
@@ -299,6 +302,29 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
   - Sumber: [QAC 5:50:5](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A50%3A5%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-59#Teks ayat|An-Nisa 4:59]]
+  - Bentuk ayat: `وَأَحْسَنُ`
+  - Makna pada ayat: dan sebaik-baik
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine singular noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine singular noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 4:59:27](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A59%3A27%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وإذا حييتم بتحية - 4-86#Teks ayat|An-Nisa 4:86]]
+  - Bentuk ayat: `بِأَحْسَنَ`
+  - Makna pada ayat: dengan yang lebih baik
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine singular noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine singular noun ; جار ومجرور`
+  - Sumber: [QAC 4:86:5](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A86%3A5%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ومن أحسن دينا - 4-125#Teks ayat|An-Nisa 4:125]]
+  - Bentuk ayat: `أَحْسَنُ`
+  - Makna pada ayat: lebih baik
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 4:125:2](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A125%3A2%29)
 
 ## Pertanyaan terbuka
 

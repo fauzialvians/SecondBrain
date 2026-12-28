@@ -47,6 +47,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وكذلك نري إبراهيم - 6-75#Teks ayat|Al-An'am 6:75]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وتلك حجتنا آتيناها - 6-83#Teks ayat|Al-An'am 6:83]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/إنا أوحينا إليك - 4-163#Teks ayat|An-Nisa 4:163]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/أم يحسدون الناس - 4-54#Teks ayat|An-Nisa 4:54]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن أحسن دينا - 4-125#Teks ayat|An-Nisa 4:125]]"
 cssclasses:
   - arabic-note
 ---
@@ -394,6 +396,27 @@ cssclasses:
   - Fungsi gramatikal: PN – genitive masculine proper noun → Ibrahim ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
   - Morfologi QAC: `PN – genitive masculine proper noun → Ibrahim ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
   - Sumber: [QAC 4:163:13](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A163%3A13%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/أم يحسدون الناس - 4-54#Teks ayat|An-Nisa 4:54]]
+  - Bentuk ayat: `إِبْرَاهِيمَ`
+  - Makna pada ayat: Ibrahim
+  - Fungsi gramatikal: PN – genitive masculine proper noun → Ibrahim ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive masculine proper noun → Ibrahim ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 4:54:13](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A54%3A13%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ومن أحسن دينا - 4-125#Teks ayat|An-Nisa 4:125]]
+  - Bentuk ayat: `إِبْرَاهِيمَ`
+  - Makna pada ayat: Ibrahim
+  - Fungsi gramatikal: PN – genitive masculine proper noun → Ibrahim ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive masculine proper noun → Ibrahim ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 4:125:12](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A125%3A12%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ومن أحسن دينا - 4-125#Teks ayat|An-Nisa 4:125]]
+  - Bentuk ayat: `إِبْرَاهِيمَ`
+  - Makna pada ayat: Ibrahim
+  - Fungsi gramatikal: PN – accusative masculine proper noun → Ibrahim ; اسم علم منصوب
+  - Morfologi QAC: `PN – accusative masculine proper noun → Ibrahim ; اسم علم منصوب`
+  - Sumber: [QAC 4:125:16](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A125%3A16%29)
 
 ## Pertanyaan terbuka
 

@@ -21,6 +21,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/يحلفون بالله ما - 9-74#Teks ayat|At-Tawbah 9:74]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/وإن تولوا فاعلموا - 8-40#Teks ayat|Al-Anfal 8:40]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/فأما الذين آمنوا - 4-173#Teks ayat|An-Nisa 4:173]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/والله أعلم بأعدائكم - 4-45#Teks ayat|An-Nisa 4:45]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/أولئك الذين لعنهم - 4-52#Teks ayat|An-Nisa 4:52]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وما لكم لا - 4-75#Teks ayat|An-Nisa 4:75]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ودوا لو تكفرون - 4-89#Teks ayat|An-Nisa 4:89]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ليس بأمانيكم ولا - 4-123#Teks ayat|An-Nisa 4:123]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إن المنافقين في - 4-145#Teks ayat|An-Nisa 4:145]]"
 cssclasses:
   - arabic-note
 ---
@@ -176,6 +182,54 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
   - Sumber: [QAC 4:173:26](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A173%3A26%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/والله أعلم بأعدائكم - 4-45#Teks ayat|An-Nisa 4:45]]
+  - Bentuk ayat: `نَصِيرًا`
+  - Makna pada ayat: (menjadi) penolong
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 4:45:9](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A45%3A9%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/أولئك الذين لعنهم - 4-52#Teks ayat|An-Nisa 4:52]]
+  - Bentuk ayat: `نَصِيرًا`
+  - Makna pada ayat: penolong
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 4:52:11](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A52%3A11%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وما لكم لا - 4-75#Teks ayat|An-Nisa 4:75]]
+  - Bentuk ayat: `نَصِيرًا`
+  - Makna pada ayat: penolong
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 4:75:31](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A75%3A31%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ودوا لو تكفرون - 4-89#Teks ayat|An-Nisa 4:89]]
+  - Bentuk ayat: `نَصِيرًا`
+  - Makna pada ayat: menjadi penolong
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 4:89:28](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A89%3A28%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ليس بأمانيكم ولا - 4-123#Teks ayat|An-Nisa 4:123]]
+  - Bentuk ayat: `نَصِيرًا`
+  - Makna pada ayat: penolong
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 4:123:20](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A123%3A20%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إن المنافقين في - 4-145#Teks ayat|An-Nisa 4:145]]
+  - Bentuk ayat: `نَصِيرًا`
+  - Makna pada ayat: penolong
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 4:145:11](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A145%3A11%29)
 
 ## Pertanyaan terbuka
 

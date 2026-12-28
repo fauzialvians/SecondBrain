@@ -60,6 +60,13 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/فأما الذين آمنوا - 4-175#Teks ayat|An-Nisa 4:175]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-2#Teks ayat|Al-Ma'idah 5:2]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-54#Teks ayat|Al-Ma'idah 5:54]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ولا تتمنوا ما - 4-32#Teks ayat|An-Nisa 4:32]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/الذين يبخلون ويأمرون - 4-37#Teks ayat|An-Nisa 4:37]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/أم يحسدون الناس - 4-54#Teks ayat|An-Nisa 4:54]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ذلك الفضل من - 4-70#Teks ayat|An-Nisa 4:70]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ولئن أصابكم فضل - 4-73#Teks ayat|An-Nisa 4:73]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وإذا جاءهم أمر - 4-83#Teks ayat|An-Nisa 4:83]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ولولا فضل الله - 4-113#Teks ayat|An-Nisa 4:113]]"
 cssclasses:
   - arabic-note
 ---
@@ -579,6 +586,70 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 5:54:30](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A54%3A30%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ولا تتمنوا ما - 4-32#Teks ayat|An-Nisa 4:32]]
+  - Bentuk ayat: `فَضْلِهِ ۗ`
+  - Makna pada ayat: karuniaNya
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 4:32:21](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A32%3A21%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/الذين يبخلون ويأمرون - 4-37#Teks ayat|An-Nisa 4:37]]
+  - Bentuk ayat: `فَضْلِهِ ۗ`
+  - Makna pada ayat: karuniaNya
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 4:37:11](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A37%3A11%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/أم يحسدون الناس - 4-54#Teks ayat|An-Nisa 4:54]]
+  - Bentuk ayat: `فَضْلِهِ ۖ`
+  - Makna pada ayat: karuniaNya
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 4:54:9](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A54%3A9%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ذلك الفضل من - 4-70#Teks ayat|An-Nisa 4:70]]
+  - Bentuk ayat: `الْفَضْلُ`
+  - Makna pada ayat: karunia
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 4:70:2](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A70%3A2%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ولئن أصابكم فضل - 4-73#Teks ayat|An-Nisa 4:73]]
+  - Bentuk ayat: `فَضْلٌ`
+  - Makna pada ayat: karunia
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 4:73:3](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A73%3A3%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وإذا جاءهم أمر - 4-83#Teks ayat|An-Nisa 4:83]]
+  - Bentuk ayat: `فَضْلُ`
+  - Makna pada ayat: karunia
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 4:83:23](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A83%3A23%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ولولا فضل الله - 4-113#Teks ayat|An-Nisa 4:113]]
+  - Bentuk ayat: `فَضْلُ`
+  - Makna pada ayat: karunia
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 4:113:2](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A113%3A2%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ولولا فضل الله - 4-113#Teks ayat|An-Nisa 4:113]]
+  - Bentuk ayat: `فَضْلُ`
+  - Makna pada ayat: karunia
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 4:113:30](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A113%3A30%29)
 
 ## Pertanyaan terbuka
 

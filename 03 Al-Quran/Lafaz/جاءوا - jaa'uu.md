@@ -23,6 +23,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ومنهم من يستمع - 6-25#Teks ayat|Al-An'am 6:25]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/سماعون للكذب أكالون - 5-42#Teks ayat|Al-Ma'idah 5:42]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذا جاءوكم قالوا - 5-61#Teks ayat|Al-Ma'idah 5:61]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/فكيف إذا أصابتهم - 4-62#Teks ayat|An-Nisa 4:62]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وما أرسلنا من - 4-64#Teks ayat|An-Nisa 4:64]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إلا الذين يصلون - 4-90#Teks ayat|An-Nisa 4:90]]"
 cssclasses:
   - arabic-note
 ---
@@ -204,6 +207,33 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; PRON – 2nd person masculine plural object pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 5:61:2](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A61%3A2%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/فكيف إذا أصابتهم - 4-62#Teks ayat|An-Nisa 4:62]]
+  - Bentuk ayat: `جَاءُوكَ`
+  - Makna pada ayat: mereka datang kepadamu
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; PRON – 2nd person masculine singular object pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `و` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; PRON – 2nd person masculine singular object pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 4:62:9](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A62%3A9%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وما أرسلنا من - 4-64#Teks ayat|An-Nisa 4:64]]
+  - Bentuk ayat: `جَاءُوكَ`
+  - Makna pada ayat: mereka datang kepadamu
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; PRON – 2nd person masculine singular object pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `و` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; PRON – 2nd person masculine singular object pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 4:64:14](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A64%3A14%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إلا الذين يصلون - 4-90#Teks ayat|An-Nisa 4:90]]
+  - Bentuk ayat: `جَاءُوكُمْ`
+  - Makna pada ayat: mereka datang kepadamu
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; PRON – 2nd person masculine plural object pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `و` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; PRON – 2nd person masculine plural object pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 4:90:10](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A90%3A10%29)
 
 ## Pertanyaan terbuka
 

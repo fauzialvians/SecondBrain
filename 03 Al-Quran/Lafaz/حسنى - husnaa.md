@@ -21,6 +21,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/للذين أحسنوا الحسنى - 10-26#Teks ayat|Yunus 10:26]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وأورثنا القوم الذين - 7-137#Teks ayat|Al-A'raf 7:137]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولله الأسماء الحسنى - 7-180#Teks ayat|Al-A'raf 7:180]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/لا يستوي القاعدون - 4-95#Teks ayat|An-Nisa 4:95]]"
 cssclasses:
   - arabic-note
 ---
@@ -177,6 +178,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `ADJ – nominative feminine singular adjective ; صفة مرفوعة`
   - Sumber: [QAC 7:180:3](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A180%3A3%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/لا يستوي القاعدون - 4-95#Teks ayat|An-Nisa 4:95]]
+  - Bentuk ayat: `الْحُسْنَىٰ ۚ`
+  - Makna pada ayat: kebaikan
+  - Fungsi gramatikal: N – accusative feminine singular noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine singular noun ; اسم منصوب`
+  - Sumber: [QAC 4:95:26](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A95%3A26%29)
 
 ## Pertanyaan terbuka
 

@@ -24,6 +24,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولقد خلقناكم ثم - 7-11#Teks ayat|Al-A'raf 7:11]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/إن الذين كفروا - 4-168#Teks ayat|An-Nisa 4:168]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يستفتونك قل الله - 4-176#Teks ayat|An-Nisa 4:176]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/والذين ينفقون أموالهم - 4-38#Teks ayat|An-Nisa 4:38]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/من يشفع شفاعة - 4-85#Teks ayat|An-Nisa 4:85]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-135#Teks ayat|An-Nisa 4:135]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إن الذين آمنوا - 4-137#Teks ayat|An-Nisa 4:137]]"
 cssclasses:
   - arabic-note
 ---
@@ -205,6 +209,41 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
   - Sumber: [QAC 4:176:23](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A176%3A23%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/والذين ينفقون أموالهم - 4-38#Teks ayat|An-Nisa 4:38]]
+  - Bentuk ayat: `يَكُنِ`
+  - Makna pada ayat: ia adalah/menjadikan
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 4:38:13](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A38%3A13%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/من يشفع شفاعة - 4-85#Teks ayat|An-Nisa 4:85]]
+  - Bentuk ayat: `يَكُن`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 4:85:5](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A85%3A5%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/من يشفع شفاعة - 4-85#Teks ayat|An-Nisa 4:85]]
+  - Bentuk ayat: `يَكُن`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 4:85:13](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A85%3A13%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-135#Teks ayat|An-Nisa 4:135]]
+  - Bentuk ayat: `يَكُنْ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 4:135:16](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A135%3A16%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إن الذين آمنوا - 4-137#Teks ayat|An-Nisa 4:137]]
+  - Bentuk ayat: `يَكُنِ`
+  - Makna pada ayat: ada/akan
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 4:137:14](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A137%3A14%29)
 
 ## Pertanyaan terbuka
 

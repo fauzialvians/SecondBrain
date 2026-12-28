@@ -17,6 +17,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/إذ أوى الفتية - 18-10#Teks ayat|Al-Kahf 18:10]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/فوجدا عبدا من - 18-65#Teks ayat|Al-Kahf 18:65]]"
   - "[[03 Al-Quran/Ayat/011 Hud/الر كتاب أحكمت - 11-1#Teks ayat|Hud 11:1]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إن الله لا - 4-40#Teks ayat|An-Nisa 4:40]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وإذا لآتيناهم من - 4-67#Teks ayat|An-Nisa 4:67]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وما لكم لا - 4-75#Teks ayat|An-Nisa 4:75]]"
 cssclasses:
   - arabic-note
 ---
@@ -148,6 +151,42 @@ cssclasses:
   - Fungsi gramatikal: T – accusative time adverb ; ظرف زمان منصوب
   - Morfologi QAC: `T – accusative time adverb ; ظرف زمان منصوب`
   - Sumber: [QAC 11:1:8](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A1%3A8%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إن الله لا - 4-40#Teks ayat|An-Nisa 4:40]]
+  - Bentuk ayat: `لَّدُنْهُ`
+  - Makna pada ayat: sisiNya
+  - Fungsi gramatikal: N – genitive noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 4:40:13](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A40%3A13%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وإذا لآتيناهم من - 4-67#Teks ayat|An-Nisa 4:67]]
+  - Bentuk ayat: `لَّدُنَّا`
+  - Makna pada ayat: sisi Kami
+  - Fungsi gramatikal: N – genitive noun ; PRON – 1st person plural possessive pronoun ; اسم مجرور و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَّا` (pronomina terikat; nun menyatu dengan nun partikel)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 1st person plural possessive pronoun ; اسم مجرور و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 4:67:4](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A67%3A4%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وما لكم لا - 4-75#Teks ayat|An-Nisa 4:75]]
+  - Bentuk ayat: `لَّدُنكَ`
+  - Makna pada ayat: sisi Engkau
+  - Fungsi gramatikal: N – genitive noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 4:75:25](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A75%3A25%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وما لكم لا - 4-75#Teks ayat|An-Nisa 4:75]]
+  - Bentuk ayat: `لَّدُنكَ`
+  - Makna pada ayat: sisi Engkau
+  - Fungsi gramatikal: N – genitive noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 4:75:30](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A75%3A30%29)
 
 ## Pertanyaan terbuka
 

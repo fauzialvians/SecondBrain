@@ -20,6 +20,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/هل ينظرون إلا - 7-53#Teks ayat|Al-A'raf 7:53]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ما جعل الله - 5-103#Teks ayat|Al-Ma'idah 5:103]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/انظر كيف كذبوا - 6-24#Teks ayat|Al-An'am 6:24]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/انظر كيف يفترون - 4-50#Teks ayat|An-Nisa 4:50]]"
 cssclasses:
   - arabic-note
 ---
@@ -166,6 +167,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 6:24:10](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A24%3A10%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/انظر كيف يفترون - 4-50#Teks ayat|An-Nisa 4:50]]
+  - Bentuk ayat: `يَفْتَرُونَ`
+  - Makna pada ayat: mereka mengada-adakan
+  - Fungsi gramatikal: V – 3rd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 4:50:3](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A50%3A3%29)
 
 ## Pertanyaan terbuka
 

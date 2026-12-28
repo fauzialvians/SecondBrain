@@ -14,6 +14,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وإذا رأيت الذين - 6-68#Teks ayat|Al-An'am 6:68]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/اتبع ما أوحي - 6-106#Teks ayat|Al-An'am 6:106]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/سماعون للكذب أكالون - 5-42#Teks ayat|Al-Ma'idah 5:42]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/أولئك الذين يعلم - 4-63#Teks ayat|An-Nisa 4:63]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ويقولون طاعة فإذا - 4-81#Teks ayat|An-Nisa 4:81]]"
 cssclasses:
   - arabic-note
 ---
@@ -110,6 +112,22 @@ cssclasses:
   - Fungsi gramatikal: V – 2nd person masculine singular (form IV) imperative verb ; فعل أمر
   - Morfologi QAC: `V – 2nd person masculine singular (form IV) imperative verb ; فعل أمر`
   - Sumber: [QAC 5:42:10](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A42%3A10%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/أولئك الذين يعلم - 4-63#Teks ayat|An-Nisa 4:63]]
+  - Bentuk ayat: `فَأَعْرِضْ`
+  - Makna pada ayat: maka berpalinglah kamu
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine singular (form IV) imperative verb ; الفاء استئنافية ; فعل أمر
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular (form IV) imperative verb ; الفاء استئنافية ; فعل أمر`
+  - Sumber: [QAC 4:63:8](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A63%3A8%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ويقولون طاعة فإذا - 4-81#Teks ayat|An-Nisa 4:81]]
+  - Bentuk ayat: `فَأَعْرِضْ`
+  - Makna pada ayat: maka berpalinglah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine singular (form IV) imperative verb ; الفاء استئنافية ; فعل أمر
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular (form IV) imperative verb ; الفاء استئنافية ; فعل أمر`
+  - Sumber: [QAC 4:81:17](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A81%3A17%29)
 
 ## Pertanyaan terbuka
 

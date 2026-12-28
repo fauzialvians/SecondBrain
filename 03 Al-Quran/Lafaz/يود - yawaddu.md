@@ -7,6 +7,7 @@ meaning: "ingin"
 occurrences:
   - "[[03 Al-Quran/Ayat/070 Al-Maarij/يبصرونهم يود المجرم - 70-11#Teks ayat|Al-Ma'arij 70:11]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/ربما يود الذين - 15-2#Teks ayat|Al-Hijr 15:2]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يومئذ يود الذين - 4-42#Teks ayat|An-Nisa 4:42]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 15:2:2](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A2%3A2%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يومئذ يود الذين - 4-42#Teks ayat|An-Nisa 4:42]]
+  - Bentuk ayat: `يَوَدُّ`
+  - Makna pada ayat: ingin
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 4:42:2](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A42%3A2%29)
 
 ## Pertanyaan terbuka
 

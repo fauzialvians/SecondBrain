@@ -88,6 +88,18 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وعد الله الذين - 5-9#Teks ayat|Al-Ma'idah 5:9]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إنما جزاء الذين - 5-33#Teks ayat|Al-Ma'idah 5:33]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الرسول لا - 5-41#Teks ayat|Al-Ma'idah 5:41]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/والله يريد أن - 4-27#Teks ayat|An-Nisa 4:27]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إن الله لا - 4-40#Teks ayat|An-Nisa 4:40]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إن الله لا - 4-48#Teks ayat|An-Nisa 4:48]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/أم يحسدون الناس - 4-54#Teks ayat|An-Nisa 4:54]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وإذا لآتيناهم من - 4-67#Teks ayat|An-Nisa 4:67]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ولئن أصابكم فضل - 4-73#Teks ayat|An-Nisa 4:73]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/فليقاتل في سبيل - 4-74#Teks ayat|An-Nisa 4:74]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن يقتل مؤمنا - 4-93#Teks ayat|An-Nisa 4:93]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/لا يستوي القاعدون - 4-95#Teks ayat|An-Nisa 4:95]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ولولا فضل الله - 4-113#Teks ayat|An-Nisa 4:113]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/لا خير في - 4-114#Teks ayat|An-Nisa 4:114]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إلا الذين تابوا - 4-146#Teks ayat|An-Nisa 4:146]]"
 cssclasses:
   - arabic-note
 ---
@@ -779,6 +791,102 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
   - Sumber: [QAC 5:41:67](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A41%3A67%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/والله يريد أن - 4-27#Teks ayat|An-Nisa 4:27]]
+  - Bentuk ayat: `عَظِيمًا`
+  - Makna pada ayat: besar/sejauh-jauhnya
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 4:27:13](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A27%3A13%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إن الله لا - 4-40#Teks ayat|An-Nisa 4:40]]
+  - Bentuk ayat: `عَظِيمًا`
+  - Makna pada ayat: yang besar
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 4:40:15](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A40%3A15%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إن الله لا - 4-48#Teks ayat|An-Nisa 4:48]]
+  - Bentuk ayat: `عَظِيمًا`
+  - Makna pada ayat: besar
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 4:48:20](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A48%3A20%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/أم يحسدون الناس - 4-54#Teks ayat|An-Nisa 4:54]]
+  - Bentuk ayat: `عَظِيمًا`
+  - Makna pada ayat: besar
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 4:54:18](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A54%3A18%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وإذا لآتيناهم من - 4-67#Teks ayat|An-Nisa 4:67]]
+  - Bentuk ayat: `عَظِيمًا`
+  - Makna pada ayat: besar
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 4:67:6](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A67%3A6%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ولئن أصابكم فضل - 4-73#Teks ayat|An-Nisa 4:73]]
+  - Bentuk ayat: `عَظِيمًا`
+  - Makna pada ayat: besar
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 4:73:18](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A73%3A18%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/فليقاتل في سبيل - 4-74#Teks ayat|An-Nisa 4:74]]
+  - Bentuk ayat: `عَظِيمًا`
+  - Makna pada ayat: besar
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 4:74:21](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A74%3A21%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ومن يقتل مؤمنا - 4-93#Teks ayat|An-Nisa 4:93]]
+  - Bentuk ayat: `عَظِيمًا`
+  - Makna pada ayat: besar
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 4:93:16](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A93%3A16%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/لا يستوي القاعدون - 4-95#Teks ayat|An-Nisa 4:95]]
+  - Bentuk ayat: `عَظِيمًا`
+  - Makna pada ayat: besar
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 4:95:33](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A95%3A33%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ولولا فضل الله - 4-113#Teks ayat|An-Nisa 4:113]]
+  - Bentuk ayat: `عَظِيمًا`
+  - Makna pada ayat: besar
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 4:113:33](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A113%3A33%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/لا خير في - 4-114#Teks ayat|An-Nisa 4:114]]
+  - Bentuk ayat: `عَظِيمًا`
+  - Makna pada ayat: besar
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 4:114:26](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A114%3A26%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إلا الذين تابوا - 4-146#Teks ayat|An-Nisa 4:146]]
+  - Bentuk ayat: `عَظِيمًا`
+  - Makna pada ayat: besar
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 4:146:18](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A146%3A18%29)
 
 ## Pertanyaan terbuka
 

@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/أولئك لهم جنات - 18-31#Teks ayat|Al-Kahf 18:31]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/هنالك الولاية لله - 18-44#Teks ayat|Al-Kahf 18:44]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/المال والبنون زينة - 18-46#Teks ayat|Al-Kahf 18:46]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/من كان يريد - 4-134#Teks ayat|An-Nisa 4:134]]"
 cssclasses:
   - arabic-note
 ---
@@ -75,6 +76,20 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 18:46:11](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A46%3A11%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/من كان يريد - 4-134#Teks ayat|An-Nisa 4:134]]
+  - Bentuk ayat: `ثَوَابَ`
+  - Makna pada ayat: pahala
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 4:134:4](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A134%3A4%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/من كان يريد - 4-134#Teks ayat|An-Nisa 4:134]]
+  - Bentuk ayat: `ثَوَابُ`
+  - Makna pada ayat: pahala
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 4:134:8](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A134%3A8%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "syahwat/hawa nafsu"
 occurrences:
   - "[[03 Al-Quran/Ayat/019 Maryam/فخلف من بعدهم - 19-59#Teks ayat|Maryam 19:59]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/والله يريد أن - 4-27#Teks ayat|An-Nisa 4:27]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – accusative feminine plural noun ; اسم منصوب`
   - Sumber: [QAC 19:59:8](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A59%3A8%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/والله يريد أن - 4-27#Teks ayat|An-Nisa 4:27]]
+  - Bentuk ayat: `الشَّهَوَاتِ`
+  - Makna pada ayat: hawa nafsu
+  - Fungsi gramatikal: N – accusative feminine plural noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine plural noun ; اسم منصوب`
+  - Sumber: [QAC 4:27:9](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A27%3A9%29)
 
 ## Pertanyaan terbuka
 

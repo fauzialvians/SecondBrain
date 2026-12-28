@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ربنا أخرجنا منها - 23-107#Teks ayat|Al-Mu'minun 23:107]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وقل رب أدخلني - 17-80#Teks ayat|Al-Isra 17:80]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/ولقد أرسلنا موسى - 14-5#Teks ayat|Ibrahim 14:5]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وما لكم لا - 4-75#Teks ayat|An-Nisa 4:75]]"
 cssclasses:
   - arabic-note
 ---
@@ -69,6 +70,15 @@ cssclasses:
   - Fungsi gramatikal: V – 2nd person masculine singular (form IV) imperative verb ; فعل أمر
   - Morfologi QAC: `V – 2nd person masculine singular (form IV) imperative verb ; فعل أمر`
   - Sumber: [QAC 14:5:6](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A5%3A6%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وما لكم لا - 4-75#Teks ayat|An-Nisa 4:75]]
+  - Bentuk ayat: `أَخْرِجْنَا`
+  - Makna pada ayat: keluarkanlah kami
+  - Fungsi gramatikal: V – 2nd person masculine singular (form IV) imperative verb ; PRON – 1st person plural object pronoun ; فعل أمر و«نا» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 2nd person masculine singular (form IV) imperative verb ; PRON – 1st person plural object pronoun ; فعل أمر و«نا» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 4:75:16](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A75%3A16%29)
 
 ## Pertanyaan terbuka
 

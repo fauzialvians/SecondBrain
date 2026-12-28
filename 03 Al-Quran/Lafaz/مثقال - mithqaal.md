@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/031 Luqman/يا بني إنها إن - 31-16#Teks ayat|Luqman 31:16]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ونضع الموازين القسط - 21-47#Teks ayat|Al-Anbiya 21:47]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/وما تكون في - 10-61#Teks ayat|Yunus 10:61]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إن الله لا - 4-40#Teks ayat|An-Nisa 4:40]]"
 cssclasses:
   - arabic-note
 ---
@@ -87,6 +88,13 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 10:61:26](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A61%3A26%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إن الله لا - 4-40#Teks ayat|An-Nisa 4:40]]
+  - Bentuk ayat: `مِثْقَالَ`
+  - Makna pada ayat: seberat/sebesar
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 4:40:5](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A40%3A5%29)
 
 ## Pertanyaan terbuka
 

@@ -114,6 +114,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يسألك أهل الكتاب - 4-153#Teks ayat|An-Nisa 4:153]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الناس قد - 4-174#Teks ayat|An-Nisa 4:174]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أهل الكتاب قد - 5-15#Teks ayat|Al-Ma'idah 5:15]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/انظر كيف يفترون - 4-50#Teks ayat|An-Nisa 4:50]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ستجدون آخرين يريدون - 4-91#Teks ayat|An-Nisa 4:91]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وإذا ضربتم في - 4-101#Teks ayat|An-Nisa 4:101]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن يكسب خطيئة - 4-112#Teks ayat|An-Nisa 4:112]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ولأضلنهم ولأمنينهم ولآمرنهم - 4-119#Teks ayat|An-Nisa 4:119]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-144#Teks ayat|An-Nisa 4:144]]"
 cssclasses:
   - arabic-note
 ---
@@ -1013,6 +1019,54 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – nominative masculine indefinite (form IV) active participle ; صفة مرفوعة`
   - Sumber: [QAC 5:15:23](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A15%3A23%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/انظر كيف يفترون - 4-50#Teks ayat|An-Nisa 4:50]]
+  - Bentuk ayat: `مُّبِينًا`
+  - Makna pada ayat: nyata
+  - Fungsi gramatikal: ADJ – accusative masculine indefinite (form IV) active participle ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine indefinite (form IV) active participle ; صفة منصوبة`
+  - Sumber: [QAC 4:50:10](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A50%3A10%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ستجدون آخرين يريدون - 4-91#Teks ayat|An-Nisa 4:91]]
+  - Bentuk ayat: `مُّبِينًا`
+  - Makna pada ayat: nyata
+  - Fungsi gramatikal: ADJ – accusative masculine indefinite (form IV) active participle ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine indefinite (form IV) active participle ; صفة منصوبة`
+  - Sumber: [QAC 4:91:32](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A91%3A32%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وإذا ضربتم في - 4-101#Teks ayat|An-Nisa 4:101]]
+  - Bentuk ayat: `مُّبِينًا`
+  - Makna pada ayat: nyata
+  - Fungsi gramatikal: ADJ – accusative masculine indefinite (form IV) active participle ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine indefinite (form IV) active participle ; صفة منصوبة`
+  - Sumber: [QAC 4:101:23](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A101%3A23%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ومن يكسب خطيئة - 4-112#Teks ayat|An-Nisa 4:112]]
+  - Bentuk ayat: `مُّبِينًا`
+  - Makna pada ayat: nyata
+  - Fungsi gramatikal: ADJ – accusative masculine indefinite (form IV) active participle ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine indefinite (form IV) active participle ; صفة منصوبة`
+  - Sumber: [QAC 4:112:14](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A112%3A14%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ولأضلنهم ولأمنينهم ولآمرنهم - 4-119#Teks ayat|An-Nisa 4:119]]
+  - Bentuk ayat: `مُّبِينًا`
+  - Makna pada ayat: nyata
+  - Fungsi gramatikal: ADJ – accusative masculine indefinite (form IV) active participle ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine indefinite (form IV) active participle ; صفة منصوبة`
+  - Sumber: [QAC 4:119:21](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A119%3A21%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-144#Teks ayat|An-Nisa 4:144]]
+  - Bentuk ayat: `مُّبِينًا`
+  - Makna pada ayat: nyata
+  - Fungsi gramatikal: ADJ – accusative masculine indefinite (form IV) active participle ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine indefinite (form IV) active participle ; صفة منصوبة`
+  - Sumber: [QAC 4:144:17](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A144%3A17%29)
 
 ## Pertanyaan terbuka
 

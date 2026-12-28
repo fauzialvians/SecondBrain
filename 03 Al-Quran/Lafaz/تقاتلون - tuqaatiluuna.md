@@ -7,6 +7,7 @@ meaning: "kamu memerangi"
 occurrences:
   - "[[03 Al-Quran/Ayat/048 Al-Fath/قل للمخلفين من - 48-16#Teks ayat|Al-Fath 48:16]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/ألا تقاتلون قوما - 9-13#Teks ayat|At-Tawbah 9:13]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وما لكم لا - 4-75#Teks ayat|An-Nisa 4:75]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural (form III) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 9:13:2](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A13%3A2%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وما لكم لا - 4-75#Teks ayat|An-Nisa 4:75]]
+  - Bentuk ayat: `تُقَاتِلُونَ`
+  - Makna pada ayat: kamu berperang
+  - Fungsi gramatikal: V – 2nd person masculine plural (form III) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural (form III) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 4:75:4](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A75%3A4%29)
 
 ## Pertanyaan terbuka
 

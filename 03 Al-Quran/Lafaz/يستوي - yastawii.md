@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/قل من رب - 13-16#Teks ayat|Ar-Ra'd 13:16]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قل لا يستوي - 5-100#Teks ayat|Al-Ma'idah 5:100]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قل لا أقول - 6-50#Teks ayat|Al-An'am 6:50]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/لا يستوي القاعدون - 4-95#Teks ayat|An-Nisa 4:95]]"
 cssclasses:
   - arabic-note
 ---
@@ -120,6 +121,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form VIII) imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular (form VIII) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 6:50:24](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A50%3A24%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/لا يستوي القاعدون - 4-95#Teks ayat|An-Nisa 4:95]]
+  - Bentuk ayat: `يَسْتَوِي`
+  - Makna pada ayat: sama
+  - Fungsi gramatikal: V – 3rd person masculine singular (form VIII) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form VIII) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 4:95:2](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A95%3A2%29)
 
 ## Pertanyaan terbuka
 

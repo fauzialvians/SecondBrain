@@ -64,6 +64,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يستفتونك قل الله - 4-176#Teks ayat|An-Nisa 4:176]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/فبعث الله غرابا - 5-31#Teks ayat|Al-Ma'idah 5:31]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إن الذين كفروا - 5-36#Teks ayat|Al-Ma'idah 5:36]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وقد نزل عليكم - 4-140#Teks ayat|An-Nisa 4:140]]"
 cssclasses:
   - arabic-note
 ---
@@ -591,6 +592,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `COM – prefixed comitative particle ; N – accusative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; الواو واو المعية ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 5:36:11](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A36%3A11%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وقد نزل عليكم - 4-140#Teks ayat|An-Nisa 4:140]]
+  - Bentuk ayat: `مِّثْلُهُمْ ۗ`
+  - Makna pada ayat: serupa mereka
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 4:140:25](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A140%3A25%29)
 
 ## Pertanyaan terbuka
 

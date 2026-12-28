@@ -72,6 +72,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال اخرج منها - 7-18#Teks ayat|Al-A'raf 7:18]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/لهم من جهنم - 7-41#Teks ayat|Al-A'raf 7:41]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/إلا طريق جهنم - 4-169#Teks ayat|An-Nisa 4:169]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/فمنهم من آمن - 4-55#Teks ayat|An-Nisa 4:55]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن يقتل مؤمنا - 4-93#Teks ayat|An-Nisa 4:93]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إن الذين توفاهم - 4-97#Teks ayat|An-Nisa 4:97]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن يشاقق الرسول - 4-115#Teks ayat|An-Nisa 4:115]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/أولئك مأواهم جهنم - 4-121#Teks ayat|An-Nisa 4:121]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وقد نزل عليكم - 4-140#Teks ayat|An-Nisa 4:140]]"
 cssclasses:
   - arabic-note
 ---
@@ -573,6 +579,49 @@ cssclasses:
   - Fungsi gramatikal: PN – genitive proper noun → Hell ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
   - Morfologi QAC: `PN – genitive proper noun → Hell ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
   - Sumber: [QAC 4:169:3](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A169%3A3%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/فمنهم من آمن - 4-55#Teks ayat|An-Nisa 4:55]]
+  - Bentuk ayat: `بِجَهَنَّمَ`
+  - Makna pada ayat: dengan neraka jahanam
+  - Fungsi gramatikal: P – prefixed preposition bi ; PN – genitive proper noun → Hell ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PN – genitive proper noun → Hell ; جار ومجرور`
+  - Sumber: [QAC 4:55:10](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A55%3A10%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ومن يقتل مؤمنا - 4-93#Teks ayat|An-Nisa 4:93]]
+  - Bentuk ayat: `جَهَنَّمُ`
+  - Makna pada ayat: neraka Jahanam
+  - Fungsi gramatikal: PN – nominative proper noun → Hell ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Hell ; اسم علم مرفوع`
+  - Sumber: [QAC 4:93:6](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A93%3A6%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إن الذين توفاهم - 4-97#Teks ayat|An-Nisa 4:97]]
+  - Bentuk ayat: `جَهَنَّمُ ۖ`
+  - Makna pada ayat: neraka Jahanam
+  - Fungsi gramatikal: PN – nominative proper noun → Hell ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Hell ; اسم علم مرفوع`
+  - Sumber: [QAC 4:97:25](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A97%3A25%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ومن يشاقق الرسول - 4-115#Teks ayat|An-Nisa 4:115]]
+  - Bentuk ayat: `جَهَنَّمَ ۖ`
+  - Makna pada ayat: neraka Jahanam
+  - Fungsi gramatikal: PN – accusative proper noun → Hell ; اسم علم منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Hell ; اسم علم منصوب`
+  - Sumber: [QAC 4:115:18](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A115%3A18%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/أولئك مأواهم جهنم - 4-121#Teks ayat|An-Nisa 4:121]]
+  - Bentuk ayat: `جَهَنَّمُ`
+  - Makna pada ayat: neraka Jahanam
+  - Fungsi gramatikal: PN – nominative proper noun → Hell ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Hell ; اسم علم مرفوع`
+  - Sumber: [QAC 4:121:3](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A121%3A3%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وقد نزل عليكم - 4-140#Teks ayat|An-Nisa 4:140]]
+  - Bentuk ayat: `جَهَنَّمَ`
+  - Makna pada ayat: neraka Jahanam
+  - Fungsi gramatikal: PN – genitive proper noun → Hell ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive proper noun → Hell ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 4:140:32](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A140%3A32%29)
 
 ## Pertanyaan terbuka
 

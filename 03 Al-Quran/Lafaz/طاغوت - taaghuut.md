@@ -8,6 +8,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/والذين اجتنبوا الطاغوت - 39-17#Teks ayat|Az-Zumar 39:17]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ولقد بعثنا في - 16-36#Teks ayat|An-Nahl 16:36]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قل هل أنبئكم - 5-60#Teks ayat|Al-Ma'idah 5:60]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-51#Teks ayat|An-Nisa 4:51]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-60#Teks ayat|An-Nisa 4:60]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/الذين آمنوا يقاتلون - 4-76#Teks ayat|An-Nisa 4:76]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +61,30 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – accusative noun ; اسم منصوب`
   - Sumber: [QAC 5:60:20](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A60%3A20%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-51#Teks ayat|An-Nisa 4:51]]
+  - Bentuk ayat: `وَالطَّاغُوتِ`
+  - Makna pada ayat: dan Tagut
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 4:51:11](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A51%3A11%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-60#Teks ayat|An-Nisa 4:60]]
+  - Bentuk ayat: `الطَّاغُوتِ`
+  - Makna pada ayat: Tagut (berhala)
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 4:60:19](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A60%3A19%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/الذين آمنوا يقاتلون - 4-76#Teks ayat|An-Nisa 4:76]]
+  - Bentuk ayat: `الطَّاغُوتِ`
+  - Makna pada ayat: Tagut
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 4:76:12](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A76%3A12%29)
 
 ## Pertanyaan terbuka
 

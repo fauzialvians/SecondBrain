@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "mereka meminta fatwa"
 occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يستفتونك قل الله - 4-176#Teks ayat|An-Nisa 4:176]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ويستفتونك في النساء - 4-127#Teks ayat|An-Nisa 4:127]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine plural (form X) imperfect verb ; PRON – subject pronoun ; PRON – 2nd person masculine singular object pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 4:176:1](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A176%3A1%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ويستفتونك في النساء - 4-127#Teks ayat|An-Nisa 4:127]]
+  - Bentuk ayat: `وَيَسْتَفْتُونَكَ`
+  - Makna pada ayat: dan mereka minta fatwa kepadamu
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine plural (form X) imperfect verb ; PRON – subject pronoun ; PRON – 2nd person masculine singular object pronoun ; الواو استئنافية ; فعل مضارع والواو ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (segmen QAC REM), `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine plural (form X) imperfect verb ; PRON – subject pronoun ; PRON – 2nd person masculine singular object pronoun ; الواو استئنافية ; فعل مضارع والواو ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 4:127:1](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A127%3A1%29)
 
 ## Pertanyaan terbuka
 

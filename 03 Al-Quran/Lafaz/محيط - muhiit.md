@@ -10,6 +10,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/وإلى مدين أخاهم - 11-84#Teks ayat|Hud 11:84]]"
   - "[[03 Al-Quran/Ayat/011 Hud/قال يا قوم أرهطي - 11-92#Teks ayat|Hud 11:92]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/ولا تكونوا كالذين - 8-47#Teks ayat|Al-Anfal 8:47]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يستخفون من الناس - 4-108#Teks ayat|An-Nisa 4:108]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ولله ما في - 4-126#Teks ayat|An-Nisa 4:126]]"
 cssclasses:
   - arabic-note
 ---
@@ -77,6 +79,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite (form IV) active participle ; اسم مرفوع`
   - Sumber: [QAC 8:47:17](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A47%3A17%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يستخفون من الناس - 4-108#Teks ayat|An-Nisa 4:108]]
+  - Bentuk ayat: `مُحِيطًا`
+  - Makna pada ayat: Maha Meliputi
+  - Fungsi gramatikal: N – accusative masculine indefinite (form IV) active participle ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite (form IV) active participle ; اسم منصوب`
+  - Sumber: [QAC 4:108:21](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A108%3A21%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ولله ما في - 4-126#Teks ayat|An-Nisa 4:126]]
+  - Bentuk ayat: `مُّحِيطًا`
+  - Makna pada ayat: meliputi
+  - Fungsi gramatikal: N – accusative masculine indefinite (form IV) active participle ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite (form IV) active participle ; اسم منصوب`
+  - Sumber: [QAC 4:126:12](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A126%3A12%29)
 
 ## Pertanyaan terbuka
 

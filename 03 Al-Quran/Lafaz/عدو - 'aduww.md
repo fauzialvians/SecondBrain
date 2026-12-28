@@ -34,6 +34,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ومن الأنعام حمولة - 6-142#Teks ayat|Al-An'am 6:142]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فدلاهما بغرور فلما - 7-22#Teks ayat|Al-A'raf 7:22]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال اهبطوا بعضكم - 7-24#Teks ayat|Al-A'raf 7:24]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وما كان لمؤمن - 4-92#Teks ayat|An-Nisa 4:92]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وإذا ضربتم في - 4-101#Teks ayat|An-Nisa 4:101]]"
 cssclasses:
   - arabic-note
 ---
@@ -349,6 +351,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 7:24:5](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A24%3A5%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وما كان لمؤمن - 4-92#Teks ayat|An-Nisa 4:92]]
+  - Bentuk ayat: `عَدُوٍّ`
+  - Makna pada ayat: permusuhan
+  - Fungsi gramatikal: ADJ – genitive masculine indefinite adjective ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive masculine indefinite adjective ; صفة مجرورة`
+  - Sumber: [QAC 4:92:27](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A92%3A27%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وإذا ضربتم في - 4-101#Teks ayat|An-Nisa 4:101]]
+  - Bentuk ayat: `عَدُوًّا`
+  - Makna pada ayat: musuh
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 4:101:22](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A101%3A22%29)
 
 ## Pertanyaan terbuka
 

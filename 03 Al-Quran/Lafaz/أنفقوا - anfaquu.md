@@ -12,6 +12,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/035 Fatir/إن الذين يتلون - 35-29#Teks ayat|Fatir 35:29]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/والذين إذا أنفقوا - 25-67#Teks ayat|Al-Furqan 25:67]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/والذين صبروا ابتغاء - 13-22#Teks ayat|Ar-Ra'd 13:22]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/الرجال قوامون على - 4-34#Teks ayat|An-Nisa 4:34]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وماذا عليهم لو - 4-39#Teks ayat|An-Nisa 4:39]]"
 cssclasses:
   - arabic-note
 ---
@@ -103,6 +105,22 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 13:22:8](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A22%3A8%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/الرجال قوامون على - 4-34#Teks ayat|An-Nisa 4:34]]
+  - Bentuk ayat: `أَنفَقُوا`
+  - Makna pada ayat: mereka menafkahkan
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 4:34:12](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A34%3A12%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وماذا عليهم لو - 4-39#Teks ayat|An-Nisa 4:39]]
+  - Bentuk ayat: `وَأَنفَقُوا`
+  - Makna pada ayat: dan mereka menafkahkan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 4:39:8](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A39%3A8%29)
 
 ## Pertanyaan terbuka
 

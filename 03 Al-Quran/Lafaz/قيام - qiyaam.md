@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/ونفخ في الصور - 39-68#Teks ayat|Az-Zumar 39:68]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/والذين يبيتون لربهم - 25-64#Teks ayat|Al-Furqan 25:64]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/جعل الله الكعبة - 5-97#Teks ayat|Al-Ma'idah 5:97]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/فإذا قضيتم الصلاة - 4-103#Teks ayat|An-Nisa 4:103]]"
 cssclasses:
   - arabic-note
 ---
@@ -69,6 +70,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine plural indefinite active participle ; اسم منصوب`
   - Sumber: [QAC 5:97:6](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A97%3A6%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/فإذا قضيتم الصلاة - 4-103#Teks ayat|An-Nisa 4:103]]
+  - Bentuk ayat: `قِيَامًا`
+  - Makna pada ayat: di waktu berdiri
+  - Fungsi gramatikal: N – accusative masculine plural indefinite active participle ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine plural indefinite active participle ; اسم منصوب`
+  - Sumber: [QAC 4:103:6](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A103%3A6%29)
 
 ## Pertanyaan terbuka
 

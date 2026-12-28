@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ومن الناس من - 22-3#Teks ayat|Al-Hajj 22:3]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/وما يتبع أكثرهم - 10-36#Teks ayat|Yunus 10:36]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/ألا إن لله - 10-66#Teks ayat|Yunus 10:66]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن يشاقق الرسول - 4-115#Teks ayat|An-Nisa 4:115]]"
 cssclasses:
   - arabic-note
 ---
@@ -74,6 +75,14 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form VIII) imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular (form VIII) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 10:66:11](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A66%3A11%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ومن يشاقق الرسول - 4-115#Teks ayat|An-Nisa 4:115]]
+  - Bentuk ayat: `وَيَتَّبِعْ`
+  - Makna pada ayat: dan dia mengikuti
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form VIII) imperfect verb, jussive mood ; الواو عاطفة ; فعل مضارع مجزوم
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form VIII) imperfect verb, jussive mood ; الواو عاطفة ; فعل مضارع مجزوم`
+  - Sumber: [QAC 4:115:10](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A115%3A10%29)
 
 ## Pertanyaan terbuka
 

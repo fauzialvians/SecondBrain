@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/035 Fatir/ولا تزر وازرة - 35-18#Teks ayat|Fatir 35:18]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/الذين يخشون ربهم - 21-49#Teks ayat|Al-Anbiya 21:49]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/والذين يصلون ما - 13-21#Teks ayat|Ar-Ra'd 13:21]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-77#Teks ayat|An-Nisa 4:77]]"
 cssclasses:
   - arabic-note
 ---
@@ -95,6 +96,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `وْنَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 13:21:9](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A21%3A9%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-77#Teks ayat|An-Nisa 4:77]]
+  - Bentuk ayat: `يَخْشَوْنَ`
+  - Makna pada ayat: mereka takut
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وْنَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 4:77:20](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A77%3A20%29)
 
 ## Pertanyaan terbuka
 

@@ -43,6 +43,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ومن آبائهم وذرياتهم - 6-87#Teks ayat|Al-An'am 6:87]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/فأما الذين آمنوا - 4-175#Teks ayat|An-Nisa 4:175]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يهدي به الله - 5-16#Teks ayat|Al-Ma'idah 5:16]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ولهديناهم صراطا مستقيما - 4-68#Teks ayat|An-Nisa 4:68]]"
 cssclasses:
   - arabic-note
 ---
@@ -370,6 +371,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 5:16:17](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A16%3A17%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ولهديناهم صراطا مستقيما - 4-68#Teks ayat|An-Nisa 4:68]]
+  - Bentuk ayat: `صِرَاطًا`
+  - Makna pada ayat: jalan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 4:68:2](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A68%3A2%29)
 
 ## Pertanyaan terbuka
 

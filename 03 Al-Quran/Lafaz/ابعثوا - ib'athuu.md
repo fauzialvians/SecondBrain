@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "suruhlah/utuslah"
 occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وكذلك بعثناهم ليتساءلوا - 18-19#Teks ayat|Al-Kahf 18:19]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وإن خفتم شقاق - 4-35#Teks ayat|An-Nisa 4:35]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 18:19:21](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A19%3A21%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وإن خفتم شقاق - 4-35#Teks ayat|An-Nisa 4:35]]
+  - Bentuk ayat: `فَابْعَثُوا`
+  - Makna pada ayat: maka utuslah/kirimlah
+  - Fungsi gramatikal: RSLT – prefixed result particle ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; الفاء واقعة في جواب الشرط ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `فَ` (segmen QAC RSLT), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `RSLT – prefixed result particle ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; الفاء واقعة في جواب الشرط ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 4:35:5](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A35%3A5%29)
 
 ## Pertanyaan terbuka
 

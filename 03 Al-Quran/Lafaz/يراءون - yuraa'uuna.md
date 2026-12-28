@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "mereka berbuat ria"
 occurrences:
   - "[[03 Al-Quran/Ayat/107 Al-Maun/الذين هم يراءون - 107-6#Teks ayat|Al-Ma'un 107:6]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إن المنافقين يخادعون - 4-142#Teks ayat|An-Nisa 4:142]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form III) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 107:6:3](https://corpus.quran.com/wordmorphology.jsp?location=%28107%3A6%3A3%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إن المنافقين يخادعون - 4-142#Teks ayat|An-Nisa 4:142]]
+  - Bentuk ayat: `يُرَاءُونَ`
+  - Makna pada ayat: mereka riya'/ingin dilihat
+  - Fungsi gramatikal: V – 3rd person masculine plural (form III) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form III) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 4:142:13](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A142%3A13%29)
 
 ## Pertanyaan terbuka
 

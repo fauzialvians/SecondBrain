@@ -7,6 +7,7 @@ meaning: "kamu telah bersenang-senang"
 occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ويوم يعرض الذين - 46-20#Teks ayat|Al-Ahqaf 46:20]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/كالذين من قبلكم - 9-69#Teks ayat|At-Tawbah 9:69]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/والمحصنات من النساء - 4-24#Teks ayat|An-Nisa 4:24]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Imbuhan: `فَ` (partikel penghubung prefiks), `تُم` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 2nd person masculine plural (form X) perfect verb ; PRON – subject pronoun ; الفاء عاطفة ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 9:69:13](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A69%3A13%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/والمحصنات من النساء - 4-24#Teks ayat|An-Nisa 4:24]]
+  - Bentuk ayat: `اسْتَمْتَعْتُم`
+  - Makna pada ayat: telah kamu nikmati
+  - Fungsi gramatikal: V – 2nd person masculine plural (form X) perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل
+  - Imbuhan: `تُم` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural (form X) perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 4:24:23](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A24%3A23%29)
 
 ## Pertanyaan terbuka
 

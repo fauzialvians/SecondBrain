@@ -3,9 +3,10 @@ type: quran-lexeme
 lemma: "أَذًى"
 root: "[[03 Al-Quran/Akar Kata/Referensi/أذي|أذي]]"
 part_of_speech: "isim (QAC POS N)"
-meaning: "gangguan"
+meaning: "gangguan; kesusahan"
 occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ولا تطع الكافرين - 33-48#Teks ayat|Al-Ahzab 33:48]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وإذا كنت فيهم - 4-102#Teks ayat|An-Nisa 4:102]]"
 cssclasses:
   - arabic-note
 ---
@@ -16,7 +17,7 @@ cssclasses:
 > **Lafaz:** أَذًى
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/أذي|أذي]]
 > **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
-> **Arti ringkas:** gangguan
+> **Arti ringkas:** gangguan; kesusahan
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -42,6 +43,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 33:48:6](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A48%3A6%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وإذا كنت فيهم - 4-102#Teks ayat|An-Nisa 4:102]]
+  - Bentuk ayat: `أَذًى`
+  - Makna pada ayat: kesusahan
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 4:102:46](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A102%3A46%29)
 
 ## Pertanyaan terbuka
 

@@ -3,7 +3,7 @@ type: quran-lexeme
 lemma: "بَرِيء"
 root: "[[03 Al-Quran/Akar Kata/Referensi/برأ|برأ]]"
 part_of_speech: "isim (QAC POS N)"
-meaning: "berlepas diri"
+meaning: "berlepas diri; tidak bersalah"
 occurrences:
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/كمثل الشيطان إذ - 59-16#Teks ayat|Al-Hashr 59:16]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فإن عصوك فقل - 26-216#Teks ayat|Ash-Shu'ara 26:216]]"
@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/وأذان من الله - 9-3#Teks ayat|At-Tawbah 9:3]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قل أي شيء - 6-19#Teks ayat|Al-An'am 6:19]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/فلما رأى الشمس - 6-78#Teks ayat|Al-An'am 6:78]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن يكسب خطيئة - 4-112#Teks ayat|An-Nisa 4:112]]"
 cssclasses:
   - arabic-note
 ---
@@ -24,7 +25,7 @@ cssclasses:
 > **Lafaz:** بَرِيء
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/برأ|برأ]]
 > **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
-> **Arti ringkas:** berlepas diri
+> **Arti ringkas:** berlepas diri; tidak bersalah
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -113,6 +114,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 6:78:15](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A78%3A15%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ومن يكسب خطيئة - 4-112#Teks ayat|An-Nisa 4:112]]
+  - Bentuk ayat: `بَرِيئًا`
+  - Makna pada ayat: orang yang tidak bersalah
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 4:112:9](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A112%3A9%29)
 
 ## Pertanyaan terbuka
 

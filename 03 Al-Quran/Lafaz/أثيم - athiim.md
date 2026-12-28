@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/طعام الأثيم - 44-44#Teks ayat|Ad-Dukhan 44:44]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/ويل لكل أفاك - 45-7#Teks ayat|Al-Jathiyah 45:7]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/تنزل على كل - 26-222#Teks ayat|Ash-Shu'ara 26:222]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ولا تجادل عن - 4-107#Teks ayat|An-Nisa 4:107]]"
 cssclasses:
   - arabic-note
 ---
@@ -77,6 +78,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
   - Sumber: [QAC 26:222:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A222%3A5%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ولا تجادل عن - 4-107#Teks ayat|An-Nisa 4:107]]
+  - Bentuk ayat: `أَثِيمًا`
+  - Makna pada ayat: bergelimang dosa
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 4:107:14](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A107%3A14%29)
 
 ## Pertanyaan terbuka
 

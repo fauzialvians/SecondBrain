@@ -7,6 +7,7 @@ meaning: "musuh"
 occurrences:
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/أولم ير الإنسان - 36-77#Teks ayat|Ya-Sin 36:77]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/خلق الإنسان من - 16-4#Teks ayat|An-Nahl 16:4]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إنا أنزلنا إليك - 4-105#Teks ayat|An-Nisa 4:105]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 16:4:7](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A4%3A7%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إنا أنزلنا إليك - 4-105#Teks ayat|An-Nisa 4:105]]
+  - Bentuk ayat: `خَصِيمًا`
+  - Makna pada ayat: penentang
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 4:105:15](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A105%3A15%29)
 
 ## Pertanyaan terbuka
 

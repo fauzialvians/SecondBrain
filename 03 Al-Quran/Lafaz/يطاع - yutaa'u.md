@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "dipatuhi"
 occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/وأنذرهم يوم الآزفة - 40-18#Teks ayat|Ghafir 40:18]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وما أرسلنا من - 4-64#Teks ayat|An-Nisa 4:64]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,14 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular passive imperfect verb ; فعل مضارع مبني للمجهول
   - Morfologi QAC: `V – 3rd person masculine singular passive imperfect verb ; فعل مضارع مبني للمجهول`
   - Sumber: [QAC 40:18:15](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A18%3A15%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وما أرسلنا من - 4-64#Teks ayat|An-Nisa 4:64]]
+  - Bentuk ayat: `لِيُطَاعَ`
+  - Makna pada ayat: untuk ditaati
+  - Fungsi gramatikal: PRP – prefixed particle of purpose lām ; V – 3rd person masculine singular passive imperfect verb, subjunctive mood ; اللام لام التعليل ; فعل مضارع مبني للمجهول منصوب
+  - Imbuhan: `لِ` (segmen QAC PRP)
+  - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 3rd person masculine singular passive imperfect verb, subjunctive mood ; اللام لام التعليل ; فعل مضارع مبني للمجهول منصوب`
+  - Sumber: [QAC 4:64:6](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A64%3A6%29)
 
 ## Pertanyaan terbuka
 

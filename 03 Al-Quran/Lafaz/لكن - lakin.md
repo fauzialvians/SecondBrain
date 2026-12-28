@@ -57,6 +57,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/لكن الله يشهد - 4-166#Teks ayat|An-Nisa 4:166]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-6#Teks ayat|Al-Ma'idah 5:6]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وأنزلنا إليك الكتاب - 5-48#Teks ayat|Al-Ma'idah 5:48]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/من الذين هادوا - 4-46#Teks ayat|An-Nisa 4:46]]"
 cssclasses:
   - arabic-note
 ---
@@ -495,6 +496,14 @@ cssclasses:
   - Imbuhan: `وَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; AMD – amendment particle ; الواو استئنافية ; حرف استدراك`
   - Sumber: [QAC 5:48:36](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A48%3A36%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/من الذين هادوا - 4-46#Teks ayat|An-Nisa 4:46]]
+  - Bentuk ayat: `وَلَٰكِن`
+  - Makna pada ayat: akan tetapi
+  - Fungsi gramatikal: REM – prefixed resumption particle ; AMD – amendment particle ; الواو استئنافية ; حرف استدراك
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; AMD – amendment particle ; الواو استئنافية ; حرف استدراك`
+  - Sumber: [QAC 4:46:31](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A46%3A31%29)
 
 ## Pertanyaan terbuka
 

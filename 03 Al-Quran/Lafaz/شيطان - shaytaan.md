@@ -53,6 +53,13 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إنما يريد الشيطان - 5-91#Teks ayat|Al-Ma'idah 5:91]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/فلولا إذ جاءهم - 6-43#Teks ayat|Al-An'am 6:43]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وإذا رأيت الذين - 6-68#Teks ayat|Al-An'am 6:68]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/والذين ينفقون أموالهم - 4-38#Teks ayat|An-Nisa 4:38]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-60#Teks ayat|An-Nisa 4:60]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/الذين آمنوا يقاتلون - 4-76#Teks ayat|An-Nisa 4:76]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وإذا جاءهم أمر - 4-83#Teks ayat|An-Nisa 4:83]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إن يدعون من - 4-117#Teks ayat|An-Nisa 4:117]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ولأضلنهم ولأمنينهم ولآمرنهم - 4-119#Teks ayat|An-Nisa 4:119]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يعدهم ويمنيهم وما - 4-120#Teks ayat|An-Nisa 4:120]]"
 cssclasses:
   - arabic-note
 ---
@@ -512,6 +519,70 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `PN – nominative masculine proper noun → Satan ; اسم علم مرفوع`
   - Sumber: [QAC 6:68:16](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A68%3A16%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/والذين ينفقون أموالهم - 4-38#Teks ayat|An-Nisa 4:38]]
+  - Bentuk ayat: `الشَّيْطَانُ`
+  - Makna pada ayat: syaitan
+  - Fungsi gramatikal: PN – nominative masculine proper noun → Satan ; اسم علم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `PN – nominative masculine proper noun → Satan ; اسم علم مرفوع`
+  - Sumber: [QAC 4:38:14](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A38%3A14%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-60#Teks ayat|An-Nisa 4:60]]
+  - Bentuk ayat: `الشَّيْطَانُ`
+  - Makna pada ayat: syaitan
+  - Fungsi gramatikal: PN – nominative masculine proper noun → Satan ; اسم علم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `PN – nominative masculine proper noun → Satan ; اسم علم مرفوع`
+  - Sumber: [QAC 4:60:26](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A60%3A26%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/الذين آمنوا يقاتلون - 4-76#Teks ayat|An-Nisa 4:76]]
+  - Bentuk ayat: `الشَّيْطَانِ ۖ`
+  - Makna pada ayat: syaitan
+  - Fungsi gramatikal: PN – genitive masculine proper noun → Satan ; اسم علم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `PN – genitive masculine proper noun → Satan ; اسم علم مجرور`
+  - Sumber: [QAC 4:76:15](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A76%3A15%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/الذين آمنوا يقاتلون - 4-76#Teks ayat|An-Nisa 4:76]]
+  - Bentuk ayat: `الشَّيْطَانِ`
+  - Makna pada ayat: syaitan
+  - Fungsi gramatikal: PN – genitive masculine proper noun → Satan ; اسم علم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `PN – genitive masculine proper noun → Satan ; اسم علم مجرور`
+  - Sumber: [QAC 4:76:18](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A76%3A18%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وإذا جاءهم أمر - 4-83#Teks ayat|An-Nisa 4:83]]
+  - Bentuk ayat: `الشَّيْطَانَ`
+  - Makna pada ayat: syaitan
+  - Fungsi gramatikal: PN – accusative masculine proper noun → Satan ; اسم علم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `PN – accusative masculine proper noun → Satan ; اسم علم منصوب`
+  - Sumber: [QAC 4:83:28](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A83%3A28%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إن يدعون من - 4-117#Teks ayat|An-Nisa 4:117]]
+  - Bentuk ayat: `شَيْطَانًا`
+  - Makna pada ayat: syaitan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun → Satan ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun → Satan ; اسم منصوب`
+  - Sumber: [QAC 4:117:10](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A117%3A10%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ولأضلنهم ولأمنينهم ولآمرنهم - 4-119#Teks ayat|An-Nisa 4:119]]
+  - Bentuk ayat: `الشَّيْطَانَ`
+  - Makna pada ayat: syaitan
+  - Fungsi gramatikal: PN – accusative masculine proper noun → Satan ; اسم علم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `PN – accusative masculine proper noun → Satan ; اسم علم منصوب`
+  - Sumber: [QAC 4:119:13](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A119%3A13%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يعدهم ويمنيهم وما - 4-120#Teks ayat|An-Nisa 4:120]]
+  - Bentuk ayat: `الشَّيْطَانُ`
+  - Makna pada ayat: syaitan
+  - Fungsi gramatikal: PN – nominative masculine proper noun → Satan ; اسم علم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `PN – nominative masculine proper noun → Satan ; اسم علم مرفوع`
+  - Sumber: [QAC 4:120:5](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A120%3A5%29)
 
 ## Pertanyaan terbuka
 

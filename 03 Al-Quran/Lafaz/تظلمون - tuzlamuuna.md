@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kamu dianiaya/dizalimi"
 occurrences:
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/وأعدوا لهم ما - 8-60#Teks ayat|Al-Anfal 8:60]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-77#Teks ayat|An-Nisa 4:77]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural passive imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مبني للمجهول مجزوم والواو ضمير متصل في محل رفع نائب فاعل`
   - Sumber: [QAC 8:60:33](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A60%3A33%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-77#Teks ayat|An-Nisa 4:77]]
+  - Bentuk ayat: `تُظْلَمُونَ`
+  - Makna pada ayat: kamu dianiaya
+  - Fungsi gramatikal: V – 2nd person masculine plural passive imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مبني للمجهول مجزوم والواو ضمير متصل في محل رفع نائب فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural passive imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مبني للمجهول مجزوم والواو ضمير متصل في محل رفع نائب فاعل`
+  - Sumber: [QAC 4:77:47](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A77%3A47%29)
 
 ## Pertanyaan terbuka
 

@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وقيل للذين اتقوا - 16-30#Teks ayat|An-Nahl 16:30]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/سلام عليكم بما - 13-24#Teks ayat|Ar-Ra'd 13:24]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/وإن تولوا فاعلموا - 8-40#Teks ayat|Al-Anfal 8:40]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إن الله يأمركم - 4-58#Teks ayat|An-Nisa 4:58]]"
 cssclasses:
   - arabic-note
 ---
@@ -153,6 +154,13 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
   - Sumber: [QAC 8:40:9](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A40%3A9%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إن الله يأمركم - 4-58#Teks ayat|An-Nisa 4:58]]
+  - Bentuk ayat: `نِعِمَّا`
+  - Makna pada ayat: sebaik-baiknya
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; REL – relative pronoun ; فعل ماض ; اسم موصول
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; REL – relative pronoun ; فعل ماض ; اسم موصول`
+  - Sumber: [QAC 4:58:18](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A58%3A18%29)
 
 ## Pertanyaan terbuka
 

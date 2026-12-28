@@ -7,6 +7,7 @@ meaning: "perempuan mukmin"
 occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وما كان لمؤمن - 33-36#Teks ayat|Al-Ahzab 33:36]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي إنا - 33-50#Teks ayat|Al-Ahzab 33:50]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وما كان لمؤمن - 4-92#Teks ayat|An-Nisa 4:92]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,30 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative feminine indefinite (form IV) active participle ; اسم منصوب`
   - Sumber: [QAC 33:50:29](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A50%3A29%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وما كان لمؤمن - 4-92#Teks ayat|An-Nisa 4:92]]
+  - Bentuk ayat: `مُّؤْمِنَةٍ`
+  - Makna pada ayat: yang beriman
+  - Fungsi gramatikal: ADJ – genitive feminine indefinite (form IV) active participle ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive feminine indefinite (form IV) active participle ; صفة مجرورة`
+  - Sumber: [QAC 4:92:15](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A92%3A15%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وما كان لمؤمن - 4-92#Teks ayat|An-Nisa 4:92]]
+  - Bentuk ayat: `مُّؤْمِنَةٍ ۖ`
+  - Makna pada ayat: yang beriman
+  - Fungsi gramatikal: ADJ – genitive feminine indefinite (form IV) active participle ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive feminine indefinite (form IV) active participle ; صفة مجرورة`
+  - Sumber: [QAC 4:92:33](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A92%3A33%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وما كان لمؤمن - 4-92#Teks ayat|An-Nisa 4:92]]
+  - Bentuk ayat: `مُّؤْمِنَةٍ ۖ`
+  - Makna pada ayat: yang beriman
+  - Fungsi gramatikal: ADJ – genitive feminine indefinite (form IV) active participle ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive feminine indefinite (form IV) active participle ; صفة مجرورة`
+  - Sumber: [QAC 4:92:47](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A92%3A47%29)
 
 ## Pertanyaan terbuka
 

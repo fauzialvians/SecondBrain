@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/073 Al-Muzzammil/۞ إن ربك يعلم - 73-20#Teks ayat|Al-Muzzammil 73:20]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/ليس على الضعفاء - 9-91#Teks ayat|At-Tawbah 9:91]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-6#Teks ayat|Al-Ma'idah 5:6]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-43#Teks ayat|An-Nisa 4:43]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وإذا كنت فيهم - 4-102#Teks ayat|An-Nisa 4:102]]"
 cssclasses:
   - arabic-note
 ---
@@ -57,6 +59,20 @@ cssclasses:
   - Fungsi gramatikal: N – accusative plural noun ; اسم منصوب
   - Morfologi QAC: `N – accusative plural noun ; اسم منصوب`
   - Sumber: [QAC 5:6:24](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A6%3A24%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-43#Teks ayat|An-Nisa 4:43]]
+  - Bentuk ayat: `مَّرْضَىٰ`
+  - Makna pada ayat: sakit
+  - Fungsi gramatikal: N – accusative plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative plural noun ; اسم منصوب`
+  - Sumber: [QAC 4:43:22](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A43%3A22%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وإذا كنت فيهم - 4-102#Teks ayat|An-Nisa 4:102]]
+  - Bentuk ayat: `مَّرْضَىٰ`
+  - Makna pada ayat: sakit
+  - Fungsi gramatikal: N – accusative plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative plural noun ; اسم منصوب`
+  - Sumber: [QAC 4:102:51](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A102%3A51%29)
 
 ## Pertanyaan terbuka
 

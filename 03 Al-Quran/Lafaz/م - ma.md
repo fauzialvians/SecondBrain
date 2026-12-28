@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/عفا الله عنك - 9-43#Teks ayat|At-Tawbah 9:43]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإذ قالت أمة - 7-164#Teks ayat|Al-A'raf 7:164]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وقالت اليهود والنصارى - 5-18#Teks ayat|Al-Ma'idah 5:18]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-77#Teks ayat|An-Nisa 4:77]]"
 cssclasses:
   - arabic-note
 ---
@@ -140,6 +141,14 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM), `لِ` (huruf jar prefiks)
   - Morfologi QAC: `REM – prefixed resumption particle ; P – prefixed preposition lām ; INTG – interrogative noun ; الفاء استئنافية ; جار ومجرور`
   - Sumber: [QAC 5:18:9](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A18%3A9%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-77#Teks ayat|An-Nisa 4:77]]
+  - Bentuk ayat: `لِمَ`
+  - Makna pada ayat: mengapa
+  - Fungsi gramatikal: P – prefixed preposition lām ; INTG – interrogative noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; INTG – interrogative noun ; جار ومجرور`
+  - Sumber: [QAC 4:77:29](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A77%3A29%29)
 
 ## Pertanyaan terbuka
 

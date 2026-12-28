@@ -24,6 +24,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/والمؤمنون والمؤمنات بعضهم - 9-71#Teks ayat|At-Tawbah 9:71]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/وعد الله المؤمنين - 9-72#Teks ayat|At-Tawbah 9:72]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/اليوم أحل لكم - 5-5#Teks ayat|Al-Ma'idah 5:5]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن لم يستطع - 4-25#Teks ayat|An-Nisa 4:25]]"
 cssclasses:
   - arabic-note
 ---
@@ -211,6 +212,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive feminine plural (form IV) active participle ; اسم مجرور`
   - Sumber: [QAC 5:5:16](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A5%3A16%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ومن لم يستطع - 4-25#Teks ayat|An-Nisa 4:25]]
+  - Bentuk ayat: `الْمُؤْمِنَاتِ`
+  - Makna pada ayat: yang beriman
+  - Fungsi gramatikal: ADJ – accusative feminine plural (form IV) active participle ; صفة منصوبة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – accusative feminine plural (form IV) active participle ; صفة منصوبة`
+  - Sumber: [QAC 4:25:9](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A25%3A9%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ومن لم يستطع - 4-25#Teks ayat|An-Nisa 4:25]]
+  - Bentuk ayat: `الْمُؤْمِنَاتِ ۚ`
+  - Makna pada ayat: yang beriman
+  - Fungsi gramatikal: ADJ – genitive feminine plural (form IV) active participle ; صفة مجرورة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive feminine plural (form IV) active participle ; صفة مجرورة`
+  - Sumber: [QAC 4:25:16](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A25%3A16%29)
 
 ## Pertanyaan terbuka
 

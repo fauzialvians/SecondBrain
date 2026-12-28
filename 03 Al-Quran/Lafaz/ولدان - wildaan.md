@@ -8,6 +8,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/073 Al-Muzzammil/فكيف تتقون إن - 73-17#Teks ayat|Al-Muzzammil 73:17]]"
   - "[[03 Al-Quran/Ayat/076 Al-Insan/۞ ويطوف عليهم ولدان - 76-19#Teks ayat|Al-Insan 76:19]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/يطوف عليهم ولدان - 56-17#Teks ayat|Al-Waqi'ah 56:17]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وما لكم لا - 4-75#Teks ayat|An-Nisa 4:75]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إلا المستضعفين من - 4-98#Teks ayat|An-Nisa 4:98]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ويستفتونك في النساء - 4-127#Teks ayat|An-Nisa 4:127]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +62,30 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine plural indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 56:17:3](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A17%3A3%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وما لكم لا - 4-75#Teks ayat|An-Nisa 4:75]]
+  - Bentuk ayat: `وَالْوِلْدَانِ`
+  - Makna pada ayat: dan anak-anak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 4:75:12](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A75%3A12%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إلا المستضعفين من - 4-98#Teks ayat|An-Nisa 4:98]]
+  - Bentuk ayat: `وَالْوِلْدَانِ`
+  - Makna pada ayat: dan anak-anak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 4:98:6](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A98%3A6%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ويستفتونك في النساء - 4-127#Teks ayat|An-Nisa 4:127]]
+  - Bentuk ayat: `الْوِلْدَانِ`
+  - Makna pada ayat: anak-anak
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 4:127:27](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A127%3A27%29)
 
 ## Pertanyaan terbuka
 

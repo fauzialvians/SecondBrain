@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kuasa"
 occurrences:
   - "[[03 Al-Quran/Ayat/058 Al-Mujadila/فمن لم يجد - 58-4#Teks ayat|Al-Mujadila 58:4]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن لم يستطع - 4-25#Teks ayat|An-Nisa 4:25]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form X) imperfect verb, jussive mood ; فعل مضارع مجزوم
   - Morfologi QAC: `V – 3rd person masculine singular (form X) imperfect verb, jussive mood ; فعل مضارع مجزوم`
   - Sumber: [QAC 58:4:13](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A4%3A13%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ومن لم يستطع - 4-25#Teks ayat|An-Nisa 4:25]]
+  - Bentuk ayat: `يَسْتَطِعْ`
+  - Makna pada ayat: cukup
+  - Fungsi gramatikal: V – 3rd person masculine singular (form X) imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 3rd person masculine singular (form X) imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 4:25:3](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A25%3A3%29)
 
 ## Pertanyaan terbuka
 

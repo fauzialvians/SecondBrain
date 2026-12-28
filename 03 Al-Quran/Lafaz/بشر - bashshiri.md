@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/أكان للناس عجبا - 10-2#Teks ayat|Yunus 10:2]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/وأوحينا إلى موسى - 10-87#Teks ayat|Yunus 10:87]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/وأذان من الله - 9-3#Teks ayat|At-Tawbah 9:3]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/بشر المنافقين بأن - 4-138#Teks ayat|An-Nisa 4:138]]"
 cssclasses:
   - arabic-note
 ---
@@ -104,6 +105,13 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form II) imperative verb ; الواو عاطفة ; فعل أمر`
   - Sumber: [QAC 9:3:28](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A3%3A28%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/بشر المنافقين بأن - 4-138#Teks ayat|An-Nisa 4:138]]
+  - Bentuk ayat: `بَشِّرِ`
+  - Makna pada ayat: kabarkanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular (form II) imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular (form II) imperative verb ; فعل أمر`
+  - Sumber: [QAC 4:138:1](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A138%3A1%29)
 
 ## Pertanyaan terbuka
 

@@ -3,9 +3,11 @@ type: quran-lexeme
 lemma: "أَقْرَبِين"
 root: "[[03 Al-Quran/Akar Kata/Referensi/قرب|قرب]]"
 part_of_speech: "sifat (QAC POS ADJ)"
-meaning: "yang terdekat"
+meaning: "yang terdekat; kerabat"
 occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وأنذر عشيرتك الأقربين - 26-214#Teks ayat|Ash-Shu'ara 26:214]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ولكل جعلنا موالي - 4-33#Teks ayat|An-Nisa 4:33]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-135#Teks ayat|An-Nisa 4:135]]"
 cssclasses:
   - arabic-note
 ---
@@ -16,7 +18,7 @@ cssclasses:
 > **Lafaz:** أَقْرَبِين
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/قرب|قرب]]
 > **Kedudukan:** <span class="pos-isim">sifat (QAC POS ADJ)</span>
-> **Arti ringkas:** yang terdekat
+> **Arti ringkas:** yang terdekat; kerabat
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -40,6 +42,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `ADJ – accusative masculine plural adjective ; صفة منصوبة`
   - Sumber: [QAC 26:214:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A214%3A3%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ولكل جعلنا موالي - 4-33#Teks ayat|An-Nisa 4:33]]
+  - Bentuk ayat: `وَالْأَقْرَبُونَ ۚ`
+  - Makna pada ayat: dan kerabat
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 4:33:7](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A33%3A7%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-135#Teks ayat|An-Nisa 4:135]]
+  - Bentuk ayat: `وَالْأَقْرَبِينَ ۚ`
+  - Makna pada ayat: dan kaum kerabat
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 4:135:14](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A135%3A14%29)
 
 ## Pertanyaan terbuka
 

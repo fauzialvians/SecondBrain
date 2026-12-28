@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/ذلك جزاؤهم جهنم - 18-106#Teks ayat|Al-Kahf 18:106]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/قال اذهب فمن - 17-63#Teks ayat|Al-Isra 17:63]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/ذلك جزاؤهم بأنهم - 17-98#Teks ayat|Al-Isra 17:98]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن يقتل مؤمنا - 4-93#Teks ayat|An-Nisa 4:93]]"
 cssclasses:
   - arabic-note
 ---
@@ -72,6 +73,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 17:98:2](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A98%3A2%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ومن يقتل مؤمنا - 4-93#Teks ayat|An-Nisa 4:93]]
+  - Bentuk ayat: `فَجَزَاؤُهُ`
+  - Makna pada ayat: maka balasannya
+  - Fungsi gramatikal: RSLT – prefixed result particle ; N – nominative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; الفاء واقعة في جواب الشرط ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `فَ` (segmen QAC RSLT), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `RSLT – prefixed result particle ; N – nominative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; الفاء واقعة في جواب الشرط ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 4:93:5](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A93%3A5%29)
 
 ## Pertanyaan terbuka
 

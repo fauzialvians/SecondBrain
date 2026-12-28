@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "malas"
 occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/وما منعهم أن - 9-54#Teks ayat|At-Tawbah 9:54]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إن المنافقين يخادعون - 4-142#Teks ayat|An-Nisa 4:142]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative noun ; اسم مرفوع`
   - Sumber: [QAC 9:54:17](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A54%3A17%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إن المنافقين يخادعون - 4-142#Teks ayat|An-Nisa 4:142]]
+  - Bentuk ayat: `كُسَالَىٰ`
+  - Makna pada ayat: malas
+  - Fungsi gramatikal: N – accusative noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative noun ; اسم منصوب`
+  - Sumber: [QAC 4:142:12](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A142%3A12%29)
 
 ## Pertanyaan terbuka
 

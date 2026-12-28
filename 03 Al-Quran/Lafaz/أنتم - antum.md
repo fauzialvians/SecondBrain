@@ -104,6 +104,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وما قدروا الله - 6-91#Teks ayat|Al-An'am 6:91]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-1#Teks ayat|Al-Ma'idah 5:1]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وقالت اليهود والنصارى - 5-18#Teks ayat|Al-Ma'idah 5:18]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-43#Teks ayat|An-Nisa 4:43]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ها أنتم هؤلاء جادلتم - 4-109#Teks ayat|An-Nisa 4:109]]"
 cssclasses:
   - arabic-note
 ---
@@ -874,6 +876,22 @@ cssclasses:
   - Fungsi gramatikal: PRON – 2nd person masculine plural personal pronoun ; ضمير منفصل
   - Morfologi QAC: `PRON – 2nd person masculine plural personal pronoun ; ضمير منفصل`
   - Sumber: [QAC 5:18:13](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A18%3A13%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-43#Teks ayat|An-Nisa 4:43]]
+  - Bentuk ayat: `وَأَنتُمْ`
+  - Makna pada ayat: dan kalian
+  - Fungsi gramatikal: CIRC – prefixed circumstantial particle ; PRON – 2nd person masculine plural personal pronoun ; الواو حالية ; ضمير منفصل
+  - Imbuhan: `وَ` (segmen QAC CIRC)
+  - Morfologi QAC: `CIRC – prefixed circumstantial particle ; PRON – 2nd person masculine plural personal pronoun ; الواو حالية ; ضمير منفصل`
+  - Sumber: [QAC 4:43:7](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A43%3A7%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ها أنتم هؤلاء جادلتم - 4-109#Teks ayat|An-Nisa 4:109]]
+  - Bentuk ayat: `هَا أَنتُمْ`
+  - Makna pada ayat: itulah kamu
+  - Fungsi gramatikal: VOC – prefixed vocative particle ha ; PRON – 2nd person masculine plural personal pronoun ; أداة نداء ; ضمير منفصل
+  - Imbuhan: `هَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ha ; PRON – 2nd person masculine plural personal pronoun ; أداة نداء ; ضمير منفصل`
+  - Sumber: [QAC 4:109:1](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A109%3A1%29)
 
 ## Pertanyaan terbuka
 

@@ -38,6 +38,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-51#Teks ayat|Al-Ma'idah 5:51]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-57#Teks ayat|Al-Ma'idah 5:57]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ولو كانوا يؤمنون - 5-81#Teks ayat|Al-Ma'idah 5:81]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/الذين آمنوا يقاتلون - 4-76#Teks ayat|An-Nisa 4:76]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ودوا لو تكفرون - 4-89#Teks ayat|An-Nisa 4:89]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/الذين يتخذون الكافرين - 4-139#Teks ayat|An-Nisa 4:139]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-144#Teks ayat|An-Nisa 4:144]]"
 cssclasses:
   - arabic-note
 ---
@@ -323,11 +327,41 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
   - Sumber: [QAC 5:81:11](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A81%3A11%29)
 
+- [[03 Al-Quran/Ayat/004 An-Nisa/الذين آمنوا يقاتلون - 4-76#Teks ayat|An-Nisa 4:76]]
+  - Bentuk ayat: `أَوْلِيَاءَ`
+  - Makna pada ayat: kawan-kawan
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 4:76:14](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A76%3A14%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ودوا لو تكفرون - 4-89#Teks ayat|An-Nisa 4:89]]
+  - Bentuk ayat: `أَوْلِيَاءَ`
+  - Makna pada ayat: pemimpin
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 4:89:11](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A89%3A11%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/الذين يتخذون الكافرين - 4-139#Teks ayat|An-Nisa 4:139]]
+  - Bentuk ayat: `أَوْلِيَاءَ`
+  - Makna pada ayat: pelindung/penolong
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 4:139:4](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A139%3A4%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-144#Teks ayat|An-Nisa 4:144]]
+  - Bentuk ayat: `أَوْلِيَاءَ`
+  - Makna pada ayat: pelindung
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 4:144:7](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A144%3A7%29)
+
 ## Pertanyaan terbuka
 
 - Gloss Quran.com untuk `أَوْلِيَاءَ` (5:51:8) adalah “pemimpin”, sedangkan terjemahan Kemenag memakai “teman setia”. Perlu dibandingkan dengan rujukan leksikal.
 - Gloss Quran.com untuk `أَوْلِيَاءَ` (5:57:18) adalah “pemimpin”, sedangkan terjemahan Kemenag memakai “teman setia”. Perlu dibandingkan dengan rujukan leksikal.
 - Gloss Quran.com untuk `أَوْلِيَاءَ` (5:81:11) adalah “pemimpin”, sedangkan terjemahan Kemenag memakai “sekutu”. Perlu dibandingkan dengan rujukan leksikal.
+- Gloss Quran.com untuk `أَوْلِيَاءَ` (4:89:11) adalah “pemimpin”, sedangkan terjemahan Kemenag memakai “teman setia”. Perlu dibandingkan dengan rujukan leksikal.
+- Gloss Quran.com untuk `أَوْلِيَاءَ` (4:144:7) adalah “pelindung”, sedangkan terjemahan Kemenag memakai “teman setia”. Perlu dibandingkan dengan rujukan leksikal.
 
 ## Tautan
 

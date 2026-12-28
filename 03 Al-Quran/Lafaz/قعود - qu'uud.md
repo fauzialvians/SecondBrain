@@ -7,6 +7,7 @@ meaning: "duduk"
 occurrences:
   - "[[03 Al-Quran/Ayat/085 Al-Buruj/إذ هم عليها - 85-6#Teks ayat|Al-Buruj 85:6]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/فإن رجعك الله - 9-83#Teks ayat|At-Tawbah 9:83]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/فإذا قضيتم الصلاة - 4-103#Teks ayat|An-Nisa 4:103]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,15 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive verbal noun ; جار ومجرور`
   - Sumber: [QAC 9:83:20](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A83%3A20%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/فإذا قضيتم الصلاة - 4-103#Teks ayat|An-Nisa 4:103]]
+  - Bentuk ayat: `وَقُعُودًا`
+  - Makna pada ayat: dan di waktu duduk
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative indefinite verbal noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative indefinite verbal noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 4:103:7](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A103%3A7%29)
 
 ## Pertanyaan terbuka
 

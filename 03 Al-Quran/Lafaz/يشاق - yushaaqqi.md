@@ -7,6 +7,7 @@ meaning: "menentang"
 occurrences:
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/ذلك بأنهم شاقوا - 59-4#Teks ayat|Al-Hashr 59:4]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/ذلك بأنهم شاقوا - 8-13#Teks ayat|Al-Anfal 8:13]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن يشاقق الرسول - 4-115#Teks ayat|An-Nisa 4:115]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form III) imperfect verb, jussive mood ; فعل مضارع مجزوم
   - Morfologi QAC: `V – 3rd person masculine singular (form III) imperfect verb, jussive mood ; فعل مضارع مجزوم`
   - Sumber: [QAC 8:13:7](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A13%3A7%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ومن يشاقق الرسول - 4-115#Teks ayat|An-Nisa 4:115]]
+  - Bentuk ayat: `يُشَاقِقِ`
+  - Makna pada ayat: menentang
+  - Fungsi gramatikal: V – 3rd person masculine singular (form III) imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 3rd person masculine singular (form III) imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 4:115:2](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A115%3A2%29)
 
 ## Pertanyaan terbuka
 

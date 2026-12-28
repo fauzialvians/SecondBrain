@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/إنما ينهاكم الله - 60-9#Teks ayat|Al-Mumtahanah 60:9]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/وما لكم ألا - 57-10#Teks ayat|Al-Hadid 57:10]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يحسبون الأحزاب لم - 33-20#Teks ayat|Al-Ahzab 33:20]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إلا الذين يصلون - 4-90#Teks ayat|An-Nisa 4:90]]"
 cssclasses:
   - arabic-note
 ---
@@ -60,6 +61,15 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form III) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 33:20:21](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A20%3A21%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إلا الذين يصلون - 4-90#Teks ayat|An-Nisa 4:90]]
+  - Bentuk ayat: `فَلَقَاتَلُوكُمْ ۚ`
+  - Makna pada ayat: maka pasti mereka memerangi kamu
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; EMPH – emphatic prefix lām ; V – 3rd person masculine plural (form III) perfect verb ; PRON – subject pronoun ; PRON – 2nd person masculine plural object pronoun ; الفاء عاطفة ; اللام لام التوكيد ; فعل ماض والواو ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (partikel penghubung prefiks), `لَ` (penanda taukid), `و` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; EMPH – emphatic prefix lām ; V – 3rd person masculine plural (form III) perfect verb ; PRON – subject pronoun ; PRON – 2nd person masculine plural object pronoun ; الفاء عاطفة ; اللام لام التوكيد ; فعل ماض والواو ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 4:90:23](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A90%3A23%29)
 
 ## Pertanyaan terbuka
 

@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/بل الذين كفروا - 38-2#Teks ayat|Sad 38:2]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ليجعل ما يلقي - 22-53#Teks ayat|Al-Hajj 22:53]]"
   - "[[03 Al-Quran/Ayat/011 Hud/ويا قوم لا يجرمنكم - 11-89#Teks ayat|Hud 11:89]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وإن خفتم شقاق - 4-35#Teks ayat|An-Nisa 4:35]]"
 cssclasses:
   - arabic-note
 ---
@@ -69,6 +70,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative (form III) verbal noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 11:89:4](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A89%3A4%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وإن خفتم شقاق - 4-35#Teks ayat|An-Nisa 4:35]]
+  - Bentuk ayat: `شِقَاقَ`
+  - Makna pada ayat: (adanya)perpecahan
+  - Fungsi gramatikal: N – accusative masculine (form III) verbal noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine (form III) verbal noun ; اسم منصوب`
+  - Sumber: [QAC 4:35:3](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A35%3A3%29)
 
 ## Pertanyaan terbuka
 

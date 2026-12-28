@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "ia mengajukan gugatan"
 occurrences:
   - "[[03 Al-Quran/Ayat/058 Al-Mujadila/قد سمع الله - 58-1#Teks ayat|Al-Mujadila 58:1]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ولا تجادل عن - 4-107#Teks ayat|An-Nisa 4:107]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 2nd person masculine singular (form III) imperfect verb ; PRON – 2nd person masculine singular object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 58:1:6](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A1%3A6%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ولا تجادل عن - 4-107#Teks ayat|An-Nisa 4:107]]
+  - Bentuk ayat: `تُجَادِلْ`
+  - Makna pada ayat: kamu berdebat
+  - Fungsi gramatikal: V – 2nd person masculine singular (form III) imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 2nd person masculine singular (form III) imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 4:107:2](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A107%3A2%29)
 
 ## Pertanyaan terbuka
 

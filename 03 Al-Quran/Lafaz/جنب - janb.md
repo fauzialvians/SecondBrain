@@ -3,10 +3,11 @@ type: quran-lexeme
 lemma: "جَنب"
 root: "[[03 Al-Quran/Akar Kata/Referensi/جنب|جنب]]"
 part_of_speech: "isim (QAC POS N)"
-meaning: "sisi"
+meaning: "sisi; (teman) sejawat"
 occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/أن تقول نفس - 39-56#Teks ayat|Az-Zumar 39:56]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/وإذا مس الإنسان - 10-12#Teks ayat|Yunus 10:12]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/واعبدوا الله ولا - 4-36#Teks ayat|An-Nisa 4:36]]"
 cssclasses:
   - arabic-note
 ---
@@ -17,7 +18,7 @@ cssclasses:
 > **Lafaz:** جَنب
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/جنب|جنب]]
 > **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
-> **Arti ringkas:** sisi
+> **Arti ringkas:** sisi; (teman) sejawat
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -49,6 +50,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 10:12:6](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A12%3A6%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/واعبدوا الله ولا - 4-36#Teks ayat|An-Nisa 4:36]]
+  - Bentuk ayat: `بِالْجَنبِ`
+  - Makna pada ayat: sejawat
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 4:36:19](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A36%3A19%29)
 
 ## Pertanyaan terbuka
 

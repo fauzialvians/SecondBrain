@@ -7,6 +7,7 @@ meaning: "berniat/menuju"
 occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/كذبت قبلهم قوم - 40-5#Teks ayat|Ghafir 40:5]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/ولقد همت به - 12-24#Teks ayat|Yusuf 12:24]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ولولا فضل الله - 4-113#Teks ayat|An-Nisa 4:113]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,15 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 12:24:2](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A24%3A2%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ولولا فضل الله - 4-113#Teks ayat|An-Nisa 4:113]]
+  - Bentuk ayat: `لَهَمَّت`
+  - Makna pada ayat: tentulah bermaksud
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; V – 3rd person feminine singular perfect verb ; اللام لام التوكيد ; فعل ماض
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 3rd person feminine singular perfect verb ; اللام لام التوكيد ; فعل ماض`
+  - Sumber: [QAC 4:113:6](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A113%3A6%29)
 
 ## Pertanyaan terbuka
 

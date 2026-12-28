@@ -3,7 +3,7 @@ type: quran-lexeme
 lemma: "امْرَأَت"
 root: "[[03 Al-Quran/Akar Kata/Referensi/مرأ|مرأ]]"
 part_of_speech: "isim feminin tunggal"
-meaning: "istri"
+meaning: "istri; perempuan"
 occurrences:
   - "[[03 Al-Quran/Ayat/111 Al-Masad/وامرأته حمالة الحطب - 111-4#Teks ayat|Al-Masad 111:4]]"
   - "[[03 Al-Quran/Ayat/066 At-Tahrim/ضرب الله مثلا - 66-10#Teks ayat|At-Tahrim 66:10]]"
@@ -24,6 +24,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/وقال نسوة في - 12-30#Teks ayat|Yusuf 12:30]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/قال ما خطبكن - 12-51#Teks ayat|Yusuf 12:51]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فأنجيناه وأهله إلا - 7-83#Teks ayat|Al-A'raf 7:83]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وإن امرأة خافت - 4-128#Teks ayat|An-Nisa 4:128]]"
 cssclasses:
   - arabic-note
 ---
@@ -34,7 +35,7 @@ cssclasses:
 > **Lafaz:** امْرَأَت
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/مرأ|مرأ]]
 > **Kedudukan:** <span class="pos-isim">isim feminin tunggal</span>
-> **Arti ringkas:** istri
+> **Arti ringkas:** istri; perempuan
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -220,6 +221,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative feminine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 7:83:4](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A83%3A4%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وإن امرأة خافت - 4-128#Teks ayat|An-Nisa 4:128]]
+  - Bentuk ayat: `امْرَأَةٌ`
+  - Makna pada ayat: seorang wanita
+  - Fungsi gramatikal: N – nominative feminine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative feminine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 4:128:2](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A128%3A2%29)
 
 ## Pertanyaan terbuka
 

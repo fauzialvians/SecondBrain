@@ -12,6 +12,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وإما تعرضن عنهم - 17-28#Teks ayat|Al-Isra 17:28]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/أنزل من السماء - 13-17#Teks ayat|Ar-Ra'd 13:17]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/والذين صبروا ابتغاء - 13-22#Teks ayat|Ar-Ra'd 13:22]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ولا تهنوا في - 4-104#Teks ayat|An-Nisa 4:104]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/لا خير في - 4-114#Teks ayat|An-Nisa 4:114]]"
 cssclasses:
   - arabic-note
 ---
@@ -91,6 +93,20 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine (form VIII) verbal noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine (form VIII) verbal noun ; اسم منصوب`
   - Sumber: [QAC 13:22:3](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A22%3A3%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ولا تهنوا في - 4-104#Teks ayat|An-Nisa 4:104]]
+  - Bentuk ayat: `ابْتِغَاءِ`
+  - Makna pada ayat: mencari/mengejar
+  - Fungsi gramatikal: N – genitive masculine (form VIII) verbal noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine (form VIII) verbal noun ; اسم مجرور`
+  - Sumber: [QAC 4:104:4](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A104%3A4%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/لا خير في - 4-114#Teks ayat|An-Nisa 4:114]]
+  - Bentuk ayat: `ابْتِغَاءَ`
+  - Makna pada ayat: (karena) mencari
+  - Fungsi gramatikal: N – accusative masculine (form VIII) verbal noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine (form VIII) verbal noun ; اسم منصوب`
+  - Sumber: [QAC 4:114:20](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A114%3A20%29)
 
 ## Pertanyaan terbuka
 
