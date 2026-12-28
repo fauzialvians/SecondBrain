@@ -268,6 +268,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن يعمل سوءا - 4-110#Teks ayat|An-Nisa 4:110]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن يكسب خطيئة - 4-112#Teks ayat|An-Nisa 4:112]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/إن الذين آمنوا - 4-137#Teks ayat|An-Nisa 4:137]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/لن يضروكم إلا - 3-111#Teks ayat|Ali 'Imran 3:111]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ولقد صدقكم الله - 3-152#Teks ayat|Ali 'Imran 3:152]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ثم أنزل عليكم - 3-154#Teks ayat|Ali 'Imran 3:154]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وما كان لنبي - 3-161#Teks ayat|Ali 'Imran 3:161]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/متاع قليل ثم - 3-197#Teks ayat|Ali 'Imran 3:197]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إنما التوبة على - 4-17#Teks ayat|An-Nisa 4:17]]"
 cssclasses:
   - arabic-note
 ---
@@ -2390,6 +2396,48 @@ cssclasses:
   - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
   - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
   - Sumber: [QAC 4:137:10](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A137%3A10%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/لن يضروكم إلا - 3-111#Teks ayat|Ali 'Imran 3:111]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 3:111:9](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A111%3A9%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ولقد صدقكم الله - 3-152#Teks ayat|Ali 'Imran 3:152]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 3:152:29](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A152%3A29%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ثم أنزل عليكم - 3-154#Teks ayat|Ali 'Imran 3:154]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 3:154:1](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A154%3A1%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وما كان لنبي - 3-161#Teks ayat|Ali 'Imran 3:161]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 3:161:13](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A161%3A13%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/متاع قليل ثم - 3-197#Teks ayat|Ali 'Imran 3:197]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 3:197:3](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A197%3A3%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إنما التوبة على - 4-17#Teks ayat|An-Nisa 4:17]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 4:17:9](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A17%3A9%29)
 
 ## Pertanyaan terbuka
 

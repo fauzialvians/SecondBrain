@@ -45,6 +45,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذا قيل لهم - 5-104#Teks ayat|Al-Ma'idah 5:104]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/وإذا قيل لهم - 4-61#Teks ayat|An-Nisa 4:61]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-77#Teks ayat|An-Nisa 4:77]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وليعلم الذين نافقوا - 3-167#Teks ayat|Ali 'Imran 3:167]]"
 cssclasses:
   - arabic-note
 ---
@@ -380,6 +381,14 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular passive perfect verb ; فعل ماض مبني للمجهول
   - Morfologi QAC: `V – 3rd person masculine singular passive perfect verb ; فعل ماض مبني للمجهول`
   - Sumber: [QAC 4:77:5](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A77%3A5%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وليعلم الذين نافقوا - 3-167#Teks ayat|Ali 'Imran 3:167]]
+  - Bentuk ayat: `وَقِيلَ`
+  - Makna pada ayat: dan dikatakan
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular passive perfect verb ; الواو استئنافية ; فعل ماض مبني للمجهول
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular passive perfect verb ; الواو استئنافية ; فعل ماض مبني للمجهول`
+  - Sumber: [QAC 3:167:4](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A167%3A4%29)
 
 ## Pertanyaan terbuka
 

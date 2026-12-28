@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "menjadi putih"
 occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/وتولى عنهم وقال - 12-84#Teks ayat|Yusuf 12:84]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وأما الذين ابيضت - 3-107#Teks ayat|Ali 'Imran 3:107]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person feminine singular (form IX) perfect verb ; الواو عاطفة ; فعل ماض`
   - Sumber: [QAC 12:84:7](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A84%3A7%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وأما الذين ابيضت - 3-107#Teks ayat|Ali 'Imran 3:107]]
+  - Bentuk ayat: `ابْيَضَّتْ`
+  - Makna pada ayat: menjadi putih (berseri)
+  - Fungsi gramatikal: V – 3rd person feminine singular (form IX) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular (form IX) perfect verb ; فعل ماض`
+  - Sumber: [QAC 3:107:3](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A107%3A3%29)
 
 ## Pertanyaan terbuka
 

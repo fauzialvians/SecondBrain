@@ -33,6 +33,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ونزعنا ما في - 7-43#Teks ayat|Al-A'raf 7:43]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/واذكروا نعمة الله - 5-7#Teks ayat|Al-Ma'idah 5:7]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/إلا الذين يصلون - 4-90#Teks ayat|An-Nisa 4:90]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/يا أيها الذين آمنوا - 3-118#Teks ayat|Ali 'Imran 3:118]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ها أنتم أولاء تحبونهم - 3-119#Teks ayat|Ali 'Imran 3:119]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ثم أنزل عليكم - 3-154#Teks ayat|Ali 'Imran 3:154]]"
 cssclasses:
   - arabic-note
 ---
@@ -300,6 +303,40 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 4:90:12](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A90%3A12%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/يا أيها الذين آمنوا - 3-118#Teks ayat|Ali 'Imran 3:118]]
+  - Bentuk ayat: `صُدُورُهُمْ`
+  - Makna pada ayat: dada/hati mereka
+  - Fungsi gramatikal: N – nominative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 3:118:22](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A118%3A22%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ها أنتم أولاء تحبونهم - 3-119#Teks ayat|Ali 'Imran 3:119]]
+  - Bentuk ayat: `الصُّدُورِ`
+  - Makna pada ayat: dada/hati
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 3:119:27](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A119%3A27%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ثم أنزل عليكم - 3-154#Teks ayat|Ali 'Imran 3:154]]
+  - Bentuk ayat: `صُدُورِكُمْ`
+  - Makna pada ayat: dada kamu
+  - Fungsi gramatikal: N – genitive masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 3:154:67](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A154%3A67%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ثم أنزل عليكم - 3-154#Teks ayat|Ali 'Imran 3:154]]
+  - Bentuk ayat: `الصُّدُورِ`
+  - Makna pada ayat: dada/hati
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 3:154:75](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A154%3A75%29)
 
 ## Pertanyaan terbuka
 

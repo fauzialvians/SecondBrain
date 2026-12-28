@@ -7,6 +7,7 @@ meaning: "berbalik/kembali"
 occurrences:
   - "[[03 Al-Quran/Ayat/067 Al-Mulk/ثم ارجع البصر - 67-4#Teks ayat|Al-Mulk 67:4]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/بل ظننتم أن - 48-12#Teks ayat|Al-Fath 48:12]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وما محمد إلا - 3-144#Teks ayat|Ali 'Imran 3:144]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form VII) imperfect verb, subjunctive mood ; فعل مضارع منصوب
   - Morfologi QAC: `V – 3rd person masculine singular (form VII) imperfect verb, subjunctive mood ; فعل مضارع منصوب`
   - Sumber: [QAC 48:12:5](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A12%3A5%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وما محمد إلا - 3-144#Teks ayat|Ali 'Imran 3:144]]
+  - Bentuk ayat: `يَنقَلِبْ`
+  - Makna pada ayat: (ia) berbalik
+  - Fungsi gramatikal: V – 3rd person masculine singular (form VII) imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 3rd person masculine singular (form VII) imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 3:144:18](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A144%3A18%29)
 
 ## Pertanyaan terbuka
 

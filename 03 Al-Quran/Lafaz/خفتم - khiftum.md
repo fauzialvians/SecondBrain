@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-28#Teks ayat|At-Tawbah 9:28]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/وإن خفتم شقاق - 4-35#Teks ayat|An-Nisa 4:35]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/وإذا ضربتم في - 4-101#Teks ayat|An-Nisa 4:101]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وإن خفتم ألا - 4-3#Teks ayat|An-Nisa 4:3]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,22 @@ cssclasses:
   - Imbuhan: `تُمْ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 4:101:13](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A101%3A13%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وإن خفتم ألا - 4-3#Teks ayat|An-Nisa 4:3]]
+  - Bentuk ayat: `خِفْتُمْ`
+  - Makna pada ayat: kamu takut
+  - Fungsi gramatikal: V – 2nd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل
+  - Imbuhan: `تُمْ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 4:3:2](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A3%3A2%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وإن خفتم ألا - 4-3#Teks ayat|An-Nisa 4:3]]
+  - Bentuk ayat: `خِفْتُمْ`
+  - Makna pada ayat: kamu takut
+  - Fungsi gramatikal: V – 2nd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل
+  - Imbuhan: `تُمْ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 4:3:17](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A3%3A17%29)
 
 ## Pertanyaan terbuka
 

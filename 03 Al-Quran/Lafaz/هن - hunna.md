@@ -15,6 +15,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/فلما سمعت بمكرهن - 12-31#Teks ayat|Yusuf 12:31]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/ثم يأتي من - 12-48#Teks ayat|Yusuf 12:48]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ويستفتونك في النساء - 4-127#Teks ayat|An-Nisa 4:127]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يوصيكم الله في - 4-11#Teks ayat|An-Nisa 4:11]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ولكم نصف ما - 4-12#Teks ayat|An-Nisa 4:12]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/واللاتي يأتين الفاحشة - 4-15#Teks ayat|An-Nisa 4:15]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/حرمت عليكم أمهاتكم - 4-23#Teks ayat|An-Nisa 4:23]]"
 cssclasses:
   - arabic-note
 ---
@@ -133,6 +137,70 @@ cssclasses:
   - Imbuhan: `لَ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person feminine plural personal pronoun ; جار ومجرور`
   - Sumber: [QAC 4:127:21](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A127%3A21%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يوصيكم الله في - 4-11#Teks ayat|An-Nisa 4:11]]
+  - Bentuk ayat: `فَلَهُنَّ`
+  - Makna pada ayat: maka bagi mereka
+  - Fungsi gramatikal: RSLT – prefixed result particle ; P – prefixed preposition lām ; PRON – 3rd person feminine plural personal pronoun ; الفاء واقعة في جواب الشرط ; جار ومجرور
+  - Imbuhan: `فَ` (segmen QAC RSLT), `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `RSLT – prefixed result particle ; P – prefixed preposition lām ; PRON – 3rd person feminine plural personal pronoun ; الفاء واقعة في جواب الشرط ; جار ومجرور`
+  - Sumber: [QAC 4:11:14](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A11%3A14%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ولكم نصف ما - 4-12#Teks ayat|An-Nisa 4:12]]
+  - Bentuk ayat: `لَّهُنَّ`
+  - Makna pada ayat: bagi mereka
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person feminine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَّ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person feminine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 4:12:9](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A12%3A9%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ولكم نصف ما - 4-12#Teks ayat|An-Nisa 4:12]]
+  - Bentuk ayat: `لَهُنَّ`
+  - Makna pada ayat: bagi mereka
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person feminine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person feminine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 4:12:13](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A12%3A13%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ولكم نصف ما - 4-12#Teks ayat|An-Nisa 4:12]]
+  - Bentuk ayat: `وَلَهُنَّ`
+  - Makna pada ayat: dan bagi mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; P – prefixed preposition lām ; PRON – 3rd person feminine plural personal pronoun ; الواو عاطفة ; جار ومجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – prefixed preposition lām ; PRON – 3rd person feminine plural personal pronoun ; الواو عاطفة ; جار ومجرور`
+  - Sumber: [QAC 4:12:26](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A12%3A26%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ولكم نصف ما - 4-12#Teks ayat|An-Nisa 4:12]]
+  - Bentuk ayat: `فَلَهُنَّ`
+  - Makna pada ayat: maka bagi mereka
+  - Fungsi gramatikal: RSLT – prefixed result particle ; P – prefixed preposition lām ; PRON – 3rd person feminine plural personal pronoun ; الفاء واقعة في جواب الشرط ; جار ومجرور
+  - Imbuhan: `فَ` (segmen QAC RSLT), `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `RSLT – prefixed result particle ; P – prefixed preposition lām ; PRON – 3rd person feminine plural personal pronoun ; الفاء واقعة في جواب الشرط ; جار ومجرور`
+  - Sumber: [QAC 4:12:39](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A12%3A39%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/واللاتي يأتين الفاحشة - 4-15#Teks ayat|An-Nisa 4:15]]
+  - Bentuk ayat: `لَهُنَّ`
+  - Makna pada ayat: bagi/kepada mereka
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person feminine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person feminine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 4:15:21](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A15%3A21%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/حرمت عليكم أمهاتكم - 4-23#Teks ayat|An-Nisa 4:23]]
+  - Bentuk ayat: `بِهِنَّ`
+  - Makna pada ayat: dengan mereka
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person feminine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person feminine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 4:23:28](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A23%3A28%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/حرمت عليكم أمهاتكم - 4-23#Teks ayat|An-Nisa 4:23]]
+  - Bentuk ayat: `بِهِنَّ`
+  - Makna pada ayat: dengan mereka
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person feminine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person feminine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 4:23:33](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A23%3A33%29)
 
 ## Pertanyaan terbuka
 

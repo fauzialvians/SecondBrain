@@ -10,6 +10,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/اشتروا بآيات الله - 9-9#Teks ayat|At-Tawbah 9:9]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-106#Teks ayat|Al-Ma'idah 5:106]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إنا أنزلنا التوراة - 5-44#Teks ayat|Al-Ma'idah 5:44]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وإذ أخذ الله - 3-187#Teks ayat|Ali 'Imran 3:187]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وإن من أهل - 3-199#Teks ayat|Ali 'Imran 3:199]]"
 cssclasses:
   - arabic-note
 ---
@@ -77,6 +79,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 5:44:31](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A44%3A31%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وإذ أخذ الله - 3-187#Teks ayat|Ali 'Imran 3:187]]
+  - Bentuk ayat: `ثَمَنًا`
+  - Makna pada ayat: harga
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 3:187:17](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A187%3A17%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وإن من أهل - 3-199#Teks ayat|Ali 'Imran 3:199]]
+  - Bentuk ayat: `ثَمَنًا`
+  - Makna pada ayat: harga
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 3:199:20](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A199%3A20%29)
 
 ## Pertanyaan terbuka
 

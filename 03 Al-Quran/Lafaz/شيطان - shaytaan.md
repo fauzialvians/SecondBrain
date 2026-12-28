@@ -60,6 +60,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/إن يدعون من - 4-117#Teks ayat|An-Nisa 4:117]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ولأضلنهم ولأمنينهم ولآمرنهم - 4-119#Teks ayat|An-Nisa 4:119]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يعدهم ويمنيهم وما - 4-120#Teks ayat|An-Nisa 4:120]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين تولوا - 3-155#Teks ayat|Ali 'Imran 3:155]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/إنما ذلكم الشيطان - 3-175#Teks ayat|Ali 'Imran 3:175]]"
 cssclasses:
   - arabic-note
 ---
@@ -583,6 +585,22 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `PN – nominative masculine proper noun → Satan ; اسم علم مرفوع`
   - Sumber: [QAC 4:120:5](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A120%3A5%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين تولوا - 3-155#Teks ayat|Ali 'Imran 3:155]]
+  - Bentuk ayat: `الشَّيْطَانُ`
+  - Makna pada ayat: syaitan
+  - Fungsi gramatikal: PN – nominative masculine proper noun → Satan ; اسم علم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `PN – nominative masculine proper noun → Satan ; اسم علم مرفوع`
+  - Sumber: [QAC 3:155:10](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A155%3A10%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إنما ذلكم الشيطان - 3-175#Teks ayat|Ali 'Imran 3:175]]
+  - Bentuk ayat: `الشَّيْطَانُ`
+  - Makna pada ayat: syaitan
+  - Fungsi gramatikal: PN – nominative masculine proper noun → Satan ; اسم علم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `PN – nominative masculine proper noun → Satan ; اسم علم مرفوع`
+  - Sumber: [QAC 3:175:3](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A175%3A3%29)
 
 ## Pertanyaan terbuka
 

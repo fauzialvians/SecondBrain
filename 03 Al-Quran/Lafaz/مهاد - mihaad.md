@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/جهنم يصلونها فبئس - 38-56#Teks ayat|Sad 38:56]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/للذين استجابوا لربهم - 13-18#Teks ayat|Ar-Ra'd 13:18]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/لهم من جهنم - 7-41#Teks ayat|Al-A'raf 7:41]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/متاع قليل ثم - 3-197#Teks ayat|Ali 'Imran 3:197]]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +69,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 7:41:4](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A41%3A4%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/متاع قليل ثم - 3-197#Teks ayat|Ali 'Imran 3:197]]
+  - Bentuk ayat: `الْمِهَادُ`
+  - Makna pada ayat: tempat tinggal
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 3:197:7](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A197%3A7%29)
 
 ## Pertanyaan terbuka
 

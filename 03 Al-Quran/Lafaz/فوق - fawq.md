@@ -38,6 +38,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قل هو القادر - 6-65#Teks ayat|Al-An'am 6:65]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ورفعنا فوقهم الطور - 4-154#Teks ayat|An-Nisa 4:154]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ولو أنهم أقاموا - 5-66#Teks ayat|Al-Ma'idah 5:66]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يوصيكم الله في - 4-11#Teks ayat|An-Nisa 4:11]]"
 cssclasses:
   - arabic-note
 ---
@@ -353,6 +354,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 5:66:13](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A66%3A13%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يوصيكم الله في - 4-11#Teks ayat|An-Nisa 4:11]]
+  - Bentuk ayat: `فَوْقَ`
+  - Makna pada ayat: di atas
+  - Fungsi gramatikal: LOC – accusative masculine location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative masculine location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 4:11:12](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A11%3A12%29)
 
 ## Pertanyaan terbuka
 

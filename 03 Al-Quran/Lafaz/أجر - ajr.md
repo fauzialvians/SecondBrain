@@ -80,6 +80,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن يهاجر في - 4-100#Teks ayat|An-Nisa 4:100]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/لا خير في - 4-114#Teks ayat|An-Nisa 4:114]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/إلا الذين تابوا - 4-146#Teks ayat|An-Nisa 4:146]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/أولئك جزاؤهم مغفرة - 3-136#Teks ayat|Ali 'Imran 3:136]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/يستبشرون بنعمة من - 3-171#Teks ayat|Ali 'Imran 3:171]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/الذين استجابوا لله - 3-172#Teks ayat|Ali 'Imran 3:172]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ما كان الله - 3-179#Teks ayat|Ali 'Imran 3:179]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وإن من أهل - 3-199#Teks ayat|Ali 'Imran 3:199]]"
 cssclasses:
   - arabic-note
 ---
@@ -795,6 +800,45 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 4:146:17](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A146%3A17%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/أولئك جزاؤهم مغفرة - 3-136#Teks ayat|Ali 'Imran 3:136]]
+  - Bentuk ayat: `أَجْرُ`
+  - Makna pada ayat: pahala
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 3:136:14](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A136%3A14%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/يستبشرون بنعمة من - 3-171#Teks ayat|Ali 'Imran 3:171]]
+  - Bentuk ayat: `أَجْرَ`
+  - Makna pada ayat: pahala
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 3:171:10](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A171%3A10%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/الذين استجابوا لله - 3-172#Teks ayat|Ali 'Imran 3:172]]
+  - Bentuk ayat: `أَجْرٌ`
+  - Makna pada ayat: pahala
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 3:172:14](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A172%3A14%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ما كان الله - 3-179#Teks ayat|Ali 'Imran 3:179]]
+  - Bentuk ayat: `أَجْرٌ`
+  - Makna pada ayat: pahala
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 3:179:35](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A179%3A35%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وإن من أهل - 3-199#Teks ayat|Ali 'Imran 3:199]]
+  - Bentuk ayat: `أَجْرُهُمْ`
+  - Makna pada ayat: pahala mereka
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 3:199:24](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A199%3A24%29)
 
 ## Pertanyaan terbuka
 

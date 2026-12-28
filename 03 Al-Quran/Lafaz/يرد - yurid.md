@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/وإن يمسسك الله - 10-107#Teks ayat|Yunus 10:107]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/فمن يرد الله - 6-125#Teks ayat|Al-An'am 6:125]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الرسول لا - 5-41#Teks ayat|Al-Ma'idah 5:41]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وما كان لنفس - 3-145#Teks ayat|Ali 'Imran 3:145]]"
 cssclasses:
   - arabic-note
 ---
@@ -98,6 +99,20 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb, jussive mood ; فعل مضارع مجزوم
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb, jussive mood ; فعل مضارع مجزوم`
   - Sumber: [QAC 5:41:54](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A41%3A54%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وما كان لنفس - 3-145#Teks ayat|Ali 'Imran 3:145]]
+  - Bentuk ayat: `يُرِدْ`
+  - Makna pada ayat: (ia) menghendaki
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 3:145:12](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A145%3A12%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وما كان لنفس - 3-145#Teks ayat|Ali 'Imran 3:145]]
+  - Bentuk ayat: `يُرِدْ`
+  - Makna pada ayat: (ia) menghendaki
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 3:145:18](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A145%3A18%29)
 
 ## Pertanyaan terbuka
 

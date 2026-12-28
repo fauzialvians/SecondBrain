@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "mempertakuti"
 occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/لهم من فوقهم - 39-16#Teks ayat|Az-Zumar 39:16]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/إنما ذلكم الشيطان - 3-175#Teks ayat|Ali 'Imran 3:175]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form II) imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular (form II) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 39:16:11](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A16%3A11%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إنما ذلكم الشيطان - 3-175#Teks ayat|Ali 'Imran 3:175]]
+  - Bentuk ayat: `يُخَوِّفُ`
+  - Makna pada ayat: (ia) menakut-nakuti
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 3:175:4](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A175%3A4%29)
 
 ## Pertanyaan terbuka
 

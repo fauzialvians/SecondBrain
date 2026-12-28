@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/قالوا يا أبانا استغفر - 12-97#Teks ayat|Yusuf 12:97]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/استغفر لهم أو - 9-80#Teks ayat|At-Tawbah 9:80]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/واستغفر الله إن - 4-106#Teks ayat|An-Nisa 4:106]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/فبما رحمة من - 3-159#Teks ayat|Ali 'Imran 3:159]]"
 cssclasses:
   - arabic-note
 ---
@@ -111,6 +112,14 @@ cssclasses:
   - Imbuhan: `وَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular (form X) imperative verb ; الواو استئنافية ; فعل أمر`
   - Sumber: [QAC 4:106:1](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A106%3A1%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فبما رحمة من - 3-159#Teks ayat|Ali 'Imran 3:159]]
+  - Bentuk ayat: `وَاسْتَغْفِرْ`
+  - Makna pada ayat: dan mohonkan ampun
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form X) imperative verb ; الواو عاطفة ; فعل أمر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form X) imperative verb ; الواو عاطفة ; فعل أمر`
+  - Sumber: [QAC 3:159:17](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A159%3A17%29)
 
 ## Pertanyaan terbuka
 

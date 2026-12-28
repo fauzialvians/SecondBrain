@@ -29,6 +29,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وأملي لهم إن - 7-183#Teks ayat|Al-A'raf 7:183]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/ذلكم وأن الله - 8-18#Teks ayat|Al-Anfal 8:18]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/الذين آمنوا يقاتلون - 4-76#Teks ayat|An-Nisa 4:76]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/إن تمسسكم حسنة - 3-120#Teks ayat|Ali 'Imran 3:120]]"
 cssclasses:
   - arabic-note
 ---
@@ -259,6 +260,15 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 4:76:17](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A76%3A17%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن تمسسكم حسنة - 3-120#Teks ayat|Ali 'Imran 3:120]]
+  - Bentuk ayat: `كَيْدُهُمْ`
+  - Makna pada ayat: tipu daya mereka
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 3:120:15](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A120%3A15%29)
 
 ## Pertanyaan terbuka
 

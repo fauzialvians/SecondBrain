@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فسقى لهما ثم - 28-24#Teks ayat|Al-Qasas 28:24]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ليشهدوا منافع لهم - 22-28#Teks ayat|Al-Hajj 22:28]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-135#Teks ayat|An-Nisa 4:135]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/لقد سمع الله - 3-181#Teks ayat|Ali 'Imran 3:181]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وابتلوا اليتامى حتى - 4-6#Teks ayat|An-Nisa 4:6]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +60,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
   - Sumber: [QAC 4:135:19](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A135%3A19%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/لقد سمع الله - 3-181#Teks ayat|Ali 'Imran 3:181]]
+  - Bentuk ayat: `فَقِيرٌ`
+  - Makna pada ayat: miskin
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 3:181:9](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A181%3A9%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وابتلوا اليتامى حتى - 4-6#Teks ayat|An-Nisa 4:6]]
+  - Bentuk ayat: `فَقِيرًا`
+  - Makna pada ayat: fakir/miskin
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 4:6:26](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A6%3A26%29)
 
 ## Pertanyaan terbuka
 

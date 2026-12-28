@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/يا أيها الذين آمنوا - 8-15#Teks ayat|Al-Anfal 8:15]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا قوم ادخلوا الأرض - 5-21#Teks ayat|Al-Ma'idah 5:21]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين أوتوا - 4-47#Teks ayat|An-Nisa 4:47]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/لن يضروكم إلا - 3-111#Teks ayat|Ali 'Imran 3:111]]"
 cssclasses:
   - arabic-note
 ---
@@ -147,6 +148,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مجرور و«ها» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 4:47:18](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A47%3A18%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/لن يضروكم إلا - 3-111#Teks ayat|Ali 'Imran 3:111]]
+  - Bentuk ayat: `الْأَدْبَارَ`
+  - Makna pada ayat: ke belakang
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 3:111:8](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A111%3A8%29)
 
 ## Pertanyaan terbuka
 

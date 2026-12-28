@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إنما يريد الشيطان - 5-91#Teks ayat|Al-Ma'idah 5:91]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ومن الذين قالوا - 5-14#Teks ayat|Al-Ma'idah 5:14]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وقالت اليهود يد - 5-64#Teks ayat|Al-Ma'idah 5:64]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/يا أيها الذين آمنوا - 3-118#Teks ayat|Ali 'Imran 3:118]]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +69,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative feminine noun ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 5:64:30](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A64%3A30%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/يا أيها الذين آمنوا - 3-118#Teks ayat|Ali 'Imran 3:118]]
+  - Bentuk ayat: `الْبَغْضَاءُ`
+  - Makna pada ayat: kebencian
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 3:118:17](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A118%3A17%29)
 
 ## Pertanyaan terbuka
 

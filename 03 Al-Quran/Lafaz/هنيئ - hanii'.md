@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/069 Al-Haqqah/كلوا واشربوا هنيئا - 69-24#Teks ayat|Al-Haqqah 69:24]]"
   - "[[03 Al-Quran/Ayat/077 Al-Mursalat/كلوا واشربوا هنيئا - 77-43#Teks ayat|Al-Mursalat 77:43]]"
   - "[[03 Al-Quran/Ayat/052 At-Tur/كلوا واشربوا هنيئا - 52-19#Teks ayat|At-Tur 52:19]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وآتوا النساء صدقاتهن - 4-4#Teks ayat|An-Nisa 4:4]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 52:19:3](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A19%3A3%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وآتوا النساء صدقاتهن - 4-4#Teks ayat|An-Nisa 4:4]]
+  - Bentuk ayat: `هَنِيئًا`
+  - Makna pada ayat: dengan puas
+  - Fungsi gramatikal: ADJ – accusative masculine indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 4:4:13](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A4%3A13%29)
 
 ## Pertanyaan terbuka
 

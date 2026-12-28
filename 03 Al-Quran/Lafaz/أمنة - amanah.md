@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "perasaan tenteram"
 occurrences:
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/إذ يغشيكم النعاس - 8-11#Teks ayat|Al-Anfal 8:11]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ثم أنزل عليكم - 3-154#Teks ayat|Ali 'Imran 3:154]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative indefinite noun ; اسم منصوب`
   - Sumber: [QAC 8:11:4](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A11%3A4%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ثم أنزل عليكم - 3-154#Teks ayat|Ali 'Imran 3:154]]
+  - Bentuk ayat: `أَمَنَةً`
+  - Makna pada ayat: ketentraman
+  - Fungsi gramatikal: N – accusative indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 3:154:7](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A154%3A7%29)
 
 ## Pertanyaan terbuka
 

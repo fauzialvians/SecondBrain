@@ -243,6 +243,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/كانوا لا يتناهون - 5-79#Teks ayat|Al-Ma'idah 5:79]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ولو كانوا يؤمنون - 5-81#Teks ayat|Al-Ma'idah 5:81]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/وإذا ضربتم في - 4-101#Teks ayat|An-Nisa 4:101]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ضربت عليهم الذلة - 3-112#Teks ayat|Ali 'Imran 3:112]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/يا أيها الذين آمنوا - 3-156#Teks ayat|Ali 'Imran 3:156]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/لقد من الله - 3-164#Teks ayat|Ali 'Imran 3:164]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ولكم نصف ما - 4-12#Teks ayat|An-Nisa 4:12]]"
 cssclasses:
   - arabic-note
 ---
@@ -2254,6 +2258,54 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع اسم «كان»`
   - Sumber: [QAC 4:101:20](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A101%3A20%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ضربت عليهم الذلة - 3-112#Teks ayat|Ali 'Imran 3:112]]
+  - Bentuk ayat: `كَانُوا`
+  - Makna pada ayat: adalah mereka
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع اسم «كان»
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 3:112:23](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A112%3A23%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ضربت عليهم الذلة - 3-112#Teks ayat|Ali 'Imran 3:112]]
+  - Bentuk ayat: `وَّكَانُوا`
+  - Makna pada ayat: dan mereka adalah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع اسم «كان»
+  - Imbuhan: `وَّ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 3:112:34](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A112%3A34%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/يا أيها الذين آمنوا - 3-156#Teks ayat|Ali 'Imran 3:156]]
+  - Bentuk ayat: `كَانُوا`
+  - Makna pada ayat: mereka adalah
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع اسم «كان»
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 3:156:15](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A156%3A15%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/يا أيها الذين آمنوا - 3-156#Teks ayat|Ali 'Imran 3:156]]
+  - Bentuk ayat: `كَانُوا`
+  - Makna pada ayat: mereka adalah
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع اسم «كان»
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 3:156:18](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A156%3A18%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/لقد من الله - 3-164#Teks ayat|Ali 'Imran 3:164]]
+  - Bentuk ayat: `كَانُوا`
+  - Makna pada ayat: mereka adalah
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع اسم «كان»
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 3:164:20](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A164%3A20%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ولكم نصف ما - 4-12#Teks ayat|An-Nisa 4:12]]
+  - Bentuk ayat: `كَانُوا`
+  - Makna pada ayat: adalah mereka
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع اسم «كان»
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 4:12:66](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A12%3A66%29)
 
 ## Pertanyaan terbuka
 

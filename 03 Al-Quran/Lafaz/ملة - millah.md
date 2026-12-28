@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قد افترينا على - 7-89#Teks ayat|Al-A'raf 7:89]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قل إنني هداني - 6-161#Teks ayat|Al-An'am 6:161]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن أحسن دينا - 4-125#Teks ayat|An-Nisa 4:125]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/قل صدق الله - 3-95#Teks ayat|Ali 'Imran 3:95]]"
 cssclasses:
   - arabic-note
 ---
@@ -128,6 +129,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
   - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
   - Sumber: [QAC 4:125:11](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A125%3A11%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قل صدق الله - 3-95#Teks ayat|Ali 'Imran 3:95]]
+  - Bentuk ayat: `مِلَّةَ`
+  - Makna pada ayat: agama
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 3:95:5](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A95%3A5%29)
 
 ## Pertanyaan terbuka
 

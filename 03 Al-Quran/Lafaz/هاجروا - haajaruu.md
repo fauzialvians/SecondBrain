@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/والذين آمنوا وهاجروا - 8-74#Teks ayat|Al-Anfal 8:74]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/والذين آمنوا من - 8-75#Teks ayat|Al-Anfal 8:75]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/الذين آمنوا وهاجروا - 9-20#Teks ayat|At-Tawbah 9:20]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/فاستجاب لهم ربهم - 3-195#Teks ayat|Ali 'Imran 3:195]]"
 cssclasses:
   - arabic-note
 ---
@@ -94,6 +95,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural (form III) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 9:20:3](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A20%3A3%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فاستجاب لهم ربهم - 3-195#Teks ayat|Ali 'Imran 3:195]]
+  - Bentuk ayat: `هَاجَرُوا`
+  - Makna pada ayat: (mereka) berhijrah
+  - Fungsi gramatikal: V – 3rd person masculine plural (form III) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form III) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 3:195:18](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A195%3A18%29)
 
 ## Pertanyaan terbuka
 

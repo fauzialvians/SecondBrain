@@ -101,6 +101,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/واستغفر الله إن - 4-106#Teks ayat|An-Nisa 4:106]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن يعمل سوءا - 4-110#Teks ayat|An-Nisa 4:110]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ولن تستطيعوا أن - 4-129#Teks ayat|An-Nisa 4:129]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ولله ما في - 3-129#Teks ayat|Ali 'Imran 3:129]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/واللذان يأتيانها منكم - 4-16#Teks ayat|An-Nisa 4:16]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/حرمت عليكم أمهاتكم - 4-23#Teks ayat|An-Nisa 4:23]]"
 cssclasses:
   - arabic-note
 ---
@@ -896,6 +899,30 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
   - Sumber: [QAC 4:129:22](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A129%3A22%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ولله ما في - 3-129#Teks ayat|Ali 'Imran 3:129]]
+  - Bentuk ayat: `رَّحِيمٌ`
+  - Makna pada ayat: Maha Penyayang
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 3:129:16](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A129%3A16%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/واللذان يأتيانها منكم - 4-16#Teks ayat|An-Nisa 4:16]]
+  - Bentuk ayat: `رَّحِيمًا`
+  - Makna pada ayat: Maha Penyayang
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 4:16:14](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A16%3A14%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/حرمت عليكم أمهاتكم - 4-23#Teks ayat|An-Nisa 4:23]]
+  - Bentuk ayat: `رَّحِيمًا`
+  - Makna pada ayat: Maha Penyayang
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 4:23:54](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A23%3A54%29)
 
 ## Pertanyaan terbuka
 

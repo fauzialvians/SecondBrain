@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ولا تقربوا مال - 6-152#Teks ayat|Al-An'am 6:152]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-106#Teks ayat|Al-Ma'idah 5:106]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/واعبدوا الله ولا - 4-36#Teks ayat|An-Nisa 4:36]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وإذا حضر القسمة - 4-8#Teks ayat|An-Nisa 4:8]]"
 cssclasses:
   - arabic-note
 ---
@@ -144,6 +145,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
   - Sumber: [QAC 4:36:15](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A36%3A15%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وإذا حضر القسمة - 4-8#Teks ayat|An-Nisa 4:8]]
+  - Bentuk ayat: `الْقُرْبَىٰ`
+  - Makna pada ayat: kerabat
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 4:8:5](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A8%3A5%29)
 
 ## Pertanyaan terbuka
 

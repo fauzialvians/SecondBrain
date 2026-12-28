@@ -114,6 +114,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/فقاتل في سبيل - 4-84#Teks ayat|An-Nisa 4:84]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن يعمل سوءا - 4-110#Teks ayat|An-Nisa 4:110]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن يكسب إثما - 4-111#Teks ayat|An-Nisa 4:111]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/كل الطعام كان - 3-93#Teks ayat|Ali 'Imran 3:93]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وما كان لنفس - 3-145#Teks ayat|Ali 'Imran 3:145]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وما كان لنبي - 3-161#Teks ayat|Ali 'Imran 3:161]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/كل نفس ذائقة - 3-185#Teks ayat|Ali 'Imran 3:185]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الناس اتقوا - 4-1#Teks ayat|An-Nisa 4:1]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وآتوا النساء صدقاتهن - 4-4#Teks ayat|An-Nisa 4:4]]"
 cssclasses:
   - arabic-note
 ---
@@ -1155,6 +1161,56 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive feminine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 4:111:7](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A111%3A7%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/كل الطعام كان - 3-93#Teks ayat|Ali 'Imran 3:93]]
+  - Bentuk ayat: `نَفْسِهِ`
+  - Makna pada ayat: dirinya
+  - Fungsi gramatikal: N – genitive feminine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 3:93:12](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A93%3A12%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وما كان لنفس - 3-145#Teks ayat|Ali 'Imran 3:145]]
+  - Bentuk ayat: `لِنَفْسٍ`
+  - Makna pada ayat: bagi satu jiwa
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive feminine singular indefinite noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive feminine singular indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 3:145:3](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A145%3A3%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وما كان لنبي - 3-161#Teks ayat|Ali 'Imran 3:161]]
+  - Bentuk ayat: `نَفْسٍ`
+  - Makna pada ayat: diri
+  - Fungsi gramatikal: N – genitive feminine singular indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine singular indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 3:161:16](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A161%3A16%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/كل نفس ذائقة - 3-185#Teks ayat|Ali 'Imran 3:185]]
+  - Bentuk ayat: `نَفْسٍ`
+  - Makna pada ayat: jiwa
+  - Fungsi gramatikal: N – genitive feminine singular indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine singular indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 3:185:2](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A185%3A2%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الناس اتقوا - 4-1#Teks ayat|An-Nisa 4:1]]
+  - Bentuk ayat: `نَّفْسٍ`
+  - Makna pada ayat: diri
+  - Fungsi gramatikal: N – genitive feminine singular indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine singular indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 4:1:8](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A1%3A8%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وآتوا النساء صدقاتهن - 4-4#Teks ayat|An-Nisa 4:4]]
+  - Bentuk ayat: `نَفْسًا`
+  - Makna pada ayat: sendirian/senang hati
+  - Fungsi gramatikal: N – accusative feminine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 4:4:11](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A4%3A11%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,7 @@ meaning: "Kami berikan"
 occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/من كان يريد - 42-20#Teks ayat|Ash-Shuraa 42:20]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ومن يقنت منكن - 33-31#Teks ayat|Al-Ahzab 33:31]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وما كان لنفس - 3-145#Teks ayat|Ali 'Imran 3:145]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,24 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 1st person plural (form IV) imperfect verb, jussive mood ; PRON – 3rd person feminine singular object pronoun ; فعل مضارع مجزوم و«ها» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 33:31:8](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A31%3A8%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وما كان لنفس - 3-145#Teks ayat|Ali 'Imran 3:145]]
+  - Bentuk ayat: `نُؤْتِهِ`
+  - Makna pada ayat: Kami berikan kepadanya
+  - Fungsi gramatikal: V – 1st person plural (form IV) imperfect verb, jussive mood ; PRON – 3rd person masculine singular object pronoun ; فعل مضارع مجزوم والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 1st person plural (form IV) imperfect verb, jussive mood ; PRON – 3rd person masculine singular object pronoun ; فعل مضارع مجزوم والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 3:145:15](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A145%3A15%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وما كان لنفس - 3-145#Teks ayat|Ali 'Imran 3:145]]
+  - Bentuk ayat: `نُؤْتِهِ`
+  - Makna pada ayat: kami berikan kepadanya
+  - Fungsi gramatikal: V – 1st person plural (form IV) imperfect verb, jussive mood ; PRON – 3rd person masculine singular object pronoun ; فعل مضارع مجزوم والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 1st person plural (form IV) imperfect verb, jussive mood ; PRON – 3rd person masculine singular object pronoun ; فعل مضارع مجزوم والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 3:145:21](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A145%3A21%29)
 
 ## Pertanyaan terbuka
 

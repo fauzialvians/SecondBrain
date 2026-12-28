@@ -33,6 +33,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الرسول لا - 5-41#Teks ayat|Al-Ma'idah 5:41]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/سماعون للكذب أكالون - 5-42#Teks ayat|Al-Ma'idah 5:42]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/انظر كيف يفترون - 4-50#Teks ayat|An-Nisa 4:50]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/فمن افترى على - 3-94#Teks ayat|Ali 'Imran 3:94]]"
 cssclasses:
   - arabic-note
 ---
@@ -301,6 +302,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 4:50:6](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A50%3A6%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فمن افترى على - 3-94#Teks ayat|Ali 'Imran 3:94]]
+  - Bentuk ayat: `الْكَذِبَ`
+  - Makna pada ayat: dusta
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 3:94:5](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A94%3A5%29)
 
 ## Pertanyaan terbuka
 

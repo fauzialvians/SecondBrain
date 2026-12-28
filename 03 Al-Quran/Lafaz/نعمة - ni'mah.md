@@ -42,6 +42,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/واذكروا نعمة الله - 5-7#Teks ayat|Al-Ma'idah 5:7]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-11#Teks ayat|Al-Ma'idah 5:11]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذ قال موسى - 5-20#Teks ayat|Al-Ma'idah 5:20]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/واعتصموا بحبل الله - 3-103#Teks ayat|Ali 'Imran 3:103]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/يستبشرون بنعمة من - 3-171#Teks ayat|Ali 'Imran 3:171]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/فانقلبوا بنعمة من - 3-174#Teks ayat|Ali 'Imran 3:174]]"
 cssclasses:
   - arabic-note
 ---
@@ -361,6 +364,40 @@ cssclasses:
   - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
   - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
   - Sumber: [QAC 5:20:7](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A20%3A7%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/واعتصموا بحبل الله - 3-103#Teks ayat|Ali 'Imran 3:103]]
+  - Bentuk ayat: `نِعْمَتَ`
+  - Makna pada ayat: nikmat
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 3:103:8](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A103%3A8%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/واعتصموا بحبل الله - 3-103#Teks ayat|Ali 'Imran 3:103]]
+  - Bentuk ayat: `بِنِعْمَتِهِ`
+  - Makna pada ayat: dengan/karena nikmatNya
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِ` (huruf jar prefiks), `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 3:103:18](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A103%3A18%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/يستبشرون بنعمة من - 3-171#Teks ayat|Ali 'Imran 3:171]]
+  - Bentuk ayat: `بِنِعْمَةٍ`
+  - Makna pada ayat: dengan nikmat
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine indefinite noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 3:171:2](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A171%3A2%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فانقلبوا بنعمة من - 3-174#Teks ayat|Ali 'Imran 3:174]]
+  - Bentuk ayat: `بِنِعْمَةٍ`
+  - Makna pada ayat: dengan nikmat
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine indefinite noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 3:174:2](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A174%3A2%29)
 
 ## Pertanyaan terbuka
 

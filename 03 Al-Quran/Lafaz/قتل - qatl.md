@@ -11,6 +11,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وكذلك زين لكثير - 6-137#Teks ayat|Al-An'am 6:137]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/فبما نقضهم ميثاقهم - 4-155#Teks ayat|An-Nisa 4:155]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/فطوعت له نفسه - 5-30#Teks ayat|Al-Ma'idah 5:30]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ثم أنزل عليكم - 3-154#Teks ayat|Ali 'Imran 3:154]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/لقد سمع الله - 3-181#Teks ayat|Ali 'Imran 3:181]]"
 cssclasses:
   - arabic-note
 ---
@@ -85,6 +87,23 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine verbal noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine verbal noun ; اسم منصوب`
   - Sumber: [QAC 5:30:4](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A30%3A4%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ثم أنزل عليكم - 3-154#Teks ayat|Ali 'Imran 3:154]]
+  - Bentuk ayat: `الْقَتْلُ`
+  - Makna pada ayat: terbunuh
+  - Fungsi gramatikal: N – nominative masculine verbal noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine verbal noun ; اسم مرفوع`
+  - Sumber: [QAC 3:154:60](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A154%3A60%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/لقد سمع الله - 3-181#Teks ayat|Ali 'Imran 3:181]]
+  - Bentuk ayat: `وَقَتْلَهُمُ`
+  - Makna pada ayat: dan pembunuhan mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine verbal noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هُمُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine verbal noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 3:181:15](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A181%3A15%29)
 
 ## Pertanyaan terbuka
 

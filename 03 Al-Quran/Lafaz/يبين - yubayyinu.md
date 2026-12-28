@@ -18,6 +18,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أهل الكتاب قد - 5-15#Teks ayat|Al-Ma'idah 5:15]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أهل الكتاب قد - 5-19#Teks ayat|Al-Ma'idah 5:19]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يريد الله ليبين - 4-26#Teks ayat|An-Nisa 4:26]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/واعتصموا بحبل الله - 3-103#Teks ayat|Ali 'Imran 3:103]]"
 cssclasses:
   - arabic-note
 ---
@@ -141,6 +142,13 @@ cssclasses:
   - Imbuhan: `لِ` (segmen QAC PRP)
   - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 3rd person masculine singular (form II) imperfect verb, subjunctive mood ; اللام لام التعليل ; فعل مضارع منصوب`
   - Sumber: [QAC 4:26:3](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A26%3A3%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/واعتصموا بحبل الله - 3-103#Teks ayat|Ali 'Imran 3:103]]
+  - Bentuk ayat: `يُبَيِّنُ`
+  - Makna pada ayat: menerangkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 3:103:29](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A103%3A29%29)
 
 ## Pertanyaan terbuka
 

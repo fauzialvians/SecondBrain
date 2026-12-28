@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ثم كلي من - 16-69#Teks ayat|An-Nahl 16:69]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/والله أخرجكم من - 16-78#Teks ayat|An-Nahl 16:78]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وقالوا ما في - 6-139#Teks ayat|Al-An'am 6:139]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إن الذين يأكلون - 4-10#Teks ayat|An-Nisa 4:10]]"
 cssclasses:
   - arabic-note
 ---
@@ -131,6 +132,15 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
   - Sumber: [QAC 6:139:4](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A139%3A4%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إن الذين يأكلون - 4-10#Teks ayat|An-Nisa 4:10]]
+  - Bentuk ayat: `بُطُونِهِمْ`
+  - Makna pada ayat: perut mereka (Kemenag; gloss Quran.com pada token ini tidak sesuai)
+  - Fungsi gramatikal: N – genitive masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 4:10:10](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A10%3A10%29)
 
 ## Pertanyaan terbuka
 

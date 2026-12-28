@@ -10,6 +10,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/وقال الملك ائتوني - 12-50#Teks ayat|Yusuf 12:50]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/الرجال قوامون على - 4-34#Teks ayat|An-Nisa 4:34]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ويستفتونك في النساء - 4-127#Teks ayat|An-Nisa 4:127]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/واللاتي يأتين الفاحشة - 4-15#Teks ayat|An-Nisa 4:15]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/حرمت عليكم أمهاتكم - 4-23#Teks ayat|An-Nisa 4:23]]"
 cssclasses:
   - arabic-note
 ---
@@ -79,6 +81,35 @@ cssclasses:
   - Fungsi gramatikal: REL – feminine plural relative pronoun ; اسم موصول
   - Morfologi QAC: `REL – feminine plural relative pronoun ; اسم موصول`
   - Sumber: [QAC 4:127:16](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A127%3A16%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/واللاتي يأتين الفاحشة - 4-15#Teks ayat|An-Nisa 4:15]]
+  - Bentuk ayat: `وَاللَّاتِي`
+  - Makna pada ayat: dan wanita-wanita yang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – feminine plural relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – feminine plural relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 4:15:1](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A15%3A1%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/حرمت عليكم أمهاتكم - 4-23#Teks ayat|An-Nisa 4:23]]
+  - Bentuk ayat: `اللَّاتِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – feminine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – feminine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 4:23:13](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A23%3A13%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/حرمت عليكم أمهاتكم - 4-23#Teks ayat|An-Nisa 4:23]]
+  - Bentuk ayat: `اللَّاتِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – feminine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – feminine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 4:23:21](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A23%3A21%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/حرمت عليكم أمهاتكم - 4-23#Teks ayat|An-Nisa 4:23]]
+  - Bentuk ayat: `اللَّاتِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – feminine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – feminine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 4:23:26](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A23%3A26%29)
 
 ## Pertanyaan terbuka
 

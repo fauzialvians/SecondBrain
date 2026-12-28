@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/وما كان الناس - 10-19#Teks ayat|Yunus 10:19]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/ولقد بوأنا بني - 10-93#Teks ayat|Yunus 10:93]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/وقولهم إنا قتلنا - 4-157#Teks ayat|An-Nisa 4:157]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ولا تكونوا كالذين - 3-105#Teks ayat|Ali 'Imran 3:105]]"
 cssclasses:
   - arabic-note
 ---
@@ -85,6 +86,14 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 4:157:19](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A157%3A19%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ولا تكونوا كالذين - 3-105#Teks ayat|Ali 'Imran 3:105]]
+  - Bentuk ayat: `وَاخْتَلَفُوا`
+  - Makna pada ayat: dan (mereka) berselisih
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 3:105:5](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A105%3A5%29)
 
 ## Pertanyaan terbuka
 

@@ -50,6 +50,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/إن تبدوا خيرا - 4-149#Teks ayat|An-Nisa 4:149]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن يعمل سوءا - 4-110#Teks ayat|An-Nisa 4:110]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ليس بأمانيكم ولا - 4-123#Teks ayat|An-Nisa 4:123]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/فانقلبوا بنعمة من - 3-174#Teks ayat|Ali 'Imran 3:174]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إنما التوبة على - 4-17#Teks ayat|An-Nisa 4:17]]"
 cssclasses:
   - arabic-note
 ---
@@ -424,6 +426,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 4:123:9](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A123%3A9%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فانقلبوا بنعمة من - 3-174#Teks ayat|Ali 'Imran 3:174]]
+  - Bentuk ayat: `سُوءٌ`
+  - Makna pada ayat: seburuk-buruk
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 3:174:8](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A174%3A8%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إنما التوبة على - 4-17#Teks ayat|An-Nisa 4:17]]
+  - Bentuk ayat: `السُّوءَ`
+  - Makna pada ayat: kejahatan
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 4:17:7](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A17%3A7%29)
 
 ## Pertanyaan terbuka
 

@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/أم حسبتم أن - 9-16#Teks ayat|At-Tawbah 9:16]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/الذين آمنوا وهاجروا - 9-20#Teks ayat|At-Tawbah 9:20]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/لكن الرسول والذين - 9-88#Teks ayat|At-Tawbah 9:88]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/أم حسبتم أن - 3-142#Teks ayat|Ali 'Imran 3:142]]"
 cssclasses:
   - arabic-note
 ---
@@ -112,6 +113,14 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form III) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 9:88:6](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A88%3A6%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/أم حسبتم أن - 3-142#Teks ayat|Ali 'Imran 3:142]]
+  - Bentuk ayat: `جَاهَدُوا`
+  - Makna pada ayat: (mereka) berjihad
+  - Fungsi gramatikal: V – 3rd person masculine plural (form III) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form III) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 3:142:10](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A142%3A10%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "sifat (QAC POS ADJ)"
 meaning: "benar"
 occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها الذين آمنوا - 33-70#Teks ayat|Al-Ahzab 33:70]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وليخش الذين لو - 4-9#Teks ayat|An-Nisa 4:9]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
   - Sumber: [QAC 33:70:8](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A70%3A8%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وليخش الذين لو - 4-9#Teks ayat|An-Nisa 4:9]]
+  - Bentuk ayat: `سَدِيدًا`
+  - Makna pada ayat: yang benar
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 4:9:15](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A9%3A15%29)
 
 ## Pertanyaan terbuka
 

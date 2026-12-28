@@ -3,7 +3,7 @@ type: quran-lexeme
 lemma: "مَعْرُوف"
 root: "[[03 Al-Quran/Akar Kata/Referensi/عرف|عرف]]"
 part_of_speech: "isim (QAC POS N)"
-meaning: "kebaikan"
+meaning: "kebaikan; yang baik/patut"
 occurrences:
   - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها النبي إذا - 60-12#Teks ayat|Al-Mumtahanah 60:12]]"
   - "[[03 Al-Quran/Ayat/065 At-Talaq/فإذا بلغن أجلهن - 65-2#Teks ayat|At-Talaq 65:2]]"
@@ -20,6 +20,13 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/الذين يتبعون الرسول - 7-157#Teks ayat|Al-A'raf 7:157]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن لم يستطع - 4-25#Teks ayat|An-Nisa 4:25]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/لا خير في - 4-114#Teks ayat|An-Nisa 4:114]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ولتكن منكم أمة - 3-104#Teks ayat|Ali 'Imran 3:104]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/كنتم خير أمة - 3-110#Teks ayat|Ali 'Imran 3:110]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/يؤمنون بالله واليوم - 3-114#Teks ayat|Ali 'Imran 3:114]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ولا تؤتوا السفهاء - 4-5#Teks ayat|An-Nisa 4:5]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وابتلوا اليتامى حتى - 4-6#Teks ayat|An-Nisa 4:6]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وإذا حضر القسمة - 4-8#Teks ayat|An-Nisa 4:8]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-19#Teks ayat|An-Nisa 4:19]]"
 cssclasses:
   - arabic-note
 ---
@@ -30,7 +37,7 @@ cssclasses:
 > **Lafaz:** مَعْرُوف
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/عرف|عرف]]
 > **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
-> **Arti ringkas:** kebaikan
+> **Arti ringkas:** kebaikan; yang baik/patut
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -178,6 +185,62 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite passive participle ; اسم مجرور`
   - Sumber: [QAC 4:114:12](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A114%3A12%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ولتكن منكم أمة - 3-104#Teks ayat|Ali 'Imran 3:104]]
+  - Bentuk ayat: `بِالْمَعْرُوفِ`
+  - Makna pada ayat: dengan/kepada kebaikan
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine passive participle ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine passive participle ; جار ومجرور`
+  - Sumber: [QAC 3:104:8](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A104%3A8%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/كنتم خير أمة - 3-110#Teks ayat|Ali 'Imran 3:110]]
+  - Bentuk ayat: `بِالْمَعْرُوفِ`
+  - Makna pada ayat: dengan/kepada kebaikan
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine passive participle ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine passive participle ; جار ومجرور`
+  - Sumber: [QAC 3:110:7](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A110%3A7%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/يؤمنون بالله واليوم - 3-114#Teks ayat|Ali 'Imran 3:114]]
+  - Bentuk ayat: `بِالْمَعْرُوفِ`
+  - Makna pada ayat: dengan/kepada kebaikan
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine passive participle ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine passive participle ; جار ومجرور`
+  - Sumber: [QAC 3:114:6](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A114%3A6%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ولا تؤتوا السفهاء - 4-5#Teks ayat|An-Nisa 4:5]]
+  - Bentuk ayat: `مَّعْرُوفًا`
+  - Makna pada ayat: yang baik
+  - Fungsi gramatikal: ADJ – accusative masculine indefinite passive participle ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine indefinite passive participle ; صفة منصوبة`
+  - Sumber: [QAC 4:5:16](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A5%3A16%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وابتلوا اليتامى حتى - 4-6#Teks ayat|An-Nisa 4:6]]
+  - Bentuk ayat: `بِالْمَعْرُوفِ ۚ`
+  - Makna pada ayat: dengan baik/sepatutnya
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine passive participle ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine passive participle ; جار ومجرور`
+  - Sumber: [QAC 4:6:28](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A6%3A28%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وإذا حضر القسمة - 4-8#Teks ayat|An-Nisa 4:8]]
+  - Bentuk ayat: `مَّعْرُوفًا`
+  - Makna pada ayat: yang baik/patut
+  - Fungsi gramatikal: ADJ – accusative masculine indefinite passive participle ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine indefinite passive participle ; صفة منصوبة`
+  - Sumber: [QAC 4:8:13](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A8%3A13%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-19#Teks ayat|An-Nisa 4:19]]
+  - Bentuk ayat: `بِالْمَعْرُوفِ ۚ`
+  - Makna pada ayat: dengan cara yang patut
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine passive participle ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine passive participle ; جار ومجرور`
+  - Sumber: [QAC 4:19:23](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A19%3A23%29)
 
 ## Pertanyaan terbuka
 

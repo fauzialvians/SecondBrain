@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وأن هذا صراطي - 6-153#Teks ayat|Al-An'am 6:153]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وهذا كتاب أنزلناه - 6-155#Teks ayat|Al-An'am 6:155]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/اتبعوا ما أنزل - 7-3#Teks ayat|Al-A'raf 7:3]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/قل صدق الله - 3-95#Teks ayat|Ali 'Imran 3:95]]"
 cssclasses:
   - arabic-note
 ---
@@ -146,6 +147,14 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 7:3:1](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A3%3A1%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قل صدق الله - 3-95#Teks ayat|Ali 'Imran 3:95]]
+  - Bentuk ayat: `فَاتَّبِعُوا`
+  - Makna pada ayat: maka ikutilah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `فَ` (segmen QAC REM), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 3:95:4](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A95%3A4%29)
 
 ## Pertanyaan terbuka
 

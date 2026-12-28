@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/فيذرها قاعا صفصفا - 20-106#Teks ayat|Taha 20:106]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وقال الملأ من - 7-127#Teks ayat|Al-A'raf 7:127]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/من يضلل الله - 7-186#Teks ayat|Al-A'raf 7:186]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ما كان الله - 3-179#Teks ayat|Ali 'Imran 3:179]]"
 cssclasses:
   - arabic-note
 ---
@@ -61,6 +62,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular imperfect verb ; PRON – 3rd person masculine plural object pronoun ; الواو استئنافية ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 7:186:7](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A186%3A7%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ما كان الله - 3-179#Teks ayat|Ali 'Imran 3:179]]
+  - Bentuk ayat: `لِيَذَرَ`
+  - Makna pada ayat: untuk membiarkan
+  - Fungsi gramatikal: PRP – prefixed particle of purpose lām ; V – 3rd person masculine singular imperfect verb, subjunctive mood ; اللام لام التعليل ; فعل مضارع منصوب
+  - Imbuhan: `لِ` (segmen QAC PRP)
+  - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 3rd person masculine singular imperfect verb, subjunctive mood ; اللام لام التعليل ; فعل مضارع منصوب`
+  - Sumber: [QAC 3:179:4](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A179%3A4%29)
 
 ## Pertanyaan terbuka
 

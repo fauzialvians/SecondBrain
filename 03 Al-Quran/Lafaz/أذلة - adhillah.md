@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/قالت إن الملوك - 27-34#Teks ayat|An-Naml 27:34]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/ارجع إليهم فلنأتينهم - 27-37#Teks ayat|An-Naml 27:37]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-54#Teks ayat|Al-Ma'idah 5:54]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ولقد نصركم الله - 3-123#Teks ayat|Ali 'Imran 3:123]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – genitive masculine plural indefinite adjective ; صفة مجرورة`
   - Sumber: [QAC 5:54:15](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A54%3A15%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ولقد نصركم الله - 3-123#Teks ayat|Ali 'Imran 3:123]]
+  - Bentuk ayat: `أَذِلَّةٌ ۖ`
+  - Makna pada ayat: hina/lemah
+  - Fungsi gramatikal: N – nominative masculine plural indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine plural indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 3:123:6](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A123%3A6%29)
 
 ## Pertanyaan terbuka
 

@@ -43,6 +43,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وجعلوا لله شركاء - 6-100#Teks ayat|Al-An'am 6:100]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وأنزلنا إليك الكتاب - 5-48#Teks ayat|Al-Ma'idah 5:48]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لقد كفر الذين - 5-73#Teks ayat|Al-Ma'idah 5:73]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/قل يا أهل الكتاب - 3-99#Teks ayat|Ali 'Imran 3:99]]"
 cssclasses:
   - arabic-note
 ---
@@ -343,6 +344,13 @@ cssclasses:
   - Fungsi gramatikal: P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول
   - Morfologi QAC: `P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول`
   - Sumber: [QAC 5:73:18](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A73%3A18%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قل يا أهل الكتاب - 3-99#Teks ayat|Ali 'Imran 3:99]]
+  - Bentuk ayat: `عَمَّا`
+  - Makna pada ayat: dari apa
+  - Fungsi gramatikal: P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول
+  - Morfologi QAC: `P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول`
+  - Sumber: [QAC 3:99:18](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A99%3A18%29)
 
 ## Pertanyaan terbuka
 

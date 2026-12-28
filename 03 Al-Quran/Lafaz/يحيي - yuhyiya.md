@@ -27,6 +27,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/هو يحيي ويميت - 10-56#Teks ayat|Yunus 10:56]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قل يا أيها الناس - 7-158#Teks ayat|Al-A'raf 7:158]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/يا أيها الذين آمنوا - 8-24#Teks ayat|Al-Anfal 8:24]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/يا أيها الذين آمنوا - 3-156#Teks ayat|Ali 'Imran 3:156]]"
 cssclasses:
   - arabic-note
 ---
@@ -222,6 +223,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 8:24:10](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A24%3A10%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/يا أيها الذين آمنوا - 3-156#Teks ayat|Ali 'Imran 3:156]]
+  - Bentuk ayat: `يُحْيِي`
+  - Makna pada ayat: Dia menghidupkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 3:156:31](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A156%3A31%29)
 
 ## Pertanyaan terbuka
 

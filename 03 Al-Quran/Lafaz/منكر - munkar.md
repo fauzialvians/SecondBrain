@@ -18,6 +18,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/والمؤمنون والمؤمنات بعضهم - 9-71#Teks ayat|At-Tawbah 9:71]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/الذين يتبعون الرسول - 7-157#Teks ayat|Al-A'raf 7:157]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/كانوا لا يتناهون - 5-79#Teks ayat|Al-Ma'idah 5:79]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ولتكن منكم أمة - 3-104#Teks ayat|Ali 'Imran 3:104]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/كنتم خير أمة - 3-110#Teks ayat|Ali 'Imran 3:110]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/يؤمنون بالله واليوم - 3-114#Teks ayat|Ali 'Imran 3:114]]"
 cssclasses:
   - arabic-note
 ---
@@ -149,6 +152,30 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite (form IV) passive participle ; اسم مجرور`
   - Sumber: [QAC 5:79:5](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A79%3A5%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ولتكن منكم أمة - 3-104#Teks ayat|Ali 'Imran 3:104]]
+  - Bentuk ayat: `الْمُنكَرِ ۚ`
+  - Makna pada ayat: mungkar
+  - Fungsi gramatikal: N – genitive masculine (form IV) passive participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine (form IV) passive participle ; اسم مجرور`
+  - Sumber: [QAC 3:104:11](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A104%3A11%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/كنتم خير أمة - 3-110#Teks ayat|Ali 'Imran 3:110]]
+  - Bentuk ayat: `الْمُنكَرِ`
+  - Makna pada ayat: mungkar
+  - Fungsi gramatikal: N – genitive masculine (form IV) passive participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine (form IV) passive participle ; اسم مجرور`
+  - Sumber: [QAC 3:110:10](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A110%3A10%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/يؤمنون بالله واليوم - 3-114#Teks ayat|Ali 'Imran 3:114]]
+  - Bentuk ayat: `الْمُنكَرِ`
+  - Makna pada ayat: kemungkaran
+  - Fungsi gramatikal: N – genitive masculine (form IV) passive participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine (form IV) passive participle ; اسم مجرور`
+  - Sumber: [QAC 3:114:9](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A114%3A9%29)
 
 ## Pertanyaan terbuka
 

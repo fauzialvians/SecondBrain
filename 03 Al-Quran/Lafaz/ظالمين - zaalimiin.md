@@ -86,6 +86,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-51#Teks ayat|Al-Ma'idah 5:51]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لقد كفر الذين - 5-72#Teks ayat|Al-Ma'idah 5:72]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/إن الذين توفاهم - 4-97#Teks ayat|An-Nisa 4:97]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/إن يمسسكم قرح - 3-140#Teks ayat|Ali 'Imran 3:140]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/سنلقي في قلوب - 3-151#Teks ayat|Ali 'Imran 3:151]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ربنا إنك من - 3-192#Teks ayat|Ali 'Imran 3:192]]"
 cssclasses:
   - arabic-note
 ---
@@ -751,6 +754,30 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
   - Sumber: [QAC 4:97:5](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A97%3A5%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن يمسسكم قرح - 3-140#Teks ayat|Ali 'Imran 3:140]]
+  - Bentuk ayat: `الظَّالِمِينَ`
+  - Makna pada ayat: orang-orang yang zalim
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 3:140:24](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A140%3A24%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/سنلقي في قلوب - 3-151#Teks ayat|Ali 'Imran 3:151]]
+  - Bentuk ayat: `الظَّالِمِينَ`
+  - Makna pada ayat: orang-orang yang zalim
+  - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 3:151:19](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A151%3A19%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ربنا إنك من - 3-192#Teks ayat|Ali 'Imran 3:192]]
+  - Bentuk ayat: `لِلظَّالِمِينَ`
+  - Makna pada ayat: bagi orang-orang zalim
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural active participle ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks), `ل` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural active participle ; جار ومجرور`
+  - Sumber: [QAC 3:192:9](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A192%3A9%29)
 
 ## Pertanyaan terbuka
 

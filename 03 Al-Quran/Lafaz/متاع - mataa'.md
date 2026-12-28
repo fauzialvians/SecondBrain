@@ -32,6 +32,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال اهبطوا بعضكم - 7-24#Teks ayat|Al-A'raf 7:24]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/أحل لكم صيد - 5-96#Teks ayat|Al-Ma'idah 5:96]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-77#Teks ayat|An-Nisa 4:77]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/كل نفس ذائقة - 3-185#Teks ayat|Ali 'Imran 3:185]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/متاع قليل ثم - 3-197#Teks ayat|Ali 'Imran 3:197]]"
 cssclasses:
   - arabic-note
 ---
@@ -277,6 +279,21 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 4:77:39](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A77%3A39%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/كل نفس ذائقة - 3-185#Teks ayat|Ali 'Imran 3:185]]
+  - Bentuk ayat: `مَتَاعُ`
+  - Makna pada ayat: kesenangan
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 3:185:22](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A185%3A22%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/متاع قليل ثم - 3-197#Teks ayat|Ali 'Imran 3:197]]
+  - Bentuk ayat: `مَتَاعٌ`
+  - Makna pada ayat: kesenangan
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 3:197:1](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A197%3A1%29)
 
 ## Pertanyaan terbuka
 

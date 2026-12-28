@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/والسابقون الأولون من - 9-100#Teks ayat|At-Tawbah 9:100]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/لقد تاب الله - 9-117#Teks ayat|At-Tawbah 9:117]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لقد كفر الذين - 5-72#Teks ayat|Al-Ma'idah 5:72]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ربنا إنك من - 3-192#Teks ayat|Ali 'Imran 3:192]]"
 cssclasses:
   - arabic-note
 ---
@@ -92,6 +93,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine plural indefinite noun ; اسم مجرور`
   - Sumber: [QAC 5:72:33](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A72%3A33%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ربنا إنك من - 3-192#Teks ayat|Ali 'Imran 3:192]]
+  - Bentuk ayat: `أَنصَارٍ`
+  - Makna pada ayat: para penolong
+  - Fungsi gramatikal: N – genitive masculine plural indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine plural indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 3:192:11](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A192%3A11%29)
 
 ## Pertanyaan terbuka
 

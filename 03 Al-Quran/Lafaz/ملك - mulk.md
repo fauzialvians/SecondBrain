@@ -40,6 +40,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ألم تعلم أن - 5-40#Teks ayat|Al-Ma'idah 5:40]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/أم لهم نصيب - 4-53#Teks ayat|An-Nisa 4:53]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/أم يحسدون الناس - 4-54#Teks ayat|An-Nisa 4:54]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ولله ملك السماوات - 3-189#Teks ayat|Ali 'Imran 3:189]]"
 cssclasses:
   - arabic-note
 ---
@@ -340,6 +341,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 4:54:17](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A54%3A17%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ولله ملك السماوات - 3-189#Teks ayat|Ali 'Imran 3:189]]
+  - Bentuk ayat: `مُلْكُ`
+  - Makna pada ayat: kerajaan
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 3:189:2](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A189%3A2%29)
 
 ## Pertanyaan terbuka
 

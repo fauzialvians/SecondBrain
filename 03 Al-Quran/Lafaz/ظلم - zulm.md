@@ -23,6 +23,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/فبظلم من الذين - 4-160#Teks ayat|An-Nisa 4:160]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/فمن تاب من - 5-39#Teks ayat|Al-Ma'idah 5:39]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن يفعل ذلك - 4-30#Teks ayat|An-Nisa 4:30]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/تلك آيات الله - 3-108#Teks ayat|Ali 'Imran 3:108]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إن الذين يأكلون - 4-10#Teks ayat|An-Nisa 4:10]]"
 cssclasses:
   - arabic-note
 ---
@@ -204,6 +206,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 4:30:5](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A30%3A5%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/تلك آيات الله - 3-108#Teks ayat|Ali 'Imran 3:108]]
+  - Bentuk ayat: `ظُلْمًا`
+  - Makna pada ayat: aniaya
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 3:108:10](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A108%3A10%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إن الذين يأكلون - 4-10#Teks ayat|An-Nisa 4:10]]
+  - Bentuk ayat: `ظُلْمًا`
+  - Makna pada ayat: (secara) zalim
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 4:10:6](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A10%3A6%29)
 
 ## Pertanyaan terbuka
 

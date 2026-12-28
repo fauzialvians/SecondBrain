@@ -47,6 +47,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قالوا أجئتنا لنعبد - 7-70#Teks ayat|Al-A'raf 7:70]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قال الله هذا - 5-119#Teks ayat|Al-Ma'idah 5:119]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قل أرأيتكم إن - 6-40#Teks ayat|Al-An'am 6:40]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/كل الطعام كان - 3-93#Teks ayat|Ali 'Imran 3:93]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/الذين قالوا لإخوانهم - 3-168#Teks ayat|Ali 'Imran 3:168]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/الذين قالوا إن - 3-183#Teks ayat|Ali 'Imran 3:183]]"
 cssclasses:
   - arabic-note
 ---
@@ -386,6 +389,27 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
   - Sumber: [QAC 6:40:15](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A40%3A15%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/كل الطعام كان - 3-93#Teks ayat|Ali 'Imran 3:93]]
+  - Bentuk ayat: `صَادِقِينَ`
+  - Makna pada ayat: orang-orang yang benar
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 3:93:24](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A93%3A24%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/الذين قالوا لإخوانهم - 3-168#Teks ayat|Ali 'Imran 3:168]]
+  - Bentuk ayat: `صَادِقِينَ`
+  - Makna pada ayat: orang-orang yang benar
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 3:168:16](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A168%3A16%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/الذين قالوا إن - 3-183#Teks ayat|Ali 'Imran 3:183]]
+  - Bentuk ayat: `صَادِقِينَ`
+  - Makna pada ayat: orang-orang yang benar
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 3:183:28](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A183%3A28%29)
 
 ## Pertanyaan terbuka
 

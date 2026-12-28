@@ -10,6 +10,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وما لكم ألا - 6-119#Teks ayat|Al-An'am 6:119]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ولا تأكلوا مما - 6-121#Teks ayat|Al-An'am 6:121]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-29#Teks ayat|An-Nisa 4:29]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/يا أيها الذين آمنوا - 3-130#Teks ayat|Ali 'Imran 3:130]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وآتوا اليتامى أموالهم - 4-2#Teks ayat|An-Nisa 4:2]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وابتلوا اليتامى حتى - 4-6#Teks ayat|An-Nisa 4:6]]"
 cssclasses:
   - arabic-note
 ---
@@ -84,6 +87,31 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 4:29:5](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A29%3A5%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/يا أيها الذين آمنوا - 3-130#Teks ayat|Ali 'Imran 3:130]]
+  - Bentuk ayat: `تَأْكُلُوا`
+  - Makna pada ayat: kamu memakan
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 3:130:5](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A130%3A5%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وآتوا اليتامى أموالهم - 4-2#Teks ayat|An-Nisa 4:2]]
+  - Bentuk ayat: `تَأْكُلُوا`
+  - Makna pada ayat: kamu makan
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 4:2:9](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A2%3A9%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وابتلوا اليتامى حتى - 4-6#Teks ayat|An-Nisa 4:6]]
+  - Bentuk ayat: `تَأْكُلُوهَا`
+  - Makna pada ayat: kamu memakannya
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; PRON – 3rd person feminine singular object pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل و«ها» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `و` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; PRON – 3rd person feminine singular object pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل و«ها» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 4:6:15](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A6%3A15%29)
 
 ## Pertanyaan terbuka
 

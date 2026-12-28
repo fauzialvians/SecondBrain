@@ -27,6 +27,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قل أغير الله - 6-14#Teks ayat|Al-An'am 6:14]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ولقد جئتمونا فرادى - 6-94#Teks ayat|Al-An'am 6:94]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ونقلب أفئدتهم وأبصارهم - 6-110#Teks ayat|Al-An'am 6:110]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/إن أول بيت - 3-96#Teks ayat|Ali 'Imran 3:96]]"
 cssclasses:
   - arabic-note
 ---
@@ -213,6 +214,13 @@ cssclasses:
   - Fungsi gramatikal: T – accusative masculine singular time adverb ; ظرف زمان منصوب
   - Morfologi QAC: `T – accusative masculine singular time adverb ; ظرف زمان منصوب`
   - Sumber: [QAC 6:110:8](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A110%3A8%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن أول بيت - 3-96#Teks ayat|Ali 'Imran 3:96]]
+  - Bentuk ayat: `أَوَّلَ`
+  - Makna pada ayat: mula-mula
+  - Fungsi gramatikal: N – accusative masculine singular noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine singular noun ; اسم منصوب`
+  - Sumber: [QAC 3:96:2](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A96%3A2%29)
 
 ## Pertanyaan terbuka
 

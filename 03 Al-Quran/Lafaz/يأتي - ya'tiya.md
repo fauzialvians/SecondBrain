@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/قل إن كان - 9-24#Teks ayat|At-Tawbah 9:24]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/هل ينظرون إلا - 6-158#Teks ayat|Al-An'am 6:158]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/فترى الذين في - 5-52#Teks ayat|Al-Ma'idah 5:52]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/الذين قالوا إن - 3-183#Teks ayat|Ali 'Imran 3:183]]"
 cssclasses:
   - arabic-note
 ---
@@ -127,6 +128,15 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
   - Sumber: [QAC 5:52:16](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A52%3A16%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/الذين قالوا إن - 3-183#Teks ayat|Ali 'Imran 3:183]]
+  - Bentuk ayat: `يَأْتِيَنَا`
+  - Makna pada ayat: dia mendatangkan kepada kami
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, subjunctive mood ; PRON – 1st person plural object pronoun ; فعل مضارع منصوب و«نا» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, subjunctive mood ; PRON – 1st person plural object pronoun ; فعل مضارع منصوب و«نا» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 3:183:11](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A183%3A11%29)
 
 ## Pertanyaan terbuka
 

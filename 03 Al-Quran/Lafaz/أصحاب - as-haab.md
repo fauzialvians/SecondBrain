@@ -67,6 +67,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/والذين كفروا وكذبوا - 5-10#Teks ayat|Al-Ma'idah 5:10]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إني أريد أن - 5-29#Teks ayat|Al-Ma'idah 5:29]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين أوتوا - 4-47#Teks ayat|An-Nisa 4:47]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين كفروا - 3-116#Teks ayat|Ali 'Imran 3:116]]"
 cssclasses:
   - arabic-note
 ---
@@ -601,6 +602,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
   - Sumber: [QAC 4:47:23](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A47%3A23%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين كفروا - 3-116#Teks ayat|Ali 'Imran 3:116]]
+  - Bentuk ayat: `أَصْحَابُ`
+  - Makna pada ayat: penghuni
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 3:116:14](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A116%3A14%29)
 
 ## Pertanyaan terbuka
 

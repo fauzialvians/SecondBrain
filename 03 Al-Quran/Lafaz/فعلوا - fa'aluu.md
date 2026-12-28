@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإذا فعلوا فاحشة - 7-28#Teks ayat|Al-A'raf 7:28]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/كانوا لا يتناهون - 5-79#Teks ayat|Al-Ma'idah 5:79]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ولو أنا كتبنا - 4-66#Teks ayat|An-Nisa 4:66]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/والذين إذا فعلوا - 3-135#Teks ayat|Ali 'Imran 3:135]]"
 cssclasses:
   - arabic-note
 ---
@@ -99,6 +100,22 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 4:66:19](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A66%3A19%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/والذين إذا فعلوا - 3-135#Teks ayat|Ali 'Imran 3:135]]
+  - Bentuk ayat: `فَعَلُوا`
+  - Makna pada ayat: mereka mengerjakan
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 3:135:3](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A135%3A3%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/والذين إذا فعلوا - 3-135#Teks ayat|Ali 'Imran 3:135]]
+  - Bentuk ayat: `فَعَلُوا`
+  - Makna pada ayat: mereka kerjakan
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 3:135:21](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A135%3A21%29)
 
 ## Pertanyaan terbuka
 

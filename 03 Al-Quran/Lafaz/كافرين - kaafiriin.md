@@ -79,6 +79,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/وقد نزل عليكم - 4-140#Teks ayat|An-Nisa 4:140]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/الذين يتربصون بكم - 4-141#Teks ayat|An-Nisa 4:141]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-144#Teks ayat|An-Nisa 4:144]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/يا أيها الذين آمنوا - 3-100#Teks ayat|Ali 'Imran 3:100]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/واتقوا النار التي - 3-131#Teks ayat|Ali 'Imran 3:131]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وليمحص الله الذين - 3-141#Teks ayat|Ali 'Imran 3:141]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وما كان قولهم - 3-147#Teks ayat|Ali 'Imran 3:147]]"
 cssclasses:
   - arabic-note
 ---
@@ -707,6 +711,37 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
   - Sumber: [QAC 4:144:6](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A144%3A6%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/يا أيها الذين آمنوا - 3-100#Teks ayat|Ali 'Imran 3:100]]
+  - Bentuk ayat: `كَافِرِينَ`
+  - Makna pada ayat: (menjadi) orang-orang kafir
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 3:100:14](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A100%3A14%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/واتقوا النار التي - 3-131#Teks ayat|Ali 'Imran 3:131]]
+  - Bentuk ayat: `لِلْكَافِرِينَ`
+  - Makna pada ayat: untuk orang-orang kafir
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural active participle ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks), `لْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural active participle ; جار ومجرور`
+  - Sumber: [QAC 3:131:5](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A131%3A5%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وليمحص الله الذين - 3-141#Teks ayat|Ali 'Imran 3:141]]
+  - Bentuk ayat: `الْكَافِرِينَ`
+  - Makna pada ayat: orang-orang kafir
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 3:141:6](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A141%3A6%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وما كان قولهم - 3-147#Teks ayat|Ali 'Imran 3:147]]
+  - Bentuk ayat: `الْكَافِرِينَ`
+  - Makna pada ayat: orang-orang kafir
+  - Fungsi gramatikal: ADJ – genitive masculine plural active participle ; صفة مجرورة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine plural active participle ; صفة مجرورة`
+  - Sumber: [QAC 3:147:19](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A147%3A19%29)
 
 ## Pertanyaan terbuka
 

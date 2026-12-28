@@ -375,6 +375,34 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-135#Teks ayat|An-Nisa 4:135]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/الذين يتربصون بكم - 4-141#Teks ayat|An-Nisa 4:141]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ما يفعل الله - 4-147#Teks ayat|An-Nisa 4:147]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/كل الطعام كان - 3-93#Teks ayat|Ali 'Imran 3:93]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/يا أيها الذين آمنوا - 3-100#Teks ayat|Ali 'Imran 3:100]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/لن يضروكم إلا - 3-111#Teks ayat|Ali 'Imran 3:111]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/يا أيها الذين آمنوا - 3-118#Teks ayat|Ali 'Imran 3:118]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/إن تمسسكم حسنة - 3-120#Teks ayat|Ali 'Imran 3:120]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/بلى إن تصبروا - 3-125#Teks ayat|Ali 'Imran 3:125]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ولا تهنوا ولا - 3-139#Teks ayat|Ali 'Imran 3:139]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/إن يمسسكم قرح - 3-140#Teks ayat|Ali 'Imran 3:140]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وما محمد إلا - 3-144#Teks ayat|Ali 'Imran 3:144]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/يا أيها الذين آمنوا - 3-149#Teks ayat|Ali 'Imran 3:149]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/إن ينصركم الله - 3-160#Teks ayat|Ali 'Imran 3:160]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/لقد من الله - 3-164#Teks ayat|Ali 'Imran 3:164]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/الذين قالوا لإخوانهم - 3-168#Teks ayat|Ali 'Imran 3:168]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/إنما ذلكم الشيطان - 3-175#Teks ayat|Ali 'Imran 3:175]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ما كان الله - 3-179#Teks ayat|Ali 'Imran 3:179]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/الذين قالوا إن - 3-183#Teks ayat|Ali 'Imran 3:183]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/فإن كذبوك فقد - 3-184#Teks ayat|Ali 'Imran 3:184]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/لتبلون في أموالكم - 3-186#Teks ayat|Ali 'Imran 3:186]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وإن خفتم ألا - 4-3#Teks ayat|An-Nisa 4:3]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وآتوا النساء صدقاتهن - 4-4#Teks ayat|An-Nisa 4:4]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وابتلوا اليتامى حتى - 4-6#Teks ayat|An-Nisa 4:6]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يوصيكم الله في - 4-11#Teks ayat|An-Nisa 4:11]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ولكم نصف ما - 4-12#Teks ayat|An-Nisa 4:12]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/واللاتي يأتين الفاحشة - 4-15#Teks ayat|An-Nisa 4:15]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/واللذان يأتيانها منكم - 4-16#Teks ayat|An-Nisa 4:16]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-19#Teks ayat|An-Nisa 4:19]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وإن أردتم استبدال - 4-20#Teks ayat|An-Nisa 4:20]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/حرمت عليكم أمهاتكم - 4-23#Teks ayat|An-Nisa 4:23]]"
 cssclasses:
   - arabic-note
 ---
@@ -3615,6 +3643,319 @@ cssclasses:
   - Fungsi gramatikal: COND – conditional particle ; حرف شرط
   - Morfologi QAC: `COND – conditional particle ; حرف شرط`
   - Sumber: [QAC 4:147:5](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A147%3A5%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/كل الطعام كان - 3-93#Teks ayat|Ali 'Imran 3:93]]
+  - Bentuk ayat: `إِن`
+  - Makna pada ayat: jika
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 3:93:22](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A93%3A22%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/يا أيها الذين آمنوا - 3-100#Teks ayat|Ali 'Imran 3:100]]
+  - Bentuk ayat: `إِن`
+  - Makna pada ayat: jika
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 3:100:4](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A100%3A4%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/لن يضروكم إلا - 3-111#Teks ayat|Ali 'Imran 3:111]]
+  - Bentuk ayat: `وَإِن`
+  - Makna pada ayat: dan sekiranya
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional particle ; الواو استئنافية ; حرف شرط
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional particle ; الواو استئنافية ; حرف شرط`
+  - Sumber: [QAC 3:111:5](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A111%3A5%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/يا أيها الذين آمنوا - 3-118#Teks ayat|Ali 'Imran 3:118]]
+  - Bentuk ayat: `إِن`
+  - Makna pada ayat: jika
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 3:118:28](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A118%3A28%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن تمسسكم حسنة - 3-120#Teks ayat|Ali 'Imran 3:120]]
+  - Bentuk ayat: `إِن`
+  - Makna pada ayat: jika
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 3:120:1](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A120%3A1%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن تمسسكم حسنة - 3-120#Teks ayat|Ali 'Imran 3:120]]
+  - Bentuk ayat: `وَإِن`
+  - Makna pada ayat: dan jika
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط`
+  - Sumber: [QAC 3:120:5](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A120%3A5%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن تمسسكم حسنة - 3-120#Teks ayat|Ali 'Imran 3:120]]
+  - Bentuk ayat: `وَإِن`
+  - Makna pada ayat: dan jika
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط`
+  - Sumber: [QAC 3:120:10](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A120%3A10%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/بلى إن تصبروا - 3-125#Teks ayat|Ali 'Imran 3:125]]
+  - Bentuk ayat: `إِن`
+  - Makna pada ayat: jika
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 3:125:2](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A125%3A2%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ولا تهنوا ولا - 3-139#Teks ayat|Ali 'Imran 3:139]]
+  - Bentuk ayat: `إِن`
+  - Makna pada ayat: jika
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 3:139:7](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A139%3A7%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن يمسسكم قرح - 3-140#Teks ayat|Ali 'Imran 3:140]]
+  - Bentuk ayat: `إِن`
+  - Makna pada ayat: jika
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 3:140:1](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A140%3A1%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وما محمد إلا - 3-144#Teks ayat|Ali 'Imran 3:144]]
+  - Bentuk ayat: `أَفَإِن`
+  - Makna pada ayat: apakah jika
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; COND – conditional particle ; الهمزة همزة استفهام ; الفاء زائدة ; حرف شرط
+  - Imbuhan: `أَ` (segmen QAC INTG), `فَ` (segmen QAC SUP)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; COND – conditional particle ; الهمزة همزة استفهام ; الفاء زائدة ; حرف شرط`
+  - Sumber: [QAC 3:144:10](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A144%3A10%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/يا أيها الذين آمنوا - 3-149#Teks ayat|Ali 'Imran 3:149]]
+  - Bentuk ayat: `إِن`
+  - Makna pada ayat: jika
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 3:149:4](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A149%3A4%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن ينصركم الله - 3-160#Teks ayat|Ali 'Imran 3:160]]
+  - Bentuk ayat: `إِن`
+  - Makna pada ayat: jika
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 3:160:1](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A160%3A1%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن ينصركم الله - 3-160#Teks ayat|Ali 'Imran 3:160]]
+  - Bentuk ayat: `وَإِن`
+  - Makna pada ayat: dan jika
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط`
+  - Sumber: [QAC 3:160:7](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A160%3A7%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/لقد من الله - 3-164#Teks ayat|Ali 'Imran 3:164]]
+  - Bentuk ayat: `وَإِن`
+  - Makna pada ayat: dan sedangkan
+  - Fungsi gramatikal: CIRC – prefixed circumstantial particle ; COND – conditional particle ; الواو حالية ; حرف شرط
+  - Imbuhan: `وَ` (segmen QAC CIRC)
+  - Morfologi QAC: `CIRC – prefixed circumstantial particle ; COND – conditional particle ; الواو حالية ; حرف شرط`
+  - Sumber: [QAC 3:164:19](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A164%3A19%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/الذين قالوا لإخوانهم - 3-168#Teks ayat|Ali 'Imran 3:168]]
+  - Bentuk ayat: `إِن`
+  - Makna pada ayat: jika
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 3:168:14](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A168%3A14%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إنما ذلكم الشيطان - 3-175#Teks ayat|Ali 'Imran 3:175]]
+  - Bentuk ayat: `إِن`
+  - Makna pada ayat: jika
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 3:175:9](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A175%3A9%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ما كان الله - 3-179#Teks ayat|Ali 'Imran 3:179]]
+  - Bentuk ayat: `وَإِن`
+  - Makna pada ayat: dan jika
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional particle ; الواو استئنافية ; حرف شرط
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional particle ; الواو استئنافية ; حرف شرط`
+  - Sumber: [QAC 3:179:31](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A179%3A31%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/الذين قالوا إن - 3-183#Teks ayat|Ali 'Imran 3:183]]
+  - Bentuk ayat: `إِن`
+  - Makna pada ayat: jika
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 3:183:26](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A183%3A26%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فإن كذبوك فقد - 3-184#Teks ayat|Ali 'Imran 3:184]]
+  - Bentuk ayat: `فَإِن`
+  - Makna pada ayat: maka jika
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional particle ; الفاء استئنافية ; حرف شرط
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional particle ; الفاء استئنافية ; حرف شرط`
+  - Sumber: [QAC 3:184:1](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A184%3A1%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/لتبلون في أموالكم - 3-186#Teks ayat|Ali 'Imran 3:186]]
+  - Bentuk ayat: `وَإِن`
+  - Makna pada ayat: dan jika
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional particle ; الواو استئنافية ; حرف شرط
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional particle ; الواو استئنافية ; حرف شرط`
+  - Sumber: [QAC 3:186:17](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A186%3A17%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وإن خفتم ألا - 4-3#Teks ayat|An-Nisa 4:3]]
+  - Bentuk ayat: `وَإِنْ`
+  - Makna pada ayat: dan jika
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional particle ; الواو استئنافية ; حرف شرط
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional particle ; الواو استئنافية ; حرف شرط`
+  - Sumber: [QAC 4:3:1](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A3%3A1%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وإن خفتم ألا - 4-3#Teks ayat|An-Nisa 4:3]]
+  - Bentuk ayat: `فَإِنْ`
+  - Makna pada ayat: maka jika
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; COND – conditional particle ; الفاء عاطفة ; حرف شرط
+  - Imbuhan: `فَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; COND – conditional particle ; الفاء عاطفة ; حرف شرط`
+  - Sumber: [QAC 4:3:16](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A3%3A16%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وآتوا النساء صدقاتهن - 4-4#Teks ayat|An-Nisa 4:4]]
+  - Bentuk ayat: `فَإِن`
+  - Makna pada ayat: maka jika
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional particle ; الفاء استئنافية ; حرف شرط
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional particle ; الفاء استئنافية ; حرف شرط`
+  - Sumber: [QAC 4:4:5](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A4%3A5%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وابتلوا اليتامى حتى - 4-6#Teks ayat|An-Nisa 4:6]]
+  - Bentuk ayat: `فَإِنْ`
+  - Makna pada ayat: maka jika
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional particle ; الفاء استئنافية ; حرف شرط
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional particle ; الفاء استئنافية ; حرف شرط`
+  - Sumber: [QAC 4:6:7](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A6%3A7%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يوصيكم الله في - 4-11#Teks ayat|An-Nisa 4:11]]
+  - Bentuk ayat: `فَإِن`
+  - Makna pada ayat: maka jika
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional particle ; الفاء استئنافية ; حرف شرط
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional particle ; الفاء استئنافية ; حرف شرط`
+  - Sumber: [QAC 4:11:9](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A11%3A9%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يوصيكم الله في - 4-11#Teks ayat|An-Nisa 4:11]]
+  - Bentuk ayat: `وَإِن`
+  - Makna pada ayat: dan jika
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط`
+  - Sumber: [QAC 4:11:18](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A11%3A18%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يوصيكم الله في - 4-11#Teks ayat|An-Nisa 4:11]]
+  - Bentuk ayat: `إِن`
+  - Makna pada ayat: jika
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 4:11:30](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A11%3A30%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يوصيكم الله في - 4-11#Teks ayat|An-Nisa 4:11]]
+  - Bentuk ayat: `فَإِن`
+  - Makna pada ayat: maka jika
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional particle ; الفاء استئنافية ; حرف شرط
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional particle ; الفاء استئنافية ; حرف شرط`
+  - Sumber: [QAC 4:11:34](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A11%3A34%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يوصيكم الله في - 4-11#Teks ayat|An-Nisa 4:11]]
+  - Bentuk ayat: `فَإِن`
+  - Makna pada ayat: maka jika
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional particle ; الفاء استئنافية ; حرف شرط
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional particle ; الفاء استئنافية ; حرف شرط`
+  - Sumber: [QAC 4:11:43](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A11%3A43%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ولكم نصف ما - 4-12#Teks ayat|An-Nisa 4:12]]
+  - Bentuk ayat: `إِن`
+  - Makna pada ayat: jika
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 4:12:6](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A12%3A6%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ولكم نصف ما - 4-12#Teks ayat|An-Nisa 4:12]]
+  - Bentuk ayat: `فَإِن`
+  - Makna pada ayat: maka jika
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional particle ; الفاء استئنافية ; حرف شرط
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional particle ; الفاء استئنافية ; حرف شرط`
+  - Sumber: [QAC 4:12:11](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A12%3A11%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ولكم نصف ما - 4-12#Teks ayat|An-Nisa 4:12]]
+  - Bentuk ayat: `إِن`
+  - Makna pada ayat: jika
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 4:12:30](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A12%3A30%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ولكم نصف ما - 4-12#Teks ayat|An-Nisa 4:12]]
+  - Bentuk ayat: `فَإِن`
+  - Makna pada ayat: maka jika
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional particle ; الفاء استئنافية ; حرف شرط
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional particle ; الفاء استئنافية ; حرف شرط`
+  - Sumber: [QAC 4:12:35](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A12%3A35%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ولكم نصف ما - 4-12#Teks ayat|An-Nisa 4:12]]
+  - Bentuk ayat: `وَإِن`
+  - Makna pada ayat: dan jika
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط`
+  - Sumber: [QAC 4:12:50](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A12%3A50%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ولكم نصف ما - 4-12#Teks ayat|An-Nisa 4:12]]
+  - Bentuk ayat: `فَإِن`
+  - Makna pada ayat: maka jika
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; COND – conditional particle ; الفاء عاطفة ; حرف شرط
+  - Imbuhan: `فَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; COND – conditional particle ; الفاء عاطفة ; حرف شرط`
+  - Sumber: [QAC 4:12:65](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A12%3A65%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/واللاتي يأتين الفاحشة - 4-15#Teks ayat|An-Nisa 4:15]]
+  - Bentuk ayat: `فَإِن`
+  - Makna pada ayat: maka jika
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional particle ; الفاء استئنافية ; حرف شرط
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional particle ; الفاء استئنافية ; حرف شرط`
+  - Sumber: [QAC 4:15:10](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A15%3A10%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/واللذان يأتيانها منكم - 4-16#Teks ayat|An-Nisa 4:16]]
+  - Bentuk ayat: `فَإِن`
+  - Makna pada ayat: maka jika
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional particle ; الفاء استئنافية ; حرف شرط
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional particle ; الفاء استئنافية ; حرف شرط`
+  - Sumber: [QAC 4:16:5](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A16%3A5%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-19#Teks ayat|An-Nisa 4:19]]
+  - Bentuk ayat: `فَإِن`
+  - Makna pada ayat: maka jika
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional particle ; الفاء استئنافية ; حرف شرط
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional particle ; الفاء استئنافية ; حرف شرط`
+  - Sumber: [QAC 4:19:24](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A19%3A24%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وإن أردتم استبدال - 4-20#Teks ayat|An-Nisa 4:20]]
+  - Bentuk ayat: `وَإِنْ`
+  - Makna pada ayat: dan jika
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط`
+  - Sumber: [QAC 4:20:1](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A20%3A1%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/حرمت عليكم أمهاتكم - 4-23#Teks ayat|An-Nisa 4:23]]
+  - Bentuk ayat: `فَإِن`
+  - Makna pada ayat: maka jika
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional particle ; الفاء استئنافية ; حرف شرط
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional particle ; الفاء استئنافية ; حرف شرط`
+  - Sumber: [QAC 4:23:29](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A23%3A29%29)
 
 ## Pertanyaan terbuka
 

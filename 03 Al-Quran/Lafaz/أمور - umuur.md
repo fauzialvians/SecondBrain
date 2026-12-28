@@ -15,6 +15,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/يعلم ما بين - 22-76#Teks ayat|Al-Hajj 22:76]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/وإذ يريكموهم إذ - 8-44#Teks ayat|Al-Anfal 8:44]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/لقد ابتغوا الفتنة - 9-48#Teks ayat|At-Tawbah 9:48]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ولله ما في - 3-109#Teks ayat|Ali 'Imran 3:109]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/لتبلون في أموالكم - 3-186#Teks ayat|Ali 'Imran 3:186]]"
 cssclasses:
   - arabic-note
 ---
@@ -122,6 +124,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
   - Sumber: [QAC 9:48:8](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A48%3A8%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ولله ما في - 3-109#Teks ayat|Ali 'Imran 3:109]]
+  - Bentuk ayat: `الْأُمُورُ`
+  - Makna pada ayat: segala urusan
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 3:109:11](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A109%3A11%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/لتبلون في أموالكم - 3-186#Teks ayat|Ali 'Imran 3:186]]
+  - Bentuk ayat: `الْأُمُورِ`
+  - Makna pada ayat: urusan
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 3:186:24](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A186%3A24%29)
 
 ## Pertanyaan terbuka
 

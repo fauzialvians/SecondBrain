@@ -6,6 +6,7 @@ part_of_speech: "kata sambung (isim maushul) (QAC POS REL)"
 meaning: "dua yang"
 occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/وقال الذين كفروا - 41-29#Teks ayat|Fussilat 41:29]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/واللذان يأتيانها منكم - 4-16#Teks ayat|An-Nisa 4:16]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Fungsi gramatikal: REL – masculine dual relative pronoun ; اسم موصول
   - Morfologi QAC: `REL – masculine dual relative pronoun ; اسم موصول`
   - Sumber: [QAC 41:29:6](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A29%3A6%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/واللذان يأتيانها منكم - 4-16#Teks ayat|An-Nisa 4:16]]
+  - Bentuk ayat: `وَاللَّذَانِ`
+  - Makna pada ayat: dan dua orang yang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – masculine dual relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – masculine dual relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 4:16:1](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A16%3A1%29)
 
 ## Pertanyaan terbuka
 

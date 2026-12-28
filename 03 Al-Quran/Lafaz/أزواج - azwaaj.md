@@ -46,6 +46,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وقالوا ما في - 6-139#Teks ayat|Al-An'am 6:139]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ثمانية أزواج من - 6-143#Teks ayat|Al-An'am 6:143]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/والذين آمنوا وعملوا - 4-57#Teks ayat|An-Nisa 4:57]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ولكم نصف ما - 4-12#Teks ayat|An-Nisa 4:12]]"
 cssclasses:
   - arabic-note
 ---
@@ -457,6 +458,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine plural indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 4:57:16](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A57%3A16%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ولكم نصف ما - 4-12#Teks ayat|An-Nisa 4:12]]
+  - Bentuk ayat: `أَزْوَاجُكُمْ`
+  - Makna pada ayat: isteri-isterimu
+  - Fungsi gramatikal: N – nominative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 4:12:5](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A12%3A5%29)
 
 ## Pertanyaan terbuka
 

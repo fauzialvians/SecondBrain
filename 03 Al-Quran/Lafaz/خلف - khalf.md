@@ -21,6 +21,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/فاليوم ننجيك ببدنك - 10-92#Teks ayat|Yunus 10:92]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/فإما تثقفنهم في - 8-57#Teks ayat|Al-Anfal 8:57]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ثم لآتينهم من - 7-17#Teks ayat|Al-A'raf 7:17]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/فرحين بما آتاهم - 3-170#Teks ayat|Ali 'Imran 3:170]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وليخش الذين لو - 4-9#Teks ayat|An-Nisa 4:9]]"
 cssclasses:
   - arabic-note
 ---
@@ -192,6 +194,24 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 7:17:7](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A17%3A7%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فرحين بما آتاهم - 3-170#Teks ayat|Ali 'Imran 3:170]]
+  - Bentuk ayat: `خَلْفِهِمْ`
+  - Makna pada ayat: belakang mereka
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 3:170:13](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A170%3A13%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وليخش الذين لو - 4-9#Teks ayat|An-Nisa 4:9]]
+  - Bentuk ayat: `خَلْفِهِمْ`
+  - Makna pada ayat: belakang mereka
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 4:9:6](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A9%3A6%29)
 
 ## Pertanyaan terbuka
 

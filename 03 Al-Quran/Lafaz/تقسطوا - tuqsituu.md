@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kamu berlaku adil"
 occurrences:
   - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/لا ينهاكم الله - 60-8#Teks ayat|Al-Mumtahanah 60:8]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وإن خفتم ألا - 4-3#Teks ayat|An-Nisa 4:3]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `وٓا۟` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form IV) imperfect verb, subjunctive mood ; PRON – subject pronoun ; الواو عاطفة ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 60:8:16](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A8%3A16%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وإن خفتم ألا - 4-3#Teks ayat|An-Nisa 4:3]]
+  - Bentuk ayat: `تُقْسِطُوا`
+  - Makna pada ayat: kamu berlaku adil
+  - Fungsi gramatikal: V – 2nd person masculine plural (form IV) imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural (form IV) imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 4:3:4](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A3%3A4%29)
 
 ## Pertanyaan terbuka
 

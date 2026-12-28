@@ -17,6 +17,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/الذين يقيمون الصلاة - 8-3#Teks ayat|Al-Anfal 8:3]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/إن الذين كفروا - 8-36#Teks ayat|Al-Anfal 8:36]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/والذين ينفقون أموالهم - 4-38#Teks ayat|An-Nisa 4:38]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/مثل ما ينفقون - 3-117#Teks ayat|Ali 'Imran 3:117]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/الذين ينفقون في - 3-134#Teks ayat|Ali 'Imran 3:134]]"
 cssclasses:
   - arabic-note
 ---
@@ -149,6 +151,22 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 4:38:2](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A38%3A2%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/مثل ما ينفقون - 3-117#Teks ayat|Ali 'Imran 3:117]]
+  - Bentuk ayat: `يُنفِقُونَ`
+  - Makna pada ayat: mereka nafkahkan
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 3:117:3](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A117%3A3%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/الذين ينفقون في - 3-134#Teks ayat|Ali 'Imran 3:134]]
+  - Bentuk ayat: `يُنفِقُونَ`
+  - Makna pada ayat: (mereka) menafkahkan
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 3:134:2](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A134%3A2%29)
 
 ## Pertanyaan terbuka
 

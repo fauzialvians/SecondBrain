@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "dua pertiga"
 occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يستفتونك قل الله - 4-176#Teks ayat|An-Nisa 4:176]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يوصيكم الله في - 4-11#Teks ayat|An-Nisa 4:11]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,13 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine dual noun ; اسم مرفوع`
   - Sumber: [QAC 4:176:30](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A176%3A30%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يوصيكم الله في - 4-11#Teks ayat|An-Nisa 4:11]]
+  - Bentuk ayat: `ثُلُثَا`
+  - Makna pada ayat: dua pertiga
+  - Fungsi gramatikal: N – nominative masculine dual noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine dual noun ; اسم مرفوع`
+  - Sumber: [QAC 4:11:15](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A11%3A15%29)
 
 ## Pertanyaan terbuka
 

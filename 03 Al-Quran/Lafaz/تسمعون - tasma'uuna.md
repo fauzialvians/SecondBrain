@@ -7,6 +7,7 @@ meaning: "kamu mendengar"
 occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/قل أرأيتم إن - 28-71#Teks ayat|Al-Qasas 28:71]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/يا أيها الذين آمنوا - 8-20#Teks ayat|Al-Anfal 8:20]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/لتبلون في أموالكم - 3-186#Teks ayat|Ali 'Imran 3:186]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,15 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 8:20:11](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A20%3A11%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/لتبلون في أموالكم - 3-186#Teks ayat|Ali 'Imran 3:186]]
+  - Bentuk ayat: `وَلَتَسْمَعُنَّ`
+  - Makna pada ayat: dan sungguh kamu akan mendengar
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; V – 2nd person masculine plural imperfect verb ; EMPH – emphatic suffix nūn ; الواو عاطفة ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `لَ` (penanda taukid), `نَّ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; V – 2nd person masculine plural imperfect verb ; EMPH – emphatic suffix nūn ; الواو عاطفة ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد`
+  - Sumber: [QAC 3:186:5](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A186%3A5%29)
 
 ## Pertanyaan terbuka
 

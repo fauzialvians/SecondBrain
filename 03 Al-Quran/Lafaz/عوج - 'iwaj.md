@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/الذين يصدون عن - 11-19#Teks ayat|Hud 11:19]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/الذين يصدون عن - 7-45#Teks ayat|Al-A'raf 7:45]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولا تقعدوا بكل - 7-86#Teks ayat|Al-A'raf 7:86]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/قل يا أهل الكتاب - 3-99#Teks ayat|Ali 'Imran 3:99]]"
 cssclasses:
   - arabic-note
 ---
@@ -102,6 +103,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 7:86:14](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A86%3A14%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قل يا أهل الكتاب - 3-99#Teks ayat|Ali 'Imran 3:99]]
+  - Bentuk ayat: `عِوَجًا`
+  - Makna pada ayat: (menjadi) bengkok
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 3:99:12](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A99%3A12%29)
 
 ## Pertanyaan terbuka
 

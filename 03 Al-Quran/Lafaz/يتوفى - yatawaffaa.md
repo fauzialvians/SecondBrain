@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/قل يا أيها الناس - 10-104#Teks ayat|Yunus 10:104]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/ولو ترى إذ - 8-50#Teks ayat|Al-Anfal 8:50]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي يتوفاكم - 6-60#Teks ayat|Al-An'am 6:60]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/واللاتي يأتين الفاحشة - 4-15#Teks ayat|An-Nisa 4:15]]"
 cssclasses:
   - arabic-note
 ---
@@ -87,6 +88,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular (form V) imperfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 6:60:3](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A60%3A3%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/واللاتي يأتين الفاحشة - 4-15#Teks ayat|An-Nisa 4:15]]
+  - Bentuk ayat: `يَتَوَفَّاهُنَّ`
+  - Makna pada ayat: mewafatkan mereka
+  - Fungsi gramatikal: V – 3rd person masculine singular (form V) imperfect verb, subjunctive mood ; PRON – 3rd person feminine plural object pronoun ; فعل مضارع منصوب و«هن» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُنَّ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular (form V) imperfect verb, subjunctive mood ; PRON – 3rd person feminine plural object pronoun ; فعل مضارع منصوب و«هن» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 4:15:16](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A15%3A16%29)
 
 ## Pertanyaan terbuka
 

@@ -15,6 +15,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وإن عاقبتم فعاقبوا - 16-126#Teks ayat|An-Nahl 16:126]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/وأطيعوا الله ورسوله - 8-46#Teks ayat|Al-Anfal 8:46]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/الآن خفف الله - 8-66#Teks ayat|Al-Anfal 8:66]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/أم حسبتم أن - 3-142#Teks ayat|Ali 'Imran 3:142]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وكأين من نبي - 3-146#Teks ayat|Ali 'Imran 3:146]]"
 cssclasses:
   - arabic-note
 ---
@@ -121,6 +123,22 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
   - Sumber: [QAC 8:66:26](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A66%3A26%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/أم حسبتم أن - 3-142#Teks ayat|Ali 'Imran 3:142]]
+  - Bentuk ayat: `الصَّابِرِينَ`
+  - Makna pada ayat: orang-orang yang sabar
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 3:142:13](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A142%3A13%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وكأين من نبي - 3-146#Teks ayat|Ali 'Imran 3:146]]
+  - Bentuk ayat: `الصَّابِرِينَ`
+  - Makna pada ayat: orang-orang yang sabar
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 3:146:21](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A146%3A21%29)
 
 ## Pertanyaan terbuka
 

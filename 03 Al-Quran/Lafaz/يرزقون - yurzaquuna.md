@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "mereka di beri rezeki"
 occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/من عمل سيئة - 40-40#Teks ayat|Ghafir 40:40]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ولا تحسبن الذين - 3-169#Teks ayat|Ali 'Imran 3:169]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
   - Sumber: [QAC 40:40:20](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A40%3A20%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ولا تحسبن الذين - 3-169#Teks ayat|Ali 'Imran 3:169]]
+  - Bentuk ayat: `يُرْزَقُونَ`
+  - Makna pada ayat: mereka mendapat rezki
+  - Fungsi gramatikal: V – 3rd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
+  - Sumber: [QAC 3:169:13](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A169%3A13%29)
 
 ## Pertanyaan terbuka
 

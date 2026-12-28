@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/قل لن يصيبنا - 9-51#Teks ayat|At-Tawbah 9:51]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/وإن تولوا فاعلموا - 8-40#Teks ayat|Al-Anfal 8:40]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ثم ردوا إلى - 6-62#Teks ayat|Al-An'am 6:62]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/بل الله مولاكم - 3-150#Teks ayat|Ali 'Imran 3:150]]"
 cssclasses:
   - arabic-note
 ---
@@ -179,6 +180,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 6:62:5](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A62%3A5%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/بل الله مولاكم - 3-150#Teks ayat|Ali 'Imran 3:150]]
+  - Bentuk ayat: `مَوْلَاكُمْ ۖ`
+  - Makna pada ayat: perlindunganmu
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 3:150:3](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A150%3A3%29)
 
 ## Pertanyaan terbuka
 

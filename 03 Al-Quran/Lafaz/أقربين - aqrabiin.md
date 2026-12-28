@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وأنذر عشيرتك الأقربين - 26-214#Teks ayat|Ash-Shu'ara 26:214]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ولكل جعلنا موالي - 4-33#Teks ayat|An-Nisa 4:33]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-135#Teks ayat|An-Nisa 4:135]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/للرجال نصيب مما - 4-7#Teks ayat|An-Nisa 4:7]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,22 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural noun ; الواو عاطفة ; اسم مجرور`
   - Sumber: [QAC 4:135:14](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A135%3A14%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/للرجال نصيب مما - 4-7#Teks ayat|An-Nisa 4:7]]
+  - Bentuk ayat: `وَالْأَقْرَبُونَ`
+  - Makna pada ayat: dan kerabat mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 4:7:6](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A7%3A6%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/للرجال نصيب مما - 4-7#Teks ayat|An-Nisa 4:7]]
+  - Bentuk ayat: `وَالْأَقْرَبُونَ`
+  - Makna pada ayat: dan kerabat mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 4:7:12](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A7%3A12%29)
 
 ## Pertanyaan terbuka
 

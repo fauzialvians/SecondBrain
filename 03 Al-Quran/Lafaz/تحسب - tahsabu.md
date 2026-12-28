@@ -12,6 +12,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وتحسبهم أيقاظا وهم - 18-18#Teks ayat|Al-Kahf 18:18]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/ولا تحسبن الله - 14-42#Teks ayat|Ibrahim 14:42]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/فلا تحسبن الله - 14-47#Teks ayat|Ibrahim 14:47]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ولا تحسبن الذين - 3-169#Teks ayat|Ali 'Imran 3:169]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/لا تحسبن الذين - 3-188#Teks ayat|Ali 'Imran 3:188]]"
 cssclasses:
   - arabic-note
 ---
@@ -100,6 +102,33 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `V – 2nd person masculine singular imperfect verb ; EMPH – emphatic suffix nūn ; فعل مضارع والنون للتوكيد`
   - Sumber: [QAC 14:47:2](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A47%3A2%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ولا تحسبن الذين - 3-169#Teks ayat|Ali 'Imran 3:169]]
+  - Bentuk ayat: `تَحْسَبَنَّ`
+  - Makna pada ayat: kamu mengira
+  - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb, jussive mood ; EMPH – emphatic suffix nūn ; فعل مضارع مجزوم والنون للتوكيد
+  - Imbuhan: `نَّ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `V – 2nd person masculine singular imperfect verb, jussive mood ; EMPH – emphatic suffix nūn ; فعل مضارع مجزوم والنون للتوكيد`
+  - Sumber: [QAC 3:169:2](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A169%3A2%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/لا تحسبن الذين - 3-188#Teks ayat|Ali 'Imran 3:188]]
+  - Bentuk ayat: `تَحْسَبَنَّ`
+  - Makna pada ayat: kamu mengira
+  - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb ; EMPH – emphatic suffix nūn ; فعل مضارع والنون للتوكيد
+  - Imbuhan: `نَّ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `V – 2nd person masculine singular imperfect verb ; EMPH – emphatic suffix nūn ; فعل مضارع والنون للتوكيد`
+  - Sumber: [QAC 3:188:2](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A188%3A2%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/لا تحسبن الذين - 3-188#Teks ayat|Ali 'Imran 3:188]]
+  - Bentuk ayat: `تَحْسَبَنَّهُم`
+  - Makna pada ayat: kamu menyangka
+  - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb ; EMPH – emphatic suffix nūn ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع والنون للتوكيد و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نَّ` (penanda taukid), `هُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `V – 2nd person masculine singular imperfect verb ; EMPH – emphatic suffix nūn ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع والنون للتوكيد و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 3:188:14](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A188%3A14%29)
 
 ## Pertanyaan terbuka
 

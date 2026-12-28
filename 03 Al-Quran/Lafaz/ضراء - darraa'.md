@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وما أرسلنا في - 7-94#Teks ayat|Al-A'raf 7:94]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ثم بدلنا مكان - 7-95#Teks ayat|Al-A'raf 7:95]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ولقد أرسلنا إلى - 6-42#Teks ayat|Al-An'am 6:42]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/الذين ينفقون في - 3-134#Teks ayat|Ali 'Imran 3:134]]"
 cssclasses:
   - arabic-note
 ---
@@ -82,6 +83,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive feminine noun ; الواو عاطفة ; اسم مجرور`
   - Sumber: [QAC 6:42:9](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A42%3A9%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/الذين ينفقون في - 3-134#Teks ayat|Ali 'Imran 3:134]]
+  - Bentuk ayat: `وَالضَّرَّاءِ`
+  - Makna pada ayat: dan diwaktu susah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive feminine noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive feminine noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 3:134:5](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A134%3A5%29)
 
 ## Pertanyaan terbuka
 

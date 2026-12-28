@@ -30,6 +30,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال ما منعك - 7-12#Teks ayat|Al-A'raf 7:12]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-8#Teks ayat|Al-Ma'idah 5:8]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وحسبوا ألا تكون - 5-71#Teks ayat|Al-Ma'idah 5:71]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/فرحين بما آتاهم - 3-170#Teks ayat|Ali 'Imran 3:170]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ولا يحزنك الذين - 3-176#Teks ayat|Ali 'Imran 3:176]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/الذين قالوا إن - 3-183#Teks ayat|Ali 'Imran 3:183]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وإن خفتم ألا - 4-3#Teks ayat|An-Nisa 4:3]]"
 cssclasses:
   - arabic-note
 ---
@@ -232,6 +236,48 @@ cssclasses:
   - Fungsi gramatikal: SUB – subordinating conjunction ; NEG – negative particle ; حرف مصدري ; حرف نفي
   - Morfologi QAC: `SUB – subordinating conjunction ; NEG – negative particle ; حرف مصدري ; حرف نفي`
   - Sumber: [QAC 5:71:2](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A71%3A2%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فرحين بما آتاهم - 3-170#Teks ayat|Ali 'Imran 3:170]]
+  - Bentuk ayat: `أَلَّا`
+  - Makna pada ayat: bahwa tidak
+  - Fungsi gramatikal: SUB – subordinating conjunction ; NEG – negative particle ; حرف مصدري ; حرف نفي
+  - Morfologi QAC: `SUB – subordinating conjunction ; NEG – negative particle ; حرف مصدري ; حرف نفي`
+  - Sumber: [QAC 3:170:14](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A170%3A14%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ولا يحزنك الذين - 3-176#Teks ayat|Ali 'Imran 3:176]]
+  - Bentuk ayat: `أَلَّا`
+  - Makna pada ayat: bahwa tidak
+  - Fungsi gramatikal: SUB – subordinating conjunction ; NEG – negative particle ; حرف مصدري ; حرف نفي
+  - Morfologi QAC: `SUB – subordinating conjunction ; NEG – negative particle ; حرف مصدري ; حرف نفي`
+  - Sumber: [QAC 3:176:14](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A176%3A14%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/الذين قالوا إن - 3-183#Teks ayat|Ali 'Imran 3:183]]
+  - Bentuk ayat: `أَلَّا`
+  - Makna pada ayat: supaya tidak
+  - Fungsi gramatikal: SUB – subordinating conjunction ; NEG – negative particle ; حرف مصدري ; حرف نفي
+  - Morfologi QAC: `SUB – subordinating conjunction ; NEG – negative particle ; حرف مصدري ; حرف نفي`
+  - Sumber: [QAC 3:183:7](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A183%3A7%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وإن خفتم ألا - 4-3#Teks ayat|An-Nisa 4:3]]
+  - Bentuk ayat: `أَلَّا`
+  - Makna pada ayat: bahwa tidak
+  - Fungsi gramatikal: SUB – subordinating conjunction ; NEG – negative particle ; حرف مصدري ; حرف نفي
+  - Morfologi QAC: `SUB – subordinating conjunction ; NEG – negative particle ; حرف مصدري ; حرف نفي`
+  - Sumber: [QAC 4:3:3](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A3%3A3%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وإن خفتم ألا - 4-3#Teks ayat|An-Nisa 4:3]]
+  - Bentuk ayat: `أَلَّا`
+  - Makna pada ayat: bahwa tidak
+  - Fungsi gramatikal: SUB – subordinating conjunction ; NEG – negative particle ; حرف مصدري ; حرف نفي
+  - Morfologi QAC: `SUB – subordinating conjunction ; NEG – negative particle ; حرف مصدري ; حرف نفي`
+  - Sumber: [QAC 4:3:18](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A3%3A18%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وإن خفتم ألا - 4-3#Teks ayat|An-Nisa 4:3]]
+  - Bentuk ayat: `أَلَّا`
+  - Makna pada ayat: bahwa tidak
+  - Fungsi gramatikal: SUB – subordinating conjunction ; NEG – negative particle ; حرف مصدري ; حرف نفي
+  - Morfologi QAC: `SUB – subordinating conjunction ; NEG – negative particle ; حرف مصدري ; حرف نفي`
+  - Sumber: [QAC 4:3:27](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A3%3A27%29)
 
 ## Pertanyaan terbuka
 

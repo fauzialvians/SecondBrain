@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "orang-orang yang bodoh/kurang akal"
 occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/واختار موسى قومه - 7-155#Teks ayat|Al-A'raf 7:155]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ولا تؤتوا السفهاء - 4-5#Teks ayat|An-Nisa 4:5]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
   - Sumber: [QAC 7:155:21](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A155%3A21%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ولا تؤتوا السفهاء - 4-5#Teks ayat|An-Nisa 4:5]]
+  - Bentuk ayat: `السُّفَهَاءَ`
+  - Makna pada ayat: orang-orang bodoh/belum sempurna akalnya
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 4:5:3](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A5%3A3%29)
 
 ## Pertanyaan terbuka
 

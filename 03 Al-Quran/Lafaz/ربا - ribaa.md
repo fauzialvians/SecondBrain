@@ -7,6 +7,7 @@ meaning: "riba"
 occurrences:
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/وما آتيتم من - 30-39#Teks ayat|Ar-Rum 30:39]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/وأخذهم الربا وقد - 4-161#Teks ayat|An-Nisa 4:161]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/يا أيها الذين آمنوا - 3-130#Teks ayat|Ali 'Imran 3:130]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 4:161:2](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A161%3A2%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/يا أيها الذين آمنوا - 3-130#Teks ayat|Ali 'Imran 3:130]]
+  - Bentuk ayat: `الرِّبَا`
+  - Makna pada ayat: riba
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 3:130:6](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A130%3A6%29)
 
 ## Pertanyaan terbuka
 

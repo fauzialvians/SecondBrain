@@ -15,6 +15,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وإذا جاءتهم آية - 6-124#Teks ayat|Al-An'am 6:124]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وما لنا لا - 5-84#Teks ayat|Al-Ma'idah 5:84]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/إن الذين يكفرون - 4-150#Teks ayat|An-Nisa 4:150]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/الذين قالوا إن - 3-183#Teks ayat|Ali 'Imran 3:183]]"
 cssclasses:
   - arabic-note
 ---
@@ -115,6 +116,13 @@ cssclasses:
   - Fungsi gramatikal: V – 1st person plural (form IV) imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 1st person plural (form IV) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 4:150:13](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A150%3A13%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/الذين قالوا إن - 3-183#Teks ayat|Ali 'Imran 3:183]]
+  - Bentuk ayat: `نُؤْمِنَ`
+  - Makna pada ayat: kami beriman
+  - Fungsi gramatikal: V – 1st person plural (form IV) imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 1st person plural (form IV) imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 3:183:8](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A183%3A8%29)
 
 ## Pertanyaan terbuka
 

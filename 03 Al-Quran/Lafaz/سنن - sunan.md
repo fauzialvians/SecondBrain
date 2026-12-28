@@ -3,9 +3,10 @@ type: quran-lexeme
 lemma: "سُنَن"
 root: "[[03 Al-Quran/Akar Kata/Referensi/سنن|سنن]]"
 part_of_speech: "isim (QAC POS N)"
-meaning: "berbagai jalan"
+meaning: "berbagai jalan; sunah-sunah"
 occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يريد الله ليبين - 4-26#Teks ayat|An-Nisa 4:26]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/قد خلت من - 3-137#Teks ayat|Ali 'Imran 3:137]]"
 cssclasses:
   - arabic-note
 ---
@@ -16,7 +17,7 @@ cssclasses:
 > **Lafaz:** سُنَن
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/سنن|سنن]]
 > **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
-> **Arti ringkas:** berbagai jalan
+> **Arti ringkas:** berbagai jalan; sunah-sunah
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -39,6 +40,14 @@ cssclasses:
   - Fungsi gramatikal: N – accusative feminine plural noun ; اسم منصوب
   - Morfologi QAC: `N – accusative feminine plural noun ; اسم منصوب`
   - Sumber: [QAC 4:26:6](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A26%3A6%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قد خلت من - 3-137#Teks ayat|Ali 'Imran 3:137]]
+  - Bentuk ayat: `سُنَنٌ`
+  - Makna pada ayat: sunnah
+  - Fungsi gramatikal: N – nominative feminine plural indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative feminine plural indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 3:137:5](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A137%3A5%29)
 
 ## Pertanyaan terbuka
 

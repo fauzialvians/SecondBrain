@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/019 Maryam/وجعلني مباركا أين - 19-31#Teks ayat|Maryam 19:31]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وهذا كتاب أنزلناه - 6-155#Teks ayat|Al-An'am 6:155]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وهذا كتاب أنزلناه - 6-92#Teks ayat|Al-An'am 6:92]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/إن أول بيت - 3-96#Teks ayat|Ali 'Imran 3:96]]"
 cssclasses:
   - arabic-note
 ---
@@ -94,6 +95,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – nominative masculine indefinite (form III) passive participle ; صفة مرفوعة`
   - Sumber: [QAC 6:92:4](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A92%3A4%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن أول بيت - 3-96#Teks ayat|Ali 'Imran 3:96]]
+  - Bentuk ayat: `مُبَارَكًا`
+  - Makna pada ayat: yang diberkahi
+  - Fungsi gramatikal: N – accusative masculine indefinite (form III) passive participle ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite (form III) passive participle ; اسم منصوب`
+  - Sumber: [QAC 3:96:8](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A96%3A8%29)
 
 ## Pertanyaan terbuka
 

@@ -46,6 +46,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-94#Teks ayat|An-Nisa 4:94]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/وإن امرأة خافت - 4-128#Teks ayat|An-Nisa 4:128]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-135#Teks ayat|An-Nisa 4:135]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/إذ تصعدون ولا - 3-153#Teks ayat|Ali 'Imran 3:153]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ولا يحسبن الذين - 3-180#Teks ayat|Ali 'Imran 3:180]]"
 cssclasses:
   - arabic-note
 ---
@@ -403,6 +405,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
   - Sumber: [QAC 4:135:37](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A135%3A37%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إذ تصعدون ولا - 3-153#Teks ayat|Ali 'Imran 3:153]]
+  - Bentuk ayat: `خَبِيرٌ`
+  - Makna pada ayat: Maha Mengetahui
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 3:153:23](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A153%3A23%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ولا يحسبن الذين - 3-180#Teks ayat|Ali 'Imran 3:180]]
+  - Bentuk ayat: `خَبِيرٌ`
+  - Makna pada ayat: Maha mengetahui
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 3:180:30](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A180%3A30%29)
 
 ## Pertanyaan terbuka
 

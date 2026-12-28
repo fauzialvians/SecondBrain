@@ -14,6 +14,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ولله غيب السماوات - 16-77#Teks ayat|An-Nahl 16:77]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لتجدن أشد الناس - 5-82#Teks ayat|Al-Ma'idah 5:82]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-8#Teks ayat|Al-Ma'idah 5:8]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وليعلم الذين نافقوا - 3-167#Teks ayat|Ali 'Imran 3:167]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يوصيكم الله في - 4-11#Teks ayat|An-Nisa 4:11]]"
 cssclasses:
   - arabic-note
 ---
@@ -108,6 +110,20 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
   - Sumber: [QAC 5:8:18](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A8%3A18%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وليعلم الذين نافقوا - 3-167#Teks ayat|Ali 'Imran 3:167]]
+  - Bentuk ayat: `أَقْرَبُ`
+  - Makna pada ayat: lebih dekat
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 3:167:21](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A167%3A21%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يوصيكم الله في - 4-11#Teks ayat|An-Nisa 4:11]]
+  - Bentuk ayat: `أَقْرَبُ`
+  - Makna pada ayat: lebih dekat
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 4:11:61](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A11%3A61%29)
 
 ## Pertanyaan terbuka
 

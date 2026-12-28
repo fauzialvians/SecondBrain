@@ -21,6 +21,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/إليه مرجعكم جميعا - 10-4#Teks ayat|Yunus 10:4]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وقالوا هذه أنعام - 6-138#Teks ayat|Al-An'am 6:138]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وقالوا ما في - 6-139#Teks ayat|Al-An'am 6:139]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وما محمد إلا - 3-144#Teks ayat|Ali 'Imran 3:144]]"
 cssclasses:
   - arabic-note
 ---
@@ -187,6 +188,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `FUT – prefixed future particle sa ; V – 3rd person masculine singular imperfect verb ; PRON – 3rd person masculine plural object pronoun ; حرف استقبال ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 6:139:18](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A139%3A18%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وما محمد إلا - 3-144#Teks ayat|Ali 'Imran 3:144]]
+  - Bentuk ayat: `وَسَيَجْزِي`
+  - Makna pada ayat: dan akan memberi balasan
+  - Fungsi gramatikal: REM – prefixed resumption particle ; FUT – prefixed future particle sa ; V – 3rd person masculine singular imperfect verb ; الواو استئنافية ; حرف استقبال ; فعل مضارع
+  - Imbuhan: `وَ` (segmen QAC REM), `سَ` (segmen QAC FUT)
+  - Morfologi QAC: `REM – prefixed resumption particle ; FUT – prefixed future particle sa ; V – 3rd person masculine singular imperfect verb ; الواو استئنافية ; حرف استقبال ; فعل مضارع`
+  - Sumber: [QAC 3:144:25](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A144%3A25%29)
 
 ## Pertanyaan terbuka
 

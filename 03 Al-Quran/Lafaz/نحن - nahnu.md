@@ -75,6 +75,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قل تعالوا أتل - 6-151#Teks ayat|Al-An'am 6:151]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وقالوا إن هي - 6-29#Teks ayat|Al-An'am 6:29]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وقالت اليهود والنصارى - 5-18#Teks ayat|Al-Ma'idah 5:18]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/لقد سمع الله - 3-181#Teks ayat|Ali 'Imran 3:181]]"
 cssclasses:
   - arabic-note
 ---
@@ -638,6 +639,14 @@ cssclasses:
   - Fungsi gramatikal: PRON – 1st person plural personal pronoun ; ضمير منفصل
   - Morfologi QAC: `PRON – 1st person plural personal pronoun ; ضمير منفصل`
   - Sumber: [QAC 5:18:4](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A18%3A4%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/لقد سمع الله - 3-181#Teks ayat|Ali 'Imran 3:181]]
+  - Bentuk ayat: `وَنَحْنُ`
+  - Makna pada ayat: dan kami
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRON – 1st person plural personal pronoun ; الواو عاطفة ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 1st person plural personal pronoun ; الواو عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 3:181:10](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A181%3A10%29)
 
 ## Pertanyaan terbuka
 

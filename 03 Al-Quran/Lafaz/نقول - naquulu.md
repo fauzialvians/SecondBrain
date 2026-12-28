@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/إن نقول إلا - 11-54#Teks ayat|Hud 11:54]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/ويوم نحشرهم جميعا - 10-28#Teks ayat|Yunus 10:28]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ويوم نحشرهم جميعا - 6-22#Teks ayat|Al-An'am 6:22]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/لقد سمع الله - 3-181#Teks ayat|Ali 'Imran 3:181]]"
 cssclasses:
   - arabic-note
 ---
@@ -124,6 +125,14 @@ cssclasses:
   - Fungsi gramatikal: V – 1st person plural imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 1st person plural imperfect verb ; فعل مضارع`
   - Sumber: [QAC 6:22:5](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A22%3A5%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/لقد سمع الله - 3-181#Teks ayat|Ali 'Imran 3:181]]
+  - Bentuk ayat: `وَنَقُولُ`
+  - Makna pada ayat: dan Kami katakan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person plural imperfect verb ; الواو عاطفة ; فعل مضارع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural imperfect verb ; الواو عاطفة ; فعل مضارع`
+  - Sumber: [QAC 3:181:19](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A181%3A19%29)
 
 ## Pertanyaan terbuka
 

@@ -41,6 +41,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قل أتعبدون من - 5-76#Teks ayat|Al-Ma'idah 5:76]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/إن الله يأمركم - 4-58#Teks ayat|An-Nisa 4:58]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/من كان يريد - 4-134#Teks ayat|An-Nisa 4:134]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وإذ غدوت من - 3-121#Teks ayat|Ali 'Imran 3:121]]"
 cssclasses:
   - arabic-note
 ---
@@ -358,6 +359,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
   - Sumber: [QAC 4:134:13](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A134%3A13%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وإذ غدوت من - 3-121#Teks ayat|Ali 'Imran 3:121]]
+  - Bentuk ayat: `سَمِيعٌ`
+  - Makna pada ayat: Maha Mendengar
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 3:121:10](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A121%3A10%29)
 
 ## Pertanyaan terbuka
 

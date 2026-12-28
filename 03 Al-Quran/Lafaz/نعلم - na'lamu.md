@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/وممن حولكم من - 9-101#Teks ayat|At-Tawbah 9:101]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قالوا نريد أن - 5-113#Teks ayat|Al-Ma'idah 5:113]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قد نعلم إنه - 6-33#Teks ayat|Al-An'am 6:33]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وليعلم الذين نافقوا - 3-167#Teks ayat|Ali 'Imran 3:167]]"
 cssclasses:
   - arabic-note
 ---
@@ -128,6 +129,13 @@ cssclasses:
   - Fungsi gramatikal: V – 1st person plural imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 1st person plural imperfect verb ; فعل مضارع`
   - Sumber: [QAC 6:33:2](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A33%3A2%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وليعلم الذين نافقوا - 3-167#Teks ayat|Ali 'Imran 3:167]]
+  - Bentuk ayat: `نَعْلَمُ`
+  - Makna pada ayat: kami mengetahui
+  - Fungsi gramatikal: V – 1st person plural imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 1st person plural imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 3:167:15](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A167%3A15%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kamu menjadi"
 occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/وذلكم ظنكم الذي - 41-23#Teks ayat|Fussilat 41:23]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/واعتصموا بحبل الله - 3-103#Teks ayat|Ali 'Imran 3:103]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `فَ` (partikel penghubung prefiks), `تُم` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 2nd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; الفاء عاطفة ; فعل ماض من اخوات «كان» والتاء ضمير متصل في محل رفع اسم «اصبح»`
   - Sumber: [QAC 41:23:7](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A23%3A7%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/واعتصموا بحبل الله - 3-103#Teks ayat|Ali 'Imran 3:103]]
+  - Bentuk ayat: `فَأَصْبَحْتُم`
+  - Makna pada ayat: maka/lalu jadilah kamu
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 2nd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; الفاء عاطفة ; فعل ماض من اخوات «كان» والتاء ضمير متصل في محل رفع اسم «اصبح»
+  - Imbuhan: `فَ` (partikel penghubung prefiks), `تُم` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 2nd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; الفاء عاطفة ; فعل ماض من اخوات «كان» والتاء ضمير متصل في محل رفع اسم «اصبح»`
+  - Sumber: [QAC 3:103:17](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A103%3A17%29)
 
 ## Pertanyaan terbuka
 

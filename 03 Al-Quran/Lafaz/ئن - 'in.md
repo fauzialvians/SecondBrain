@@ -42,6 +42,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قل من ينجيكم - 6-63#Teks ayat|Al-An'am 6:63]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ولقد أخذ الله - 5-12#Teks ayat|Al-Ma'idah 5:12]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ولئن أصابكم فضل - 4-73#Teks ayat|An-Nisa 4:73]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ولئن قتلتم في - 3-157#Teks ayat|Ali 'Imran 3:157]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ولئن متم أو - 3-158#Teks ayat|Ali 'Imran 3:158]]"
 cssclasses:
   - arabic-note
 ---
@@ -428,6 +430,24 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; COND – conditional particle ; الواو عاطفة ; اللام لام التوكيد ; حرف شرط`
   - Sumber: [QAC 4:73:1](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A73%3A1%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ولئن قتلتم في - 3-157#Teks ayat|Ali 'Imran 3:157]]
+  - Bentuk ayat: `وَلَئِن`
+  - Makna pada ayat: dan jika
+  - Fungsi gramatikal: REM – prefixed resumption particle ; EMPH – emphatic prefix lām ; COND – conditional particle ; الواو استئنافية ; اللام لام التوكيد ; حرف شرط
+  - Imbuhan: `وَ` (segmen QAC REM), `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; EMPH – emphatic prefix lām ; COND – conditional particle ; الواو استئنافية ; اللام لام التوكيد ; حرف شرط`
+  - Sumber: [QAC 3:157:1](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A157%3A1%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ولئن متم أو - 3-158#Teks ayat|Ali 'Imran 3:158]]
+  - Bentuk ayat: `وَلَئِن`
+  - Makna pada ayat: dan jika
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; COND – conditional particle ; الواو عاطفة ; اللام لام التوكيد ; حرف شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; COND – conditional particle ; الواو عاطفة ; اللام لام التوكيد ; حرف شرط`
+  - Sumber: [QAC 3:158:1](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A158%3A1%29)
 
 ## Pertanyaan terbuka
 

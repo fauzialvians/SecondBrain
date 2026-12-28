@@ -7,6 +7,7 @@ meaning: "menjanjikan"
 occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وقالوا يا أيه الساحر - 43-49#Teks ayat|Az-Zukhruf 43:49]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولما وقع عليهم - 7-134#Teks ayat|Al-A'raf 7:134]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/الذين قالوا إن - 3-183#Teks ayat|Ali 'Imran 3:183]]"
 cssclasses:
   - arabic-note
 ---
@@ -47,6 +48,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 7:134:11](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A134%3A11%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/الذين قالوا إن - 3-183#Teks ayat|Ali 'Imran 3:183]]
+  - Bentuk ayat: `عَهِدَ`
+  - Makna pada ayat: telah menjanjikan
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 3:183:5](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A183%3A5%29)
 
 ## Pertanyaan terbuka
 

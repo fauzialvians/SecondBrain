@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/ولا تقولن لشيء - 18-23#Teks ayat|Al-Kahf 18:23]]"
   - "[[03 Al-Quran/Ayat/011 Hud/قالوا يا شعيب ما - 11-91#Teks ayat|Hud 11:91]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ويقولون طاعة فإذا - 4-81#Teks ayat|An-Nisa 4:81]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/إذ تقول للمؤمنين - 3-124#Teks ayat|Ali 'Imran 3:124]]"
 cssclasses:
   - arabic-note
 ---
@@ -81,6 +82,13 @@ cssclasses:
   - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 2nd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 4:81:12](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A81%3A12%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إذ تقول للمؤمنين - 3-124#Teks ayat|Ali 'Imran 3:124]]
+  - Bentuk ayat: `تَقُولُ`
+  - Makna pada ayat: kamu mengatakan
+  - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 2nd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 3:124:2](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A124%3A2%29)
 
 ## Pertanyaan terbuka
 

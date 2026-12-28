@@ -23,6 +23,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وآت ذا القربى - 17-26#Teks ayat|Al-Isra 17:26]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ولا تقربوا مال - 6-152#Teks ayat|Al-An'am 6:152]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-106#Teks ayat|Al-Ma'idah 5:106]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/إن ينصركم الله - 3-160#Teks ayat|Ali 'Imran 3:160]]"
 cssclasses:
   - arabic-note
 ---
@@ -182,6 +183,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine singular noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine singular noun ; اسم منصوب`
   - Sumber: [QAC 5:106:42](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A106%3A42%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن ينصركم الله - 3-160#Teks ayat|Ali 'Imran 3:160]]
+  - Bentuk ayat: `ذَا`
+  - Makna pada ayat: mempunyai
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 3:160:10](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A160%3A10%29)
 
 ## Pertanyaan terbuka
 

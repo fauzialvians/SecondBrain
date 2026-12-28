@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/وقال الملك إني - 12-43#Teks ayat|Yusuf 12:43]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/يوسف أيها الصديق - 12-46#Teks ayat|Yusuf 12:46]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/إنما مثل الحياة - 10-24#Teks ayat|Yunus 10:24]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وابتلوا اليتامى حتى - 4-6#Teks ayat|An-Nisa 4:6]]"
 cssclasses:
   - arabic-note
 ---
@@ -112,6 +113,14 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 10:24:14](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A24%3A14%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وابتلوا اليتامى حتى - 4-6#Teks ayat|An-Nisa 4:6]]
+  - Bentuk ayat: `فَلْيَأْكُلْ`
+  - Makna pada ayat: maka boleh ia memakan
+  - Fungsi gramatikal: RSLT – prefixed result particle ; IMPV – prefixed imperative particle lām ; V – 3rd person masculine singular imperfect verb, jussive mood ; الفاء واقعة في جواب الشرط ; اللام لام الامر ; فعل مضارع مجزوم
+  - Imbuhan: `فَ` (segmen QAC RSLT), `لْ` (segmen QAC IMPV)
+  - Morfologi QAC: `RSLT – prefixed result particle ; IMPV – prefixed imperative particle lām ; V – 3rd person masculine singular imperfect verb, jussive mood ; الفاء واقعة في جواب الشرط ; اللام لام الامر ; فعل مضارع مجزوم`
+  - Sumber: [QAC 4:6:27](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A6%3A27%29)
 
 ## Pertanyaan terbuka
 

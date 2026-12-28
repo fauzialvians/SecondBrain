@@ -7,6 +7,7 @@ meaning: "mereka kumpulkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/أهم يقسمون رحمت - 43-32#Teks ayat|Az-Zukhruf 43:32]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/قل بفضل الله - 10-58#Teks ayat|Yunus 10:58]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ولئن قتلتم في - 3-157#Teks ayat|Ali 'Imran 3:157]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 10:58:10](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A58%3A10%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ولئن قتلتم في - 3-157#Teks ayat|Ali 'Imran 3:157]]
+  - Bentuk ayat: `يَجْمَعُونَ`
+  - Makna pada ayat: mereka kumpulkan
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 3:157:14](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A157%3A14%29)
 
 ## Pertanyaan terbuka
 

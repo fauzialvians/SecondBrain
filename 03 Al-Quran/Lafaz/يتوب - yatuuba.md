@@ -15,6 +15,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/فمن تاب من - 5-39#Teks ayat|Al-Ma'idah 5:39]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يريد الله ليبين - 4-26#Teks ayat|An-Nisa 4:26]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/والله يريد أن - 4-27#Teks ayat|An-Nisa 4:27]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ليس لك من - 3-128#Teks ayat|Ali 'Imran 3:128]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إنما التوبة على - 4-17#Teks ayat|An-Nisa 4:17]]"
 cssclasses:
   - arabic-note
 ---
@@ -114,6 +116,20 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
   - Sumber: [QAC 4:27:4](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A27%3A4%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ليس لك من - 3-128#Teks ayat|Ali 'Imran 3:128]]
+  - Bentuk ayat: `يَتُوبَ`
+  - Makna pada ayat: Dia menerima taubat
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 3:128:7](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A128%3A7%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إنما التوبة على - 4-17#Teks ayat|An-Nisa 4:17]]
+  - Bentuk ayat: `يَتُوبُ`
+  - Makna pada ayat: menerima taubat
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 4:17:14](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A17%3A14%29)
 
 ## Pertanyaan terbuka
 

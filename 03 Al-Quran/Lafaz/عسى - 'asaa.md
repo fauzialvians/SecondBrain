@@ -29,6 +29,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/فترى الذين في - 5-52#Teks ayat|Al-Ma'idah 5:52]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/فقاتل في سبيل - 4-84#Teks ayat|An-Nisa 4:84]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/فأولئك عسى الله - 4-99#Teks ayat|An-Nisa 4:99]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-19#Teks ayat|An-Nisa 4:19]]"
 cssclasses:
   - arabic-note
 ---
@@ -235,6 +236,14 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 4:99:2](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A99%3A2%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-19#Teks ayat|An-Nisa 4:19]]
+  - Bentuk ayat: `فَعَسَىٰ`
+  - Makna pada ayat: maka mungkin/barangkali
+  - Fungsi gramatikal: RSLT – prefixed result particle ; V – 3rd person masculine singular perfect verb ; الفاء واقعة في جواب الشرط ; فعل ماض
+  - Imbuhan: `فَ` (segmen QAC RSLT)
+  - Morfologi QAC: `RSLT – prefixed result particle ; V – 3rd person masculine singular perfect verb ; الفاء واقعة في جواب الشرط ; فعل ماض`
+  - Sumber: [QAC 4:19:26](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A19%3A26%29)
 
 ## Pertanyaan terbuka
 

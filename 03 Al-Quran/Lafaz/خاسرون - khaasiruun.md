@@ -32,6 +32,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا قوم ادخلوا الأرض - 5-21#Teks ayat|Al-Ma'idah 5:21]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/فطوعت له نفسه - 5-30#Teks ayat|Al-Ma'idah 5:30]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ويقول الذين آمنوا - 5-53#Teks ayat|Al-Ma'idah 5:53]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/يا أيها الذين آمنوا - 3-149#Teks ayat|Ali 'Imran 3:149]]"
 cssclasses:
   - arabic-note
 ---
@@ -274,6 +275,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
   - Sumber: [QAC 5:53:15](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A53%3A15%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/يا أيها الذين آمنوا - 3-149#Teks ayat|Ali 'Imran 3:149]]
+  - Bentuk ayat: `خَاسِرِينَ`
+  - Makna pada ayat: orang-orang yang rugi
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 3:149:12](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A149%3A12%29)
 
 ## Pertanyaan terbuka
 

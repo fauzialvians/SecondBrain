@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/ولله غيب السماوات - 11-123#Teks ayat|Hud 11:123]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/وإن جنحوا للسلم - 8-61#Teks ayat|Al-Anfal 8:61]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ويقولون طاعة فإذا - 4-81#Teks ayat|An-Nisa 4:81]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/فبما رحمة من - 3-159#Teks ayat|Ali 'Imran 3:159]]"
 cssclasses:
   - arabic-note
 ---
@@ -103,6 +104,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form V) imperative verb ; الواو عاطفة ; فعل أمر`
   - Sumber: [QAC 4:81:19](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A81%3A19%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فبما رحمة من - 3-159#Teks ayat|Ali 'Imran 3:159]]
+  - Bentuk ayat: `فَتَوَكَّلْ`
+  - Makna pada ayat: maka bertawakkallah
+  - Fungsi gramatikal: RSLT – prefixed result particle ; V – 2nd person masculine singular (form V) imperative verb ; الفاء واقعة في جواب الشرط ; فعل أمر
+  - Imbuhan: `فَ` (segmen QAC RSLT)
+  - Morfologi QAC: `RSLT – prefixed result particle ; V – 2nd person masculine singular (form V) imperative verb ; الفاء واقعة في جواب الشرط ; فعل أمر`
+  - Sumber: [QAC 3:159:24](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A159%3A24%29)
 
 ## Pertanyaan terbuka
 

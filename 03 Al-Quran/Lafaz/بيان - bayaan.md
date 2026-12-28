@@ -7,6 +7,7 @@ meaning: "penjelasan"
 occurrences:
   - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/ثم إن علينا - 75-19#Teks ayat|Al-Qiyamah 75:19]]"
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/علمه البيان - 55-4#Teks ayat|Ar-Rahman 55:4]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/هذا بيان للناس - 3-138#Teks ayat|Ali 'Imran 3:138]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 55:4:2](https://corpus.quran.com/wordmorphology.jsp?location=%2855%3A4%3A2%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/هذا بيان للناس - 3-138#Teks ayat|Ali 'Imran 3:138]]
+  - Bentuk ayat: `بَيَانٌ`
+  - Makna pada ayat: penerangan
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 3:138:2](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A138%3A2%29)
 
 ## Pertanyaan terbuka
 

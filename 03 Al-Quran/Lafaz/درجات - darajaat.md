@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي جعلكم - 6-165#Teks ayat|Al-An'am 6:165]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وتلك حجتنا آتيناها - 6-83#Teks ayat|Al-An'am 6:83]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/درجات منه ومغفرة - 4-96#Teks ayat|An-Nisa 4:96]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/هم درجات عند - 3-163#Teks ayat|Ali 'Imran 3:163]]"
 cssclasses:
   - arabic-note
 ---
@@ -140,6 +141,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative feminine plural indefinite noun ; اسم منصوب`
   - Sumber: [QAC 4:96:1](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A96%3A1%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/هم درجات عند - 3-163#Teks ayat|Ali 'Imran 3:163]]
+  - Bentuk ayat: `دَرَجَاتٌ`
+  - Makna pada ayat: bertingkat-tingkat
+  - Fungsi gramatikal: N – nominative feminine plural indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative feminine plural indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 3:163:2](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A163%3A2%29)
 
 ## Pertanyaan terbuka
 

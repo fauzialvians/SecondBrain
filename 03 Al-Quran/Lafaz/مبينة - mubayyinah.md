@@ -7,6 +7,7 @@ meaning: "terang/nyata"
 occurrences:
   - "[[03 Al-Quran/Ayat/065 At-Talaq/يا أيها النبي إذا - 65-1#Teks ayat|At-Talaq 65:1]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا نساء النبي من - 33-30#Teks ayat|Al-Ahzab 33:30]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-19#Teks ayat|An-Nisa 4:19]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive feminine indefinite (form II) active participle ; اسم مجرور`
   - Sumber: [QAC 33:30:7](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A30%3A7%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-19#Teks ayat|An-Nisa 4:19]]
+  - Bentuk ayat: `مُّبَيِّنَةٍ ۚ`
+  - Makna pada ayat: yang nyata
+  - Fungsi gramatikal: ADJ – genitive feminine indefinite (form II) active participle ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive feminine indefinite (form II) active participle ; صفة مجرورة`
+  - Sumber: [QAC 4:19:21](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A19%3A21%29)
 
 ## Pertanyaan terbuka
 

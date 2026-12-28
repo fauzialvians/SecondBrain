@@ -7,6 +7,7 @@ meaning: "memutus"
 occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/من كان يظن - 22-15#Teks ayat|Al-Hajj 22:15]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/وإذ يعدكم الله - 8-7#Teks ayat|Al-Anfal 8:7]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ليقطع طرفا من - 3-127#Teks ayat|Ali 'Imran 3:127]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb, subjunctive mood ; الواو عاطفة ; فعل مضارع منصوب`
   - Sumber: [QAC 8:7:21](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A7%3A21%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ليقطع طرفا من - 3-127#Teks ayat|Ali 'Imran 3:127]]
+  - Bentuk ayat: `لِيَقْطَعَ`
+  - Makna pada ayat: karena Dia hendak memotong/membinasakan
+  - Fungsi gramatikal: PRP – prefixed particle of purpose lām ; V – 3rd person masculine singular imperfect verb, subjunctive mood ; اللام لام التعليل ; فعل مضارع منصوب
+  - Imbuhan: `لِ` (segmen QAC PRP)
+  - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 3rd person masculine singular imperfect verb, subjunctive mood ; اللام لام التعليل ; فعل مضارع منصوب`
+  - Sumber: [QAC 3:127:1](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A127%3A1%29)
 
 ## Pertanyaan terbuka
 

@@ -29,6 +29,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يهدي به الله - 5-16#Teks ayat|Al-Ma'idah 5:16]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن لم يستطع - 4-25#Teks ayat|An-Nisa 4:25]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/وما أرسلنا من - 4-64#Teks ayat|An-Nisa 4:64]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وما كان لنفس - 3-145#Teks ayat|Ali 'Imran 3:145]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ولقد صدقكم الله - 3-152#Teks ayat|Ali 'Imran 3:152]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وما أصابكم يوم - 3-166#Teks ayat|Ali 'Imran 3:166]]"
 cssclasses:
   - arabic-note
 ---
@@ -280,6 +283,31 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
   - Sumber: [QAC 4:64:7](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A64%3A7%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وما كان لنفس - 3-145#Teks ayat|Ali 'Imran 3:145]]
+  - Bentuk ayat: `بِإِذْنِ`
+  - Makna pada ayat: dengan izin
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 3:145:7](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A145%3A7%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ولقد صدقكم الله - 3-152#Teks ayat|Ali 'Imran 3:152]]
+  - Bentuk ayat: `بِإِذْنِهِ ۖ`
+  - Makna pada ayat: dengan izinNya
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِ` (huruf jar prefiks), `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 3:152:7](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A152%3A7%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وما أصابكم يوم - 3-166#Teks ayat|Ali 'Imran 3:166]]
+  - Bentuk ayat: `فَبِإِذْنِ`
+  - Makna pada ayat: maka dengan izin
+  - Fungsi gramatikal: SUP – prefixed supplemental particle ; P – prefixed preposition bi ; N – genitive masculine noun ; الفاء زائدة ; جار ومجرور
+  - Imbuhan: `فَ` (segmen QAC SUP), `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `SUP – prefixed supplemental particle ; P – prefixed preposition bi ; N – genitive masculine noun ; الفاء زائدة ; جار ومجرور`
+  - Sumber: [QAC 3:166:6](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A166%3A6%29)
 
 ## Pertanyaan terbuka
 

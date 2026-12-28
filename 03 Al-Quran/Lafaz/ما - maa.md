@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ليس على الذين - 5-93#Teks ayat|Al-Ma'idah 5:93]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/فبما نقضهم ميثاقهم - 4-155#Teks ayat|An-Nisa 4:155]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/فبما نقضهم ميثاقهم - 5-13#Teks ayat|Al-Ma'idah 5:13]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/فبما رحمة من - 3-159#Teks ayat|Ali 'Imran 3:159]]"
 cssclasses:
   - arabic-note
 ---
@@ -98,6 +99,14 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM), `بِ` (huruf jar prefiks)
   - Morfologi QAC: `REM – prefixed resumption particle ; P – prefixed preposition bi ; SUP – supplemental particle ; الفاء استئنافية ; حرف جر ; حرف زائد`
   - Sumber: [QAC 5:13:1](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A13%3A1%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فبما رحمة من - 3-159#Teks ayat|Ali 'Imran 3:159]]
+  - Bentuk ayat: `فَبِمَا`
+  - Makna pada ayat: maka dengan
+  - Fungsi gramatikal: REM – prefixed resumption particle ; P – prefixed preposition bi ; SUP – supplemental particle ; الفاء استئنافية ; حرف جر ; حرف زائد
+  - Imbuhan: `فَ` (segmen QAC REM), `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; P – prefixed preposition bi ; SUP – supplemental particle ; الفاء استئنافية ; حرف جر ; حرف زائد`
+  - Sumber: [QAC 3:159:1](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A159%3A1%29)
 
 ## Pertanyaan terbuka
 

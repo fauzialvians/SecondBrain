@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/بديع السماوات والأرض - 6-101#Teks ayat|Al-An'am 6:101]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ولئن أصابكم فضل - 4-73#Teks ayat|An-Nisa 4:73]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/إن الذين توفاهم - 4-97#Teks ayat|An-Nisa 4:97]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ولتكن منكم أمة - 3-104#Teks ayat|Ali 'Imran 3:104]]"
 cssclasses:
   - arabic-note
 ---
@@ -104,6 +105,14 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person feminine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
   - Morfologi QAC: `V – 3rd person feminine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
   - Sumber: [QAC 4:97:17](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A97%3A17%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ولتكن منكم أمة - 3-104#Teks ayat|Ali 'Imran 3:104]]
+  - Bentuk ayat: `وَلْتَكُن`
+  - Makna pada ayat: dan jadilah/hendaklah ada
+  - Fungsi gramatikal: REM – prefixed resumption particle ; IMPV – prefixed imperative particle lām ; V – 3rd person feminine singular imperfect verb, jussive mood ; الواو استئنافية ; اللام لام الامر ; فعل مضارع مجزوم
+  - Imbuhan: `وَ` (segmen QAC REM), `لْ` (segmen QAC IMPV)
+  - Morfologi QAC: `REM – prefixed resumption particle ; IMPV – prefixed imperative particle lām ; V – 3rd person feminine singular imperfect verb, jussive mood ; الواو استئنافية ; اللام لام الامر ; فعل مضارع مجزوم`
+  - Sumber: [QAC 3:104:1](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A104%3A1%29)
 
 ## Pertanyaan terbuka
 

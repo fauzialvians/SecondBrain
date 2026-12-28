@@ -6,6 +6,7 @@ part_of_speech: "sifat (QAC POS ADJ)"
 meaning: "yang ditentukan"
 occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/لعنه الله وقال - 4-118#Teks ayat|An-Nisa 4:118]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/للرجال نصيب مما - 4-7#Teks ayat|An-Nisa 4:7]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – accusative masculine indefinite passive participle ; صفة منصوبة`
   - Sumber: [QAC 4:118:8](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A118%3A8%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/للرجال نصيب مما - 4-7#Teks ayat|An-Nisa 4:7]]
+  - Bentuk ayat: `مَّفْرُوضًا`
+  - Makna pada ayat: yang telah ditetapkan
+  - Fungsi gramatikal: ADJ – accusative masculine indefinite passive participle ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine indefinite passive participle ; صفة منصوبة`
+  - Sumber: [QAC 4:7:19](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A7%3A19%29)
 
 ## Pertanyaan terbuka
 

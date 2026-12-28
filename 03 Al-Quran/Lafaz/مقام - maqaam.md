@@ -3,7 +3,7 @@ type: quran-lexeme
 lemma: "مَقَام"
 root: "[[03 Al-Quran/Akar Kata/Referensi/قوم|قوم]]"
 part_of_speech: "isim (QAC POS N)"
-meaning: "kedudukan/kebesaran"
+meaning: "kedudukan/kebesaran; makam/tempat berdiri"
 occurrences:
   - "[[03 Al-Quran/Ayat/079 An-Naziat/وأما من خاف - 79-40#Teks ayat|An-Nazi'at 79:40]]"
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/ولمن خاف مقام - 55-46#Teks ayat|Ar-Rahman 55:46]]"
@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/014 Ibrahim/ولنسكننكم الأرض من - 14-14#Teks ayat|Ibrahim 14:14]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/واتل عليهم نبأ - 10-71#Teks ayat|Yunus 10:71]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/فإن عثر على - 5-107#Teks ayat|Al-Ma'idah 5:107]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/فيه آيات بينات - 3-97#Teks ayat|Ali 'Imran 3:97]]"
 cssclasses:
   - arabic-note
 ---
@@ -27,7 +28,7 @@ cssclasses:
 > **Lafaz:** مَقَام
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/قوم|قوم]]
 > **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
-> **Arti ringkas:** kedudukan/kebesaran
+> **Arti ringkas:** kedudukan/kebesaran; makam/tempat berdiri
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -144,6 +145,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person masculine dual possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 5:107:9](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A107%3A9%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فيه آيات بينات - 3-97#Teks ayat|Ali 'Imran 3:97]]
+  - Bentuk ayat: `مَّقَامُ`
+  - Makna pada ayat: makam
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 3:97:4](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A97%3A4%29)
 
 ## Pertanyaan terbuka
 

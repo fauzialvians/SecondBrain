@@ -7,6 +7,7 @@ meaning: "Kami tulis"
 occurrences:
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/إنا نحن نحيي - 36-12#Teks ayat|Ya-Sin 36:12]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/كلا سنكتب ما - 19-79#Teks ayat|Maryam 19:79]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/لقد سمع الله - 3-181#Teks ayat|Ali 'Imran 3:181]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Imbuhan: `سَ` (segmen QAC FUT)
   - Morfologi QAC: `FUT – prefixed future particle sa ; V – 1st person plural imperfect verb ; حرف استقبال ; فعل مضارع`
   - Sumber: [QAC 19:79:2](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A79%3A2%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/لقد سمع الله - 3-181#Teks ayat|Ali 'Imran 3:181]]
+  - Bentuk ayat: `سَنَكْتُبُ`
+  - Makna pada ayat: akan Kami catat
+  - Fungsi gramatikal: FUT – prefixed future particle sa ; V – 1st person plural imperfect verb ; حرف استقبال ; فعل مضارع
+  - Imbuhan: `سَ` (segmen QAC FUT)
+  - Morfologi QAC: `FUT – prefixed future particle sa ; V – 1st person plural imperfect verb ; حرف استقبال ; فعل مضارع`
+  - Sumber: [QAC 3:181:12](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A181%3A12%29)
 
 ## Pertanyaan terbuka
 
