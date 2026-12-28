@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/كتب عليه أنه - 22-4#Teks ayat|Al-Hajj 22:4]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/ما كان لأهل - 9-120#Teks ayat|At-Tawbah 9:120]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/ولا ينفقون نفقة - 9-121#Teks ayat|At-Tawbah 9:121]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-77#Teks ayat|An-Nisa 4:77]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ويستفتونك في النساء - 4-127#Teks ayat|An-Nisa 4:127]]"
 cssclasses:
   - arabic-note
 ---
@@ -55,6 +57,20 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular passive perfect verb ; فعل ماض مبني للمجهول
   - Morfologi QAC: `V – 3rd person masculine singular passive perfect verb ; فعل ماض مبني للمجهول`
   - Sumber: [QAC 9:121:11](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A121%3A11%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-77#Teks ayat|An-Nisa 4:77]]
+  - Bentuk ayat: `كُتِبَ`
+  - Makna pada ayat: diwajibkan
+  - Fungsi gramatikal: V – 3rd person masculine singular passive perfect verb ; فعل ماض مبني للمجهول
+  - Morfologi QAC: `V – 3rd person masculine singular passive perfect verb ; فعل ماض مبني للمجهول`
+  - Sumber: [QAC 4:77:14](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A77%3A14%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ويستفتونك في النساء - 4-127#Teks ayat|An-Nisa 4:127]]
+  - Bentuk ayat: `كُتِبَ`
+  - Makna pada ayat: ditetapkan
+  - Fungsi gramatikal: V – 3rd person masculine singular passive perfect verb ; فعل ماض مبني للمجهول
+  - Morfologi QAC: `V – 3rd person masculine singular passive perfect verb ; فعل ماض مبني للمجهول`
+  - Sumber: [QAC 4:127:20](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A127%3A20%29)
 
 ## Pertanyaan terbuka
 

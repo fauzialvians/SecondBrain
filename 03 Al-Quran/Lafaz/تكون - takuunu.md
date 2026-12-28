@@ -27,6 +27,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إذ قال الله - 5-110#Teks ayat|Al-Ma'idah 5:110]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قال عيسى ابن - 5-114#Teks ayat|Al-Ma'idah 5:114]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وحسبوا ألا تكون - 5-71#Teks ayat|Al-Ma'idah 5:71]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-29#Teks ayat|An-Nisa 4:29]]"
 cssclasses:
   - arabic-note
 ---
@@ -222,6 +223,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person feminine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
   - Morfologi QAC: `V – 3rd person feminine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
   - Sumber: [QAC 5:71:3](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A71%3A3%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-29#Teks ayat|An-Nisa 4:29]]
+  - Bentuk ayat: `تَكُونَ`
+  - Makna pada ayat: kamu adalah
+  - Fungsi gramatikal: V – 3rd person feminine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 3rd person feminine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 4:29:11](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A29%3A11%29)
 
 ## Pertanyaan terbuka
 

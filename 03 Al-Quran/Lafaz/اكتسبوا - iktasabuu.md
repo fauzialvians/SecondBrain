@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "mereka perbuat"
 occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/والذين يؤذون المؤمنين - 33-58#Teks ayat|Al-Ahzab 33:58]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ولا تتمنوا ما - 4-32#Teks ayat|An-Nisa 4:32]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 33:58:7](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A58%3A7%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ولا تتمنوا ما - 4-32#Teks ayat|An-Nisa 4:32]]
+  - Bentuk ayat: `اكْتَسَبُوا ۖ`
+  - Makna pada ayat: mereka usahakan
+  - Fungsi gramatikal: V – 3rd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 4:32:13](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A32%3A13%29)
 
 ## Pertanyaan terbuka
 

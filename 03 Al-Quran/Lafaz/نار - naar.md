@@ -112,6 +112,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يريدون أن يخرجوا - 5-37#Teks ayat|Al-Ma'idah 5:37]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وقالت اليهود يد - 5-64#Teks ayat|Al-Ma'idah 5:64]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لقد كفر الذين - 5-72#Teks ayat|Al-Ma'idah 5:72]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن يفعل ذلك - 4-30#Teks ayat|An-Nisa 4:30]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إن الذين كفروا - 4-56#Teks ayat|An-Nisa 4:56]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إن المنافقين في - 4-145#Teks ayat|An-Nisa 4:145]]"
 cssclasses:
   - arabic-note
 ---
@@ -1041,6 +1044,30 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
   - Sumber: [QAC 5:72:29](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A72%3A29%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ومن يفعل ذلك - 4-30#Teks ayat|An-Nisa 4:30]]
+  - Bentuk ayat: `نَارًا ۚ`
+  - Makna pada ayat: neraka
+  - Fungsi gramatikal: N – accusative feminine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 4:30:8](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A30%3A8%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إن الذين كفروا - 4-56#Teks ayat|An-Nisa 4:56]]
+  - Bentuk ayat: `نَارًا`
+  - Makna pada ayat: api/neraka
+  - Fungsi gramatikal: N – accusative feminine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 4:56:7](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A56%3A7%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إن المنافقين في - 4-145#Teks ayat|An-Nisa 4:145]]
+  - Bentuk ayat: `النَّارِ`
+  - Makna pada ayat: neraka
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 4:145:7](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A145%3A7%29)
 
 ## Pertanyaan terbuka
 

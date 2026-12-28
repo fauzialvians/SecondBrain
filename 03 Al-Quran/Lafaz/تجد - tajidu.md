@@ -20,6 +20,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال ستجدني إن - 18-69#Teks ayat|Al-Kahf 18:69]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ثم لآتينهم من - 7-17#Teks ayat|Al-A'raf 7:17]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لتجدن أشد الناس - 5-82#Teks ayat|Al-Ma'idah 5:82]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/أولئك الذين لعنهم - 4-52#Teks ayat|An-Nisa 4:52]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/فما لكم في - 4-88#Teks ayat|An-Nisa 4:88]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/مذبذبين بين ذلك - 4-143#Teks ayat|An-Nisa 4:143]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إن المنافقين في - 4-145#Teks ayat|An-Nisa 4:145]]"
 cssclasses:
   - arabic-note
 ---
@@ -176,6 +180,34 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; V – 2nd person masculine singular imperfect verb ; EMPH – emphatic suffix nūn ; الواو عاطفة ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد`
   - Sumber: [QAC 5:82:10](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A82%3A10%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/أولئك الذين لعنهم - 4-52#Teks ayat|An-Nisa 4:52]]
+  - Bentuk ayat: `تَجِدَ`
+  - Makna pada ayat: mendapat
+  - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 2nd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 4:52:9](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A52%3A9%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/فما لكم في - 4-88#Teks ayat|An-Nisa 4:88]]
+  - Bentuk ayat: `تَجِدَ`
+  - Makna pada ayat: kamu mendapatkan
+  - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 2nd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 4:88:20](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A88%3A20%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/مذبذبين بين ذلك - 4-143#Teks ayat|An-Nisa 4:143]]
+  - Bentuk ayat: `تَجِدَ`
+  - Makna pada ayat: mendapat
+  - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 2nd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 4:143:14](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A143%3A14%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إن المنافقين في - 4-145#Teks ayat|An-Nisa 4:145]]
+  - Bentuk ayat: `تَجِدَ`
+  - Makna pada ayat: kamu mendapat
+  - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 2nd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 4:145:9](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A145%3A9%29)
 
 ## Pertanyaan terbuka
 

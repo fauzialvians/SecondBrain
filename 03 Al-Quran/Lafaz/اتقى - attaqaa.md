@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/092 Al-Layl/فأما من أعطى - 92-5#Teks ayat|Al-Layl 92:5]]"
   - "[[03 Al-Quran/Ayat/053 An-Najm/الذين يجتنبون كبائر - 53-32#Teks ayat|An-Najm 53:32]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/يا بني آدم إما - 7-35#Teks ayat|Al-A'raf 7:35]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-77#Teks ayat|An-Nisa 4:77]]"
 cssclasses:
   - arabic-note
 ---
@@ -57,6 +58,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form VIII) perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular (form VIII) perfect verb ; فعل ماض`
   - Sumber: [QAC 7:35:11](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A35%3A11%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-77#Teks ayat|An-Nisa 4:77]]
+  - Bentuk ayat: `اتَّقَىٰ`
+  - Makna pada ayat: bertakwa
+  - Fungsi gramatikal: V – 3rd person masculine singular (form VIII) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form VIII) perfect verb ; فعل ماض`
+  - Sumber: [QAC 4:77:45](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A77%3A45%29)
 
 ## Pertanyaan terbuka
 

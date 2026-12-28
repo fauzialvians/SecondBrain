@@ -51,6 +51,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وليحكم أهل الإنجيل - 5-47#Teks ayat|Al-Ma'idah 5:47]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وأنزلنا إليك الكتاب - 5-48#Teks ayat|Al-Ma'idah 5:48]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وأن احكم بينهم - 5-49#Teks ayat|Al-Ma'idah 5:49]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وإذا قيل لهم - 4-61#Teks ayat|An-Nisa 4:61]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ولولا فضل الله - 4-113#Teks ayat|An-Nisa 4:113]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-136#Teks ayat|An-Nisa 4:136]]"
 cssclasses:
   - arabic-note
 ---
@@ -454,6 +457,28 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض`
   - Sumber: [QAC 5:49:16](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A49%3A16%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وإذا قيل لهم - 4-61#Teks ayat|An-Nisa 4:61]]
+  - Bentuk ayat: `أَنزَلَ`
+  - Makna pada ayat: telah turunkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض`
+  - Sumber: [QAC 4:61:7](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A61%3A7%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ولولا فضل الله - 4-113#Teks ayat|An-Nisa 4:113]]
+  - Bentuk ayat: `وَأَنزَلَ`
+  - Makna pada ayat: dan telah menurunkan
+  - Fungsi gramatikal: CIRC – prefixed circumstantial particle ; V – 3rd person masculine singular (form IV) perfect verb ; الواو حالية ; فعل ماض
+  - Imbuhan: `وَ` (segmen QAC CIRC)
+  - Morfologi QAC: `CIRC – prefixed circumstantial particle ; V – 3rd person masculine singular (form IV) perfect verb ; الواو حالية ; فعل ماض`
+  - Sumber: [QAC 4:113:19](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A113%3A19%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-136#Teks ayat|An-Nisa 4:136]]
+  - Bentuk ayat: `أَنزَلَ`
+  - Makna pada ayat: (Allah) turunkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض`
+  - Sumber: [QAC 4:136:14](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A136%3A14%29)
 
 ## Pertanyaan terbuka
 

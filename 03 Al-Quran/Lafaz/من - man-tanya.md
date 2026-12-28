@@ -25,6 +25,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ومن أظلم ممن - 6-93#Teks ayat|Al-An'am 6:93]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لقد كفر الذين - 5-17#Teks ayat|Al-Ma'idah 5:17]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/أفحكم الجاهلية يبغون - 5-50#Teks ayat|Al-Ma'idah 5:50]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ها أنتم هؤلاء جادلتم - 4-109#Teks ayat|An-Nisa 4:109]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/والذين آمنوا وعملوا - 4-122#Teks ayat|An-Nisa 4:122]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن أحسن دينا - 4-125#Teks ayat|An-Nisa 4:125]]"
 cssclasses:
   - arabic-note
 ---
@@ -203,6 +206,37 @@ cssclasses:
   - Imbuhan: `وَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; INTG – interrogative noun ; الواو استئنافية ; اسم استفهام`
   - Sumber: [QAC 5:50:4](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A50%3A4%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ها أنتم هؤلاء جادلتم - 4-109#Teks ayat|An-Nisa 4:109]]
+  - Bentuk ayat: `فَمَن`
+  - Makna pada ayat: maka barang siapa
+  - Fungsi gramatikal: REM – prefixed resumption particle ; INTG – interrogative noun ; الفاء استئنافية ; اسم استفهام
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; INTG – interrogative noun ; الفاء استئنافية ; اسم استفهام`
+  - Sumber: [QAC 4:109:8](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A109%3A8%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ها أنتم هؤلاء جادلتم - 4-109#Teks ayat|An-Nisa 4:109]]
+  - Bentuk ayat: `مَّن`
+  - Makna pada ayat: siapa
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 4:109:15](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A109%3A15%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/والذين آمنوا وعملوا - 4-122#Teks ayat|An-Nisa 4:122]]
+  - Bentuk ayat: `وَمَنْ`
+  - Makna pada ayat: dan barang siapa
+  - Fungsi gramatikal: REM – prefixed resumption particle ; INTG – interrogative noun ; الواو استئنافية ; اسم استفهام
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; INTG – interrogative noun ; الواو استئنافية ; اسم استفهام`
+  - Sumber: [QAC 4:122:17](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A122%3A17%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ومن أحسن دينا - 4-125#Teks ayat|An-Nisa 4:125]]
+  - Bentuk ayat: `وَمَنْ`
+  - Makna pada ayat: dan siapakah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; INTG – interrogative noun ; الواو عاطفة ; اسم استفهام
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; INTG – interrogative noun ; الواو عاطفة ; اسم استفهام`
+  - Sumber: [QAC 4:125:1](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A125%3A1%29)
 
 ## Pertanyaan terbuka
 

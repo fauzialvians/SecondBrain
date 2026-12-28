@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/070 Al-Maarij/والذين هم لأماناتهم - 70-32#Teks ayat|Al-Ma'arij 70:32]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/والذين هم لأماناتهم - 23-8#Teks ayat|Al-Mu'minun 23:8]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/يا أيها الذين آمنوا - 8-27#Teks ayat|Al-Anfal 8:27]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إن الله يأمركم - 4-58#Teks ayat|An-Nisa 4:58]]"
 cssclasses:
   - arabic-note
 ---
@@ -62,6 +63,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative feminine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 8:27:9](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A27%3A9%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إن الله يأمركم - 4-58#Teks ayat|An-Nisa 4:58]]
+  - Bentuk ayat: `الْأَمَانَاتِ`
+  - Makna pada ayat: amanat
+  - Fungsi gramatikal: N – accusative feminine plural noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine plural noun ; اسم منصوب`
+  - Sumber: [QAC 4:58:6](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A58%3A6%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,7 @@ meaning: "orang-orang yang berkhianat"
 occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/ذلك ليعلم أني - 12-52#Teks ayat|Yusuf 12:52]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/وإما تخافن من - 8-58#Teks ayat|Al-Anfal 8:58]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إنا أنزلنا إليك - 4-105#Teks ayat|An-Nisa 4:105]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
   - Sumber: [QAC 8:58:14](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A58%3A14%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إنا أنزلنا إليك - 4-105#Teks ayat|An-Nisa 4:105]]
+  - Bentuk ayat: `لِّلْخَائِنِينَ`
+  - Makna pada ayat: bagi orang-orang yang mengkhianati
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural active participle ; جار ومجرور
+  - Imbuhan: `لِّ` (huruf jar prefiks), `لْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural active participle ; جار ومجرور`
+  - Sumber: [QAC 4:105:14](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A105%3A14%29)
 
 ## Pertanyaan terbuka
 

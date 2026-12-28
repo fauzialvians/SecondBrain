@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/034 Saba/ويوم يحشرهم جميعا - 34-40#Teks ayat|Saba 34:40]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وكأين من دابة - 29-60#Teks ayat|Al-Ankabut 29:60]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/ولا تقتلوا أولادكم - 17-31#Teks ayat|Al-Isra 17:31]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ولله ما في - 4-131#Teks ayat|An-Nisa 4:131]]"
 cssclasses:
   - arabic-note
 ---
@@ -75,6 +76,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 2nd person masculine plural personal pronoun ; الواو عاطفة ; ضمير منفصل`
   - Sumber: [QAC 17:31:8](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A31%3A8%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ولله ما في - 4-131#Teks ayat|An-Nisa 4:131]]
+  - Bentuk ayat: `وَإِيَّاكُمْ`
+  - Makna pada ayat: dan kepada kamu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRON – 2nd person masculine plural personal pronoun ; الواو عاطفة ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 2nd person masculine plural personal pronoun ; الواو عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 4:131:15](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A131%3A15%29)
 
 ## Pertanyaan terbuka
 

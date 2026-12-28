@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فوقع الحق وبطل - 7-118#Teks ayat|Al-A'raf 7:118]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولما وقع عليهم - 7-134#Teks ayat|Al-A'raf 7:134]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال قد وقع - 7-71#Teks ayat|Al-A'raf 7:71]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن يهاجر في - 4-100#Teks ayat|An-Nisa 4:100]]"
 cssclasses:
   - arabic-note
 ---
@@ -81,6 +82,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 7:71:3](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A71%3A3%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ومن يهاجر في - 4-100#Teks ayat|An-Nisa 4:100]]
+  - Bentuk ayat: `وَقَعَ`
+  - Makna pada ayat: telah tetap
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 4:100:24](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A100%3A24%29)
 
 ## Pertanyaan terbuka
 

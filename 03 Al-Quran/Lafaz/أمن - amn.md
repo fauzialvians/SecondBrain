@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/وعد الله الذين - 24-55#Teks ayat|An-Nur 24:55]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وكيف أخاف ما - 6-81#Teks ayat|Al-An'am 6:81]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/الذين آمنوا ولم - 6-82#Teks ayat|Al-An'am 6:82]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وإذا جاءهم أمر - 4-83#Teks ayat|An-Nisa 4:83]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 6:82:9](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A82%3A9%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وإذا جاءهم أمر - 4-83#Teks ayat|An-Nisa 4:83]]
+  - Bentuk ayat: `الْأَمْنِ`
+  - Makna pada ayat: keamanan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 4:83:5](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A83%3A5%29)
 
 ## Pertanyaan terbuka
 

@@ -19,6 +19,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وقال موسى إن - 14-8#Teks ayat|Ibrahim 14:8]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/قالوا اتخذ الله - 10-68#Teks ayat|Yunus 10:68]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وربك الغني ذو - 6-133#Teks ayat|Al-An'am 6:133]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ولله ما في - 4-131#Teks ayat|An-Nisa 4:131]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-135#Teks ayat|An-Nisa 4:135]]"
 cssclasses:
   - arabic-note
 ---
@@ -160,6 +162,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
   - Sumber: [QAC 6:133:2](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A133%3A2%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ولله ما في - 4-131#Teks ayat|An-Nisa 4:131]]
+  - Bentuk ayat: `غَنِيًّا`
+  - Makna pada ayat: Maha Kaya
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 4:131:31](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A131%3A31%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-135#Teks ayat|An-Nisa 4:135]]
+  - Bentuk ayat: `غَنِيًّا`
+  - Makna pada ayat: kaya
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 4:135:17](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A135%3A17%29)
 
 ## Pertanyaan terbuka
 

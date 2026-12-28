@@ -107,6 +107,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ولو شاء الله - 6-107#Teks ayat|Al-An'am 6:107]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/فبما نقضهم ميثاقهم - 5-13#Teks ayat|Al-Ma'idah 5:13]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وأنزلنا إليك الكتاب - 5-48#Teks ayat|Al-Ma'idah 5:48]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ولكل جعلنا موالي - 4-33#Teks ayat|An-Nisa 4:33]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ستجدون آخرين يريدون - 4-91#Teks ayat|An-Nisa 4:91]]"
 cssclasses:
   - arabic-note
 ---
@@ -1033,6 +1035,22 @@ cssclasses:
   - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 5:48:26](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A48%3A26%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ولكل جعلنا موالي - 4-33#Teks ayat|An-Nisa 4:33]]
+  - Bentuk ayat: `جَعَلْنَا`
+  - Makna pada ayat: Kami jadikan
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 4:33:2](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A33%3A2%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ستجدون آخرين يريدون - 4-91#Teks ayat|An-Nisa 4:91]]
+  - Bentuk ayat: `جَعَلْنَا`
+  - Makna pada ayat: Kami jadikan
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 4:91:28](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A91%3A28%29)
 
 ## Pertanyaan terbuka
 

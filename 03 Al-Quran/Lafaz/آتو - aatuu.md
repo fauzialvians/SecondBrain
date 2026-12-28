@@ -7,6 +7,8 @@ meaning: "berikanlah"
 occurrences:
   - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها الذين آمنوا - 60-10#Teks ayat|Al-Mumtahanah 60:10]]"
   - "[[03 Al-Quran/Ayat/065 At-Talaq/أسكنوهن من حيث - 65-6#Teks ayat|At-Talaq 65:6]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/والمحصنات من النساء - 4-24#Teks ayat|An-Nisa 4:24]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ولكل جعلنا موالي - 4-33#Teks ayat|An-Nisa 4:33]]"
 cssclasses:
   - arabic-note
 ---
@@ -52,6 +54,24 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `RSLT – prefixed result particle ; V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; PRON – 3rd person feminine plural object pronoun ; الفاء واقعة في جواب الشرط ; فعل أمر والواو ضمير متصل في محل رفع فاعل و«هن» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 65:6:23](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A6%3A23%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/والمحصنات من النساء - 4-24#Teks ayat|An-Nisa 4:24]]
+  - Bentuk ayat: `فَآتُوهُنَّ`
+  - Makna pada ayat: maka berikan kepada mereka
+  - Fungsi gramatikal: RSLT – prefixed result particle ; V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; PRON – 3rd person feminine plural object pronoun ; الفاء واقعة في جواب الشرط ; فعل أمر والواو ضمير متصل في محل رفع فاعل و«هن» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (segmen QAC RSLT), `و` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُنَّ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `RSLT – prefixed result particle ; V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; PRON – 3rd person feminine plural object pronoun ; الفاء واقعة في جواب الشرط ; فعل أمر والواو ضمير متصل في محل رفع فاعل و«هن» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 4:24:26](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A24%3A26%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ولكل جعلنا موالي - 4-33#Teks ayat|An-Nisa 4:33]]
+  - Bentuk ayat: `فَآتُوهُمْ`
+  - Makna pada ayat: maka berilah mereka
+  - Fungsi gramatikal: RSLT – prefixed result particle ; V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; الفاء واقعة في جواب الشرط ; فعل أمر والواو ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (segmen QAC RSLT), `و` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `RSLT – prefixed result particle ; V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; الفاء واقعة في جواب الشرط ; فعل أمر والواو ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 4:33:11](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A33%3A11%29)
 
 ## Pertanyaan terbuka
 

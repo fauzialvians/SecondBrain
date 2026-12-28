@@ -277,6 +277,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وقالت اليهود يد - 5-64#Teks ayat|Al-Ma'idah 5:64]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لقد كفر الذين - 5-72#Teks ayat|Al-Ma'idah 5:72]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لقد كفر الذين - 5-73#Teks ayat|Al-Ma'idah 5:73]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/من الذين هادوا - 4-46#Teks ayat|An-Nisa 4:46]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-77#Teks ayat|An-Nisa 4:77]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إن الذين توفاهم - 4-97#Teks ayat|An-Nisa 4:97]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/الذين يتربصون بكم - 4-141#Teks ayat|An-Nisa 4:141]]"
 cssclasses:
   - arabic-note
 ---
@@ -2563,6 +2567,62 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 5:73:4](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A73%3A4%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/من الذين هادوا - 4-46#Teks ayat|An-Nisa 4:46]]
+  - Bentuk ayat: `قَالُوا`
+  - Makna pada ayat: (mereka) berkata
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 4:46:22](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A46%3A22%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-77#Teks ayat|An-Nisa 4:77]]
+  - Bentuk ayat: `وَقَالُوا`
+  - Makna pada ayat: dan mereka berkata
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو استئنافية ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (segmen QAC REM), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو استئنافية ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 4:77:27](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A77%3A27%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إن الذين توفاهم - 4-97#Teks ayat|An-Nisa 4:97]]
+  - Bentuk ayat: `قَالُوا`
+  - Makna pada ayat: mereka berkata
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 4:97:7](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A97%3A7%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إن الذين توفاهم - 4-97#Teks ayat|An-Nisa 4:97]]
+  - Bentuk ayat: `قَالُوا`
+  - Makna pada ayat: mereka berkata
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 4:97:10](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A97%3A10%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إن الذين توفاهم - 4-97#Teks ayat|An-Nisa 4:97]]
+  - Bentuk ayat: `قَالُوا`
+  - Makna pada ayat: mereka berkata
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 4:97:15](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A97%3A15%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/الذين يتربصون بكم - 4-141#Teks ayat|An-Nisa 4:141]]
+  - Bentuk ayat: `قَالُوا`
+  - Makna pada ayat: mereka berkata
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 4:141:10](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A141%3A10%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/الذين يتربصون بكم - 4-141#Teks ayat|An-Nisa 4:141]]
+  - Bentuk ayat: `قَالُوا`
+  - Makna pada ayat: mereka berkata
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 4:141:18](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A141%3A18%29)
 
 ## Pertanyaan terbuka
 

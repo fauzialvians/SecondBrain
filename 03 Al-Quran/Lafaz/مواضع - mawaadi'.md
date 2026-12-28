@@ -7,6 +7,7 @@ meaning: "tempat-tempat"
 occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/فبما نقضهم ميثاقهم - 5-13#Teks ayat|Al-Ma'idah 5:13]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الرسول لا - 5-41#Teks ayat|Al-Ma'idah 5:41]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/من الذين هادوا - 4-46#Teks ayat|An-Nisa 4:46]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 5:41:31](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A41%3A31%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/من الذين هادوا - 4-46#Teks ayat|An-Nisa 4:46]]
+  - Bentuk ayat: `مَّوَاضِعِهِ`
+  - Makna pada ayat: tempat-tempatnya
+  - Fungsi gramatikal: N – genitive masculine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 4:46:7](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A46%3A7%29)
 
 ## Pertanyaan terbuka
 

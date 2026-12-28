@@ -32,6 +32,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ومن أظلم ممن - 6-93#Teks ayat|Al-An'am 6:93]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الرسول لا - 5-41#Teks ayat|Al-Ma'idah 5:41]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/سماعون للكذب أكالون - 5-42#Teks ayat|Al-Ma'idah 5:42]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/انظر كيف يفترون - 4-50#Teks ayat|An-Nisa 4:50]]"
 cssclasses:
   - arabic-note
 ---
@@ -292,6 +293,14 @@ cssclasses:
   - Imbuhan: `لِ` (huruf jar prefiks), `لْ` (artikel penentu isim)
   - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine noun ; جار ومجرور`
   - Sumber: [QAC 5:42:2](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A42%3A2%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/انظر كيف يفترون - 4-50#Teks ayat|An-Nisa 4:50]]
+  - Bentuk ayat: `الْكَذِبَ ۖ`
+  - Makna pada ayat: dusta
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 4:50:6](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A50%3A6%29)
 
 ## Pertanyaan terbuka
 

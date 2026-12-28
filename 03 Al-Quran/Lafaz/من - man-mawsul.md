@@ -450,6 +450,19 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ألم تعلم أن - 5-40#Teks ayat|Al-Ma'idah 5:40]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-54#Teks ayat|Al-Ma'idah 5:54]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قل هل أنبئكم - 5-60#Teks ayat|Al-Ma'idah 5:60]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن لم يستطع - 4-25#Teks ayat|An-Nisa 4:25]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/واعبدوا الله ولا - 4-36#Teks ayat|An-Nisa 4:36]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إن الله لا - 4-48#Teks ayat|An-Nisa 4:48]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-49#Teks ayat|An-Nisa 4:49]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/فمنهم من آمن - 4-55#Teks ayat|An-Nisa 4:55]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وإن منكم لمن - 4-72#Teks ayat|An-Nisa 4:72]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-77#Teks ayat|An-Nisa 4:77]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/الله لا إله - 4-87#Teks ayat|An-Nisa 4:87]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/فما لكم في - 4-88#Teks ayat|An-Nisa 4:88]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-94#Teks ayat|An-Nisa 4:94]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ولا تجادل عن - 4-107#Teks ayat|An-Nisa 4:107]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/لا خير في - 4-114#Teks ayat|An-Nisa 4:114]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إن الله لا - 4-116#Teks ayat|An-Nisa 4:116]]"
 cssclasses:
   - arabic-note
 ---
@@ -4477,6 +4490,112 @@ cssclasses:
   - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
   - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
   - Sumber: [QAC 5:60:10](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A60%3A10%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ومن لم يستطع - 4-25#Teks ayat|An-Nisa 4:25]]
+  - Bentuk ayat: `لِمَنْ`
+  - Makna pada ayat: bagi orang
+  - Fungsi gramatikal: P – prefixed preposition lām ; REL – relative pronoun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; REL – relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 4:25:48](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A25%3A48%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/واعبدوا الله ولا - 4-36#Teks ayat|An-Nisa 4:36]]
+  - Bentuk ayat: `مَن`
+  - Makna pada ayat: orang-orang
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 4:36:29](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A36%3A29%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إن الله لا - 4-48#Teks ayat|An-Nisa 4:48]]
+  - Bentuk ayat: `لِمَن`
+  - Makna pada ayat: bagi siapa
+  - Fungsi gramatikal: P – prefixed preposition lām ; REL – relative pronoun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; REL – relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 4:48:12](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A48%3A12%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-49#Teks ayat|An-Nisa 4:49]]
+  - Bentuk ayat: `مَن`
+  - Makna pada ayat: siapa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 4:49:10](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A49%3A10%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/فمنهم من آمن - 4-55#Teks ayat|An-Nisa 4:55]]
+  - Bentuk ayat: `مَّنْ`
+  - Makna pada ayat: orang
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 4:55:2](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A55%3A2%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/فمنهم من آمن - 4-55#Teks ayat|An-Nisa 4:55]]
+  - Bentuk ayat: `مَّن`
+  - Makna pada ayat: orang
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 4:55:6](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A55%3A6%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وإن منكم لمن - 4-72#Teks ayat|An-Nisa 4:72]]
+  - Bentuk ayat: `لَمَن`
+  - Makna pada ayat: ada orang
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; REL – relative pronoun ; اللام لام التوكيد ; اسم موصول
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; REL – relative pronoun ; اللام لام التوكيد ; اسم موصول`
+  - Sumber: [QAC 4:72:3](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A72%3A3%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-77#Teks ayat|An-Nisa 4:77]]
+  - Bentuk ayat: `لِّمَنِ`
+  - Makna pada ayat: bagi orang
+  - Fungsi gramatikal: P – prefixed preposition lām ; REL – relative pronoun ; جار ومجرور
+  - Imbuhan: `لِّ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; REL – relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 4:77:44](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A77%3A44%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/الله لا إله - 4-87#Teks ayat|An-Nisa 4:87]]
+  - Bentuk ayat: `وَمَنْ`
+  - Makna pada ayat: dan barang siapa
+  - Fungsi gramatikal: REM – prefixed resumption particle ; REL – relative pronoun ; الواو استئنافية ; اسم موصول
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; REL – relative pronoun ; الواو استئنافية ; اسم موصول`
+  - Sumber: [QAC 4:87:13](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A87%3A13%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/فما لكم في - 4-88#Teks ayat|An-Nisa 4:88]]
+  - Bentuk ayat: `مَنْ`
+  - Makna pada ayat: orang
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 4:88:13](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A88%3A13%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-94#Teks ayat|An-Nisa 4:94]]
+  - Bentuk ayat: `لِمَنْ`
+  - Makna pada ayat: kepada orang yang
+  - Fungsi gramatikal: P – prefixed preposition lām ; REL – relative pronoun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; REL – relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 4:94:12](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A94%3A12%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ولا تجادل عن - 4-107#Teks ayat|An-Nisa 4:107]]
+  - Bentuk ayat: `مَن`
+  - Makna pada ayat: orang
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 4:107:11](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A107%3A11%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/لا خير في - 4-114#Teks ayat|An-Nisa 4:114]]
+  - Bentuk ayat: `مَنْ`
+  - Makna pada ayat: orang
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 4:114:8](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A114%3A8%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إن الله لا - 4-116#Teks ayat|An-Nisa 4:116]]
+  - Bentuk ayat: `لِمَن`
+  - Makna pada ayat: bagi siapa
+  - Fungsi gramatikal: P – prefixed preposition lām ; REL – relative pronoun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; REL – relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 4:116:12](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A116%3A12%29)
 
 ## Pertanyaan terbuka
 

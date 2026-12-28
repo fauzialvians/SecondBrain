@@ -178,6 +178,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-11#Teks ayat|Al-Ma'idah 5:11]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذ قال موسى - 5-20#Teks ayat|Al-Ma'idah 5:20]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/واتل عليهم نبأ - 5-27#Teks ayat|Al-Ma'idah 5:27]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وما أرسلنا من - 4-64#Teks ayat|An-Nisa 4:64]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وإن منكم لمن - 4-72#Teks ayat|An-Nisa 4:72]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يستخفون من الناس - 4-108#Teks ayat|An-Nisa 4:108]]"
 cssclasses:
   - arabic-note
 ---
@@ -1584,6 +1587,27 @@ cssclasses:
   - Fungsi gramatikal: T – time adverb ; ظرف زمان
   - Morfologi QAC: `T – time adverb ; ظرف زمان`
   - Sumber: [QAC 5:27:7](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A27%3A7%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وما أرسلنا من - 4-64#Teks ayat|An-Nisa 4:64]]
+  - Bentuk ayat: `إِذ`
+  - Makna pada ayat: ketika
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 4:64:11](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A64%3A11%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وإن منكم لمن - 4-72#Teks ayat|An-Nisa 4:72]]
+  - Bentuk ayat: `إِذْ`
+  - Makna pada ayat: karena
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 4:72:13](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A72%3A13%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يستخفون من الناس - 4-108#Teks ayat|An-Nisa 4:108]]
+  - Bentuk ayat: `إِذْ`
+  - Makna pada ayat: ketika
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 4:108:10](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A108%3A10%29)
 
 ## Pertanyaan terbuka
 

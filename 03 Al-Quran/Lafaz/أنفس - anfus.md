@@ -105,6 +105,18 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/فترى الذين في - 5-52#Teks ayat|Al-Ma'idah 5:52]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لقد أخذنا ميثاق - 5-70#Teks ayat|Al-Ma'idah 5:70]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ترى كثيرا منهم - 5-80#Teks ayat|Al-Ma'idah 5:80]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-29#Teks ayat|An-Nisa 4:29]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-49#Teks ayat|An-Nisa 4:49]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/أولئك الذين يعلم - 4-63#Teks ayat|An-Nisa 4:63]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وما أرسلنا من - 4-64#Teks ayat|An-Nisa 4:64]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/فلا وربك لا - 4-65#Teks ayat|An-Nisa 4:65]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ولو أنا كتبنا - 4-66#Teks ayat|An-Nisa 4:66]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/لا يستوي القاعدون - 4-95#Teks ayat|An-Nisa 4:95]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إن الذين توفاهم - 4-97#Teks ayat|An-Nisa 4:97]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ولا تجادل عن - 4-107#Teks ayat|An-Nisa 4:107]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ولولا فضل الله - 4-113#Teks ayat|An-Nisa 4:113]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وإن امرأة خافت - 4-128#Teks ayat|An-Nisa 4:128]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-135#Teks ayat|An-Nisa 4:135]]"
 cssclasses:
   - arabic-note
 ---
@@ -1055,6 +1067,122 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative feminine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 5:80:11](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A80%3A11%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-29#Teks ayat|An-Nisa 4:29]]
+  - Bentuk ayat: `أَنفُسَكُمْ ۚ`
+  - Makna pada ayat: diri kalian sendiri
+  - Fungsi gramatikal: N – accusative feminine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative feminine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 4:29:18](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A29%3A18%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-49#Teks ayat|An-Nisa 4:49]]
+  - Bentuk ayat: `أَنفُسَهُم ۚ`
+  - Makna pada ayat: diri mereka
+  - Fungsi gramatikal: N – accusative feminine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative feminine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 4:49:6](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A49%3A6%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/أولئك الذين يعلم - 4-63#Teks ayat|An-Nisa 4:63]]
+  - Bentuk ayat: `أَنفُسِهِمْ`
+  - Makna pada ayat: diri/jiwa mereka
+  - Fungsi gramatikal: N – genitive feminine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 4:63:14](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A63%3A14%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وما أرسلنا من - 4-64#Teks ayat|An-Nisa 4:64]]
+  - Bentuk ayat: `أَنفُسَهُمْ`
+  - Makna pada ayat: diri mereka
+  - Fungsi gramatikal: N – accusative feminine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative feminine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 4:64:13](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A64%3A13%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/فلا وربك لا - 4-65#Teks ayat|An-Nisa 4:65]]
+  - Bentuk ayat: `أَنفُسِهِمْ`
+  - Makna pada ayat: diri/hati mereka
+  - Fungsi gramatikal: N – genitive feminine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 4:65:14](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A65%3A14%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ولو أنا كتبنا - 4-66#Teks ayat|An-Nisa 4:66]]
+  - Bentuk ayat: `أَنفُسَكُمْ`
+  - Makna pada ayat: diri kalian sendiri
+  - Fungsi gramatikal: N – accusative feminine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative feminine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 4:66:7](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A66%3A7%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/لا يستوي القاعدون - 4-95#Teks ayat|An-Nisa 4:95]]
+  - Bentuk ayat: `وَأَنفُسِهِمْ ۚ`
+  - Makna pada ayat: dan jiwa mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive feminine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive feminine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 4:95:14](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A95%3A14%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/لا يستوي القاعدون - 4-95#Teks ayat|An-Nisa 4:95]]
+  - Bentuk ayat: `وَأَنفُسِهِمْ`
+  - Makna pada ayat: dan jiwa mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive feminine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive feminine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 4:95:19](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A95%3A19%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إن الذين توفاهم - 4-97#Teks ayat|An-Nisa 4:97]]
+  - Bentuk ayat: `أَنفُسِهِمْ`
+  - Makna pada ayat: diri mereka
+  - Fungsi gramatikal: N – genitive feminine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 4:97:6](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A97%3A6%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ولا تجادل عن - 4-107#Teks ayat|An-Nisa 4:107]]
+  - Bentuk ayat: `أَنفُسَهُمْ ۚ`
+  - Makna pada ayat: diri mereka
+  - Fungsi gramatikal: N – accusative feminine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative feminine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 4:107:6](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A107%3A6%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ولولا فضل الله - 4-113#Teks ayat|An-Nisa 4:113]]
+  - Bentuk ayat: `أَنفُسَهُمْ ۖ`
+  - Makna pada ayat: diri mereka sendiri
+  - Fungsi gramatikal: N – accusative feminine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative feminine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 4:113:14](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A113%3A14%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وإن امرأة خافت - 4-128#Teks ayat|An-Nisa 4:128]]
+  - Bentuk ayat: `الْأَنفُسُ`
+  - Makna pada ayat: jiwa/manusia
+  - Fungsi gramatikal: N – nominative feminine plural noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 4:128:19](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A128%3A19%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-135#Teks ayat|An-Nisa 4:135]]
+  - Bentuk ayat: `أَنفُسِكُمْ`
+  - Makna pada ayat: diri kalian sendiri
+  - Fungsi gramatikal: N – genitive feminine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 4:135:11](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A135%3A11%29)
 
 ## Pertanyaan terbuka
 

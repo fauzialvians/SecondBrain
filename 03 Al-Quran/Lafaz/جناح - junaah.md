@@ -14,6 +14,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/والقواعد من النساء - 24-60#Teks ayat|An-Nur 24:60]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/ليس على الأعمى - 24-61#Teks ayat|An-Nur 24:61]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ليس على الذين - 5-93#Teks ayat|Al-Ma'idah 5:93]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/والمحصنات من النساء - 4-24#Teks ayat|An-Nisa 4:24]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وإذا ضربتم في - 4-101#Teks ayat|An-Nisa 4:101]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وإذا كنت فيهم - 4-102#Teks ayat|An-Nisa 4:102]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وإن امرأة خافت - 4-128#Teks ayat|An-Nisa 4:128]]"
 cssclasses:
   - arabic-note
 ---
@@ -110,6 +114,35 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 5:93:7](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A93%3A7%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/والمحصنات من النساء - 4-24#Teks ayat|An-Nisa 4:24]]
+  - Bentuk ayat: `جُنَاحَ`
+  - Makna pada ayat: berdosa
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 4:24:30](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A24%3A30%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وإذا ضربتم في - 4-101#Teks ayat|An-Nisa 4:101]]
+  - Bentuk ayat: `جُنَاحٌ`
+  - Makna pada ayat: berdosa
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 4:101:7](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A101%3A7%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وإذا كنت فيهم - 4-102#Teks ayat|An-Nisa 4:102]]
+  - Bentuk ayat: `جُنَاحَ`
+  - Makna pada ayat: berdosa
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 4:102:41](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A102%3A41%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وإن امرأة خافت - 4-128#Teks ayat|An-Nisa 4:128]]
+  - Bentuk ayat: `جُنَاحَ`
+  - Makna pada ayat: mengapa
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 4:128:10](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A128%3A10%29)
 
 ## Pertanyaan terbuka
 

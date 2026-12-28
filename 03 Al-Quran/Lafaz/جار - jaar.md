@@ -3,9 +3,10 @@ type: quran-lexeme
 lemma: "جَار"
 root: "[[03 Al-Quran/Akar Kata/Referensi/جور|جور]]"
 part_of_speech: "isim (QAC POS N)"
-meaning: "pelindung/penolong"
+meaning: "pelindung/penolong; tetangga"
 occurrences:
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/وإذ زين لهم - 8-48#Teks ayat|Al-Anfal 8:48]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/واعبدوا الله ولا - 4-36#Teks ayat|An-Nisa 4:36]]"
 cssclasses:
   - arabic-note
 ---
@@ -16,7 +17,7 @@ cssclasses:
 > **Lafaz:** جَار
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/جور|جور]]
 > **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
-> **Arti ringkas:** pelindung/penolong
+> **Arti ringkas:** pelindung/penolong; tetangga
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -40,6 +41,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 8:48:14](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A48%3A14%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/واعبدوا الله ولا - 4-36#Teks ayat|An-Nisa 4:36]]
+  - Bentuk ayat: `وَالْجَارِ`
+  - Makna pada ayat: dan tetangga
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 4:36:13](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A36%3A13%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/واعبدوا الله ولا - 4-36#Teks ayat|An-Nisa 4:36]]
+  - Bentuk ayat: `وَالْجَارِ`
+  - Makna pada ayat: dan tetangga
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 4:36:16](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A36%3A16%29)
 
 ## Pertanyaan terbuka
 

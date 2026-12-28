@@ -67,6 +67,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/ولئن أذقنا الإنسان - 11-9#Teks ayat|Hud 11:9]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/قال يا بني لا - 12-5#Teks ayat|Yusuf 12:5]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/وإذا مس الإنسان - 10-12#Teks ayat|Yunus 10:12]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يريد الله أن - 4-28#Teks ayat|An-Nisa 4:28]]"
 cssclasses:
   - arabic-note
 ---
@@ -601,6 +602,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 10:12:3](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A12%3A3%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يريد الله أن - 4-28#Teks ayat|An-Nisa 4:28]]
+  - Bentuk ayat: `الْإِنسَانُ`
+  - Makna pada ayat: manusia
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 4:28:7](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A28%3A7%29)
 
 ## Pertanyaan terbuka
 

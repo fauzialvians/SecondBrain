@@ -24,6 +24,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/وما كان الله - 9-115#Teks ayat|At-Tawbah 9:115]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/فمن يرد الله - 6-125#Teks ayat|Al-An'am 6:125]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ومن الإبل اثنين - 6-144#Teks ayat|Al-An'am 6:144]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-60#Teks ayat|An-Nisa 4:60]]"
 cssclasses:
   - arabic-note
 ---
@@ -199,6 +200,15 @@ cssclasses:
   - Imbuhan: `لِّ` (segmen QAC PRP)
   - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 3rd person masculine singular (form IV) imperfect verb, subjunctive mood ; اللام لام التعليل ; فعل مضارع منصوب`
   - Sumber: [QAC 6:144:31](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A144%3A31%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-60#Teks ayat|An-Nisa 4:60]]
+  - Bentuk ayat: `يُضِلَّهُمْ`
+  - Makna pada ayat: menyesatkan mereka
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb, subjunctive mood ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع منصوب و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb, subjunctive mood ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع منصوب و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 4:60:28](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A60%3A28%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "usaplah"
 occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-6#Teks ayat|Al-Ma'idah 5:6]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-43#Teks ayat|An-Nisa 4:43]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,14 @@ cssclasses:
   - Imbuhan: `فَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; الفاء عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 5:6:43](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A6%3A43%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-43#Teks ayat|An-Nisa 4:43]]
+  - Bentuk ayat: `فَامْسَحُوا`
+  - Makna pada ayat: maka sapulah
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; الفاء عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `فَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; الفاء عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 4:43:41](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A43%3A41%29)
 
 ## Pertanyaan terbuka
 

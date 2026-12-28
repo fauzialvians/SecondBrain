@@ -24,6 +24,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/وما كان صلاتهم - 8-35#Teks ayat|Al-Anfal 8:35]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/جعل الله الكعبة - 5-97#Teks ayat|Al-Ma'idah 5:97]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-2#Teks ayat|Al-Ma'idah 5:2]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن يهاجر في - 4-100#Teks ayat|An-Nisa 4:100]]"
 cssclasses:
   - arabic-note
 ---
@@ -224,6 +225,15 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 5:2:17](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A2%3A17%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ومن يهاجر في - 4-100#Teks ayat|An-Nisa 4:100]]
+  - Bentuk ayat: `بَيْتِهِ`
+  - Makna pada ayat: rumahnya
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 4:100:15](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A100%3A15%29)
 
 ## Pertanyaan terbuka
 

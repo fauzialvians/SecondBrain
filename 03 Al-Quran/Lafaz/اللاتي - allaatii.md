@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي إنا - 33-50#Teks ayat|Al-Ahzab 33:50]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/والقواعد من النساء - 24-60#Teks ayat|An-Nur 24:60]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/وقال الملك ائتوني - 12-50#Teks ayat|Yusuf 12:50]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/الرجال قوامون على - 4-34#Teks ayat|An-Nisa 4:34]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ويستفتونك في النساء - 4-127#Teks ayat|An-Nisa 4:127]]"
 cssclasses:
   - arabic-note
 ---
@@ -62,6 +64,21 @@ cssclasses:
   - Fungsi gramatikal: REL – feminine plural relative pronoun ; اسم موصول
   - Morfologi QAC: `REL – feminine plural relative pronoun ; اسم موصول`
   - Sumber: [QAC 12:50:16](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A50%3A16%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/الرجال قوامون على - 4-34#Teks ayat|An-Nisa 4:34]]
+  - Bentuk ayat: `وَاللَّاتِي`
+  - Makna pada ayat: dan wanita-wanita yang
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – feminine plural conditional noun ; الواو استئنافية ; اسم شرط
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – feminine plural conditional noun ; الواو استئنافية ; اسم شرط`
+  - Sumber: [QAC 4:34:22](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A34%3A22%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ويستفتونك في النساء - 4-127#Teks ayat|An-Nisa 4:127]]
+  - Bentuk ayat: `اللَّاتِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – feminine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – feminine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 4:127:16](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A127%3A16%29)
 
 ## Pertanyaan terbuka
 

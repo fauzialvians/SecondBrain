@@ -7,6 +7,7 @@ meaning: "memfitnah/menyiksa"
 occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/فما آمن لموسى - 10-83#Teks ayat|Yunus 10:83]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/يا بني آدم لا - 7-27#Teks ayat|Al-A'raf 7:27]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وإذا ضربتم في - 4-101#Teks ayat|An-Nisa 4:101]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; EMPH – emphatic suffix nūn ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع والنون للتوكيد والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 7:27:4](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A27%3A4%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وإذا ضربتم في - 4-101#Teks ayat|An-Nisa 4:101]]
+  - Bentuk ayat: `يَفْتِنَكُمُ`
+  - Makna pada ayat: memfitnah/menyerang
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, subjunctive mood ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع منصوب والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كُمُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, subjunctive mood ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع منصوب والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 4:101:15](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A101%3A15%29)
 
 ## Pertanyaan terbuka
 

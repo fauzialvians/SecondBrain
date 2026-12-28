@@ -3,13 +3,14 @@ type: quran-lexeme
 lemma: "إِنَاث"
 root: "[[03 Al-Quran/Akar Kata/Referensi/أنث|أنث]]"
 part_of_speech: "isim (QAC POS N)"
-meaning: "anak-anak perempuan"
+meaning: "anak-anak perempuan; berhala"
 occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/لله ملك السماوات - 42-49#Teks ayat|Ash-Shuraa 42:49]]"
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/أو يزوجهم ذكرانا - 42-50#Teks ayat|Ash-Shuraa 42:50]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وجعلوا الملائكة الذين - 43-19#Teks ayat|Az-Zukhruf 43:19]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/أم خلقنا الملائكة - 37-150#Teks ayat|As-Saffat 37:150]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/أفأصفاكم ربكم بالبنين - 17-40#Teks ayat|Al-Isra 17:40]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إن يدعون من - 4-117#Teks ayat|An-Nisa 4:117]]"
 cssclasses:
   - arabic-note
 ---
@@ -20,7 +21,7 @@ cssclasses:
 > **Lafaz:** إِنَاث
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/أنث|أنث]]
 > **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
-> **Arti ringkas:** anak-anak perempuan
+> **Arti ringkas:** anak-anak perempuan; berhala
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -77,6 +78,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative feminine plural indefinite noun ; اسم منصوب`
   - Sumber: [QAC 17:40:7](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A40%3A7%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إن يدعون من - 4-117#Teks ayat|An-Nisa 4:117]]
+  - Bentuk ayat: `إِنَاثًا`
+  - Makna pada ayat: berhala
+  - Fungsi gramatikal: N – accusative feminine plural indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine plural indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 4:117:6](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A117%3A6%29)
 
 ## Pertanyaan terbuka
 

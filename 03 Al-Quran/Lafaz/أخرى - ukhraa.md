@@ -27,6 +27,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال ادخلوا في - 7-38#Teks ayat|Al-A'raf 7:38]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وقالت أولاهم لأخراهم - 7-39#Teks ayat|Al-A'raf 7:39]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قل أي شيء - 6-19#Teks ayat|Al-An'am 6:19]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وإذا كنت فيهم - 4-102#Teks ayat|An-Nisa 4:102]]"
 cssclasses:
   - arabic-note
 ---
@@ -218,6 +219,13 @@ cssclasses:
   - Fungsi gramatikal: ADJ – accusative feminine singular adjective ; صفة منصوبة
   - Morfologi QAC: `ADJ – accusative feminine singular adjective ; صفة منصوبة`
   - Sumber: [QAC 6:19:25](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A19%3A25%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وإذا كنت فيهم - 4-102#Teks ayat|An-Nisa 4:102]]
+  - Bentuk ayat: `أُخْرَىٰ`
+  - Makna pada ayat: yang lain
+  - Fungsi gramatikal: ADJ – nominative feminine singular adjective ; صفة مرفوعة
+  - Morfologi QAC: `ADJ – nominative feminine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 4:102:20](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A102%3A20%29)
 
 ## Pertanyaan terbuka
 

@@ -124,6 +124,14 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/إن تبدوا خيرا - 4-149#Teks ayat|An-Nisa 4:149]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الناس قد - 4-170#Teks ayat|An-Nisa 4:170]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أهل الكتاب لا - 4-171#Teks ayat|An-Nisa 4:171]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن لم يستطع - 4-25#Teks ayat|An-Nisa 4:25]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/من الذين هادوا - 4-46#Teks ayat|An-Nisa 4:46]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-59#Teks ayat|An-Nisa 4:59]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ولو أنا كتبنا - 4-66#Teks ayat|An-Nisa 4:66]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-77#Teks ayat|An-Nisa 4:77]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/لا خير في - 4-114#Teks ayat|An-Nisa 4:114]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ويستفتونك في النساء - 4-127#Teks ayat|An-Nisa 4:127]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وإن امرأة خافت - 4-128#Teks ayat|An-Nisa 4:128]]"
 cssclasses:
   - arabic-note
 ---
@@ -1162,6 +1170,69 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
   - Sumber: [QAC 4:171:33](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A171%3A33%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ومن لم يستطع - 4-25#Teks ayat|An-Nisa 4:25]]
+  - Bentuk ayat: `خَيْرٌ`
+  - Makna pada ayat: lebih baik
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 4:25:54](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A25%3A54%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/من الذين هادوا - 4-46#Teks ayat|An-Nisa 4:46]]
+  - Bentuk ayat: `خَيْرًا`
+  - Makna pada ayat: lebih baik
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 4:46:28](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A46%3A28%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-59#Teks ayat|An-Nisa 4:59]]
+  - Bentuk ayat: `خَيْرٌ`
+  - Makna pada ayat: lebih baik/utama
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 4:59:26](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A59%3A26%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ولو أنا كتبنا - 4-66#Teks ayat|An-Nisa 4:66]]
+  - Bentuk ayat: `خَيْرًا`
+  - Makna pada ayat: lebih baik
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 4:66:24](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A66%3A24%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-77#Teks ayat|An-Nisa 4:77]]
+  - Bentuk ayat: `خَيْرٌ`
+  - Makna pada ayat: lebih baik
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 4:77:43](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A77%3A43%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/لا خير في - 4-114#Teks ayat|An-Nisa 4:114]]
+  - Bentuk ayat: `خَيْرَ`
+  - Makna pada ayat: kebaikan
+  - Fungsi gramatikal: N – accusative masculine singular noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine singular noun ; اسم منصوب`
+  - Sumber: [QAC 4:114:2](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A114%3A2%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ويستفتونك في النساء - 4-127#Teks ayat|An-Nisa 4:127]]
+  - Bentuk ayat: `خَيْرٍ`
+  - Makna pada ayat: kebaikan
+  - Fungsi gramatikal: N – genitive masculine singular indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine singular indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 4:127:35](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A127%3A35%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وإن امرأة خافت - 4-128#Teks ayat|An-Nisa 4:128]]
+  - Bentuk ayat: `خَيْرٌ ۗ`
+  - Makna pada ayat: lebih baik
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 4:128:17](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A128%3A17%29)
 
 ## Pertanyaan terbuka
 

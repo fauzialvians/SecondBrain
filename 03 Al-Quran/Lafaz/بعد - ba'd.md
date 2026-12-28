@@ -148,6 +148,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/فمن تاب من - 5-39#Teks ayat|Al-Ma'idah 5:39]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الرسول لا - 5-41#Teks ayat|Al-Ma'idah 5:41]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وكيف يحكمونك وعندهم - 5-43#Teks ayat|Al-Ma'idah 5:43]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/والمحصنات من النساء - 4-24#Teks ayat|An-Nisa 4:24]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن يشاقق الرسول - 4-115#Teks ayat|An-Nisa 4:115]]"
 cssclasses:
   - arabic-note
 ---
@@ -1313,6 +1315,20 @@ cssclasses:
   - Fungsi gramatikal: N – genitive noun ; اسم مجرور
   - Morfologi QAC: `N – genitive noun ; اسم مجرور`
   - Sumber: [QAC 5:43:11](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A43%3A11%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/والمحصنات من النساء - 4-24#Teks ayat|An-Nisa 4:24]]
+  - Bentuk ayat: `بَعْدِ`
+  - Makna pada ayat: sesudah
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 4:24:36](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A24%3A36%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ومن يشاقق الرسول - 4-115#Teks ayat|An-Nisa 4:115]]
+  - Bentuk ayat: `بَعْدِ`
+  - Makna pada ayat: sesudah
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 4:115:5](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A115%3A5%29)
 
 ## Pertanyaan terbuka
 

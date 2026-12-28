@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/فإن تابوا وأقاموا - 9-11#Teks ayat|At-Tawbah 9:11]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/والذين عملوا السيئات - 7-153#Teks ayat|Al-A'raf 7:153]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إلا الذين تابوا - 5-34#Teks ayat|Al-Ma'idah 5:34]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إلا الذين تابوا - 4-146#Teks ayat|An-Nisa 4:146]]"
 cssclasses:
   - arabic-note
 ---
@@ -94,6 +95,14 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 5:34:3](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A34%3A3%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إلا الذين تابوا - 4-146#Teks ayat|An-Nisa 4:146]]
+  - Bentuk ayat: `تَابُوا`
+  - Makna pada ayat: (mereka) bertaubat
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 4:146:3](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A146%3A3%29)
 
 ## Pertanyaan terbuka
 

@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/053 An-Najm/۞ وكم من ملك - 53-26#Teks ayat|An-Najm 53:26]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/إن تكفروا فإن - 39-7#Teks ayat|Az-Zumar 39:7]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/يحلفون لكم لترضوا - 9-96#Teks ayat|At-Tawbah 9:96]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يستخفون من الناس - 4-108#Teks ayat|An-Nisa 4:108]]"
 cssclasses:
   - arabic-note
 ---
@@ -65,6 +66,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
   - Sumber: [QAC 9:96:11](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A96%3A11%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يستخفون من الناس - 4-108#Teks ayat|An-Nisa 4:108]]
+  - Bentuk ayat: `يَرْضَىٰ`
+  - Makna pada ayat: Dia meridhai
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 4:108:14](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A108%3A14%29)
 
 ## Pertanyaan terbuka
 

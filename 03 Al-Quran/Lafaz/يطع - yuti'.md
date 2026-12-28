@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/048 Al-Fath/ليس على الأعمى - 48-17#Teks ayat|Al-Fath 48:17]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يصلح لكم أعمالكم - 33-71#Teks ayat|Al-Ahzab 33:71]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/ومن يطع الله - 24-52#Teks ayat|An-Nur 24:52]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن يطع الله - 4-69#Teks ayat|An-Nisa 4:69]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/من يطع الرسول - 4-80#Teks ayat|An-Nisa 4:80]]"
 cssclasses:
   - arabic-note
 ---
@@ -55,6 +57,20 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb, jussive mood ; فعل مضارع مجزوم
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb, jussive mood ; فعل مضارع مجزوم`
   - Sumber: [QAC 24:52:2](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A52%3A2%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ومن يطع الله - 4-69#Teks ayat|An-Nisa 4:69]]
+  - Bentuk ayat: `يُطِعِ`
+  - Makna pada ayat: mentaati
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 4:69:2](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A69%3A2%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/من يطع الرسول - 4-80#Teks ayat|An-Nisa 4:80]]
+  - Bentuk ayat: `يُطِعِ`
+  - Makna pada ayat: mentaati
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 4:80:2](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A80%3A2%29)
 
 ## Pertanyaan terbuka
 

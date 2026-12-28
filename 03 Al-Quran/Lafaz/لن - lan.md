@@ -77,6 +77,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قالوا يا موسى إنا - 5-24#Teks ayat|Al-Ma'idah 5:24]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الرسول لا - 5-41#Teks ayat|Al-Ma'idah 5:41]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/سماعون للكذب أكالون - 5-42#Teks ayat|Al-Ma'idah 5:42]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/أولئك الذين لعنهم - 4-52#Teks ayat|An-Nisa 4:52]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/فما لكم في - 4-88#Teks ayat|An-Nisa 4:88]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ولن تستطيعوا أن - 4-129#Teks ayat|An-Nisa 4:129]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/الذين يتربصون بكم - 4-141#Teks ayat|An-Nisa 4:141]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/مذبذبين بين ذلك - 4-143#Teks ayat|An-Nisa 4:143]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إن المنافقين في - 4-145#Teks ayat|An-Nisa 4:145]]"
 cssclasses:
   - arabic-note
 ---
@@ -673,6 +679,54 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC RSLT)
   - Morfologi QAC: `RSLT – prefixed result particle ; NEG – negative particle ; الفاء واقعة في جواب الشرط ; حرف نفي`
   - Sumber: [QAC 5:42:15](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A42%3A15%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/أولئك الذين لعنهم - 4-52#Teks ayat|An-Nisa 4:52]]
+  - Bentuk ayat: `فَلَن`
+  - Makna pada ayat: maka sekali-kali tidak
+  - Fungsi gramatikal: RSLT – prefixed result particle ; NEG – negative particle ; الفاء واقعة في جواب الشرط ; حرف نفي
+  - Imbuhan: `فَ` (segmen QAC RSLT)
+  - Morfologi QAC: `RSLT – prefixed result particle ; NEG – negative particle ; الفاء واقعة في جواب الشرط ; حرف نفي`
+  - Sumber: [QAC 4:52:8](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A52%3A8%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/فما لكم في - 4-88#Teks ayat|An-Nisa 4:88]]
+  - Bentuk ayat: `فَلَن`
+  - Makna pada ayat: maka tidak
+  - Fungsi gramatikal: RSLT – prefixed result particle ; NEG – negative particle ; الفاء واقعة في جواب الشرط ; حرف نفي
+  - Imbuhan: `فَ` (segmen QAC RSLT)
+  - Morfologi QAC: `RSLT – prefixed result particle ; NEG – negative particle ; الفاء واقعة في جواب الشرط ; حرف نفي`
+  - Sumber: [QAC 4:88:19](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A88%3A19%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ولن تستطيعوا أن - 4-129#Teks ayat|An-Nisa 4:129]]
+  - Bentuk ayat: `وَلَن`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: REM – prefixed resumption particle ; NEG – negative particle ; الواو استئنافية ; حرف نفي
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; NEG – negative particle ; الواو استئنافية ; حرف نفي`
+  - Sumber: [QAC 4:129:1](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A129%3A1%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/الذين يتربصون بكم - 4-141#Teks ayat|An-Nisa 4:141]]
+  - Bentuk ayat: `وَلَن`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: REM – prefixed resumption particle ; NEG – negative particle ; الواو استئنافية ; حرف نفي
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; NEG – negative particle ; الواو استئنافية ; حرف نفي`
+  - Sumber: [QAC 4:141:30](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A141%3A30%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/مذبذبين بين ذلك - 4-143#Teks ayat|An-Nisa 4:143]]
+  - Bentuk ayat: `فَلَن`
+  - Makna pada ayat: maka tidak
+  - Fungsi gramatikal: RSLT – prefixed result particle ; NEG – negative particle ; الفاء واقعة في جواب الشرط ; حرف نفي
+  - Imbuhan: `فَ` (segmen QAC RSLT)
+  - Morfologi QAC: `RSLT – prefixed result particle ; NEG – negative particle ; الفاء واقعة في جواب الشرط ; حرف نفي`
+  - Sumber: [QAC 4:143:13](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A143%3A13%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إن المنافقين في - 4-145#Teks ayat|An-Nisa 4:145]]
+  - Bentuk ayat: `وَلَن`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: REM – prefixed resumption particle ; NEG – negative particle ; الواو استئنافية ; حرف نفي
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; NEG – negative particle ; الواو استئنافية ; حرف نفي`
+  - Sumber: [QAC 4:145:8](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A145%3A8%29)
 
 ## Pertanyaan terbuka
 

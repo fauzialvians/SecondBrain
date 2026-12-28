@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/إنما جعل السبت - 16-124#Teks ayat|An-Nahl 16:124]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/واسألهم عن القرية - 7-163#Teks ayat|Al-A'raf 7:163]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ورفعنا فوقهم الطور - 4-154#Teks ayat|An-Nisa 4:154]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين أوتوا - 4-47#Teks ayat|An-Nisa 4:47]]"
 cssclasses:
   - arabic-note
 ---
@@ -67,6 +68,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun → Sabbath ; اسم مجرور`
   - Sumber: [QAC 4:154:15](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A154%3A15%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين أوتوا - 4-47#Teks ayat|An-Nisa 4:47]]
+  - Bentuk ayat: `السَّبْتِ ۚ`
+  - Makna pada ayat: hari Sabtu
+  - Fungsi gramatikal: N – genitive masculine noun → Sabbath ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun → Sabbath ; اسم مجرور`
+  - Sumber: [QAC 4:47:24](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A47%3A24%29)
 
 ## Pertanyaan terbuka
 

@@ -93,6 +93,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/فبما نقضهم ميثاقهم - 5-13#Teks ayat|Al-Ma'idah 5:13]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الرسول لا - 5-41#Teks ayat|Al-Ma'idah 5:41]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/فترى الذين في - 5-52#Teks ayat|Al-Ma'idah 5:52]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/أولئك الذين يعلم - 4-63#Teks ayat|An-Nisa 4:63]]"
 cssclasses:
   - arabic-note
 ---
@@ -954,6 +955,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive feminine plural noun → Heart ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 5:52:4](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A52%3A4%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/أولئك الذين يعلم - 4-63#Teks ayat|An-Nisa 4:63]]
+  - Bentuk ayat: `قُلُوبِهِمْ`
+  - Makna pada ayat: hati mereka
+  - Fungsi gramatikal: N – genitive feminine plural noun → Heart ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine plural noun → Heart ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 4:63:7](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A63%3A7%29)
 
 ## Pertanyaan terbuka
 

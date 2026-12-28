@@ -431,6 +431,25 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الرسول لا - 5-41#Teks ayat|Al-Ma'idah 5:41]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وكتبنا عليهم فيها - 5-45#Teks ayat|Al-Ma'idah 5:45]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذا جاءوكم قالوا - 5-61#Teks ayat|Al-Ma'idah 5:61]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/والمحصنات من النساء - 4-24#Teks ayat|An-Nisa 4:24]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ولا تتمنوا ما - 4-32#Teks ayat|An-Nisa 4:32]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/واعبدوا الله ولا - 4-36#Teks ayat|An-Nisa 4:36]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/والذين ينفقون أموالهم - 4-38#Teks ayat|An-Nisa 4:38]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إن الله لا - 4-48#Teks ayat|An-Nisa 4:48]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/أولئك الذين لعنهم - 4-52#Teks ayat|An-Nisa 4:52]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/فمنهم من آمن - 4-55#Teks ayat|An-Nisa 4:55]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-60#Teks ayat|An-Nisa 4:60]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ولو أنا كتبنا - 4-66#Teks ayat|An-Nisa 4:66]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وإذا جاءهم أمر - 4-83#Teks ayat|An-Nisa 4:83]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/من يشفع شفاعة - 4-85#Teks ayat|An-Nisa 4:85]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/فما لكم في - 4-88#Teks ayat|An-Nisa 4:88]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن يقتل مؤمنا - 4-93#Teks ayat|An-Nisa 4:93]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن يكسب خطيئة - 4-112#Teks ayat|An-Nisa 4:112]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن يشاقق الرسول - 4-115#Teks ayat|An-Nisa 4:115]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إن الله لا - 4-116#Teks ayat|An-Nisa 4:116]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ليس بأمانيكم ولا - 4-123#Teks ayat|An-Nisa 4:123]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ويستفتونك في النساء - 4-127#Teks ayat|An-Nisa 4:127]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/مذبذبين بين ذلك - 4-143#Teks ayat|An-Nisa 4:143]]"
 cssclasses:
   - arabic-note
 ---
@@ -4258,6 +4277,182 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
   - Sumber: [QAC 5:61:11](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A61%3A11%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/والمحصنات من النساء - 4-24#Teks ayat|An-Nisa 4:24]]
+  - Bentuk ayat: `بِهِ`
+  - Makna pada ayat: dengannya (wanita itu)
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 4:24:24](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A24%3A24%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/والمحصنات من النساء - 4-24#Teks ayat|An-Nisa 4:24]]
+  - Bentuk ayat: `بِهِ`
+  - Makna pada ayat: dengannya (wanita itu)
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 4:24:34](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A24%3A34%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ولا تتمنوا ما - 4-32#Teks ayat|An-Nisa 4:32]]
+  - Bentuk ayat: `بِهِ`
+  - Makna pada ayat: dengannya
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 4:32:6](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A32%3A6%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/واعبدوا الله ولا - 4-36#Teks ayat|An-Nisa 4:36]]
+  - Bentuk ayat: `بِهِ`
+  - Makna pada ayat: denganNya
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 4:36:5](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A36%3A5%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/والذين ينفقون أموالهم - 4-38#Teks ayat|An-Nisa 4:38]]
+  - Bentuk ayat: `لَهُ`
+  - Makna pada ayat: baginya
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 4:38:15](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A38%3A15%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إن الله لا - 4-48#Teks ayat|An-Nisa 4:48]]
+  - Bentuk ayat: `بِهِ`
+  - Makna pada ayat: denganNya
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 4:48:7](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A48%3A7%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/أولئك الذين لعنهم - 4-52#Teks ayat|An-Nisa 4:52]]
+  - Bentuk ayat: `لَهُ`
+  - Makna pada ayat: baginya
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 4:52:10](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A52%3A10%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/فمنهم من آمن - 4-55#Teks ayat|An-Nisa 4:55]]
+  - Bentuk ayat: `بِهِ`
+  - Makna pada ayat: denganNya (Allah)
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 4:55:4](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A55%3A4%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-60#Teks ayat|An-Nisa 4:60]]
+  - Bentuk ayat: `بِهِ`
+  - Makna pada ayat: dengannya
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 4:60:24](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A60%3A24%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ولو أنا كتبنا - 4-66#Teks ayat|An-Nisa 4:66]]
+  - Bentuk ayat: `بِهِ`
+  - Makna pada ayat: dengannya
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 4:66:22](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A66%3A22%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وإذا جاءهم أمر - 4-83#Teks ayat|An-Nisa 4:83]]
+  - Bentuk ayat: `بِهِ ۖ`
+  - Makna pada ayat: dengannya
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 4:83:9](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A83%3A9%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/من يشفع شفاعة - 4-85#Teks ayat|An-Nisa 4:85]]
+  - Bentuk ayat: `لَّهُ`
+  - Makna pada ayat: baginya
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لَّ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 4:85:6](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A85%3A6%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/من يشفع شفاعة - 4-85#Teks ayat|An-Nisa 4:85]]
+  - Bentuk ayat: `لَّهُ`
+  - Makna pada ayat: baginya
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لَّ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 4:85:14](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A85%3A14%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/فما لكم في - 4-88#Teks ayat|An-Nisa 4:88]]
+  - Bentuk ayat: `لَهُ`
+  - Makna pada ayat: baginya/kepadanya
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 4:88:21](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A88%3A21%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ومن يقتل مؤمنا - 4-93#Teks ayat|An-Nisa 4:93]]
+  - Bentuk ayat: `لَهُ`
+  - Makna pada ayat: baginya
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 4:93:14](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A93%3A14%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ومن يكسب خطيئة - 4-112#Teks ayat|An-Nisa 4:112]]
+  - Bentuk ayat: `بِهِ`
+  - Makna pada ayat: dengannya
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 4:112:8](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A112%3A8%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ومن يشاقق الرسول - 4-115#Teks ayat|An-Nisa 4:115]]
+  - Bentuk ayat: `لَهُ`
+  - Makna pada ayat: baginya
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 4:115:8](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A115%3A8%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إن الله لا - 4-116#Teks ayat|An-Nisa 4:116]]
+  - Bentuk ayat: `بِهِ`
+  - Makna pada ayat: denganNya/Dia
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 4:116:7](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A116%3A7%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ليس بأمانيكم ولا - 4-123#Teks ayat|An-Nisa 4:123]]
+  - Bentuk ayat: `بِهِ`
+  - Makna pada ayat: dengannya (kejahatan itu)
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 4:123:11](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A123%3A11%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ليس بأمانيكم ولا - 4-123#Teks ayat|An-Nisa 4:123]]
+  - Bentuk ayat: `لَهُ`
+  - Makna pada ayat: baginya
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 4:123:14](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A123%3A14%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ويستفتونك في النساء - 4-127#Teks ayat|An-Nisa 4:127]]
+  - Bentuk ayat: `بِهِ`
+  - Makna pada ayat: dengannya
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 4:127:39](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A127%3A39%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/مذبذبين بين ذلك - 4-143#Teks ayat|An-Nisa 4:143]]
+  - Bentuk ayat: `لَهُ`
+  - Makna pada ayat: baginya
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 4:143:15](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A143%3A15%29)
 
 ## Pertanyaan terbuka
 

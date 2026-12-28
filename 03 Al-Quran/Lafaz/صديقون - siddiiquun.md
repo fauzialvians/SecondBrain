@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "orang-orang yang benar"
 occurrences:
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/والذين آمنوا بالله - 57-19#Teks ayat|Al-Hadid 57:19]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن يطع الله - 4-69#Teks ayat|An-Nisa 4:69]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
   - Sumber: [QAC 57:19:7](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A19%3A7%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ومن يطع الله - 4-69#Teks ayat|An-Nisa 4:69]]
+  - Bentuk ayat: `وَالصِّدِّيقِينَ`
+  - Makna pada ayat: dan para siddiqin
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 4:69:13](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A69%3A13%29)
 
 ## Pertanyaan terbuka
 

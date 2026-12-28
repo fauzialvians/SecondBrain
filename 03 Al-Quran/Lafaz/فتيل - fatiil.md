@@ -6,6 +6,8 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "sedikit pun"
 occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/يوم ندعو كل - 17-71#Teks ayat|Al-Isra 17:71]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-49#Teks ayat|An-Nisa 4:49]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-77#Teks ayat|An-Nisa 4:77]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +42,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 17:71:15](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A71%3A15%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-49#Teks ayat|An-Nisa 4:49]]
+  - Bentuk ayat: `فَتِيلًا`
+  - Makna pada ayat: sedikitpun
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 4:49:14](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A49%3A14%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-77#Teks ayat|An-Nisa 4:77]]
+  - Bentuk ayat: `فَتِيلًا`
+  - Makna pada ayat: sedikitpun
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 4:77:48](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A77%3A48%29)
 
 ## Pertanyaan terbuka
 

@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/ويوم يحشر أعداء - 41-19#Teks ayat|Fussilat 41:19]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/ذلك جزاء أعداء - 41-28#Teks ayat|Fussilat 41:28]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولما رجع موسى - 7-150#Teks ayat|Al-A'raf 7:150]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/والله أعلم بأعدائكم - 4-45#Teks ayat|An-Nisa 4:45]]"
 cssclasses:
   - arabic-note
 ---
@@ -75,6 +76,15 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
   - Sumber: [QAC 7:150:34](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A150%3A34%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/والله أعلم بأعدائكم - 4-45#Teks ayat|An-Nisa 4:45]]
+  - Bentuk ayat: `بِأَعْدَائِكُمْ ۚ`
+  - Makna pada ayat: dengan/tentang musuh-musuhmu
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; جار ومجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِ` (huruf jar prefiks), `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; جار ومجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 4:45:3](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A45%3A3%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,9 @@ meaning: "kedua orang tua"
 occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وقضى ربك ألا - 17-23#Teks ayat|Al-Isra 17:23]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قل تعالوا أتل - 6-151#Teks ayat|Al-An'am 6:151]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ولكل جعلنا موالي - 4-33#Teks ayat|An-Nisa 4:33]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/واعبدوا الله ولا - 4-36#Teks ayat|An-Nisa 4:36]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-135#Teks ayat|An-Nisa 4:135]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +52,30 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – prefixed preposition bi ; N – genitive masculine dual noun ; الواو عاطفة ; جار ومجرور`
   - Sumber: [QAC 6:151:12](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A151%3A12%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ولكل جعلنا موالي - 4-33#Teks ayat|An-Nisa 4:33]]
+  - Bentuk ayat: `الْوَالِدَانِ`
+  - Makna pada ayat: kedua orang tua
+  - Fungsi gramatikal: N – nominative masculine dual noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine dual noun ; اسم مرفوع`
+  - Sumber: [QAC 4:33:6](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A33%3A6%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/واعبدوا الله ولا - 4-36#Teks ayat|An-Nisa 4:36]]
+  - Bentuk ayat: `وَبِالْوَالِدَيْنِ`
+  - Makna pada ayat: dan kepada kedua orang tua
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; P – prefixed preposition bi ; N – genitive masculine dual noun ; الواو عاطفة ; جار ومجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – prefixed preposition bi ; N – genitive masculine dual noun ; الواو عاطفة ; جار ومجرور`
+  - Sumber: [QAC 4:36:7](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A36%3A7%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-135#Teks ayat|An-Nisa 4:135]]
+  - Bentuk ayat: `الْوَالِدَيْنِ`
+  - Makna pada ayat: kedua orang tua
+  - Fungsi gramatikal: N – genitive masculine dual noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine dual noun ; اسم مجرور`
+  - Sumber: [QAC 4:135:13](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A135%3A13%29)
 
 ## Pertanyaan terbuka
 

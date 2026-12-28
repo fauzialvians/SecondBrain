@@ -145,6 +145,14 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وكتبنا عليهم فيها - 5-45#Teks ayat|Al-Ma'idah 5:45]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وليحكم أهل الإنجيل - 5-47#Teks ayat|Al-Ma'idah 5:47]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قل هل أنبئكم - 5-60#Teks ayat|Al-Ma'idah 5:60]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/أولئك الذين لعنهم - 4-52#Teks ayat|An-Nisa 4:52]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/أولئك الذين يعلم - 4-63#Teks ayat|An-Nisa 4:63]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن يطع الله - 4-69#Teks ayat|An-Nisa 4:69]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إن الذين توفاهم - 4-97#Teks ayat|An-Nisa 4:97]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/فأولئك عسى الله - 4-99#Teks ayat|An-Nisa 4:99]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/أولئك مأواهم جهنم - 4-121#Teks ayat|An-Nisa 4:121]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن يعمل من - 4-124#Teks ayat|An-Nisa 4:124]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إلا الذين تابوا - 4-146#Teks ayat|An-Nisa 4:146]]"
 cssclasses:
   - arabic-note
 ---
@@ -1276,6 +1284,74 @@ cssclasses:
   - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
   - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
   - Sumber: [QAC 5:60:21](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A60%3A21%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/أولئك الذين لعنهم - 4-52#Teks ayat|An-Nisa 4:52]]
+  - Bentuk ayat: `أُولَٰئِكَ`
+  - Makna pada ayat: mereka itulah
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 4:52:1](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A52%3A1%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/أولئك الذين يعلم - 4-63#Teks ayat|An-Nisa 4:63]]
+  - Bentuk ayat: `أُولَٰئِكَ`
+  - Makna pada ayat: mereka itu
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 4:63:1](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A63%3A1%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ومن يطع الله - 4-69#Teks ayat|An-Nisa 4:69]]
+  - Bentuk ayat: `فَأُولَٰئِكَ`
+  - Makna pada ayat: maka mereka itu
+  - Fungsi gramatikal: RSLT – prefixed result particle ; DEM – plural demonstrative pronoun ; الفاء واقعة في جواب الشرط ; اسم اشارة
+  - Imbuhan: `فَ` (segmen QAC RSLT)
+  - Morfologi QAC: `RSLT – prefixed result particle ; DEM – plural demonstrative pronoun ; الفاء واقعة في جواب الشرط ; اسم اشارة`
+  - Sumber: [QAC 4:69:5](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A69%3A5%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ومن يطع الله - 4-69#Teks ayat|An-Nisa 4:69]]
+  - Bentuk ayat: `أُولَٰئِكَ`
+  - Makna pada ayat: mereka itulah
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 4:69:17](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A69%3A17%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إن الذين توفاهم - 4-97#Teks ayat|An-Nisa 4:97]]
+  - Bentuk ayat: `فَأُولَٰئِكَ`
+  - Makna pada ayat: maka mereka itu
+  - Fungsi gramatikal: SUP – prefixed supplemental particle ; DEM – plural demonstrative pronoun ; الفاء زائدة ; اسم اشارة
+  - Imbuhan: `فَ` (segmen QAC SUP)
+  - Morfologi QAC: `SUP – prefixed supplemental particle ; DEM – plural demonstrative pronoun ; الفاء زائدة ; اسم اشارة`
+  - Sumber: [QAC 4:97:23](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A97%3A23%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/فأولئك عسى الله - 4-99#Teks ayat|An-Nisa 4:99]]
+  - Bentuk ayat: `فَأُولَٰئِكَ`
+  - Makna pada ayat: maka mereka itu
+  - Fungsi gramatikal: REM – prefixed resumption particle ; DEM – plural demonstrative pronoun ; الفاء استئنافية ; اسم اشارة
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; DEM – plural demonstrative pronoun ; الفاء استئنافية ; اسم اشارة`
+  - Sumber: [QAC 4:99:1](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A99%3A1%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/أولئك مأواهم جهنم - 4-121#Teks ayat|An-Nisa 4:121]]
+  - Bentuk ayat: `أُولَٰئِكَ`
+  - Makna pada ayat: mereka itu
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 4:121:1](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A121%3A1%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ومن يعمل من - 4-124#Teks ayat|An-Nisa 4:124]]
+  - Bentuk ayat: `فَأُولَٰئِكَ`
+  - Makna pada ayat: maka mereka itu
+  - Fungsi gramatikal: RSLT – prefixed result particle ; DEM – plural demonstrative pronoun ; الفاء واقعة في جواب الشرط ; اسم اشارة
+  - Imbuhan: `فَ` (segmen QAC RSLT)
+  - Morfologi QAC: `RSLT – prefixed result particle ; DEM – plural demonstrative pronoun ; الفاء واقعة في جواب الشرط ; اسم اشارة`
+  - Sumber: [QAC 4:124:11](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A124%3A11%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إلا الذين تابوا - 4-146#Teks ayat|An-Nisa 4:146]]
+  - Bentuk ayat: `فَأُولَٰئِكَ`
+  - Makna pada ayat: maka mereka itu
+  - Fungsi gramatikal: REM – prefixed resumption particle ; DEM – plural demonstrative pronoun ; الفاء استئنافية ; اسم اشارة
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; DEM – plural demonstrative pronoun ; الفاء استئنافية ; اسم اشارة`
+  - Sumber: [QAC 4:146:10](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A146%3A10%29)
 
 ## Pertanyaan terbuka
 

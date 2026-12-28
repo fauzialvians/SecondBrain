@@ -92,6 +92,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو القاهر فوق - 6-18#Teks ayat|Al-An'am 6:18]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو القاهر فوق - 6-61#Teks ayat|Al-An'am 6:61]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ذلك هدى الله - 6-88#Teks ayat|Al-An'am 6:88]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/لعنه الله وقال - 4-118#Teks ayat|An-Nisa 4:118]]"
 cssclasses:
   - arabic-note
 ---
@@ -895,6 +896,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 6:88:9](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A88%3A9%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/لعنه الله وقال - 4-118#Teks ayat|An-Nisa 4:118]]
+  - Bentuk ayat: `عِبَادِكَ`
+  - Makna pada ayat: hamba-hambaMu
+  - Fungsi gramatikal: N – genitive masculine plural noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 4:118:6](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A118%3A6%29)
 
 ## Pertanyaan terbuka
 

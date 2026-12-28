@@ -22,6 +22,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يسألك أهل الكتاب - 4-153#Teks ayat|An-Nisa 4:153]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/فبظلم من الذين - 4-160#Teks ayat|An-Nisa 4:160]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/فمن تاب من - 5-39#Teks ayat|Al-Ma'idah 5:39]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن يفعل ذلك - 4-30#Teks ayat|An-Nisa 4:30]]"
 cssclasses:
   - arabic-note
 ---
@@ -194,6 +195,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 5:39:5](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A39%3A5%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ومن يفعل ذلك - 4-30#Teks ayat|An-Nisa 4:30]]
+  - Bentuk ayat: `وَظُلْمًا`
+  - Makna pada ayat: dan aniaya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 4:30:5](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A30%3A5%29)
 
 ## Pertanyaan terbuka
 

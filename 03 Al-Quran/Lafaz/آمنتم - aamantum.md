@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال فرعون آمنتم - 7-123#Teks ayat|Al-A'raf 7:123]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال الذين استكبروا - 7-76#Teks ayat|Al-A'raf 7:76]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ولقد أخذ الله - 5-12#Teks ayat|Al-Ma'idah 5:12]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ما يفعل الله - 4-147#Teks ayat|An-Nisa 4:147]]"
 cssclasses:
   - arabic-note
 ---
@@ -103,6 +104,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `تُم` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 5:12:21](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A12%3A21%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ما يفعل الله - 4-147#Teks ayat|An-Nisa 4:147]]
+  - Bentuk ayat: `وَآمَنتُمْ ۚ`
+  - Makna pada ayat: dan kamu beriman
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والتاء ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `تُمْ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 4:147:7](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A147%3A7%29)
 
 ## Pertanyaan terbuka
 

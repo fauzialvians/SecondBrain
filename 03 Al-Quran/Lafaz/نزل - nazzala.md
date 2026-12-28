@@ -14,6 +14,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/قل نزله روح - 16-102#Teks ayat|An-Nahl 16:102]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/إن وليي الله - 7-196#Teks ayat|Al-A'raf 7:196]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال قد وقع - 7-71#Teks ayat|Al-A'raf 7:71]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-136#Teks ayat|An-Nisa 4:136]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وقد نزل عليكم - 4-140#Teks ayat|An-Nisa 4:140]]"
 cssclasses:
   - arabic-note
 ---
@@ -106,6 +108,20 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form II) perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular (form II) perfect verb ; فعل ماض`
   - Sumber: [QAC 7:71:16](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A71%3A16%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-136#Teks ayat|An-Nisa 4:136]]
+  - Bentuk ayat: `نَزَّلَ`
+  - Makna pada ayat: Dia turunkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) perfect verb ; فعل ماض`
+  - Sumber: [QAC 4:136:9](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A136%3A9%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وقد نزل عليكم - 4-140#Teks ayat|An-Nisa 4:140]]
+  - Bentuk ayat: `نَزَّلَ`
+  - Makna pada ayat: (Allah) menurunkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) perfect verb ; فعل ماض`
+  - Sumber: [QAC 4:140:2](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A140%3A2%29)
 
 ## Pertanyaan terbuka
 

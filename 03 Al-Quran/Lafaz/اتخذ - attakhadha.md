@@ -24,6 +24,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال أرأيت إذ - 18-63#Teks ayat|Al-Kahf 18:63]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/قالوا اتخذ الله - 10-68#Teks ayat|Yunus 10:68]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/واتخذ قوم موسى - 7-148#Teks ayat|Al-A'raf 7:148]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن أحسن دينا - 4-125#Teks ayat|An-Nisa 4:125]]"
 cssclasses:
   - arabic-note
 ---
@@ -190,6 +191,14 @@ cssclasses:
   - Imbuhan: `وَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular (form VIII) perfect verb ; الواو استئنافية ; فعل ماض`
   - Sumber: [QAC 7:148:1](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A148%3A1%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ومن أحسن دينا - 4-125#Teks ayat|An-Nisa 4:125]]
+  - Bentuk ayat: `وَاتَّخَذَ`
+  - Makna pada ayat: dan mengambil
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular (form VIII) perfect verb ; الواو استئنافية ; فعل ماض
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular (form VIII) perfect verb ; الواو استئنافية ; فعل ماض`
+  - Sumber: [QAC 4:125:14](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A125%3A14%29)
 
 ## Pertanyaan terbuka
 

@@ -15,6 +15,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وقل الحمد لله - 17-111#Teks ayat|Al-Isra 17:111]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/ومن الأعراب من - 9-98#Teks ayat|At-Tawbah 9:98]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/ومن الأعراب من - 9-99#Teks ayat|At-Tawbah 9:99]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ولأضلنهم ولأمنينهم ولآمرنهم - 4-119#Teks ayat|An-Nisa 4:119]]"
 cssclasses:
   - arabic-note
 ---
@@ -115,6 +116,13 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form VIII) imperfect verb ; الواو عاطفة ; فعل مضارع`
   - Sumber: [QAC 9:99:8](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A99%3A8%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ولأضلنهم ولأمنينهم ولآمرنهم - 4-119#Teks ayat|An-Nisa 4:119]]
+  - Bentuk ayat: `يَتَّخِذِ`
+  - Makna pada ayat: mengambil/menjadikan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form VIII) imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 3rd person masculine singular (form VIII) imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 4:119:12](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A119%3A12%29)
 
 ## Pertanyaan terbuka
 

@@ -362,6 +362,16 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذا ناديتم إلى - 5-58#Teks ayat|Al-Ma'idah 5:58]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قل هل أنبئكم - 5-60#Teks ayat|Al-Ma'idah 5:60]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لعن الذين كفروا - 5-78#Teks ayat|Al-Ma'idah 5:78]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن لم يستطع - 4-25#Teks ayat|An-Nisa 4:25]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن يفعل ذلك - 4-30#Teks ayat|An-Nisa 4:30]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إن الله لا - 4-48#Teks ayat|An-Nisa 4:48]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-59#Teks ayat|An-Nisa 4:59]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ذلك الفضل من - 4-70#Teks ayat|An-Nisa 4:70]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-94#Teks ayat|An-Nisa 4:94]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/لا خير في - 4-114#Teks ayat|An-Nisa 4:114]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إن الله لا - 4-116#Teks ayat|An-Nisa 4:116]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إن يشأ يذهبكم - 4-133#Teks ayat|An-Nisa 4:133]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/مذبذبين بين ذلك - 4-143#Teks ayat|An-Nisa 4:143]]"
 cssclasses:
   - arabic-note
 ---
@@ -3107,6 +3117,84 @@ cssclasses:
   - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
   - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
   - Sumber: [QAC 5:78:13](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A78%3A13%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ومن لم يستطع - 4-25#Teks ayat|An-Nisa 4:25]]
+  - Bentuk ayat: `ذَٰلِكَ`
+  - Makna pada ayat: demikian itu
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 4:25:47](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A25%3A47%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ومن يفعل ذلك - 4-30#Teks ayat|An-Nisa 4:30]]
+  - Bentuk ayat: `ذَٰلِكَ`
+  - Makna pada ayat: demikian
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 4:30:3](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A30%3A3%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ومن يفعل ذلك - 4-30#Teks ayat|An-Nisa 4:30]]
+  - Bentuk ayat: `ذَٰلِكَ`
+  - Makna pada ayat: demikian itu
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 4:30:10](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A30%3A10%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إن الله لا - 4-48#Teks ayat|An-Nisa 4:48]]
+  - Bentuk ayat: `ذَٰلِكَ`
+  - Makna pada ayat: demikian/itu
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 4:48:11](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A48%3A11%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-59#Teks ayat|An-Nisa 4:59]]
+  - Bentuk ayat: `ذَٰلِكَ`
+  - Makna pada ayat: demikian itu
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 4:59:25](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A59%3A25%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ذلك الفضل من - 4-70#Teks ayat|An-Nisa 4:70]]
+  - Bentuk ayat: `ذَٰلِكَ`
+  - Makna pada ayat: demikian itu
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 4:70:1](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A70%3A1%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-94#Teks ayat|An-Nisa 4:94]]
+  - Bentuk ayat: `كَذَٰلِكَ`
+  - Makna pada ayat: demikianlah
+  - Fungsi gramatikal: P – prefixed preposition ka ; DEM – masculine singular demonstrative pronoun ; جار ومجرور
+  - Imbuhan: `كَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition ka ; DEM – masculine singular demonstrative pronoun ; جار ومجرور`
+  - Sumber: [QAC 4:94:26](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A94%3A26%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/لا خير في - 4-114#Teks ayat|An-Nisa 4:114]]
+  - Bentuk ayat: `ذَٰلِكَ`
+  - Makna pada ayat: demikian
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 4:114:19](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A114%3A19%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إن الله لا - 4-116#Teks ayat|An-Nisa 4:116]]
+  - Bentuk ayat: `ذَٰلِكَ`
+  - Makna pada ayat: demikian/itu
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 4:116:11](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A116%3A11%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إن يشأ يذهبكم - 4-133#Teks ayat|An-Nisa 4:133]]
+  - Bentuk ayat: `ذَٰلِكَ`
+  - Makna pada ayat: demikian itu
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 4:133:11](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A133%3A11%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/مذبذبين بين ذلك - 4-143#Teks ayat|An-Nisa 4:143]]
+  - Bentuk ayat: `ذَٰلِكَ`
+  - Makna pada ayat: demikian
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 4:143:3](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A143%3A3%29)
 
 ## Pertanyaan terbuka
 

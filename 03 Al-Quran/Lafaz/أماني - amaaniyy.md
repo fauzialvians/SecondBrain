@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "angan-angan kosong"
 occurrences:
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/ينادونهم ألم نكن - 57-14#Teks ayat|Al-Hadid 57:14]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ليس بأمانيكم ولا - 4-123#Teks ayat|An-Nisa 4:123]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
   - Sumber: [QAC 57:14:13](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A14%3A13%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ليس بأمانيكم ولا - 4-123#Teks ayat|An-Nisa 4:123]]
+  - Bentuk ayat: `بِأَمَانِيِّكُمْ`
+  - Makna pada ayat: dengan angan-anganmu yang kosong
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; جار ومجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِ` (huruf jar prefiks), `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; جار ومجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 4:123:2](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A123%3A2%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ليس بأمانيكم ولا - 4-123#Teks ayat|An-Nisa 4:123]]
+  - Bentuk ayat: `أَمَانِيِّ`
+  - Makna pada ayat: angan-angan kosong
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 4:123:4](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A123%3A4%29)
 
 ## Pertanyaan terbuka
 

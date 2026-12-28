@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/قال لم أكن - 15-33#Teks ayat|Al-Hijr 15:33]]"
   - "[[03 Al-Quran/Ayat/011 Hud/قال رب إني - 11-47#Teks ayat|Hud 11:47]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/قال رب السجن - 12-33#Teks ayat|Yusuf 12:33]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وإن منكم لمن - 4-72#Teks ayat|An-Nisa 4:72]]"
 cssclasses:
   - arabic-note
 ---
@@ -82,6 +83,13 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person singular imperfect verb, jussive mood ; الواو عاطفة ; فعل مضارع مجزوم`
   - Sumber: [QAC 12:33:15](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A33%3A15%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وإن منكم لمن - 4-72#Teks ayat|An-Nisa 4:72]]
+  - Bentuk ayat: `أَكُن`
+  - Makna pada ayat: adalah aku
+  - Fungsi gramatikal: V – 1st person singular imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 1st person singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 4:72:15](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A72%3A15%29)
 
 ## Pertanyaan terbuka
 

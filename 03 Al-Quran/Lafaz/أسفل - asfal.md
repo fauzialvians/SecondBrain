@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/095 At-Tin/ثم رددناه أسفل - 95-5#Teks ayat|At-Tin 95:5]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/إذ جاءوكم من - 33-10#Teks ayat|Al-Ahzab 33:10]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/إذ أنتم بالعدوة - 8-42#Teks ayat|Al-Anfal 8:42]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إن المنافقين في - 4-145#Teks ayat|An-Nisa 4:145]]"
 cssclasses:
   - arabic-note
 ---
@@ -56,6 +57,14 @@ cssclasses:
   - Fungsi gramatikal: LOC – accusative masculine singular location adverb ; ظرف مكان منصوب
   - Morfologi QAC: `LOC – accusative masculine singular location adverb ; ظرف مكان منصوب`
   - Sumber: [QAC 8:42:9](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A42%3A9%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إن المنافقين في - 4-145#Teks ayat|An-Nisa 4:145]]
+  - Bentuk ayat: `الْأَسْفَلِ`
+  - Makna pada ayat: paling bawah
+  - Fungsi gramatikal: ADJ – genitive masculine singular adjective ; صفة مجرورة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine singular adjective ; صفة مجرورة`
+  - Sumber: [QAC 4:145:5](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A145%3A5%29)
 
 ## Pertanyaan terbuka
 

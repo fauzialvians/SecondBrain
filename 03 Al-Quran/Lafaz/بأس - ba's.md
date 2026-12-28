@@ -27,6 +27,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فما كان دعواهم - 7-5#Teks ayat|Al-A'raf 7:5]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/فلولا إذ جاءهم - 6-43#Teks ayat|Al-An'am 6:43]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قل هو القادر - 6-65#Teks ayat|Al-An'am 6:65]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/فقاتل في سبيل - 4-84#Teks ayat|An-Nisa 4:84]]"
 cssclasses:
   - arabic-note
 ---
@@ -242,6 +243,21 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 6:65:20](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A65%3A20%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/فقاتل في سبيل - 4-84#Teks ayat|An-Nisa 4:84]]
+  - Bentuk ayat: `بَأْسَ`
+  - Makna pada ayat: kekuatan
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 4:84:15](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A84%3A15%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/فقاتل في سبيل - 4-84#Teks ayat|An-Nisa 4:84]]
+  - Bentuk ayat: `بَأْسًا`
+  - Makna pada ayat: kekuatan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 4:84:20](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A84%3A20%29)
 
 ## Pertanyaan terbuka
 

@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/إنما المؤمنون الذين - 24-62#Teks ayat|An-Nur 24:62]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/قالوا يا أبانا استغفر - 12-97#Teks ayat|Yusuf 12:97]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/استغفر لهم أو - 9-80#Teks ayat|At-Tawbah 9:80]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/واستغفر الله إن - 4-106#Teks ayat|An-Nisa 4:106]]"
 cssclasses:
   - arabic-note
 ---
@@ -102,6 +103,14 @@ cssclasses:
   - Fungsi gramatikal: V – 2nd person masculine singular (form X) imperative verb ; فعل أمر
   - Morfologi QAC: `V – 2nd person masculine singular (form X) imperative verb ; فعل أمر`
   - Sumber: [QAC 9:80:1](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A80%3A1%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/واستغفر الله إن - 4-106#Teks ayat|An-Nisa 4:106]]
+  - Bentuk ayat: `وَاسْتَغْفِرِ`
+  - Makna pada ayat: dan mohonlah ampun
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine singular (form X) imperative verb ; الواو استئنافية ; فعل أمر
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular (form X) imperative verb ; الواو استئنافية ; فعل أمر`
+  - Sumber: [QAC 4:106:1](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A106%3A1%29)
 
 ## Pertanyaan terbuka
 

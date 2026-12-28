@@ -15,6 +15,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/ليس على الضعفاء - 9-91#Teks ayat|At-Tawbah 9:91]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/الذين يتبعون الرسول - 7-157#Teks ayat|Al-A'raf 7:157]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/فأما الذين آمنوا - 4-173#Teks ayat|An-Nisa 4:173]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/أولئك مأواهم جهنم - 4-121#Teks ayat|An-Nisa 4:121]]"
 cssclasses:
   - arabic-note
 ---
@@ -123,6 +124,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 4:173:19](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A173%3A19%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/أولئك مأواهم جهنم - 4-121#Teks ayat|An-Nisa 4:121]]
+  - Bentuk ayat: `يَجِدُونَ`
+  - Makna pada ayat: mereka mendapat
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 4:121:5](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A121%3A5%29)
 
 ## Pertanyaan terbuka
 

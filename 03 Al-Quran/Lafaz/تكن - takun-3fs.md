@@ -12,6 +12,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/هل ينظرون إلا - 6-158#Teks ayat|Al-An'am 6:158]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ثم لم تكن - 6-23#Teks ayat|Al-An'am 6:23]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/بديع السماوات والأرض - 6-101#Teks ayat|Al-An'am 6:101]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ولئن أصابكم فضل - 4-73#Teks ayat|An-Nisa 4:73]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إن الذين توفاهم - 4-97#Teks ayat|An-Nisa 4:97]]"
 cssclasses:
   - arabic-note
 ---
@@ -88,6 +90,20 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person feminine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
   - Morfologi QAC: `V – 3rd person feminine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
   - Sumber: [QAC 6:101:9](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A101%3A9%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ولئن أصابكم فضل - 4-73#Teks ayat|An-Nisa 4:73]]
+  - Bentuk ayat: `تَكُن`
+  - Makna pada ayat: pernah ada
+  - Fungsi gramatikal: V – 3rd person feminine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 3rd person feminine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 4:73:9](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A73%3A9%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إن الذين توفاهم - 4-97#Teks ayat|An-Nisa 4:97]]
+  - Bentuk ayat: `تَكُنْ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person feminine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 3rd person feminine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 4:97:17](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A97%3A17%29)
 
 ## Pertanyaan terbuka
 

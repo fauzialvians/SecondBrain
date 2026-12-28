@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/ويوم يحشرهم كأن - 10-45#Teks ayat|Yunus 10:45]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قد خسر الذين - 6-140#Teks ayat|Al-An'am 6:140]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قد خسر الذين - 6-31#Teks ayat|Al-An'am 6:31]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ولأضلنهم ولأمنينهم ولآمرنهم - 4-119#Teks ayat|An-Nisa 4:119]]"
 cssclasses:
   - arabic-note
 ---
@@ -81,6 +82,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 6:31:2](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A31%3A2%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ولأضلنهم ولأمنينهم ولآمرنهم - 4-119#Teks ayat|An-Nisa 4:119]]
+  - Bentuk ayat: `خَسِرَ`
+  - Makna pada ayat: ia menderita rugi
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 4:119:19](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A119%3A19%29)
 
 ## Pertanyaan terbuka
 

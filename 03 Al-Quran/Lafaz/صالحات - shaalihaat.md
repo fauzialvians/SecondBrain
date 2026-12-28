@@ -58,6 +58,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ليس على الذين - 5-93#Teks ayat|Al-Ma'idah 5:93]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/فأما الذين آمنوا - 4-173#Teks ayat|An-Nisa 4:173]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وعد الله الذين - 5-9#Teks ayat|Al-Ma'idah 5:9]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/الرجال قوامون على - 4-34#Teks ayat|An-Nisa 4:34]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/والذين آمنوا وعملوا - 4-57#Teks ayat|An-Nisa 4:57]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/والذين آمنوا وعملوا - 4-122#Teks ayat|An-Nisa 4:122]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن يعمل من - 4-124#Teks ayat|An-Nisa 4:124]]"
 cssclasses:
   - arabic-note
 ---
@@ -516,6 +520,38 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – accusative feminine plural active participle ; اسم منصوب`
   - Sumber: [QAC 5:9:6](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A9%3A6%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/الرجال قوامون على - 4-34#Teks ayat|An-Nisa 4:34]]
+  - Bentuk ayat: `فَالصَّالِحَاتُ`
+  - Makna pada ayat: maka wanita-wanita yang saleh
+  - Fungsi gramatikal: REM – prefixed resumption particle ; N – nominative feminine plural active participle ; الفاء استئنافية ; اسم مرفوع
+  - Imbuhan: `فَ` (segmen QAC REM), `ال` (artikel penentu isim)
+  - Morfologi QAC: `REM – prefixed resumption particle ; N – nominative feminine plural active participle ; الفاء استئنافية ; اسم مرفوع`
+  - Sumber: [QAC 4:34:15](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A34%3A15%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/والذين آمنوا وعملوا - 4-57#Teks ayat|An-Nisa 4:57]]
+  - Bentuk ayat: `الصَّالِحَاتِ`
+  - Makna pada ayat: kebajikan
+  - Fungsi gramatikal: N – accusative feminine plural active participle ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 4:57:4](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A57%3A4%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/والذين آمنوا وعملوا - 4-122#Teks ayat|An-Nisa 4:122]]
+  - Bentuk ayat: `الصَّالِحَاتِ`
+  - Makna pada ayat: kebajikan/saleh
+  - Fungsi gramatikal: N – accusative feminine plural active participle ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 4:122:4](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A122%3A4%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ومن يعمل من - 4-124#Teks ayat|An-Nisa 4:124]]
+  - Bentuk ayat: `الصَّالِحَاتِ`
+  - Makna pada ayat: yang saleh
+  - Fungsi gramatikal: N – genitive feminine plural active participle ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 4:124:4](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A124%3A4%29)
 
 ## Pertanyaan terbuka
 

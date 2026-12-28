@@ -72,6 +72,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإذا قرئ القرآن - 7-204#Teks ayat|Al-A'raf 7:204]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-101#Teks ayat|Al-Ma'idah 5:101]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قل أي شيء - 6-19#Teks ayat|Al-An'am 6:19]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/أفلا يتدبرون القرآن - 4-82#Teks ayat|An-Nisa 4:82]]"
 cssclasses:
   - arabic-note
 ---
@@ -649,6 +650,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `PN – nominative masculine proper noun → Quran ; اسم علم مرفوع`
   - Sumber: [QAC 6:19:14](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A19%3A14%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/أفلا يتدبرون القرآن - 4-82#Teks ayat|An-Nisa 4:82]]
+  - Bentuk ayat: `الْقُرْآنَ ۚ`
+  - Makna pada ayat: Al Qur'an
+  - Fungsi gramatikal: PN – accusative masculine proper noun → Quran ; اسم علم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `PN – accusative masculine proper noun → Quran ; اسم علم منصوب`
+  - Sumber: [QAC 4:82:3](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A82%3A3%29)
 
 ## Pertanyaan terbuka
 

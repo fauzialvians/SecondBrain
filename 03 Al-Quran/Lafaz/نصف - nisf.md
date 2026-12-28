@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/073 Al-Muzzammil/نصفه أو انقص - 73-3#Teks ayat|Al-Muzzammil 73:3]]"
   - "[[03 Al-Quran/Ayat/073 Al-Muzzammil/۞ إن ربك يعلم - 73-20#Teks ayat|Al-Muzzammil 73:20]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يستفتونك قل الله - 4-176#Teks ayat|An-Nisa 4:176]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن لم يستطع - 4-25#Teks ayat|An-Nisa 4:25]]"
 cssclasses:
   - arabic-note
 ---
@@ -60,6 +61,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 4:176:16](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A176%3A16%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ومن لم يستطع - 4-25#Teks ayat|An-Nisa 4:25]]
+  - Bentuk ayat: `نِصْفُ`
+  - Makna pada ayat: separuh
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 4:25:41](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A25%3A41%29)
 
 ## Pertanyaan terbuka
 

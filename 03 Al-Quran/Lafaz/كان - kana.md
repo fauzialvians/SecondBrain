@@ -311,6 +311,48 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/رسلا مبشرين ومنذرين - 4-165#Teks ayat|An-Nisa 4:165]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/إلا طريق جهنم - 4-169#Teks ayat|An-Nisa 4:169]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الناس قد - 4-170#Teks ayat|An-Nisa 4:170]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/والمحصنات من النساء - 4-24#Teks ayat|An-Nisa 4:24]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-29#Teks ayat|An-Nisa 4:29]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن يفعل ذلك - 4-30#Teks ayat|An-Nisa 4:30]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ولا تتمنوا ما - 4-32#Teks ayat|An-Nisa 4:32]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ولكل جعلنا موالي - 4-33#Teks ayat|An-Nisa 4:33]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/الرجال قوامون على - 4-34#Teks ayat|An-Nisa 4:34]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وإن خفتم شقاق - 4-35#Teks ayat|An-Nisa 4:35]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/واعبدوا الله ولا - 4-36#Teks ayat|An-Nisa 4:36]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وماذا عليهم لو - 4-39#Teks ayat|An-Nisa 4:39]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-43#Teks ayat|An-Nisa 4:43]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/من الذين هادوا - 4-46#Teks ayat|An-Nisa 4:46]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين أوتوا - 4-47#Teks ayat|An-Nisa 4:47]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إن الذين كفروا - 4-56#Teks ayat|An-Nisa 4:56]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إن الله يأمركم - 4-58#Teks ayat|An-Nisa 4:58]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ولو أنا كتبنا - 4-66#Teks ayat|An-Nisa 4:66]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/الذين آمنوا يقاتلون - 4-76#Teks ayat|An-Nisa 4:76]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/أفلا يتدبرون القرآن - 4-82#Teks ayat|An-Nisa 4:82]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/من يشفع شفاعة - 4-85#Teks ayat|An-Nisa 4:85]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وإذا حييتم بتحية - 4-86#Teks ayat|An-Nisa 4:86]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وما كان لمؤمن - 4-92#Teks ayat|An-Nisa 4:92]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-94#Teks ayat|An-Nisa 4:94]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/درجات منه ومغفرة - 4-96#Teks ayat|An-Nisa 4:96]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/فأولئك عسى الله - 4-99#Teks ayat|An-Nisa 4:99]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن يهاجر في - 4-100#Teks ayat|An-Nisa 4:100]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وإذا كنت فيهم - 4-102#Teks ayat|An-Nisa 4:102]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ولا تهنوا في - 4-104#Teks ayat|An-Nisa 4:104]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/واستغفر الله إن - 4-106#Teks ayat|An-Nisa 4:106]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ولا تجادل عن - 4-107#Teks ayat|An-Nisa 4:107]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يستخفون من الناس - 4-108#Teks ayat|An-Nisa 4:108]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن يكسب إثما - 4-111#Teks ayat|An-Nisa 4:111]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ولولا فضل الله - 4-113#Teks ayat|An-Nisa 4:113]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ولله ما في - 4-126#Teks ayat|An-Nisa 4:126]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ويستفتونك في النساء - 4-127#Teks ayat|An-Nisa 4:127]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وإن امرأة خافت - 4-128#Teks ayat|An-Nisa 4:128]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ولن تستطيعوا أن - 4-129#Teks ayat|An-Nisa 4:129]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وإن يتفرقا يغن - 4-130#Teks ayat|An-Nisa 4:130]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ولله ما في - 4-131#Teks ayat|An-Nisa 4:131]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إن يشأ يذهبكم - 4-133#Teks ayat|An-Nisa 4:133]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/من كان يريد - 4-134#Teks ayat|An-Nisa 4:134]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-135#Teks ayat|An-Nisa 4:135]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/الذين يتربصون بكم - 4-141#Teks ayat|An-Nisa 4:141]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ما يفعل الله - 4-147#Teks ayat|An-Nisa 4:147]]"
 cssclasses:
   - arabic-note
 ---
@@ -2720,6 +2762,357 @@ cssclasses:
   - Imbuhan: `وَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الواو استئنافية ; فعل ماض`
   - Sumber: [QAC 4:170:20](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A170%3A20%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/والمحصنات من النساء - 4-24#Teks ayat|An-Nisa 4:24]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah Dia
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 4:24:40](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A24%3A40%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-29#Teks ayat|An-Nisa 4:29]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah Dia
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 4:29:21](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A29%3A21%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ومن يفعل ذلك - 4-30#Teks ayat|An-Nisa 4:30]]
+  - Bentuk ayat: `وَكَانَ`
+  - Makna pada ayat: dan adalah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الواو استئنافية ; فعل ماض
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الواو استئنافية ; فعل ماض`
+  - Sumber: [QAC 4:30:9](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A30%3A9%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ولا تتمنوا ما - 4-32#Teks ayat|An-Nisa 4:32]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah Dia
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 4:32:24](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A32%3A24%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ولكل جعلنا موالي - 4-33#Teks ayat|An-Nisa 4:33]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah Dia
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 4:33:15](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A33%3A15%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/الرجال قوامون على - 4-34#Teks ayat|An-Nisa 4:34]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah Dia
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 4:34:38](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A34%3A38%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وإن خفتم شقاق - 4-35#Teks ayat|An-Nisa 4:35]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah Dia
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 4:35:20](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A35%3A20%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/واعبدوا الله ولا - 4-36#Teks ayat|An-Nisa 4:36]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 4:36:30](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A36%3A30%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وماذا عليهم لو - 4-39#Teks ayat|An-Nisa 4:39]]
+  - Bentuk ayat: `وَكَانَ`
+  - Makna pada ayat: dan adalah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الواو استئنافية ; فعل ماض
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الواو استئنافية ; فعل ماض`
+  - Sumber: [QAC 4:39:12](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A39%3A12%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-43#Teks ayat|An-Nisa 4:43]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah Dia
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 4:43:46](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A43%3A46%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/من الذين هادوا - 4-46#Teks ayat|An-Nisa 4:46]]
+  - Bentuk ayat: `لَكَانَ`
+  - Makna pada ayat: tentu itu adalah
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; V – 3rd person masculine singular perfect verb ; اللام لام التوكيد ; فعل ماض
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 3rd person masculine singular perfect verb ; اللام لام التوكيد ; فعل ماض`
+  - Sumber: [QAC 4:46:27](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A46%3A27%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين أوتوا - 4-47#Teks ayat|An-Nisa 4:47]]
+  - Bentuk ayat: `وَكَانَ`
+  - Makna pada ayat: dan adalah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الواو استئنافية ; فعل ماض
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الواو استئنافية ; فعل ماض`
+  - Sumber: [QAC 4:47:25](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A47%3A25%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إن الذين كفروا - 4-56#Teks ayat|An-Nisa 4:56]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah Dia
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 4:56:18](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A56%3A18%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إن الله يأمركم - 4-58#Teks ayat|An-Nisa 4:58]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah Dia
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 4:58:23](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A58%3A23%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ولو أنا كتبنا - 4-66#Teks ayat|An-Nisa 4:66]]
+  - Bentuk ayat: `لَكَانَ`
+  - Makna pada ayat: tentulah ia/demikian itu
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; V – 3rd person masculine singular perfect verb ; اللام لام التوكيد ; فعل ماض
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 3rd person masculine singular perfect verb ; اللام لام التوكيد ; فعل ماض`
+  - Sumber: [QAC 4:66:23](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A66%3A23%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/الذين آمنوا يقاتلون - 4-76#Teks ayat|An-Nisa 4:76]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 4:76:19](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A76%3A19%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/أفلا يتدبرون القرآن - 4-82#Teks ayat|An-Nisa 4:82]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah ia
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 4:82:5](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A82%3A5%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/من يشفع شفاعة - 4-85#Teks ayat|An-Nisa 4:85]]
+  - Bentuk ayat: `وَكَانَ`
+  - Makna pada ayat: dan adalah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الواو استئنافية ; فعل ماض
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الواو استئنافية ; فعل ماض`
+  - Sumber: [QAC 4:85:17](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A85%3A17%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وإذا حييتم بتحية - 4-86#Teks ayat|An-Nisa 4:86]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah Dia
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 4:86:11](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A86%3A11%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وما كان لمؤمن - 4-92#Teks ayat|An-Nisa 4:92]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: boleh
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 4:92:2](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A92%3A2%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وما كان لمؤمن - 4-92#Teks ayat|An-Nisa 4:92]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: ada
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 4:92:24](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A92%3A24%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وما كان لمؤمن - 4-92#Teks ayat|An-Nisa 4:92]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: ada
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 4:92:35](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A92%3A35%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وما كان لمؤمن - 4-92#Teks ayat|An-Nisa 4:92]]
+  - Bentuk ayat: `وَكَانَ`
+  - Makna pada ayat: dan adalah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الواو استئنافية ; فعل ماض
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الواو استئنافية ; فعل ماض`
+  - Sumber: [QAC 4:92:57](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A92%3A57%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-94#Teks ayat|An-Nisa 4:94]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 4:94:36](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A94%3A36%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/درجات منه ومغفرة - 4-96#Teks ayat|An-Nisa 4:96]]
+  - Bentuk ayat: `وَكَانَ`
+  - Makna pada ayat: dan adalah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الواو استئنافية ; فعل ماض
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الواو استئنافية ; فعل ماض`
+  - Sumber: [QAC 4:96:5](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A96%3A5%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/فأولئك عسى الله - 4-99#Teks ayat|An-Nisa 4:99]]
+  - Bentuk ayat: `وَكَانَ`
+  - Makna pada ayat: dan adalah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 4:99:7](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A99%3A7%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ومن يهاجر في - 4-100#Teks ayat|An-Nisa 4:100]]
+  - Bentuk ayat: `وَكَانَ`
+  - Makna pada ayat: dan adalah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الواو استئنافية ; فعل ماض
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الواو استئنافية ; فعل ماض`
+  - Sumber: [QAC 4:100:28](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A100%3A28%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وإذا كنت فيهم - 4-102#Teks ayat|An-Nisa 4:102]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 4:102:44](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A102%3A44%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ولا تهنوا في - 4-104#Teks ayat|An-Nisa 4:104]]
+  - Bentuk ayat: `وَكَانَ`
+  - Makna pada ayat: dan adalah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الواو استئنافية ; فعل ماض
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الواو استئنافية ; فعل ماض`
+  - Sumber: [QAC 4:104:19](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A104%3A19%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/واستغفر الله إن - 4-106#Teks ayat|An-Nisa 4:106]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 4:106:5](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A106%3A5%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ولا تجادل عن - 4-107#Teks ayat|An-Nisa 4:107]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 4:107:12](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A107%3A12%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يستخفون من الناس - 4-108#Teks ayat|An-Nisa 4:108]]
+  - Bentuk ayat: `وَكَانَ`
+  - Makna pada ayat: dan adalah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الواو استئنافية ; فعل ماض
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الواو استئنافية ; فعل ماض`
+  - Sumber: [QAC 4:108:17](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A108%3A17%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ومن يكسب إثما - 4-111#Teks ayat|An-Nisa 4:111]]
+  - Bentuk ayat: `وَكَانَ`
+  - Makna pada ayat: dan adalah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الواو استئنافية ; فعل ماض
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الواو استئنافية ; فعل ماض`
+  - Sumber: [QAC 4:111:8](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A111%3A8%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ولولا فضل الله - 4-113#Teks ayat|An-Nisa 4:113]]
+  - Bentuk ayat: `وَكَانَ`
+  - Makna pada ayat: dan adalah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 4:113:29](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A113%3A29%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ولله ما في - 4-126#Teks ayat|An-Nisa 4:126]]
+  - Bentuk ayat: `وَكَانَ`
+  - Makna pada ayat: dan adalah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الواو استئنافية ; فعل ماض
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الواو استئنافية ; فعل ماض`
+  - Sumber: [QAC 4:126:8](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A126%3A8%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ويستفتونك في النساء - 4-127#Teks ayat|An-Nisa 4:127]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah Dia
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 4:127:38](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A127%3A38%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وإن امرأة خافت - 4-128#Teks ayat|An-Nisa 4:128]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah Dia
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 4:128:26](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A128%3A26%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ولن تستطيعوا أن - 4-129#Teks ayat|An-Nisa 4:129]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah Dia
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 4:129:20](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A129%3A20%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وإن يتفرقا يغن - 4-130#Teks ayat|An-Nisa 4:130]]
+  - Bentuk ayat: `وَكَانَ`
+  - Makna pada ayat: dan adalah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الواو استئنافية ; فعل ماض
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الواو استئنافية ; فعل ماض`
+  - Sumber: [QAC 4:130:8](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A130%3A8%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ولله ما في - 4-131#Teks ayat|An-Nisa 4:131]]
+  - Bentuk ayat: `وَكَانَ`
+  - Makna pada ayat: dan adalah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الواو استئنافية ; فعل ماض
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الواو استئنافية ; فعل ماض`
+  - Sumber: [QAC 4:131:29](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A131%3A29%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إن يشأ يذهبكم - 4-133#Teks ayat|An-Nisa 4:133]]
+  - Bentuk ayat: `وَكَانَ`
+  - Makna pada ayat: dan adalah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الواو استئنافية ; فعل ماض
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الواو استئنافية ; فعل ماض`
+  - Sumber: [QAC 4:133:8](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A133%3A8%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/من كان يريد - 4-134#Teks ayat|An-Nisa 4:134]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 4:134:2](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A134%3A2%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/من كان يريد - 4-134#Teks ayat|An-Nisa 4:134]]
+  - Bentuk ayat: `وَكَانَ`
+  - Makna pada ayat: dan adalah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الواو استئنافية ; فعل ماض
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الواو استئنافية ; فعل ماض`
+  - Sumber: [QAC 4:134:11](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A134%3A11%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-135#Teks ayat|An-Nisa 4:135]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah Dia
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 4:135:34](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A135%3A34%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/الذين يتربصون بكم - 4-141#Teks ayat|An-Nisa 4:141]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: ada
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 4:141:5](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A141%3A5%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/الذين يتربصون بكم - 4-141#Teks ayat|An-Nisa 4:141]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: ada
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 4:141:15](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A141%3A15%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ما يفعل الله - 4-147#Teks ayat|An-Nisa 4:147]]
+  - Bentuk ayat: `وَكَانَ`
+  - Makna pada ayat: dan adalah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الواو استئنافية ; فعل ماض
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الواو استئنافية ; فعل ماض`
+  - Sumber: [QAC 4:147:8](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A147%3A8%29)
 
 ## Pertanyaan terbuka
 

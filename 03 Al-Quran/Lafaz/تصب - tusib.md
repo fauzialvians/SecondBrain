@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/وإذا أذقنا الناس - 30-36#Teks ayat|Ar-Rum 30:36]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/إن تصبك حسنة - 9-50#Teks ayat|At-Tawbah 9:50]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فإذا جاءتهم الحسنة - 7-131#Teks ayat|Al-A'raf 7:131]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/أينما تكونوا يدرككم - 4-78#Teks ayat|An-Nisa 4:78]]"
 cssclasses:
   - arabic-note
 ---
@@ -80,6 +81,24 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person feminine singular (form IV) imperfect verb, jussive mood ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع مجزوم و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 7:131:8](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A131%3A8%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/أينما تكونوا يدرككم - 4-78#Teks ayat|An-Nisa 4:78]]
+  - Bentuk ayat: `تُصِبْهُمْ`
+  - Makna pada ayat: menimpa mereka
+  - Fungsi gramatikal: V – 3rd person feminine singular (form IV) imperfect verb, jussive mood ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع مجزوم و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person feminine singular (form IV) imperfect verb, jussive mood ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع مجزوم و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 4:78:11](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A78%3A11%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/أينما تكونوا يدرككم - 4-78#Teks ayat|An-Nisa 4:78]]
+  - Bentuk ayat: `تُصِبْهُمْ`
+  - Makna pada ayat: menimpa mereka
+  - Fungsi gramatikal: V – 3rd person feminine singular (form IV) imperfect verb, jussive mood ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع مجزوم و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person feminine singular (form IV) imperfect verb, jussive mood ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع مجزوم و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 4:78:19](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A78%3A19%29)
 
 ## Pertanyaan terbuka
 

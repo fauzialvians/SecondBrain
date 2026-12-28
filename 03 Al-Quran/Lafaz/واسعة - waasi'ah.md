@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/قل يا عباد الذين - 39-10#Teks ayat|Az-Zumar 39:10]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/يا عبادي الذين آمنوا - 29-56#Teks ayat|Al-Ankabut 29:56]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/فإن كذبوك فقل - 6-147#Teks ayat|Al-An'am 6:147]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إن الذين توفاهم - 4-97#Teks ayat|An-Nisa 4:97]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – genitive feminine indefinite active participle ; صفة مجرورة`
   - Sumber: [QAC 6:147:7](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A147%3A7%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إن الذين توفاهم - 4-97#Teks ayat|An-Nisa 4:97]]
+  - Bentuk ayat: `وَاسِعَةً`
+  - Makna pada ayat: luas
+  - Fungsi gramatikal: N – accusative feminine indefinite active participle ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine indefinite active participle ; اسم منصوب`
+  - Sumber: [QAC 4:97:20](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A97%3A20%29)
 
 ## Pertanyaan terbuka
 

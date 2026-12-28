@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/073 Al-Muzzammil/إن ناشئة الليل - 73-6#Teks ayat|Al-Muzzammil 73:6]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/إلا قيلا سلاما - 56-26#Teks ayat|Al-Waqi'ah 56:26]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وقيله يا رب إن - 43-88#Teks ayat|Az-Zukhruf 43:88]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/والذين آمنوا وعملوا - 4-122#Teks ayat|An-Nisa 4:122]]"
 cssclasses:
   - arabic-note
 ---
@@ -60,6 +61,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; الواو عاطفة ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 43:88:1](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A88%3A1%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/والذين آمنوا وعملوا - 4-122#Teks ayat|An-Nisa 4:122]]
+  - Bentuk ayat: `قِيلًا`
+  - Makna pada ayat: perkataan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 4:122:21](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A122%3A21%29)
 
 ## Pertanyaan terbuka
 

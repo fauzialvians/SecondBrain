@@ -7,6 +7,8 @@ meaning: "keluasan/kemampuan"
 occurrences:
   - "[[03 Al-Quran/Ayat/065 At-Talaq/لينفق ذو سعة - 65-7#Teks ayat|At-Talaq 65:7]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/ولا يأتل أولو - 24-22#Teks ayat|An-Nur 24:22]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن يهاجر في - 4-100#Teks ayat|An-Nisa 4:100]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وإن يتفرقا يغن - 4-130#Teks ayat|An-Nisa 4:130]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +61,24 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive feminine noun ; الواو عاطفة ; اسم مجرور`
   - Sumber: [QAC 24:22:6](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A22%3A6%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ومن يهاجر في - 4-100#Teks ayat|An-Nisa 4:100]]
+  - Bentuk ayat: `وَسَعَةً ۚ`
+  - Makna pada ayat: dan luas
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative feminine indefinite noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative feminine indefinite noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 4:100:11](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A100%3A11%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وإن يتفرقا يغن - 4-130#Teks ayat|An-Nisa 4:130]]
+  - Bentuk ayat: `سَعَتِهِ ۚ`
+  - Makna pada ayat: keluasanNya (karuniaNya)
+  - Fungsi gramatikal: N – genitive feminine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 4:130:7](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A130%3A7%29)
 
 ## Pertanyaan terbuka
 

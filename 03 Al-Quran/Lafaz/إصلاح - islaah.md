@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/قال يا قوم أرأيتم - 11-88#Teks ayat|Hud 11:88]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولا تفسدوا في - 7-56#Teks ayat|Al-A'raf 7:56]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإلى مدين أخاهم - 7-85#Teks ayat|Al-A'raf 7:85]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وإن خفتم شقاق - 4-35#Teks ayat|An-Nisa 4:35]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/لا خير في - 4-114#Teks ayat|An-Nisa 4:114]]"
 cssclasses:
   - arabic-note
 ---
@@ -60,6 +62,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive masculine (form IV) verbal noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مجرور و«ها» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 7:85:31](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A85%3A31%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وإن خفتم شقاق - 4-35#Teks ayat|An-Nisa 4:35]]
+  - Bentuk ayat: `إِصْلَاحًا`
+  - Makna pada ayat: perdamaian
+  - Fungsi gramatikal: N – accusative masculine indefinite (form IV) verbal noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite (form IV) verbal noun ; اسم منصوب`
+  - Sumber: [QAC 4:35:14](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A35%3A14%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/لا خير في - 4-114#Teks ayat|An-Nisa 4:114]]
+  - Bentuk ayat: `إِصْلَاحٍ`
+  - Makna pada ayat: mengadakan perdamaian
+  - Fungsi gramatikal: N – genitive masculine indefinite (form IV) verbal noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite (form IV) verbal noun ; اسم مجرور`
+  - Sumber: [QAC 4:114:14](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A114%3A14%29)
 
 ## Pertanyaan terbuka
 

@@ -136,6 +136,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/فلما جن عليه - 6-76#Teks ayat|Al-An'am 6:76]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/فلما رأى القمر - 6-77#Teks ayat|Al-An'am 6:77]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/فلما رأى الشمس - 6-78#Teks ayat|Al-An'am 6:78]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-77#Teks ayat|An-Nisa 4:77]]"
 cssclasses:
   - arabic-note
 ---
@@ -1264,6 +1265,14 @@ cssclasses:
   - Imbuhan: `فَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; T – time adverb ; الفاء عاطفة ; ظرف زمان`
   - Sumber: [QAC 6:78:10](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A78%3A10%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-77#Teks ayat|An-Nisa 4:77]]
+  - Bentuk ayat: `فَلَمَّا`
+  - Makna pada ayat: maka setelah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان`
+  - Sumber: [QAC 4:77:13](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A77%3A13%29)
 
 ## Pertanyaan terbuka
 

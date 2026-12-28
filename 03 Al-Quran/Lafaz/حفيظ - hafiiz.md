@@ -15,6 +15,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/بقيت الله خير - 11-86#Teks ayat|Hud 11:86]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قد جاءكم بصائر - 6-104#Teks ayat|Al-An'am 6:104]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ولو شاء الله - 6-107#Teks ayat|Al-An'am 6:107]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/من يطع الرسول - 4-80#Teks ayat|An-Nisa 4:80]]"
 cssclasses:
   - arabic-note
 ---
@@ -123,6 +124,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine singular indefinite active participle ; اسم منصوب`
   - Sumber: [QAC 6:107:9](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A107%3A9%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/من يطع الرسول - 4-80#Teks ayat|An-Nisa 4:80]]
+  - Bentuk ayat: `حَفِيظًا`
+  - Makna pada ayat: pemelihara
+  - Fungsi gramatikal: N – accusative masculine singular indefinite active participle ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite active participle ; اسم منصوب`
+  - Sumber: [QAC 4:80:12](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A80%3A12%29)
 
 ## Pertanyaan terbuka
 

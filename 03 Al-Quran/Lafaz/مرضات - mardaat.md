@@ -7,6 +7,7 @@ meaning: "kesenangan"
 occurrences:
   - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها الذين آمنوا - 60-1#Teks ayat|Al-Mumtahanah 60:1]]"
   - "[[03 Al-Quran/Ayat/066 At-Tahrim/يا أيها النبي لم - 66-1#Teks ayat|At-Tahrim 66:1]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/لا خير في - 4-114#Teks ayat|An-Nisa 4:114]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative feminine singular verbal noun ; اسم منصوب
   - Morfologi QAC: `N – accusative feminine singular verbal noun ; اسم منصوب`
   - Sumber: [QAC 66:1:10](https://corpus.quran.com/wordmorphology.jsp?location=%2866%3A1%3A10%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/لا خير في - 4-114#Teks ayat|An-Nisa 4:114]]
+  - Bentuk ayat: `مَرْضَاتِ`
+  - Makna pada ayat: keridhaan
+  - Fungsi gramatikal: N – genitive feminine singular verbal noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive feminine singular verbal noun ; اسم مجرور`
+  - Sumber: [QAC 4:114:21](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A114%3A21%29)
 
 ## Pertanyaan terbuka
 

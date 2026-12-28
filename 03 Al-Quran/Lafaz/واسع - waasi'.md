@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/053 An-Najm/الذين يجتنبون كبائر - 53-32#Teks ayat|An-Najm 53:32]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/وأنكحوا الأيامى منكم - 24-32#Teks ayat|An-Nur 24:32]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-54#Teks ayat|Al-Ma'idah 5:54]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وإن يتفرقا يغن - 4-130#Teks ayat|An-Nisa 4:130]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite active participle ; اسم مرفوع`
   - Sumber: [QAC 5:54:36](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A54%3A36%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وإن يتفرقا يغن - 4-130#Teks ayat|An-Nisa 4:130]]
+  - Bentuk ayat: `وَاسِعًا`
+  - Makna pada ayat: Maha Luas
+  - Fungsi gramatikal: N – accusative masculine indefinite active participle ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite active participle ; اسم منصوب`
+  - Sumber: [QAC 4:130:10](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A130%3A10%29)
 
 ## Pertanyaan terbuka
 

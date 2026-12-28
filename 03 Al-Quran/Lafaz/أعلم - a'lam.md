@@ -44,6 +44,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وكذلك فتنا بعضهم - 6-53#Teks ayat|Al-An'am 6:53]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قل لو أن - 6-58#Teks ayat|Al-An'am 6:58]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذا جاءوكم قالوا - 5-61#Teks ayat|Al-Ma'idah 5:61]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن لم يستطع - 4-25#Teks ayat|An-Nisa 4:25]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/والله أعلم بأعدائكم - 4-45#Teks ayat|An-Nisa 4:45]]"
 cssclasses:
   - arabic-note
 ---
@@ -381,6 +383,20 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
   - Sumber: [QAC 5:61:13](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A61%3A13%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ومن لم يستطع - 4-25#Teks ayat|An-Nisa 4:25]]
+  - Bentuk ayat: `أَعْلَمُ`
+  - Makna pada ayat: lebih mengetahui
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 4:25:18](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A25%3A18%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/والله أعلم بأعدائكم - 4-45#Teks ayat|An-Nisa 4:45]]
+  - Bentuk ayat: `أَعْلَمُ`
+  - Makna pada ayat: lebih mengetahui
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 4:45:2](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A45%3A2%29)
 
 ## Pertanyaan terbuka
 

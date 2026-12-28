@@ -110,6 +110,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/فطوعت له نفسه - 5-30#Teks ayat|Al-Ma'idah 5:30]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/من أجل ذلك - 5-32#Teks ayat|Al-Ma'idah 5:32]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وكتبنا عليهم فيها - 5-45#Teks ayat|Al-Ma'idah 5:45]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ما أصابك من - 4-79#Teks ayat|An-Nisa 4:79]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/فقاتل في سبيل - 4-84#Teks ayat|An-Nisa 4:84]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن يعمل سوءا - 4-110#Teks ayat|An-Nisa 4:110]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن يكسب إثما - 4-111#Teks ayat|An-Nisa 4:111]]"
 cssclasses:
   - arabic-note
 ---
@@ -1115,6 +1119,42 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks), `ال` (artikel penentu isim)
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine singular noun ; جار ومجرور`
   - Sumber: [QAC 5:45:6](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A45%3A6%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ما أصابك من - 4-79#Teks ayat|An-Nisa 4:79]]
+  - Bentuk ayat: `نَّفْسِكَ ۚ`
+  - Makna pada ayat: dirimu sendiri
+  - Fungsi gramatikal: N – genitive feminine singular noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine singular noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 4:79:12](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A79%3A12%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/فقاتل في سبيل - 4-84#Teks ayat|An-Nisa 4:84]]
+  - Bentuk ayat: `نَفْسَكَ ۚ`
+  - Makna pada ayat: dirimu sendiri
+  - Fungsi gramatikal: N – accusative feminine singular noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative feminine singular noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 4:84:8](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A84%3A8%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ومن يعمل سوءا - 4-110#Teks ayat|An-Nisa 4:110]]
+  - Bentuk ayat: `نَفْسَهُ`
+  - Makna pada ayat: dirinya
+  - Fungsi gramatikal: N – accusative feminine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative feminine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 4:110:6](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A110%3A6%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ومن يكسب إثما - 4-111#Teks ayat|An-Nisa 4:111]]
+  - Bentuk ayat: `نَفْسِهِ ۚ`
+  - Makna pada ayat: dirinya sendiri
+  - Fungsi gramatikal: N – genitive feminine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 4:111:7](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A111%3A7%29)
 
 ## Pertanyaan terbuka
 

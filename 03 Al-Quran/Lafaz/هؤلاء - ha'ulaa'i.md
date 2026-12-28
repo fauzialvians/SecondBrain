@@ -41,6 +41,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وكذلك فتنا بعضهم - 6-53#Teks ayat|Al-An'am 6:53]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/أولئك الذين آتيناهم - 6-89#Teks ayat|Al-An'am 6:89]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ويقول الذين آمنوا - 5-53#Teks ayat|Al-Ma'idah 5:53]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/فكيف إذا جئنا - 4-41#Teks ayat|An-Nisa 4:41]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-51#Teks ayat|An-Nisa 4:51]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/أينما تكونوا يدرككم - 4-78#Teks ayat|An-Nisa 4:78]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ها أنتم هؤلاء جادلتم - 4-109#Teks ayat|An-Nisa 4:109]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/مذبذبين بين ذلك - 4-143#Teks ayat|An-Nisa 4:143]]"
 cssclasses:
   - arabic-note
 ---
@@ -333,7 +338,51 @@ cssclasses:
   - Morfologi QAC: `INTG – prefixed interrogative alif ; DEM – plural demonstrative pronoun ; الهمزة همزة استفهام ; اسم اشارة`
   - Sumber: [QAC 5:53:4](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A53%3A4%29)
 
+- [[03 Al-Quran/Ayat/004 An-Nisa/فكيف إذا جئنا - 4-41#Teks ayat|An-Nisa 4:41]]
+  - Bentuk ayat: `هَٰؤُلَاءِ`
+  - Makna pada ayat: mereka itu
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 4:41:11](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A41%3A11%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-51#Teks ayat|An-Nisa 4:51]]
+  - Bentuk ayat: `هَٰؤُلَاءِ`
+  - Makna pada ayat: mereka itu
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 4:51:15](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A51%3A15%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/أينما تكونوا يدرككم - 4-78#Teks ayat|An-Nisa 4:78]]
+  - Bentuk ayat: `هَٰؤُلَاءِ`
+  - Makna pada ayat: mereka itu
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 4:78:31](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A78%3A31%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ها أنتم هؤلاء جادلتم - 4-109#Teks ayat|An-Nisa 4:109]]
+  - Bentuk ayat: `هَٰؤُلَاءِ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: REL – plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 4:109:2](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A109%3A2%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/مذبذبين بين ذلك - 4-143#Teks ayat|An-Nisa 4:143]]
+  - Bentuk ayat: `هَٰؤُلَاءِ`
+  - Makna pada ayat: ini/itu
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 4:143:6](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A143%3A6%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/مذبذبين بين ذلك - 4-143#Teks ayat|An-Nisa 4:143]]
+  - Bentuk ayat: `هَٰؤُلَاءِ ۚ`
+  - Makna pada ayat: ini/itu
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 4:143:9](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A143%3A9%29)
+
 ## Pertanyaan terbuka
+
+- QAC menandai `هَٰؤُلَاءِ` (4:109:2) sebagai isim maushul, sedangkan gloss Quran.com menulis “adalah”. Fungsi dan artinya perlu dibandingkan dengan rujukan i‘rab.
 
 ## Tautan
 - Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

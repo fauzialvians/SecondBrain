@@ -3,10 +3,11 @@ type: quran-lexeme
 lemma: "فَقِير"
 root: "[[03 Al-Quran/Akar Kata/Referensi/فقر|فقر]]"
 part_of_speech: "sifat (QAC POS ADJ)"
-meaning: "sangat memerlukan"
+meaning: "sangat memerlukan; miskin"
 occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فسقى لهما ثم - 28-24#Teks ayat|Al-Qasas 28:24]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ليشهدوا منافع لهم - 22-28#Teks ayat|Al-Hajj 22:28]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-135#Teks ayat|An-Nisa 4:135]]"
 cssclasses:
   - arabic-note
 ---
@@ -17,7 +18,7 @@ cssclasses:
 > **Lafaz:** فَقِير
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/فقر|فقر]]
 > **Kedudukan:** <span class="pos-isim">sifat (QAC POS ADJ)</span>
-> **Arti ringkas:** sangat memerlukan
+> **Arti ringkas:** sangat memerlukan; miskin
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -49,6 +50,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `ADJ – accusative masculine singular adjective ; صفة منصوبة`
   - Sumber: [QAC 22:28:20](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A28%3A20%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-135#Teks ayat|An-Nisa 4:135]]
+  - Bentuk ayat: `فَقِيرًا`
+  - Makna pada ayat: miskin
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 4:135:19](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A135%3A19%29)
 
 ## Pertanyaan terbuka
 

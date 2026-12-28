@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ذلك ومن يعظم - 22-30#Teks ayat|Al-Hajj 22:30]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/قل آمنوا به - 17-107#Teks ayat|Al-Isra 17:107]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-1#Teks ayat|Al-Ma'idah 5:1]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ويستفتونك في النساء - 4-127#Teks ayat|An-Nisa 4:127]]"
 cssclasses:
   - arabic-note
 ---
@@ -79,6 +80,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular passive imperfect verb ; فعل مضارع مبني للمجهول
   - Morfologi QAC: `V – 3rd person masculine singular passive imperfect verb ; فعل مضارع مبني للمجهول`
   - Sumber: [QAC 5:1:12](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A1%3A12%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ويستفتونك في النساء - 4-127#Teks ayat|An-Nisa 4:127]]
+  - Bentuk ayat: `يُتْلَىٰ`
+  - Makna pada ayat: dibacakan
+  - Fungsi gramatikal: V – 3rd person masculine singular passive imperfect verb, subjunctive mood ; فعل مضارع مبني للمجهول منصوب
+  - Morfologi QAC: `V – 3rd person masculine singular passive imperfect verb, subjunctive mood ; فعل مضارع مبني للمجهول منصوب`
+  - Sumber: [QAC 4:127:9](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A127%3A9%29)
 
 ## Pertanyaan terbuka
 

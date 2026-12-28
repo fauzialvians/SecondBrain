@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وإذا أردنا أن - 17-16#Teks ayat|Al-Isra 17:16]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/إنما قولنا لشيء - 16-40#Teks ayat|An-Nahl 16:40]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/والذين اتخذوا مسجدا - 9-107#Teks ayat|At-Tawbah 9:107]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/فكيف إذا أصابتهم - 4-62#Teks ayat|An-Nisa 4:62]]"
 cssclasses:
   - arabic-note
 ---
@@ -77,6 +78,14 @@ cssclasses:
   - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 9:107:18](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A107%3A18%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/فكيف إذا أصابتهم - 4-62#Teks ayat|An-Nisa 4:62]]
+  - Bentuk ayat: `أَرَدْنَا`
+  - Makna pada ayat: kami menghendaki
+  - Fungsi gramatikal: V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 4:62:13](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A62%3A13%29)
 
 ## Pertanyaan terbuka
 

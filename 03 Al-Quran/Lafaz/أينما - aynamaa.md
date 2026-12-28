@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ملعونين أينما ثقفوا - 33-61#Teks ayat|Al-Ahzab 33:61]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/وجعلني مباركا أين - 19-31#Teks ayat|Maryam 19:31]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وضرب الله مثلا - 16-76#Teks ayat|An-Nahl 16:76]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/أينما تكونوا يدرككم - 4-78#Teks ayat|An-Nisa 4:78]]"
 cssclasses:
   - arabic-note
 ---
@@ -55,6 +56,13 @@ cssclasses:
   - Fungsi gramatikal: LOC – location adverb ; REL – relative pronoun ; ظرف مكان ; اسم موصول
   - Morfologi QAC: `LOC – location adverb ; REL – relative pronoun ; ظرف مكان ; اسم موصول`
   - Sumber: [QAC 16:76:15](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A76%3A15%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/أينما تكونوا يدرككم - 4-78#Teks ayat|An-Nisa 4:78]]
+  - Bentuk ayat: `أَيْنَمَا`
+  - Makna pada ayat: dimana saja
+  - Fungsi gramatikal: COND – conditional noun ; SUP – supplemental particle ; اسم شرط ; حرف زائد
+  - Morfologi QAC: `COND – conditional noun ; SUP – supplemental particle ; اسم شرط ; حرف زائد`
+  - Sumber: [QAC 4:78:1](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A78%3A1%29)
 
 ## Pertanyaan terbuka
 

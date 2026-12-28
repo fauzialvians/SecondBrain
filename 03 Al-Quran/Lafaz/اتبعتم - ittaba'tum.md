@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kamu mengikuti"
 occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وقال الملأ الذين - 7-90#Teks ayat|Al-A'raf 7:90]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وإذا جاءهم أمر - 4-83#Teks ayat|An-Nisa 4:83]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,15 @@ cssclasses:
   - Imbuhan: `تُمْ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 7:90:8](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A90%3A8%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وإذا جاءهم أمر - 4-83#Teks ayat|An-Nisa 4:83]]
+  - Bentuk ayat: `لَاتَّبَعْتُمُ`
+  - Makna pada ayat: tentu kamu mengikuti
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; V – 2nd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; اللام لام التوكيد ; فعل ماض والتاء ضمير متصل في محل رفع فاعل
+  - Imbuhan: `لَ` (penanda taukid), `تُمُ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 2nd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; اللام لام التوكيد ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 4:83:27](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A83%3A27%29)
 
 ## Pertanyaan terbuka
 

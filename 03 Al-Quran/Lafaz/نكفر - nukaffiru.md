@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "Kami tutupi/hapus"
 occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/والذين آمنوا وعملوا - 29-7#Teks ayat|Al-Ankabut 29:7]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إن تجتنبوا كبائر - 4-31#Teks ayat|An-Nisa 4:31]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 1st person plural (form II) imperfect verb ; EMPH – emphatic suffix nūn ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد`
   - Sumber: [QAC 29:7:5](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A7%3A5%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إن تجتنبوا كبائر - 4-31#Teks ayat|An-Nisa 4:31]]
+  - Bentuk ayat: `نُكَفِّرْ`
+  - Makna pada ayat: (niscaya) Kami hapus
+  - Fungsi gramatikal: V – 1st person plural (form II) imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 1st person plural (form II) imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 4:31:7](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A31%3A7%29)
 
 ## Pertanyaan terbuka
 

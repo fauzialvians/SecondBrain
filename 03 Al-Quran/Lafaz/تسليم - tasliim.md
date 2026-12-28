@@ -3,10 +3,11 @@ type: quran-lexeme
 lemma: "تَسْلِيم"
 root: "[[03 Al-Quran/Akar Kata/Referensi/سلم|سلم]]"
 part_of_speech: "isim (QAC POS N)"
-meaning: "penghormatan"
+meaning: "penghormatan; penerimaan sepenuhnya"
 occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/إن الله وملائكته - 33-56#Teks ayat|Al-Ahzab 33:56]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ولما رأى المؤمنون - 33-22#Teks ayat|Al-Ahzab 33:22]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/فلا وربك لا - 4-65#Teks ayat|An-Nisa 4:65]]"
 cssclasses:
   - arabic-note
 ---
@@ -17,7 +18,7 @@ cssclasses:
 > **Lafaz:** تَسْلِيم
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/سلم|سلم]]
 > **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
-> **Arti ringkas:** penghormatan
+> **Arti ringkas:** penghormatan; penerimaan sepenuhnya
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -50,6 +51,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite (form II) verbal noun ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 33:22:18](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A22%3A18%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/فلا وربك لا - 4-65#Teks ayat|An-Nisa 4:65]]
+  - Bentuk ayat: `تَسْلِيمًا`
+  - Makna pada ayat: dengan sepenuhnya (Kemenag; gloss Quran.com pada token ini tidak sesuai)
+  - Fungsi gramatikal: N – accusative masculine indefinite (form II) verbal noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite (form II) verbal noun ; اسم منصوب`
+  - Sumber: [QAC 4:65:19](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A65%3A19%29)
 
 ## Pertanyaan terbuka
 

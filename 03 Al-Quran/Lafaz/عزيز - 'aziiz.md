@@ -92,6 +92,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/بل رفعه الله - 4-158#Teks ayat|An-Nisa 4:158]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/رسلا مبشرين ومنذرين - 4-165#Teks ayat|An-Nisa 4:165]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/والسارق والسارقة فاقطعوا - 5-38#Teks ayat|Al-Ma'idah 5:38]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إن الذين كفروا - 4-56#Teks ayat|An-Nisa 4:56]]"
 cssclasses:
   - arabic-note
 ---
@@ -819,6 +820,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 5:38:12](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A38%3A12%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إن الذين كفروا - 4-56#Teks ayat|An-Nisa 4:56]]
+  - Bentuk ayat: `عَزِيزًا`
+  - Makna pada ayat: Maha Perkasa
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 4:56:19](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A56%3A19%29)
 
 ## Pertanyaan terbuka
 

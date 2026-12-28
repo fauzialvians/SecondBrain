@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/ينادونهم ألم نكن - 57-14#Teks ayat|Al-Hadid 57:14]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/من دون الله - 40-74#Teks ayat|Ghafir 40:74]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/وإذا أنزلت سورة - 9-86#Teks ayat|At-Tawbah 9:86]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/الذين يتربصون بكم - 4-141#Teks ayat|An-Nisa 4:141]]"
 cssclasses:
   - arabic-note
 ---
@@ -56,6 +57,13 @@ cssclasses:
   - Fungsi gramatikal: V – 1st person plural imperfect verb, jussive mood ; فعل مضارع مجزوم
   - Morfologi QAC: `V – 1st person plural imperfect verb, jussive mood ; فعل مضارع مجزوم`
   - Sumber: [QAC 9:86:16](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A86%3A16%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/الذين يتربصون بكم - 4-141#Teks ayat|An-Nisa 4:141]]
+  - Bentuk ayat: `نَكُن`
+  - Makna pada ayat: kami berada
+  - Fungsi gramatikal: V – 1st person plural imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 1st person plural imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 4:141:12](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A141%3A12%29)
 
 ## Pertanyaan terbuka
 

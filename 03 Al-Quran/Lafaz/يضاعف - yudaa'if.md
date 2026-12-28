@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "Dia melipatgandakan"
 occurrences:
   - "[[03 Al-Quran/Ayat/064 At-Taghabun/إن تقرضوا الله - 64-17#Teks ayat|At-Taghabun 64:17]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إن الله لا - 4-40#Teks ayat|An-Nisa 4:40]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular (form III) imperfect verb, jussive mood ; PRON – 3rd person masculine singular object pronoun ; فعل مضارع مجزوم والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 64:17:6](https://corpus.quran.com/wordmorphology.jsp?location=%2864%3A17%3A6%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إن الله لا - 4-40#Teks ayat|An-Nisa 4:40]]
+  - Bentuk ayat: `يُضَاعِفْهَا`
+  - Makna pada ayat: Dia melipat gandakannya
+  - Fungsi gramatikal: V – 3rd person masculine singular (form III) imperfect verb, jussive mood ; PRON – 3rd person feminine singular object pronoun ; فعل مضارع مجزوم و«ها» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular (form III) imperfect verb, jussive mood ; PRON – 3rd person feminine singular object pronoun ; فعل مضارع مجزوم و«ها» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 4:40:10](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A40%3A10%29)
 
 ## Pertanyaan terbuka
 

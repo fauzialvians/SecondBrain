@@ -49,6 +49,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/إليه مرجعكم جميعا - 10-4#Teks ayat|Yunus 10:4]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/ويقولون متى هذا - 10-48#Teks ayat|Yunus 10:48]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/ألا إن لله - 10-55#Teks ayat|Yunus 10:55]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/والذين آمنوا وعملوا - 4-122#Teks ayat|An-Nisa 4:122]]"
 cssclasses:
   - arabic-note
 ---
@@ -436,6 +437,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 10:55:10](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A55%3A10%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/والذين آمنوا وعملوا - 4-122#Teks ayat|An-Nisa 4:122]]
+  - Bentuk ayat: `وَعْدَ`
+  - Makna pada ayat: janji
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 4:122:14](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A122%3A14%29)
 
 ## Pertanyaan terbuka
 

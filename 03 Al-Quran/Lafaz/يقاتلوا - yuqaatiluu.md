@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "mereka memerangi"
 occurrences:
   - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/لا ينهاكم الله - 60-8#Teks ayat|Al-Mumtahanah 60:8]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إلا الذين يصلون - 4-90#Teks ayat|An-Nisa 4:90]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,32 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine plural (form III) imperfect verb, jussive mood ; PRON – subject pronoun ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 60:8:7](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A8%3A7%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إلا الذين يصلون - 4-90#Teks ayat|An-Nisa 4:90]]
+  - Bentuk ayat: `يُقَاتِلُوكُمْ`
+  - Makna pada ayat: mereka membunuh kamu
+  - Fungsi gramatikal: V – 3rd person masculine plural (form III) imperfect verb, subjunctive mood ; PRON – subject pronoun ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `و` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine plural (form III) imperfect verb, subjunctive mood ; PRON – subject pronoun ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 4:90:14](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A90%3A14%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إلا الذين يصلون - 4-90#Teks ayat|An-Nisa 4:90]]
+  - Bentuk ayat: `يُقَاتِلُوا`
+  - Makna pada ayat: mereka memerangi
+  - Fungsi gramatikal: V – 3rd person masculine plural (form III) imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form III) imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 4:90:16](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A90%3A16%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إلا الذين يصلون - 4-90#Teks ayat|An-Nisa 4:90]]
+  - Bentuk ayat: `يُقَاتِلُوكُمْ`
+  - Makna pada ayat: mereka memerangi kamu
+  - Fungsi gramatikal: V – 3rd person masculine plural (form III) imperfect verb, jussive mood ; PRON – subject pronoun ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `و` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine plural (form III) imperfect verb, jussive mood ; PRON – subject pronoun ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 4:90:27](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A90%3A27%29)
 
 ## Pertanyaan terbuka
 

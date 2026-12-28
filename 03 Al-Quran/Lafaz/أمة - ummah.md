@@ -40,6 +40,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ولا تسبوا الذين - 6-108#Teks ayat|Al-An'am 6:108]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وأنزلنا إليك الكتاب - 5-48#Teks ayat|Al-Ma'idah 5:48]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ولو أنهم أقاموا - 5-66#Teks ayat|Al-Ma'idah 5:66]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/فكيف إذا جئنا - 4-41#Teks ayat|An-Nisa 4:41]]"
 cssclasses:
   - arabic-note
 ---
@@ -380,6 +381,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative feminine singular indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 5:66:18](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A66%3A18%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/فكيف إذا جئنا - 4-41#Teks ayat|An-Nisa 4:41]]
+  - Bentuk ayat: `أُمَّةٍ`
+  - Makna pada ayat: umat
+  - Fungsi gramatikal: N – genitive feminine singular indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine singular indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 4:41:6](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A41%3A6%29)
 
 ## Pertanyaan terbuka
 

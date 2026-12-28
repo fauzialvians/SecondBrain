@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/من عمل سيئة - 40-40#Teks ayat|Ghafir 40:40]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/من عمل صالحا - 16-97#Teks ayat|An-Nahl 16:97]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يستفتونك قل الله - 4-176#Teks ayat|An-Nisa 4:176]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن يعمل من - 4-124#Teks ayat|An-Nisa 4:124]]"
 cssclasses:
   - arabic-note
 ---
@@ -104,6 +105,14 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC RSLT), `لِ` (huruf jar prefiks), `ل` (artikel penentu isim)
   - Morfologi QAC: `RSLT – prefixed result particle ; P – prefixed preposition lām ; N – genitive masculine noun ; الفاء واقعة في جواب الشرط ; جار ومجرور`
   - Sumber: [QAC 4:176:38](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A176%3A38%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ومن يعمل من - 4-124#Teks ayat|An-Nisa 4:124]]
+  - Bentuk ayat: `ذَكَرٍ`
+  - Makna pada ayat: laki-laki
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 4:124:6](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A124%3A6%29)
 
 ## Pertanyaan terbuka
 

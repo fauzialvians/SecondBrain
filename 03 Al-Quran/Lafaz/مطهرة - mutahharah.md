@@ -7,6 +7,7 @@ meaning: "disucikan"
 occurrences:
   - "[[03 Al-Quran/Ayat/080 Abasa/مرفوعة مطهرة - 80-14#Teks ayat|'Abasa 80:14]]"
   - "[[03 Al-Quran/Ayat/098 Al-Bayyinah/رسول من الله - 98-2#Teks ayat|Al-Bayyinah 98:2]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/والذين آمنوا وعملوا - 4-57#Teks ayat|An-Nisa 4:57]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – accusative feminine indefinite (form II) passive participle ; صفة منصوبة`
   - Sumber: [QAC 98:2:6](https://corpus.quran.com/wordmorphology.jsp?location=%2898%3A2%3A6%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/والذين آمنوا وعملوا - 4-57#Teks ayat|An-Nisa 4:57]]
+  - Bentuk ayat: `مُّطَهَّرَةٌ ۖ`
+  - Makna pada ayat: yang suci
+  - Fungsi gramatikal: ADJ – nominative feminine indefinite (form II) passive participle ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative feminine indefinite (form II) passive participle ; صفة مرفوعة`
+  - Sumber: [QAC 4:57:17](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A57%3A17%29)
 
 ## Pertanyaan terbuka
 

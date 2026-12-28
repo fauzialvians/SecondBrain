@@ -6,6 +6,7 @@ part_of_speech: "sifat (QAC POS ADJ)"
 meaning: "berturut-turut"
 occurrences:
   - "[[03 Al-Quran/Ayat/058 Al-Mujadila/فمن لم يجد - 58-4#Teks ayat|Al-Mujadila 58:4]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وما كان لمؤمن - 4-92#Teks ayat|An-Nisa 4:92]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Fungsi gramatikal: ADJ – genitive masculine dual (form VI) active participle ; صفة مجرورة
   - Morfologi QAC: `ADJ – genitive masculine dual (form VI) active participle ; صفة مجرورة`
   - Sumber: [QAC 58:4:6](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A4%3A6%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وما كان لمؤمن - 4-92#Teks ayat|An-Nisa 4:92]]
+  - Bentuk ayat: `مُتَتَابِعَيْنِ`
+  - Makna pada ayat: berturut-turut
+  - Fungsi gramatikal: ADJ – genitive masculine dual (form VI) active participle ; صفة مجرورة
+  - Morfologi QAC: `ADJ – genitive masculine dual (form VI) active participle ; صفة مجرورة`
+  - Sumber: [QAC 4:92:53](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A92%3A53%29)
 
 ## Pertanyaan terbuka
 

@@ -20,6 +20,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/ولو شاء ربك - 10-99#Teks ayat|Yunus 10:99]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/إنما يعمر مساجد - 9-18#Teks ayat|At-Tawbah 9:18]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/رضوا بأن يكونوا - 9-87#Teks ayat|At-Tawbah 9:87]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وإذا كنت فيهم - 4-102#Teks ayat|An-Nisa 4:102]]"
 cssclasses:
   - arabic-note
 ---
@@ -167,6 +168,14 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع اسم «يكون»`
   - Sumber: [QAC 9:87:3](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A87%3A3%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وإذا كنت فيهم - 4-102#Teks ayat|An-Nisa 4:102]]
+  - Bentuk ayat: `فَلْيَكُونُوا`
+  - Makna pada ayat: maka hendaklah mereka
+  - Fungsi gramatikal: RSLT – prefixed result particle ; IMPV – prefixed imperative particle lām ; V – 3rd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; الفاء واقعة في جواب الشرط ; اللام لام الامر ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع اسم «يكون»
+  - Imbuhan: `فَ` (segmen QAC RSLT), `لْ` (segmen QAC IMPV), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `RSLT – prefixed result particle ; IMPV – prefixed imperative particle lām ; V – 3rd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; الفاء واقعة في جواب الشرط ; اللام لام الامر ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع اسم «يكون»`
+  - Sumber: [QAC 4:102:15](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A102%3A15%29)
 
 ## Pertanyaan terbuka
 

@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/ومن آياته خلق - 30-22#Teks ayat|Ar-Rum 30:22]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/وهو الذي يحيي - 23-80#Teks ayat|Al-Mu'minun 23:80]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/إن في اختلاف - 10-6#Teks ayat|Yunus 10:6]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/أفلا يتدبرون القرآن - 4-82#Teks ayat|An-Nisa 4:82]]"
 cssclasses:
   - arabic-note
 ---
@@ -65,6 +66,14 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine (form VIII) verbal noun ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine (form VIII) verbal noun ; اسم مجرور`
   - Sumber: [QAC 10:6:3](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A6%3A3%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/أفلا يتدبرون القرآن - 4-82#Teks ayat|An-Nisa 4:82]]
+  - Bentuk ayat: `اخْتِلَافًا`
+  - Makna pada ayat: pertentangan
+  - Fungsi gramatikal: N – accusative masculine indefinite (form VIII) verbal noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite (form VIII) verbal noun ; اسم منصوب`
+  - Sumber: [QAC 4:82:12](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A82%3A12%29)
 
 ## Pertanyaan terbuka
 

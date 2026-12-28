@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ومن الناس من - 22-8#Teks ayat|Al-Hajj 22:8]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وما نرسل المرسلين - 18-56#Teks ayat|Al-Kahf 18:56]]"
   - "[[03 Al-Quran/Ayat/011 Hud/فلما ذهب عن - 11-74#Teks ayat|Hud 11:74]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ها أنتم هؤلاء جادلتم - 4-109#Teks ayat|An-Nisa 4:109]]"
 cssclasses:
   - arabic-note
 ---
@@ -82,6 +83,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular (form III) imperfect verb ; PRON – 1st person plural object pronoun ; فعل مضارع و«نا» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 11:74:8](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A74%3A8%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ها أنتم هؤلاء جادلتم - 4-109#Teks ayat|An-Nisa 4:109]]
+  - Bentuk ayat: `يُجَادِلُ`
+  - Makna pada ayat: mendebat
+  - Fungsi gramatikal: V – 3rd person masculine singular (form III) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form III) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 4:109:9](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A109%3A9%29)
 
 ## Pertanyaan terbuka
 

@@ -3,7 +3,7 @@ type: quran-lexeme
 lemma: "أَزْوَاج"
 root: "[[03 Al-Quran/Akar Kata/Referensi/زوج|زوج]]"
 part_of_speech: "isim (QAC POS N)"
-meaning: "berpasang-pasangan/jodoh"
+meaning: "berpasang-pasangan/jodoh; istri/pasangan"
 occurrences:
   - "[[03 Al-Quran/Ayat/078 An-Naba/وخلقناكم أزواجا - 78-8#Teks ayat|An-Naba 78:8]]"
   - "[[03 Al-Quran/Ayat/070 Al-Maarij/إلا على أزواجهم - 70-30#Teks ayat|Al-Ma'arij 70:30]]"
@@ -45,6 +45,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/قل إن كان - 9-24#Teks ayat|At-Tawbah 9:24]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وقالوا ما في - 6-139#Teks ayat|Al-An'am 6:139]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ثمانية أزواج من - 6-143#Teks ayat|Al-An'am 6:143]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/والذين آمنوا وعملوا - 4-57#Teks ayat|An-Nisa 4:57]]"
 cssclasses:
   - arabic-note
 ---
@@ -55,7 +56,7 @@ cssclasses:
 > **Lafaz:** أَزْوَاج
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/زوج|زوج]]
 > **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
-> **Arti ringkas:** berpasang-pasangan/jodoh
+> **Arti ringkas:** berpasang-pasangan/jodoh; istri/pasangan
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -448,6 +449,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine plural indefinite noun ; اسم مجرور`
   - Sumber: [QAC 6:143:2](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A143%3A2%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/والذين آمنوا وعملوا - 4-57#Teks ayat|An-Nisa 4:57]]
+  - Bentuk ayat: `أَزْوَاجٌ`
+  - Makna pada ayat: isteri-isteri
+  - Fungsi gramatikal: N – nominative masculine plural indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine plural indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 4:57:16](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A57%3A16%29)
 
 ## Pertanyaan terbuka
 

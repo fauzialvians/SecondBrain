@@ -7,6 +7,7 @@ meaning: "yang taat"
 occurrences:
   - "[[03 Al-Quran/Ayat/066 At-Tahrim/عسى ربه إن - 66-5#Teks ayat|At-Tahrim 66:5]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/إن المسلمين والمسلمات - 33-35#Teks ayat|Al-Ahzab 33:35]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/الرجال قوامون على - 4-34#Teks ayat|An-Nisa 4:34]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative feminine plural active participle ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 33:35:7](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A35%3A7%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/الرجال قوامون على - 4-34#Teks ayat|An-Nisa 4:34]]
+  - Bentuk ayat: `قَانِتَاتٌ`
+  - Makna pada ayat: yang taat
+  - Fungsi gramatikal: N – nominative feminine plural indefinite active participle ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative feminine plural indefinite active participle ; اسم مرفوع`
+  - Sumber: [QAC 4:34:16](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A34%3A16%29)
 
 ## Pertanyaan terbuka
 

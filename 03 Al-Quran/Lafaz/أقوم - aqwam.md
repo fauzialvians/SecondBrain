@@ -7,6 +7,7 @@ meaning: "lebih mantap"
 occurrences:
   - "[[03 Al-Quran/Ayat/073 Al-Muzzammil/إن ناشئة الليل - 73-6#Teks ayat|Al-Muzzammil 73:6]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/إن هذا القرآن - 17-9#Teks ayat|Al-Isra 17:9]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/من الذين هادوا - 4-46#Teks ayat|An-Nisa 4:46]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
   - Sumber: [QAC 17:9:7](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A9%3A7%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/من الذين هادوا - 4-46#Teks ayat|An-Nisa 4:46]]
+  - Bentuk ayat: `وَأَقْوَمَ`
+  - Makna pada ayat: dan lebih tepat
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine singular noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine singular noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 4:46:30](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A46%3A30%29)
 
 ## Pertanyaan terbuka
 

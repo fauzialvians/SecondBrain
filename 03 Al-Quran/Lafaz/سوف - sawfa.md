@@ -42,6 +42,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/والذين آمنوا بالله - 4-152#Teks ayat|An-Nisa 4:152]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ومن الذين قالوا - 5-14#Teks ayat|Al-Ma'idah 5:14]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-54#Teks ayat|Al-Ma'idah 5:54]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن يفعل ذلك - 4-30#Teks ayat|An-Nisa 4:30]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إن الذين كفروا - 4-56#Teks ayat|An-Nisa 4:56]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/فليقاتل في سبيل - 4-74#Teks ayat|An-Nisa 4:74]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/لا خير في - 4-114#Teks ayat|An-Nisa 4:114]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إلا الذين تابوا - 4-146#Teks ayat|An-Nisa 4:146]]"
 cssclasses:
   - arabic-note
 ---
@@ -364,6 +369,45 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC RSLT)
   - Morfologi QAC: `RSLT – prefixed result particle ; FUT – future particle ; الفاء واقعة في جواب الشرط ; حرف استقبال`
   - Sumber: [QAC 5:54:9](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A54%3A9%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ومن يفعل ذلك - 4-30#Teks ayat|An-Nisa 4:30]]
+  - Bentuk ayat: `فَسَوْفَ`
+  - Makna pada ayat: maka akan
+  - Fungsi gramatikal: RSLT – prefixed result particle ; FUT – future particle ; الفاء واقعة في جواب الشرط ; حرف استقبال
+  - Imbuhan: `فَ` (segmen QAC RSLT)
+  - Morfologi QAC: `RSLT – prefixed result particle ; FUT – future particle ; الفاء واقعة في جواب الشرط ; حرف استقبال`
+  - Sumber: [QAC 4:30:6](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A30%3A6%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إن الذين كفروا - 4-56#Teks ayat|An-Nisa 4:56]]
+  - Bentuk ayat: `سَوْفَ`
+  - Makna pada ayat: kelak/bakal
+  - Fungsi gramatikal: FUT – future particle ; حرف استقبال
+  - Morfologi QAC: `FUT – future particle ; حرف استقبال`
+  - Sumber: [QAC 4:56:5](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A56%3A5%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/فليقاتل في سبيل - 4-74#Teks ayat|An-Nisa 4:74]]
+  - Bentuk ayat: `فَسَوْفَ`
+  - Makna pada ayat: maka kelak
+  - Fungsi gramatikal: RSLT – prefixed result particle ; FUT – future particle ; الفاء واقعة في جواب الشرط ; حرف استقبال
+  - Imbuhan: `فَ` (segmen QAC RSLT)
+  - Morfologi QAC: `RSLT – prefixed result particle ; FUT – future particle ; الفاء واقعة في جواب الشرط ; حرف استقبال`
+  - Sumber: [QAC 4:74:18](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A74%3A18%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/لا خير في - 4-114#Teks ayat|An-Nisa 4:114]]
+  - Bentuk ayat: `فَسَوْفَ`
+  - Makna pada ayat: maka akan
+  - Fungsi gramatikal: RSLT – prefixed result particle ; FUT – future particle ; الفاء واقعة في جواب الشرط ; حرف استقبال
+  - Imbuhan: `فَ` (segmen QAC RSLT)
+  - Morfologi QAC: `RSLT – prefixed result particle ; FUT – future particle ; الفاء واقعة في جواب الشرط ; حرف استقبال`
+  - Sumber: [QAC 4:114:23](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A114%3A23%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إلا الذين تابوا - 4-146#Teks ayat|An-Nisa 4:146]]
+  - Bentuk ayat: `وَسَوْفَ`
+  - Makna pada ayat: dan kelak (Kemenag; gloss Quran.com pada token ini tidak sesuai)
+  - Fungsi gramatikal: REM – prefixed resumption particle ; FUT – future particle ; الواو استئنافية ; حرف استقبال
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; FUT – future particle ; الواو استئنافية ; حرف استقبال`
+  - Sumber: [QAC 4:146:13](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A146%3A13%29)
 
 ## Pertanyaan terbuka
 

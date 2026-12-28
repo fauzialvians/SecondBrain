@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "meringankan"
 occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/وقال الذين في - 40-49#Teks ayat|Ghafir 40:49]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يريد الله أن - 4-28#Teks ayat|An-Nisa 4:28]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form II) imperfect verb, jussive mood ; فعل مضارع مجزوم
   - Morfologi QAC: `V – 3rd person masculine singular (form II) imperfect verb, jussive mood ; فعل مضارع مجزوم`
   - Sumber: [QAC 40:49:9](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A49%3A9%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يريد الله أن - 4-28#Teks ayat|An-Nisa 4:28]]
+  - Bentuk ayat: `يُخَفِّفَ`
+  - Makna pada ayat: Dia memberi keringanan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 4:28:4](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A28%3A4%29)
 
 ## Pertanyaan terbuka
 

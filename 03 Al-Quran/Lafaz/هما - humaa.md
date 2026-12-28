@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فوسوس لهما الشيطان - 7-20#Teks ayat|Al-A'raf 7:20]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فدلاهما بغرور فلما - 7-22#Teks ayat|Al-A'raf 7:22]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يستفتونك قل الله - 4-176#Teks ayat|An-Nisa 4:176]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-135#Teks ayat|An-Nisa 4:135]]"
 cssclasses:
   - arabic-note
 ---
@@ -154,6 +155,14 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC RSLT), `لَ` (huruf jar prefiks)
   - Morfologi QAC: `RSLT – prefixed result particle ; P – prefixed preposition lām ; PRON – 3rd person dual personal pronoun ; الفاء واقعة في جواب الشرط ; جار ومجرور`
   - Sumber: [QAC 4:176:29](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A176%3A29%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-135#Teks ayat|An-Nisa 4:135]]
+  - Bentuk ayat: `بِهِمَا ۖ`
+  - Makna pada ayat: dengan keduanya
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person dual personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person dual personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 4:135:22](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A135%3A22%29)
 
 ## Pertanyaan terbuka
 

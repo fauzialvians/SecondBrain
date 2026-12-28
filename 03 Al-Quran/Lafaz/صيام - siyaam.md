@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/058 Al-Mujadila/فمن لم يجد - 58-4#Teks ayat|Al-Mujadila 58:4]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لا يؤاخذكم الله - 5-89#Teks ayat|Al-Ma'idah 5:89]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-95#Teks ayat|Al-Ma'idah 5:95]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وما كان لمؤمن - 4-92#Teks ayat|An-Nisa 4:92]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 5:95:34](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A95%3A34%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وما كان لمؤمن - 4-92#Teks ayat|An-Nisa 4:92]]
+  - Bentuk ayat: `فَصِيَامُ`
+  - Makna pada ayat: maka berpuasa
+  - Fungsi gramatikal: RSLT – prefixed result particle ; N – nominative masculine noun ; الفاء واقعة في جواب الشرط ; اسم مرفوع
+  - Imbuhan: `فَ` (segmen QAC RSLT)
+  - Morfologi QAC: `RSLT – prefixed result particle ; N – nominative masculine noun ; الفاء واقعة في جواب الشرط ; اسم مرفوع`
+  - Sumber: [QAC 4:92:51](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A92%3A51%29)
 
 ## Pertanyaan terbuka
 

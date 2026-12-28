@@ -7,6 +7,8 @@ meaning: "anak-anak yatim"
 occurrences:
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/ما أفاء الله - 59-7#Teks ayat|Al-Hashr 59:7]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/واعلموا أنما غنمتم - 8-41#Teks ayat|Al-Anfal 8:41]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/واعبدوا الله ولا - 4-36#Teks ayat|An-Nisa 4:36]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ويستفتونك في النساء - 4-127#Teks ayat|An-Nisa 4:127]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +52,29 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive plural noun ; الواو عاطفة ; اسم مجرور`
   - Sumber: [QAC 8:41:12](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A41%3A12%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/واعبدوا الله ولا - 4-36#Teks ayat|An-Nisa 4:36]]
+  - Bentuk ayat: `وَالْيَتَامَىٰ`
+  - Makna pada ayat: dan anak-anak yatim
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive plural noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive plural noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 4:36:11](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A36%3A11%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ويستفتونك في النساء - 4-127#Teks ayat|An-Nisa 4:127]]
+  - Bentuk ayat: `يَتَامَى`
+  - Makna pada ayat: anak-anak yatim
+  - Fungsi gramatikal: N – genitive plural noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive plural noun ; اسم مجرور`
+  - Sumber: [QAC 4:127:14](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A127%3A14%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ويستفتونك في النساء - 4-127#Teks ayat|An-Nisa 4:127]]
+  - Bentuk ayat: `لِلْيَتَامَىٰ`
+  - Makna pada ayat: untuk anak-anak yatim
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive plural noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks), `لْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive plural noun ; جار ومجرور`
+  - Sumber: [QAC 4:127:30](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A127%3A30%29)
 
 ## Pertanyaan terbuka
 

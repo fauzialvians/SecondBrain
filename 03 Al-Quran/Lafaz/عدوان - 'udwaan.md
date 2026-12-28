@@ -3,13 +3,14 @@ type: quran-lexeme
 lemma: "عُدْوَان"
 root: "[[03 Al-Quran/Akar Kata/Referensi/عدو|عدو]]"
 part_of_speech: "isim (QAC POS N)"
-meaning: "permusuhan"
+meaning: "permusuhan; pelanggaran hak"
 occurrences:
   - "[[03 Al-Quran/Ayat/058 Al-Mujadila/ألم تر إلى - 58-8#Teks ayat|Al-Mujadila 58:8]]"
   - "[[03 Al-Quran/Ayat/058 Al-Mujadila/يا أيها الذين آمنوا - 58-9#Teks ayat|Al-Mujadila 58:9]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/قال ذلك بيني - 28-28#Teks ayat|Al-Qasas 28:28]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-2#Teks ayat|Al-Ma'idah 5:2]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وترى كثيرا منهم - 5-62#Teks ayat|Al-Ma'idah 5:62]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن يفعل ذلك - 4-30#Teks ayat|An-Nisa 4:30]]"
 cssclasses:
   - arabic-note
 ---
@@ -20,7 +21,7 @@ cssclasses:
 > **Lafaz:** عُدْوَان
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/عدو|عدو]]
 > **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
-> **Arti ringkas:** permusuhan
+> **Arti ringkas:** permusuhan; pelanggaran hak
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -76,6 +77,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun ; الواو عاطفة ; اسم مجرور`
   - Sumber: [QAC 5:62:7](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A62%3A7%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ومن يفعل ذلك - 4-30#Teks ayat|An-Nisa 4:30]]
+  - Bentuk ayat: `عُدْوَانًا`
+  - Makna pada ayat: bermusuhan/melanggar hak
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 4:30:4](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A30%3A4%29)
 
 ## Pertanyaan terbuka
 

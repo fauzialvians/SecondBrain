@@ -14,6 +14,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-106#Teks ayat|Al-Ma'idah 5:106]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/فإن عثر على - 5-107#Teks ayat|Al-Ma'idah 5:107]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قل إني نهيت - 6-56#Teks ayat|Al-An'am 6:56]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/أم لهم نصيب - 4-53#Teks ayat|An-Nisa 4:53]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وإذا لآتيناهم من - 4-67#Teks ayat|An-Nisa 4:67]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وقد نزل عليكم - 4-140#Teks ayat|An-Nisa 4:140]]"
 cssclasses:
   - arabic-note
 ---
@@ -113,6 +116,32 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ANS – answer particle ; حرف جواب`
   - Sumber: [QAC 6:56:17](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A56%3A17%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/أم لهم نصيب - 4-53#Teks ayat|An-Nisa 4:53]]
+  - Bentuk ayat: `فَإِذًا`
+  - Makna pada ayat: maka jika demikian/kendatipun ada
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; ANS – answer particle ; الفاء عاطفة ; حرف جواب
+  - Imbuhan: `فَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; ANS – answer particle ; الفاء عاطفة ; حرف جواب`
+  - Sumber: [QAC 4:53:6](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A53%3A6%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وإذا لآتيناهم من - 4-67#Teks ayat|An-Nisa 4:67]]
+  - Bentuk ayat: `وَإِذًا`
+  - Makna pada ayat: dan kalau demikian
+  - Fungsi gramatikal: REM – prefixed resumption particle ; ANS – answer particle ; الواو استئنافية ; حرف جواب
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; ANS – answer particle ; الواو استئنافية ; حرف جواب`
+  - Sumber: [QAC 4:67:1](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A67%3A1%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وقد نزل عليكم - 4-140#Teks ayat|An-Nisa 4:140]]
+  - Bentuk ayat: `إِذًا`
+  - Makna pada ayat: jika demikian
+  - Fungsi gramatikal: ANS – answer particle ; حرف جواب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ANS – answer particle ; حرف جواب`
+  - Sumber: [QAC 4:140:24](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A140%3A24%29)
 
 ## Pertanyaan terbuka
 

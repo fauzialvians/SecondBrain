@@ -7,6 +7,7 @@ meaning: "dia memperlihatkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/079 An-Naziat/فأراه الآية الكبرى - 79-20#Teks ayat|An-Nazi'at 79:20]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/إذ يريكهم الله - 8-43#Teks ayat|Al-Anfal 8:43]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إنا أنزلنا إليك - 4-105#Teks ayat|An-Nisa 4:105]]"
 cssclasses:
   - arabic-note
 ---
@@ -53,9 +54,19 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 8:43:8](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A43%3A8%29)
 
+- [[03 Al-Quran/Ayat/004 An-Nisa/إنا أنزلنا إليك - 4-105#Teks ayat|An-Nisa 4:105]]
+  - Bentuk ayat: `أَرَاكَ`
+  - Makna pada ayat: memperlihatkan/mewahyukan kepadamu
+  - Fungsi gramatikal: V – 1st person singular imperfect verb, subjunctive mood ; PRON – 2nd person masculine singular object pronoun ; فعل مضارع منصوب والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 1st person singular imperfect verb, subjunctive mood ; PRON – 2nd person masculine singular object pronoun ; فعل مضارع منصوب والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 4:105:10](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A105%3A10%29)
+
 ## Pertanyaan terbuka
 
 - QAC menandai `أَرَاكَهُمْ` (8:43:8) sebagai fiil madhi tanpa keterangan bentuk IV, sedangkan gloss dan terjemahan Kemenag memaknainya “memperlihatkan”. Perlu dibandingkan dengan rujukan i‘rab.
+- QAC menandai `أَرَاكَ` (4:105:10) sebagai mudhari orang pertama tunggal, sedangkan gloss dan terjemahan Kemenag memaknainya orang ketiga (Allah memperlihatkan/mengajarkan). Perlu dibandingkan dengan rujukan i‘rab.
 
 ## Tautan
 
