@@ -24,6 +24,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/الذين أخرجوا من - 22-40#Teks ayat|Al-Hajj 22:40]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/يا زكريا إنا نبشرك - 19-7#Teks ayat|Maryam 19:7]]"
   - "[[03 Al-Quran/Ayat/011 Hud/وقال اركبوا فيها - 11-41#Teks ayat|Hud 11:41]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/فكلوا مما ذكر - 6-118#Teks ayat|Al-An'am 6:118]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وما لكم ألا - 6-119#Teks ayat|Al-An'am 6:119]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ولا تأكلوا مما - 6-121#Teks ayat|Al-An'am 6:121]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وقالوا هذه أنعام - 6-138#Teks ayat|Al-An'am 6:138]]"
 cssclasses:
   - arabic-note
 ---
@@ -195,6 +199,34 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
   - Sumber: [QAC 11:41:4](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A41%3A4%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/فكلوا مما ذكر - 6-118#Teks ayat|Al-An'am 6:118]]
+  - Bentuk ayat: `اسْمُ`
+  - Makna pada ayat: nama
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 6:118:4](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A118%3A4%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وما لكم ألا - 6-119#Teks ayat|Al-An'am 6:119]]
+  - Bentuk ayat: `اسْمُ`
+  - Makna pada ayat: nama
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 6:119:7](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A119%3A7%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ولا تأكلوا مما - 6-121#Teks ayat|Al-An'am 6:121]]
+  - Bentuk ayat: `اسْمُ`
+  - Makna pada ayat: nama
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 6:121:6](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A121%3A6%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وقالوا هذه أنعام - 6-138#Teks ayat|Al-An'am 6:138]]
+  - Bentuk ayat: `اسْمَ`
+  - Makna pada ayat: nama
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 6:138:18](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A138%3A18%29)
 
 ## Pertanyaan terbuka
 

@@ -28,6 +28,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/والله جعل لكم - 16-80#Teks ayat|An-Nahl 16:80]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/إنما مثل الحياة - 10-24#Teks ayat|Yunus 10:24]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولقد ذرأنا لجهنم - 7-179#Teks ayat|Al-A'raf 7:179]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وجعلوا لله مما - 6-136#Teks ayat|Al-An'am 6:136]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وقالوا هذه أنعام - 6-138#Teks ayat|Al-An'am 6:138]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وقالوا ما في - 6-139#Teks ayat|Al-An'am 6:139]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ومن الأنعام حمولة - 6-142#Teks ayat|Al-An'am 6:142]]"
 cssclasses:
   - arabic-note
 ---
@@ -243,6 +247,56 @@ cssclasses:
   - Imbuhan: `كَ` (huruf jar prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `P – prefixed preposition ka ; N – genitive masculine plural noun ; جار ومجرور`
   - Sumber: [QAC 7:179:24](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A179%3A24%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وجعلوا لله مما - 6-136#Teks ayat|Al-An'am 6:136]]
+  - Bentuk ayat: `وَالْأَنْعَامِ`
+  - Makna pada ayat: dan binatang ternak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 6:136:7](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A136%3A7%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وقالوا هذه أنعام - 6-138#Teks ayat|Al-An'am 6:138]]
+  - Bentuk ayat: `أَنْعَامٌ`
+  - Makna pada ayat: binatang ternak
+  - Fungsi gramatikal: N – nominative masculine plural indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine plural indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 6:138:3](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A138%3A3%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وقالوا هذه أنعام - 6-138#Teks ayat|Al-An'am 6:138]]
+  - Bentuk ayat: `وَأَنْعَامٌ`
+  - Makna pada ayat: dan binatang ternak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural indefinite noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural indefinite noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 6:138:12](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A138%3A12%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وقالوا هذه أنعام - 6-138#Teks ayat|Al-An'am 6:138]]
+  - Bentuk ayat: `وَأَنْعَامٌ`
+  - Makna pada ayat: dan binatang ternak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural indefinite noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural indefinite noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 6:138:15](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A138%3A15%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وقالوا ما في - 6-139#Teks ayat|Al-An'am 6:139]]
+  - Bentuk ayat: `الْأَنْعَامِ`
+  - Makna pada ayat: binatang ternak
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 6:139:6](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A139%3A6%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ومن الأنعام حمولة - 6-142#Teks ayat|Al-An'am 6:142]]
+  - Bentuk ayat: `الْأَنْعَامِ`
+  - Makna pada ayat: binatang ternak
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 6:142:2](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A142%3A2%29)
 
 ## Pertanyaan terbuka
 

@@ -23,6 +23,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/قال فما بال - 20-51#Teks ayat|Taha 20:51]]"
   - "[[03 Al-Quran/Ayat/020 Taha/وقالوا لولا يأتينا - 20-133#Teks ayat|Taha 20:133]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/فإذا جاء وعد - 17-5#Teks ayat|Al-Isra 17:5]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال ادخلوا في - 7-38#Teks ayat|Al-A'raf 7:38]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وقالت أولاهم لأخراهم - 7-39#Teks ayat|Al-A'raf 7:39]]"
 cssclasses:
   - arabic-note
 ---
@@ -192,6 +194,24 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive noun ; PRON – 3rd person masculine dual possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 17:5:4](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A5%3A4%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قال ادخلوا في - 7-38#Teks ayat|Al-A'raf 7:38]]
+  - Bentuk ayat: `لِأُولَاهُمْ`
+  - Makna pada ayat: kepada orang-orang yang terdahulu
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive noun ; PRON – 3rd person masculine plural possessive pronoun ; جار ومجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `لِ` (huruf jar prefiks), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive noun ; PRON – 3rd person masculine plural possessive pronoun ; جار ومجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 7:38:26](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A38%3A26%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وقالت أولاهم لأخراهم - 7-39#Teks ayat|Al-A'raf 7:39]]
+  - Bentuk ayat: `أُولَاهُمْ`
+  - Makna pada ayat: orang-orang terdahulu
+  - Fungsi gramatikal: N – nominative noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 7:39:2](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A39%3A2%29)
 
 ## Pertanyaan terbuka
 

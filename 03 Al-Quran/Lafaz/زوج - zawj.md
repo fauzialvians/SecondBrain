@@ -15,6 +15,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/يا أيها الناس إن - 22-5#Teks ayat|Al-Hajj 22:5]]"
   - "[[03 Al-Quran/Ayat/020 Taha/فقلنا يا آدم إن - 20-117#Teks ayat|Taha 20:117]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/هو الذي خلقكم - 7-189#Teks ayat|Al-A'raf 7:189]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ويا آدم اسكن أنت - 7-19#Teks ayat|Al-A'raf 7:19]]"
 cssclasses:
   - arabic-note
 ---
@@ -128,6 +129,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم منصوب و«ها» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 7:189:9](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A189%3A9%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ويا آدم اسكن أنت - 7-19#Teks ayat|Al-A'raf 7:19]]
+  - Bentuk ayat: `وَزَوْجُكَ`
+  - Makna pada ayat: dan isterimu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; الواو عاطفة ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; الواو عاطفة ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 7:19:4](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A19%3A4%29)
 
 ## Pertanyaan terbuka
 

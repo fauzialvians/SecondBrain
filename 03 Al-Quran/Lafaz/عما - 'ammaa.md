@@ -38,6 +38,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/قالوا أجئتنا لتلفتنا - 10-78#Teks ayat|Yunus 10:78]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/اتخذوا أحبارهم ورهبانهم - 9-31#Teks ayat|At-Tawbah 9:31]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فلما آتاهما صالحا - 7-190#Teks ayat|Al-A'raf 7:190]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ولكل درجات مما - 6-132#Teks ayat|Al-An'am 6:132]]"
 cssclasses:
   - arabic-note
 ---
@@ -303,6 +304,13 @@ cssclasses:
   - Fungsi gramatikal: P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول
   - Morfologi QAC: `P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول`
   - Sumber: [QAC 7:190:11](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A190%3A11%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ولكل درجات مما - 6-132#Teks ayat|Al-An'am 6:132]]
+  - Bentuk ayat: `عَمَّا`
+  - Makna pada ayat: dari apa yang
+  - Fungsi gramatikal: P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول
+  - Morfologi QAC: `P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول`
+  - Sumber: [QAC 6:132:8](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A132%3A8%29)
 
 ## Pertanyaan terbuka
 

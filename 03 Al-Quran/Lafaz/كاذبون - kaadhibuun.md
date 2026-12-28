@@ -28,6 +28,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/والذين اتخذوا مسجدا - 9-107#Teks ayat|At-Tawbah 9:107]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/لو كان عرضا - 9-42#Teks ayat|At-Tawbah 9:42]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/عفا الله عنك - 9-43#Teks ayat|At-Tawbah 9:43]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال الملأ الذين - 7-66#Teks ayat|Al-A'raf 7:66]]"
 cssclasses:
   - arabic-note
 ---
@@ -243,6 +244,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
   - Sumber: [QAC 9:43:13](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A43%3A13%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قال الملأ الذين - 7-66#Teks ayat|Al-A'raf 7:66]]
+  - Bentuk ayat: `الْكَاذِبِينَ`
+  - Makna pada ayat: orang-orang yang berdusta
+  - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 7:66:14](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A66%3A14%29)
 
 ## Pertanyaan terbuka
 

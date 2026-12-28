@@ -109,6 +109,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/كما أخرجك ربك - 8-5#Teks ayat|Al-Anfal 8:5]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/فلم تقتلوهم ولكن - 8-17#Teks ayat|Al-Anfal 8:17]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/إن تستفتحوا فقد - 8-19#Teks ayat|Al-Anfal 8:19]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/فكلوا مما ذكر - 6-118#Teks ayat|Al-An'am 6:118]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/كتاب أنزل إليك - 7-2#Teks ayat|Al-A'raf 7:2]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فأنجيناه والذين معه - 7-72#Teks ayat|Al-A'raf 7:72]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإلى مدين أخاهم - 7-85#Teks ayat|Al-A'raf 7:85]]"
 cssclasses:
   - arabic-note
 ---
@@ -956,6 +960,35 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural (form IV) active participle ; اسم مجرور`
   - Sumber: [QAC 8:19:24](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A19%3A24%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/فكلوا مما ذكر - 6-118#Teks ayat|Al-An'am 6:118]]
+  - Bentuk ayat: `مُؤْمِنِينَ`
+  - Makna pada ayat: orang-orang yang beriman
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
+  - Sumber: [QAC 6:118:10](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A118%3A10%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/كتاب أنزل إليك - 7-2#Teks ayat|Al-A'raf 7:2]]
+  - Bentuk ayat: `لِلْمُؤْمِنِينَ`
+  - Makna pada ayat: bagi orang-orang yang beriman
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural (form IV) active participle ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks), `لْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural (form IV) active participle ; جار ومجرور`
+  - Sumber: [QAC 7:2:13](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A2%3A13%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فأنجيناه والذين معه - 7-72#Teks ayat|Al-A'raf 7:72]]
+  - Bentuk ayat: `مُؤْمِنِينَ`
+  - Makna pada ayat: orang-orang yang beriman
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
+  - Sumber: [QAC 7:72:13](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A72%3A13%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإلى مدين أخاهم - 7-85#Teks ayat|Al-A'raf 7:85]]
+  - Bentuk ayat: `مُّؤْمِنِينَ`
+  - Makna pada ayat: orang-orang yang beriman
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
+  - Sumber: [QAC 7:85:37](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A85%3A37%29)
 
 ## Pertanyaan terbuka
 

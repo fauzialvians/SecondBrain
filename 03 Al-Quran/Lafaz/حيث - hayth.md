@@ -21,6 +21,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/فإذا انسلخ الأشهر - 9-5#Teks ayat|At-Tawbah 9:5]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإذ قيل لهم - 7-161#Teks ayat|Al-A'raf 7:161]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/والذين كذبوا بآياتنا - 7-182#Teks ayat|Al-A'raf 7:182]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وإذا جاءتهم آية - 6-124#Teks ayat|Al-An'am 6:124]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ويا آدم اسكن أنت - 7-19#Teks ayat|Al-A'raf 7:19]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/يا بني آدم لا - 7-27#Teks ayat|Al-A'raf 7:27]]"
 cssclasses:
   - arabic-note
 ---
@@ -160,6 +163,27 @@ cssclasses:
   - Fungsi gramatikal: N – genitive noun ; اسم مجرور
   - Morfologi QAC: `N – genitive noun ; اسم مجرور`
   - Sumber: [QAC 7:182:6](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A182%3A6%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وإذا جاءتهم آية - 6-124#Teks ayat|Al-An'am 6:124]]
+  - Bentuk ayat: `حَيْثُ`
+  - Makna pada ayat: di mana
+  - Fungsi gramatikal: LOC – location adverb ; ظرف مكان
+  - Morfologi QAC: `LOC – location adverb ; ظرف مكان`
+  - Sumber: [QAC 6:124:16](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A124%3A16%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ويا آدم اسكن أنت - 7-19#Teks ayat|Al-A'raf 7:19]]
+  - Bentuk ayat: `حَيْثُ`
+  - Makna pada ayat: mana saja
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 7:19:8](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A19%3A8%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/يا بني آدم لا - 7-27#Teks ayat|Al-A'raf 7:27]]
+  - Bentuk ayat: `حَيْثُ`
+  - Makna pada ayat: mana
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 7:27:21](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A27%3A21%29)
 
 ## Pertanyaan terbuka
 

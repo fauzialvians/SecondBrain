@@ -23,6 +23,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/ولو شاء ربك - 10-99#Teks ayat|Yunus 10:99]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/إنما يعمر مساجد - 9-18#Teks ayat|At-Tawbah 9:18]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/أجعلتم سقاية الحاج - 9-19#Teks ayat|At-Tawbah 9:19]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال الملأ الذين - 7-75#Teks ayat|Al-A'raf 7:75]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولا تقعدوا بكل - 7-86#Teks ayat|Al-A'raf 7:86]]"
 cssclasses:
   - arabic-note
 ---
@@ -192,6 +194,20 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض`
   - Sumber: [QAC 9:19:8](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A19%3A8%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قال الملأ الذين - 7-75#Teks ayat|Al-A'raf 7:75]]
+  - Bentuk ayat: `آمَنَ`
+  - Makna pada ayat: beriman
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض`
+  - Sumber: [QAC 7:75:10](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A75%3A10%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولا تقعدوا بكل - 7-86#Teks ayat|Al-A'raf 7:86]]
+  - Bentuk ayat: `آمَنَ`
+  - Makna pada ayat: beriman
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض`
+  - Sumber: [QAC 7:86:11](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A86%3A11%29)
 
 ## Pertanyaan terbuka
 

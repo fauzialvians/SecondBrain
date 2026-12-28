@@ -6,6 +6,8 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "golongan; kelompok"
 occurrences:
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/يا معشر الجن والإنس - 55-33#Teks ayat|Ar-Rahman 55:33]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ويوم يحشرهم جميعا - 6-128#Teks ayat|Al-An'am 6:128]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/يا معشر الجن والإنس - 6-130#Teks ayat|Al-An'am 6:130]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +43,22 @@ cssclasses:
   - Imbuhan: `يَا` (segmen QAC VOC)
   - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – nominative noun ; أداة نداء ; اسم مرفوع`
   - Sumber: [QAC 55:33:1](https://corpus.quran.com/wordmorphology.jsp?location=%2855%3A33%3A1%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ويوم يحشرهم جميعا - 6-128#Teks ayat|Al-An'am 6:128]]
+  - Bentuk ayat: `يَا مَعْشَرَ`
+  - Makna pada ayat: hai golongan
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – accusative noun ; أداة نداء ; اسم منصوب
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – accusative noun ; أداة نداء ; اسم منصوب`
+  - Sumber: [QAC 6:128:4](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A128%3A4%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/يا معشر الجن والإنس - 6-130#Teks ayat|Al-An'am 6:130]]
+  - Bentuk ayat: `يَا مَعْشَرَ`
+  - Makna pada ayat: hai golongan
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – accusative noun ; أداة نداء ; اسم منصوب
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – accusative noun ; أداة نداء ; اسم منصوب`
+  - Sumber: [QAC 6:130:1](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A130%3A1%29)
 
 ## Pertanyaan terbuka
 

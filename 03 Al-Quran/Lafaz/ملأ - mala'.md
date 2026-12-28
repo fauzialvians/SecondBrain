@@ -31,6 +31,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ثم بعثنا من - 7-103#Teks ayat|Al-A'raf 7:103]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال الملأ من - 7-109#Teks ayat|Al-A'raf 7:109]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وقال الملأ من - 7-127#Teks ayat|Al-A'raf 7:127]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال الملأ من - 7-60#Teks ayat|Al-A'raf 7:60]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال الملأ الذين - 7-66#Teks ayat|Al-A'raf 7:66]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال الملأ الذين - 7-75#Teks ayat|Al-A'raf 7:75]]"
 cssclasses:
   - arabic-note
 ---
@@ -274,6 +277,30 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 7:127:2](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A127%3A2%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قال الملأ من - 7-60#Teks ayat|Al-A'raf 7:60]]
+  - Bentuk ayat: `الْمَلَأُ`
+  - Makna pada ayat: pemuka-pemuka
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 7:60:2](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A60%3A2%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قال الملأ الذين - 7-66#Teks ayat|Al-A'raf 7:66]]
+  - Bentuk ayat: `الْمَلَأُ`
+  - Makna pada ayat: pemuka-pemuka
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 7:66:2](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A66%3A2%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قال الملأ الذين - 7-75#Teks ayat|Al-A'raf 7:75]]
+  - Bentuk ayat: `الْمَلَأُ`
+  - Makna pada ayat: pemuka-pemuka
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 7:75:2](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A75%3A2%29)
 
 ## Pertanyaan terbuka
 

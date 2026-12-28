@@ -66,6 +66,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/إليه مرجعكم جميعا - 10-4#Teks ayat|Yunus 10:4]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/إن الذين آمنوا - 10-9#Teks ayat|Yunus 10:9]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/والذين عملوا السيئات - 7-153#Teks ayat|Al-A'raf 7:153]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ولكل درجات مما - 6-132#Teks ayat|Al-An'am 6:132]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/والذين آمنوا وعملوا - 7-42#Teks ayat|Al-A'raf 7:42]]"
 cssclasses:
   - arabic-note
 ---
@@ -581,6 +583,22 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 7:153:2](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A153%3A2%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ولكل درجات مما - 6-132#Teks ayat|Al-An'am 6:132]]
+  - Bentuk ayat: `عَمِلُوا ۚ`
+  - Makna pada ayat: mereka kerjakan
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 6:132:4](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A132%3A4%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/والذين آمنوا وعملوا - 7-42#Teks ayat|Al-A'raf 7:42]]
+  - Bentuk ayat: `وَعَمِلُوا`
+  - Makna pada ayat: dan mereka berbuat/beramal
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 7:42:3](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A42%3A3%29)
 
 ## Pertanyaan terbuka
 

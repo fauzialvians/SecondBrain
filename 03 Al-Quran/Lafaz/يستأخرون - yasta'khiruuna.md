@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/ما تسبق من - 15-5#Teks ayat|Al-Hijr 15:5]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ولو يؤاخذ الله - 16-61#Teks ayat|An-Nahl 16:61]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/قل لا أملك - 10-49#Teks ayat|Yunus 10:49]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولكل أمة أجل - 7-34#Teks ayat|Al-A'raf 7:34]]"
 cssclasses:
   - arabic-note
 ---
@@ -67,6 +68,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form X) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 10:49:19](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A49%3A19%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولكل أمة أجل - 7-34#Teks ayat|Al-A'raf 7:34]]
+  - Bentuk ayat: `يَسْتَأْخِرُونَ`
+  - Makna pada ayat: mereka dapat mengundurkan diri
+  - Fungsi gramatikal: V – 3rd person masculine plural (form X) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form X) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 7:34:8](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A34%3A8%29)
 
 ## Pertanyaan terbuka
 

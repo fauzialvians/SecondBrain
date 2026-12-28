@@ -7,6 +7,8 @@ meaning: "mereka mengetahui"
 occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/يعرفون نعمت الله - 16-83#Teks ayat|An-Nahl 16:83]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/وقال لفتيانه اجعلوا - 12-62#Teks ayat|Yusuf 12:62]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وبينهما حجاب وعلى - 7-46#Teks ayat|Al-A'raf 7:46]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ونادى أصحاب الأعراف - 7-48#Teks ayat|Al-A'raf 7:48]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +52,23 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; PRON – 3rd person feminine singular object pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل و«ها» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 12:62:8](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A62%3A8%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وبينهما حجاب وعلى - 7-46#Teks ayat|Al-A'raf 7:46]]
+  - Bentuk ayat: `يَعْرِفُونَ`
+  - Makna pada ayat: mereka mengenal
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 7:46:6](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A46%3A6%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ونادى أصحاب الأعراف - 7-48#Teks ayat|Al-A'raf 7:48]]
+  - Bentuk ayat: `يَعْرِفُونَهُم`
+  - Makna pada ayat: mereka mengenalnya
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 7:48:5](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A48%3A5%29)
 
 ## Pertanyaan terbuka
 

@@ -66,6 +66,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال رب اغفر - 7-151#Teks ayat|Al-A'raf 7:151]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/واختار موسى قومه - 7-155#Teks ayat|Al-A'raf 7:155]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/وما كان الله - 8-33#Teks ayat|Al-Anfal 8:33]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ويا آدم اسكن أنت - 7-19#Teks ayat|Al-A'raf 7:19]]"
 cssclasses:
   - arabic-note
 ---
@@ -552,6 +553,13 @@ cssclasses:
   - Imbuhan: `وَ` (segmen QAC CIRC)
   - Morfologi QAC: `CIRC – prefixed circumstantial particle ; PRON – 2nd person masculine singular personal pronoun ; الواو حالية ; ضمير منفصل`
   - Sumber: [QAC 8:33:5](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A33%3A5%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ويا آدم اسكن أنت - 7-19#Teks ayat|Al-A'raf 7:19]]
+  - Bentuk ayat: `أَنتَ`
+  - Makna pada ayat: kamu
+  - Fungsi gramatikal: PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 7:19:3](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A19%3A3%29)
 
 ## Pertanyaan terbuka
 

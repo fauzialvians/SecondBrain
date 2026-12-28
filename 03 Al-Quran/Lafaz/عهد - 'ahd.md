@@ -22,6 +22,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/كيف يكون للمشركين - 9-7#Teks ayat|At-Tawbah 9:7]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/وإن نكثوا أيمانهم - 9-12#Teks ayat|At-Tawbah 9:12]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وما وجدنا لأكثرهم - 7-102#Teks ayat|Al-A'raf 7:102]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ولا تقربوا مال - 6-152#Teks ayat|Al-An'am 6:152]]"
 cssclasses:
   - arabic-note
 ---
@@ -197,6 +198,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 7:102:5](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A102%3A5%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ولا تقربوا مال - 6-152#Teks ayat|Al-An'am 6:152]]
+  - Bentuk ayat: `وَبِعَهْدِ`
+  - Makna pada ayat: dan dengan janji
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; P – prefixed preposition bi ; N – genitive masculine noun ; الواو عاطفة ; جار ومجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – prefixed preposition bi ; N – genitive masculine noun ; الواو عاطفة ; جار ومجرور`
+  - Sumber: [QAC 6:152:28](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A152%3A28%29)
 
 ## Pertanyaan terbuka
 

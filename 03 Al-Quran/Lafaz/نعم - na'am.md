@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/قل نعم وأنتم - 37-18#Teks ayat|As-Saffat 37:18]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال نعم وإنكم - 26-42#Teks ayat|Ash-Shu'ara 26:42]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال نعم وإنكم - 7-114#Teks ayat|Al-A'raf 7:114]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ونادى أصحاب الجنة - 7-44#Teks ayat|Al-A'raf 7:44]]"
 cssclasses:
   - arabic-note
 ---
@@ -55,6 +56,13 @@ cssclasses:
   - Fungsi gramatikal: ANS – answer particle ; حرف جواب
   - Morfologi QAC: `ANS – answer particle ; حرف جواب`
   - Sumber: [QAC 7:114:2](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A114%3A2%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ونادى أصحاب الجنة - 7-44#Teks ayat|Al-A'raf 7:44]]
+  - Bentuk ayat: `نَعَمْ ۚ`
+  - Makna pada ayat: ya
+  - Fungsi gramatikal: ANS – answer particle ; حرف جواب
+  - Morfologi QAC: `ANS – answer particle ; حرف جواب`
+  - Sumber: [QAC 7:44:20](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A44%3A20%29)
 
 ## Pertanyaan terbuka
 

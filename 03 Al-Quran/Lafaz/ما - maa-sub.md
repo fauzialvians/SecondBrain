@@ -43,6 +43,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وأورثنا القوم الذين - 7-137#Teks ayat|Al-A'raf 7:137]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وجاوزنا ببني إسرائيل - 7-138#Teks ayat|Al-A'raf 7:138]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/كما أخرجك ربك - 8-5#Teks ayat|Al-Anfal 8:5]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وربك الغني ذو - 6-133#Teks ayat|Al-An'am 6:133]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/يا بني آدم لا - 7-27#Teks ayat|Al-A'raf 7:27]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قل أمر ربي - 7-29#Teks ayat|Al-A'raf 7:29]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/الذين اتخذوا دينهم - 7-51#Teks ayat|Al-A'raf 7:51]]"
 cssclasses:
   - arabic-note
 ---
@@ -371,6 +375,38 @@ cssclasses:
   - Imbuhan: `كَ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition ka ; SUB – subordinating conjunction ; جار ومجرور`
   - Sumber: [QAC 8:5:1](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A5%3A1%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وربك الغني ذو - 6-133#Teks ayat|Al-An'am 6:133]]
+  - Bentuk ayat: `كَمَا`
+  - Makna pada ayat: sebagaimana
+  - Fungsi gramatikal: P – prefixed preposition ka ; SUB – subordinating conjunction ; جار ومجرور
+  - Imbuhan: `كَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition ka ; SUB – subordinating conjunction ; جار ومجرور`
+  - Sumber: [QAC 6:133:13](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A133%3A13%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/يا بني آدم لا - 7-27#Teks ayat|Al-A'raf 7:27]]
+  - Bentuk ayat: `كَمَا`
+  - Makna pada ayat: sebagaimana
+  - Fungsi gramatikal: P – prefixed preposition ka ; SUB – subordinating conjunction ; جار ومجرور
+  - Imbuhan: `كَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition ka ; SUB – subordinating conjunction ; جار ومجرور`
+  - Sumber: [QAC 7:27:6](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A27%3A6%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قل أمر ربي - 7-29#Teks ayat|Al-A'raf 7:29]]
+  - Bentuk ayat: `كَمَا`
+  - Makna pada ayat: sebagaimana
+  - Fungsi gramatikal: P – prefixed preposition ka ; SUB – subordinating conjunction ; جار ومجرور
+  - Imbuhan: `كَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition ka ; SUB – subordinating conjunction ; جار ومجرور`
+  - Sumber: [QAC 7:29:14](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A29%3A14%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/الذين اتخذوا دينهم - 7-51#Teks ayat|Al-A'raf 7:51]]
+  - Bentuk ayat: `كَمَا`
+  - Makna pada ayat: sebagaimana
+  - Fungsi gramatikal: P – prefixed preposition ka ; SUB – subordinating conjunction ; جار ومجرور
+  - Imbuhan: `كَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition ka ; SUB – subordinating conjunction ; جار ومجرور`
+  - Sumber: [QAC 7:51:11](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A51%3A11%29)
 
 ## Pertanyaan terbuka
 

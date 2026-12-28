@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وإلى مدين أخاهم - 29-36#Teks ayat|Al-Ankabut 29:36]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ولا تبخسوا الناس - 26-183#Teks ayat|Ash-Shu'ara 26:183]]"
   - "[[03 Al-Quran/Ayat/011 Hud/ويا قوم أوفوا المكيال - 11-85#Teks ayat|Hud 11:85]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/واذكروا إذ جعلكم - 7-74#Teks ayat|Al-A'raf 7:74]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,14 @@ cssclasses:
   - Imbuhan: `وْا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 11:85:11](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A85%3A11%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/واذكروا إذ جعلكم - 7-74#Teks ayat|Al-A'raf 7:74]]
+  - Bentuk ayat: `تَعْثَوْا`
+  - Makna pada ayat: kamu melampaui batas
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وْا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 7:74:22](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A74%3A22%29)
 
 ## Pertanyaan terbuka
 

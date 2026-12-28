@@ -21,6 +21,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/وإما تخافن من - 8-58#Teks ayat|Al-Anfal 8:58]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/إلا الذين عاهدتم - 9-4#Teks ayat|At-Tawbah 9:4]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/كيف يكون للمشركين - 9-7#Teks ayat|At-Tawbah 9:7]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي أنشأ - 6-141#Teks ayat|Al-An'am 6:141]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/يا بني آدم خذوا - 7-31#Teks ayat|Al-A'raf 7:31]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ادعوا ربكم تضرعا - 7-55#Teks ayat|Al-A'raf 7:55]]"
 cssclasses:
   - arabic-note
 ---
@@ -161,6 +164,27 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 9:7:22](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A7%3A22%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي أنشأ - 6-141#Teks ayat|Al-An'am 6:141]]
+  - Bentuk ayat: `يُحِبُّ`
+  - Makna pada ayat: Dia menyukai
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 6:141:30](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A141%3A30%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/يا بني آدم خذوا - 7-31#Teks ayat|Al-A'raf 7:31]]
+  - Bentuk ayat: `يُحِبُّ`
+  - Makna pada ayat: menyukai
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 7:31:14](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A31%3A14%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ادعوا ربكم تضرعا - 7-55#Teks ayat|Al-A'raf 7:55]]
+  - Bentuk ayat: `يُحِبُّ`
+  - Makna pada ayat: menyukai
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 7:55:7](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A55%3A7%29)
 
 ## Pertanyaan terbuka
 

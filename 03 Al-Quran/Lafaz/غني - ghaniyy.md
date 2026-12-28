@@ -18,6 +18,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/له ما في - 22-64#Teks ayat|Al-Hajj 22:64]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وقال موسى إن - 14-8#Teks ayat|Ibrahim 14:8]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/قالوا اتخذ الله - 10-68#Teks ayat|Yunus 10:68]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وربك الغني ذو - 6-133#Teks ayat|Al-An'am 6:133]]"
 cssclasses:
   - arabic-note
 ---
@@ -151,6 +152,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
   - Sumber: [QAC 10:68:7](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A68%3A7%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وربك الغني ذو - 6-133#Teks ayat|Al-An'am 6:133]]
+  - Bentuk ayat: `الْغَنِيُّ`
+  - Makna pada ayat: Maha Kaya
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 6:133:2](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A133%3A2%29)
 
 ## Pertanyaan terbuka
 

@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/أو كظلمات في - 24-40#Teks ayat|An-Nur 24:40]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/ألم تر أن - 24-43#Teks ayat|An-Nur 24:43]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/هو الذي يريكم - 13-12#Teks ayat|Ar-Ra'd 13:12]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وهو الذي يرسل - 7-57#Teks ayat|Al-A'raf 7:57]]"
 cssclasses:
   - arabic-note
 ---
@@ -95,6 +96,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine noun → Cloud ; اسم منصوب`
   - Sumber: [QAC 13:12:8](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A12%3A8%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وهو الذي يرسل - 7-57#Teks ayat|Al-A'raf 7:57]]
+  - Bentuk ayat: `سَحَابًا`
+  - Makna pada ayat: awan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun → Cloud ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun → Cloud ; اسم منصوب`
+  - Sumber: [QAC 7:57:12](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A57%3A12%29)
 
 ## Pertanyaan terbuka
 

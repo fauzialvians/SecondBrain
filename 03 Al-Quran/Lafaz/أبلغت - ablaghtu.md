@@ -7,6 +7,7 @@ meaning: "aku menyampaikan"
 occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/فإن تولوا فقد - 11-57#Teks ayat|Hud 11:57]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فتولى عنهم وقال - 7-93#Teks ayat|Al-A'raf 7:93]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فتولى عنهم وقال - 7-79#Teks ayat|Al-A'raf 7:79]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 1st person singular (form IV) perfect verb ; PRON – subject pronoun ; PRON – 2nd person masculine plural object pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 7:93:6](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A93%3A6%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فتولى عنهم وقال - 7-79#Teks ayat|Al-A'raf 7:79]]
+  - Bentuk ayat: `أَبْلَغْتُكُمْ`
+  - Makna pada ayat: aku telah menyampaikan kepadamu
+  - Fungsi gramatikal: V – 1st person singular (form IV) perfect verb ; PRON – subject pronoun ; PRON – 2nd person masculine plural object pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `تُ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 1st person singular (form IV) perfect verb ; PRON – subject pronoun ; PRON – 2nd person masculine plural object pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 7:79:6](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A79%3A6%29)
 
 ## Pertanyaan terbuka
 

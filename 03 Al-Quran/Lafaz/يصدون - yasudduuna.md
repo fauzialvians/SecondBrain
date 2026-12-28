@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/ولا تكونوا كالذين - 8-47#Teks ayat|Al-Anfal 8:47]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-34#Teks ayat|At-Tawbah 9:34]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/وما لهم ألا - 8-34#Teks ayat|Al-Anfal 8:34]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/الذين يصدون عن - 7-45#Teks ayat|Al-A'raf 7:45]]"
 cssclasses:
   - arabic-note
 ---
@@ -115,6 +116,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 8:34:7](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A34%3A7%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/الذين يصدون عن - 7-45#Teks ayat|Al-A'raf 7:45]]
+  - Bentuk ayat: `يَصُدُّونَ`
+  - Makna pada ayat: (mereka) menghalang-halangi
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 7:45:2](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A45%3A2%29)
 
 ## Pertanyaan terbuka
 

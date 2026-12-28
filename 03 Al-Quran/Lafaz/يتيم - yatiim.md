@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/107 Al-Maun/فذلك الذي يدع - 107-2#Teks ayat|Al-Ma'un 107:2]]"
   - "[[03 Al-Quran/Ayat/076 Al-Insan/ويطعمون الطعام على - 76-8#Teks ayat|Al-Insan 76:8]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/ولا تقربوا مال - 17-34#Teks ayat|Al-Isra 17:34]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ولا تقربوا مال - 6-152#Teks ayat|Al-An'am 6:152]]"
 cssclasses:
   - arabic-note
 ---
@@ -96,6 +97,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `ADJ – genitive masculine singular adjective ; صفة مجرورة`
   - Sumber: [QAC 17:34:4](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A34%3A4%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ولا تقربوا مال - 6-152#Teks ayat|Al-An'am 6:152]]
+  - Bentuk ayat: `الْيَتِيمِ`
+  - Makna pada ayat: anak yatim
+  - Fungsi gramatikal: N – genitive masculine singular noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine singular noun ; اسم مجرور`
+  - Sumber: [QAC 6:152:4](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A152%3A4%29)
 
 ## Pertanyaan terbuka
 

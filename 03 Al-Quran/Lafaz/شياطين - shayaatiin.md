@@ -15,6 +15,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/019 Maryam/فوربك لنحشرنهم والشياطين - 19-68#Teks ayat|Maryam 19:68]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/ألم تر أنا - 19-83#Teks ayat|Maryam 19:83]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/إن المبذرين كانوا - 17-27#Teks ayat|Al-Isra 17:27]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وكذلك جعلنا لكل - 6-112#Teks ayat|Al-An'am 6:112]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ولا تأكلوا مما - 6-121#Teks ayat|Al-An'am 6:121]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/يا بني آدم لا - 7-27#Teks ayat|Al-A'raf 7:27]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فريقا هدى وفريقا - 7-30#Teks ayat|Al-A'raf 7:30]]"
 cssclasses:
   - arabic-note
 ---
@@ -122,6 +126,37 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `PN – genitive masculine plural proper noun → Satan ; اسم علم مجرور`
   - Sumber: [QAC 17:27:5](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A27%3A5%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وكذلك جعلنا لكل - 6-112#Teks ayat|Al-An'am 6:112]]
+  - Bentuk ayat: `شَيَاطِينَ`
+  - Makna pada ayat: syaitan-syaitan
+  - Fungsi gramatikal: N – accusative masculine plural noun → Satan ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun → Satan ; اسم منصوب`
+  - Sumber: [QAC 6:112:6](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A112%3A6%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ولا تأكلوا مما - 6-121#Teks ayat|Al-An'am 6:121]]
+  - Bentuk ayat: `الشَّيَاطِينَ`
+  - Makna pada ayat: syaitan-syaitan
+  - Fungsi gramatikal: PN – accusative masculine plural proper noun → Satan ; اسم علم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `PN – accusative masculine plural proper noun → Satan ; اسم علم منصوب`
+  - Sumber: [QAC 6:121:12](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A121%3A12%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/يا بني آدم لا - 7-27#Teks ayat|Al-A'raf 7:27]]
+  - Bentuk ayat: `الشَّيَاطِينَ`
+  - Makna pada ayat: syaitan-syaitan
+  - Fungsi gramatikal: PN – accusative masculine plural proper noun → Satan ; اسم علم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `PN – accusative masculine plural proper noun → Satan ; اسم علم منصوب`
+  - Sumber: [QAC 7:27:26](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A27%3A26%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فريقا هدى وفريقا - 7-30#Teks ayat|Al-A'raf 7:30]]
+  - Bentuk ayat: `الشَّيَاطِينَ`
+  - Makna pada ayat: syaitan-syaitan
+  - Fungsi gramatikal: PN – accusative masculine plural proper noun → Satan ; اسم علم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `PN – accusative masculine plural proper noun → Satan ; اسم علم منصوب`
+  - Sumber: [QAC 7:30:9](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A30%3A9%29)
 
 ## Pertanyaan terbuka
 

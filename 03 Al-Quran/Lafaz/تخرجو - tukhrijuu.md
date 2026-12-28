@@ -7,6 +7,7 @@ meaning: "kamu mengeluarkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/065 At-Talaq/يا أيها النبي إذا - 65-1#Teks ayat|At-Talaq 65:1]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال فرعون آمنتم - 7-123#Teks ayat|Al-A'raf 7:123]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/سيقول الذين أشركوا - 6-148#Teks ayat|Al-An'am 6:148]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,15 @@ cssclasses:
   - Imbuhan: `لِ` (segmen QAC PRP), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 2nd person masculine plural (form IV) imperfect verb, subjunctive mood ; PRON – subject pronoun ; اللام لام التعليل ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 7:123:15](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A123%3A15%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/سيقول الذين أشركوا - 6-148#Teks ayat|Al-An'am 6:148]]
+  - Bentuk ayat: `فَتُخْرِجُوهُ`
+  - Makna pada ayat: maka/lalu kamu mengemukakannya/mengeluarkannya
+  - Fungsi gramatikal: CAUS – prefixed particle of cause ; V – 2nd person masculine plural (form IV) imperfect verb, subjunctive mood ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; الفاء سببية ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (segmen QAC CAUS), `و` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CAUS – prefixed particle of cause ; V – 2nd person masculine plural (form IV) imperfect verb, subjunctive mood ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; الفاء سببية ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 6:148:28](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A148%3A28%29)
 
 ## Pertanyaan terbuka
 

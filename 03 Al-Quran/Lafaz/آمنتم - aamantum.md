@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/وقال موسى يا قوم - 10-84#Teks ayat|Yunus 10:84]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/واعلموا أنما غنمتم - 8-41#Teks ayat|Al-Anfal 8:41]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال فرعون آمنتم - 7-123#Teks ayat|Al-A'raf 7:123]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال الذين استكبروا - 7-76#Teks ayat|Al-A'raf 7:76]]"
 cssclasses:
   - arabic-note
 ---
@@ -85,6 +86,14 @@ cssclasses:
   - Imbuhan: `تُم` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 7:123:3](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A123%3A3%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قال الذين استكبروا - 7-76#Teks ayat|Al-A'raf 7:76]]
+  - Bentuk ayat: `آمَنتُم`
+  - Makna pada ayat: kamu imankan
+  - Fungsi gramatikal: V – 2nd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل
+  - Imbuhan: `تُم` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 7:76:6](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A76%3A6%29)
 
 ## Pertanyaan terbuka
 

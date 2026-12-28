@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/هو الذي يسيركم - 10-22#Teks ayat|Yunus 10:22]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال يا موسى إني - 7-144#Teks ayat|Al-A'raf 7:144]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/هو الذي خلقكم - 7-189#Teks ayat|Al-A'raf 7:189]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ثم لآتينهم من - 7-17#Teks ayat|Al-A'raf 7:17]]"
 cssclasses:
   - arabic-note
 ---
@@ -75,6 +76,13 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
   - Sumber: [QAC 7:189:29](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A189%3A29%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ثم لآتينهم من - 7-17#Teks ayat|Al-A'raf 7:17]]
+  - Bentuk ayat: `شَاكِرِينَ`
+  - Makna pada ayat: orang-orang yang bersyukur
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 7:17:15](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A17%3A15%29)
 
 ## Pertanyaan terbuka
 

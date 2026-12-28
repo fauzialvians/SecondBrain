@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/والله أخرجكم من - 16-78#Teks ayat|An-Nahl 16:78]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/ربنا إني أسكنت - 14-37#Teks ayat|Ibrahim 14:37]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/مهطعين مقنعي رءوسهم - 14-43#Teks ayat|Ibrahim 14:43]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ولتصغى إليه أفئدة - 6-113#Teks ayat|Al-An'am 6:113]]"
 cssclasses:
   - arabic-note
 ---
@@ -115,6 +116,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 14:43:8](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A43%3A8%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ولتصغى إليه أفئدة - 6-113#Teks ayat|Al-An'am 6:113]]
+  - Bentuk ayat: `أَفْئِدَةُ`
+  - Makna pada ayat: hati
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 6:113:3](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A113%3A3%29)
 
 ## Pertanyaan terbuka
 

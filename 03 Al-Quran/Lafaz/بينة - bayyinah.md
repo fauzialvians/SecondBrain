@@ -18,6 +18,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/قال يا قوم أرأيتم - 11-88#Teks ayat|Hud 11:88]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/إذ أنتم بالعدوة - 8-42#Teks ayat|Al-Anfal 8:42]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/حقيق على أن - 7-105#Teks ayat|Al-A'raf 7:105]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/أو تقولوا لو - 6-157#Teks ayat|Al-An'am 6:157]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإلى ثمود أخاهم - 7-73#Teks ayat|Al-A'raf 7:73]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإلى مدين أخاهم - 7-85#Teks ayat|Al-A'raf 7:85]]"
 cssclasses:
   - arabic-note
 ---
@@ -157,6 +160,30 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine singular indefinite noun ; جار ومجرور`
   - Sumber: [QAC 7:105:12](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A105%3A12%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/أو تقولوا لو - 6-157#Teks ayat|Al-An'am 6:157]]
+  - Bentuk ayat: `بَيِّنَةٌ`
+  - Makna pada ayat: keterangan yang nyata
+  - Fungsi gramatikal: N – nominative feminine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative feminine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 6:157:13](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A157%3A13%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإلى ثمود أخاهم - 7-73#Teks ayat|Al-A'raf 7:73]]
+  - Bentuk ayat: `بَيِّنَةٌ`
+  - Makna pada ayat: bukti nyata
+  - Fungsi gramatikal: N – nominative feminine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative feminine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 7:73:16](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A73%3A16%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإلى مدين أخاهم - 7-85#Teks ayat|Al-A'raf 7:85]]
+  - Bentuk ayat: `بَيِّنَةٌ`
+  - Makna pada ayat: bukti nyata
+  - Fungsi gramatikal: N – nominative feminine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative feminine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 7:85:16](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A85%3A16%29)
 
 ## Pertanyaan terbuka
 

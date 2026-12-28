@@ -57,6 +57,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/إلا الذين عاهدتم - 9-4#Teks ayat|At-Tawbah 9:4]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/وإن أحد من - 9-6#Teks ayat|At-Tawbah 9:6]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/ولا تصل على - 9-84#Teks ayat|At-Tawbah 9:84]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولوطا إذ قال - 7-80#Teks ayat|Al-A'raf 7:80]]"
 cssclasses:
   - arabic-note
 ---
@@ -520,6 +521,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 9:84:4](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A84%3A4%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولوطا إذ قال - 7-80#Teks ayat|Al-A'raf 7:80]]
+  - Bentuk ayat: `أَحَدٍ`
+  - Makna pada ayat: seorang
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 7:80:11](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A80%3A11%29)
 
 ## Pertanyaan terbuka
 

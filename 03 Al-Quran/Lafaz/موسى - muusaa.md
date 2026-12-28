@@ -114,6 +114,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/واختار موسى قومه - 7-155#Teks ayat|Al-A'raf 7:155]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ومن قوم موسى - 7-159#Teks ayat|Al-A'raf 7:159]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وقطعناهم اثنتي عشرة - 7-160#Teks ayat|Al-A'raf 7:160]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ثم آتينا موسى - 6-154#Teks ayat|Al-An'am 6:154]]"
 cssclasses:
   - arabic-note
 ---
@@ -959,6 +960,13 @@ cssclasses:
   - Fungsi gramatikal: PN – genitive masculine proper noun → Musa ; اسم علم مجرور
   - Morfologi QAC: `PN – genitive masculine proper noun → Musa ; اسم علم مجرور`
   - Sumber: [QAC 7:160:8](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A160%3A8%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ثم آتينا موسى - 6-154#Teks ayat|Al-An'am 6:154]]
+  - Bentuk ayat: `مُوسَى`
+  - Makna pada ayat: Musa
+  - Fungsi gramatikal: PN – accusative masculine proper noun → Musa ; اسم علم منصوب
+  - Morfologi QAC: `PN – accusative masculine proper noun → Musa ; اسم علم منصوب`
+  - Sumber: [QAC 6:154:3](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A154%3A3%29)
 
 ## Pertanyaan terbuka
 

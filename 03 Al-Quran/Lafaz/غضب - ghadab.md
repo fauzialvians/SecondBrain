@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/إن الذين اتخذوا - 7-152#Teks ayat|Al-A'raf 7:152]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولما سكت عن - 7-154#Teks ayat|Al-A'raf 7:154]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/ومن يولهم يومئذ - 8-16#Teks ayat|Al-Anfal 8:16]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال قد وقع - 7-71#Teks ayat|Al-A'raf 7:71]]"
 cssclasses:
   - arabic-note
 ---
@@ -113,6 +114,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور`
   - Sumber: [QAC 8:16:14](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A16%3A14%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قال قد وقع - 7-71#Teks ayat|Al-A'raf 7:71]]
+  - Bentuk ayat: `وَغَضَبٌ ۖ`
+  - Makna pada ayat: dan kemurkaan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine indefinite noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine indefinite noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 7:71:8](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A71%3A8%29)
 
 ## Pertanyaan terbuka
 

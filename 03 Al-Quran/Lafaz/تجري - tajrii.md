@@ -41,6 +41,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/إن الذين آمنوا - 10-9#Teks ayat|Yunus 10:9]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/وعد الله المؤمنين - 9-72#Teks ayat|At-Tawbah 9:72]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/أعد الله لهم - 9-89#Teks ayat|At-Tawbah 9:89]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ونزعنا ما في - 7-43#Teks ayat|Al-A'raf 7:43]]"
 cssclasses:
   - arabic-note
 ---
@@ -323,6 +324,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person feminine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person feminine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 9:89:5](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A89%3A5%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ونزعنا ما في - 7-43#Teks ayat|Al-A'raf 7:43]]
+  - Bentuk ayat: `تَجْرِي`
+  - Makna pada ayat: mengalir
+  - Fungsi gramatikal: V – 3rd person feminine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person feminine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 7:43:7](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A43%3A7%29)
 
 ## Pertanyaan terbuka
 

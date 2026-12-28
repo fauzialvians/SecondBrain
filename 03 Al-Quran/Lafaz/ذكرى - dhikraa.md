@@ -24,6 +24,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/فاستجبنا له فكشفنا - 21-84#Teks ayat|Al-Anbiya 21:84]]"
   - "[[03 Al-Quran/Ayat/011 Hud/وأقم الصلاة طرفي - 11-114#Teks ayat|Hud 11:114]]"
   - "[[03 Al-Quran/Ayat/011 Hud/وكلا نقص عليك - 11-120#Teks ayat|Hud 11:120]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/كتاب أنزل إليك - 7-2#Teks ayat|Al-A'raf 7:2]]"
 cssclasses:
   - arabic-note
 ---
@@ -203,6 +204,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative feminine noun ; الواو عاطفة ; اسم مرفوع`
   - Sumber: [QAC 11:120:16](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A120%3A16%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/كتاب أنزل إليك - 7-2#Teks ayat|Al-A'raf 7:2]]
+  - Bentuk ayat: `وَذِكْرَىٰ`
+  - Makna pada ayat: dan pelajaran
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive feminine noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive feminine noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 7:2:12](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A2%3A12%29)
 
 ## Pertanyaan terbuka
 

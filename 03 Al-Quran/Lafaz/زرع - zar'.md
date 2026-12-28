@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ينبت لكم به - 16-11#Teks ayat|An-Nahl 16:11]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/وفي الأرض قطع - 13-4#Teks ayat|Ar-Ra'd 13:4]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/ربنا إني أسكنت - 14-37#Teks ayat|Ibrahim 14:37]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي أنشأ - 6-141#Teks ayat|Al-An'am 6:141]]"
 cssclasses:
   - arabic-note
 ---
@@ -96,6 +97,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 14:37:9](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A37%3A9%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي أنشأ - 6-141#Teks ayat|Al-An'am 6:141]]
+  - Bentuk ayat: `وَالزَّرْعَ`
+  - Makna pada ayat: dan tanaman-tanaman
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 6:141:9](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A141%3A9%29)
 
 ## Pertanyaan terbuka
 

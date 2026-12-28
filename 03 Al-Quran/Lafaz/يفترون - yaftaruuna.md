@@ -14,6 +14,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/هنالك تبلو كل - 10-30#Teks ayat|Yunus 10:30]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/وما ظن الذين - 10-60#Teks ayat|Yunus 10:60]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/قل إن الذين - 10-69#Teks ayat|Yunus 10:69]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وكذلك جعلنا لكل - 6-112#Teks ayat|Al-An'am 6:112]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وكذلك زين لكثير - 6-137#Teks ayat|Al-An'am 6:137]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وقالوا هذه أنعام - 6-138#Teks ayat|Al-An'am 6:138]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/هل ينظرون إلا - 7-53#Teks ayat|Al-A'raf 7:53]]"
 cssclasses:
   - arabic-note
 ---
@@ -112,6 +116,38 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 10:69:4](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A69%3A4%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وكذلك جعلنا لكل - 6-112#Teks ayat|Al-An'am 6:112]]
+  - Bentuk ayat: `يَفْتَرُونَ`
+  - Makna pada ayat: mereka mengada-adakan
+  - Fungsi gramatikal: V – 3rd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 6:112:23](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A112%3A23%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وكذلك زين لكثير - 6-137#Teks ayat|Al-An'am 6:137]]
+  - Bentuk ayat: `يَفْتَرُونَ`
+  - Makna pada ayat: mereka ada-adakan
+  - Fungsi gramatikal: V – 3rd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 6:137:20](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A137%3A20%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وقالوا هذه أنعام - 6-138#Teks ayat|Al-An'am 6:138]]
+  - Bentuk ayat: `يَفْتَرُونَ`
+  - Makna pada ayat: mereka mengada-adakan
+  - Fungsi gramatikal: V – 3rd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 6:138:26](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A138%3A26%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/هل ينظرون إلا - 7-53#Teks ayat|Al-A'raf 7:53]]
+  - Bentuk ayat: `يَفْتَرُونَ`
+  - Makna pada ayat: mereka ada-adakan
+  - Fungsi gramatikal: V – 3rd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 7:53:38](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A53%3A38%29)
 
 ## Pertanyaan terbuka
 

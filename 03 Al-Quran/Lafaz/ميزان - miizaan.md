@@ -12,6 +12,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/الله الذي أنزل - 42-17#Teks ayat|Ash-Shuraa 42:17]]"
   - "[[03 Al-Quran/Ayat/011 Hud/وإلى مدين أخاهم - 11-84#Teks ayat|Hud 11:84]]"
   - "[[03 Al-Quran/Ayat/011 Hud/ويا قوم أوفوا المكيال - 11-85#Teks ayat|Hud 11:85]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ولا تقربوا مال - 6-152#Teks ayat|Al-An'am 6:152]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإلى مدين أخاهم - 7-85#Teks ayat|Al-A'raf 7:85]]"
 cssclasses:
   - arabic-note
 ---
@@ -95,6 +97,22 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 11:85:4](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A85%3A4%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ولا تقربوا مال - 6-152#Teks ayat|Al-An'am 6:152]]
+  - Bentuk ayat: `وَالْمِيزَانَ`
+  - Makna pada ayat: dan timbangan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 6:152:14](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A152%3A14%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإلى مدين أخاهم - 7-85#Teks ayat|Al-A'raf 7:85]]
+  - Bentuk ayat: `وَالْمِيزَانَ`
+  - Makna pada ayat: dan timbangan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 7:85:21](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A85%3A21%29)
 
 ## Pertanyaan terbuka
 

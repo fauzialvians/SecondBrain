@@ -23,6 +23,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/وقال الذي اشتراه - 12-21#Teks ayat|Yusuf 12:21]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/وقال نسوة في - 12-30#Teks ayat|Yusuf 12:30]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/قال ما خطبكن - 12-51#Teks ayat|Yusuf 12:51]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فأنجيناه وأهله إلا - 7-83#Teks ayat|Al-A'raf 7:83]]"
 cssclasses:
   - arabic-note
 ---
@@ -210,6 +211,15 @@ cssclasses:
   - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
   - Sumber: [QAC 12:51:18](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A51%3A18%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فأنجيناه وأهله إلا - 7-83#Teks ayat|Al-A'raf 7:83]]
+  - Bentuk ayat: `امْرَأَتَهُ`
+  - Makna pada ayat: isterinya
+  - Fungsi gramatikal: N – accusative feminine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative feminine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 7:83:4](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A83%3A4%29)
 
 ## Pertanyaan terbuka
 

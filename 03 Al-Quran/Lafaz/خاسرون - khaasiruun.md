@@ -27,6 +27,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولما سقط في - 7-149#Teks ayat|Al-A'raf 7:149]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/من يهد الله - 7-178#Teks ayat|Al-A'raf 7:178]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/ليميز الله الخبيث - 8-37#Teks ayat|Al-Anfal 8:37]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قالا ربنا ظلمنا - 7-23#Teks ayat|Al-A'raf 7:23]]"
 cssclasses:
   - arabic-note
 ---
@@ -231,6 +232,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
   - Sumber: [QAC 8:37:18](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A37%3A18%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قالا ربنا ظلمنا - 7-23#Teks ayat|Al-A'raf 7:23]]
+  - Bentuk ayat: `الْخَاسِرِينَ`
+  - Makna pada ayat: orang-orang yang rugi
+  - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 7:23:12](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A23%3A12%29)
 
 ## Pertanyaan terbuka
 

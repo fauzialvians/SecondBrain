@@ -94,6 +94,19 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/سأصرف عن آياتي - 7-146#Teks ayat|Al-A'raf 7:146]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فبدل الذين ظلموا - 7-162#Teks ayat|Al-A'raf 7:162]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/وإذ يعدكم الله - 8-7#Teks ayat|Al-Anfal 8:7]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/أفغير الله أبتغي - 6-114#Teks ayat|Al-An'am 6:114]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وما لكم ألا - 6-119#Teks ayat|Al-An'am 6:119]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قد خسر الذين - 6-140#Teks ayat|Al-An'am 6:140]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي أنشأ - 6-141#Teks ayat|Al-An'am 6:141]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ومن الإبل اثنين - 6-144#Teks ayat|Al-An'am 6:144]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل لا أجد - 6-145#Teks ayat|Al-An'am 6:145]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل أغير الله - 6-164#Teks ayat|Al-An'am 6:164]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قل إنما حرم - 7-33#Teks ayat|Al-A'raf 7:33]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/هل ينظرون إلا - 7-53#Teks ayat|Al-A'raf 7:53]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/لقد أرسلنا نوحا - 7-59#Teks ayat|Al-A'raf 7:59]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإلى عاد أخاهم - 7-65#Teks ayat|Al-A'raf 7:65]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإلى ثمود أخاهم - 7-73#Teks ayat|Al-A'raf 7:73]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإلى مدين أخاهم - 7-85#Teks ayat|Al-A'raf 7:85]]"
 cssclasses:
   - arabic-note
 ---
@@ -805,6 +818,128 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 8:7:10](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A7%3A10%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/أفغير الله أبتغي - 6-114#Teks ayat|Al-An'am 6:114]]
+  - Bentuk ayat: `أَفَغَيْرَ`
+  - Makna pada ayat: apakah selain
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; N – accusative masculine noun ; الهمزة همزة استفهام ; الفاء زائدة ; اسم منصوب
+  - Imbuhan: `أَ` (segmen QAC INTG), `فَ` (segmen QAC SUP)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; N – accusative masculine noun ; الهمزة همزة استفهام ; الفاء زائدة ; اسم منصوب`
+  - Sumber: [QAC 6:114:1](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A114%3A1%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وما لكم ألا - 6-119#Teks ayat|Al-An'am 6:119]]
+  - Bentuk ayat: `بِغَيْرِ`
+  - Makna pada ayat: dengan tidak/tanpa
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 6:119:24](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A119%3A24%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قد خسر الذين - 6-140#Teks ayat|Al-An'am 6:140]]
+  - Bentuk ayat: `بِغَيْرِ`
+  - Makna pada ayat: dengan tidak
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 6:140:7](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A140%3A7%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي أنشأ - 6-141#Teks ayat|Al-An'am 6:141]]
+  - Bentuk ayat: `وَغَيْرَ`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 6:141:6](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A141%3A6%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي أنشأ - 6-141#Teks ayat|Al-An'am 6:141]]
+  - Bentuk ayat: `وَغَيْرَ`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 6:141:15](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A141%3A15%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ومن الإبل اثنين - 6-144#Teks ayat|Al-An'am 6:144]]
+  - Bentuk ayat: `بِغَيْرِ`
+  - Makna pada ayat: dengan tidak/tanpa
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 6:144:33](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A144%3A33%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل لا أجد - 6-145#Teks ayat|Al-An'am 6:145]]
+  - Bentuk ayat: `لِغَيْرِ`
+  - Makna pada ayat: bagi selain
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 6:145:27](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A145%3A27%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل لا أجد - 6-145#Teks ayat|Al-An'am 6:145]]
+  - Bentuk ayat: `غَيْرَ`
+  - Makna pada ayat: tidak/bukan
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 6:145:32](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A145%3A32%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل أغير الله - 6-164#Teks ayat|Al-An'am 6:164]]
+  - Bentuk ayat: `أَغَيْرَ`
+  - Makna pada ayat: apakah selain
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; N – accusative masculine noun ; الهمزة همزة استفهام ; اسم منصوب
+  - Imbuhan: `أَ` (segmen QAC INTG)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; N – accusative masculine noun ; الهمزة همزة استفهام ; اسم منصوب`
+  - Sumber: [QAC 6:164:2](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A164%3A2%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قل إنما حرم - 7-33#Teks ayat|Al-A'raf 7:33]]
+  - Bentuk ayat: `بِغَيْرِ`
+  - Makna pada ayat: dengan tanpa (alasan)
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 7:33:13](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A33%3A13%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/هل ينظرون إلا - 7-53#Teks ayat|Al-A'raf 7:53]]
+  - Bentuk ayat: `غَيْرَ`
+  - Makna pada ayat: selain
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 7:53:27](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A53%3A27%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/لقد أرسلنا نوحا - 7-59#Teks ayat|Al-A'raf 7:59]]
+  - Bentuk ayat: `غَيْرُهُ`
+  - Makna pada ayat: selain Dia
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 7:59:14](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A59%3A14%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإلى عاد أخاهم - 7-65#Teks ayat|Al-A'raf 7:65]]
+  - Bentuk ayat: `غَيْرُهُ ۚ`
+  - Makna pada ayat: selain Dia
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 7:65:13](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A65%3A13%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإلى ثمود أخاهم - 7-73#Teks ayat|Al-A'raf 7:73]]
+  - Bentuk ayat: `غَيْرُهُ ۖ`
+  - Makna pada ayat: selain Dia
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 7:73:13](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A73%3A13%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإلى مدين أخاهم - 7-85#Teks ayat|Al-A'raf 7:85]]
+  - Bentuk ayat: `غَيْرُهُ ۖ`
+  - Makna pada ayat: selain Dia
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 7:85:13](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A85%3A13%29)
 
 ## Pertanyaan terbuka
 

@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/والذين آتيناهم الكتاب - 13-36#Teks ayat|Ar-Ra'd 13:36]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/فإن توليتم فما - 10-72#Teks ayat|Yunus 10:72]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/قل يا أيها الناس - 10-104#Teks ayat|Yunus 10:104]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/لا شريك له - 6-163#Teks ayat|Al-An'am 6:163]]"
 cssclasses:
   - arabic-note
 ---
@@ -111,6 +112,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `تُ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person singular passive perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض مبني للمجهول والتاء ضمير متصل في محل رفع نائب فاعل`
   - Sumber: [QAC 10:104:22](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A104%3A22%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/لا شريك له - 6-163#Teks ayat|Al-An'am 6:163]]
+  - Bentuk ayat: `أُمِرْتُ`
+  - Makna pada ayat: aku diperintahkan
+  - Fungsi gramatikal: V – 1st person singular passive perfect verb ; PRON – subject pronoun ; فعل ماض مبني للمجهول والتاء ضمير متصل في محل رفع نائب فاعل
+  - Imbuhan: `تُ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person singular passive perfect verb ; PRON – subject pronoun ; فعل ماض مبني للمجهول والتاء ضمير متصل في محل رفع نائب فاعل`
+  - Sumber: [QAC 6:163:5](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A163%3A5%29)
 
 ## Pertanyaan terbuka
 

@@ -28,6 +28,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/شاكرا لأنعمه اجتباه - 16-121#Teks ayat|An-Nahl 16:121]]"
   - "[[03 Al-Quran/Ayat/011 Hud/إني توكلت على - 11-56#Teks ayat|Hud 11:56]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/والله يدعو إلى - 10-25#Teks ayat|Yunus 10:25]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وهذا صراط ربك - 6-126#Teks ayat|Al-An'am 6:126]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وأن هذا صراطي - 6-153#Teks ayat|Al-An'am 6:153]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل إنني هداني - 6-161#Teks ayat|Al-An'am 6:161]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال فبما أغويتني - 7-16#Teks ayat|Al-A'raf 7:16]]"
 cssclasses:
   - arabic-note
 ---
@@ -239,6 +243,38 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite (form X) active participle ; اسم مجرور`
   - Sumber: [QAC 10:25:11](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A25%3A11%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وهذا صراط ربك - 6-126#Teks ayat|Al-An'am 6:126]]
+  - Bentuk ayat: `مُسْتَقِيمًا ۗ`
+  - Makna pada ayat: yang lurus
+  - Fungsi gramatikal: N – accusative masculine indefinite (form X) active participle ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite (form X) active participle ; اسم منصوب`
+  - Sumber: [QAC 6:126:4](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A126%3A4%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وأن هذا صراطي - 6-153#Teks ayat|Al-An'am 6:153]]
+  - Bentuk ayat: `مُسْتَقِيمًا`
+  - Makna pada ayat: yang lurus
+  - Fungsi gramatikal: N – accusative masculine indefinite (form X) active participle ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite (form X) active participle ; اسم منصوب`
+  - Sumber: [QAC 6:153:4](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A153%3A4%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل إنني هداني - 6-161#Teks ayat|Al-An'am 6:161]]
+  - Bentuk ayat: `مُّسْتَقِيمٍ`
+  - Makna pada ayat: yang lurus
+  - Fungsi gramatikal: ADJ – genitive masculine indefinite (form X) active participle ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive masculine indefinite (form X) active participle ; صفة مجرورة`
+  - Sumber: [QAC 6:161:7](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A161%3A7%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قال فبما أغويتني - 7-16#Teks ayat|Al-A'raf 7:16]]
+  - Bentuk ayat: `الْمُسْتَقِيمَ`
+  - Makna pada ayat: yang lurus
+  - Fungsi gramatikal: ADJ – accusative masculine (form X) active participle ; صفة منصوبة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – accusative masculine (form X) active participle ; صفة منصوبة`
+  - Sumber: [QAC 7:16:7](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A16%3A7%29)
 
 ## Pertanyaan terbuka
 

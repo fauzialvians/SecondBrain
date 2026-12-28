@@ -1198,6 +1198,55 @@ occurrences:
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/ليميز الله الخبيث - 8-37#Teks ayat|Al-Anfal 8:37]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/وقاتلوهم حتى لا - 8-39#Teks ayat|Al-Anfal 8:39]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/وإن تولوا فاعلموا - 8-40#Teks ayat|Al-Anfal 8:40]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ولو أننا نزلنا - 6-111#Teks ayat|Al-An'am 6:111]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/أفغير الله أبتغي - 6-114#Teks ayat|Al-An'am 6:114]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وإن تطع أكثر - 6-116#Teks ayat|Al-An'am 6:116]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/فكلوا مما ذكر - 6-118#Teks ayat|Al-An'am 6:118]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وما لكم ألا - 6-119#Teks ayat|Al-An'am 6:119]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ولا تأكلوا مما - 6-121#Teks ayat|Al-An'am 6:121]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وإذا جاءتهم آية - 6-124#Teks ayat|Al-An'am 6:124]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/فمن يرد الله - 6-125#Teks ayat|Al-An'am 6:125]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ويوم يحشرهم جميعا - 6-128#Teks ayat|Al-An'am 6:128]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وجعلوا لله مما - 6-136#Teks ayat|Al-An'am 6:136]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وكذلك زين لكثير - 6-137#Teks ayat|Al-An'am 6:137]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وقالوا هذه أنعام - 6-138#Teks ayat|Al-An'am 6:138]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قد خسر الذين - 6-140#Teks ayat|Al-An'am 6:140]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ومن الأنعام حمولة - 6-142#Teks ayat|Al-An'am 6:142]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ومن الإبل اثنين - 6-144#Teks ayat|Al-An'am 6:144]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل لا أجد - 6-145#Teks ayat|Al-An'am 6:145]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/سيقول الذين أشركوا - 6-148#Teks ayat|Al-An'am 6:148]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل فلله الحجة - 6-149#Teks ayat|Al-An'am 6:149]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل هلم شهداءكم - 6-150#Teks ayat|Al-An'am 6:150]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل تعالوا أتل - 6-151#Teks ayat|Al-An'am 6:151]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ولا تقربوا مال - 6-152#Teks ayat|Al-An'am 6:152]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/أو تقولوا لو - 6-157#Teks ayat|Al-An'am 6:157]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/إن الذين فرقوا - 6-159#Teks ayat|Al-An'am 6:159]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل إن صلاتي - 6-162#Teks ayat|Al-An'am 6:162]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل أغير الله - 6-164#Teks ayat|Al-An'am 6:164]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/يا بني آدم قد - 7-26#Teks ayat|Al-A'raf 7:26]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإذا فعلوا فاحشة - 7-28#Teks ayat|Al-A'raf 7:28]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فريقا هدى وفريقا - 7-30#Teks ayat|Al-A'raf 7:30]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قل من حرم - 7-32#Teks ayat|Al-A'raf 7:32]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قل إنما حرم - 7-33#Teks ayat|Al-A'raf 7:33]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فمن أظلم ممن - 7-37#Teks ayat|Al-A'raf 7:37]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ونزعنا ما في - 7-43#Teks ayat|Al-A'raf 7:43]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ونادى أصحاب الجنة - 7-44#Teks ayat|Al-A'raf 7:44]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/الذين يصدون عن - 7-45#Teks ayat|Al-A'raf 7:45]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/أهؤلاء الذين أقسمتم - 7-49#Teks ayat|Al-A'raf 7:49]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ونادى أصحاب النار - 7-50#Teks ayat|Al-A'raf 7:50]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/إن ربكم الله - 7-54#Teks ayat|Al-A'raf 7:54]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولا تفسدوا في - 7-56#Teks ayat|Al-A'raf 7:56]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/لقد أرسلنا نوحا - 7-59#Teks ayat|Al-A'raf 7:59]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/أبلغكم رسالات ربي - 7-62#Teks ayat|Al-A'raf 7:62]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإلى عاد أخاهم - 7-65#Teks ayat|Al-A'raf 7:65]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/أوعجبتم أن جاءكم - 7-69#Teks ayat|Al-A'raf 7:69]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قالوا أجئتنا لنعبد - 7-70#Teks ayat|Al-A'raf 7:70]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال قد وقع - 7-71#Teks ayat|Al-A'raf 7:71]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإلى ثمود أخاهم - 7-73#Teks ayat|Al-A'raf 7:73]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/واذكروا إذ جعلكم - 7-74#Teks ayat|Al-A'raf 7:74]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإلى مدين أخاهم - 7-85#Teks ayat|Al-A'raf 7:85]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولا تقعدوا بكل - 7-86#Teks ayat|Al-A'raf 7:86]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإن كان طائفة - 7-87#Teks ayat|Al-A'raf 7:87]]"
 cssclasses:
   - arabic-note
 ---
@@ -13399,6 +13448,483 @@ cssclasses:
   - Fungsi gramatikal: PN – accusative proper noun → Allah ; لفظ الجلالة منصوب
   - Morfologi QAC: `PN – accusative proper noun → Allah ; لفظ الجلالة منصوب`
   - Sumber: [QAC 8:40:5](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A40%3A5%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ولو أننا نزلنا - 6-111#Teks ayat|Al-An'am 6:111]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 6:111:19](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A111%3A19%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/أفغير الله أبتغي - 6-114#Teks ayat|Al-An'am 6:114]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 6:114:2](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A114%3A2%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وإن تطع أكثر - 6-116#Teks ayat|Al-An'am 6:116]]
+  - Bentuk ayat: `اللَّهِ ۚ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 6:116:10](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A116%3A10%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/فكلوا مما ذكر - 6-118#Teks ayat|Al-An'am 6:118]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 6:118:5](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A118%3A5%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وما لكم ألا - 6-119#Teks ayat|Al-An'am 6:119]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 6:119:8](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A119%3A8%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ولا تأكلوا مما - 6-121#Teks ayat|Al-An'am 6:121]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 6:121:7](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A121%3A7%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وإذا جاءتهم آية - 6-124#Teks ayat|Al-An'am 6:124]]
+  - Bentuk ayat: `اللَّهِ ۘ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 6:124:13](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A124%3A13%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وإذا جاءتهم آية - 6-124#Teks ayat|Al-An'am 6:124]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 6:124:14](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A124%3A14%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وإذا جاءتهم آية - 6-124#Teks ayat|Al-An'am 6:124]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 6:124:24](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A124%3A24%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/فمن يرد الله - 6-125#Teks ayat|Al-An'am 6:125]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 6:125:3](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A125%3A3%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/فمن يرد الله - 6-125#Teks ayat|Al-An'am 6:125]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 6:125:23](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A125%3A23%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ويوم يحشرهم جميعا - 6-128#Teks ayat|Al-An'am 6:128]]
+  - Bentuk ayat: `اللَّهُ ۗ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 6:128:31](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A128%3A31%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وجعلوا لله مما - 6-136#Teks ayat|Al-An'am 6:136]]
+  - Bentuk ayat: `لِلَّهِ`
+  - Makna pada ayat: untuk Allah
+  - Fungsi gramatikal: P – prefixed preposition lām ; PN – genitive proper noun → Allah ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PN – genitive proper noun → Allah ; جار ومجرور`
+  - Sumber: [QAC 6:136:2](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A136%3A2%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وجعلوا لله مما - 6-136#Teks ayat|Al-An'am 6:136]]
+  - Bentuk ayat: `لِلَّهِ`
+  - Makna pada ayat: untuk Allah
+  - Fungsi gramatikal: P – prefixed preposition lām ; PN – genitive proper noun → Allah ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PN – genitive proper noun → Allah ; جار ومجرور`
+  - Sumber: [QAC 6:136:11](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A136%3A11%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وجعلوا لله مما - 6-136#Teks ayat|Al-An'am 6:136]]
+  - Bentuk ayat: `اللَّهِ ۖ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 6:136:21](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A136%3A21%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وجعلوا لله مما - 6-136#Teks ayat|Al-An'am 6:136]]
+  - Bentuk ayat: `لِلَّهِ`
+  - Makna pada ayat: untuk Allah
+  - Fungsi gramatikal: P – prefixed preposition lām ; PN – genitive proper noun → Allah ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PN – genitive proper noun → Allah ; جار ومجرور`
+  - Sumber: [QAC 6:136:24](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A136%3A24%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وكذلك زين لكثير - 6-137#Teks ayat|Al-An'am 6:137]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 6:137:15](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A137%3A15%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وقالوا هذه أنعام - 6-138#Teks ayat|Al-An'am 6:138]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 6:138:19](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A138%3A19%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قد خسر الذين - 6-140#Teks ayat|Al-An'am 6:140]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 6:140:12](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A140%3A12%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قد خسر الذين - 6-140#Teks ayat|Al-An'am 6:140]]
+  - Bentuk ayat: `اللَّهِ ۚ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 6:140:15](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A140%3A15%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ومن الأنعام حمولة - 6-142#Teks ayat|Al-An'am 6:142]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 6:142:8](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A142%3A8%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ومن الإبل اثنين - 6-144#Teks ayat|Al-An'am 6:144]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 6:144:22](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A144%3A22%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ومن الإبل اثنين - 6-144#Teks ayat|Al-An'am 6:144]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 6:144:29](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A144%3A29%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ومن الإبل اثنين - 6-144#Teks ayat|Al-An'am 6:144]]
+  - Bentuk ayat: `اللَّهَ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – accusative proper noun → Allah ; لفظ الجلالة منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Allah ; لفظ الجلالة منصوب`
+  - Sumber: [QAC 6:144:36](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A144%3A36%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل لا أجد - 6-145#Teks ayat|Al-An'am 6:145]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 6:145:28](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A145%3A28%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/سيقول الذين أشركوا - 6-148#Teks ayat|Al-An'am 6:148]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 6:148:6](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A148%3A6%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل فلله الحجة - 6-149#Teks ayat|Al-An'am 6:149]]
+  - Bentuk ayat: `فَلِلَّهِ`
+  - Makna pada ayat: maka bagi Allah
+  - Fungsi gramatikal: SUP – prefixed supplemental particle ; P – prefixed preposition lām ; PN – genitive proper noun → Allah ; الفاء زائدة ; جار ومجرور
+  - Imbuhan: `فَ` (segmen QAC SUP), `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `SUP – prefixed supplemental particle ; P – prefixed preposition lām ; PN – genitive proper noun → Allah ; الفاء زائدة ; جار ومجرور`
+  - Sumber: [QAC 6:149:2](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A149%3A2%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل هلم شهداءكم - 6-150#Teks ayat|Al-An'am 6:150]]
+  - Bentuk ayat: `اللَّهَ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – accusative proper noun → Allah ; لفظ الجلالة منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Allah ; لفظ الجلالة منصوب`
+  - Sumber: [QAC 6:150:7](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A150%3A7%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل تعالوا أتل - 6-151#Teks ayat|Al-An'am 6:151]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 6:151:35](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A151%3A35%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ولا تقربوا مال - 6-152#Teks ayat|Al-An'am 6:152]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 6:152:29](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A152%3A29%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/أو تقولوا لو - 6-157#Teks ayat|Al-An'am 6:157]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 6:157:23](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A157%3A23%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/إن الذين فرقوا - 6-159#Teks ayat|Al-An'am 6:159]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 6:159:14](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A159%3A14%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل إن صلاتي - 6-162#Teks ayat|Al-An'am 6:162]]
+  - Bentuk ayat: `لِلَّهِ`
+  - Makna pada ayat: untuk Allah
+  - Fungsi gramatikal: P – prefixed preposition lām ; PN – genitive proper noun → Allah ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PN – genitive proper noun → Allah ; جار ومجرور`
+  - Sumber: [QAC 6:162:7](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A162%3A7%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل أغير الله - 6-164#Teks ayat|Al-An'am 6:164]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 6:164:3](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A164%3A3%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/يا بني آدم قد - 7-26#Teks ayat|Al-A'raf 7:26]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 7:26:17](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A26%3A17%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإذا فعلوا فاحشة - 7-28#Teks ayat|Al-A'raf 7:28]]
+  - Bentuk ayat: `وَاللَّهُ`
+  - Makna pada ayat: dan Allah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; PN – nominative proper noun → Allah ; الواو استئنافية ; لفظ الجلالة مرفوع
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; PN – nominative proper noun → Allah ; الواو استئنافية ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 7:28:8](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A28%3A8%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإذا فعلوا فاحشة - 7-28#Teks ayat|Al-A'raf 7:28]]
+  - Bentuk ayat: `اللَّهَ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – accusative proper noun → Allah ; لفظ الجلالة منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Allah ; لفظ الجلالة منصوب`
+  - Sumber: [QAC 7:28:13](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A28%3A13%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإذا فعلوا فاحشة - 7-28#Teks ayat|Al-A'raf 7:28]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 7:28:19](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A28%3A19%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فريقا هدى وفريقا - 7-30#Teks ayat|Al-A'raf 7:30]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 7:30:13](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A30%3A13%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قل من حرم - 7-32#Teks ayat|Al-A'raf 7:32]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 7:32:5](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A32%3A5%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قل إنما حرم - 7-33#Teks ayat|Al-A'raf 7:33]]
+  - Bentuk ayat: `بِاللَّهِ`
+  - Makna pada ayat: dengan Allah
+  - Fungsi gramatikal: P – prefixed preposition bi ; PN – genitive proper noun → Allah ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PN – genitive proper noun → Allah ; جار ومجرور`
+  - Sumber: [QAC 7:33:17](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A33%3A17%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قل إنما حرم - 7-33#Teks ayat|Al-A'raf 7:33]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 7:33:26](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A33%3A26%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فمن أظلم ممن - 7-37#Teks ayat|Al-A'raf 7:37]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 7:37:6](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A37%3A6%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فمن أظلم ممن - 7-37#Teks ayat|Al-A'raf 7:37]]
+  - Bentuk ayat: `اللَّهِ ۖ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 7:37:28](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A37%3A28%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ونزعنا ما في - 7-43#Teks ayat|Al-A'raf 7:43]]
+  - Bentuk ayat: `لِلَّهِ`
+  - Makna pada ayat: bagi Allah
+  - Fungsi gramatikal: P – prefixed preposition lām ; PN – genitive proper noun → Allah ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PN – genitive proper noun → Allah ; جار ومجرور`
+  - Sumber: [QAC 7:43:13](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A43%3A13%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ونزعنا ما في - 7-43#Teks ayat|Al-A'raf 7:43]]
+  - Bentuk ayat: `اللَّهُ ۖ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 7:43:23](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A43%3A23%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ونادى أصحاب الجنة - 7-44#Teks ayat|Al-A'raf 7:44]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 7:44:26](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A44%3A26%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/الذين يصدون عن - 7-45#Teks ayat|Al-A'raf 7:45]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 7:45:5](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A45%3A5%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/أهؤلاء الذين أقسمتم - 7-49#Teks ayat|Al-A'raf 7:49]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 7:49:6](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A49%3A6%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ونادى أصحاب النار - 7-50#Teks ayat|Al-A'raf 7:50]]
+  - Bentuk ayat: `اللَّهُ ۚ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 7:50:14](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A50%3A14%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ونادى أصحاب النار - 7-50#Teks ayat|Al-A'raf 7:50]]
+  - Bentuk ayat: `اللَّهَ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – accusative proper noun → Allah ; لفظ الجلالة منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Allah ; لفظ الجلالة منصوب`
+  - Sumber: [QAC 7:50:17](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A50%3A17%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/إن ربكم الله - 7-54#Teks ayat|Al-A'raf 7:54]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 7:54:3](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A54%3A3%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/إن ربكم الله - 7-54#Teks ayat|Al-A'raf 7:54]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 7:54:30](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A54%3A30%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولا تفسدوا في - 7-56#Teks ayat|Al-A'raf 7:56]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 7:56:12](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A56%3A12%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/لقد أرسلنا نوحا - 7-59#Teks ayat|Al-A'raf 7:59]]
+  - Bentuk ayat: `اللَّهَ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – accusative proper noun → Allah ; لفظ الجلالة منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Allah ; لفظ الجلالة منصوب`
+  - Sumber: [QAC 7:59:9](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A59%3A9%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/أبلغكم رسالات ربي - 7-62#Teks ayat|Al-A'raf 7:62]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 7:62:8](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A62%3A8%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإلى عاد أخاهم - 7-65#Teks ayat|Al-A'raf 7:65]]
+  - Bentuk ayat: `اللَّهَ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – accusative proper noun → Allah ; لفظ الجلالة منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Allah ; لفظ الجلالة منصوب`
+  - Sumber: [QAC 7:65:8](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A65%3A8%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/أوعجبتم أن جاءكم - 7-69#Teks ayat|Al-A'raf 7:69]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 7:69:25](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A69%3A25%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قالوا أجئتنا لنعبد - 7-70#Teks ayat|Al-A'raf 7:70]]
+  - Bentuk ayat: `اللَّهَ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – accusative proper noun → Allah ; لفظ الجلالة منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Allah ; لفظ الجلالة منصوب`
+  - Sumber: [QAC 7:70:4](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A70%3A4%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قال قد وقع - 7-71#Teks ayat|Al-A'raf 7:71]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 7:71:17](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A71%3A17%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإلى ثمود أخاهم - 7-73#Teks ayat|Al-A'raf 7:73]]
+  - Bentuk ayat: `اللَّهَ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – accusative proper noun → Allah ; لفظ الجلالة منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Allah ; لفظ الجلالة منصوب`
+  - Sumber: [QAC 7:73:8](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A73%3A8%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإلى ثمود أخاهم - 7-73#Teks ayat|Al-A'raf 7:73]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 7:73:21](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A73%3A21%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإلى ثمود أخاهم - 7-73#Teks ayat|Al-A'raf 7:73]]
+  - Bentuk ayat: `اللَّهِ ۖ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 7:73:28](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A73%3A28%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/واذكروا إذ جعلكم - 7-74#Teks ayat|Al-A'raf 7:74]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 7:74:20](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A74%3A20%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإلى مدين أخاهم - 7-85#Teks ayat|Al-A'raf 7:85]]
+  - Bentuk ayat: `اللَّهَ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – accusative proper noun → Allah ; لفظ الجلالة منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Allah ; لفظ الجلالة منصوب`
+  - Sumber: [QAC 7:85:8](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A85%3A8%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولا تقعدوا بكل - 7-86#Teks ayat|Al-A'raf 7:86]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 7:86:9](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A86%3A9%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإن كان طائفة - 7-87#Teks ayat|Al-A'raf 7:87]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 7:87:15](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A87%3A15%29)
 
 ## Pertanyaan terbuka
 

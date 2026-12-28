@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/قالوا ربنا من - 38-61#Teks ayat|Sad 38:61]]"
   - "[[03 Al-Quran/Ayat/034 Saba/وما أموالكم ولا - 34-37#Teks ayat|Saba 34:37]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/إذا لأذقناك ضعف - 17-75#Teks ayat|Al-Isra 17:75]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال ادخلوا في - 7-38#Teks ayat|Al-A'raf 7:38]]"
 cssclasses:
   - arabic-note
 ---
@@ -65,6 +66,22 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine singular noun ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 17:75:5](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A75%3A5%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قال ادخلوا في - 7-38#Teks ayat|Al-A'raf 7:38]]
+  - Bentuk ayat: `ضِعْفًا`
+  - Makna pada ayat: berlipat ganda
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 7:38:32](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A38%3A32%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قال ادخلوا في - 7-38#Teks ayat|Al-A'raf 7:38]]
+  - Bentuk ayat: `ضِعْفٌ`
+  - Makna pada ayat: berlipat ganda
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 7:38:37](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A38%3A37%29)
 
 ## Pertanyaan terbuka
 

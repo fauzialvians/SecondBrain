@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ثم خلقنا النطفة - 23-14#Teks ayat|Al-Mu'minun 23:14]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/تبارك الذي نزل - 25-1#Teks ayat|Al-Furqan 25:1]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/تبارك الذي إن - 25-10#Teks ayat|Al-Furqan 25:10]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/إن ربكم الله - 7-54#Teks ayat|Al-A'raf 7:54]]"
 cssclasses:
   - arabic-note
 ---
@@ -99,6 +100,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form VI) perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular (form VI) perfect verb ; فعل ماض`
   - Sumber: [QAC 25:10:1](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A10%3A1%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/إن ربكم الله - 7-54#Teks ayat|Al-A'raf 7:54]]
+  - Bentuk ayat: `تَبَارَكَ`
+  - Makna pada ayat: Maha Suci/Berkah
+  - Fungsi gramatikal: V – 3rd person masculine singular (form VI) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form VI) perfect verb ; فعل ماض`
+  - Sumber: [QAC 7:54:29](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A54%3A29%29)
 
 ## Pertanyaan terbuka
 

@@ -38,6 +38,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/وألف بين قلوبهم - 8-63#Teks ayat|Al-Anfal 8:63]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قل يا أيها الناس - 7-158#Teks ayat|Al-A'raf 7:158]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/ليميز الله الخبيث - 8-37#Teks ayat|Al-Anfal 8:37]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ويوم يحشرهم جميعا - 6-128#Teks ayat|Al-An'am 6:128]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال ادخلوا في - 7-38#Teks ayat|Al-A'raf 7:38]]"
 cssclasses:
   - arabic-note
 ---
@@ -346,6 +348,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 8:37:12](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A37%3A12%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ويوم يحشرهم جميعا - 6-128#Teks ayat|Al-An'am 6:128]]
+  - Bentuk ayat: `جَمِيعًا`
+  - Makna pada ayat: semuanya
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 6:128:3](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A128%3A3%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قال ادخلوا في - 7-38#Teks ayat|Al-A'raf 7:38]]
+  - Bentuk ayat: `جَمِيعًا`
+  - Makna pada ayat: semuanya
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 7:38:23](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A38%3A23%29)
 
 ## Pertanyaan terbuka
 

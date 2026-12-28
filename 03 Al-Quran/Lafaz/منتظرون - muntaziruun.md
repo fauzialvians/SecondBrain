@@ -9,6 +9,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/وانتظروا إنا منتظرون - 11-122#Teks ayat|Hud 11:122]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/ويقولون لولا أنزل - 10-20#Teks ayat|Yunus 10:20]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/فهل ينتظرون إلا - 10-102#Teks ayat|Yunus 10:102]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/هل ينظرون إلا - 6-158#Teks ayat|Al-An'am 6:158]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال قد وقع - 7-71#Teks ayat|Al-A'raf 7:71]]"
 cssclasses:
   - arabic-note
 ---
@@ -65,6 +67,21 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural (form VIII) active participle ; اسم مجرور`
   - Sumber: [QAC 10:102:15](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A102%3A15%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/هل ينظرون إلا - 6-158#Teks ayat|Al-An'am 6:158]]
+  - Bentuk ayat: `مُنتَظِرُونَ`
+  - Makna pada ayat: orang-orang yang menunggu
+  - Fungsi gramatikal: N – nominative masculine plural (form VIII) active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural (form VIII) active participle ; اسم مرفوع`
+  - Sumber: [QAC 6:158:37](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A158%3A37%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قال قد وقع - 7-71#Teks ayat|Al-A'raf 7:71]]
+  - Bentuk ayat: `الْمُنتَظِرِينَ`
+  - Makna pada ayat: orang-orang yang menunggu
+  - Fungsi gramatikal: N – genitive masculine plural (form VIII) active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural (form VIII) active participle ; اسم مجرور`
+  - Sumber: [QAC 7:71:25](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A71%3A25%29)
 
 ## Pertanyaan terbuka
 

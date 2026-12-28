@@ -7,6 +7,9 @@ meaning: "kamu mengikuti"
 occurrences:
   - "[[03 Al-Quran/Ayat/048 Al-Fath/سيقول المخلفون إذا - 48-15#Teks ayat|Al-Fath 48:15]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/يا أيها الذين آمنوا - 24-21#Teks ayat|An-Nur 24:21]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ومن الأنعام حمولة - 6-142#Teks ayat|Al-An'am 6:142]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وأن هذا صراطي - 6-153#Teks ayat|Al-An'am 6:153]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/اتبعوا ما أنزل - 7-3#Teks ayat|Al-A'raf 7:3]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +53,30 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural (form VIII) imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 24:21:5](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A21%3A5%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ومن الأنعام حمولة - 6-142#Teks ayat|Al-An'am 6:142]]
+  - Bentuk ayat: `تَتَّبِعُوا`
+  - Makna pada ayat: kamu mengikuti
+  - Fungsi gramatikal: V – 2nd person masculine plural (form VIII) imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural (form VIII) imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 6:142:10](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A142%3A10%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وأن هذا صراطي - 6-153#Teks ayat|Al-An'am 6:153]]
+  - Bentuk ayat: `تَتَّبِعُوا`
+  - Makna pada ayat: kamu mengikuti
+  - Fungsi gramatikal: V – 2nd person masculine plural (form VIII) imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural (form VIII) imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 6:153:7](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A153%3A7%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/اتبعوا ما أنزل - 7-3#Teks ayat|Al-A'raf 7:3]]
+  - Bentuk ayat: `تَتَّبِعُوا`
+  - Makna pada ayat: kamu mengikuti
+  - Fungsi gramatikal: V – 2nd person masculine plural (form VIII) imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural (form VIII) imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 7:3:8](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A3%3A8%29)
 
 ## Pertanyaan terbuka
 

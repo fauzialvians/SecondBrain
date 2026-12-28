@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وما أظن الساعة - 18-36#Teks ayat|Al-Kahf 18:36]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/ولما فصلت العير - 12-94#Teks ayat|Yusuf 12:94]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/ولا على الذين - 9-92#Teks ayat|At-Tawbah 9:92]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل لا أجد - 6-145#Teks ayat|Al-An'am 6:145]]"
 cssclasses:
   - arabic-note
 ---
@@ -76,6 +77,13 @@ cssclasses:
   - Fungsi gramatikal: V – 1st person singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 1st person singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 9:92:10](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A92%3A10%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل لا أجد - 6-145#Teks ayat|Al-An'am 6:145]]
+  - Bentuk ayat: `أَجِدُ`
+  - Makna pada ayat: aku mendapati
+  - Fungsi gramatikal: V – 1st person singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 1st person singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 6:145:3](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A145%3A3%29)
 
 ## Pertanyaan terbuka
 

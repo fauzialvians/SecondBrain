@@ -19,6 +19,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/014 Ibrahim/ليجزي الله كل - 14-51#Teks ayat|Ibrahim 14:51]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/ولا ينفقون نفقة - 9-121#Teks ayat|At-Tawbah 9:121]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/إليه مرجعكم جميعا - 10-4#Teks ayat|Yunus 10:4]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وقالوا هذه أنعام - 6-138#Teks ayat|Al-An'am 6:138]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وقالوا ما في - 6-139#Teks ayat|Al-An'am 6:139]]"
 cssclasses:
   - arabic-note
 ---
@@ -167,6 +169,24 @@ cssclasses:
   - Imbuhan: `لِ` (segmen QAC PRP)
   - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 3rd person masculine singular imperfect verb, subjunctive mood ; اللام لام التعليل ; فعل مضارع منصوب`
   - Sumber: [QAC 10:4:12](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A4%3A12%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وقالوا هذه أنعام - 6-138#Teks ayat|Al-An'am 6:138]]
+  - Bentuk ayat: `سَيَجْزِيهِم`
+  - Makna pada ayat: kelak (Allah) akan memberi balasan mereka
+  - Fungsi gramatikal: FUT – prefixed future particle sa ; V – 3rd person masculine singular imperfect verb ; PRON – 3rd person masculine plural object pronoun ; حرف استقبال ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `سَ` (segmen QAC FUT), `هِم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `FUT – prefixed future particle sa ; V – 3rd person masculine singular imperfect verb ; PRON – 3rd person masculine plural object pronoun ; حرف استقبال ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 6:138:23](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A138%3A23%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وقالوا ما في - 6-139#Teks ayat|Al-An'am 6:139]]
+  - Bentuk ayat: `سَيَجْزِيهِمْ`
+  - Makna pada ayat: kelak (Allah) akan membalas mereka
+  - Fungsi gramatikal: FUT – prefixed future particle sa ; V – 3rd person masculine singular imperfect verb ; PRON – 3rd person masculine plural object pronoun ; حرف استقبال ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `سَ` (segmen QAC FUT), `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `FUT – prefixed future particle sa ; V – 3rd person masculine singular imperfect verb ; PRON – 3rd person masculine plural object pronoun ; حرف استقبال ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 6:139:18](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A139%3A18%29)
 
 ## Pertanyaan terbuka
 

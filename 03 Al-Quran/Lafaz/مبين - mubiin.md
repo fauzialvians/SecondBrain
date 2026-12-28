@@ -102,6 +102,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/فلما جاءهم الحق - 10-76#Teks ayat|Yunus 10:76]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فألقى عصاه فإذا - 7-107#Teks ayat|Al-A'raf 7:107]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/أولم يتفكروا ما - 7-184#Teks ayat|Al-A'raf 7:184]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ومن الأنعام حمولة - 6-142#Teks ayat|Al-An'am 6:142]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فدلاهما بغرور فلما - 7-22#Teks ayat|Al-A'raf 7:22]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال الملأ من - 7-60#Teks ayat|Al-A'raf 7:60]]"
 cssclasses:
   - arabic-note
 ---
@@ -905,6 +908,30 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – nominative masculine indefinite (form IV) active participle ; صفة مرفوعة`
   - Sumber: [QAC 7:184:11](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A184%3A11%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ومن الأنعام حمولة - 6-142#Teks ayat|Al-An'am 6:142]]
+  - Bentuk ayat: `مُّبِينٌ`
+  - Makna pada ayat: yang nyata
+  - Fungsi gramatikal: ADJ – nominative masculine indefinite (form IV) active participle ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine indefinite (form IV) active participle ; صفة مرفوعة`
+  - Sumber: [QAC 6:142:16](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A142%3A16%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فدلاهما بغرور فلما - 7-22#Teks ayat|Al-A'raf 7:22]]
+  - Bentuk ayat: `مُّبِينٌ`
+  - Makna pada ayat: yang nyata
+  - Fungsi gramatikal: ADJ – nominative masculine indefinite (form IV) active participle ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine indefinite (form IV) active participle ; صفة مرفوعة`
+  - Sumber: [QAC 7:22:28](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A22%3A28%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قال الملأ من - 7-60#Teks ayat|Al-A'raf 7:60]]
+  - Bentuk ayat: `مُّبِينٍ`
+  - Makna pada ayat: yang nyata
+  - Fungsi gramatikal: ADJ – genitive masculine indefinite (form IV) active participle ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive masculine indefinite (form IV) active participle ; صفة مجرورة`
+  - Sumber: [QAC 7:60:9](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A60%3A9%29)
 
 ## Pertanyaan terbuka
 

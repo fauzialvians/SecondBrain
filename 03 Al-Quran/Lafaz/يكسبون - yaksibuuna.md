@@ -16,6 +16,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/أولئك مأواهم النار - 10-8#Teks ayat|Yunus 10:8]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/فليضحكوا قليلا وليبكوا - 9-82#Teks ayat|At-Tawbah 9:82]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولو أن أهل - 7-96#Teks ayat|Al-A'raf 7:96]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وذروا ظاهر الإثم - 6-120#Teks ayat|Al-An'am 6:120]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وكذلك نولي بعض - 6-129#Teks ayat|Al-An'am 6:129]]"
 cssclasses:
   - arabic-note
 ---
@@ -131,6 +133,22 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 7:96:18](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A96%3A18%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وذروا ظاهر الإثم - 6-120#Teks ayat|Al-An'am 6:120]]
+  - Bentuk ayat: `يَكْسِبُونَ`
+  - Makna pada ayat: (mereka) mengerjakan
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 6:120:7](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A120%3A7%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وكذلك نولي بعض - 6-129#Teks ayat|Al-An'am 6:129]]
+  - Bentuk ayat: `يَكْسِبُونَ`
+  - Makna pada ayat: mereka usahakan
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 6:129:8](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A129%3A8%29)
 
 ## Pertanyaan terbuka
 

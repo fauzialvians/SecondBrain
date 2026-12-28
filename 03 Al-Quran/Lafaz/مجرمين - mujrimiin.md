@@ -35,6 +35,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/ثم بعثنا من - 10-75#Teks ayat|Yunus 10:75]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/لا تعتذروا قد - 9-66#Teks ayat|At-Tawbah 9:66]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فأرسلنا عليهم الطوفان - 7-133#Teks ayat|Al-A'raf 7:133]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وكذلك جعلنا في - 6-123#Teks ayat|Al-An'am 6:123]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/فإن كذبوك فقل - 6-147#Teks ayat|Al-An'am 6:147]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/إن الذين كذبوا - 7-40#Teks ayat|Al-A'raf 7:40]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وأمطرنا عليهم مطرا - 7-84#Teks ayat|Al-A'raf 7:84]]"
 cssclasses:
   - arabic-note
 ---
@@ -292,6 +296,39 @@ cssclasses:
   - Fungsi gramatikal: ADJ – accusative masculine plural (form IV) active participle ; صفة منصوبة
   - Morfologi QAC: `ADJ – accusative masculine plural (form IV) active participle ; صفة منصوبة`
   - Sumber: [QAC 7:133:13](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A133%3A13%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وكذلك جعلنا في - 6-123#Teks ayat|Al-An'am 6:123]]
+  - Bentuk ayat: `مُجْرِمِيهَا`
+  - Makna pada ayat: orang-orang yang berdosa/jahat
+  - Fungsi gramatikal: N – genitive masculine plural (form IV) active participle ; PRON – 3rd person feminine singular possessive pronoun ; اسم مجرور و«ها» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine plural (form IV) active participle ; PRON – 3rd person feminine singular possessive pronoun ; اسم مجرور و«ها» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 6:123:7](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A123%3A7%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/فإن كذبوك فقل - 6-147#Teks ayat|Al-An'am 6:147]]
+  - Bentuk ayat: `الْمُجْرِمِينَ`
+  - Makna pada ayat: orang-orang yang berdosa
+  - Fungsi gramatikal: ADJ – genitive masculine plural (form IV) active participle ; صفة مجرورة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine plural (form IV) active participle ; صفة مجرورة`
+  - Sumber: [QAC 6:147:13](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A147%3A13%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/إن الذين كذبوا - 7-40#Teks ayat|Al-A'raf 7:40]]
+  - Bentuk ayat: `الْمُجْرِمِينَ`
+  - Makna pada ayat: orang-orang yang berdosa
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
+  - Sumber: [QAC 7:40:23](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A40%3A23%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وأمطرنا عليهم مطرا - 7-84#Teks ayat|Al-A'raf 7:84]]
+  - Bentuk ayat: `الْمُجْرِمِينَ`
+  - Makna pada ayat: orang-orang yang berdosa
+  - Fungsi gramatikal: N – genitive masculine plural (form IV) active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural (form IV) active participle ; اسم مجرور`
+  - Sumber: [QAC 7:84:8](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A84%3A8%29)
 
 ## Pertanyaan terbuka
 

@@ -30,6 +30,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/والمؤمنون والمؤمنات بعضهم - 9-71#Teks ayat|At-Tawbah 9:71]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/إنما المؤمنون الذين - 8-2#Teks ayat|Al-Anfal 8:2]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/أولئك هم المؤمنون - 8-4#Teks ayat|Al-Anfal 8:4]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال الملأ الذين - 7-75#Teks ayat|Al-A'raf 7:75]]"
 cssclasses:
   - arabic-note
 ---
@@ -253,6 +254,13 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine plural (form IV) active participle ; اسم مرفوع`
   - Sumber: [QAC 8:4:3](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A4%3A3%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قال الملأ الذين - 7-75#Teks ayat|Al-A'raf 7:75]]
+  - Bentuk ayat: `مُؤْمِنُونَ`
+  - Makna pada ayat: orang-orang yang beriman
+  - Fungsi gramatikal: N – nominative masculine plural (form IV) active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural (form IV) active participle ; اسم مرفوع`
+  - Sumber: [QAC 7:75:23](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A75%3A23%29)
 
 ## Pertanyaan terbuka
 

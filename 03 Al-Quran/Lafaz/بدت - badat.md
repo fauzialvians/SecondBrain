@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "tampak"
 occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/فأكلا منها فبدت - 20-121#Teks ayat|Taha 20:121]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فدلاهما بغرور فلما - 7-22#Teks ayat|Al-A'raf 7:22]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person feminine singular perfect verb ; الفاء استئنافية ; فعل ماض`
   - Sumber: [QAC 20:121:3](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A121%3A3%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فدلاهما بغرور فلما - 7-22#Teks ayat|Al-A'raf 7:22]]
+  - Bentuk ayat: `بَدَتْ`
+  - Makna pada ayat: nampaklah
+  - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 7:22:6](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A22%3A6%29)
 
 ## Pertanyaan terbuka
 

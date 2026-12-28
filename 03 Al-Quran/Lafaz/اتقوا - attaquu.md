@@ -43,6 +43,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/فكلوا مما غنمتم - 8-69#Teks ayat|Al-Anfal 8:69]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/يسألونك عن الأنفال - 8-1#Teks ayat|Al-Anfal 8:1]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/واتقوا فتنة لا - 8-25#Teks ayat|Al-Anfal 8:25]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وهذا كتاب أنزلناه - 6-155#Teks ayat|Al-An'am 6:155]]"
 cssclasses:
   - arabic-note
 ---
@@ -387,6 +388,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 8:25:1](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A25%3A1%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وهذا كتاب أنزلناه - 6-155#Teks ayat|Al-An'am 6:155]]
+  - Bentuk ayat: `وَاتَّقُوا`
+  - Makna pada ayat: dan bertakwalah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 6:155:6](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A155%3A6%29)
 
 ## Pertanyaan terbuka
 

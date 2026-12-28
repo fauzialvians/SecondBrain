@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/قالوا يا صالح قد - 11-62#Teks ayat|Hud 11:62]]"
   - "[[03 Al-Quran/Ayat/011 Hud/قالوا يا شعيب أصلاتك - 11-87#Teks ayat|Hud 11:87]]"
   - "[[03 Al-Quran/Ayat/011 Hud/فلا تك في - 11-109#Teks ayat|Hud 11:109]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قالوا أجئتنا لنعبد - 7-70#Teks ayat|Al-A'raf 7:70]]"
 cssclasses:
   - arabic-note
 ---
@@ -86,6 +87,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 11:109:12](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A109%3A12%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قالوا أجئتنا لنعبد - 7-70#Teks ayat|Al-A'raf 7:70]]
+  - Bentuk ayat: `يَعْبُدُ`
+  - Makna pada ayat: menyembah
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 7:70:9](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A70%3A9%29)
 
 ## Pertanyaan terbuka
 

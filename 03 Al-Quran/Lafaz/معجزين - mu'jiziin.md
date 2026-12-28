@@ -15,6 +15,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/ويستنبئونك أحق هو - 10-53#Teks ayat|Yunus 10:53]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/فسيحوا في الأرض - 9-2#Teks ayat|At-Tawbah 9:2]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/وأذان من الله - 9-3#Teks ayat|At-Tawbah 9:3]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/إن ما توعدون - 6-134#Teks ayat|Al-An'am 6:134]]"
 cssclasses:
   - arabic-note
 ---
@@ -117,6 +118,14 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural (form IV) active participle ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural (form IV) active participle ; اسم مرفوع`
   - Sumber: [QAC 9:3:26](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A3%3A26%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/إن ما توعدون - 6-134#Teks ayat|Al-An'am 6:134]]
+  - Bentuk ayat: `بِمُعْجِزِينَ`
+  - Makna pada ayat: orang-orang yang menolak
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine plural (form IV) active participle ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine plural (form IV) active participle ; جار ومجرور`
+  - Sumber: [QAC 6:134:7](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A134%3A7%29)
 
 ## Pertanyaan terbuka
 

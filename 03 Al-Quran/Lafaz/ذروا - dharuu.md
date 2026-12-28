@@ -11,6 +11,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/ويا قوم هذه ناقة - 11-64#Teks ayat|Hud 11:64]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/قال تزرعون سبع - 12-47#Teks ayat|Yusuf 12:47]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولله الأسماء الحسنى - 7-180#Teks ayat|Al-A'raf 7:180]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وذروا ظاهر الإثم - 6-120#Teks ayat|Al-An'am 6:120]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإلى ثمود أخاهم - 7-73#Teks ayat|Al-A'raf 7:73]]"
 cssclasses:
   - arabic-note
 ---
@@ -90,6 +92,23 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 7:180:6](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A180%3A6%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وذروا ظاهر الإثم - 6-120#Teks ayat|Al-An'am 6:120]]
+  - Bentuk ayat: `وَذَرُوا`
+  - Makna pada ayat: dan tinggalkanlah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; الواو استئنافية ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (segmen QAC REM), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; الواو استئنافية ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 6:120:1](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A120%3A1%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإلى ثمود أخاهم - 7-73#Teks ayat|Al-A'raf 7:73]]
+  - Bentuk ayat: `فَذَرُوهَا`
+  - Makna pada ayat: maka biarkan dia
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; PRON – 3rd person feminine singular object pronoun ; الفاء استئنافية ; فعل أمر والواو ضمير متصل في محل رفع فاعل و«ها» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (segmen QAC REM), `و` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; PRON – 3rd person feminine singular object pronoun ; الفاء استئنافية ; فعل أمر والواو ضمير متصل في محل رفع فاعل و«ها» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 7:73:24](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A73%3A24%29)
 
 ## Pertanyaan terbuka
 

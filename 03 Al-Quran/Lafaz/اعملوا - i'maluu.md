@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/ويا قوم اعملوا على - 11-93#Teks ayat|Hud 11:93]]"
   - "[[03 Al-Quran/Ayat/011 Hud/وقل للذين لا - 11-121#Teks ayat|Hud 11:121]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/وقل اعملوا فسيرى - 9-105#Teks ayat|At-Tawbah 9:105]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل يا قوم اعملوا - 6-135#Teks ayat|Al-An'am 6:135]]"
 cssclasses:
   - arabic-note
 ---
@@ -103,6 +104,14 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 9:105:2](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A105%3A2%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل يا قوم اعملوا - 6-135#Teks ayat|Al-An'am 6:135]]
+  - Bentuk ayat: `اعْمَلُوا`
+  - Makna pada ayat: bekerjalah kamu
+  - Fungsi gramatikal: V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 6:135:3](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A135%3A3%29)
 
 ## Pertanyaan terbuka
 

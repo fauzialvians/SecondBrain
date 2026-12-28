@@ -88,6 +88,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/والذين كذبوا بآياتنا - 7-147#Teks ayat|Al-A'raf 7:147]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/واكتب لنا في - 7-156#Teks ayat|Al-A'raf 7:156]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فخلف من بعدهم - 7-169#Teks ayat|Al-A'raf 7:169]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ولتصغى إليه أفئدة - 6-113#Teks ayat|Al-An'am 6:113]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل هلم شهداءكم - 6-150#Teks ayat|Al-An'am 6:150]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/الذين يصدون عن - 7-45#Teks ayat|Al-A'raf 7:45]]"
 cssclasses:
   - arabic-note
 ---
@@ -798,6 +801,30 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `ADJ – nominative feminine singular adjective ; صفة مرفوعة`
   - Sumber: [QAC 7:169:35](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A169%3A35%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ولتصغى إليه أفئدة - 6-113#Teks ayat|Al-An'am 6:113]]
+  - Bentuk ayat: `بِالْآخِرَةِ`
+  - Makna pada ayat: kepada hari akhirat
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine singular noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine singular noun ; جار ومجرور`
+  - Sumber: [QAC 6:113:7](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A113%3A7%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل هلم شهداءكم - 6-150#Teks ayat|Al-An'am 6:150]]
+  - Bentuk ayat: `بِالْآخِرَةِ`
+  - Makna pada ayat: dengan kehidupan akhirat
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine singular noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine singular noun ; جار ومجرور`
+  - Sumber: [QAC 6:150:24](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A150%3A24%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/الذين يصدون عن - 7-45#Teks ayat|Al-A'raf 7:45]]
+  - Bentuk ayat: `بِالْآخِرَةِ`
+  - Makna pada ayat: dengan/pada akhirat
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine singular noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine singular noun ; جار ومجرور`
+  - Sumber: [QAC 7:45:9](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A45%3A9%29)
 
 ## Pertanyaan terbuka
 

@@ -29,6 +29,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/واتل عليهم نبأ - 10-71#Teks ayat|Yunus 10:71]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فلما آتاهما صالحا - 7-190#Teks ayat|Al-A'raf 7:190]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ألهم أرجل يمشون - 7-195#Teks ayat|Al-A'raf 7:195]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وجعلوا لله مما - 6-136#Teks ayat|Al-An'am 6:136]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وكذلك زين لكثير - 6-137#Teks ayat|Al-An'am 6:137]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وقالوا ما في - 6-139#Teks ayat|Al-An'am 6:139]]"
 cssclasses:
   - arabic-note
 ---
@@ -290,6 +293,49 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 7:195:22](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A195%3A22%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وجعلوا لله مما - 6-136#Teks ayat|Al-An'am 6:136]]
+  - Bentuk ayat: `لِشُرَكَائِنَا ۖ`
+  - Makna pada ayat: untuk sekutu/berhala kami
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural noun ; PRON – 1st person plural possessive pronoun ; جار ومجرور و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `لِ` (huruf jar prefiks), `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural noun ; PRON – 1st person plural possessive pronoun ; جار ومجرور و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 6:136:14](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A136%3A14%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وجعلوا لله مما - 6-136#Teks ayat|Al-An'am 6:136]]
+  - Bentuk ayat: `لِشُرَكَائِهِمْ`
+  - Makna pada ayat: untuk sekutu/berhala mereka
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; جار ومجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `لِ` (huruf jar prefiks), `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; جار ومجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 6:136:17](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A136%3A17%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وجعلوا لله مما - 6-136#Teks ayat|Al-An'am 6:136]]
+  - Bentuk ayat: `شُرَكَائِهِمْ ۗ`
+  - Makna pada ayat: sekutu/berhala mereka
+  - Fungsi gramatikal: N – genitive masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 6:136:28](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A136%3A28%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وكذلك زين لكثير - 6-137#Teks ayat|Al-An'am 6:137]]
+  - Bentuk ayat: `شُرَكَاؤُهُمْ`
+  - Makna pada ayat: sekutu/pemimpin mereka
+  - Fungsi gramatikal: N – nominative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 6:137:8](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A137%3A8%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وقالوا ما في - 6-139#Teks ayat|Al-An'am 6:139]]
+  - Bentuk ayat: `شُرَكَاءُ ۚ`
+  - Makna pada ayat: bersekutu (makan) bersama
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 6:139:17](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A139%3A17%29)
 
 ## Pertanyaan terbuka
 

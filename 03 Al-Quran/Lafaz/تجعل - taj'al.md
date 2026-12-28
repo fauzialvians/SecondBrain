@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/ذلك مما أوحى - 17-39#Teks ayat|Al-Isra 17:39]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/فقالوا على الله - 10-85#Teks ayat|Yunus 10:85]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولما رجع موسى - 7-150#Teks ayat|Al-A'raf 7:150]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإذا صرفت أبصارهم - 7-47#Teks ayat|Al-A'raf 7:47]]"
 cssclasses:
   - arabic-note
 ---
@@ -112,6 +113,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 2nd person masculine singular imperfect verb, jussive mood ; PRON – 1st person singular object pronoun ; فعل مضارع مجزوم والياء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 7:150:36](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A150%3A36%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإذا صرفت أبصارهم - 7-47#Teks ayat|Al-A'raf 7:47]]
+  - Bentuk ayat: `تَجْعَلْنَا`
+  - Makna pada ayat: Engkau jadikan kami
+  - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb, jussive mood ; PRON – 1st person plural object pronoun ; فعل مضارع مجزوم و«نا» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 2nd person masculine singular imperfect verb, jussive mood ; PRON – 1st person plural object pronoun ; فعل مضارع مجزوم و«نا» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 7:47:10](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A47%3A10%29)
 
 ## Pertanyaan terbuka
 

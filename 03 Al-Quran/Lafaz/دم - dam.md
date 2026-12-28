@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/إنما حرم عليكم - 16-115#Teks ayat|An-Nahl 16:115]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/وجاءوا على قميصه - 12-18#Teks ayat|Yusuf 12:18]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فأرسلنا عليهم الطوفان - 7-133#Teks ayat|Al-A'raf 7:133]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل لا أجد - 6-145#Teks ayat|Al-An'am 6:145]]"
 cssclasses:
   - arabic-note
 ---
@@ -69,6 +70,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 7:133:7](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A133%3A7%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل لا أجد - 6-145#Teks ayat|Al-An'am 6:145]]
+  - Bentuk ayat: `دَمًا`
+  - Makna pada ayat: darah
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 6:145:17](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A145%3A17%29)
 
 ## Pertanyaan terbuka
 

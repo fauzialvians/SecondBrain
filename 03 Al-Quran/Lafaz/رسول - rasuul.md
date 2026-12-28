@@ -166,6 +166,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/يا أيها الذين آمنوا - 8-20#Teks ayat|Al-Anfal 8:20]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/يا أيها الذين آمنوا - 8-24#Teks ayat|Al-Anfal 8:24]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/يا أيها الذين آمنوا - 8-27#Teks ayat|Al-Anfal 8:27]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال يا قوم ليس - 7-61#Teks ayat|Al-A'raf 7:61]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال يا قوم ليس - 7-67#Teks ayat|Al-A'raf 7:67]]"
 cssclasses:
   - arabic-note
 ---
@@ -1675,6 +1677,22 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 8:27:7](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A27%3A7%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قال يا قوم ليس - 7-61#Teks ayat|Al-A'raf 7:61]]
+  - Bentuk ayat: `رَسُولٌ`
+  - Makna pada ayat: utusan
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 7:61:7](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A61%3A7%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قال يا قوم ليس - 7-67#Teks ayat|Al-A'raf 7:67]]
+  - Bentuk ayat: `رَسُولٌ`
+  - Makna pada ayat: utusan
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 7:67:7](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A67%3A7%29)
 
 ## Pertanyaan terbuka
 

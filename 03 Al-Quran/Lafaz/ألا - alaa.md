@@ -33,6 +33,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/ألا إنهم يثنون - 11-5#Teks ayat|Hud 11:5]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/ومنهم من يقول - 9-49#Teks ayat|At-Tawbah 9:49]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فإذا جاءتهم الحسنة - 7-131#Teks ayat|Al-A'raf 7:131]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/إن ربكم الله - 7-54#Teks ayat|Al-A'raf 7:54]]"
 cssclasses:
   - arabic-note
 ---
@@ -291,6 +292,13 @@ cssclasses:
   - Fungsi gramatikal: INC – inceptive particle ; حرف ابتداء
   - Morfologi QAC: `INC – inceptive particle ; حرف ابتداء`
   - Sumber: [QAC 7:131:14](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A131%3A14%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/إن ربكم الله - 7-54#Teks ayat|Al-A'raf 7:54]]
+  - Bentuk ayat: `أَلَا`
+  - Makna pada ayat: ingatlah
+  - Fungsi gramatikal: INC – inceptive particle ; حرف ابتداء
+  - Morfologi QAC: `INC – inceptive particle ; حرف ابتداء`
+  - Sumber: [QAC 7:54:25](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A54%3A25%29)
 
 ## Pertanyaan terbuka
 

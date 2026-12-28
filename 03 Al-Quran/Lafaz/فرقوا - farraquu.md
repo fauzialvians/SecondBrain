@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "(mereka) memecah belah"
 occurrences:
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/من الذين فرقوا - 30-32#Teks ayat|Ar-Rum 30:32]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/إن الذين فرقوا - 6-159#Teks ayat|Al-An'am 6:159]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form II) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 30:32:3](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A32%3A3%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/إن الذين فرقوا - 6-159#Teks ayat|Al-An'am 6:159]]
+  - Bentuk ayat: `فَرَّقُوا`
+  - Makna pada ayat: (mereka) memecah belah
+  - Fungsi gramatikal: V – 3rd person masculine plural (form II) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form II) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 6:159:3](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A159%3A3%29)
 
 ## Pertanyaan terbuka
 

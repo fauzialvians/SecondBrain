@@ -3,7 +3,7 @@ type: quran-lexeme
 lemma: "حَرَج"
 root: "[[03 Al-Quran/Akar Kata/Referensi/حرج|حرج]]"
 part_of_speech: "isim (QAC POS N)"
-meaning: "dosa/kesulitan"
+meaning: "dosa/kesulitan; kesempitan/sesak"
 occurrences:
   - "[[03 Al-Quran/Ayat/048 Al-Fath/ليس على الأعمى - 48-17#Teks ayat|Al-Fath 48:17]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وإذ تقول للذي - 33-37#Teks ayat|Al-Ahzab 33:37]]"
@@ -12,6 +12,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/ليس على الأعمى - 24-61#Teks ayat|An-Nur 24:61]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وجاهدوا في الله - 22-78#Teks ayat|Al-Hajj 22:78]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/ليس على الضعفاء - 9-91#Teks ayat|At-Tawbah 9:91]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/فمن يرد الله - 6-125#Teks ayat|Al-An'am 6:125]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/كتاب أنزل إليك - 7-2#Teks ayat|Al-A'raf 7:2]]"
 cssclasses:
   - arabic-note
 ---
@@ -22,7 +24,7 @@ cssclasses:
 > **Lafaz:** حَرَج
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/حرج|حرج]]
 > **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
-> **Arti ringkas:** dosa/kesulitan
+> **Arti ringkas:** dosa/kesulitan; kesempitan/sesak
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -126,6 +128,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 9:91:14](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A91%3A14%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/فمن يرد الله - 6-125#Teks ayat|Al-An'am 6:125]]
+  - Bentuk ayat: `حَرَجًا`
+  - Makna pada ayat: kesukaran
+  - Fungsi gramatikal: ADJ – accusative masculine indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 6:125:16](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A125%3A16%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/كتاب أنزل إليك - 7-2#Teks ayat|Al-A'raf 7:2]]
+  - Bentuk ayat: `حَرَجٌ`
+  - Makna pada ayat: kesempitan
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 7:2:8](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A2%3A8%29)
 
 ## Pertanyaan terbuka
 

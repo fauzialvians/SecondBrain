@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "sumber-sumber kehidupan"
 occurrences:
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/وجعلنا لكم فيها - 15-20#Teks ayat|Al-Hijr 15:20]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولقد مكناكم في - 7-10#Teks ayat|Al-A'raf 7:10]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
   - Sumber: [QAC 15:20:4](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A20%3A4%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولقد مكناكم في - 7-10#Teks ayat|Al-A'raf 7:10]]
+  - Bentuk ayat: `مَعَايِشَ ۗ`
+  - Makna pada ayat: penghidupan
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 7:10:8](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A10%3A8%29)
 
 ## Pertanyaan terbuka
 

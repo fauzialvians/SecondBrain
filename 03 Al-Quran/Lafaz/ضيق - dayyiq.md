@@ -6,6 +6,7 @@ part_of_speech: "sifat (QAC POS ADJ)"
 meaning: "sempit"
 occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/وإذا ألقوا منها - 25-13#Teks ayat|Al-Furqan 25:13]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/فمن يرد الله - 6-125#Teks ayat|Al-An'am 6:125]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
   - Sumber: [QAC 25:13:5](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A13%3A5%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/فمن يرد الله - 6-125#Teks ayat|Al-An'am 6:125]]
+  - Bentuk ayat: `ضَيِّقًا`
+  - Makna pada ayat: sempit
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 6:125:15](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A125%3A15%29)
 
 ## Pertanyaan terbuka
 

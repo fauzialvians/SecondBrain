@@ -47,6 +47,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/إنما مثل الحياة - 10-24#Teks ayat|Yunus 10:24]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولو شئنا لرفعناه - 7-176#Teks ayat|Al-A'raf 7:176]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ساء مثلا القوم - 7-177#Teks ayat|Al-A'raf 7:177]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/أومن كان ميتا - 6-122#Teks ayat|Al-An'am 6:122]]"
 cssclasses:
   - arabic-note
 ---
@@ -475,6 +476,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 7:177:2](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A177%3A2%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/أومن كان ميتا - 6-122#Teks ayat|Al-An'am 6:122]]
+  - Bentuk ayat: `مَّثَلُهُ`
+  - Makna pada ayat: serupa dengan dia
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 6:122:13](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A122%3A13%29)
 
 ## Pertanyaan terbuka
 

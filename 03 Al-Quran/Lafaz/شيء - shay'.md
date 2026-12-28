@@ -190,6 +190,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/أولم ينظروا في - 7-185#Teks ayat|Al-A'raf 7:185]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/أيشركون ما لا - 7-191#Teks ayat|Al-A'raf 7:191]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/إن تستفتحوا فقد - 8-19#Teks ayat|Al-Anfal 8:19]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ولو أننا نزلنا - 6-111#Teks ayat|Al-An'am 6:111]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/سيقول الذين أشركوا - 6-148#Teks ayat|Al-An'am 6:148]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل تعالوا أتل - 6-151#Teks ayat|Al-An'am 6:151]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ثم آتينا موسى - 6-154#Teks ayat|Al-An'am 6:154]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/إن الذين فرقوا - 6-159#Teks ayat|Al-An'am 6:159]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل أغير الله - 6-164#Teks ayat|Al-An'am 6:164]]"
 cssclasses:
   - arabic-note
 ---
@@ -1770,6 +1776,54 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 8:19:18](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A19%3A18%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ولو أننا نزلنا - 6-111#Teks ayat|Al-An'am 6:111]]
+  - Bentuk ayat: `شَيْءٍ`
+  - Makna pada ayat: sesuatu
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 6:111:11](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A111%3A11%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/سيقول الذين أشركوا - 6-148#Teks ayat|Al-An'am 6:148]]
+  - Bentuk ayat: `شَيْءٍ ۚ`
+  - Makna pada ayat: barang sesuatu
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 6:148:14](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A148%3A14%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل تعالوا أتل - 6-151#Teks ayat|Al-An'am 6:151]]
+  - Bentuk ayat: `شَيْئًا ۖ`
+  - Makna pada ayat: sesuatu
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 6:151:11](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A151%3A11%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ثم آتينا موسى - 6-154#Teks ayat|Al-An'am 6:154]]
+  - Bentuk ayat: `شَيْءٍ`
+  - Makna pada ayat: sesuatu
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 6:154:11](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A154%3A11%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/إن الذين فرقوا - 6-159#Teks ayat|Al-An'am 6:159]]
+  - Bentuk ayat: `شَيْءٍ ۚ`
+  - Makna pada ayat: sesuatu/sedikitpun
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 6:159:10](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A159%3A10%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل أغير الله - 6-164#Teks ayat|Al-An'am 6:164]]
+  - Bentuk ayat: `شَيْءٍ ۚ`
+  - Makna pada ayat: sesuatu
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 6:164:9](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A164%3A9%29)
 
 ## Pertanyaan terbuka
 

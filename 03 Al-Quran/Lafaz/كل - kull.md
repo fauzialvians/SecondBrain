@@ -265,6 +265,20 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وقطعناهم اثنتي عشرة - 7-160#Teks ayat|Al-A'raf 7:160]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/إذ يوحي ربك - 8-12#Teks ayat|Al-Anfal 8:12]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/وقاتلوهم حتى لا - 8-39#Teks ayat|Al-Anfal 8:39]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ولو أننا نزلنا - 6-111#Teks ayat|Al-An'am 6:111]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وكذلك جعلنا لكل - 6-112#Teks ayat|Al-An'am 6:112]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وكذلك جعلنا في - 6-123#Teks ayat|Al-An'am 6:123]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ولكل درجات مما - 6-132#Teks ayat|Al-An'am 6:132]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وعلى الذين هادوا - 6-146#Teks ayat|Al-An'am 6:146]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ثم آتينا موسى - 6-154#Teks ayat|Al-An'am 6:154]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل أغير الله - 6-164#Teks ayat|Al-An'am 6:164]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قل أمر ربي - 7-29#Teks ayat|Al-A'raf 7:29]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/يا بني آدم خذوا - 7-31#Teks ayat|Al-A'raf 7:31]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولكل أمة أجل - 7-34#Teks ayat|Al-A'raf 7:34]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال ادخلوا في - 7-38#Teks ayat|Al-A'raf 7:38]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وبينهما حجاب وعلى - 7-46#Teks ayat|Al-A'raf 7:46]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وهو الذي يرسل - 7-57#Teks ayat|Al-A'raf 7:57]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولا تقعدوا بكل - 7-86#Teks ayat|Al-A'raf 7:86]]"
 cssclasses:
   - arabic-note
 ---
@@ -2336,6 +2350,120 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 8:39:8](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A39%3A8%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ولو أننا نزلنا - 6-111#Teks ayat|Al-An'am 6:111]]
+  - Bentuk ayat: `كُلَّ`
+  - Makna pada ayat: segala
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 6:111:10](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A111%3A10%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وكذلك جعلنا لكل - 6-112#Teks ayat|Al-An'am 6:112]]
+  - Bentuk ayat: `لِكُلِّ`
+  - Makna pada ayat: bagi tiap-tiap
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 6:112:3](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A112%3A3%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وكذلك جعلنا في - 6-123#Teks ayat|Al-An'am 6:123]]
+  - Bentuk ayat: `كُلِّ`
+  - Makna pada ayat: tiap-tiap
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 6:123:4](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A123%3A4%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ولكل درجات مما - 6-132#Teks ayat|Al-An'am 6:132]]
+  - Bentuk ayat: `وَلِكُلٍّ`
+  - Makna pada ayat: dan bagi tiap-tiap
+  - Fungsi gramatikal: REM – prefixed resumption particle ; P – prefixed preposition lām ; N – genitive masculine indefinite noun ; الواو استئنافية ; جار ومجرور
+  - Imbuhan: `وَ` (segmen QAC REM), `لِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; P – prefixed preposition lām ; N – genitive masculine indefinite noun ; الواو استئنافية ; جار ومجرور`
+  - Sumber: [QAC 6:132:1](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A132%3A1%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وعلى الذين هادوا - 6-146#Teks ayat|Al-An'am 6:146]]
+  - Bentuk ayat: `كُلَّ`
+  - Makna pada ayat: setiap
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 6:146:5](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A146%3A5%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ثم آتينا موسى - 6-154#Teks ayat|Al-An'am 6:154]]
+  - Bentuk ayat: `لِّكُلِّ`
+  - Makna pada ayat: bagi segala
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `لِّ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 6:154:10](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A154%3A10%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل أغير الله - 6-164#Teks ayat|Al-An'am 6:164]]
+  - Bentuk ayat: `كُلِّ`
+  - Makna pada ayat: segala/tiap-tiap
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 6:164:8](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A164%3A8%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل أغير الله - 6-164#Teks ayat|Al-An'am 6:164]]
+  - Bentuk ayat: `كُلُّ`
+  - Makna pada ayat: tiap-tiap
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 6:164:12](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A164%3A12%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قل أمر ربي - 7-29#Teks ayat|Al-A'raf 7:29]]
+  - Bentuk ayat: `كُلِّ`
+  - Makna pada ayat: setiap
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 7:29:8](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A29%3A8%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/يا بني آدم خذوا - 7-31#Teks ayat|Al-A'raf 7:31]]
+  - Bentuk ayat: `كُلِّ`
+  - Makna pada ayat: setiap
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 7:31:6](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A31%3A6%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولكل أمة أجل - 7-34#Teks ayat|Al-A'raf 7:34]]
+  - Bentuk ayat: `وَلِكُلِّ`
+  - Makna pada ayat: dan bagi tiap-tiap
+  - Fungsi gramatikal: REM – prefixed resumption particle ; P – prefixed preposition lām ; N – genitive masculine noun ; الواو استئنافية ; جار ومجرور
+  - Imbuhan: `وَ` (segmen QAC REM), `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; P – prefixed preposition lām ; N – genitive masculine noun ; الواو استئنافية ; جار ومجرور`
+  - Sumber: [QAC 7:34:1](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A34%3A1%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قال ادخلوا في - 7-38#Teks ayat|Al-A'raf 7:38]]
+  - Bentuk ayat: `لِكُلٍّ`
+  - Makna pada ayat: bagi masing-masing
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine indefinite noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 7:38:36](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A38%3A36%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وبينهما حجاب وعلى - 7-46#Teks ayat|Al-A'raf 7:46]]
+  - Bentuk ayat: `كُلًّا`
+  - Makna pada ayat: masing-masing
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 7:46:7](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A46%3A7%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وهو الذي يرسل - 7-57#Teks ayat|Al-A'raf 7:57]]
+  - Bentuk ayat: `كُلِّ`
+  - Makna pada ayat: setiap
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 7:57:23](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A57%3A23%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولا تقعدوا بكل - 7-86#Teks ayat|Al-A'raf 7:86]]
+  - Bentuk ayat: `بِكُلِّ`
+  - Makna pada ayat: di setiap
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 7:86:3](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A86%3A3%29)
 
 ## Pertanyaan terbuka
 

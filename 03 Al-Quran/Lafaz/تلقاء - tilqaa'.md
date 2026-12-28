@@ -7,6 +7,7 @@ meaning: "arah/jurusan"
 occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/ولما توجه تلقاء - 28-22#Teks ayat|Al-Qasas 28:22]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/وإذا تتلى عليهم - 10-15#Teks ayat|Yunus 10:15]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإذا صرفت أبصارهم - 7-47#Teks ayat|Al-A'raf 7:47]]"
 cssclasses:
   - arabic-note
 ---
@@ -47,6 +48,13 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 10:15:24](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A15%3A24%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإذا صرفت أبصارهم - 7-47#Teks ayat|Al-A'raf 7:47]]
+  - Bentuk ayat: `تِلْقَاءَ`
+  - Makna pada ayat: menemui/kearah
+  - Fungsi gramatikal: LOC – accusative masculine location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative masculine location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 7:47:4](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A47%3A4%29)
 
 ## Pertanyaan terbuka
 

@@ -71,6 +71,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/فإن رجعك الله - 9-83#Teks ayat|At-Tawbah 9:83]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولما جاء موسى - 7-143#Teks ayat|Al-A'raf 7:143]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/إن تستفتحوا فقد - 8-19#Teks ayat|Al-Anfal 8:19]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وإذا جاءتهم آية - 6-124#Teks ayat|Al-An'am 6:124]]"
 cssclasses:
   - arabic-note
 ---
@@ -623,6 +624,13 @@ cssclasses:
   - Imbuhan: `وَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; NEG – negative particle ; الواو استئنافية ; حرف نفي`
   - Sumber: [QAC 8:19:14](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A19%3A14%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وإذا جاءتهم آية - 6-124#Teks ayat|Al-An'am 6:124]]
+  - Bentuk ayat: `لَن`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 6:124:5](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A124%3A5%29)
 
 ## Pertanyaan terbuka
 

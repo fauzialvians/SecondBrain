@@ -13,6 +13,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/انظر كيف فضلنا - 17-21#Teks ayat|Al-Isra 17:21]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/فبدأ بأوعيتهم قبل - 12-76#Teks ayat|Yusuf 12:76]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/أولئك هم المؤمنون - 8-4#Teks ayat|Al-Anfal 8:4]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ولكل درجات مما - 6-132#Teks ayat|Al-An'am 6:132]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي جعلكم - 6-165#Teks ayat|Al-An'am 6:165]]"
 cssclasses:
   - arabic-note
 ---
@@ -104,6 +106,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative feminine plural indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 8:4:6](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A4%3A6%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ولكل درجات مما - 6-132#Teks ayat|Al-An'am 6:132]]
+  - Bentuk ayat: `دَرَجَاتٌ`
+  - Makna pada ayat: derajat
+  - Fungsi gramatikal: N – nominative feminine plural indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative feminine plural indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 6:132:2](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A132%3A2%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي جعلكم - 6-165#Teks ayat|Al-An'am 6:165]]
+  - Bentuk ayat: `دَرَجَاتٍ`
+  - Makna pada ayat: beberapa derajat
+  - Fungsi gramatikal: N – accusative feminine plural indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine plural indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 6:165:10](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A165%3A10%29)
 
 ## Pertanyaan terbuka
 

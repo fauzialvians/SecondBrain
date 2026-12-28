@@ -45,6 +45,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/014 Ibrahim/ألم تر أن - 14-19#Teks ayat|Ibrahim 14:19]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/إليه مرجعكم جميعا - 10-4#Teks ayat|Yunus 10:4]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/قل هل من - 10-34#Teks ayat|Yunus 10:34]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/إن ربكم الله - 7-54#Teks ayat|Al-A'raf 7:54]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/أوعجبتم أن جاءكم - 7-69#Teks ayat|Al-A'raf 7:69]]"
 cssclasses:
   - arabic-note
 ---
@@ -442,6 +444,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 10:34:13](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A34%3A13%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/إن ربكم الله - 7-54#Teks ayat|Al-A'raf 7:54]]
+  - Bentuk ayat: `الْخَلْقُ`
+  - Makna pada ayat: penciptaan
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 7:54:27](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A54%3A27%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/أوعجبتم أن جاءكم - 7-69#Teks ayat|Al-A'raf 7:69]]
+  - Bentuk ayat: `الْخَلْقِ`
+  - Makna pada ayat: penciptaan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 7:69:21](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A69%3A21%29)
 
 ## Pertanyaan terbuka
 

@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/والسماء رفعها ووضع - 55-7#Teks ayat|Ar-Rahman 55:7]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/ورفع أبويه على - 12-100#Teks ayat|Yusuf 12:100]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/الله الذي رفع - 13-2#Teks ayat|Ar-Ra'd 13:2]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي جعلكم - 6-165#Teks ayat|Al-An'am 6:165]]"
 cssclasses:
   - arabic-note
 ---
@@ -67,6 +68,14 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 13:2:3](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A2%3A3%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي جعلكم - 6-165#Teks ayat|Al-An'am 6:165]]
+  - Bentuk ayat: `وَرَفَعَ`
+  - Makna pada ayat: dan Dia meninggikan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 6:165:6](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A165%3A6%29)
 
 ## Pertanyaan terbuka
 

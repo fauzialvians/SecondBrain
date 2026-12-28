@@ -15,6 +15,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/الرحمن على العرش - 20-5#Teks ayat|Taha 20:5]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/الله الذي رفع - 13-2#Teks ayat|Ar-Ra'd 13:2]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/إن ربكم الله - 10-3#Teks ayat|Yunus 10:3]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/إن ربكم الله - 7-54#Teks ayat|Al-A'raf 7:54]]"
 cssclasses:
   - arabic-note
 ---
@@ -115,6 +116,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form VIII) perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular (form VIII) perfect verb ; فعل ماض`
   - Sumber: [QAC 10:3:12](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A3%3A12%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/إن ربكم الله - 7-54#Teks ayat|Al-A'raf 7:54]]
+  - Bentuk ayat: `اسْتَوَىٰ`
+  - Makna pada ayat: Dia menuju
+  - Fungsi gramatikal: V – 3rd person masculine singular (form VIII) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form VIII) perfect verb ; فعل ماض`
+  - Sumber: [QAC 7:54:12](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A54%3A12%29)
 
 ## Pertanyaan terbuka
 

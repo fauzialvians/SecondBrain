@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/ومن آياته خلق - 42-29#Teks ayat|Ash-Shuraa 42:29]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/قال إنما أوتيته - 28-78#Teks ayat|Al-Qasas 28:78]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وتركنا بعضهم يومئذ - 18-99#Teks ayat|Al-Kahf 18:99]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ونادى أصحاب الأعراف - 7-48#Teks ayat|Al-A'raf 7:48]]"
 cssclasses:
   - arabic-note
 ---
@@ -106,6 +107,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 18:99:11](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A99%3A11%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ونادى أصحاب الأعراف - 7-48#Teks ayat|Al-A'raf 7:48]]
+  - Bentuk ayat: `جَمْعُكُمْ`
+  - Makna pada ayat: kamu kumpulkan
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 7:48:11](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A48%3A11%29)
 
 ## Pertanyaan terbuka
 

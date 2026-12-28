@@ -6,6 +6,8 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "kesanggupan"
 occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ولا نكلف نفسا - 23-62#Teks ayat|Al-Mu'minun 23:62]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ولا تقربوا مال - 6-152#Teks ayat|Al-An'am 6:152]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/والذين آمنوا وعملوا - 7-42#Teks ayat|Al-A'raf 7:42]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +43,24 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم منصوب و«ها» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 23:62:5](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A62%3A5%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ولا تقربوا مال - 6-152#Teks ayat|Al-An'am 6:152]]
+  - Bentuk ayat: `وُسْعَهَا ۖ`
+  - Makna pada ayat: kesanggupannya
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم منصوب و«ها» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم منصوب و«ها» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 6:152:20](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A152%3A20%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/والذين آمنوا وعملوا - 7-42#Teks ayat|Al-A'raf 7:42]]
+  - Bentuk ayat: `وُسْعَهَا`
+  - Makna pada ayat: kesanggupannya
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم منصوب و«ها» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم منصوب و«ها» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 7:42:9](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A42%3A9%29)
 
 ## Pertanyaan terbuka
 

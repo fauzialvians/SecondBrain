@@ -3,12 +3,13 @@ type: quran-lexeme
 lemma: "أُخْت"
 root: "[[03 Al-Quran/Akar Kata/Referensi/أخو|أخو]]"
 part_of_speech: "isim (QAC POS N)"
-meaning: "saudara perempuan"
+meaning: "saudara perempuan; kawan/saudara (golongan)"
 occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وما نريهم من - 43-48#Teks ayat|Az-Zukhruf 43:48]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وقالت لأخته قصيه - 28-11#Teks ayat|Al-Qasas 28:11]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/يا أخت هارون ما - 19-28#Teks ayat|Maryam 19:28]]"
   - "[[03 Al-Quran/Ayat/020 Taha/إذ تمشي أختك - 20-40#Teks ayat|Taha 20:40]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال ادخلوا في - 7-38#Teks ayat|Al-A'raf 7:38]]"
 cssclasses:
   - arabic-note
 ---
@@ -19,7 +20,7 @@ cssclasses:
 > **Lafaz:** أُخْت
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/أخو|أخو]]
 > **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
-> **Arti ringkas:** saudara perempuan
+> **Arti ringkas:** saudara perempuan; kawan/saudara (golongan)
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -70,6 +71,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative feminine singular noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 20:40:3](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A40%3A3%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قال ادخلوا في - 7-38#Teks ayat|Al-A'raf 7:38]]
+  - Bentuk ayat: `أُخْتَهَا ۖ`
+  - Makna pada ayat: kawannya
+  - Fungsi gramatikal: N – accusative feminine singular noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم منصوب و«ها» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative feminine singular noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم منصوب و«ها» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 7:38:18](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A38%3A18%29)
 
 ## Pertanyaan terbuka
 

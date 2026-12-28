@@ -159,6 +159,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قد افترينا على - 7-89#Teks ayat|Al-A'raf 7:89]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/يسألونك عن الأنفال - 8-1#Teks ayat|Al-Anfal 8:1]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/يا أيها الذين آمنوا - 8-24#Teks ayat|Al-Anfal 8:24]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ثم لآتينهم من - 7-17#Teks ayat|Al-A'raf 7:17]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ونادى أصحاب الجنة - 7-44#Teks ayat|Al-A'raf 7:44]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وبينهما حجاب وعلى - 7-46#Teks ayat|Al-A'raf 7:46]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وهو الذي يرسل - 7-57#Teks ayat|Al-A'raf 7:57]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإن كان طائفة - 7-87#Teks ayat|Al-A'raf 7:87]]"
 cssclasses:
   - arabic-note
 ---
@@ -1772,6 +1777,47 @@ cssclasses:
   - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
   - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
   - Sumber: [QAC 8:24:15](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A24%3A15%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ثم لآتينهم من - 7-17#Teks ayat|Al-A'raf 7:17]]
+  - Bentuk ayat: `بَيْنِ`
+  - Makna pada ayat: antara
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 7:17:4](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A17%3A4%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ونادى أصحاب الجنة - 7-44#Teks ayat|Al-A'raf 7:44]]
+  - Bentuk ayat: `بَيْنَهُمْ`
+  - Makna pada ayat: diantara mereka
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف مكان منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف مكان منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 7:44:23](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A44%3A23%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وبينهما حجاب وعلى - 7-46#Teks ayat|Al-A'raf 7:46]]
+  - Bentuk ayat: `وَبَيْنَهُمَا`
+  - Makna pada ayat: dan diantara keduanya
+  - Fungsi gramatikal: REM – prefixed resumption particle ; LOC – accusative location adverb ; PRON – 3rd person dual possessive pronoun ; الواو استئنافية ; ظرف مكان منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (segmen QAC REM), `هُمَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; LOC – accusative location adverb ; PRON – 3rd person dual possessive pronoun ; الواو استئنافية ; ظرف مكان منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 7:46:1](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A46%3A1%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وهو الذي يرسل - 7-57#Teks ayat|Al-A'raf 7:57]]
+  - Bentuk ayat: `بَيْنَ`
+  - Makna pada ayat: diantara
+  - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 7:57:6](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A57%3A6%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإن كان طائفة - 7-87#Teks ayat|Al-A'raf 7:87]]
+  - Bentuk ayat: `بَيْنَنَا ۚ`
+  - Makna pada ayat: diantara kita
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 1st person plural possessive pronoun ; ظرف مكان منصوب و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 1st person plural possessive pronoun ; ظرف مكان منصوب و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 7:87:16](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A87%3A16%29)
 
 ## Pertanyaan terbuka
 

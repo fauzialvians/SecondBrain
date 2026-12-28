@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/يمنون عليك أن - 49-17#Teks ayat|Al-Hujurat 49:17]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/أفمن شرح الله - 39-22#Teks ayat|Az-Zumar 39:22]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/يحلفون بالله ما - 9-74#Teks ayat|At-Tawbah 9:74]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/فمن يرد الله - 6-125#Teks ayat|Al-An'am 6:125]]"
 cssclasses:
   - arabic-note
 ---
@@ -70,6 +71,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive masculine (form IV) verbal noun → Islam ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 9:74:11](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A74%3A11%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/فمن يرد الله - 6-125#Teks ayat|Al-An'am 6:125]]
+  - Bentuk ayat: `لِلْإِسْلَامِ ۖ`
+  - Makna pada ayat: untuk Islam
+  - Fungsi gramatikal: P – prefixed preposition lām ; PN – genitive masculine (form IV) verbal noun → Islam ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks), `لْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; PN – genitive masculine (form IV) verbal noun → Islam ; جار ومجرور`
+  - Sumber: [QAC 6:125:8](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A125%3A8%29)
 
 ## Pertanyaan terbuka
 

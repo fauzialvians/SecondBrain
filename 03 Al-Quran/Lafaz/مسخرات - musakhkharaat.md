@@ -7,6 +7,7 @@ meaning: "yang ditundukkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وسخر لكم الليل - 16-12#Teks ayat|An-Nahl 16:12]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ألم يروا إلى - 16-79#Teks ayat|An-Nahl 16:79]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/إن ربكم الله - 7-54#Teks ayat|Al-A'raf 7:54]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive feminine plural indefinite (form II) passive participle ; اسم مجرور`
   - Sumber: [QAC 16:79:5](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A79%3A5%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/إن ربكم الله - 7-54#Teks ayat|Al-A'raf 7:54]]
+  - Bentuk ayat: `مُسَخَّرَاتٍ`
+  - Makna pada ayat: tunduk (menjalani kewajiban)
+  - Fungsi gramatikal: N – accusative feminine plural indefinite (form II) passive participle ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine plural indefinite (form II) passive participle ; اسم منصوب`
+  - Sumber: [QAC 7:54:23](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A54%3A23%29)
 
 ## Pertanyaan terbuka
 

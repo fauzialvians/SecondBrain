@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/يعرف المجرمون بسيماهم - 55-41#Teks ayat|Ar-Rahman 55:41]]"
   - "[[03 Al-Quran/Ayat/047 Muhammad/ولو نشاء لأريناكهم - 47-30#Teks ayat|Muhammad 47:30]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/محمد رسول الله - 48-29#Teks ayat|Al-Fath 48:29]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وبينهما حجاب وعلى - 7-46#Teks ayat|Al-A'raf 7:46]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ونادى أصحاب الأعراف - 7-48#Teks ayat|Al-A'raf 7:48]]"
 cssclasses:
   - arabic-note
 ---
@@ -62,6 +64,24 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 48:29:19](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A29%3A19%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وبينهما حجاب وعلى - 7-46#Teks ayat|Al-A'raf 7:46]]
+  - Bentuk ayat: `بِسِيمَاهُمْ ۚ`
+  - Makna pada ayat: dengan tanda-tanda mereka
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; جار ومجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِ` (huruf jar prefiks), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; جار ومجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 7:46:8](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A46%3A8%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ونادى أصحاب الأعراف - 7-48#Teks ayat|Al-A'raf 7:48]]
+  - Bentuk ayat: `بِسِيمَاهُمْ`
+  - Makna pada ayat: dengan tanda-tanda mereka
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; جار ومجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِ` (huruf jar prefiks), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; جار ومجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 7:48:6](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A48%3A6%29)
 
 ## Pertanyaan terbuka
 

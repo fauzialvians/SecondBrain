@@ -14,6 +14,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وقضى ربك ألا - 17-23#Teks ayat|Al-Isra 17:23]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/واخفض لهما جناح - 17-24#Teks ayat|Al-Isra 17:24]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/إلا تنصروه فقد - 9-40#Teks ayat|At-Tawbah 9:40]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فوسوس لهما الشيطان - 7-20#Teks ayat|Al-A'raf 7:20]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فدلاهما بغرور فلما - 7-22#Teks ayat|Al-A'raf 7:22]]"
 cssclasses:
   - arabic-note
 ---
@@ -119,6 +121,30 @@ cssclasses:
   - Fungsi gramatikal: PRON – 3rd person dual personal pronoun ; ضمير منفصل
   - Morfologi QAC: `PRON – 3rd person dual personal pronoun ; ضمير منفصل`
   - Sumber: [QAC 9:40:13](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A40%3A13%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فوسوس لهما الشيطان - 7-20#Teks ayat|Al-A'raf 7:20]]
+  - Bentuk ayat: `لَهُمَا`
+  - Makna pada ayat: kepada keduanya
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person dual personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person dual personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 7:20:2](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A20%3A2%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فوسوس لهما الشيطان - 7-20#Teks ayat|Al-A'raf 7:20]]
+  - Bentuk ayat: `لَهُمَا`
+  - Makna pada ayat: kepada keduanya
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person dual personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person dual personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 7:20:5](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A20%3A5%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فدلاهما بغرور فلما - 7-22#Teks ayat|Al-A'raf 7:22]]
+  - Bentuk ayat: `لَهُمَا`
+  - Makna pada ayat: bagi keduanya
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person dual personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person dual personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 7:22:7](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A22%3A7%29)
 
 ## Pertanyaan terbuka
 

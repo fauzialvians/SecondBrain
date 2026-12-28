@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/068 Al-Qalam/أن اغدوا على - 68-22#Teks ayat|Al-Qalam 68:22]]"
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/من كان يريد - 42-20#Teks ayat|Ash-Shuraa 42:20]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وداوود وسليمان إذ - 21-78#Teks ayat|Al-Anbiya 21:78]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وجعلوا لله مما - 6-136#Teks ayat|Al-An'am 6:136]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وقالوا هذه أنعام - 6-138#Teks ayat|Al-An'am 6:138]]"
 cssclasses:
   - arabic-note
 ---
@@ -75,6 +77,23 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 21:78:6](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A78%3A6%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وجعلوا لله مما - 6-136#Teks ayat|Al-An'am 6:136]]
+  - Bentuk ayat: `الْحَرْثِ`
+  - Makna pada ayat: ladang
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 6:136:6](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A136%3A6%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وقالوا هذه أنعام - 6-138#Teks ayat|Al-An'am 6:138]]
+  - Bentuk ayat: `وَحَرْثٌ`
+  - Makna pada ayat: dan tanaman
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine indefinite noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine indefinite noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 6:138:4](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A138%3A4%29)
 
 ## Pertanyaan terbuka
 

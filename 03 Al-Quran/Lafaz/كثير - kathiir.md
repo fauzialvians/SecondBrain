@@ -39,6 +39,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-34#Teks ayat|At-Tawbah 9:34]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/فليضحكوا قليلا وليبكوا - 9-82#Teks ayat|At-Tawbah 9:82]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولقد ذرأنا لجهنم - 7-179#Teks ayat|Al-A'raf 7:179]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وما لكم ألا - 6-119#Teks ayat|Al-An'am 6:119]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وكذلك زين لكثير - 6-137#Teks ayat|Al-An'am 6:137]]"
 cssclasses:
   - arabic-note
 ---
@@ -351,6 +353,23 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
   - Sumber: [QAC 7:179:4](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A179%3A4%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وما لكم ألا - 6-119#Teks ayat|Al-An'am 6:119]]
+  - Bentuk ayat: `كَثِيرًا`
+  - Makna pada ayat: kebanyakan (manusia)
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 6:119:21](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A119%3A21%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وكذلك زين لكثير - 6-137#Teks ayat|Al-An'am 6:137]]
+  - Bentuk ayat: `لِكَثِيرٍ`
+  - Makna pada ayat: bagi kebanyakan
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine singular indefinite noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine singular indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 6:137:3](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A137%3A3%29)
 
 ## Pertanyaan terbuka
 

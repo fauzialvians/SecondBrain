@@ -39,6 +39,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/وأن استغفروا ربكم - 11-3#Teks ayat|Hud 11:3]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فلما كشفنا عنهم - 7-135#Teks ayat|Al-A'raf 7:135]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/أولم ينظروا في - 7-185#Teks ayat|Al-A'raf 7:185]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ويوم يحشرهم جميعا - 6-128#Teks ayat|Al-An'am 6:128]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولكل أمة أجل - 7-34#Teks ayat|Al-A'raf 7:34]]"
 cssclasses:
   - arabic-note
 ---
@@ -385,6 +387,32 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 7:185:18](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A185%3A18%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ويوم يحشرهم جميعا - 6-128#Teks ayat|Al-An'am 6:128]]
+  - Bentuk ayat: `أَجَلَنَا`
+  - Makna pada ayat: ajal/waktu kami
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 1st person plural possessive pronoun ; اسم منصوب و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 1st person plural possessive pronoun ; اسم منصوب و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 6:128:19](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A128%3A19%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولكل أمة أجل - 7-34#Teks ayat|Al-A'raf 7:34]]
+  - Bentuk ayat: `أَجَلٌ ۖ`
+  - Makna pada ayat: waktu tertentu
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 7:34:3](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A34%3A3%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولكل أمة أجل - 7-34#Teks ayat|Al-A'raf 7:34]]
+  - Bentuk ayat: `أَجَلُهُمْ`
+  - Makna pada ayat: waktu mereka
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 7:34:6](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A34%3A6%29)
 
 ## Pertanyaan terbuka
 

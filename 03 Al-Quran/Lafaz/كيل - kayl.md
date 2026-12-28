@@ -12,6 +12,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/فلما رجعوا إلى - 12-63#Teks ayat|Yusuf 12:63]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/ولما فتحوا متاعهم - 12-65#Teks ayat|Yusuf 12:65]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/فلما دخلوا عليه - 12-88#Teks ayat|Yusuf 12:88]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ولا تقربوا مال - 6-152#Teks ayat|Al-An'am 6:152]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإلى مدين أخاهم - 7-85#Teks ayat|Al-A'raf 7:85]]"
 cssclasses:
   - arabic-note
 ---
@@ -100,6 +102,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 12:88:15](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A88%3A15%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ولا تقربوا مال - 6-152#Teks ayat|Al-An'am 6:152]]
+  - Bentuk ayat: `الْكَيْلَ`
+  - Makna pada ayat: takaran
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 6:152:13](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A152%3A13%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإلى مدين أخاهم - 7-85#Teks ayat|Al-A'raf 7:85]]
+  - Bentuk ayat: `الْكَيْلَ`
+  - Makna pada ayat: takaran
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 7:85:20](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A85%3A20%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,7 @@ meaning: "mereka telah menyesatkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/071 Nuh/وقد أضلوا كثيرا - 71-24#Teks ayat|Nuh 71:24]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وقالوا ربنا إنا - 33-67#Teks ayat|Al-Ahzab 33:67]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال ادخلوا في - 7-38#Teks ayat|Al-A'raf 7:38]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; PRON – 1st person plural object pronoun ; الفاء عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل و«نا» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 33:67:7](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A67%3A7%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قال ادخلوا في - 7-38#Teks ayat|Al-A'raf 7:38]]
+  - Bentuk ayat: `أَضَلُّونَا`
+  - Makna pada ayat: telah menyesatkan kami
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; PRON – 1st person plural object pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل و«نا» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `و` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; PRON – 1st person plural object pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل و«نا» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 7:38:29](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A38%3A29%29)
 
 ## Pertanyaan terbuka
 

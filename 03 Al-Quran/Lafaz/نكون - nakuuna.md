@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قالوا يا موسى إما - 7-115#Teks ayat|Al-A'raf 7:115]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولما سقط في - 7-149#Teks ayat|Al-A'raf 7:149]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/هو الذي خلقكم - 7-189#Teks ayat|Al-A'raf 7:189]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قالا ربنا ظلمنا - 7-23#Teks ayat|Al-A'raf 7:23]]"
 cssclasses:
   - arabic-note
 ---
@@ -105,6 +106,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 1st person plural imperfect verb ; EMPH – emphatic suffix nūn ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد`
   - Sumber: [QAC 7:189:27](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A189%3A27%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قالا ربنا ظلمنا - 7-23#Teks ayat|Al-A'raf 7:23]]
+  - Bentuk ayat: `لَنَكُونَنَّ`
+  - Makna pada ayat: sungguh kami adalah
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; V – 1st person plural imperfect verb ; EMPH – emphatic suffix nūn ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد
+  - Imbuhan: `لَ` (penanda taukid), `نَّ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 1st person plural imperfect verb ; EMPH – emphatic suffix nūn ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد`
+  - Sumber: [QAC 7:23:10](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A23%3A10%29)
 
 ## Pertanyaan terbuka
 

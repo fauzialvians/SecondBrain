@@ -41,6 +41,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/ويسبح الرعد بحمده - 13-13#Teks ayat|Ar-Ra'd 13:13]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/الحمد لله الذي - 14-39#Teks ayat|Ibrahim 14:39]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/دعواهم فيها سبحانك - 10-10#Teks ayat|Yunus 10:10]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ونزعنا ما في - 7-43#Teks ayat|Al-A'raf 7:43]]"
 cssclasses:
   - arabic-note
 ---
@@ -374,6 +375,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 10:10:11](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A10%3A11%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ونزعنا ما في - 7-43#Teks ayat|Al-A'raf 7:43]]
+  - Bentuk ayat: `الْحَمْدُ`
+  - Makna pada ayat: segala puji
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 7:43:12](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A43%3A12%29)
 
 ## Pertanyaan terbuka
 

@@ -69,6 +69,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/ويذهب غيظ قلوبهم - 9-15#Teks ayat|At-Tawbah 9:15]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/ثم يتوب الله - 9-27#Teks ayat|At-Tawbah 9:27]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال موسى لقومه - 7-128#Teks ayat|Al-A'raf 7:128]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وربك الغني ذو - 6-133#Teks ayat|Al-An'am 6:133]]"
 cssclasses:
   - arabic-note
 ---
@@ -614,6 +615,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 7:128:12](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A128%3A12%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وربك الغني ذو - 6-133#Teks ayat|Al-An'am 6:133]]
+  - Bentuk ayat: `يَشَاءُ`
+  - Makna pada ayat: Dia kehendaki
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 6:133:12](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A133%3A12%29)
 
 ## Pertanyaan terbuka
 

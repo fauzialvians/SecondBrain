@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/067 Al-Mulk/قل هو الذي - 67-24#Teks ayat|Al-Mulk 67:24]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/وهو الذي ذرأكم - 23-79#Teks ayat|Al-Mu'minun 23:79]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وما ذرأ لكم - 16-13#Teks ayat|An-Nahl 16:13]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وجعلوا لله مما - 6-136#Teks ayat|Al-An'am 6:136]]"
 cssclasses:
   - arabic-note
 ---
@@ -60,6 +61,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 16:13:2](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A13%3A2%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وجعلوا لله مما - 6-136#Teks ayat|Al-An'am 6:136]]
+  - Bentuk ayat: `ذَرَأَ`
+  - Makna pada ayat: Dia telah ciptakan
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 6:136:4](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A136%3A4%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "membisikkan pikiran jahat"
 occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/فوسوس إليه الشيطان - 20-120#Teks ayat|Taha 20:120]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فوسوس لهما الشيطان - 7-20#Teks ayat|Al-A'raf 7:20]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الفاء استئنافية ; فعل ماض`
   - Sumber: [QAC 20:120:1](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A120%3A1%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فوسوس لهما الشيطان - 7-20#Teks ayat|Al-A'raf 7:20]]
+  - Bentuk ayat: `فَوَسْوَسَ`
+  - Makna pada ayat: maka membisikkan pikiran jahat
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الفاء استئنافية ; فعل ماض
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الفاء استئنافية ; فعل ماض`
+  - Sumber: [QAC 7:20:1](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A20%3A1%29)
 
 ## Pertanyaan terbuka
 

@@ -29,6 +29,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/متاع في الدنيا - 10-70#Teks ayat|Yunus 10:70]]"
   - "[[03 Al-Quran/Ayat/011 Hud/وأن استغفروا ربكم - 11-3#Teks ayat|Hud 11:3]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-38#Teks ayat|At-Tawbah 9:38]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال اهبطوا بعضكم - 7-24#Teks ayat|Al-A'raf 7:24]]"
 cssclasses:
   - arabic-note
 ---
@@ -250,6 +251,15 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 9:38:22](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A38%3A22%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قال اهبطوا بعضكم - 7-24#Teks ayat|Al-A'raf 7:24]]
+  - Bentuk ayat: `وَمَتَاعٌ`
+  - Makna pada ayat: dan kesenangan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine indefinite noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine indefinite noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 7:24:10](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A24%3A10%29)
 
 ## Pertanyaan terbuka
 

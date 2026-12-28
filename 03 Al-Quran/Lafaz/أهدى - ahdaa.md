@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/035 Fatir/وأقسموا بالله جهد - 35-42#Teks ayat|Fatir 35:42]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/قل فأتوا بكتاب - 28-49#Teks ayat|Al-Qasas 28:49]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/قل كل يعمل - 17-84#Teks ayat|Al-Isra 17:84]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/أو تقولوا لو - 6-157#Teks ayat|Al-An'am 6:157]]"
 cssclasses:
   - arabic-note
 ---
@@ -73,6 +74,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
   - Sumber: [QAC 17:84:10](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A84%3A10%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/أو تقولوا لو - 6-157#Teks ayat|Al-An'am 6:157]]
+  - Bentuk ayat: `أَهْدَىٰ`
+  - Makna pada ayat: lebih mendapat petunjuk
+  - Fungsi gramatikal: N – accusative masculine singular noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine singular noun ; اسم منصوب`
+  - Sumber: [QAC 6:157:9](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A157%3A9%29)
 
 ## Pertanyaan terbuka
 

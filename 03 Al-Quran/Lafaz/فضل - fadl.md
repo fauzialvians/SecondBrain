@@ -55,6 +55,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/ومنهم من عاهد - 9-75#Teks ayat|At-Tawbah 9:75]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/فلما آتاهم من - 9-76#Teks ayat|At-Tawbah 9:76]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/يا أيها الذين آمنوا - 8-29#Teks ayat|Al-Anfal 8:29]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وقالت أولاهم لأخراهم - 7-39#Teks ayat|Al-A'raf 7:39]]"
 cssclasses:
   - arabic-note
 ---
@@ -533,6 +534,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 8:29:17](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A29%3A17%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وقالت أولاهم لأخراهم - 7-39#Teks ayat|Al-A'raf 7:39]]
+  - Bentuk ayat: `فَضْلٍ`
+  - Makna pada ayat: kelebihan
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 7:39:9](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A39%3A9%29)
 
 ## Pertanyaan terbuka
 

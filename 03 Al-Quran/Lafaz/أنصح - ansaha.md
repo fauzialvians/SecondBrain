@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "aku memberi nasihat"
 occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/ولا ينفعكم نصحي - 11-34#Teks ayat|Hud 11:34]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/أبلغكم رسالات ربي - 7-62#Teks ayat|Al-A'raf 7:62]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,14 @@ cssclasses:
   - Fungsi gramatikal: V – 1st person singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
   - Morfologi QAC: `V – 1st person singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
   - Sumber: [QAC 11:34:7](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A34%3A7%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/أبلغكم رسالات ربي - 7-62#Teks ayat|Al-A'raf 7:62]]
+  - Bentuk ayat: `وَأَنصَحُ`
+  - Makna pada ayat: dan aku menasehatkan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person singular imperfect verb ; الواو عاطفة ; فعل مضارع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person singular imperfect verb ; الواو عاطفة ; فعل مضارع`
+  - Sumber: [QAC 7:62:4](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A62%3A4%29)
 
 ## Pertanyaan terbuka
 

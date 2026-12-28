@@ -7,6 +7,7 @@ meaning: "disebut"
 occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/في بيوت أذن - 24-36#Teks ayat|An-Nur 24:36]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/الذين أخرجوا من - 22-40#Teks ayat|Al-Hajj 22:40]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ولا تأكلوا مما - 6-121#Teks ayat|Al-An'am 6:121]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular passive imperfect verb ; فعل مضارع مبني للمجهول
   - Morfologi QAC: `V – 3rd person masculine singular passive imperfect verb ; فعل مضارع مبني للمجهول`
   - Sumber: [QAC 22:40:23](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A40%3A23%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ولا تأكلوا مما - 6-121#Teks ayat|Al-An'am 6:121]]
+  - Bentuk ayat: `يُذْكَرِ`
+  - Makna pada ayat: disebut
+  - Fungsi gramatikal: V – 3rd person masculine singular passive imperfect verb, jussive mood ; فعل مضارع مبني للمجهول مجزوم
+  - Morfologi QAC: `V – 3rd person masculine singular passive imperfect verb, jussive mood ; فعل مضارع مبني للمجهول مجزوم`
+  - Sumber: [QAC 6:121:5](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A121%3A5%29)
 
 ## Pertanyaan terbuka
 

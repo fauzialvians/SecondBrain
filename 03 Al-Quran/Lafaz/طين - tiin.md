@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وقال فرعون يا أيها - 28-38#Teks ayat|Al-Qasas 28:38]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ولقد خلقنا الإنسان - 23-12#Teks ayat|Al-Mu'minun 23:12]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وإذ قلنا للملائكة - 17-61#Teks ayat|Al-Isra 17:61]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال ما منعك - 7-12#Teks ayat|Al-A'raf 7:12]]"
 cssclasses:
   - arabic-note
 ---
@@ -104,6 +105,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun → Clay ; اسم منصوب`
   - Sumber: [QAC 17:61:13](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A61%3A13%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قال ما منعك - 7-12#Teks ayat|Al-A'raf 7:12]]
+  - Bentuk ayat: `طِينٍ`
+  - Makna pada ayat: tanah
+  - Fungsi gramatikal: N – genitive masculine indefinite noun → Clay ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun → Clay ; اسم مجرور`
+  - Sumber: [QAC 7:12:17](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A12%3A17%29)
 
 ## Pertanyaan terbuka
 

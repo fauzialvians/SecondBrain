@@ -45,6 +45,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/ويوم يحشرهم كأن - 10-45#Teks ayat|Yunus 10:45]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/قل لا أملك - 10-49#Teks ayat|Yunus 10:49]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/يسألونك عن الساعة - 7-187#Teks ayat|Al-A'raf 7:187]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولكل أمة أجل - 7-34#Teks ayat|Al-A'raf 7:34]]"
 cssclasses:
   - arabic-note
 ---
@@ -431,6 +432,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
   - Sumber: [QAC 7:187:3](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A187%3A3%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولكل أمة أجل - 7-34#Teks ayat|Al-A'raf 7:34]]
+  - Bentuk ayat: `سَاعَةً ۖ`
+  - Makna pada ayat: sesaat
+  - Fungsi gramatikal: T – accusative feminine indefinite time adverb ; ظرف زمان منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `T – accusative feminine indefinite time adverb ; ظرف زمان منصوب`
+  - Sumber: [QAC 7:34:9](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A34%3A9%29)
 
 ## Pertanyaan terbuka
 

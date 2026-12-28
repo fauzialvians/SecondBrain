@@ -12,6 +12,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/والذين يجتنبون كبائر - 42-37#Teks ayat|Ash-Shuraa 42:37]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/والذين يؤذون المؤمنين - 33-58#Teks ayat|Al-Ahzab 33:58]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/إن الذين جاءوا - 24-11#Teks ayat|An-Nur 24:11]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وذروا ظاهر الإثم - 6-120#Teks ayat|Al-An'am 6:120]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قل إنما حرم - 7-33#Teks ayat|Al-A'raf 7:33]]"
 cssclasses:
   - arabic-note
 ---
@@ -96,6 +98,30 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 24:11:21](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A11%3A21%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وذروا ظاهر الإثم - 6-120#Teks ayat|Al-An'am 6:120]]
+  - Bentuk ayat: `الْإِثْمِ`
+  - Makna pada ayat: dosa
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 6:120:3](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A120%3A3%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وذروا ظاهر الإثم - 6-120#Teks ayat|Al-An'am 6:120]]
+  - Bentuk ayat: `الْإِثْمَ`
+  - Makna pada ayat: dosa
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 6:120:8](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A120%3A8%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قل إنما حرم - 7-33#Teks ayat|Al-A'raf 7:33]]
+  - Bentuk ayat: `وَالْإِثْمَ`
+  - Makna pada ayat: dan perbuatan dosa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 7:33:11](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A33%3A11%29)
 
 ## Pertanyaan terbuka
 

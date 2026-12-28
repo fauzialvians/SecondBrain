@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/وإذا وقع القول - 27-82#Teks ayat|An-Naml 27:82]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فأخرجناهم من جنات - 26-57#Teks ayat|Ash-Shu'ara 26:57]]"
   - "[[03 Al-Quran/Ayat/020 Taha/الذي جعل لكم - 20-53#Teks ayat|Taha 20:53]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وهو الذي يرسل - 7-57#Teks ayat|Al-A'raf 7:57]]"
 cssclasses:
   - arabic-note
 ---
@@ -87,6 +88,14 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 20:53:14](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A53%3A14%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وهو الذي يرسل - 7-57#Teks ayat|Al-A'raf 7:57]]
+  - Bentuk ayat: `فَأَخْرَجْنَا`
+  - Makna pada ayat: maka Kami keluarkan
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; الفاء عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `فَ` (partikel penghubung prefiks), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; الفاء عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 7:57:20](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A57%3A20%29)
 
 ## Pertanyaan terbuka
 

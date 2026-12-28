@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/فلما أن جاء - 12-96#Teks ayat|Yusuf 12:96]]"
   - "[[03 Al-Quran/Ayat/011 Hud/ولا أقول لكم - 11-31#Teks ayat|Hud 11:31]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قل لا أملك - 7-188#Teks ayat|Al-A'raf 7:188]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/أبلغكم رسالات ربي - 7-62#Teks ayat|Al-A'raf 7:62]]"
 cssclasses:
   - arabic-note
 ---
@@ -64,6 +65,14 @@ cssclasses:
   - Fungsi gramatikal: V – 1st person singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 1st person singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 7:188:14](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A188%3A14%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/أبلغكم رسالات ربي - 7-62#Teks ayat|Al-A'raf 7:62]]
+  - Bentuk ayat: `وَأَعْلَمُ`
+  - Makna pada ayat: dan aku mengetahui
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 1st person singular imperfect verb ; الواو استئنافية ; فعل مضارع
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 1st person singular imperfect verb ; الواو استئنافية ; فعل مضارع`
+  - Sumber: [QAC 7:62:6](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A62%3A6%29)
 
 ## Pertanyaan terbuka
 

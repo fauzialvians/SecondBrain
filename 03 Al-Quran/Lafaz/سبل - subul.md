@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وألقى في الأرض - 16-15#Teks ayat|An-Nahl 16:15]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ثم كلي من - 16-69#Teks ayat|An-Nahl 16:69]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وما لنا ألا - 14-12#Teks ayat|Ibrahim 14:12]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وأن هذا صراطي - 6-153#Teks ayat|Al-An'am 6:153]]"
 cssclasses:
   - arabic-note
 ---
@@ -106,6 +107,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 1st person plural possessive pronoun ; اسم منصوب و«نا» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 14:12:9](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A12%3A9%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وأن هذا صراطي - 6-153#Teks ayat|Al-An'am 6:153]]
+  - Bentuk ayat: `السُّبُلَ`
+  - Makna pada ayat: jalan-jalan
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 6:153:8](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A153%3A8%29)
 
 ## Pertanyaan terbuka
 

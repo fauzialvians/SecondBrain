@@ -6,6 +6,8 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "Kami jelaskan"
 occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وجعلنا الليل والنهار - 17-12#Teks ayat|Al-Isra 17:12]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وهذا صراط ربك - 6-126#Teks ayat|Al-An'am 6:126]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولقد جئناهم بكتاب - 7-52#Teks ayat|Al-A'raf 7:52]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +43,23 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 1st person plural (form II) perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 17:12:22](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A12%3A22%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وهذا صراط ربك - 6-126#Teks ayat|Al-An'am 6:126]]
+  - Bentuk ayat: `فَصَّلْنَا`
+  - Makna pada ayat: Kami telah menjelaskan
+  - Fungsi gramatikal: V – 1st person plural (form II) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural (form II) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 6:126:6](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A126%3A6%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولقد جئناهم بكتاب - 7-52#Teks ayat|Al-A'raf 7:52]]
+  - Bentuk ayat: `فَصَّلْنَاهُ`
+  - Makna pada ayat: Kami jelaskan
+  - Fungsi gramatikal: V – 1st person plural (form II) perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 1st person plural (form II) perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 7:52:4](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A52%3A4%29)
 
 ## Pertanyaan terbuka
 

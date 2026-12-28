@@ -7,6 +7,7 @@ meaning: "kematian"
 occurrences:
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/أم حسب الذين - 45-21#Teks ayat|Al-Jathiyah 45:21]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/إذا لأذقناك ضعف - 17-75#Teks ayat|Al-Isra 17:75]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل إن صلاتي - 6-162#Teks ayat|Al-An'am 6:162]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,15 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 17:75:6](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A75%3A6%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل إن صلاتي - 6-162#Teks ayat|Al-An'am 6:162]]
+  - Bentuk ayat: `وَمَمَاتِي`
+  - Makna pada ayat: dan matiku
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; PRON – 1st person singular possessive pronoun ; الواو عاطفة ; اسم منصوب والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; PRON – 1st person singular possessive pronoun ; الواو عاطفة ; اسم منصوب والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 6:162:6](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A162%3A6%29)
 
 ## Pertanyaan terbuka
 

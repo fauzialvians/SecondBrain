@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/قالت فذلكن الذي - 12-32#Teks ayat|Yusuf 12:32]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/قاتلوا الذين لا - 9-29#Teks ayat|At-Tawbah 9:29]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فغلبوا هنالك وانقلبوا - 7-119#Teks ayat|Al-A'raf 7:119]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال فاهبط منها - 7-13#Teks ayat|Al-A'raf 7:13]]"
 cssclasses:
   - arabic-note
 ---
@@ -64,6 +65,14 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
   - Sumber: [QAC 7:119:4](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A119%3A4%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قال فاهبط منها - 7-13#Teks ayat|Al-A'raf 7:13]]
+  - Bentuk ayat: `الصَّاغِرِينَ`
+  - Makna pada ayat: orang-orang yang rendah
+  - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 7:13:13](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A13%3A13%29)
 
 ## Pertanyaan terbuka
 

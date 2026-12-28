@@ -53,6 +53,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/يسألونك عن الساعة - 7-187#Teks ayat|Al-A'raf 7:187]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/فلم تقتلوهم ولكن - 8-17#Teks ayat|Al-Anfal 8:17]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/وما لهم ألا - 8-34#Teks ayat|Al-Anfal 8:34]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ولو أننا نزلنا - 6-111#Teks ayat|Al-An'am 6:111]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال يا قوم ليس - 7-61#Teks ayat|Al-A'raf 7:61]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال يا قوم ليس - 7-67#Teks ayat|Al-A'raf 7:67]]"
 cssclasses:
   - arabic-note
 ---
@@ -490,6 +493,32 @@ cssclasses:
   - Imbuhan: `وَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; ACC – accusative particle ; الواو استئنافية ; حرف نصب من اخوات «ان»`
   - Sumber: [QAC 8:34:18](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A34%3A18%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ولو أننا نزلنا - 6-111#Teks ayat|Al-An'am 6:111]]
+  - Bentuk ayat: `وَلَٰكِنَّ`
+  - Makna pada ayat: akan tetapi
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; الواو عاطفة ; حرف نصب من اخوات «ان»
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; الواو عاطفة ; حرف نصب من اخوات «ان»`
+  - Sumber: [QAC 6:111:20](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A111%3A20%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قال يا قوم ليس - 7-61#Teks ayat|Al-A'raf 7:61]]
+  - Bentuk ayat: `وَلَٰكِنِّي`
+  - Makna pada ayat: akan tetapi aku
+  - Fungsi gramatikal: REM – prefixed resumption particle ; ACC – accusative particle ; PRON – 1st person singular object pronoun ; الواو استئنافية ; حرف نصب من اخوات «ان» والياء ضمير متصل في محل نصب اسم «لاكن»
+  - Imbuhan: `وَ` (segmen QAC REM), `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; ACC – accusative particle ; PRON – 1st person singular object pronoun ; الواو استئنافية ; حرف نصب من اخوات «ان» والياء ضمير متصل في محل نصب اسم «لاكن»`
+  - Sumber: [QAC 7:61:6](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A61%3A6%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قال يا قوم ليس - 7-67#Teks ayat|Al-A'raf 7:67]]
+  - Bentuk ayat: `وَلَٰكِنِّي`
+  - Makna pada ayat: akan tetapi aku
+  - Fungsi gramatikal: REM – prefixed resumption particle ; ACC – accusative particle ; PRON – 1st person singular object pronoun ; الواو استئنافية ; حرف نصب من اخوات «ان» والياء ضمير متصل في محل نصب اسم «لاكن»
+  - Imbuhan: `وَ` (segmen QAC REM), `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; ACC – accusative particle ; PRON – 1st person singular object pronoun ; الواو استئنافية ; حرف نصب من اخوات «ان» والياء ضمير متصل في محل نصب اسم «لاكن»`
+  - Sumber: [QAC 7:67:6](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A67%3A6%29)
 
 ## Pertanyaan terbuka
 

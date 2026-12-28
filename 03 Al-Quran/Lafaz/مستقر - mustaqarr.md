@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/إنها ساءت مستقرا - 25-66#Teks ayat|Al-Furqan 25:66]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/خالدين فيها حسنت - 25-76#Teks ayat|Al-Furqan 25:76]]"
   - "[[03 Al-Quran/Ayat/011 Hud/وما من دابة - 11-6#Teks ayat|Hud 11:6]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال اهبطوا بعضكم - 7-24#Teks ayat|Al-A'raf 7:24]]"
 cssclasses:
   - arabic-note
 ---
@@ -88,6 +89,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative masculine (form X) passive participle ; PRON – 3rd person feminine singular possessive pronoun ; اسم منصوب و«ها» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 11:6:11](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A6%3A11%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قال اهبطوا بعضكم - 7-24#Teks ayat|Al-A'raf 7:24]]
+  - Bentuk ayat: `مُسْتَقَرٌّ`
+  - Makna pada ayat: tempat menetap
+  - Fungsi gramatikal: N – nominative masculine indefinite (form X) passive participle ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite (form X) passive participle ; اسم مرفوع`
+  - Sumber: [QAC 7:24:9](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A24%3A9%29)
 
 ## Pertanyaan terbuka
 

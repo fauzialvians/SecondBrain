@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "daun"
 occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/فأكلا منها فبدت - 20-121#Teks ayat|Taha 20:121]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فدلاهما بغرور فلما - 7-22#Teks ayat|Al-A'raf 7:22]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,13 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine noun → Leaf ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine noun → Leaf ; اسم مجرور`
   - Sumber: [QAC 20:121:10](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A121%3A10%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فدلاهما بغرور فلما - 7-22#Teks ayat|Al-A'raf 7:22]]
+  - Bentuk ayat: `وَرَقِ`
+  - Makna pada ayat: daun
+  - Fungsi gramatikal: N – genitive masculine noun → Leaf ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun → Leaf ; اسم مجرور`
+  - Sumber: [QAC 7:22:13](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A22%3A13%29)
 
 ## Pertanyaan terbuka
 

@@ -3,12 +3,13 @@ type: quran-lexeme
 lemma: "حَمَلَتْ"
 root: "[[03 Al-Quran/Akar Kata/Referensi/حمل|حمل]]"
 part_of_speech: "fiil (QAC POS V)"
-meaning: "mengandung"
+meaning: "mengandung; membawa; melekat"
 occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ووصينا الإنسان بوالديه - 46-15#Teks ayat|Al-Ahqaf 46:15]]"
   - "[[03 Al-Quran/Ayat/031 Luqman/ووصينا الإنسان بوالديه - 31-14#Teks ayat|Luqman 31:14]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/فحملته فانتبذت به - 19-22#Teks ayat|Maryam 19:22]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/هو الذي خلقكم - 7-189#Teks ayat|Al-A'raf 7:189]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وعلى الذين هادوا - 6-146#Teks ayat|Al-An'am 6:146]]"
 cssclasses:
   - arabic-note
 ---
@@ -19,7 +20,7 @@ cssclasses:
 > **Lafaz:** حَمَلَتْ
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/حمل|حمل]]
 > **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
-> **Arti ringkas:** mengandung
+> **Arti ringkas:** mengandung; membawa; melekat
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -69,6 +70,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 7:189:14](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A189%3A14%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وعلى الذين هادوا - 6-146#Teks ayat|Al-An'am 6:146]]
+  - Bentuk ayat: `حَمَلَتْ`
+  - Makna pada ayat: terbawa/melekat
+  - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 6:146:16](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A146%3A16%29)
 
 ## Pertanyaan terbuka
 

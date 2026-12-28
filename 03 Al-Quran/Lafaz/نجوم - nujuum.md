@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/فنظر نظرة في - 37-88#Teks ayat|As-Saffat 37:88]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ألم تر أن - 22-18#Teks ayat|Al-Hajj 22:18]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وسخر لكم الليل - 16-12#Teks ayat|An-Nahl 16:12]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/إن ربكم الله - 7-54#Teks ayat|Al-A'raf 7:54]]"
 cssclasses:
   - arabic-note
 ---
@@ -95,6 +96,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural noun → Star ; الواو عاطفة ; اسم مرفوع`
   - Sumber: [QAC 16:12:7](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A12%3A7%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/إن ربكم الله - 7-54#Teks ayat|Al-A'raf 7:54]]
+  - Bentuk ayat: `وَالنُّجُومَ`
+  - Makna pada ayat: dan bintang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural noun → Star ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural noun → Star ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 7:54:22](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A54%3A22%29)
 
 ## Pertanyaan terbuka
 

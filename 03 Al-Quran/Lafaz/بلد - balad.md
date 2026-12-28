@@ -11,6 +11,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/035 Fatir/والله الذي أرسل - 35-9#Teks ayat|Fatir 35:9]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وتحمل أثقالكم إلى - 16-7#Teks ayat|An-Nahl 16:7]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وإذ قال إبراهيم - 14-35#Teks ayat|Ibrahim 14:35]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وهو الذي يرسل - 7-57#Teks ayat|Al-A'raf 7:57]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/والبلد الطيب يخرج - 7-58#Teks ayat|Al-A'raf 7:58]]"
 cssclasses:
   - arabic-note
 ---
@@ -84,6 +86,23 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 14:35:7](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A35%3A7%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وهو الذي يرسل - 7-57#Teks ayat|Al-A'raf 7:57]]
+  - Bentuk ayat: `لِبَلَدٍ`
+  - Makna pada ayat: ke negeri/tanah
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine indefinite noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 7:57:15](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A57%3A15%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/والبلد الطيب يخرج - 7-58#Teks ayat|Al-A'raf 7:58]]
+  - Bentuk ayat: `وَالْبَلَدُ`
+  - Makna pada ayat: dan negeri/tanah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; N – nominative masculine noun ; الواو استئنافية ; اسم مرفوع
+  - Imbuhan: `وَ` (segmen QAC REM), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `REM – prefixed resumption particle ; N – nominative masculine noun ; الواو استئنافية ; اسم مرفوع`
+  - Sumber: [QAC 7:58:1](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A58%3A1%29)
 
 ## Pertanyaan terbuka
 

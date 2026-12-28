@@ -7,6 +7,7 @@ meaning: "orang-orang yang absen/tidak hadir"
 occurrences:
   - "[[03 Al-Quran/Ayat/082 Al-Infitar/وما هم عنها - 82-16#Teks ayat|Al-Infitar 82:16]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/وتفقد الطير فقال - 27-20#Teks ayat|An-Naml 27:20]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فلنقصن عليهم بعلم - 7-7#Teks ayat|Al-A'raf 7:7]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,13 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
   - Sumber: [QAC 27:20:12](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A20%3A12%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فلنقصن عليهم بعلم - 7-7#Teks ayat|Al-A'raf 7:7]]
+  - Bentuk ayat: `غَائِبِينَ`
+  - Makna pada ayat: yang gaib
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 7:7:6](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A7%3A6%29)
 
 ## Pertanyaan terbuka
 

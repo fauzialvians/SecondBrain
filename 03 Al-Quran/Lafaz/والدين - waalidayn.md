@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "kedua orang tua"
 occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وقضى ربك ألا - 17-23#Teks ayat|Al-Isra 17:23]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل تعالوا أتل - 6-151#Teks ayat|Al-An'am 6:151]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – prefixed preposition bi ; N – genitive masculine dual noun ; الواو عاطفة ; جار ومجرور`
   - Sumber: [QAC 17:23:7](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A23%3A7%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل تعالوا أتل - 6-151#Teks ayat|Al-An'am 6:151]]
+  - Bentuk ayat: `وَبِالْوَالِدَيْنِ`
+  - Makna pada ayat: dan/terhadap kedua orang tua
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; P – prefixed preposition bi ; N – genitive masculine dual noun ; الواو عاطفة ; جار ومجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – prefixed preposition bi ; N – genitive masculine dual noun ; الواو عاطفة ; جار ومجرور`
+  - Sumber: [QAC 6:151:12](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A151%3A12%29)
 
 ## Pertanyaan terbuka
 

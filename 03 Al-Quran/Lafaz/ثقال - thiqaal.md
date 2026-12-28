@@ -7,6 +7,7 @@ meaning: "tebal/berat"
 occurrences:
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/هو الذي يريكم - 13-12#Teks ayat|Ar-Ra'd 13:12]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/انفروا خفافا وثقالا - 9-41#Teks ayat|At-Tawbah 9:41]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وهو الذي يرسل - 7-57#Teks ayat|Al-A'raf 7:57]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural indefinite noun ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 9:41:3](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A41%3A3%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وهو الذي يرسل - 7-57#Teks ayat|Al-A'raf 7:57]]
+  - Bentuk ayat: `ثِقَالًا`
+  - Makna pada ayat: tebal/berat
+  - Fungsi gramatikal: ADJ – accusative masculine plural indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine plural indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 7:57:13](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A57%3A13%29)
 
 ## Pertanyaan terbuka
 

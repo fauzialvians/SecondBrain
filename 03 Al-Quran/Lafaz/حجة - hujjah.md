@@ -3,11 +3,12 @@ type: quran-lexeme
 lemma: "حُجَّة"
 root: "[[03 Al-Quran/Akar Kata/Referensi/حجج|حجج]]"
 part_of_speech: "isim (QAC POS N)"
-meaning: "bantahan/pertengkaran"
+meaning: "bantahan/pertengkaran; hujah/dalil"
 occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/فلذلك فادع واستقم - 42-15#Teks ayat|Ash-Shuraa 42:15]]"
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/والذين يحاجون في - 42-16#Teks ayat|Ash-Shuraa 42:16]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وإذا تتلى عليهم - 45-25#Teks ayat|Al-Jathiyah 45:25]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل فلله الحجة - 6-149#Teks ayat|Al-An'am 6:149]]"
 cssclasses:
   - arabic-note
 ---
@@ -18,7 +19,7 @@ cssclasses:
 > **Lafaz:** حُجَّة
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/حجج|حجج]]
 > **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
-> **Arti ringkas:** bantahan/pertengkaran
+> **Arti ringkas:** bantahan/pertengkaran; hujah/dalil
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -60,6 +61,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative feminine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 45:25:8](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A25%3A8%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل فلله الحجة - 6-149#Teks ayat|Al-An'am 6:149]]
+  - Bentuk ayat: `الْحُجَّةُ`
+  - Makna pada ayat: hujjah/alasan
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 6:149:3](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A149%3A3%29)
 
 ## Pertanyaan terbuka
 

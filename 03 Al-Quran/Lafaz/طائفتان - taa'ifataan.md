@@ -7,6 +7,7 @@ meaning: "dua golongan"
 occurrences:
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/وإن طائفتان من - 49-9#Teks ayat|Al-Hujurat 49:9]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/وإذ يعدكم الله - 8-7#Teks ayat|Al-Anfal 8:7]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/أن تقولوا إنما - 6-156#Teks ayat|Al-An'am 6:156]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,13 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive feminine dual noun ; اسم مجرور`
   - Sumber: [QAC 8:7:5](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A7%3A5%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/أن تقولوا إنما - 6-156#Teks ayat|Al-An'am 6:156]]
+  - Bentuk ayat: `طَائِفَتَيْنِ`
+  - Makna pada ayat: dua golongan
+  - Fungsi gramatikal: N – genitive feminine dual noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive feminine dual noun ; اسم مجرور`
+  - Sumber: [QAC 6:156:7](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A156%3A7%29)
 
 ## Pertanyaan terbuka
 

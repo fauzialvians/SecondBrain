@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/وأخذ الذين ظلموا - 11-67#Teks ayat|Hud 11:67]]"
   - "[[03 Al-Quran/Ayat/011 Hud/ولما جاء أمرنا - 11-94#Teks ayat|Hud 11:94]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فأخذتهم الرجفة فأصبحوا - 7-91#Teks ayat|Al-A'raf 7:91]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فأخذتهم الرجفة فأصبحوا - 7-78#Teks ayat|Al-A'raf 7:78]]"
 cssclasses:
   - arabic-note
 ---
@@ -95,6 +96,14 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC CAUS), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CAUS – prefixed particle of cause ; V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; الفاء سببية ; فعل ماض من اخوات «كان» والواو ضمير متصل في محل رفع اسم «اصبح»`
   - Sumber: [QAC 7:91:3](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A91%3A3%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فأخذتهم الرجفة فأصبحوا - 7-78#Teks ayat|Al-A'raf 7:78]]
+  - Bentuk ayat: `فَأَصْبَحُوا`
+  - Makna pada ayat: maka jadilah mereka
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل ماض من اخوات «كان» والواو ضمير متصل في محل رفع اسم «اصبح»
+  - Imbuhan: `فَ` (segmen QAC REM), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل ماض من اخوات «كان» والواو ضمير متصل في محل رفع اسم «اصبح»`
+  - Sumber: [QAC 7:78:3](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A78%3A3%29)
 
 ## Pertanyaan terbuka
 

@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ما آمنت قبلهم - 21-6#Teks ayat|Al-Anbiya 21:6]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/وجاوزنا ببني إسرائيل - 10-90#Teks ayat|Yunus 10:90]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/فلولا كانت قرية - 10-98#Teks ayat|Yunus 10:98]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/هل ينظرون إلا - 6-158#Teks ayat|Al-An'am 6:158]]"
 cssclasses:
   - arabic-note
 ---
@@ -65,6 +66,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person feminine singular (form IV) perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person feminine singular (form IV) perfect verb ; فعل ماض`
   - Sumber: [QAC 10:98:4](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A98%3A4%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/هل ينظرون إلا - 6-158#Teks ayat|Al-An'am 6:158]]
+  - Bentuk ayat: `آمَنَتْ`
+  - Makna pada ayat: ia beriman
+  - Fungsi gramatikal: V – 3rd person feminine singular (form IV) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular (form IV) perfect verb ; فعل ماض`
+  - Sumber: [QAC 6:158:26](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A158%3A26%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,7 @@ meaning: "Kami meminta"
 occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/وأمر أهلك بالصلاة - 20-132#Teks ayat|Taha 20:132]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/فوربك لنسألنهم أجمعين - 15-92#Teks ayat|Al-Hijr 15:92]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فلنسألن الذين أرسل - 7-6#Teks ayat|Al-A'raf 7:6]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,24 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 1st person plural imperfect verb ; EMPH – emphatic suffix nūn ; PRON – 3rd person masculine plural object pronoun ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 15:92:2](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A92%3A2%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فلنسألن الذين أرسل - 7-6#Teks ayat|Al-A'raf 7:6]]
+  - Bentuk ayat: `فَلَنَسْأَلَنَّ`
+  - Makna pada ayat: maka sesungguhnya Kami akan menanyai
+  - Fungsi gramatikal: REM – prefixed resumption particle ; EMPH – emphatic prefix lām ; V – 1st person plural imperfect verb ; EMPH – emphatic suffix nūn ; الفاء استئنافية ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد
+  - Imbuhan: `فَ` (segmen QAC REM), `لَ` (penanda taukid), `نَّ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; EMPH – emphatic prefix lām ; V – 1st person plural imperfect verb ; EMPH – emphatic suffix nūn ; الفاء استئنافية ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد`
+  - Sumber: [QAC 7:6:1](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A6%3A1%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فلنسألن الذين أرسل - 7-6#Teks ayat|Al-A'raf 7:6]]
+  - Bentuk ayat: `وَلَنَسْأَلَنَّ`
+  - Makna pada ayat: dan sesungguhnya Kami akan menanyai
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; V – 1st person plural imperfect verb ; EMPH – emphatic suffix nūn ; الواو عاطفة ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `لَ` (penanda taukid), `نَّ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; V – 1st person plural imperfect verb ; EMPH – emphatic suffix nūn ; الواو عاطفة ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد`
+  - Sumber: [QAC 7:6:5](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A6%3A5%29)
 
 ## Pertanyaan terbuka
 

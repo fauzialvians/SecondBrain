@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/واذكر أخا عاد - 46-21#Teks ayat|Al-Ahqaf 46:21]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/ألا تعلوا علي - 27-31#Teks ayat|An-Naml 27:31]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/فناداها من تحتها - 19-24#Teks ayat|Maryam 19:24]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل تعالوا أتل - 6-151#Teks ayat|Al-An'am 6:151]]"
 cssclasses:
   - arabic-note
 ---
@@ -73,6 +74,13 @@ cssclasses:
   - Fungsi gramatikal: INT – particle of interpretation ; PRO – prohibition particle ; حرف تفسير ; حرف نهي
   - Morfologi QAC: `INT – particle of interpretation ; PRO – prohibition particle ; حرف تفسير ; حرف نهي`
   - Sumber: [QAC 19:24:4](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A24%3A4%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل تعالوا أتل - 6-151#Teks ayat|Al-An'am 6:151]]
+  - Bentuk ayat: `أَلَّا`
+  - Makna pada ayat: bahwa janganlah
+  - Fungsi gramatikal: INT – particle of interpretation ; PRO – prohibition particle ; حرف تفسير ; حرف نهي
+  - Morfologi QAC: `INT – particle of interpretation ; PRO – prohibition particle ; حرف تفسير ; حرف نهي`
+  - Sumber: [QAC 6:151:8](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A151%3A8%29)
 
 ## Pertanyaan terbuka
 

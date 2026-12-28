@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "keduanya mulai"
 occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/فأكلا منها فبدت - 20-121#Teks ayat|Taha 20:121]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فدلاهما بغرور فلما - 7-22#Teks ayat|Al-A'raf 7:22]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `ا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine dual perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والألف ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 20:121:6](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A121%3A6%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فدلاهما بغرور فلما - 7-22#Teks ayat|Al-A'raf 7:22]]
+  - Bentuk ayat: `وَطَفِقَا`
+  - Makna pada ayat: dan keduanya memulai
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine dual perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والألف ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `ا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine dual perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والألف ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 7:22:9](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A22%3A9%29)
 
 ## Pertanyaan terbuka
 

@@ -3,7 +3,7 @@ type: quran-lexeme
 lemma: "أَحْسَنَ"
 root: "[[03 Al-Quran/Akar Kata/Referensi/حسن|حسن]]"
 part_of_speech: "fiil (QAC POS V)"
-meaning: "membaguskan"
+meaning: "membaguskan; berbuat baik"
 occurrences:
   - "[[03 Al-Quran/Ayat/064 At-Taghabun/خلق السماوات والأرض - 64-3#Teks ayat|At-Taghabun 64:3]]"
   - "[[03 Al-Quran/Ayat/065 At-Talaq/رسولا يتلو عليكم - 65-11#Teks ayat|At-Talaq 65:11]]"
@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/إن الذين آمنوا - 18-30#Teks ayat|Al-Kahf 18:30]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/ورفع أبويه على - 12-100#Teks ayat|Yusuf 12:100]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/وراودته التي هو - 12-23#Teks ayat|Yusuf 12:23]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ثم آتينا موسى - 6-154#Teks ayat|Al-An'am 6:154]]"
 cssclasses:
   - arabic-note
 ---
@@ -23,7 +24,7 @@ cssclasses:
 > **Lafaz:** أَحْسَنَ
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/حسن|حسن]]
 > **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
-> **Arti ringkas:** membaguskan
+> **Arti ringkas:** membaguskan; berbuat baik
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -98,6 +99,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض`
   - Sumber: [QAC 12:23:18](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A23%3A18%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ثم آتينا موسى - 6-154#Teks ayat|Al-An'am 6:154]]
+  - Bentuk ayat: `أَحْسَنَ`
+  - Makna pada ayat: berbuat baik
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض`
+  - Sumber: [QAC 6:154:8](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A154%3A8%29)
 
 ## Pertanyaan terbuka
 

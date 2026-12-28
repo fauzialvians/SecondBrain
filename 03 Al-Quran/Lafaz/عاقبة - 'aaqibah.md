@@ -32,6 +32,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/فكذبوه فنجيناه ومن - 10-73#Teks ayat|Yunus 10:73]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ثم بعثنا من - 7-103#Teks ayat|Al-A'raf 7:103]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال موسى لقومه - 7-128#Teks ayat|Al-A'raf 7:128]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل يا قوم اعملوا - 6-135#Teks ayat|Al-An'am 6:135]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وأمطرنا عليهم مطرا - 7-84#Teks ayat|Al-A'raf 7:84]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولا تقعدوا بكل - 7-86#Teks ayat|Al-A'raf 7:86]]"
 cssclasses:
   - arabic-note
 ---
@@ -254,6 +257,27 @@ cssclasses:
   - Imbuhan: `وَ` (segmen QAC REM), `الْ` (artikel penentu isim)
   - Morfologi QAC: `REM – prefixed resumption particle ; N – nominative feminine noun ; الواو استئنافية ; اسم مرفوع`
   - Sumber: [QAC 7:128:15](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A128%3A15%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل يا قوم اعملوا - 6-135#Teks ayat|Al-An'am 6:135]]
+  - Bentuk ayat: `عَاقِبَةُ`
+  - Makna pada ayat: kesudahan (hasil)
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 6:135:13](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A135%3A13%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وأمطرنا عليهم مطرا - 7-84#Teks ayat|Al-A'raf 7:84]]
+  - Bentuk ayat: `عَاقِبَةُ`
+  - Makna pada ayat: akibat/kesudahan
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 7:84:7](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A84%3A7%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولا تقعدوا بكل - 7-86#Teks ayat|Al-A'raf 7:86]]
+  - Bentuk ayat: `عَاقِبَةُ`
+  - Makna pada ayat: akibat/kesudahan
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 7:86:23](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A86%3A23%29)
 
 ## Pertanyaan terbuka
 

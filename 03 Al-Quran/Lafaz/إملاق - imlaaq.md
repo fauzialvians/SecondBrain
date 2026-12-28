@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "kemiskinan"
 occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/ولا تقتلوا أولادكم - 17-31#Teks ayat|Al-Isra 17:31]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل تعالوا أتل - 6-151#Teks ayat|Al-An'am 6:151]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite (form IV) verbal noun ; اسم مجرور`
   - Sumber: [QAC 17:31:5](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A31%3A5%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل تعالوا أتل - 6-151#Teks ayat|Al-An'am 6:151]]
+  - Bentuk ayat: `إِمْلَاقٍ ۖ`
+  - Makna pada ayat: kemiskinan
+  - Fungsi gramatikal: N – genitive masculine indefinite (form IV) verbal noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite (form IV) verbal noun ; اسم مجرور`
+  - Sumber: [QAC 6:151:18](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A151%3A18%29)
 
 ## Pertanyaan terbuka
 

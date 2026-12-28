@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ثم خلقنا النطفة - 23-14#Teks ayat|Al-Mu'minun 23:14]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وهو الذي سخر - 16-14#Teks ayat|An-Nahl 16:14]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/إنما حرم عليكم - 16-115#Teks ayat|An-Nahl 16:115]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل لا أجد - 6-145#Teks ayat|Al-An'am 6:145]]"
 cssclasses:
   - arabic-note
 ---
@@ -95,6 +96,13 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun → Pork ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 16:115:6](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A115%3A6%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل لا أجد - 6-145#Teks ayat|Al-An'am 6:145]]
+  - Bentuk ayat: `لَحْمَ`
+  - Makna pada ayat: daging
+  - Fungsi gramatikal: N – accusative masculine noun → Pork ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun → Pork ; اسم منصوب`
+  - Sumber: [QAC 6:145:20](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A145%3A20%29)
 
 ## Pertanyaan terbuka
 

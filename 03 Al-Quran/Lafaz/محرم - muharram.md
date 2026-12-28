@@ -6,6 +6,8 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "yang dihormati"
 occurrences:
   - "[[03 Al-Quran/Ayat/014 Ibrahim/ربنا إني أسكنت - 14-37#Teks ayat|Ibrahim 14:37]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وقالوا ما في - 6-139#Teks ayat|Al-An'am 6:139]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل لا أجد - 6-145#Teks ayat|Al-An'am 6:145]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +42,23 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine (form II) passive participle ; اسم مجرور`
   - Sumber: [QAC 14:37:12](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A37%3A12%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وقالوا ما في - 6-139#Teks ayat|Al-An'am 6:139]]
+  - Bentuk ayat: `وَمُحَرَّمٌ`
+  - Makna pada ayat: dan yang diharamkan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine indefinite (form II) passive participle ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine indefinite (form II) passive participle ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 6:139:9](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A139%3A9%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل لا أجد - 6-145#Teks ayat|Al-An'am 6:145]]
+  - Bentuk ayat: `مُحَرَّمًا`
+  - Makna pada ayat: sesuatu yang diharamkan
+  - Fungsi gramatikal: N – accusative masculine indefinite (form II) passive participle ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite (form II) passive participle ; اسم منصوب`
+  - Sumber: [QAC 6:145:8](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A145%3A8%29)
 
 ## Pertanyaan terbuka
 

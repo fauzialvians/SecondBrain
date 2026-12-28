@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/وأمطرنا عليهم مطرا - 27-58#Teks ayat|An-Naml 27:58]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/ولقد أتوا على - 25-40#Teks ayat|Al-Furqan 25:40]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وأمطرنا عليهم مطرا - 26-173#Teks ayat|Ash-Shu'ara 26:173]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وأمطرنا عليهم مطرا - 7-84#Teks ayat|Al-A'raf 7:84]]"
 cssclasses:
   - arabic-note
 ---
@@ -71,6 +72,14 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine noun → Rain ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine noun → Rain ; اسم مرفوع`
   - Sumber: [QAC 26:173:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A173%3A5%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وأمطرنا عليهم مطرا - 7-84#Teks ayat|Al-A'raf 7:84]]
+  - Bentuk ayat: `مَّطَرًا ۖ`
+  - Makna pada ayat: hujan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 7:84:3](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A84%3A3%29)
 
 ## Pertanyaan terbuka
 

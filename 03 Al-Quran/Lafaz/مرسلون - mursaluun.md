@@ -33,6 +33,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/قال فما خطبكم - 15-57#Teks ayat|Al-Hijr 15:57]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/فلما جاء آل - 15-61#Teks ayat|Al-Hijr 15:61]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/ولقد كذب أصحاب - 15-80#Teks ayat|Al-Hijr 15:80]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فلنسألن الذين أرسل - 7-6#Teks ayat|Al-A'raf 7:6]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فعقروا الناقة وعتوا - 7-77#Teks ayat|Al-A'raf 7:77]]"
 cssclasses:
   - arabic-note
 ---
@@ -284,6 +286,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine plural (form IV) passive participle ; اسم منصوب`
   - Sumber: [QAC 15:80:5](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A80%3A5%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فلنسألن الذين أرسل - 7-6#Teks ayat|Al-A'raf 7:6]]
+  - Bentuk ayat: `الْمُرْسَلِينَ`
+  - Makna pada ayat: para Rasul
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) passive participle ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural (form IV) passive participle ; اسم منصوب`
+  - Sumber: [QAC 7:6:6](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A6%3A6%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فعقروا الناقة وعتوا - 7-77#Teks ayat|Al-A'raf 7:77]]
+  - Bentuk ayat: `الْمُرْسَلِينَ`
+  - Makna pada ayat: orang-orang yang diutus
+  - Fungsi gramatikal: N – genitive masculine plural (form IV) passive participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural (form IV) passive participle ; اسم مجرور`
+  - Sumber: [QAC 7:77:15](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A77%3A15%29)
 
 ## Pertanyaan terbuka
 

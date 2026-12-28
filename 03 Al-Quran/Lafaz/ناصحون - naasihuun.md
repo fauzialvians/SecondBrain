@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وحرمنا عليه المراضع - 28-12#Teks ayat|Al-Qasas 28:12]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وجاء رجل من - 28-20#Teks ayat|Al-Qasas 28:20]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/قالوا يا أبانا ما - 12-11#Teks ayat|Yusuf 12:11]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وقاسمهما إني لكما - 7-21#Teks ayat|Al-A'raf 7:21]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فتولى عنهم وقال - 7-79#Teks ayat|Al-A'raf 7:79]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +61,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine plural active participle ; اللام لام التوكيد ; اسم مرفوع`
   - Sumber: [QAC 12:11:11](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A11%3A11%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وقاسمهما إني لكما - 7-21#Teks ayat|Al-A'raf 7:21]]
+  - Bentuk ayat: `النَّاصِحِينَ`
+  - Makna pada ayat: orang-orang yang memberi nasehat
+  - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 7:21:5](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A21%3A5%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فتولى عنهم وقال - 7-79#Teks ayat|Al-A'raf 7:79]]
+  - Bentuk ayat: `النَّاصِحِينَ`
+  - Makna pada ayat: orang-orang yang memberi nasehat
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 7:79:14](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A79%3A14%29)
 
 ## Pertanyaan terbuka
 

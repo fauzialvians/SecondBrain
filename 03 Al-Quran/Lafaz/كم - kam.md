@@ -21,6 +21,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/أفلم يهد لهم - 20-128#Teks ayat|Taha 20:128]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وكم أهلكنا من - 17-17#Teks ayat|Al-Isra 17:17]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وكذلك بعثناهم ليتساءلوا - 18-19#Teks ayat|Al-Kahf 18:19]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وكم من قرية - 7-4#Teks ayat|Al-A'raf 7:4]]"
 cssclasses:
   - arabic-note
 ---
@@ -168,6 +169,14 @@ cssclasses:
   - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
   - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
   - Sumber: [QAC 18:19:8](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A19%3A8%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وكم من قرية - 7-4#Teks ayat|Al-A'raf 7:4]]
+  - Bentuk ayat: `وَكَم`
+  - Makna pada ayat: dan berapa banyak
+  - Fungsi gramatikal: REM – prefixed resumption particle ; N – nominative noun ; الواو استئنافية ; اسم مرفوع
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; N – nominative noun ; الواو استئنافية ; اسم مرفوع`
+  - Sumber: [QAC 7:4:1](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A4%3A1%29)
 
 ## Pertanyaan terbuka
 

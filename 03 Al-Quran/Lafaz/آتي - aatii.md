@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/قال عفريت من - 27-39#Teks ayat|An-Naml 27:39]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/قال الذي عنده - 27-40#Teks ayat|An-Naml 27:40]]"
   - "[[03 Al-Quran/Ayat/020 Taha/إذ رأى نارا - 20-10#Teks ayat|Taha 20:10]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ثم لآتينهم من - 7-17#Teks ayat|Al-A'raf 7:17]]"
 cssclasses:
   - arabic-note
 ---
@@ -101,7 +102,18 @@ cssclasses:
   - Morfologi QAC: `V – 1st person singular imperfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 20:10:11](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A10%3A11%29)
 
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ثم لآتينهم من - 7-17#Teks ayat|Al-A'raf 7:17]]
+  - Bentuk ayat: `لَآتِيَنَّهُم`
+  - Makna pada ayat: sungguh saya akan mendatangi mereka
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; V – 2nd person masculine singular imperfect verb ; PRON – 3rd person masculine plural object pronoun ; اللام لام التوكيد ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `لَ` (penanda taukid), `هُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 2nd person masculine singular imperfect verb ; PRON – 3rd person masculine plural object pronoun ; اللام لام التوكيد ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 7:17:2](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A17%3A2%29)
+
 ## Pertanyaan terbuka
+
+- QAC menandai `لَآتِيَنَّهُم` (7:17:2) sebagai orang kedua, sedangkan gloss dan terjemahan Kemenag memaknainya orang pertama. Perlu dibandingkan dengan rujukan i‘rab.
 
 ## Tautan
 

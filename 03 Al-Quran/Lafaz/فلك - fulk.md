@@ -26,6 +26,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/ويصنع الفلك وكلما - 11-38#Teks ayat|Hud 11:38]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/هو الذي يسيركم - 10-22#Teks ayat|Yunus 10:22]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/فكذبوه فنجيناه ومن - 10-73#Teks ayat|Yunus 10:73]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فكذبوه فأنجيناه والذين - 7-64#Teks ayat|Al-A'raf 7:64]]"
 cssclasses:
   - arabic-note
 ---
@@ -220,6 +221,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun → Noah's Ark ; اسم مجرور`
   - Sumber: [QAC 10:73:6](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A73%3A6%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فكذبوه فأنجيناه والذين - 7-64#Teks ayat|Al-A'raf 7:64]]
+  - Bentuk ayat: `الْفُلْكِ`
+  - Makna pada ayat: perahu
+  - Fungsi gramatikal: N – genitive masculine noun → Noah's Ark ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun → Noah's Ark ; اسم مجرور`
+  - Sumber: [QAC 7:64:6](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A64%3A6%29)
 
 ## Pertanyaan terbuka
 

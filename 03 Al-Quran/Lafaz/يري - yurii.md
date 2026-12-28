@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/هو الذي يريكم - 13-12#Teks ayat|Ar-Ra'd 13:12]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/إذ يريكهم الله - 8-43#Teks ayat|Al-Anfal 8:43]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/وإذ يريكموهم إذ - 8-44#Teks ayat|Al-Anfal 8:44]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/يا بني آدم لا - 7-27#Teks ayat|Al-A'raf 7:27]]"
 cssclasses:
   - arabic-note
 ---
@@ -112,7 +113,18 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; PRON – 2nd person masculine plural first object pronoun ; PRON – 3rd person masculine plural second object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به اول و«هم» ضمير متصل في محل نصب مفعول به ثان`
   - Sumber: [QAC 8:44:2](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A44%3A2%29)
 
+- [[03 Al-Quran/Ayat/007 Al-A'raf/يا بني آدم لا - 7-27#Teks ayat|Al-A'raf 7:27]]
+  - Bentuk ayat: `لِيُرِيَهُمَا`
+  - Makna pada ayat: untuk memperlihatkan keduanya
+  - Fungsi gramatikal: PRP – prefixed particle of purpose lām ; V – 3rd person masculine singular (form IV) passive imperfect verb, subjunctive mood ; PRON – 3rd person dual object pronoun ; اللام لام التعليل ; فعل مضارع مبني للمجهول منصوب والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `لِ` (segmen QAC PRP), `هُمَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 3rd person masculine singular (form IV) passive imperfect verb, subjunctive mood ; PRON – 3rd person dual object pronoun ; اللام لام التعليل ; فعل مضارع مبني للمجهول منصوب والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 7:27:14](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A27%3A14%29)
+
 ## Pertanyaan terbuka
+
+- QAC menandai `لِيُرِيَهُمَا` (7:27:14) sebagai pasif, sedangkan gloss dan terjemahan Kemenag memaknainya aktif. Perlu dibandingkan dengan rujukan i‘rab.
 
 ## Tautan
 

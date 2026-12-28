@@ -7,6 +7,7 @@ meaning: "ringan"
 occurrences:
   - "[[03 Al-Quran/Ayat/101 Al-Qariah/وأما من خفت - 101-8#Teks ayat|Al-Qari'ah 101:8]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ومن خفت موازينه - 23-103#Teks ayat|Al-Mu'minun 23:103]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ومن خفت موازينه - 7-9#Teks ayat|Al-A'raf 7:9]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 23:103:2](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A103%3A2%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ومن خفت موازينه - 7-9#Teks ayat|Al-A'raf 7:9]]
+  - Bentuk ayat: `خَفَّتْ`
+  - Makna pada ayat: ringan
+  - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 7:9:2](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A9%3A2%29)
 
 ## Pertanyaan terbuka
 

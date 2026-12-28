@@ -31,6 +31,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فأخذتهم الرجفة فأصبحوا - 7-91#Teks ayat|Al-A'raf 7:91]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وكتبنا له في - 7-145#Teks ayat|Al-A'raf 7:145]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فخلف من بعدهم - 7-169#Teks ayat|Al-A'raf 7:169]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/لهم دار السلام - 6-127#Teks ayat|Al-An'am 6:127]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل يا قوم اعملوا - 6-135#Teks ayat|Al-An'am 6:135]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فأخذتهم الرجفة فأصبحوا - 7-78#Teks ayat|Al-A'raf 7:78]]"
 cssclasses:
   - arabic-note
 ---
@@ -274,6 +277,30 @@ cssclasses:
   - Imbuhan: `وَ` (segmen QAC REM), `ال` (artikel penentu isim)
   - Morfologi QAC: `REM – prefixed resumption particle ; N – nominative feminine singular noun ; الواو استئنافية ; اسم مرفوع`
   - Sumber: [QAC 7:169:34](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A169%3A34%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/لهم دار السلام - 6-127#Teks ayat|Al-An'am 6:127]]
+  - Bentuk ayat: `دَارُ`
+  - Makna pada ayat: rumah
+  - Fungsi gramatikal: N – nominative feminine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 6:127:2](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A127%3A2%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل يا قوم اعملوا - 6-135#Teks ayat|Al-An'am 6:135]]
+  - Bentuk ayat: `الدَّارِ ۗ`
+  - Makna pada ayat: tempat kediaman/dunia
+  - Fungsi gramatikal: N – genitive feminine singular noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine singular noun ; اسم مجرور`
+  - Sumber: [QAC 6:135:14](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A135%3A14%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فأخذتهم الرجفة فأصبحوا - 7-78#Teks ayat|Al-A'raf 7:78]]
+  - Bentuk ayat: `دَارِهِمْ`
+  - Makna pada ayat: rumah mereka
+  - Fungsi gramatikal: N – genitive feminine singular noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine singular noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 7:78:5](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A78%3A5%29)
 
 ## Pertanyaan terbuka
 
