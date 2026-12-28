@@ -10,6 +10,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/واعلموا أن فيكم - 49-7#Teks ayat|Al-Hujurat 49:7]]"
   - "[[03 Al-Quran/Ayat/011 Hud/فإلم يستجيبوا لكم - 11-14#Teks ayat|Hud 11:14]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-123#Teks ayat|At-Tawbah 9:123]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/واعلموا أنما غنمتم - 8-41#Teks ayat|Al-Anfal 8:41]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/فسيحوا في الأرض - 9-2#Teks ayat|At-Tawbah 9:2]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وأذان من الله - 9-3#Teks ayat|At-Tawbah 9:3]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/إن عدة الشهور - 9-36#Teks ayat|At-Tawbah 9:36]]"
 cssclasses:
   - arabic-note
 ---
@@ -77,6 +81,38 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 9:123:12](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A123%3A12%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/واعلموا أنما غنمتم - 8-41#Teks ayat|Al-Anfal 8:41]]
+  - Bentuk ayat: `۞ وَاعْلَمُوا`
+  - Makna pada ayat: dan ketahuilah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 8:41:1](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A41%3A1%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/فسيحوا في الأرض - 9-2#Teks ayat|At-Tawbah 9:2]]
+  - Bentuk ayat: `وَاعْلَمُوا`
+  - Makna pada ayat: dan ketahuilah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 9:2:6](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A2%3A6%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وأذان من الله - 9-3#Teks ayat|At-Tawbah 9:3]]
+  - Bentuk ayat: `فَاعْلَمُوا`
+  - Makna pada ayat: maka ketahuilah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `فَ` (segmen QAC REM), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 9:3:23](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A3%3A23%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/إن عدة الشهور - 9-36#Teks ayat|At-Tawbah 9:36]]
+  - Bentuk ayat: `وَاعْلَمُوا`
+  - Makna pada ayat: dan ketahuilah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 9:36:32](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A36%3A32%29)
 
 ## Pertanyaan terbuka
 

@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/069 Al-Haqqah/خذوه فغلوه - 69-30#Teks ayat|Al-Haqqah 69:30]]"
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/ما أفاء الله - 59-7#Teks ayat|Al-Hashr 59:7]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/خذوه فاعتلوه إلى - 44-47#Teks ayat|Ad-Dukhan 44:47]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/فإذا انسلخ الأشهر - 9-5#Teks ayat|At-Tawbah 9:5]]"
 cssclasses:
   - arabic-note
 ---
@@ -62,6 +63,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 44:47:1](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A47%3A1%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/فإذا انسلخ الأشهر - 9-5#Teks ayat|At-Tawbah 9:5]]
+  - Bentuk ayat: `وَخُذُوهُمْ`
+  - Makna pada ayat: dan tangkaplah mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `و` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 9:5:9](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A5%3A9%29)
 
 ## Pertanyaan terbuka
 

@@ -15,6 +15,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/الذين أخرجوا من - 22-40#Teks ayat|Al-Hajj 22:40]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ما قدروا الله - 22-74#Teks ayat|Al-Hajj 22:74]]"
   - "[[03 Al-Quran/Ayat/011 Hud/فلما جاء أمرنا - 11-66#Teks ayat|Hud 11:66]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/كدأب آل فرعون - 8-52#Teks ayat|Al-Anfal 8:52]]"
 cssclasses:
   - arabic-note
 ---
@@ -125,6 +126,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
   - Sumber: [QAC 11:66:17](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A66%3A17%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/كدأب آل فرعون - 8-52#Teks ayat|Al-Anfal 8:52]]
+  - Bentuk ayat: `قَوِيٌّ`
+  - Makna pada ayat: Maha Kuat
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 8:52:15](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A52%3A15%29)
 
 ## Pertanyaan terbuka
 

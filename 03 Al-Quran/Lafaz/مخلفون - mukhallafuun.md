@@ -7,6 +7,7 @@ meaning: "orang-orang yang tertinggal"
 occurrences:
   - "[[03 Al-Quran/Ayat/048 Al-Fath/سيقول لك المخلفون - 48-11#Teks ayat|Al-Fath 48:11]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/سيقول المخلفون إذا - 48-15#Teks ayat|Al-Fath 48:15]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/فرح المخلفون بمقعدهم - 9-81#Teks ayat|At-Tawbah 9:81]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine plural (form II) passive participle ; اسم مرفوع`
   - Sumber: [QAC 48:15:2](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A15%3A2%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/فرح المخلفون بمقعدهم - 9-81#Teks ayat|At-Tawbah 9:81]]
+  - Bentuk ayat: `الْمُخَلَّفُونَ`
+  - Makna pada ayat: orang-orang yang ditinggalkan
+  - Fungsi gramatikal: N – nominative masculine plural (form II) passive participle ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural (form II) passive participle ; اسم مرفوع`
+  - Sumber: [QAC 9:81:2](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A81%3A2%29)
 
 ## Pertanyaan terbuka
 

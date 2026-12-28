@@ -14,6 +14,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وإذا تتلى عليهم - 22-72#Teks ayat|Al-Hajj 22:72]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/إن الله يأمر - 16-90#Teks ayat|An-Nahl 16:90]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/التائبون العابدون الحامدون - 9-112#Teks ayat|At-Tawbah 9:112]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/المنافقون والمنافقات بعضهم - 9-67#Teks ayat|At-Tawbah 9:67]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/والمؤمنون والمؤمنات بعضهم - 9-71#Teks ayat|At-Tawbah 9:71]]"
 cssclasses:
   - arabic-note
 ---
@@ -113,6 +115,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine (form IV) passive participle ; اسم مجرور`
   - Sumber: [QAC 9:112:11](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A112%3A11%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/المنافقون والمنافقات بعضهم - 9-67#Teks ayat|At-Tawbah 9:67]]
+  - Bentuk ayat: `بِالْمُنكَرِ`
+  - Makna pada ayat: kepada kemungkaran
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine (form IV) passive participle ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine (form IV) passive participle ; جار ومجرور`
+  - Sumber: [QAC 9:67:7](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A67%3A7%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/والمؤمنون والمؤمنات بعضهم - 9-71#Teks ayat|At-Tawbah 9:71]]
+  - Bentuk ayat: `الْمُنكَرِ`
+  - Makna pada ayat: berbuat kemungkaran
+  - Fungsi gramatikal: N – genitive masculine (form IV) passive participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine (form IV) passive participle ; اسم مجرور`
+  - Sumber: [QAC 9:71:10](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A71%3A10%29)
 
 ## Pertanyaan terbuka
 

@@ -3,7 +3,7 @@ type: quran-lexeme
 lemma: "أَغْنَىٰ"
 root: "[[03 Al-Quran/Akar Kata/Referensi/غني|غني]]"
 part_of_speech: "fiil madhi bentuk IV orang ketiga tunggal maskulin"
-meaning: "dia memberi manfaat"
+meaning: "dia memberi manfaat; mencukupi"
 occurrences:
   - "[[03 Al-Quran/Ayat/111 Al-Masad/ما أغنى عنه - 111-2#Teks ayat|Al-Masad 111:2]]"
   - "[[03 Al-Quran/Ayat/093 Ad-Duhaa/ووجدك عائلا فأغنى - 93-8#Teks ayat|Ad-Duhaa 93:8]]"
@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/أفلم يسيروا في - 40-82#Teks ayat|Ghafir 40:82]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ما أغنى عنهم - 26-207#Teks ayat|Ash-Shu'ara 26:207]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/فما أغنى عنهم - 15-84#Teks ayat|Al-Hijr 15:84]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/يحلفون بالله ما - 9-74#Teks ayat|At-Tawbah 9:74]]"
 cssclasses:
   - arabic-note
 ---
@@ -24,7 +25,7 @@ cssclasses:
 > **Lafaz:** أَغْنَىٰ
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/غني|غني]]
 > **Kedudukan:** <span class="pos-fiil">fiil madhi bentuk IV orang ketiga tunggal maskulin</span>
-> **Arti ringkas:** dia memberi manfaat
+> **Arti ringkas:** dia memberi manfaat; mencukupi
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -107,7 +108,18 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 15:84:2](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A84%3A2%29)
 
+- [[03 Al-Quran/Ayat/009 At-Tawbah/يحلفون بالله ما - 9-74#Teks ayat|At-Tawbah 9:74]]
+  - Bentuk ayat: `أَغْنَاهُمُ`
+  - Makna pada ayat: mencukupkan mereka
+  - Fungsi gramatikal: V – 1st person singular imperfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُمُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 1st person singular imperfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 9:74:20](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A74%3A20%29)
+
 ## Pertanyaan terbuka
+
+- QAC menandai `أَغْنَاهُمُ` (9:74:20) sebagai orang pertama tunggal mudhari, sedangkan pelakunya pada gloss dan terjemahan Kemenag adalah Allah. Perlu dibandingkan dengan rujukan i‘rab.
 
 ## Tautan
 

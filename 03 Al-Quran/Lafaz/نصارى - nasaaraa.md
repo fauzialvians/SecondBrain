@@ -6,6 +6,7 @@ part_of_speech: "nama khusus (QAC POS PN)"
 meaning: "orang-orang Nasrani"
 occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/إن الذين آمنوا - 22-17#Teks ayat|Al-Hajj 22:17]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وقالت اليهود عزير - 9-30#Teks ayat|At-Tawbah 9:30]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – accusative plural proper noun → Christianity ; الواو عاطفة ; اسم علم منصوب`
   - Sumber: [QAC 22:17:7](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A17%3A7%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وقالت اليهود عزير - 9-30#Teks ayat|At-Tawbah 9:30]]
+  - Bentuk ayat: `النَّصَارَى`
+  - Makna pada ayat: orang-orang Nasrani
+  - Fungsi gramatikal: PN – nominative plural proper noun → Christianity ; اسم علم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `PN – nominative plural proper noun → Christianity ; اسم علم مرفوع`
+  - Sumber: [QAC 9:30:7](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A30%3A7%29)
 
 ## Pertanyaan terbuka
 

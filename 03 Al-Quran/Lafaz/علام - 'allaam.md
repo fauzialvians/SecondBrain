@@ -6,6 +6,7 @@ part_of_speech: "sifat (QAC POS ADJ)"
 meaning: "Maha Mengetahui"
 occurrences:
   - "[[03 Al-Quran/Ayat/034 Saba/قل إن ربي - 34-48#Teks ayat|Saba 34:48]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ألم يعلموا أن - 9-78#Teks ayat|At-Tawbah 9:78]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,13 @@ cssclasses:
   - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
   - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
   - Sumber: [QAC 34:48:6](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A48%3A6%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ألم يعلموا أن - 9-78#Teks ayat|At-Tawbah 9:78]]
+  - Bentuk ayat: `عَلَّامُ`
+  - Makna pada ayat: amat mengetahui
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 9:78:10](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A78%3A10%29)
 
 ## Pertanyaan terbuka
 

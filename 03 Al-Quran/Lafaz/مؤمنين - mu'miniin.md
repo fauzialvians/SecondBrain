@@ -92,6 +92,17 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/ولو شاء ربك - 10-99#Teks ayat|Yunus 10:99]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/ثم ننجي رسلنا - 10-103#Teks ayat|Yunus 10:103]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/قل يا أيها الناس - 10-104#Teks ayat|Yunus 10:104]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/وإن يريدوا أن - 8-62#Teks ayat|Al-Anfal 8:62]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/يا أيها النبي حسبك - 8-64#Teks ayat|Al-Anfal 8:64]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/يا أيها النبي حرض - 8-65#Teks ayat|Al-Anfal 8:65]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ألا تقاتلون قوما - 9-13#Teks ayat|At-Tawbah 9:13]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/قاتلوهم يعذبهم الله - 9-14#Teks ayat|At-Tawbah 9:14]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/أم حسبتم أن - 9-16#Teks ayat|At-Tawbah 9:16]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ثم أنزل الله - 9-26#Teks ayat|At-Tawbah 9:26]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ومنهم الذين يؤذون - 9-61#Teks ayat|At-Tawbah 9:61]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/يحلفون بالله لكم - 9-62#Teks ayat|At-Tawbah 9:62]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وعد الله المؤمنين - 9-72#Teks ayat|At-Tawbah 9:72]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/الذين يلمزون المطوعين - 9-79#Teks ayat|At-Tawbah 9:79]]"
 cssclasses:
   - arabic-note
 ---
@@ -807,6 +818,91 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural (form IV) active participle ; اسم مجرور`
   - Sumber: [QAC 10:104:26](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A104%3A26%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/وإن يريدوا أن - 8-62#Teks ayat|Al-Anfal 8:62]]
+  - Bentuk ayat: `وَبِالْمُؤْمِنِينَ`
+  - Makna pada ayat: dan dengan orang-orang yang beriman
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; P – prefixed preposition bi ; N – genitive masculine plural (form IV) active participle ; الواو عاطفة ; جار ومجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – prefixed preposition bi ; N – genitive masculine plural (form IV) active participle ; الواو عاطفة ; جار ومجرور`
+  - Sumber: [QAC 8:62:12](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A62%3A12%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/يا أيها النبي حسبك - 8-64#Teks ayat|Al-Anfal 8:64]]
+  - Bentuk ayat: `الْمُؤْمِنِينَ`
+  - Makna pada ayat: orang-orang mukmin/beriman
+  - Fungsi gramatikal: N – genitive masculine plural (form IV) active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural (form IV) active participle ; اسم مجرور`
+  - Sumber: [QAC 8:64:8](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A64%3A8%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/يا أيها النبي حرض - 8-65#Teks ayat|Al-Anfal 8:65]]
+  - Bentuk ayat: `الْمُؤْمِنِينَ`
+  - Makna pada ayat: orang-orang mukmin/beriman
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
+  - Sumber: [QAC 8:65:4](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A65%3A4%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ألا تقاتلون قوما - 9-13#Teks ayat|At-Tawbah 9:13]]
+  - Bentuk ayat: `مُّؤْمِنِينَ`
+  - Makna pada ayat: orang-orang yang beriman
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
+  - Sumber: [QAC 9:13:20](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A13%3A20%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/قاتلوهم يعذبهم الله - 9-14#Teks ayat|At-Tawbah 9:14]]
+  - Bentuk ayat: `مُّؤْمِنِينَ`
+  - Makna pada ayat: orang-orang yang beriman
+  - Fungsi gramatikal: ADJ – genitive masculine plural (form IV) active participle ; صفة مجرورة
+  - Morfologi QAC: `ADJ – genitive masculine plural (form IV) active participle ; صفة مجرورة`
+  - Sumber: [QAC 9:14:11](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A14%3A11%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/أم حسبتم أن - 9-16#Teks ayat|At-Tawbah 9:16]]
+  - Bentuk ayat: `الْمُؤْمِنِينَ`
+  - Makna pada ayat: orang-orang yang beriman
+  - Fungsi gramatikal: N – genitive masculine plural (form IV) active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural (form IV) active participle ; اسم مجرور`
+  - Sumber: [QAC 9:16:19](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A16%3A19%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ثم أنزل الله - 9-26#Teks ayat|At-Tawbah 9:26]]
+  - Bentuk ayat: `الْمُؤْمِنِينَ`
+  - Makna pada ayat: orang-orang beriman
+  - Fungsi gramatikal: N – genitive masculine plural (form IV) active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural (form IV) active participle ; اسم مجرور`
+  - Sumber: [QAC 9:26:8](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A26%3A8%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ومنهم الذين يؤذون - 9-61#Teks ayat|At-Tawbah 9:61]]
+  - Bentuk ayat: `لِلْمُؤْمِنِينَ`
+  - Makna pada ayat: pada orang-orang mukmin
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural (form IV) active participle ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks), `لْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural (form IV) active participle ; جار ومجرور`
+  - Sumber: [QAC 9:61:15](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A61%3A15%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/يحلفون بالله لكم - 9-62#Teks ayat|At-Tawbah 9:62]]
+  - Bentuk ayat: `مُؤْمِنِينَ`
+  - Makna pada ayat: orang-orang yang beriman
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
+  - Sumber: [QAC 9:62:12](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A62%3A12%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وعد الله المؤمنين - 9-72#Teks ayat|At-Tawbah 9:72]]
+  - Bentuk ayat: `الْمُؤْمِنِينَ`
+  - Makna pada ayat: orang-orang beriman laki-laki
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
+  - Sumber: [QAC 9:72:3](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A72%3A3%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/الذين يلمزون المطوعين - 9-79#Teks ayat|At-Tawbah 9:79]]
+  - Bentuk ayat: `الْمُؤْمِنِينَ`
+  - Makna pada ayat: orang-orang mukmin
+  - Fungsi gramatikal: N – genitive masculine plural (form IV) active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural (form IV) active participle ; اسم مجرور`
+  - Sumber: [QAC 9:79:5](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A79%3A5%29)
 
 ## Pertanyaan terbuka
 

@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ذلك ومن عاقب - 22-60#Teks ayat|Al-Hajj 22:60]]"
   - "[[03 Al-Quran/Ayat/011 Hud/ويا قوم من ينصرني - 11-30#Teks ayat|Hud 11:30]]"
   - "[[03 Al-Quran/Ayat/011 Hud/قال يا قوم أرأيتم - 11-63#Teks ayat|Hud 11:63]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/قاتلوهم يعذبهم الله - 9-14#Teks ayat|At-Tawbah 9:14]]"
 cssclasses:
   - arabic-note
 ---
@@ -149,6 +150,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; PRON – 1st person singular object pronoun ; فعل مضارع والياء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 11:63:14](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A63%3A14%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/قاتلوهم يعذبهم الله - 9-14#Teks ayat|At-Tawbah 9:14]]
+  - Bentuk ayat: `وَيَنصُرْكُمْ`
+  - Makna pada ayat: dan Dia akan menolong kamu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb, jussive mood ; PRON – 2nd person masculine plural object pronoun ; الواو عاطفة ; فعل مضارع مجزوم والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb, jussive mood ; PRON – 2nd person masculine plural object pronoun ; الواو عاطفة ; فعل مضارع مجزوم والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 9:14:6](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A14%3A6%29)
 
 ## Pertanyaan terbuka
 

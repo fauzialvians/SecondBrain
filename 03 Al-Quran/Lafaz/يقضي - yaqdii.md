@@ -9,6 +9,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/والله يقضي بالحق - 40-20#Teks ayat|Ghafir 40:20]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/إن ربك يقضي - 27-78#Teks ayat|An-Naml 27:78]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/ولقد بوأنا بني - 10-93#Teks ayat|Yunus 10:93]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/إذ أنتم بالعدوة - 8-42#Teks ayat|Al-Anfal 8:42]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/وإذ يريكموهم إذ - 8-44#Teks ayat|Al-Anfal 8:44]]"
 cssclasses:
   - arabic-note
 ---
@@ -63,6 +65,22 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 10:93:17](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A93%3A17%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/إذ أنتم بالعدوة - 8-42#Teks ayat|Al-Anfal 8:42]]
+  - Bentuk ayat: `لِّيَقْضِيَ`
+  - Makna pada ayat: karena hendak menetapkan
+  - Fungsi gramatikal: PRP – prefixed particle of purpose lām ; V – 3rd person masculine singular imperfect verb, subjunctive mood ; اللام لام التعليل ; فعل مضارع منصوب
+  - Imbuhan: `لِّ` (segmen QAC PRP)
+  - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 3rd person masculine singular imperfect verb, subjunctive mood ; اللام لام التعليل ; فعل مضارع منصوب`
+  - Sumber: [QAC 8:42:17](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A42%3A17%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/وإذ يريكموهم إذ - 8-44#Teks ayat|Al-Anfal 8:44]]
+  - Bentuk ayat: `لِيَقْضِيَ`
+  - Makna pada ayat: karena hendak menetapkan
+  - Fungsi gramatikal: PRP – prefixed particle of purpose lām ; V – 3rd person masculine singular imperfect verb, subjunctive mood ; اللام لام التعليل ; فعل مضارع منصوب
+  - Imbuhan: `لِ` (segmen QAC PRP)
+  - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 3rd person masculine singular imperfect verb, subjunctive mood ; اللام لام التعليل ; فعل مضارع منصوب`
+  - Sumber: [QAC 8:44:11](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A44%3A11%29)
 
 ## Pertanyaan terbuka
 

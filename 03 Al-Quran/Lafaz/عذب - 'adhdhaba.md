@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "dia mengazab"
 occurrences:
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/ولولا أن كتب - 59-3#Teks ayat|Al-Hashr 59:3]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ثم أنزل الله - 9-26#Teks ayat|At-Tawbah 9:26]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 3rd person masculine singular (form II) perfect verb ; PRON – 3rd person masculine plural object pronoun ; اللام لام التوكيد ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 59:3:7](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A3%3A7%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ثم أنزل الله - 9-26#Teks ayat|At-Tawbah 9:26]]
+  - Bentuk ayat: `وَعَذَّبَ`
+  - Makna pada ayat: dan Dia mengazab
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form II) perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form II) perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 9:26:13](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A26%3A13%29)
 
 ## Pertanyaan terbuka
 

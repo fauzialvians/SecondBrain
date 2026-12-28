@@ -39,6 +39,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/وما ظلمناهم ولكن - 11-101#Teks ayat|Hud 11:101]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/وما كان هذا - 10-37#Teks ayat|Yunus 10:37]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/قل يا أيها الناس - 10-104#Teks ayat|Yunus 10:104]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/إذ أنتم بالعدوة - 8-42#Teks ayat|Al-Anfal 8:42]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/لو كان عرضا - 9-42#Teks ayat|At-Tawbah 9:42]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ولو أرادوا الخروج - 9-46#Teks ayat|At-Tawbah 9:46]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ألم يأتهم نبأ - 9-70#Teks ayat|At-Tawbah 9:70]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/لكن الرسول والذين - 9-88#Teks ayat|At-Tawbah 9:88]]"
 cssclasses:
   - arabic-note
 ---
@@ -336,6 +341,45 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; AMD – amendment particle ; الواو عاطفة ; حرف استدراك`
   - Sumber: [QAC 10:104:17](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A104%3A17%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/إذ أنتم بالعدوة - 8-42#Teks ayat|Al-Anfal 8:42]]
+  - Bentuk ayat: `وَلَٰكِن`
+  - Makna pada ayat: akan tetapi
+  - Fungsi gramatikal: REM – prefixed resumption particle ; AMD – amendment particle ; الواو استئنافية ; حرف استدراك
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; AMD – amendment particle ; الواو استئنافية ; حرف استدراك`
+  - Sumber: [QAC 8:42:16](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A42%3A16%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/لو كان عرضا - 9-42#Teks ayat|At-Tawbah 9:42]]
+  - Bentuk ayat: `وَلَٰكِن`
+  - Makna pada ayat: dan tetapi
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; AMD – amendment particle ; الواو عاطفة ; حرف استدراك
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; AMD – amendment particle ; الواو عاطفة ; حرف استدراك`
+  - Sumber: [QAC 9:42:8](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A42%3A8%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ولو أرادوا الخروج - 9-46#Teks ayat|At-Tawbah 9:46]]
+  - Bentuk ayat: `وَلَٰكِن`
+  - Makna pada ayat: akan tetapi
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; AMD – amendment particle ; الواو عاطفة ; حرف استدراك
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; AMD – amendment particle ; الواو عاطفة ; حرف استدراك`
+  - Sumber: [QAC 9:46:7](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A46%3A7%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ألم يأتهم نبأ - 9-70#Teks ayat|At-Tawbah 9:70]]
+  - Bentuk ayat: `وَلَٰكِن`
+  - Makna pada ayat: akan tetapi
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; AMD – amendment particle ; الواو عاطفة ; حرف استدراك
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; AMD – amendment particle ; الواو عاطفة ; حرف استدراك`
+  - Sumber: [QAC 9:70:23](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A70%3A23%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/لكن الرسول والذين - 9-88#Teks ayat|At-Tawbah 9:88]]
+  - Bentuk ayat: `لَٰكِنِ`
+  - Makna pada ayat: tetapi
+  - Fungsi gramatikal: AMD – amendment particle ; حرف استدراك
+  - Morfologi QAC: `AMD – amendment particle ; حرف استدراك`
+  - Sumber: [QAC 9:88:1](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A88%3A1%29)
 
 ## Pertanyaan terbuka
 

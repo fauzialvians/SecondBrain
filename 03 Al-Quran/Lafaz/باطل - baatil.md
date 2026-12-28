@@ -21,6 +21,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/والله جعل لكم - 16-72#Teks ayat|An-Nahl 16:72]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/أنزل من السماء - 13-17#Teks ayat|Ar-Ra'd 13:17]]"
   - "[[03 Al-Quran/Ayat/011 Hud/أولئك الذين ليس - 11-16#Teks ayat|Hud 11:16]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-34#Teks ayat|At-Tawbah 9:34]]"
 cssclasses:
   - arabic-note
 ---
@@ -184,6 +185,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine indefinite active participle ; الواو عاطفة ; اسم مرفوع`
   - Sumber: [QAC 11:16:13](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A16%3A13%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-34#Teks ayat|At-Tawbah 9:34]]
+  - Bentuk ayat: `بِالْبَاطِلِ`
+  - Makna pada ayat: dengan batil
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine active participle ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine active participle ; جار ومجرور`
+  - Sumber: [QAC 9:34:12](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A34%3A12%29)
 
 ## Pertanyaan terbuka
 

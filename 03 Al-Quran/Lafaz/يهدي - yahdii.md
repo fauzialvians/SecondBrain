@@ -50,6 +50,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/إن الذين آمنوا - 10-9#Teks ayat|Yunus 10:9]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/والله يدعو إلى - 10-25#Teks ayat|Yunus 10:25]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/قل هل من - 10-35#Teks ayat|Yunus 10:35]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/أجعلتم سقاية الحاج - 9-19#Teks ayat|At-Tawbah 9:19]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/قل إن كان - 9-24#Teks ayat|At-Tawbah 9:24]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/إنما النسيء زيادة - 9-37#Teks ayat|At-Tawbah 9:37]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/استغفر لهم أو - 9-80#Teks ayat|At-Tawbah 9:80]]"
 cssclasses:
   - arabic-note
 ---
@@ -442,6 +446,34 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 10:35:14](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A35%3A14%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/أجعلتم سقاية الحاج - 9-19#Teks ayat|At-Tawbah 9:19]]
+  - Bentuk ayat: `يَهْدِي`
+  - Makna pada ayat: memberi petunjuk
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 9:19:22](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A19%3A22%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/قل إن كان - 9-24#Teks ayat|At-Tawbah 9:24]]
+  - Bentuk ayat: `يَهْدِي`
+  - Makna pada ayat: memberi petunjuk
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 9:24:31](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A24%3A31%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/إنما النسيء زيادة - 9-37#Teks ayat|At-Tawbah 9:37]]
+  - Bentuk ayat: `يَهْدِي`
+  - Makna pada ayat: memberi petunjuk
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 9:37:29](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A37%3A29%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/استغفر لهم أو - 9-80#Teks ayat|At-Tawbah 9:80]]
+  - Bentuk ayat: `يَهْدِي`
+  - Makna pada ayat: memberi petunjuk
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 9:80:23](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A80%3A23%29)
 
 ## Pertanyaan terbuka
 

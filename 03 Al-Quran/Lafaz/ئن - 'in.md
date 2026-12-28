@@ -36,6 +36,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/قالوا لئن أكله - 12-14#Teks ayat|Yusuf 12:14]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/قالت فذلكن الذي - 12-32#Teks ayat|Yusuf 12:32]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/هو الذي يسيركم - 10-22#Teks ayat|Yunus 10:22]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ولئن سألتهم ليقولن - 9-65#Teks ayat|At-Tawbah 9:65]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ومنهم من عاهد - 9-75#Teks ayat|At-Tawbah 9:75]]"
 cssclasses:
   - arabic-note
 ---
@@ -368,6 +370,24 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; COND – conditional particle ; اللام لام التوكيد ; حرف شرط`
   - Sumber: [QAC 10:22:35](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A22%3A35%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ولئن سألتهم ليقولن - 9-65#Teks ayat|At-Tawbah 9:65]]
+  - Bentuk ayat: `وَلَئِن`
+  - Makna pada ayat: dan jika
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; COND – conditional particle ; الواو عاطفة ; اللام لام التوكيد ; حرف شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; COND – conditional particle ; الواو عاطفة ; اللام لام التوكيد ; حرف شرط`
+  - Sumber: [QAC 9:65:1](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A65%3A1%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ومنهم من عاهد - 9-75#Teks ayat|At-Tawbah 9:75]]
+  - Bentuk ayat: `لَئِنْ`
+  - Makna pada ayat: sesungguhnya jika
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; COND – conditional particle ; اللام لام التوكيد ; حرف شرط
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; COND – conditional particle ; اللام لام التوكيد ; حرف شرط`
+  - Sumber: [QAC 9:75:5](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A75%3A5%29)
 
 ## Pertanyaan terbuka
 

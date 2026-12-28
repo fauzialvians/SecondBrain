@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kamu telah bersenang-senang"
 occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ويوم يعرض الذين - 46-20#Teks ayat|Al-Ahqaf 46:20]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/كالذين من قبلكم - 9-69#Teks ayat|At-Tawbah 9:69]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `تُم` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form X) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 46:20:12](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A20%3A12%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/كالذين من قبلكم - 9-69#Teks ayat|At-Tawbah 9:69]]
+  - Bentuk ayat: `فَاسْتَمْتَعْتُم`
+  - Makna pada ayat: maka kamu menikmati
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 2nd person masculine plural (form X) perfect verb ; PRON – subject pronoun ; الفاء عاطفة ; فعل ماض والتاء ضمير متصل في محل رفع فاعل
+  - Imbuhan: `فَ` (partikel penghubung prefiks), `تُم` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 2nd person masculine plural (form X) perfect verb ; PRON – subject pronoun ; الفاء عاطفة ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 9:69:13](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A69%3A13%29)
 
 ## Pertanyaan terbuka
 

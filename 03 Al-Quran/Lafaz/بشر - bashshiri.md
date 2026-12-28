@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/التائبون العابدون الحامدون - 9-112#Teks ayat|At-Tawbah 9:112]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/أكان للناس عجبا - 10-2#Teks ayat|Yunus 10:2]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/وأوحينا إلى موسى - 10-87#Teks ayat|Yunus 10:87]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وأذان من الله - 9-3#Teks ayat|At-Tawbah 9:3]]"
 cssclasses:
   - arabic-note
 ---
@@ -95,6 +96,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form II) imperative verb ; الواو عاطفة ; فعل أمر`
   - Sumber: [QAC 10:87:15](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A87%3A15%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وأذان من الله - 9-3#Teks ayat|At-Tawbah 9:3]]
+  - Bentuk ayat: `وَبَشِّرِ`
+  - Makna pada ayat: dan beritakanlah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form II) imperative verb ; الواو عاطفة ; فعل أمر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form II) imperative verb ; الواو عاطفة ; فعل أمر`
+  - Sumber: [QAC 9:3:28](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A3%3A28%29)
 
 ## Pertanyaan terbuka
 

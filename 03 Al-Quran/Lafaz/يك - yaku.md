@@ -10,6 +10,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/فلم يك ينفعهم - 40-85#Teks ayat|Ghafir 40:85]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/أولا يذكر الإنسان - 19-67#Teks ayat|Maryam 19:67]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/إن إبراهيم كان - 16-120#Teks ayat|An-Nahl 16:120]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/ذلك بأن الله - 8-53#Teks ayat|Al-Anfal 8:53]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/يحلفون بالله ما - 9-74#Teks ayat|At-Tawbah 9:74]]"
 cssclasses:
   - arabic-note
 ---
@@ -79,6 +81,20 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
   - Sumber: [QAC 16:120:9](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A120%3A9%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/ذلك بأن الله - 8-53#Teks ayat|Al-Anfal 8:53]]
+  - Bentuk ayat: `يَكُ`
+  - Makna pada ayat: ada
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 8:53:5](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A53%3A5%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/يحلفون بالله ما - 9-74#Teks ayat|At-Tawbah 9:74]]
+  - Bentuk ayat: `يَكُ`
+  - Makna pada ayat: adalah itu
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 9:74:27](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A74%3A27%29)
 
 ## Pertanyaan terbuka
 

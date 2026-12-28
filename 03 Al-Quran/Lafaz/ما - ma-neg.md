@@ -449,6 +449,17 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/وما كان لنفس - 10-100#Teks ayat|Yunus 10:100]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/قل انظروا ماذا - 10-101#Teks ayat|Yunus 10:101]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/قل يا أيها الناس - 10-108#Teks ayat|Yunus 10:108]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/وألف بين قلوبهم - 8-63#Teks ayat|Al-Anfal 8:63]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/ما كان لنبي - 8-67#Teks ayat|Al-Anfal 8:67]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/إن الذين آمنوا - 8-72#Teks ayat|Al-Anfal 8:72]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ما كان للمشركين - 9-17#Teks ayat|At-Tawbah 9:17]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/اتخذوا أحبارهم ورهبانهم - 9-31#Teks ayat|At-Tawbah 9:31]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/لو خرجوا فيكم - 9-47#Teks ayat|At-Tawbah 9:47]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وما منعهم أن - 9-54#Teks ayat|At-Tawbah 9:54]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ويحلفون بالله إنهم - 9-56#Teks ayat|At-Tawbah 9:56]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ألم يأتهم نبأ - 9-70#Teks ayat|At-Tawbah 9:70]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/يحلفون بالله ما - 9-74#Teks ayat|At-Tawbah 9:74]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ليس على الضعفاء - 9-91#Teks ayat|At-Tawbah 9:91]]"
 cssclasses:
   - arabic-note
 ---
@@ -4491,6 +4502,103 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
   - Sumber: [QAC 10:108:19](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A108%3A19%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/وألف بين قلوبهم - 8-63#Teks ayat|Al-Anfal 8:63]]
+  - Bentuk ayat: `مَّا`
+  - Makna pada ayat: tidak dapat
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 8:63:10](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A63%3A10%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/ما كان لنبي - 8-67#Teks ayat|Al-Anfal 8:67]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 8:67:1](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A67%3A1%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/إن الذين آمنوا - 8-72#Teks ayat|Al-Anfal 8:72]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: tidak ada
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 8:72:22](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A72%3A22%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ما كان للمشركين - 9-17#Teks ayat|At-Tawbah 9:17]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 9:17:1](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A17%3A1%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/اتخذوا أحبارهم ورهبانهم - 9-31#Teks ayat|At-Tawbah 9:31]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 9:31:11](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A31%3A11%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/لو خرجوا فيكم - 9-47#Teks ayat|At-Tawbah 9:47]]
+  - Bentuk ayat: `مَّا`
+  - Makna pada ayat: tidaklah
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 9:47:4](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A47%3A4%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وما منعهم أن - 9-54#Teks ayat|At-Tawbah 9:54]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan tidak ada
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 9:54:1](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A54%3A1%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ويحلفون بالله إنهم - 9-56#Teks ayat|At-Tawbah 9:56]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan tidak/bukan
+  - Fungsi gramatikal: CIRC – prefixed circumstantial particle ; NEG – negative particle ; الواو حالية ; حرف نفي
+  - Imbuhan: `وَ` (segmen QAC CIRC)
+  - Morfologi QAC: `CIRC – prefixed circumstantial particle ; NEG – negative particle ; الواو حالية ; حرف نفي`
+  - Sumber: [QAC 9:56:5](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A56%3A5%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ألم يأتهم نبأ - 9-70#Teks ayat|At-Tawbah 9:70]]
+  - Bentuk ayat: `فَمَا`
+  - Makna pada ayat: maka tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; NEG – negative particle ; الفاء عاطفة ; حرف نفي
+  - Imbuhan: `فَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; NEG – negative particle ; الفاء عاطفة ; حرف نفي`
+  - Sumber: [QAC 9:70:19](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A70%3A19%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/يحلفون بالله ما - 9-74#Teks ayat|At-Tawbah 9:74]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 9:74:3](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A74%3A3%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/يحلفون بالله ما - 9-74#Teks ayat|At-Tawbah 9:74]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 9:74:16](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A74%3A16%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/يحلفون بالله ما - 9-74#Teks ayat|At-Tawbah 9:74]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan tidak ada
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 9:74:39](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A74%3A39%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ليس على الضعفاء - 9-91#Teks ayat|At-Tawbah 9:91]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 9:91:19](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A91%3A19%29)
 
 ## Pertanyaan terbuka
 

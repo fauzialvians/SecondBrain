@@ -16,6 +16,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/034 Saba/وما أموالكم ولا - 34-37#Teks ayat|Saba 34:37]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/ولا تقتلوا أولادكم - 17-31#Teks ayat|Al-Isra 17:31]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/واستفزز من استطعت - 17-64#Teks ayat|Al-Isra 17:64]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/فلا تعجبك أموالهم - 9-55#Teks ayat|At-Tawbah 9:55]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/كالذين من قبلكم - 9-69#Teks ayat|At-Tawbah 9:69]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ولا تعجبك أموالهم - 9-85#Teks ayat|At-Tawbah 9:85]]"
 cssclasses:
   - arabic-note
 ---
@@ -140,6 +143,33 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural noun ; الواو عاطفة ; اسم مجرور`
   - Sumber: [QAC 17:64:13](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A64%3A13%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/فلا تعجبك أموالهم - 9-55#Teks ayat|At-Tawbah 9:55]]
+  - Bentuk ayat: `أَوْلَادُهُمْ ۚ`
+  - Makna pada ayat: anak-anak mereka
+  - Fungsi gramatikal: N – nominative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 9:55:5](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A55%3A5%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/كالذين من قبلكم - 9-69#Teks ayat|At-Tawbah 9:69]]
+  - Bentuk ayat: `وَأَوْلَادًا`
+  - Makna pada ayat: dan anak-anak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural indefinite noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural indefinite noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 9:69:10](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A69%3A10%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ولا تعجبك أموالهم - 9-85#Teks ayat|At-Tawbah 9:85]]
+  - Bentuk ayat: `وَأَوْلَادُهُمْ ۚ`
+  - Makna pada ayat: dan anak-anak mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 9:85:4](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A85%3A4%29)
 
 ## Pertanyaan terbuka
 

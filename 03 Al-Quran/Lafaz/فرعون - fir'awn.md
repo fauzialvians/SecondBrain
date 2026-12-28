@@ -58,6 +58,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/فما آمن لموسى - 10-83#Teks ayat|Yunus 10:83]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/وقال موسى ربنا - 10-88#Teks ayat|Yunus 10:88]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/وجاوزنا ببني إسرائيل - 10-90#Teks ayat|Yunus 10:90]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/كدأب آل فرعون - 8-52#Teks ayat|Al-Anfal 8:52]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/كدأب آل فرعون - 8-54#Teks ayat|Al-Anfal 8:54]]"
 cssclasses:
   - arabic-note
 ---
@@ -507,6 +509,27 @@ cssclasses:
   - Fungsi gramatikal: PN – nominative masculine proper noun → Pharaoh ; اسم علم مرفوع
   - Morfologi QAC: `PN – nominative masculine proper noun → Pharaoh ; اسم علم مرفوع`
   - Sumber: [QAC 10:90:6](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A90%3A6%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/كدأب آل فرعون - 8-52#Teks ayat|Al-Anfal 8:52]]
+  - Bentuk ayat: `فِرْعَوْنَ ۙ`
+  - Makna pada ayat: Fir'aun
+  - Fungsi gramatikal: PN – genitive masculine proper noun → Pharaoh ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive masculine proper noun → Pharaoh ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 8:52:3](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A52%3A3%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/كدأب آل فرعون - 8-54#Teks ayat|Al-Anfal 8:54]]
+  - Bentuk ayat: `فِرْعَوْنَ ۙ`
+  - Makna pada ayat: Fir'aun
+  - Fungsi gramatikal: PN – genitive masculine proper noun → Pharaoh ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive masculine proper noun → Pharaoh ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 8:54:3](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A54%3A3%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/كدأب آل فرعون - 8-54#Teks ayat|Al-Anfal 8:54]]
+  - Bentuk ayat: `فِرْعَوْنَ ۚ`
+  - Makna pada ayat: Fir'aun
+  - Fungsi gramatikal: PN – genitive masculine proper noun → Pharaoh ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive masculine proper noun → Pharaoh ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 8:54:14](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A54%3A14%29)
 
 ## Pertanyaan terbuka
 

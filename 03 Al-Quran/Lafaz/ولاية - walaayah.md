@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "pertolongan"
 occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/هنالك الولاية لله - 18-44#Teks ayat|Al-Kahf 18:44]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/إن الذين آمنوا - 8-72#Teks ayat|Al-Anfal 8:72]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,15 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
   - Sumber: [QAC 18:44:2](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A44%3A2%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/إن الذين آمنوا - 8-72#Teks ayat|Al-Anfal 8:72]]
+  - Bentuk ayat: `وَلَايَتِهِم`
+  - Makna pada ayat: memberi pertolongan mereka
+  - Fungsi gramatikal: N – genitive feminine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 8:72:25](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A72%3A25%29)
 
 ## Pertanyaan terbuka
 

@@ -18,6 +18,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/أفأمن الذين مكروا - 16-45#Teks ayat|An-Nahl 16:45]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/وكذلك مكنا ليوسف - 12-56#Teks ayat|Yusuf 12:56]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/ولما دخلوا من - 12-68#Teks ayat|Yusuf 12:68]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/فإذا انسلخ الأشهر - 9-5#Teks ayat|At-Tawbah 9:5]]"
 cssclasses:
   - arabic-note
 ---
@@ -136,6 +137,13 @@ cssclasses:
   - Fungsi gramatikal: N – genitive noun ; اسم مجرور
   - Morfologi QAC: `N – genitive noun ; اسم مجرور`
   - Sumber: [QAC 12:68:4](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A68%3A4%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/فإذا انسلخ الأشهر - 9-5#Teks ayat|At-Tawbah 9:5]]
+  - Bentuk ayat: `حَيْثُ`
+  - Makna pada ayat: dimana saja
+  - Fungsi gramatikal: LOC – location adverb ; ظرف مكان
+  - Morfologi QAC: `LOC – location adverb ; ظرف مكان`
+  - Sumber: [QAC 9:5:7](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A5%3A7%29)
 
 ## Pertanyaan terbuka
 

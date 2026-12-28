@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/014 Ibrahim/ربنا إنك تعلم - 14-38#Teks ayat|Ibrahim 14:38]]"
   - "[[03 Al-Quran/Ayat/011 Hud/قالوا لقد علمت - 11-79#Teks ayat|Hud 11:79]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/وممن حولكم من - 9-101#Teks ayat|At-Tawbah 9:101]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/عفا الله عنك - 9-43#Teks ayat|At-Tawbah 9:43]]"
 cssclasses:
   - arabic-note
 ---
@@ -75,6 +76,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 2nd person masculine singular imperfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 9:101:13](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A101%3A13%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/عفا الله عنك - 9-43#Teks ayat|At-Tawbah 9:43]]
+  - Bentuk ayat: `وَتَعْلَمَ`
+  - Makna pada ayat: dan kamu mengetahui
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperfect verb, subjunctive mood ; الواو عاطفة ; فعل مضارع منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperfect verb, subjunctive mood ; الواو عاطفة ; فعل مضارع منصوب`
+  - Sumber: [QAC 9:43:12](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A43%3A12%29)
 
 ## Pertanyaan terbuka
 

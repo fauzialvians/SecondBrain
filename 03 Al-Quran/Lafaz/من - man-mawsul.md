@@ -409,6 +409,19 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/ولو شاء ربك - 10-99#Teks ayat|Yunus 10:99]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/وإن يمسسك الله - 10-107#Teks ayat|Yunus 10:107]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/قل يا أيها الناس - 10-108#Teks ayat|Yunus 10:108]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/إذ أنتم بالعدوة - 8-42#Teks ayat|Al-Anfal 8:42]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/فإما تثقفنهم في - 8-57#Teks ayat|Al-Anfal 8:57]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/يا أيها النبي حسبك - 8-64#Teks ayat|Al-Anfal 8:64]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/يا أيها النبي قل - 8-70#Teks ayat|Al-Anfal 8:70]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ويذهب غيظ قلوبهم - 9-15#Teks ayat|At-Tawbah 9:15]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/إنما يعمر مساجد - 9-18#Teks ayat|At-Tawbah 9:18]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/أجعلتم سقاية الحاج - 9-19#Teks ayat|At-Tawbah 9:19]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-23#Teks ayat|At-Tawbah 9:23]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ثم يتوب الله - 9-27#Teks ayat|At-Tawbah 9:27]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ومنهم من يقول - 9-49#Teks ayat|At-Tawbah 9:49]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ومنهم من يلمزك - 9-58#Teks ayat|At-Tawbah 9:58]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ألم يعلموا أنه - 9-63#Teks ayat|At-Tawbah 9:63]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ومنهم من عاهد - 9-75#Teks ayat|At-Tawbah 9:75]]"
 cssclasses:
   - arabic-note
 ---
@@ -4100,6 +4113,108 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول`
   - Sumber: [QAC 10:108:14](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A108%3A14%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/إذ أنتم بالعدوة - 8-42#Teks ayat|Al-Anfal 8:42]]
+  - Bentuk ayat: `مَنْ`
+  - Makna pada ayat: orang
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 8:42:23](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A42%3A23%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/إذ أنتم بالعدوة - 8-42#Teks ayat|Al-Anfal 8:42]]
+  - Bentuk ayat: `مَنْ`
+  - Makna pada ayat: orang
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 8:42:28](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A42%3A28%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/فإما تثقفنهم في - 8-57#Teks ayat|Al-Anfal 8:57]]
+  - Bentuk ayat: `مَّنْ`
+  - Makna pada ayat: orang
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 8:57:7](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A57%3A7%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/يا أيها النبي حسبك - 8-64#Teks ayat|Al-Anfal 8:64]]
+  - Bentuk ayat: `وَمَنِ`
+  - Makna pada ayat: dan orang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 8:64:5](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A64%3A5%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/يا أيها النبي قل - 8-70#Teks ayat|Al-Anfal 8:70]]
+  - Bentuk ayat: `لِّمَن`
+  - Makna pada ayat: kepada orang
+  - Fungsi gramatikal: P – prefixed preposition lām ; REL – relative pronoun ; جار ومجرور
+  - Imbuhan: `لِّ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; REL – relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 8:70:4](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A70%3A4%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ويذهب غيظ قلوبهم - 9-15#Teks ayat|At-Tawbah 9:15]]
+  - Bentuk ayat: `مَن`
+  - Makna pada ayat: orang
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 9:15:7](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A15%3A7%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/إنما يعمر مساجد - 9-18#Teks ayat|At-Tawbah 9:18]]
+  - Bentuk ayat: `مَنْ`
+  - Makna pada ayat: orang
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 9:18:5](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A18%3A5%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/أجعلتم سقاية الحاج - 9-19#Teks ayat|At-Tawbah 9:19]]
+  - Bentuk ayat: `كَمَنْ`
+  - Makna pada ayat: seperti orang
+  - Fungsi gramatikal: P – prefixed preposition ka ; REL – relative pronoun ; جار ومجرور
+  - Imbuhan: `كَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition ka ; REL – relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 9:19:7](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A19%3A7%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-23#Teks ayat|At-Tawbah 9:23]]
+  - Bentuk ayat: `وَمَن`
+  - Makna pada ayat: dan siapa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 9:23:14](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A23%3A14%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ثم يتوب الله - 9-27#Teks ayat|At-Tawbah 9:27]]
+  - Bentuk ayat: `مَن`
+  - Makna pada ayat: orang
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 9:27:8](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A27%3A8%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ومنهم من يقول - 9-49#Teks ayat|At-Tawbah 9:49]]
+  - Bentuk ayat: `مَّن`
+  - Makna pada ayat: orang
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 9:49:2](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A49%3A2%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ومنهم من يلمزك - 9-58#Teks ayat|At-Tawbah 9:58]]
+  - Bentuk ayat: `مَّن`
+  - Makna pada ayat: orang
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 9:58:2](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A58%3A2%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ألم يعلموا أنه - 9-63#Teks ayat|At-Tawbah 9:63]]
+  - Bentuk ayat: `مَن`
+  - Makna pada ayat: siapa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 9:63:4](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A63%3A4%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ومنهم من عاهد - 9-75#Teks ayat|At-Tawbah 9:75]]
+  - Bentuk ayat: `مَّنْ`
+  - Makna pada ayat: orang
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 9:75:2](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A75%3A2%29)
 
 ## Pertanyaan terbuka
 

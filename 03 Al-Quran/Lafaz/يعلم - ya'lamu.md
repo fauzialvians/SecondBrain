@@ -63,6 +63,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/وما من دابة - 11-6#Teks ayat|Hud 11:6]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/ويعبدون من دون - 10-18#Teks ayat|Yunus 10:18]]"
   - "[[03 Al-Quran/Ayat/011 Hud/ألا إنهم يثنون - 11-5#Teks ayat|Hud 11:5]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/وأعدوا لهم ما - 8-60#Teks ayat|Al-Anfal 8:60]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/لو كان عرضا - 9-42#Teks ayat|At-Tawbah 9:42]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ألم يعلموا أن - 9-78#Teks ayat|At-Tawbah 9:78]]"
 cssclasses:
   - arabic-note
 ---
@@ -553,6 +556,29 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 11:5:11](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A5%3A11%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/وأعدوا لهم ما - 8-60#Teks ayat|Al-Anfal 8:60]]
+  - Bentuk ayat: `يَعْلَمُهُمْ ۚ`
+  - Makna pada ayat: mengetahui mereka
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 8:60:21](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A60%3A21%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/لو كان عرضا - 9-42#Teks ayat|At-Tawbah 9:42]]
+  - Bentuk ayat: `يَعْلَمُ`
+  - Makna pada ayat: Dia mengetahui
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 9:42:21](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A42%3A21%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ألم يعلموا أن - 9-78#Teks ayat|At-Tawbah 9:78]]
+  - Bentuk ayat: `يَعْلَمُ`
+  - Makna pada ayat: Dia mengetahui
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 9:78:5](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A78%3A5%29)
 
 ## Pertanyaan terbuka
 

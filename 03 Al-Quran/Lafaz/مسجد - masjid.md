@@ -13,6 +13,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وكذلك أعثرنا عليهم - 18-21#Teks ayat|Al-Kahf 18:21]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/والذين اتخذوا مسجدا - 9-107#Teks ayat|At-Tawbah 9:107]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/لا تقم فيه - 9-108#Teks ayat|At-Tawbah 9:108]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/كيف يكون للمشركين - 9-7#Teks ayat|At-Tawbah 9:7]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/أجعلتم سقاية الحاج - 9-19#Teks ayat|At-Tawbah 9:19]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-28#Teks ayat|At-Tawbah 9:28]]"
 cssclasses:
   - arabic-note
 ---
@@ -112,6 +115,30 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine indefinite noun → Mosque ; اللام لام التوكيد ; اسم مرفوع`
   - Sumber: [QAC 9:108:5](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A108%3A5%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/كيف يكون للمشركين - 9-7#Teks ayat|At-Tawbah 9:7]]
+  - Bentuk ayat: `الْمَسْجِدِ`
+  - Makna pada ayat: Masjidil
+  - Fungsi gramatikal: N – genitive masculine noun → Masjid al-Haram ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun → Masjid al-Haram ; اسم مجرور`
+  - Sumber: [QAC 9:7:13](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A7%3A13%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/أجعلتم سقاية الحاج - 9-19#Teks ayat|At-Tawbah 9:19]]
+  - Bentuk ayat: `الْمَسْجِدِ`
+  - Makna pada ayat: Masjidil
+  - Fungsi gramatikal: N – genitive masculine noun → Masjid al-Haram ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun → Masjid al-Haram ; اسم مجرور`
+  - Sumber: [QAC 9:19:5](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A19%3A5%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-28#Teks ayat|At-Tawbah 9:28]]
+  - Bentuk ayat: `الْمَسْجِدَ`
+  - Makna pada ayat: Masjidil
+  - Fungsi gramatikal: N – accusative masculine noun → Masjid al-Haram ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun → Masjid al-Haram ; اسم منصوب`
+  - Sumber: [QAC 9:28:9](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A28%3A9%29)
 
 ## Pertanyaan terbuka
 

@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/035 Fatir/أفمن زين له - 35-8#Teks ayat|Fatir 35:8]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/أفمن هو قائم - 13-33#Teks ayat|Ar-Ra'd 13:33]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/وإذا مس الإنسان - 10-12#Teks ayat|Yunus 10:12]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/إنما النسيء زيادة - 9-37#Teks ayat|At-Tawbah 9:37]]"
 cssclasses:
   - arabic-note
 ---
@@ -80,6 +81,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form II) passive perfect verb ; فعل ماض مبني للمجهول
   - Morfologi QAC: `V – 3rd person masculine singular (form II) passive perfect verb ; فعل ماض مبني للمجهول`
   - Sumber: [QAC 10:12:23](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A12%3A23%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/إنما النسيء زيادة - 9-37#Teks ayat|At-Tawbah 9:37]]
+  - Bentuk ayat: `زُيِّنَ`
+  - Makna pada ayat: dihiasi
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) passive perfect verb ; فعل ماض مبني للمجهول
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) passive perfect verb ; فعل ماض مبني للمجهول`
+  - Sumber: [QAC 9:37:23](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A37%3A23%29)
 
 ## Pertanyaan terbuka
 

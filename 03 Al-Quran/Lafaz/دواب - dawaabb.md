@@ -7,6 +7,7 @@ meaning: "binatang melata"
 occurrences:
   - "[[03 Al-Quran/Ayat/035 Fatir/ومن الناس والدواب - 35-28#Teks ayat|Fatir 35:28]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ألم تر أن - 22-18#Teks ayat|Al-Hajj 22:18]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/إن شر الدواب - 8-55#Teks ayat|Al-Anfal 8:55]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural noun ; الواو عاطفة ; اسم مرفوع`
   - Sumber: [QAC 22:18:18](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A18%3A18%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/إن شر الدواب - 8-55#Teks ayat|Al-Anfal 8:55]]
+  - Bentuk ayat: `الدَّوَابِّ`
+  - Makna pada ayat: binatang melata
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 8:55:3](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A55%3A3%29)
 
 ## Pertanyaan terbuka
 

@@ -74,6 +74,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/خذ من أموالهم - 9-103#Teks ayat|At-Tawbah 9:103]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/إن الذين لا - 10-7#Teks ayat|Yunus 10:7]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/هو الذي يسيركم - 10-22#Teks ayat|Yunus 10:22]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/وإن جنحوا للسلم - 8-61#Teks ayat|Al-Anfal 8:61]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/يوم يحمى عليها - 9-35#Teks ayat|At-Tawbah 9:35]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/فلا تعجبك أموالهم - 9-55#Teks ayat|At-Tawbah 9:55]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ولا تعجبك أموالهم - 9-85#Teks ayat|At-Tawbah 9:85]]"
 cssclasses:
   - arabic-note
 ---
@@ -669,6 +673,38 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person feminine singular personal pronoun ; جار ومجرور`
   - Sumber: [QAC 10:22:17](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A22%3A17%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/وإن جنحوا للسلم - 8-61#Teks ayat|Al-Anfal 8:61]]
+  - Bentuk ayat: `لَهَا`
+  - Makna pada ayat: kepadanya
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person feminine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person feminine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 8:61:5](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A61%3A5%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/يوم يحمى عليها - 9-35#Teks ayat|At-Tawbah 9:35]]
+  - Bentuk ayat: `بِهَا`
+  - Makna pada ayat: dengannya
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person feminine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person feminine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 9:35:8](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A35%3A8%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/فلا تعجبك أموالهم - 9-55#Teks ayat|At-Tawbah 9:55]]
+  - Bentuk ayat: `بِهَا`
+  - Makna pada ayat: dengannya
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person feminine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person feminine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 9:55:10](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A55%3A10%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ولا تعجبك أموالهم - 9-85#Teks ayat|At-Tawbah 9:85]]
+  - Bentuk ayat: `بِهَا`
+  - Makna pada ayat: dengannya
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person feminine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person feminine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 9:85:10](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A85%3A10%29)
 
 ## Pertanyaan terbuka
 

@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/098 Al-Bayyinah/وما أمروا إلا - 98-5#Teks ayat|Al-Bayyinah 98:5]]"
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/وما خلقت الجن - 51-56#Teks ayat|Adh-Dhariyat 51:56]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/والذين اجتنبوا الطاغوت - 39-17#Teks ayat|Az-Zumar 39:17]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/اتخذوا أحبارهم ورهبانهم - 9-31#Teks ayat|At-Tawbah 9:31]]"
 cssclasses:
   - arabic-note
 ---
@@ -70,6 +71,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; PRON – 3rd person feminine singular object pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل و«ها» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 39:17:5](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A17%3A5%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/اتخذوا أحبارهم ورهبانهم - 9-31#Teks ayat|At-Tawbah 9:31]]
+  - Bentuk ayat: `لِيَعْبُدُوا`
+  - Makna pada ayat: untuk mereka menyembah
+  - Fungsi gramatikal: PRP – prefixed particle of purpose lām ; V – 3rd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; اللام لام التعليل ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `لِ` (segmen QAC PRP), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 3rd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; اللام لام التعليل ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 9:31:14](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A31%3A14%29)
 
 ## Pertanyaan terbuka
 

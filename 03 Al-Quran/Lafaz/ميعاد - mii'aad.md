@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/لكن الذين اتقوا - 39-20#Teks ayat|Az-Zumar 39:20]]"
   - "[[03 Al-Quran/Ayat/034 Saba/قل لكم ميعاد - 34-30#Teks ayat|Saba 34:30]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/ولو أن قرآنا - 13-31#Teks ayat|Ar-Ra'd 13:31]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/إذ أنتم بالعدوة - 8-42#Teks ayat|Al-Anfal 8:42]]"
 cssclasses:
   - arabic-note
 ---
@@ -57,6 +58,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 13:31:51](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A31%3A51%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/إذ أنتم بالعدوة - 8-42#Teks ayat|Al-Anfal 8:42]]
+  - Bentuk ayat: `الْمِيعَادِ ۙ`
+  - Makna pada ayat: perjanjian itu
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 8:42:15](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A42%3A15%29)
 
 ## Pertanyaan terbuka
 

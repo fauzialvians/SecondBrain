@@ -34,6 +34,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/وجاءه قومه يهرعون - 11-78#Teks ayat|Hud 11:78]]"
   - "[[03 Al-Quran/Ayat/011 Hud/فلا تك في - 11-109#Teks ayat|Hud 11:109]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/ويعبدون من دون - 10-18#Teks ayat|Yunus 10:18]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/إذ يقول المنافقون - 8-49#Teks ayat|Al-Anfal 8:49]]"
 cssclasses:
   - arabic-note
 ---
@@ -273,6 +274,13 @@ cssclasses:
   - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
   - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
   - Sumber: [QAC 10:18:11](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A18%3A11%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/إذ يقول المنافقون - 8-49#Teks ayat|Al-Anfal 8:49]]
+  - Bentuk ayat: `هَٰؤُلَاءِ`
+  - Makna pada ayat: mereka ini
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 8:49:9](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A49%3A9%29)
 
 ## Pertanyaan terbuka
 

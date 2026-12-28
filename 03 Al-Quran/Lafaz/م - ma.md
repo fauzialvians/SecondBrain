@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/019 Maryam/إذ قال لأبيه - 19-42#Teks ayat|Maryam 19:42]]"
   - "[[03 Al-Quran/Ayat/020 Taha/قال رب لم - 20-125#Teks ayat|Taha 20:125]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/قال أبشرتموني على - 15-54#Teks ayat|Al-Hijr 15:54]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/عفا الله عنك - 9-43#Teks ayat|At-Tawbah 9:43]]"
 cssclasses:
   - arabic-note
 ---
@@ -113,6 +114,14 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM), `بِ` (huruf jar prefiks)
   - Morfologi QAC: `REM – prefixed resumption particle ; P – prefixed preposition bi ; INTG – interrogative noun ; الفاء استئنافية ; جار ومجرور`
   - Sumber: [QAC 15:54:7](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A54%3A7%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/عفا الله عنك - 9-43#Teks ayat|At-Tawbah 9:43]]
+  - Bentuk ayat: `لِمَ`
+  - Makna pada ayat: mengapa
+  - Fungsi gramatikal: P – prefixed preposition lām ; INTG – interrogative noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; INTG – interrogative noun ; جار ومجرور`
+  - Sumber: [QAC 9:43:4](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A43%3A4%29)
 
 ## Pertanyaan terbuka
 

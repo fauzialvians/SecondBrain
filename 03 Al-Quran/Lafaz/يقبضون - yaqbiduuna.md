@@ -1,0 +1,49 @@
+---
+type: quran-lexeme
+lemma: "يَقْبِضُونَ"
+root: "[[03 Al-Quran/Akar Kata/Referensi/قبض|قبض]]"
+part_of_speech: "fiil (QAC POS V)"
+meaning: "mereka menggenggam"
+occurrences:
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/المنافقون والمنافقات بعضهم - 9-67#Teks ayat|At-Tawbah 9:67]]"
+cssclasses:
+  - arabic-note
+---
+
+# يَقْبِضُونَ — yaqbiduuna
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** يَقْبِضُونَ
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/قبض|قبض]]
+> **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
+> **Arti ringkas:** mereka menggenggam
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** يَقْبِضُونَ  
+**Transliterasi:** yaqbiduuna  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/قبض|قبض]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/المنافقون والمنافقات بعضهم - 9-67#Teks ayat|At-Tawbah 9:67]]
+  - Bentuk ayat: `وَيَقْبِضُونَ`
+  - Makna pada ayat: dan mereka menggenggamkan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 9:67:11](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A67%3A11%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/قبض|قبض]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

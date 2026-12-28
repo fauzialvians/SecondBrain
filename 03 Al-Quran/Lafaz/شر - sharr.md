@@ -28,6 +28,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وإذا أنعمنا على - 17-83#Teks ayat|Al-Isra 17:83]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/قالوا إن يسرق - 12-77#Teks ayat|Yusuf 12:77]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/ولو يعجل الله - 10-11#Teks ayat|Yunus 10:11]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/إن شر الدواب - 8-55#Teks ayat|Al-Anfal 8:55]]"
 cssclasses:
   - arabic-note
 ---
@@ -235,6 +236,13 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine singular noun ; اسم منصوب`
   - Sumber: [QAC 10:11:5](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A11%3A5%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/إن شر الدواب - 8-55#Teks ayat|Al-Anfal 8:55]]
+  - Bentuk ayat: `شَرَّ`
+  - Makna pada ayat: seburuk-buruk
+  - Fungsi gramatikal: N – accusative masculine singular noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine singular noun ; اسم منصوب`
+  - Sumber: [QAC 8:55:2](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A55%3A2%29)
 
 ## Pertanyaan terbuka
 

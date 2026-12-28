@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "orang-orang yang mengharap"
 occurrences:
   - "[[03 Al-Quran/Ayat/068 Al-Qalam/عسى ربنا أن - 68-32#Teks ayat|Al-Qalam 68:32]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ولو أنهم رضوا - 9-59#Teks ayat|At-Tawbah 9:59]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
   - Sumber: [QAC 68:32:10](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A32%3A10%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ولو أنهم رضوا - 9-59#Teks ayat|At-Tawbah 9:59]]
+  - Bentuk ayat: `رَاغِبُونَ`
+  - Makna pada ayat: orang-orang yang berharap
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 9:59:19](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A59%3A19%29)
 
 ## Pertanyaan terbuka
 

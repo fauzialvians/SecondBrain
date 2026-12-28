@@ -10,6 +10,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/وإنها لبسبيل مقيم - 15-76#Teks ayat|Al-Hijr 15:76]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/رب اجعلني مقيم - 14-40#Teks ayat|Ibrahim 14:40]]"
   - "[[03 Al-Quran/Ayat/011 Hud/فسوف تعلمون من - 11-39#Teks ayat|Hud 11:39]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/يبشرهم ربهم برحمة - 9-21#Teks ayat|At-Tawbah 9:21]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وعد الله المنافقين - 9-68#Teks ayat|At-Tawbah 9:68]]"
 cssclasses:
   - arabic-note
 ---
@@ -75,6 +77,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite (form IV) active participle ; اسم مرفوع`
   - Sumber: [QAC 11:39:10](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A39%3A10%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/يبشرهم ربهم برحمة - 9-21#Teks ayat|At-Tawbah 9:21]]
+  - Bentuk ayat: `مُّقِيمٌ`
+  - Makna pada ayat: yang kekal
+  - Fungsi gramatikal: N – nominative masculine indefinite (form IV) active participle ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite (form IV) active participle ; اسم مرفوع`
+  - Sumber: [QAC 9:21:10](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A21%3A10%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وعد الله المنافقين - 9-68#Teks ayat|At-Tawbah 9:68]]
+  - Bentuk ayat: `مُّقِيمٌ`
+  - Makna pada ayat: yang kekal
+  - Fungsi gramatikal: N – nominative masculine indefinite (form IV) active participle ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite (form IV) active participle ; اسم مرفوع`
+  - Sumber: [QAC 9:68:16](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A68%3A16%29)
 
 ## Pertanyaan terbuka
 

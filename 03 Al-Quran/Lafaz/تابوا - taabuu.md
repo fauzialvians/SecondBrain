@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/الذين يحملون العرش - 40-7#Teks ayat|Ghafir 40:7]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/إلا الذين تابوا - 24-5#Teks ayat|An-Nur 24:5]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ثم إن ربك - 16-119#Teks ayat|An-Nahl 16:119]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/فإذا انسلخ الأشهر - 9-5#Teks ayat|At-Tawbah 9:5]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/فإن تابوا وأقاموا - 9-11#Teks ayat|At-Tawbah 9:11]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +60,22 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 16:119:9](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A119%3A9%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/فإذا انسلخ الأشهر - 9-5#Teks ayat|At-Tawbah 9:5]]
+  - Bentuk ayat: `تَابُوا`
+  - Makna pada ayat: bertaubat
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 9:5:16](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A5%3A16%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/فإن تابوا وأقاموا - 9-11#Teks ayat|At-Tawbah 9:11]]
+  - Bentuk ayat: `تَابُوا`
+  - Makna pada ayat: mereka bertaubat
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 9:11:2](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A11%3A2%29)
 
 ## Pertanyaan terbuka
 

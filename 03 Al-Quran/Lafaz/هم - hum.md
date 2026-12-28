@@ -545,6 +545,48 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/لهم البشرى في - 10-64#Teks ayat|Yunus 10:64]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/ألا إن لله - 10-66#Teks ayat|Yunus 10:66]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/فلما جاء السحرة - 10-80#Teks ayat|Yunus 10:80]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/إذ أنتم بالعدوة - 8-42#Teks ayat|Al-Anfal 8:42]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/وإذ زين لهم - 8-48#Teks ayat|Al-Anfal 8:48]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/إن شر الدواب - 8-55#Teks ayat|Al-Anfal 8:55]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/الذين عاهدت منهم - 8-56#Teks ayat|Al-Anfal 8:56]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/فإما تثقفنهم في - 8-57#Teks ayat|Al-Anfal 8:57]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/وأعدوا لهم ما - 8-60#Teks ayat|Al-Anfal 8:60]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/والذين آمنوا وهاجروا - 8-74#Teks ayat|Al-Anfal 8:74]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/فإذا انسلخ الأشهر - 9-5#Teks ayat|At-Tawbah 9:5]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/كيف يكون للمشركين - 9-7#Teks ayat|At-Tawbah 9:7]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/لا يرقبون في - 9-10#Teks ayat|At-Tawbah 9:10]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وإن نكثوا أيمانهم - 9-12#Teks ayat|At-Tawbah 9:12]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ألا تقاتلون قوما - 9-13#Teks ayat|At-Tawbah 9:13]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ما كان للمشركين - 9-17#Teks ayat|At-Tawbah 9:17]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/الذين آمنوا وهاجروا - 9-20#Teks ayat|At-Tawbah 9:20]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/يبشرهم ربهم برحمة - 9-21#Teks ayat|At-Tawbah 9:21]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-23#Teks ayat|At-Tawbah 9:23]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/قاتلوا الذين لا - 9-29#Teks ayat|At-Tawbah 9:29]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/إنما النسيء زيادة - 9-37#Teks ayat|At-Tawbah 9:37]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/عفا الله عنك - 9-43#Teks ayat|At-Tawbah 9:43]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/إنما يستأذنك الذين - 9-45#Teks ayat|At-Tawbah 9:45]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/لو خرجوا فيكم - 9-47#Teks ayat|At-Tawbah 9:47]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/لقد ابتغوا الفتنة - 9-48#Teks ayat|At-Tawbah 9:48]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/إن تصبك حسنة - 9-50#Teks ayat|At-Tawbah 9:50]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وما منعهم أن - 9-54#Teks ayat|At-Tawbah 9:54]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/فلا تعجبك أموالهم - 9-55#Teks ayat|At-Tawbah 9:55]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ويحلفون بالله إنهم - 9-56#Teks ayat|At-Tawbah 9:56]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/لو يجدون ملجأ - 9-57#Teks ayat|At-Tawbah 9:57]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ومنهم من يلمزك - 9-58#Teks ayat|At-Tawbah 9:58]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ومنهم الذين يؤذون - 9-61#Teks ayat|At-Tawbah 9:61]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/المنافقون والمنافقات بعضهم - 9-67#Teks ayat|At-Tawbah 9:67]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وعد الله المنافقين - 9-68#Teks ayat|At-Tawbah 9:68]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/كالذين من قبلكم - 9-69#Teks ayat|At-Tawbah 9:69]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/يحلفون بالله ما - 9-74#Teks ayat|At-Tawbah 9:74]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/فلما آتاهم من - 9-76#Teks ayat|At-Tawbah 9:76]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/الذين يلمزون المطوعين - 9-79#Teks ayat|At-Tawbah 9:79]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/استغفر لهم أو - 9-80#Teks ayat|At-Tawbah 9:80]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ولا تصل على - 9-84#Teks ayat|At-Tawbah 9:84]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ولا تعجبك أموالهم - 9-85#Teks ayat|At-Tawbah 9:85]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/رضوا بأن يكونوا - 9-87#Teks ayat|At-Tawbah 9:87]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/لكن الرسول والذين - 9-88#Teks ayat|At-Tawbah 9:88]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/أعد الله لهم - 9-89#Teks ayat|At-Tawbah 9:89]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وجاء المعذرون من - 9-90#Teks ayat|At-Tawbah 9:90]]"
 cssclasses:
   - arabic-note
 ---
@@ -5243,6 +5285,388 @@ cssclasses:
   - Imbuhan: `لَ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور`
   - Sumber: [QAC 10:80:5](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A80%3A5%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/إذ أنتم بالعدوة - 8-42#Teks ayat|Al-Anfal 8:42]]
+  - Bentuk ayat: `وَهُم`
+  - Makna pada ayat: dan mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine plural personal pronoun ; الواو عاطفة ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine plural personal pronoun ; الواو عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 8:42:5](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A42%3A5%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/وإذ زين لهم - 8-48#Teks ayat|Al-Anfal 8:48]]
+  - Bentuk ayat: `لَهُمُ`
+  - Makna pada ayat: bagi/kepada mereka
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 8:48:3](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A48%3A3%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/إن شر الدواب - 8-55#Teks ayat|Al-Anfal 8:55]]
+  - Bentuk ayat: `فَهُمْ`
+  - Makna pada ayat: maka mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; PRON – 3rd person masculine plural personal pronoun ; الفاء عاطفة ; ضمير منفصل
+  - Imbuhan: `فَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; PRON – 3rd person masculine plural personal pronoun ; الفاء عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 8:55:8](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A55%3A8%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/الذين عاهدت منهم - 8-56#Teks ayat|Al-Anfal 8:56]]
+  - Bentuk ayat: `وَهُمْ`
+  - Makna pada ayat: dan mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine plural personal pronoun ; الواو عاطفة ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine plural personal pronoun ; الواو عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 8:56:10](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A56%3A10%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/فإما تثقفنهم في - 8-57#Teks ayat|Al-Anfal 8:57]]
+  - Bentuk ayat: `بِهِم`
+  - Makna pada ayat: dengan mereka
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 8:57:6](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A57%3A6%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/وأعدوا لهم ما - 8-60#Teks ayat|Al-Anfal 8:60]]
+  - Bentuk ayat: `لَهُم`
+  - Makna pada ayat: untuk mereka
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 8:60:2](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A60%3A2%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/والذين آمنوا وهاجروا - 8-74#Teks ayat|Al-Anfal 8:74]]
+  - Bentuk ayat: `هُمُ`
+  - Makna pada ayat: mereka
+  - Fungsi gramatikal: PRON – 3rd person masculine plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 8:74:12](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A74%3A12%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/والذين آمنوا وهاجروا - 8-74#Teks ayat|Al-Anfal 8:74]]
+  - Bentuk ayat: `لَّهُم`
+  - Makna pada ayat: bagi mereka
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَّ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 8:74:15](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A74%3A15%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/فإذا انسلخ الأشهر - 9-5#Teks ayat|At-Tawbah 9:5]]
+  - Bentuk ayat: `لَهُمْ`
+  - Makna pada ayat: bagi mereka
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 9:5:12](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A5%3A12%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/كيف يكون للمشركين - 9-7#Teks ayat|At-Tawbah 9:7]]
+  - Bentuk ayat: `لَهُمْ ۚ`
+  - Makna pada ayat: terhadap mereka
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 9:7:19](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A7%3A19%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/لا يرقبون في - 9-10#Teks ayat|At-Tawbah 9:10]]
+  - Bentuk ayat: `هُمُ`
+  - Makna pada ayat: mereka
+  - Fungsi gramatikal: PRON – 3rd person masculine plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 9:10:9](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A10%3A9%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وإن نكثوا أيمانهم - 9-12#Teks ayat|At-Tawbah 9:12]]
+  - Bentuk ayat: `لَهُمْ`
+  - Makna pada ayat: bagi mereka
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 9:12:16](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A12%3A16%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ألا تقاتلون قوما - 9-13#Teks ayat|At-Tawbah 9:13]]
+  - Bentuk ayat: `وَهُم`
+  - Makna pada ayat: dan mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine plural personal pronoun ; الواو عاطفة ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine plural personal pronoun ; الواو عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 9:13:9](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A13%3A9%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ما كان للمشركين - 9-17#Teks ayat|At-Tawbah 9:17]]
+  - Bentuk ayat: `هُمْ`
+  - Makna pada ayat: mereka
+  - Fungsi gramatikal: PRON – 3rd person masculine plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 9:17:17](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A17%3A17%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/الذين آمنوا وهاجروا - 9-20#Teks ayat|At-Tawbah 9:20]]
+  - Bentuk ayat: `هُمُ`
+  - Makna pada ayat: mereka
+  - Fungsi gramatikal: PRON – 3rd person masculine plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 9:20:15](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A20%3A15%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/يبشرهم ربهم برحمة - 9-21#Teks ayat|At-Tawbah 9:21]]
+  - Bentuk ayat: `لَّهُمْ`
+  - Makna pada ayat: bagi mereka
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَّ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 9:21:7](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A21%3A7%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-23#Teks ayat|At-Tawbah 9:23]]
+  - Bentuk ayat: `هُمُ`
+  - Makna pada ayat: mereka
+  - Fungsi gramatikal: PRON – 3rd person masculine plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 9:23:18](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A23%3A18%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/قاتلوا الذين لا - 9-29#Teks ayat|At-Tawbah 9:29]]
+  - Bentuk ayat: `وَهُمْ`
+  - Makna pada ayat: dan mereka
+  - Fungsi gramatikal: CIRC – prefixed circumstantial particle ; PRON – 3rd person masculine plural personal pronoun ; الواو حالية ; ضمير منفصل
+  - Imbuhan: `وَ` (segmen QAC CIRC)
+  - Morfologi QAC: `CIRC – prefixed circumstantial particle ; PRON – 3rd person masculine plural personal pronoun ; الواو حالية ; ضمير منفصل`
+  - Sumber: [QAC 9:29:28](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A29%3A28%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/إنما النسيء زيادة - 9-37#Teks ayat|At-Tawbah 9:37]]
+  - Bentuk ayat: `لَهُمْ`
+  - Makna pada ayat: bagi mereka
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 9:37:24](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A37%3A24%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/عفا الله عنك - 9-43#Teks ayat|At-Tawbah 9:43]]
+  - Bentuk ayat: `لَهُمْ`
+  - Makna pada ayat: kepada kamu
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 9:43:6](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A43%3A6%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/إنما يستأذنك الذين - 9-45#Teks ayat|At-Tawbah 9:45]]
+  - Bentuk ayat: `فَهُمْ`
+  - Makna pada ayat: maka mereka
+  - Fungsi gramatikal: REM – prefixed resumption particle ; PRON – 3rd person masculine plural personal pronoun ; الفاء استئنافية ; ضمير منفصل
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; PRON – 3rd person masculine plural personal pronoun ; الفاء استئنافية ; ضمير منفصل`
+  - Sumber: [QAC 9:45:11](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A45%3A11%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/لو خرجوا فيكم - 9-47#Teks ayat|At-Tawbah 9:47]]
+  - Bentuk ayat: `لَهُمْ ۗ`
+  - Makna pada ayat: pada mereka
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 9:47:14](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A47%3A14%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/لقد ابتغوا الفتنة - 9-48#Teks ayat|At-Tawbah 9:48]]
+  - Bentuk ayat: `وَهُمْ`
+  - Makna pada ayat: dan mereka
+  - Fungsi gramatikal: CIRC – prefixed circumstantial particle ; PRON – 3rd person masculine plural personal pronoun ; الواو حالية ; ضمير منفصل
+  - Imbuhan: `وَ` (segmen QAC CIRC)
+  - Morfologi QAC: `CIRC – prefixed circumstantial particle ; PRON – 3rd person masculine plural personal pronoun ; الواو حالية ; ضمير منفصل`
+  - Sumber: [QAC 9:48:15](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A48%3A15%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/إن تصبك حسنة - 9-50#Teks ayat|At-Tawbah 9:50]]
+  - Bentuk ayat: `وَّهُمْ`
+  - Makna pada ayat: dan mereka
+  - Fungsi gramatikal: CIRC – prefixed circumstantial particle ; PRON – 3rd person masculine plural personal pronoun ; الواو حالية ; ضمير منفصل
+  - Imbuhan: `وَّ` (segmen QAC CIRC)
+  - Morfologi QAC: `CIRC – prefixed circumstantial particle ; PRON – 3rd person masculine plural personal pronoun ; الواو حالية ; ضمير منفصل`
+  - Sumber: [QAC 9:50:15](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A50%3A15%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وما منعهم أن - 9-54#Teks ayat|At-Tawbah 9:54]]
+  - Bentuk ayat: `وَهُمْ`
+  - Makna pada ayat: dan mereka
+  - Fungsi gramatikal: CIRC – prefixed circumstantial particle ; PRON – 3rd person masculine plural personal pronoun ; الواو حالية ; ضمير منفصل
+  - Imbuhan: `وَ` (segmen QAC CIRC)
+  - Morfologi QAC: `CIRC – prefixed circumstantial particle ; PRON – 3rd person masculine plural personal pronoun ; الواو حالية ; ضمير منفصل`
+  - Sumber: [QAC 9:54:16](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A54%3A16%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وما منعهم أن - 9-54#Teks ayat|At-Tawbah 9:54]]
+  - Bentuk ayat: `وَهُمْ`
+  - Makna pada ayat: dan mereka
+  - Fungsi gramatikal: CIRC – prefixed circumstantial particle ; PRON – 3rd person masculine plural personal pronoun ; الواو حالية ; ضمير منفصل
+  - Imbuhan: `وَ` (segmen QAC CIRC)
+  - Morfologi QAC: `CIRC – prefixed circumstantial particle ; PRON – 3rd person masculine plural personal pronoun ; الواو حالية ; ضمير منفصل`
+  - Sumber: [QAC 9:54:21](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A54%3A21%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/فلا تعجبك أموالهم - 9-55#Teks ayat|At-Tawbah 9:55]]
+  - Bentuk ayat: `وَهُمْ`
+  - Makna pada ayat: dan/sedang mereka
+  - Fungsi gramatikal: CIRC – prefixed circumstantial particle ; PRON – 3rd person masculine plural personal pronoun ; الواو حالية ; ضمير منفصل
+  - Imbuhan: `وَ` (segmen QAC CIRC)
+  - Morfologi QAC: `CIRC – prefixed circumstantial particle ; PRON – 3rd person masculine plural personal pronoun ; الواو حالية ; ضمير منفصل`
+  - Sumber: [QAC 9:55:16](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A55%3A16%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ويحلفون بالله إنهم - 9-56#Teks ayat|At-Tawbah 9:56]]
+  - Bentuk ayat: `هُم`
+  - Makna pada ayat: mereka
+  - Fungsi gramatikal: PRON – 3rd person masculine plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 9:56:6](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A56%3A6%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/لو يجدون ملجأ - 9-57#Teks ayat|At-Tawbah 9:57]]
+  - Bentuk ayat: `وَهُمْ`
+  - Makna pada ayat: dan mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine plural personal pronoun ; الواو عاطفة ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine plural personal pronoun ; الواو عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 9:57:10](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A57%3A10%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ومنهم من يلمزك - 9-58#Teks ayat|At-Tawbah 9:58]]
+  - Bentuk ayat: `هُمْ`
+  - Makna pada ayat: mereka
+  - Fungsi gramatikal: PRON – 3rd person masculine plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 9:58:15](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A58%3A15%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ومنهم الذين يؤذون - 9-61#Teks ayat|At-Tawbah 9:61]]
+  - Bentuk ayat: `لَهُمْ`
+  - Makna pada ayat: bagi mereka
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 9:61:24](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A61%3A24%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/المنافقون والمنافقات بعضهم - 9-67#Teks ayat|At-Tawbah 9:67]]
+  - Bentuk ayat: `هُمُ`
+  - Makna pada ayat: mereka itu
+  - Fungsi gramatikal: PRON – 3rd person masculine plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 9:67:18](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A67%3A18%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وعد الله المنافقين - 9-68#Teks ayat|At-Tawbah 9:68]]
+  - Bentuk ayat: `وَلَهُمْ`
+  - Makna pada ayat: dan bagi mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; الواو عاطفة ; جار ومجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; الواو عاطفة ; جار ومجرور`
+  - Sumber: [QAC 9:68:14](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A68%3A14%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/كالذين من قبلكم - 9-69#Teks ayat|At-Tawbah 9:69]]
+  - Bentuk ayat: `هُمُ`
+  - Makna pada ayat: mereka
+  - Fungsi gramatikal: PRON – 3rd person masculine plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 9:69:31](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A69%3A31%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/يحلفون بالله ما - 9-74#Teks ayat|At-Tawbah 9:74]]
+  - Bentuk ayat: `لَّهُمْ ۖ`
+  - Makna pada ayat: bagi mereka
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَّ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 9:74:29](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A74%3A29%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/يحلفون بالله ما - 9-74#Teks ayat|At-Tawbah 9:74]]
+  - Bentuk ayat: `لَهُمْ`
+  - Makna pada ayat: bagi mereka
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 9:74:40](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A74%3A40%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/فلما آتاهم من - 9-76#Teks ayat|At-Tawbah 9:76]]
+  - Bentuk ayat: `وَّهُم`
+  - Makna pada ayat: dan mereka
+  - Fungsi gramatikal: CIRC – prefixed circumstantial particle ; PRON – 3rd person masculine plural personal pronoun ; الواو حالية ; ضمير منفصل
+  - Imbuhan: `وَّ` (segmen QAC CIRC)
+  - Morfologi QAC: `CIRC – prefixed circumstantial particle ; PRON – 3rd person masculine plural personal pronoun ; الواو حالية ; ضمير منفصل`
+  - Sumber: [QAC 9:76:8](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A76%3A8%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/الذين يلمزون المطوعين - 9-79#Teks ayat|At-Tawbah 9:79]]
+  - Bentuk ayat: `وَلَهُمْ`
+  - Makna pada ayat: dan bagi mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; الواو عاطفة ; جار ومجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; الواو عاطفة ; جار ومجرور`
+  - Sumber: [QAC 9:79:18](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A79%3A18%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/استغفر لهم أو - 9-80#Teks ayat|At-Tawbah 9:80]]
+  - Bentuk ayat: `لَهُمْ`
+  - Makna pada ayat: bagi mereka
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 9:80:2](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A80%3A2%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/استغفر لهم أو - 9-80#Teks ayat|At-Tawbah 9:80]]
+  - Bentuk ayat: `لَهُمْ`
+  - Makna pada ayat: bagi mereka
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 9:80:6](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A80%3A6%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/استغفر لهم أو - 9-80#Teks ayat|At-Tawbah 9:80]]
+  - Bentuk ayat: `لَهُمْ`
+  - Makna pada ayat: bagi mereka
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 9:80:9](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A80%3A9%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/استغفر لهم أو - 9-80#Teks ayat|At-Tawbah 9:80]]
+  - Bentuk ayat: `لَهُمْ ۚ`
+  - Makna pada ayat: bagi mereka
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 9:80:15](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A80%3A15%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ولا تصل على - 9-84#Teks ayat|At-Tawbah 9:84]]
+  - Bentuk ayat: `وَهُمْ`
+  - Makna pada ayat: dan/sedang mereka
+  - Fungsi gramatikal: CIRC – prefixed circumstantial particle ; PRON – 3rd person masculine plural personal pronoun ; الواو حالية ; ضمير منفصل
+  - Imbuhan: `وَ` (segmen QAC CIRC)
+  - Morfologi QAC: `CIRC – prefixed circumstantial particle ; PRON – 3rd person masculine plural personal pronoun ; الواو حالية ; ضمير منفصل`
+  - Sumber: [QAC 9:84:17](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A84%3A17%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ولا تعجبك أموالهم - 9-85#Teks ayat|At-Tawbah 9:85]]
+  - Bentuk ayat: `وَهُمْ`
+  - Makna pada ayat: dan/sedang mereka
+  - Fungsi gramatikal: CIRC – prefixed circumstantial particle ; PRON – 3rd person masculine plural personal pronoun ; الواو حالية ; ضمير منفصل
+  - Imbuhan: `وَ` (segmen QAC CIRC)
+  - Morfologi QAC: `CIRC – prefixed circumstantial particle ; PRON – 3rd person masculine plural personal pronoun ; الواو حالية ; ضمير منفصل`
+  - Sumber: [QAC 9:85:15](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A85%3A15%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/رضوا بأن يكونوا - 9-87#Teks ayat|At-Tawbah 9:87]]
+  - Bentuk ayat: `فَهُمْ`
+  - Makna pada ayat: maka/karena mereka
+  - Fungsi gramatikal: REM – prefixed resumption particle ; PRON – 3rd person masculine plural personal pronoun ; الفاء استئنافية ; ضمير منفصل
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; PRON – 3rd person masculine plural personal pronoun ; الفاء استئنافية ; ضمير منفصل`
+  - Sumber: [QAC 9:87:9](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A87%3A9%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/لكن الرسول والذين - 9-88#Teks ayat|At-Tawbah 9:88]]
+  - Bentuk ayat: `لَهُمُ`
+  - Makna pada ayat: bagi mereka
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 9:88:10](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A88%3A10%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/لكن الرسول والذين - 9-88#Teks ayat|At-Tawbah 9:88]]
+  - Bentuk ayat: `هُمُ`
+  - Makna pada ayat: mereka
+  - Fungsi gramatikal: PRON – 3rd person masculine plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 9:88:13](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A88%3A13%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/أعد الله لهم - 9-89#Teks ayat|At-Tawbah 9:89]]
+  - Bentuk ayat: `لَهُمْ`
+  - Makna pada ayat: bagi mereka
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 9:89:3](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A89%3A3%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وجاء المعذرون من - 9-90#Teks ayat|At-Tawbah 9:90]]
+  - Bentuk ayat: `لَهُمْ`
+  - Makna pada ayat: bagi mereka
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 9:90:6](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A90%3A6%29)
 
 ## Pertanyaan terbuka
 

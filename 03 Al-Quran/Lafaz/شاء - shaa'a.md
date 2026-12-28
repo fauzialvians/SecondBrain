@@ -42,6 +42,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/قل لو شاء - 10-16#Teks ayat|Yunus 10:16]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/قل لا أملك - 10-49#Teks ayat|Yunus 10:49]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/ولو شاء ربك - 10-99#Teks ayat|Yunus 10:99]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-28#Teks ayat|At-Tawbah 9:28]]"
 cssclasses:
   - arabic-note
 ---
@@ -335,6 +336,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 10:99:2](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A99%3A2%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-28#Teks ayat|At-Tawbah 9:28]]
+  - Bentuk ayat: `شَاءَ ۚ`
+  - Makna pada ayat: Dia menghendaki
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 9:28:23](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A28%3A23%29)
 
 ## Pertanyaan terbuka
 

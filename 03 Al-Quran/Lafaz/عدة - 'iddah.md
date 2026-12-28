@@ -10,6 +10,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/065 At-Talaq/واللائي يئسن من - 65-4#Teks ayat|At-Talaq 65:4]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها الذين آمنوا - 33-49#Teks ayat|Al-Ahzab 33:49]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/سيقولون ثلاثة رابعهم - 18-22#Teks ayat|Al-Kahf 18:22]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/إن عدة الشهور - 9-36#Teks ayat|At-Tawbah 9:36]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/إنما النسيء زيادة - 9-37#Teks ayat|At-Tawbah 9:37]]"
 cssclasses:
   - arabic-note
 ---
@@ -89,6 +91,20 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine noun ; PRON – 3rd person masculine plural possessive pronoun ; جار ومجرور و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 18:22:18](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A22%3A18%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/إن عدة الشهور - 9-36#Teks ayat|At-Tawbah 9:36]]
+  - Bentuk ayat: `عِدَّةَ`
+  - Makna pada ayat: bilangan
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 9:36:2](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A36%3A2%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/إنما النسيء زيادة - 9-37#Teks ayat|At-Tawbah 9:37]]
+  - Bentuk ayat: `عِدَّةَ`
+  - Makna pada ayat: bilangan
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 9:37:15](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A37%3A15%29)
 
 ## Pertanyaan terbuka
 

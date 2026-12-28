@@ -14,6 +14,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/لا تركضوا وارجعوا - 21-13#Teks ayat|Al-Anbiya 21:13]]"
   - "[[03 Al-Quran/Ayat/020 Taha/أفلم يهد لهم - 20-128#Teks ayat|Taha 20:128]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وسكنتم في مساكن - 14-45#Teks ayat|Ibrahim 14:45]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/قل إن كان - 9-24#Teks ayat|At-Tawbah 9:24]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وعد الله المؤمنين - 9-72#Teks ayat|At-Tawbah 9:72]]"
 cssclasses:
   - arabic-note
 ---
@@ -119,6 +121,22 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
   - Sumber: [QAC 14:45:3](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A45%3A3%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/قل إن كان - 9-24#Teks ayat|At-Tawbah 9:24]]
+  - Bentuk ayat: `وَمَسَاكِنُ`
+  - Makna pada ayat: dan rumah-rumah tempat tinggal
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 9:24:14](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A24%3A14%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وعد الله المؤمنين - 9-72#Teks ayat|At-Tawbah 9:72]]
+  - Bentuk ayat: `وَمَسَاكِنَ`
+  - Makna pada ayat: dan tempat-tempat
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 9:72:12](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A72%3A12%29)
 
 ## Pertanyaan terbuka
 

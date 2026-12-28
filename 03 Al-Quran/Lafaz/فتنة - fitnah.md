@@ -22,6 +22,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ليجعل ما يلقي - 22-53#Teks ayat|Al-Hajj 22:53]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وإذ قلنا لك - 17-60#Teks ayat|Al-Isra 17:60]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/فقالوا على الله - 10-85#Teks ayat|Yunus 10:85]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/والذين كفروا بعضهم - 8-73#Teks ayat|Al-Anfal 8:73]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/لو خرجوا فيكم - 9-47#Teks ayat|At-Tawbah 9:47]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/لقد ابتغوا الفتنة - 9-48#Teks ayat|At-Tawbah 9:48]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ومنهم من يقول - 9-49#Teks ayat|At-Tawbah 9:49]]"
 cssclasses:
   - arabic-note
 ---
@@ -185,6 +189,38 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 10:85:8](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A85%3A8%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/والذين كفروا بعضهم - 8-73#Teks ayat|Al-Anfal 8:73]]
+  - Bentuk ayat: `فِتْنَةٌ`
+  - Makna pada ayat: fitnah
+  - Fungsi gramatikal: N – nominative feminine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative feminine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 8:73:9](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A73%3A9%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/لو خرجوا فيكم - 9-47#Teks ayat|At-Tawbah 9:47]]
+  - Bentuk ayat: `الْفِتْنَةَ`
+  - Makna pada ayat: fitnah/kekacauan
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 9:47:11](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A47%3A11%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/لقد ابتغوا الفتنة - 9-48#Teks ayat|At-Tawbah 9:48]]
+  - Bentuk ayat: `الْفِتْنَةَ`
+  - Makna pada ayat: fitnah/kekacauan
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 9:48:3](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A48%3A3%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ومنهم من يقول - 9-49#Teks ayat|At-Tawbah 9:49]]
+  - Bentuk ayat: `الْفِتْنَةِ`
+  - Makna pada ayat: fitnah
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 9:49:10](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A49%3A10%29)
 
 ## Pertanyaan terbuka
 

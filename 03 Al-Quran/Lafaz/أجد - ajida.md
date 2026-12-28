@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/إذ رأى نارا - 20-10#Teks ayat|Taha 20:10]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وما أظن الساعة - 18-36#Teks ayat|Al-Kahf 18:36]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/ولما فصلت العير - 12-94#Teks ayat|Yusuf 12:94]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ولا على الذين - 9-92#Teks ayat|At-Tawbah 9:92]]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +69,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 1st person singular imperfect verb ; اللام لام التوكيد ; فعل مضارع`
   - Sumber: [QAC 12:94:7](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A94%3A7%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ولا على الذين - 9-92#Teks ayat|At-Tawbah 9:92]]
+  - Bentuk ayat: `أَجِدُ`
+  - Makna pada ayat: aku memperoleh
+  - Fungsi gramatikal: V – 1st person singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 1st person singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 9:92:10](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A92%3A10%29)
 
 ## Pertanyaan terbuka
 

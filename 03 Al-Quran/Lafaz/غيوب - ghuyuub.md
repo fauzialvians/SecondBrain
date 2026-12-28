@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "segala yang gaib"
 occurrences:
   - "[[03 Al-Quran/Ayat/034 Saba/قل إن ربي - 34-48#Teks ayat|Saba 34:48]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ألم يعلموا أن - 9-78#Teks ayat|At-Tawbah 9:78]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 34:48:7](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A48%3A7%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ألم يعلموا أن - 9-78#Teks ayat|At-Tawbah 9:78]]
+  - Bentuk ayat: `الْغُيُوبِ`
+  - Makna pada ayat: segala yang gaib
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 9:78:11](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A78%3A11%29)
 
 ## Pertanyaan terbuka
 

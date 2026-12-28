@@ -66,6 +66,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/هو الذي جعل - 10-5#Teks ayat|Yunus 10:5]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/ألا إن لله - 10-55#Teks ayat|Yunus 10:55]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/قال قد أجيبت - 10-89#Teks ayat|Yunus 10:89]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وإن أحد من - 9-6#Teks ayat|At-Tawbah 9:6]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/فإن تابوا وأقاموا - 9-11#Teks ayat|At-Tawbah 9:11]]"
 cssclasses:
   - arabic-note
 ---
@@ -589,6 +591,22 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 10:89:11](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A89%3A11%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وإن أحد من - 9-6#Teks ayat|At-Tawbah 9:6]]
+  - Bentuk ayat: `يَعْلَمُونَ`
+  - Makna pada ayat: mengetahui
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 9:6:18](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A6%3A18%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/فإن تابوا وأقاموا - 9-11#Teks ayat|At-Tawbah 9:11]]
+  - Bentuk ayat: `يَعْلَمُونَ`
+  - Makna pada ayat: mereka mengetahui
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 9:11:13](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A11%3A13%29)
 
 ## Pertanyaan terbuka
 

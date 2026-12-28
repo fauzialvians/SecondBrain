@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/وما أفاء الله - 59-6#Teks ayat|Al-Hashr 59:6]]"
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/ما أفاء الله - 59-7#Teks ayat|Al-Hashr 59:7]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/أنزل من السماء - 13-17#Teks ayat|Ar-Ra'd 13:17]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/وأعدوا لهم ما - 8-60#Teks ayat|Al-Anfal 8:60]]"
 cssclasses:
   - arabic-note
 ---
@@ -90,6 +91,14 @@ cssclasses:
   - Fungsi gramatikal: COND – conditional noun ; اسم شرط
   - Morfologi QAC: `COND – conditional noun ; اسم شرط`
   - Sumber: [QAC 13:17:33](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A17%3A33%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/وأعدوا لهم ما - 8-60#Teks ayat|Al-Anfal 8:60]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan apa yang
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional noun ; الواو استئنافية ; اسم شرط
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional noun ; الواو استئنافية ; اسم شرط`
+  - Sumber: [QAC 8:60:22](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A60%3A22%29)
 
 ## Pertanyaan terbuka
 

@@ -32,6 +32,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/خالدين فيها ما - 11-107#Teks ayat|Hud 11:107]]"
   - "[[03 Al-Quran/Ayat/011 Hud/وأما الذين سعدوا - 11-108#Teks ayat|Hud 11:108]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/والسابقون الأولون من - 9-100#Teks ayat|At-Tawbah 9:100]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/خالدين فيها أبدا - 9-22#Teks ayat|At-Tawbah 9:22]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وعد الله المنافقين - 9-68#Teks ayat|At-Tawbah 9:68]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وعد الله المؤمنين - 9-72#Teks ayat|At-Tawbah 9:72]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/أعد الله لهم - 9-89#Teks ayat|At-Tawbah 9:89]]"
 cssclasses:
   - arabic-note
 ---
@@ -248,6 +252,34 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
   - Sumber: [QAC 9:100:20](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A100%3A20%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/خالدين فيها أبدا - 9-22#Teks ayat|At-Tawbah 9:22]]
+  - Bentuk ayat: `خَالِدِينَ`
+  - Makna pada ayat: mereka kekal
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 9:22:1](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A22%3A1%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وعد الله المنافقين - 9-68#Teks ayat|At-Tawbah 9:68]]
+  - Bentuk ayat: `خَالِدِينَ`
+  - Makna pada ayat: mereka kekal
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 9:68:8](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A68%3A8%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وعد الله المؤمنين - 9-72#Teks ayat|At-Tawbah 9:72]]
+  - Bentuk ayat: `خَالِدِينَ`
+  - Makna pada ayat: mereka kekal
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 9:72:10](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A72%3A10%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/أعد الله لهم - 9-89#Teks ayat|At-Tawbah 9:89]]
+  - Bentuk ayat: `خَالِدِينَ`
+  - Makna pada ayat: mereka kekal
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 9:89:9](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A89%3A9%29)
 
 ## Pertanyaan terbuka
 

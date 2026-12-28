@@ -7,6 +7,7 @@ meaning: "menimpa"
 occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/فإن أعرضوا فما - 42-48#Teks ayat|Ash-Shuraa 42:48]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/وإذا أذقنا الناس - 30-36#Teks ayat|Ar-Rum 30:36]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/إن تصبك حسنة - 9-50#Teks ayat|At-Tawbah 9:50]]"
 cssclasses:
   - arabic-note
 ---
@@ -52,7 +53,28 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person feminine singular (form IV) imperfect verb, jussive mood ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع مجزوم و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 30:36:8](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A36%3A8%29)
 
+- [[03 Al-Quran/Ayat/009 At-Tawbah/إن تصبك حسنة - 9-50#Teks ayat|At-Tawbah 9:50]]
+  - Bentuk ayat: `تُصِبْكَ`
+  - Makna pada ayat: menimpamu/kamu mendapat
+  - Fungsi gramatikal: V – 2nd person masculine singular (form IV) imperfect verb, jussive mood ; PRON – 2nd person masculine singular object pronoun ; فعل مضارع مجزوم والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 2nd person masculine singular (form IV) imperfect verb, jussive mood ; PRON – 2nd person masculine singular object pronoun ; فعل مضارع مجزوم والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 9:50:2](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A50%3A2%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/إن تصبك حسنة - 9-50#Teks ayat|At-Tawbah 9:50]]
+  - Bentuk ayat: `تُصِبْكَ`
+  - Makna pada ayat: menimpamu/kamu mendapat
+  - Fungsi gramatikal: V – 2nd person masculine singular (form IV) imperfect verb, jussive mood ; PRON – 2nd person masculine singular object pronoun ; فعل مضارع مجزوم والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 2nd person masculine singular (form IV) imperfect verb, jussive mood ; PRON – 2nd person masculine singular object pronoun ; فعل مضارع مجزوم والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 9:50:6](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A50%3A6%29)
+
 ## Pertanyaan terbuka
+
+- QAC menandai `تُصِبْكَ` (9:50:2) sebagai orang kedua maskulin, sedangkan pelakunya pada gloss (“menimpamu”) adalah orang ketiga. Perlu dibandingkan dengan rujukan i‘rab.
+- QAC menandai `تُصِبْكَ` (9:50:6) sebagai orang kedua maskulin, sedangkan pelakunya pada gloss (“menimpamu”) adalah orang ketiga. Perlu dibandingkan dengan rujukan i‘rab.
 
 ## Tautan
 

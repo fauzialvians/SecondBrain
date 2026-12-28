@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/إن الذين آمنوا - 11-23#Teks ayat|Hud 11:23]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/للذين أحسنوا الحسنى - 10-26#Teks ayat|Yunus 10:26]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/والذين كسبوا السيئات - 10-27#Teks ayat|Yunus 10:27]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ما كان للمشركين - 9-17#Teks ayat|At-Tawbah 9:17]]"
 cssclasses:
   - arabic-note
 ---
@@ -129,6 +130,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
   - Sumber: [QAC 10:27:27](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A27%3A27%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ما كان للمشركين - 9-17#Teks ayat|At-Tawbah 9:17]]
+  - Bentuk ayat: `خَالِدُونَ`
+  - Makna pada ayat: kekal
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 9:17:18](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A17%3A18%29)
 
 ## Pertanyaan terbuka
 

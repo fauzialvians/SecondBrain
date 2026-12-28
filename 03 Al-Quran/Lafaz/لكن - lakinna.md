@@ -45,6 +45,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/إن الله لا - 10-44#Teks ayat|Yunus 10:44]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/ألا إن لله - 10-55#Teks ayat|Yunus 10:55]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/وما ظن الذين - 10-60#Teks ayat|Yunus 10:60]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/إذ يريكهم الله - 8-43#Teks ayat|Al-Anfal 8:43]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/وألف بين قلوبهم - 8-63#Teks ayat|Al-Anfal 8:63]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ويحلفون بالله إنهم - 9-56#Teks ayat|At-Tawbah 9:56]]"
 cssclasses:
   - arabic-note
 ---
@@ -408,6 +411,31 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; الواو عاطفة ; حرف نصب من اخوات «ان»`
   - Sumber: [QAC 10:60:16](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A60%3A16%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/إذ يريكهم الله - 8-43#Teks ayat|Al-Anfal 8:43]]
+  - Bentuk ayat: `وَلَٰكِنَّ`
+  - Makna pada ayat: akan tetapi
+  - Fungsi gramatikal: REM – prefixed resumption particle ; ACC – accusative particle ; الواو استئنافية ; حرف نصب من اخوات «ان»
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; ACC – accusative particle ; الواو استئنافية ; حرف نصب من اخوات «ان»`
+  - Sumber: [QAC 8:43:14](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A43%3A14%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/وألف بين قلوبهم - 8-63#Teks ayat|Al-Anfal 8:63]]
+  - Bentuk ayat: `وَلَٰكِنَّ`
+  - Makna pada ayat: akan tetapi
+  - Fungsi gramatikal: REM – prefixed resumption particle ; ACC – accusative particle ; الواو استئنافية ; حرف نصب من اخوات «ان»
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; ACC – accusative particle ; الواو استئنافية ; حرف نصب من اخوات «ان»`
+  - Sumber: [QAC 8:63:14](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A63%3A14%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ويحلفون بالله إنهم - 9-56#Teks ayat|At-Tawbah 9:56]]
+  - Bentuk ayat: `وَلَٰكِنَّهُمْ`
+  - Makna pada ayat: akan tetapi mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; الواو عاطفة ; حرف نصب من اخوات «ان» و«هم» ضمير متصل في محل نصب اسم «لاكن»
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; الواو عاطفة ; حرف نصب من اخوات «ان» و«هم» ضمير متصل في محل نصب اسم «لاكن»`
+  - Sumber: [QAC 9:56:8](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A56%3A8%29)
 
 ## Pertanyaan terbuka
 

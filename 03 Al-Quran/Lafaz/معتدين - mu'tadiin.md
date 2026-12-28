@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "orang-orang yang melampaui batas"
 occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/ثم بعثنا من - 10-74#Teks ayat|Yunus 10:74]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/لا يرقبون في - 9-10#Teks ayat|At-Tawbah 9:10]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
   - Sumber: [QAC 10:74:22](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A74%3A22%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/لا يرقبون في - 9-10#Teks ayat|At-Tawbah 9:10]]
+  - Bentuk ayat: `الْمُعْتَدُونَ`
+  - Makna pada ayat: orang-orang yang melampaui batas
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 9:10:10](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A10%3A10%29)
 
 ## Pertanyaan terbuka
 

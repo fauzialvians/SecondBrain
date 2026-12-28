@@ -24,6 +24,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/ومن أظلم ممن - 18-57#Teks ayat|Al-Kahf 18:57]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/والسابقون الأولون من - 9-100#Teks ayat|At-Tawbah 9:100]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/لا تقم فيه - 9-108#Teks ayat|At-Tawbah 9:108]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/خالدين فيها أبدا - 9-22#Teks ayat|At-Tawbah 9:22]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/فإن رجعك الله - 9-83#Teks ayat|At-Tawbah 9:83]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ولا تصل على - 9-84#Teks ayat|At-Tawbah 9:84]]"
 cssclasses:
   - arabic-note
 ---
@@ -203,6 +206,30 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `T – accusative masculine indefinite time adverb ; ظرف زمان منصوب`
   - Sumber: [QAC 9:108:4](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A108%3A4%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/خالدين فيها أبدا - 9-22#Teks ayat|At-Tawbah 9:22]]
+  - Bentuk ayat: `أَبَدًا ۚ`
+  - Makna pada ayat: selama-lamanya
+  - Fungsi gramatikal: T – accusative masculine indefinite time adverb ; ظرف زمان منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `T – accusative masculine indefinite time adverb ; ظرف زمان منصوب`
+  - Sumber: [QAC 9:22:3](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A22%3A3%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/فإن رجعك الله - 9-83#Teks ayat|At-Tawbah 9:83]]
+  - Bentuk ayat: `أَبَدًا`
+  - Makna pada ayat: selamanya
+  - Fungsi gramatikal: T – accusative masculine indefinite time adverb ; ظرف زمان منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `T – accusative masculine indefinite time adverb ; ظرف زمان منصوب`
+  - Sumber: [QAC 9:83:13](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A83%3A13%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ولا تصل على - 9-84#Teks ayat|At-Tawbah 9:84]]
+  - Bentuk ayat: `أَبَدًا`
+  - Makna pada ayat: selamanya
+  - Fungsi gramatikal: T – accusative masculine indefinite time adverb ; ظرف زمان منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `T – accusative masculine indefinite time adverb ; ظرف زمان منصوب`
+  - Sumber: [QAC 9:84:7](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A84%3A7%29)
 
 ## Pertanyaan terbuka
 

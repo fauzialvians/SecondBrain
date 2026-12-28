@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/فإنك لا تسمع - 30-52#Teks ayat|Ar-Rum 30:52]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/إنك لا تسمع - 27-80#Teks ayat|An-Naml 27:80]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وجعلنا على قلوبهم - 17-46#Teks ayat|Al-Isra 17:46]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/لو يجدون ملجأ - 9-57#Teks ayat|At-Tawbah 9:57]]"
 cssclasses:
   - arabic-note
 ---
@@ -77,6 +78,15 @@ cssclasses:
   - Imbuhan: `وْا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form II) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 17:46:16](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A46%3A16%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/لو يجدون ملجأ - 9-57#Teks ayat|At-Tawbah 9:57]]
+  - Bentuk ayat: `لَّوَلَّوْا`
+  - Makna pada ayat: tentu mereka berpaling/pergi
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; V – 3rd person masculine plural (form II) perfect verb ; PRON – subject pronoun ; اللام لام التوكيد ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `لَّ` (penanda taukid), `وْا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 3rd person masculine plural (form II) perfect verb ; PRON – subject pronoun ; اللام لام التوكيد ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 9:57:8](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A57%3A8%29)
 
 ## Pertanyaan terbuka
 

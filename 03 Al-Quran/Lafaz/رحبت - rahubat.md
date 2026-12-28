@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "luas"
 occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/وعلى الثلاثة الذين - 9-118#Teks ayat|At-Tawbah 9:118]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/لقد نصركم الله - 9-25#Teks ayat|At-Tawbah 9:25]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 9:118:11](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A118%3A11%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/لقد نصركم الله - 9-25#Teks ayat|At-Tawbah 9:25]]
+  - Bentuk ayat: `رَحُبَتْ`
+  - Makna pada ayat: yang luas
+  - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 9:25:20](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A25%3A20%29)
 
 ## Pertanyaan terbuka
 

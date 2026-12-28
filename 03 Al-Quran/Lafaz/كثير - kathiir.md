@@ -34,6 +34,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/014 Ibrahim/رب إنهن أضللن - 14-36#Teks ayat|Ibrahim 14:36]]"
   - "[[03 Al-Quran/Ayat/011 Hud/قالوا يا شعيب ما - 11-91#Teks ayat|Hud 11:91]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/فاليوم ننجيك ببدنك - 10-92#Teks ayat|Yunus 10:92]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/إذ يريكهم الله - 8-43#Teks ayat|Al-Anfal 8:43]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/يا أيها الذين آمنوا - 8-45#Teks ayat|Al-Anfal 8:45]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-34#Teks ayat|At-Tawbah 9:34]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/فليضحكوا قليلا وليبكوا - 9-82#Teks ayat|At-Tawbah 9:82]]"
 cssclasses:
   - arabic-note
 ---
@@ -306,6 +310,38 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
   - Sumber: [QAC 10:92:9](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A92%3A9%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/إذ يريكهم الله - 8-43#Teks ayat|Al-Anfal 8:43]]
+  - Bentuk ayat: `كَثِيرًا`
+  - Makna pada ayat: banyak
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 8:43:9](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A43%3A9%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/يا أيها الذين آمنوا - 8-45#Teks ayat|Al-Anfal 8:45]]
+  - Bentuk ayat: `كَثِيرًا`
+  - Makna pada ayat: sebanyak-banyaknya
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 8:45:10](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A45%3A10%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-34#Teks ayat|At-Tawbah 9:34]]
+  - Bentuk ayat: `كَثِيرًا`
+  - Makna pada ayat: kebanyakan/sebagian besar
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 9:34:5](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A34%3A5%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/فليضحكوا قليلا وليبكوا - 9-82#Teks ayat|At-Tawbah 9:82]]
+  - Bentuk ayat: `كَثِيرًا`
+  - Makna pada ayat: banyak
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 9:82:4](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A82%3A4%29)
 
 ## Pertanyaan terbuka
 

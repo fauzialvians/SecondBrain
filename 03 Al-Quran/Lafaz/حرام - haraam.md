@@ -12,6 +12,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/سبحان الذي أسرى - 17-1#Teks ayat|Al-Isra 17:1]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ولا تقولوا لما - 16-116#Teks ayat|An-Nahl 16:116]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/قل أرأيتم ما - 10-59#Teks ayat|Yunus 10:59]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/كيف يكون للمشركين - 9-7#Teks ayat|At-Tawbah 9:7]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/أجعلتم سقاية الحاج - 9-19#Teks ayat|At-Tawbah 9:19]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-28#Teks ayat|At-Tawbah 9:28]]"
 cssclasses:
   - arabic-note
 ---
@@ -95,6 +98,30 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 10:59:11](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A59%3A11%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/كيف يكون للمشركين - 9-7#Teks ayat|At-Tawbah 9:7]]
+  - Bentuk ayat: `الْحَرَامِ ۖ`
+  - Makna pada ayat: Haram
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 9:7:14](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A7%3A14%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/أجعلتم سقاية الحاج - 9-19#Teks ayat|At-Tawbah 9:19]]
+  - Bentuk ayat: `الْحَرَامِ`
+  - Makna pada ayat: Haram
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 9:19:6](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A19%3A6%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-28#Teks ayat|At-Tawbah 9:28]]
+  - Bentuk ayat: `الْحَرَامَ`
+  - Makna pada ayat: Haram
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 9:28:10](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A28%3A10%29)
 
 ## Pertanyaan terbuka
 

@@ -226,6 +226,17 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/ولو جاءتهم كل - 10-97#Teks ayat|Yunus 10:97]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/فلولا كانت قرية - 10-98#Teks ayat|Yunus 10:98]]"
   - "[[03 Al-Quran/Ayat/011 Hud/وأن استغفروا ربكم - 11-3#Teks ayat|Hud 11:3]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/ولو ترى إذ - 8-50#Teks ayat|Al-Anfal 8:50]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/لولا كتاب من - 8-68#Teks ayat|Al-Anfal 8:68]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وأذان من الله - 9-3#Teks ayat|At-Tawbah 9:3]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-34#Teks ayat|At-Tawbah 9:34]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/إلا تنفروا يعذبكم - 9-39#Teks ayat|At-Tawbah 9:39]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/قل هل تربصون - 9-52#Teks ayat|At-Tawbah 9:52]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ومنهم الذين يؤذون - 9-61#Teks ayat|At-Tawbah 9:61]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وعد الله المنافقين - 9-68#Teks ayat|At-Tawbah 9:68]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/يحلفون بالله ما - 9-74#Teks ayat|At-Tawbah 9:74]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/الذين يلمزون المطوعين - 9-79#Teks ayat|At-Tawbah 9:79]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وجاء المعذرون من - 9-90#Teks ayat|At-Tawbah 9:90]]"
 cssclasses:
   - arabic-note
 ---
@@ -2110,6 +2121,96 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 11:3:23](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A3%3A23%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/ولو ترى إذ - 8-50#Teks ayat|Al-Anfal 8:50]]
+  - Bentuk ayat: `عَذَابَ`
+  - Makna pada ayat: siksaan
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 8:50:12](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A50%3A12%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/لولا كتاب من - 8-68#Teks ayat|Al-Anfal 8:68]]
+  - Bentuk ayat: `عَذَابٌ`
+  - Makna pada ayat: siksaan
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 8:68:9](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A68%3A9%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وأذان من الله - 9-3#Teks ayat|At-Tawbah 9:3]]
+  - Bentuk ayat: `بِعَذَابٍ`
+  - Makna pada ayat: dengan siksa/azab
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 9:3:31](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A3%3A31%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-34#Teks ayat|At-Tawbah 9:34]]
+  - Bentuk ayat: `بِعَذَابٍ`
+  - Makna pada ayat: dengan siksaan
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 9:34:27](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A34%3A27%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/إلا تنفروا يعذبكم - 9-39#Teks ayat|At-Tawbah 9:39]]
+  - Bentuk ayat: `عَذَابًا`
+  - Makna pada ayat: siksaan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 9:39:4](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A39%3A4%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/قل هل تربصون - 9-52#Teks ayat|At-Tawbah 9:52]]
+  - Bentuk ayat: `بِعَذَابٍ`
+  - Makna pada ayat: dengan azab
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 9:52:14](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A52%3A14%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ومنهم الذين يؤذون - 9-61#Teks ayat|At-Tawbah 9:61]]
+  - Bentuk ayat: `عَذَابٌ`
+  - Makna pada ayat: azab/siksaan
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 9:61:25](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A61%3A25%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وعد الله المنافقين - 9-68#Teks ayat|At-Tawbah 9:68]]
+  - Bentuk ayat: `عَذَابٌ`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 9:68:15](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A68%3A15%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/يحلفون بالله ما - 9-74#Teks ayat|At-Tawbah 9:74]]
+  - Bentuk ayat: `عَذَابًا`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 9:74:34](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A74%3A34%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/الذين يلمزون المطوعين - 9-79#Teks ayat|At-Tawbah 9:79]]
+  - Bentuk ayat: `عَذَابٌ`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 9:79:19](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A79%3A19%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وجاء المعذرون من - 9-90#Teks ayat|At-Tawbah 9:90]]
+  - Bentuk ayat: `عَذَابٌ`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 9:90:16](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A90%3A16%29)
 
 ## Pertanyaan terbuka
 

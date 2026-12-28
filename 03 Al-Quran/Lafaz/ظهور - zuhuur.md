@@ -7,6 +7,7 @@ meaning: "punggung"
 occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/لتستووا على ظهوره - 43-13#Teks ayat|Az-Zukhruf 43:13]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/لو يعلم الذين - 21-39#Teks ayat|Al-Anbiya 21:39]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/يوم يحمى عليها - 9-35#Teks ayat|At-Tawbah 9:35]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 21:39:13](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A39%3A13%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/يوم يحمى عليها - 9-35#Teks ayat|At-Tawbah 9:35]]
+  - Bentuk ayat: `وَظُهُورُهُمْ ۖ`
+  - Makna pada ayat: dan punggung mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 9:35:11](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A35%3A11%29)
 
 ## Pertanyaan terbuka
 

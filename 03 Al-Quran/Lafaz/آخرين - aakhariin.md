@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ثم أنشأنا من - 23-42#Teks ayat|Al-Mu'minun 23:42]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/وقال الذين كفروا - 25-4#Teks ayat|Al-Furqan 25:4]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وكم قصمنا من - 21-11#Teks ayat|Al-Anbiya 21:11]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/وأعدوا لهم ما - 8-60#Teks ayat|Al-Anfal 8:60]]"
 cssclasses:
   - arabic-note
 ---
@@ -135,6 +136,14 @@ cssclasses:
   - Fungsi gramatikal: ADJ – accusative masculine plural adjective ; صفة منصوبة
   - Morfologi QAC: `ADJ – accusative masculine plural adjective ; صفة منصوبة`
   - Sumber: [QAC 21:11:10](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A11%3A10%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/وأعدوا لهم ما - 8-60#Teks ayat|Al-Anfal 8:60]]
+  - Bentuk ayat: `وَآخَرِينَ`
+  - Makna pada ayat: dan orang-orang lain
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 8:60:15](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A60%3A15%29)
 
 ## Pertanyaan terbuka
 

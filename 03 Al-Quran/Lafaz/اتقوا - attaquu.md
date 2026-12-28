@@ -40,6 +40,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ينزل الملائكة بالروح - 16-2#Teks ayat|An-Nahl 16:2]]"
   - "[[03 Al-Quran/Ayat/011 Hud/وجاءه قومه يهرعون - 11-78#Teks ayat|Hud 11:78]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-119#Teks ayat|At-Tawbah 9:119]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/فكلوا مما غنمتم - 8-69#Teks ayat|Al-Anfal 8:69]]"
 cssclasses:
   - arabic-note
 ---
@@ -360,6 +361,14 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 9:119:4](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A119%3A4%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/فكلوا مما غنمتم - 8-69#Teks ayat|Al-Anfal 8:69]]
+  - Bentuk ayat: `وَاتَّقُوا`
+  - Makna pada ayat: dan bertakwalah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 8:69:6](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A69%3A6%29)
 
 ## Pertanyaan terbuka
 

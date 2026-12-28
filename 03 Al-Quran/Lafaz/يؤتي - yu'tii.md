@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/048 Al-Fath/إن الذين يبايعونك - 48-10#Teks ayat|Al-Fath 48:10]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/فعسى ربي أن - 18-40#Teks ayat|Al-Kahf 18:40]]"
   - "[[03 Al-Quran/Ayat/011 Hud/ولا أقول لكم - 11-31#Teks ayat|Hud 11:31]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ولو أنهم رضوا - 9-59#Teks ayat|At-Tawbah 9:59]]"
 cssclasses:
   - arabic-note
 ---
@@ -70,6 +71,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb, subjunctive mood ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع منصوب و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 11:31:20](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A31%3A20%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ولو أنهم رضوا - 9-59#Teks ayat|At-Tawbah 9:59]]
+  - Bentuk ayat: `سَيُؤْتِينَا`
+  - Makna pada ayat: akan memberi kepada kami
+  - Fungsi gramatikal: FUT – prefixed future particle sa ; V – 3rd person masculine singular (form IV) imperfect verb ; PRON – 1st person plural object pronoun ; حرف استقبال ; فعل مضارع و«نا» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `سَ` (segmen QAC FUT), `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `FUT – prefixed future particle sa ; V – 3rd person masculine singular (form IV) imperfect verb ; PRON – 1st person plural object pronoun ; حرف استقبال ; فعل مضارع و«نا» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 9:59:11](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A59%3A11%29)
 
 ## Pertanyaan terbuka
 

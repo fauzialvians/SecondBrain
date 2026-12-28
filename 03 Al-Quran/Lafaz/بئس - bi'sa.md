@@ -27,6 +27,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/014 Ibrahim/جهنم يصلونها وبئس - 14-29#Teks ayat|Ibrahim 14:29]]"
   - "[[03 Al-Quran/Ayat/011 Hud/يقدم قومه يوم - 11-98#Teks ayat|Hud 11:98]]"
   - "[[03 Al-Quran/Ayat/011 Hud/وأتبعوا في هذه - 11-99#Teks ayat|Hud 11:99]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها النبي جاهد - 9-73#Teks ayat|At-Tawbah 9:73]]"
 cssclasses:
   - arabic-note
 ---
@@ -237,6 +238,14 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 11:99:7](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A99%3A7%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها النبي جاهد - 9-73#Teks ayat|At-Tawbah 9:73]]
+  - Bentuk ayat: `وَبِئْسَ`
+  - Makna pada ayat: dan seburuk-buruk
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 9:73:10](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A73%3A10%29)
 
 ## Pertanyaan terbuka
 

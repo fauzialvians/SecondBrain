@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/أولئك يسارعون في - 23-61#Teks ayat|Al-Mu'minun 23:61]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وجعلناهم أئمة يهدون - 21-73#Teks ayat|Al-Anbiya 21:73]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/فاستجبنا له ووهبنا - 21-90#Teks ayat|Al-Anbiya 21:90]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/لكن الرسول والذين - 9-88#Teks ayat|At-Tawbah 9:88]]"
 cssclasses:
   - arabic-note
 ---
@@ -86,6 +87,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
   - Sumber: [QAC 21:90:13](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A90%3A13%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/لكن الرسول والذين - 9-88#Teks ayat|At-Tawbah 9:88]]
+  - Bentuk ayat: `الْخَيْرَاتُ ۖ`
+  - Makna pada ayat: kebaikan
+  - Fungsi gramatikal: N – nominative feminine plural noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 9:88:11](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A88%3A11%29)
 
 ## Pertanyaan terbuka
 

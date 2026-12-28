@@ -108,6 +108,18 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/ويحق الله الحق - 10-82#Teks ayat|Yunus 10:82]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/ولو جاءتهم كل - 10-97#Teks ayat|Yunus 10:97]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/ولو شاء ربك - 10-99#Teks ayat|Yunus 10:99]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/إذ أنتم بالعدوة - 8-42#Teks ayat|Al-Anfal 8:42]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/إذ يريكهم الله - 8-43#Teks ayat|Al-Anfal 8:43]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/ولو ترى إذ - 8-50#Teks ayat|Al-Anfal 8:50]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/وألف بين قلوبهم - 8-63#Teks ayat|Al-Anfal 8:63]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/يريدون أن يطفئوا - 9-32#Teks ayat|At-Tawbah 9:32]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/هو الذي أرسل - 9-33#Teks ayat|At-Tawbah 9:33]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/لو كان عرضا - 9-42#Teks ayat|At-Tawbah 9:42]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ولو أرادوا الخروج - 9-46#Teks ayat|At-Tawbah 9:46]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/لو خرجوا فيكم - 9-47#Teks ayat|At-Tawbah 9:47]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/لو يجدون ملجأ - 9-57#Teks ayat|At-Tawbah 9:57]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ولو أنهم رضوا - 9-59#Teks ayat|At-Tawbah 9:59]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/فرح المخلفون بمقعدهم - 9-81#Teks ayat|At-Tawbah 9:81]]"
 cssclasses:
   - arabic-note
 ---
@@ -937,6 +949,104 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط`
   - Sumber: [QAC 10:99:1](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A99%3A1%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/إذ أنتم بالعدوة - 8-42#Teks ayat|Al-Anfal 8:42]]
+  - Bentuk ayat: `وَلَوْ`
+  - Makna pada ayat: dan sekiranya
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional particle ; الواو استئنافية ; حرف شرط
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional particle ; الواو استئنافية ; حرف شرط`
+  - Sumber: [QAC 8:42:11](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A42%3A11%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/إذ يريكهم الله - 8-43#Teks ayat|Al-Anfal 8:43]]
+  - Bentuk ayat: `وَلَوْ`
+  - Makna pada ayat: dan sekiranya
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional particle ; الواو استئنافية ; حرف شرط
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional particle ; الواو استئنافية ; حرف شرط`
+  - Sumber: [QAC 8:43:7](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A43%3A7%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/ولو ترى إذ - 8-50#Teks ayat|Al-Anfal 8:50]]
+  - Bentuk ayat: `وَلَوْ`
+  - Makna pada ayat: dan kalau
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional particle ; الواو استئنافية ; حرف شرط
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional particle ; الواو استئنافية ; حرف شرط`
+  - Sumber: [QAC 8:50:1](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A50%3A1%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/وألف بين قلوبهم - 8-63#Teks ayat|Al-Anfal 8:63]]
+  - Bentuk ayat: `لَوْ`
+  - Makna pada ayat: walaupun
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 8:63:4](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A63%3A4%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/يريدون أن يطفئوا - 9-32#Teks ayat|At-Tawbah 9:32]]
+  - Bentuk ayat: `وَلَوْ`
+  - Makna pada ayat: walaupun
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط`
+  - Sumber: [QAC 9:32:13](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A32%3A13%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/هو الذي أرسل - 9-33#Teks ayat|At-Tawbah 9:33]]
+  - Bentuk ayat: `وَلَوْ`
+  - Makna pada ayat: walaupun
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط`
+  - Sumber: [QAC 9:33:12](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A33%3A12%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/لو كان عرضا - 9-42#Teks ayat|At-Tawbah 9:42]]
+  - Bentuk ayat: `لَوْ`
+  - Makna pada ayat: kalau
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 9:42:1](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A42%3A1%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/لو كان عرضا - 9-42#Teks ayat|At-Tawbah 9:42]]
+  - Bentuk ayat: `لَوِ`
+  - Makna pada ayat: kalau
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 9:42:14](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A42%3A14%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ولو أرادوا الخروج - 9-46#Teks ayat|At-Tawbah 9:46]]
+  - Bentuk ayat: `۞ وَلَوْ`
+  - Makna pada ayat: dan kalau
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط`
+  - Sumber: [QAC 9:46:1](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A46%3A1%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/لو خرجوا فيكم - 9-47#Teks ayat|At-Tawbah 9:47]]
+  - Bentuk ayat: `لَوْ`
+  - Makna pada ayat: kalau
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 9:47:1](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A47%3A1%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/لو يجدون ملجأ - 9-57#Teks ayat|At-Tawbah 9:57]]
+  - Bentuk ayat: `لَوْ`
+  - Makna pada ayat: jikalau
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 9:57:1](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A57%3A1%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ولو أنهم رضوا - 9-59#Teks ayat|At-Tawbah 9:59]]
+  - Bentuk ayat: `وَلَوْ`
+  - Makna pada ayat: dan jikalau
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط`
+  - Sumber: [QAC 9:59:1](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A59%3A1%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/فرح المخلفون بمقعدهم - 9-81#Teks ayat|At-Tawbah 9:81]]
+  - Bentuk ayat: `لَّوْ`
+  - Makna pada ayat: jika
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 9:81:25](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A81%3A25%29)
 
 ## Pertanyaan terbuka
 

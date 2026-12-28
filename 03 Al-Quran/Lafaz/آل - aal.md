@@ -18,6 +18,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/فلما جاء آل - 15-61#Teks ayat|Al-Hijr 15:61]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وإذ قال موسى - 14-6#Teks ayat|Ibrahim 14:6]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/وكذلك يجتبيك ربك - 12-6#Teks ayat|Yusuf 12:6]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/كدأب آل فرعون - 8-52#Teks ayat|Al-Anfal 8:52]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/كدأب آل فرعون - 8-54#Teks ayat|Al-Anfal 8:54]]"
 cssclasses:
   - arabic-note
 ---
@@ -137,6 +139,27 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 12:6:12](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A6%3A12%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/كدأب آل فرعون - 8-52#Teks ayat|Al-Anfal 8:52]]
+  - Bentuk ayat: `آلِ`
+  - Makna pada ayat: keluarga/pengikut
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 8:52:2](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A52%3A2%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/كدأب آل فرعون - 8-54#Teks ayat|Al-Anfal 8:54]]
+  - Bentuk ayat: `آلِ`
+  - Makna pada ayat: keluarga/pengikut
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 8:54:2](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A54%3A2%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/كدأب آل فرعون - 8-54#Teks ayat|Al-Anfal 8:54]]
+  - Bentuk ayat: `آلَ`
+  - Makna pada ayat: keluarga/pengikut
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 8:54:13](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A54%3A13%29)
 
 ## Pertanyaan terbuka
 

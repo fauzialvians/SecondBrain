@@ -24,6 +24,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/وما كان الناس - 10-19#Teks ayat|Yunus 10:19]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/كذلك حقت كلمت - 10-33#Teks ayat|Yunus 10:33]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/إن الذين حقت - 10-96#Teks ayat|Yunus 10:96]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/إلا تنصروه فقد - 9-40#Teks ayat|At-Tawbah 9:40]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/يحلفون بالله ما - 9-74#Teks ayat|At-Tawbah 9:74]]"
 cssclasses:
   - arabic-note
 ---
@@ -195,6 +197,28 @@ cssclasses:
   - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
   - Sumber: [QAC 10:96:5](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A96%3A5%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/إلا تنصروه فقد - 9-40#Teks ayat|At-Tawbah 9:40]]
+  - Bentuk ayat: `كَلِمَةَ`
+  - Makna pada ayat: kalimat/seruan
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 9:40:33](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A40%3A33%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/إلا تنصروه فقد - 9-40#Teks ayat|At-Tawbah 9:40]]
+  - Bentuk ayat: `وَكَلِمَةُ`
+  - Makna pada ayat: dan kalimat
+  - Fungsi gramatikal: CIRC – prefixed circumstantial particle ; N – nominative feminine noun ; الواو حالية ; اسم مرفوع
+  - Imbuhan: `وَ` (segmen QAC CIRC)
+  - Morfologi QAC: `CIRC – prefixed circumstantial particle ; N – nominative feminine noun ; الواو حالية ; اسم مرفوع`
+  - Sumber: [QAC 9:40:37](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A40%3A37%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/يحلفون بالله ما - 9-74#Teks ayat|At-Tawbah 9:74]]
+  - Bentuk ayat: `كَلِمَةَ`
+  - Makna pada ayat: perkataan
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 9:74:7](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A74%3A7%29)
 
 ## Pertanyaan terbuka
 

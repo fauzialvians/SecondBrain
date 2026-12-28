@@ -6,6 +6,8 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "gugurlah/terhapus"
 occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/أولئك الذين كفروا - 18-105#Teks ayat|Al-Kahf 18:105]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ما كان للمشركين - 9-17#Teks ayat|At-Tawbah 9:17]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/كالذين من قبلكم - 9-69#Teks ayat|At-Tawbah 9:69]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +42,20 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person feminine singular perfect verb ; الفاء استئنافية ; فعل ماض`
   - Sumber: [QAC 18:105:7](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A105%3A7%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ما كان للمشركين - 9-17#Teks ayat|At-Tawbah 9:17]]
+  - Bentuk ayat: `حَبِطَتْ`
+  - Makna pada ayat: sia-sia
+  - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 9:17:13](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A17%3A13%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/كالذين من قبلكم - 9-69#Teks ayat|At-Tawbah 9:69]]
+  - Bentuk ayat: `حَبِطَتْ`
+  - Makna pada ayat: sia-sia
+  - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 9:69:25](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A69%3A25%29)
 
 ## Pertanyaan terbuka
 

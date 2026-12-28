@@ -26,6 +26,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/قال معاذ الله - 12-79#Teks ayat|Yusuf 12:79]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/ولا تحسبن الله - 14-42#Teks ayat|Ibrahim 14:42]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/وراودته التي هو - 12-23#Teks ayat|Yusuf 12:23]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-23#Teks ayat|At-Tawbah 9:23]]"
 cssclasses:
   - arabic-note
 ---
@@ -218,6 +219,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
   - Sumber: [QAC 12:23:23](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A23%3A23%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-23#Teks ayat|At-Tawbah 9:23]]
+  - Bentuk ayat: `الظَّالِمُونَ`
+  - Makna pada ayat: orang-orang yang zalim
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 9:23:19](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A23%3A19%29)
 
 ## Pertanyaan terbuka
 

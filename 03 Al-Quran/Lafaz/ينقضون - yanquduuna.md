@@ -7,6 +7,7 @@ meaning: "mereka merusak"
 occurrences:
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/الذين يوفون بعهد - 13-20#Teks ayat|Ar-Ra'd 13:20]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/والذين ينقضون عهد - 13-25#Teks ayat|Ar-Ra'd 13:25]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/الذين عاهدت منهم - 8-56#Teks ayat|Al-Anfal 8:56]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 13:25:2](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A25%3A2%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/الذين عاهدت منهم - 8-56#Teks ayat|Al-Anfal 8:56]]
+  - Bentuk ayat: `يَنقُضُونَ`
+  - Makna pada ayat: mereka merusak/mengkhianati
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 8:56:5](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A56%3A5%29)
 
 ## Pertanyaan terbuka
 

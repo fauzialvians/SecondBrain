@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "kedua kumpulan/golongan"
 occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فلما تراءى الجمعان - 26-61#Teks ayat|Ash-Shu'ara 26:61]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/واعلموا أنما غنمتم - 8-41#Teks ayat|Al-Anfal 8:41]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine dual noun ; اسم مرفوع`
   - Sumber: [QAC 26:61:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A61%3A3%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/واعلموا أنما غنمتم - 8-41#Teks ayat|Al-Anfal 8:41]]
+  - Bentuk ayat: `الْجَمْعَانِ ۗ`
+  - Makna pada ayat: dua pasukan
+  - Fungsi gramatikal: N – nominative masculine dual noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine dual noun ; اسم مرفوع`
+  - Sumber: [QAC 8:41:28](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A41%3A28%29)
 
 ## Pertanyaan terbuka
 

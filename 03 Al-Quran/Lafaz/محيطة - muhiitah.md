@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "meliputi"
 occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/يستعجلونك بالعذاب وإن - 29-54#Teks ayat|Al-Ankabut 29:54]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ومنهم من يقول - 9-49#Teks ayat|At-Tawbah 9:49]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative feminine indefinite (form IV) active participle ; اللام لام التوكيد ; اسم مرفوع`
   - Sumber: [QAC 29:54:5](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A54%3A5%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ومنهم من يقول - 9-49#Teks ayat|At-Tawbah 9:49]]
+  - Bentuk ayat: `لَمُحِيطَةٌ`
+  - Makna pada ayat: sungguh meliputi
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – nominative feminine indefinite (form IV) active participle ; اللام لام التوكيد ; اسم مرفوع
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative feminine indefinite (form IV) active participle ; اللام لام التوكيد ; اسم مرفوع`
+  - Sumber: [QAC 9:49:14](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A49%3A14%29)
 
 ## Pertanyaan terbuka
 

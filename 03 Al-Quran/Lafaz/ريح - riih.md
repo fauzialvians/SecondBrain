@@ -3,7 +3,7 @@ type: quran-lexeme
 lemma: "رِيح"
 root: "[[03 Al-Quran/Akar Kata/Referensi/روح|روح]]"
 part_of_speech: "isim (QAC POS N)"
-meaning: "angin"
+meaning: "angin; kekuatan"
 occurrences:
   - "[[03 Al-Quran/Ayat/069 Al-Haqqah/وأما عاد فأهلكوا - 69-6#Teks ayat|Al-Haqqah 69:6]]"
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/وفي عاد إذ - 51-41#Teks ayat|Adh-Dhariyat 51:41]]"
@@ -20,6 +20,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/أم أمنتم أن - 17-69#Teks ayat|Al-Isra 17:69]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/مثل الذين كفروا - 14-18#Teks ayat|Ibrahim 14:18]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/هو الذي يسيركم - 10-22#Teks ayat|Yunus 10:22]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/وأطيعوا الله ورسوله - 8-46#Teks ayat|Al-Anfal 8:46]]"
 cssclasses:
   - arabic-note
 ---
@@ -30,7 +31,7 @@ cssclasses:
 > **Lafaz:** رِيح
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/روح|روح]]
 > **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
-> **Arti ringkas:** angin
+> **Arti ringkas:** angin; kekuatan
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -177,6 +178,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative feminine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 10:22:19](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A22%3A19%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/وأطيعوا الله ورسوله - 8-46#Teks ayat|Al-Anfal 8:46]]
+  - Bentuk ayat: `رِيحُكُمْ ۖ`
+  - Makna pada ayat: kekuatanmu
+  - Fungsi gramatikal: N – nominative feminine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative feminine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 8:46:8](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A46%3A8%29)
 
 ## Pertanyaan terbuka
 

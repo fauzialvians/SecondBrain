@@ -49,6 +49,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/قال رب إني - 11-47#Teks ayat|Hud 11:47]]"
   - "[[03 Al-Quran/Ayat/011 Hud/وجاءه قومه يهرعون - 11-78#Teks ayat|Hud 11:78]]"
   - "[[03 Al-Quran/Ayat/011 Hud/قالوا يا لوط إنا - 11-81#Teks ayat|Hud 11:81]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/ذلك بما قدمت - 8-51#Teks ayat|Al-Anfal 8:51]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ليس على الضعفاء - 9-91#Teks ayat|At-Tawbah 9:91]]"
 cssclasses:
   - arabic-note
 ---
@@ -424,6 +426,20 @@ cssclasses:
   - Imbuhan: `أَ` (segmen QAC INTG)
   - Morfologi QAC: `INTG – prefixed interrogative alif ; V – 3rd person masculine singular perfect verb ; الهمزة همزة استفهام ; فعل ماض من اخوات «كان»`
   - Sumber: [QAC 11:81:27](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A81%3A27%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/ذلك بما قدمت - 8-51#Teks ayat|Al-Anfal 8:51]]
+  - Bentuk ayat: `لَيْسَ`
+  - Makna pada ayat: tidak/bukan
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض من اخوات «كان»
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض من اخوات «كان»`
+  - Sumber: [QAC 8:51:7](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A51%3A7%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ليس على الضعفاء - 9-91#Teks ayat|At-Tawbah 9:91]]
+  - Bentuk ayat: `لَّيْسَ`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض من اخوات «كان»
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض من اخوات «كان»`
+  - Sumber: [QAC 9:91:1](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A91%3A1%29)
 
 ## Pertanyaan terbuka
 

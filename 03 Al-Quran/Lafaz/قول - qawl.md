@@ -72,6 +72,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/حتى إذا جاء - 11-40#Teks ayat|Hud 11:40]]"
   - "[[03 Al-Quran/Ayat/011 Hud/قالوا يا هود ما - 11-53#Teks ayat|Hud 11:53]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/ولا يحزنك قولهم - 10-65#Teks ayat|Yunus 10:65]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وقالت اليهود عزير - 9-30#Teks ayat|At-Tawbah 9:30]]"
 cssclasses:
   - arabic-note
 ---
@@ -651,6 +652,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative masculine verbal noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 10:65:3](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A65%3A3%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وقالت اليهود عزير - 9-30#Teks ayat|At-Tawbah 9:30]]
+  - Bentuk ayat: `قَوْلُهُم`
+  - Makna pada ayat: ucapan mereka
+  - Fungsi gramatikal: N – nominative masculine verbal noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine verbal noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 9:30:12](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A30%3A12%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وقالت اليهود عزير - 9-30#Teks ayat|At-Tawbah 9:30]]
+  - Bentuk ayat: `قَوْلَ`
+  - Makna pada ayat: perkataan
+  - Fungsi gramatikal: N – accusative masculine verbal noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine verbal noun ; اسم منصوب`
+  - Sumber: [QAC 9:30:15](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A30%3A15%29)
 
 ## Pertanyaan terbuka
 

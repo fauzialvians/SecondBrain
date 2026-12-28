@@ -3,9 +3,10 @@ type: quran-lexeme
 lemma: "طَوْل"
 root: "[[03 Al-Quran/Akar Kata/Referensi/طول|طول]]"
 part_of_speech: "isim (QAC POS N)"
-meaning: "karunia"
+meaning: "karunia; kesanggupan"
 occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/غافر الذنب وقابل - 40-3#Teks ayat|Ghafir 40:3]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وإذا أنزلت سورة - 9-86#Teks ayat|At-Tawbah 9:86]]"
 cssclasses:
   - arabic-note
 ---
@@ -16,7 +17,7 @@ cssclasses:
 > **Lafaz:** طَوْل
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/طول|طول]]
 > **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
-> **Arti ringkas:** karunia
+> **Arti ringkas:** karunia; kesanggupan
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 40:3:8](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A3%3A8%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وإذا أنزلت سورة - 9-86#Teks ayat|At-Tawbah 9:86]]
+  - Bentuk ayat: `الطَّوْلِ`
+  - Makna pada ayat: kesanggupan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 9:86:12](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A86%3A12%29)
 
 ## Pertanyaan terbuka
 

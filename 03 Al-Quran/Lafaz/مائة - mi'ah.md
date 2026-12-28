@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/وأرسلناه إلى مائة - 37-147#Teks ayat|As-Saffat 37:147]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/الزانية والزاني فاجلدوا - 24-2#Teks ayat|An-Nur 24:2]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/ولبثوا في كهفهم - 18-25#Teks ayat|Al-Kahf 18:25]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/يا أيها النبي حرض - 8-65#Teks ayat|Al-Anfal 8:65]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/الآن خفف الله - 8-66#Teks ayat|Al-Anfal 8:66]]"
 cssclasses:
   - arabic-note
 ---
@@ -56,6 +58,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 18:25:5](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A25%3A5%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/يا أيها النبي حرض - 8-65#Teks ayat|Al-Anfal 8:65]]
+  - Bentuk ayat: `مِّائَةٌ`
+  - Makna pada ayat: seratus
+  - Fungsi gramatikal: N – nominative feminine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative feminine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 8:65:17](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A65%3A17%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/الآن خفف الله - 8-66#Teks ayat|Al-Anfal 8:66]]
+  - Bentuk ayat: `مِّائَةٌ`
+  - Makna pada ayat: seratus
+  - Fungsi gramatikal: N – nominative feminine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative feminine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 8:66:12](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A66%3A12%29)
 
 ## Pertanyaan terbuka
 

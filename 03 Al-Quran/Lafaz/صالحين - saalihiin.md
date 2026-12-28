@@ -22,6 +22,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وآتيناه في الدنيا - 16-122#Teks ayat|An-Nahl 16:122]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/رب قد آتيتني - 12-101#Teks ayat|Yusuf 12:101]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/اقتلوا يوسف أو - 12-9#Teks ayat|Yusuf 12:9]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ومنهم من عاهد - 9-75#Teks ayat|At-Tawbah 9:75]]"
 cssclasses:
   - arabic-note
 ---
@@ -182,6 +183,14 @@ cssclasses:
   - Fungsi gramatikal: ADJ – accusative masculine plural active participle ; صفة منصوبة
   - Morfologi QAC: `ADJ – accusative masculine plural active participle ; صفة منصوبة`
   - Sumber: [QAC 12:9:14](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A9%3A14%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ومنهم من عاهد - 9-75#Teks ayat|At-Tawbah 9:75]]
+  - Bentuk ayat: `الصَّالِحِينَ`
+  - Makna pada ayat: orang-orang yang sholeh
+  - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 9:75:12](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A75%3A12%29)
 
 ## Pertanyaan terbuka
 

@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/فلما استيأسوا منه - 12-80#Teks ayat|Yusuf 12:80]]"
   - "[[03 Al-Quran/Ayat/011 Hud/وأخذ الذين ظلموا - 11-67#Teks ayat|Hud 11:67]]"
   - "[[03 Al-Quran/Ayat/011 Hud/وكذلك أخذ ربك - 11-102#Teks ayat|Hud 11:102]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/كدأب آل فرعون - 8-52#Teks ayat|Al-Anfal 8:52]]"
 cssclasses:
   - arabic-note
 ---
@@ -145,6 +146,15 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 11:102:5](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A102%3A5%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/كدأب آل فرعون - 8-52#Teks ayat|Al-Anfal 8:52]]
+  - Bentuk ayat: `فَأَخَذَهُمُ`
+  - Makna pada ayat: maka mengambil/menyiksa mereka
+  - Fungsi gramatikal: CAUS – prefixed particle of cause ; V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; الفاء سببية ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (segmen QAC CAUS), `هُمُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CAUS – prefixed particle of cause ; V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; الفاء سببية ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 8:52:10](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A52%3A10%29)
 
 ## Pertanyaan terbuka
 

@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/وتوكل على الحي - 25-58#Teks ayat|Al-Furqan 25:58]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وتوكل على العزيز - 26-217#Teks ayat|Ash-Shu'ara 26:217]]"
   - "[[03 Al-Quran/Ayat/011 Hud/ولله غيب السماوات - 11-123#Teks ayat|Hud 11:123]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/وإن جنحوا للسلم - 8-61#Teks ayat|Al-Anfal 8:61]]"
 cssclasses:
   - arabic-note
 ---
@@ -85,6 +86,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form V) imperative verb ; الواو عاطفة ; فعل أمر`
   - Sumber: [QAC 11:123:10](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A123%3A10%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/وإن جنحوا للسلم - 8-61#Teks ayat|Al-Anfal 8:61]]
+  - Bentuk ayat: `وَتَوَكَّلْ`
+  - Makna pada ayat: dan bertawakkallah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form V) imperative verb ; الواو عاطفة ; فعل أمر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form V) imperative verb ; الواو عاطفة ; فعل أمر`
+  - Sumber: [QAC 8:61:6](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A61%3A6%29)
 
 ## Pertanyaan terbuka
 

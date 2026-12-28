@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/فأكلا منها فبدت - 20-121#Teks ayat|Taha 20:121]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وقضى ربك ألا - 17-23#Teks ayat|Al-Isra 17:23]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/واخفض لهما جناح - 17-24#Teks ayat|Al-Isra 17:24]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/إلا تنصروه فقد - 9-40#Teks ayat|At-Tawbah 9:40]]"
 cssclasses:
   - arabic-note
 ---
@@ -111,6 +112,13 @@ cssclasses:
   - Imbuhan: `لَ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person dual personal pronoun ; جار ومجرور`
   - Sumber: [QAC 17:24:2](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A24%3A2%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/إلا تنصروه فقد - 9-40#Teks ayat|At-Tawbah 9:40]]
+  - Bentuk ayat: `هُمَا`
+  - Makna pada ayat: keduanya
+  - Fungsi gramatikal: PRON – 3rd person dual personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person dual personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 9:40:13](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A40%3A13%29)
 
 ## Pertanyaan terbuka
 

@@ -22,6 +22,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وما بكم من - 16-53#Teks ayat|An-Nahl 16:53]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/فلما دخلوا عليه - 12-88#Teks ayat|Yusuf 12:88]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/وإذا مس الإنسان - 10-12#Teks ayat|Yunus 10:12]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/لولا كتاب من - 8-68#Teks ayat|Al-Anfal 8:68]]"
 cssclasses:
   - arabic-note
 ---
@@ -203,6 +204,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 10:12:21](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A12%3A21%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/لولا كتاب من - 8-68#Teks ayat|Al-Anfal 8:68]]
+  - Bentuk ayat: `لَمَسَّكُمْ`
+  - Makna pada ayat: niscaya menimpa kamu
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; V – 3rd person masculine singular perfect verb ; PRON – 2nd person masculine plural object pronoun ; اللام لام التوكيد ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `لَ` (penanda taukid), `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 3rd person masculine singular perfect verb ; PRON – 2nd person masculine plural object pronoun ; اللام لام التوكيد ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 8:68:6](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A68%3A6%29)
 
 ## Pertanyaan terbuka
 

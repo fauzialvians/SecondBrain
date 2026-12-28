@@ -7,6 +7,7 @@ meaning: "kami akan menyiksa"
 occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال أما من - 18-87#Teks ayat|Al-Kahf 18:87]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/وممن حولكم من - 9-101#Teks ayat|At-Tawbah 9:101]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/لا تعتذروا قد - 9-66#Teks ayat|At-Tawbah 9:66]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `FUT – prefixed future particle sa ; V – 1st person plural (form II) imperfect verb ; PRON – 3rd person masculine plural object pronoun ; حرف استقبال ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 9:101:16](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A101%3A16%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/لا تعتذروا قد - 9-66#Teks ayat|At-Tawbah 9:66]]
+  - Bentuk ayat: `نُعَذِّبْ`
+  - Makna pada ayat: Kami akan mengazab
+  - Fungsi gramatikal: V – 1st person plural (form II) imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 1st person plural (form II) imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 9:66:12](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A66%3A12%29)
 
 ## Pertanyaan terbuka
 

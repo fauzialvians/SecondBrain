@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "orang-orang yanng menunggu"
 occurrences:
   - "[[03 Al-Quran/Ayat/052 At-Tur/قل تربصوا فإني - 52-31#Teks ayat|At-Tur 52:31]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/قل هل تربصون - 9-52#Teks ayat|At-Tawbah 9:52]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,13 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural (form V) active participle ; اسم مجرور`
   - Sumber: [QAC 52:31:6](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A31%3A6%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/قل هل تربصون - 9-52#Teks ayat|At-Tawbah 9:52]]
+  - Bentuk ayat: `مُّتَرَبِّصُونَ`
+  - Makna pada ayat: orang-orang yang menunggu-nunggu
+  - Fungsi gramatikal: N – nominative masculine plural (form V) active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural (form V) active participle ; اسم مرفوع`
+  - Sumber: [QAC 9:52:22](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A52%3A22%29)
 
 ## Pertanyaan terbuka
 

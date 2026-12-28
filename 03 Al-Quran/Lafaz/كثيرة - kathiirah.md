@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/متكئين فيها يدعون - 38-51#Teks ayat|Sad 38:51]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فأنشأنا لكم به - 23-19#Teks ayat|Al-Mu'minun 23:19]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/وإن لكم في - 23-21#Teks ayat|Al-Mu'minun 23:21]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/لقد نصركم الله - 9-25#Teks ayat|At-Tawbah 9:25]]"
 cssclasses:
   - arabic-note
 ---
@@ -95,6 +96,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – nominative feminine singular indefinite adjective ; صفة مرفوعة`
   - Sumber: [QAC 23:21:13](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A21%3A13%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/لقد نصركم الله - 9-25#Teks ayat|At-Tawbah 9:25]]
+  - Bentuk ayat: `كَثِيرَةٍ ۙ`
+  - Makna pada ayat: banyak
+  - Fungsi gramatikal: ADJ – genitive feminine singular indefinite adjective ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive feminine singular indefinite adjective ; صفة مجرورة`
+  - Sumber: [QAC 9:25:6](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A25%3A6%29)
 
 ## Pertanyaan terbuka
 

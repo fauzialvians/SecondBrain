@@ -7,6 +7,7 @@ meaning: "pengeluaran"
 occurrences:
   - "[[03 Al-Quran/Ayat/071 Nuh/ثم يعيدكم فيها - 71-18#Teks ayat|Nuh 71:18]]"
   - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/إنما ينهاكم الله - 60-9#Teks ayat|Al-Mumtahanah 60:9]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ألا تقاتلون قوما - 9-13#Teks ayat|At-Tawbah 9:13]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive masculine (form IV) verbal noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 60:9:14](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A9%3A14%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ألا تقاتلون قوما - 9-13#Teks ayat|At-Tawbah 9:13]]
+  - Bentuk ayat: `بِإِخْرَاجِ`
+  - Makna pada ayat: dengan mengusir
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine (form IV) verbal noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine (form IV) verbal noun ; جار ومجرور`
+  - Sumber: [QAC 9:13:7](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A13%3A7%29)
 
 ## Pertanyaan terbuka
 

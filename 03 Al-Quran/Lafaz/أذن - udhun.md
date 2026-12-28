@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "telinga"
 occurrences:
   - "[[03 Al-Quran/Ayat/069 Al-Haqqah/لنجعلها لكم تذكرة - 69-12#Teks ayat|Al-Haqqah 69:12]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ومنهم الذين يؤذون - 9-61#Teks ayat|At-Tawbah 9:61]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,21 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative feminine indefinite noun → Ear ; اسم مرفوع`
   - Sumber: [QAC 69:12:5](https://corpus.quran.com/wordmorphology.jsp?location=%2869%3A12%3A5%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ومنهم الذين يؤذون - 9-61#Teks ayat|At-Tawbah 9:61]]
+  - Bentuk ayat: `أُذُنٌ ۚ`
+  - Makna pada ayat: telinga (Kemenag; gloss Quran.com pada token ini tidak sesuai)
+  - Fungsi gramatikal: N – nominative feminine indefinite noun → Ear ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative feminine indefinite noun → Ear ; اسم مرفوع`
+  - Sumber: [QAC 9:61:7](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A61%3A7%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ومنهم الذين يؤذون - 9-61#Teks ayat|At-Tawbah 9:61]]
+  - Bentuk ayat: `أُذُنُ`
+  - Makna pada ayat: telinga (Kemenag; gloss Quran.com pada token ini tidak sesuai)
+  - Fungsi gramatikal: N – nominative feminine noun → Ear ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine noun → Ear ; اسم مرفوع`
+  - Sumber: [QAC 9:61:9](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A61%3A9%29)
 
 ## Pertanyaan terbuka
 

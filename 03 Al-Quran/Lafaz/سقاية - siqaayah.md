@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "piala/tempat minum"
 occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/فلما جهزهم بجهازهم - 12-70#Teks ayat|Yusuf 12:70]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/أجعلتم سقاية الحاج - 9-19#Teks ayat|At-Tawbah 9:19]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
   - Sumber: [QAC 12:70:5](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A70%3A5%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/أجعلتم سقاية الحاج - 9-19#Teks ayat|At-Tawbah 9:19]]
+  - Bentuk ayat: `سِقَايَةَ`
+  - Makna pada ayat: pemberi minum
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 9:19:2](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A19%3A2%29)
 
 ## Pertanyaan terbuka
 

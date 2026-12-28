@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kita tunggu-tunggu"
 occurrences:
   - "[[03 Al-Quran/Ayat/052 At-Tur/أم يقولون شاعر - 52-30#Teks ayat|At-Tur 52:30]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/قل هل تربصون - 9-52#Teks ayat|At-Tawbah 9:52]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Fungsi gramatikal: V – 1st person plural (form V) imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 1st person plural (form V) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 52:30:4](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A30%3A4%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/قل هل تربصون - 9-52#Teks ayat|At-Tawbah 9:52]]
+  - Bentuk ayat: `نَتَرَبَّصُ`
+  - Makna pada ayat: kami menunggu-nunggu
+  - Fungsi gramatikal: V – 1st person plural (form V) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 1st person plural (form V) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 9:52:9](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A52%3A9%29)
 
 ## Pertanyaan terbuka
 

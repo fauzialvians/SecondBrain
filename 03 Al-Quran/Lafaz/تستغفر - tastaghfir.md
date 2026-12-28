@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kamu mohonkan ampunan"
 occurrences:
   - "[[03 Al-Quran/Ayat/063 Al-Munafiqun/سواء عليهم أستغفرت - 63-6#Teks ayat|Al-Munafiqun 63:6]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/استغفر لهم أو - 9-80#Teks ayat|At-Tawbah 9:80]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,20 @@ cssclasses:
   - Fungsi gramatikal: V – 2nd person masculine singular (form X) imperfect verb, jussive mood ; فعل مضارع مجزوم
   - Morfologi QAC: `V – 2nd person masculine singular (form X) imperfect verb, jussive mood ; فعل مضارع مجزوم`
   - Sumber: [QAC 63:6:7](https://corpus.quran.com/wordmorphology.jsp?location=%2863%3A6%3A7%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/استغفر لهم أو - 9-80#Teks ayat|At-Tawbah 9:80]]
+  - Bentuk ayat: `تَسْتَغْفِرْ`
+  - Makna pada ayat: kamu mohonkan ampunan
+  - Fungsi gramatikal: V – 2nd person masculine singular (form X) imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 2nd person masculine singular (form X) imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 9:80:5](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A80%3A5%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/استغفر لهم أو - 9-80#Teks ayat|At-Tawbah 9:80]]
+  - Bentuk ayat: `تَسْتَغْفِرْ`
+  - Makna pada ayat: kamu mohonkan ampunan
+  - Fungsi gramatikal: V – 2nd person masculine singular (form X) imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 2nd person masculine singular (form X) imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 9:80:8](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A80%3A8%29)
 
 ## Pertanyaan terbuka
 

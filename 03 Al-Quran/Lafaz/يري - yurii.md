@@ -11,6 +11,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/031 Luqman/ألم تر أن - 31-31#Teks ayat|Luqman 31:31]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/وقل الحمد لله - 27-93#Teks ayat|An-Naml 27:93]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/هو الذي يريكم - 13-12#Teks ayat|Ar-Ra'd 13:12]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/إذ يريكهم الله - 8-43#Teks ayat|Al-Anfal 8:43]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/وإذ يريكموهم إذ - 8-44#Teks ayat|Al-Anfal 8:44]]"
 cssclasses:
   - arabic-note
 ---
@@ -91,6 +93,24 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 13:12:3](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A12%3A3%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/إذ يريكهم الله - 8-43#Teks ayat|Al-Anfal 8:43]]
+  - Bentuk ayat: `يُرِيكَهُمُ`
+  - Makna pada ayat: menampakkan mereka kepadamu
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; PRON – 2nd person masculine singular first object pronoun ; PRON – 3rd person masculine plural second object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به اول و«هم» ضمير متصل في محل نصب مفعول به ثان
+  - Imbuhan: `كَ` (pronomina terikat), `هُمُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; PRON – 2nd person masculine singular first object pronoun ; PRON – 3rd person masculine plural second object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به اول و«هم» ضمير متصل في محل نصب مفعول به ثان`
+  - Sumber: [QAC 8:43:2](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A43%3A2%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/وإذ يريكموهم إذ - 8-44#Teks ayat|Al-Anfal 8:44]]
+  - Bentuk ayat: `يُرِيكُمُوهُمْ`
+  - Makna pada ayat: (Allah) menampakkan mereka kepadamu
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; PRON – 2nd person masculine plural first object pronoun ; PRON – 3rd person masculine plural second object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به اول و«هم» ضمير متصل في محل نصب مفعول به ثان
+  - Imbuhan: `كُمُو` (pronomina terikat), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; PRON – 2nd person masculine plural first object pronoun ; PRON – 3rd person masculine plural second object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به اول و«هم» ضمير متصل في محل نصب مفعول به ثان`
+  - Sumber: [QAC 8:44:2](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A44%3A2%29)
 
 ## Pertanyaan terbuka
 

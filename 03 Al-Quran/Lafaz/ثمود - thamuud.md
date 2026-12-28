@@ -28,6 +28,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/وإلى ثمود أخاهم - 11-61#Teks ayat|Hud 11:61]]"
   - "[[03 Al-Quran/Ayat/011 Hud/كأن لم يغنوا - 11-68#Teks ayat|Hud 11:68]]"
   - "[[03 Al-Quran/Ayat/011 Hud/كأن لم يغنوا - 11-95#Teks ayat|Hud 11:95]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ألم يأتهم نبأ - 9-70#Teks ayat|At-Tawbah 9:70]]"
 cssclasses:
   - arabic-note
 ---
@@ -236,6 +237,14 @@ cssclasses:
   - Fungsi gramatikal: PN – nominative proper noun → Thamud ; اسم علم مرفوع
   - Morfologi QAC: `PN – nominative proper noun → Thamud ; اسم علم مرفوع`
   - Sumber: [QAC 11:95:10](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A95%3A10%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ألم يأتهم نبأ - 9-70#Teks ayat|At-Tawbah 9:70]]
+  - Bentuk ayat: `وَثَمُودَ`
+  - Makna pada ayat: dan Tsamud
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – genitive proper noun → Thamud ; الواو عاطفة ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – genitive proper noun → Thamud ; الواو عاطفة ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 9:70:10](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A70%3A10%29)
 
 ## Pertanyaan terbuka
 

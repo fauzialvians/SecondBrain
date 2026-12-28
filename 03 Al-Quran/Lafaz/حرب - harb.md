@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "perang"
 occurrences:
   - "[[03 Al-Quran/Ayat/047 Muhammad/فإذا لقيتم الذين - 47-4#Teks ayat|Muhammad 47:4]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/فإما تثقفنهم في - 8-57#Teks ayat|Al-Anfal 8:57]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 47:4:19](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A4%3A19%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/فإما تثقفنهم في - 8-57#Teks ayat|Al-Anfal 8:57]]
+  - Bentuk ayat: `الْحَرْبِ`
+  - Makna pada ayat: peperangan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 8:57:4](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A57%3A4%29)
 
 ## Pertanyaan terbuka
 

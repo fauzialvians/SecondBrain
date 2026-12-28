@@ -9,6 +9,10 @@
 
 ## Peta
 
+### Juz 10
+
+- [[03 Al-Quran/Surah/008 Al-Anfal|8 Al-Anfal]] (ayat 41–75) · [[03 Al-Quran/Surah/009 At-Tawbah|9 At-Tawbah]] (ayat 1–92)
+
 ### Juz 11
 
 - [[03 Al-Quran/Surah/009 At-Tawbah|9 At-Tawbah]] (ayat 93–129) · [[03 Al-Quran/Surah/010 Yunus|10 Yunus]] · [[03 Al-Quran/Surah/011 Hud|11 Hud]] (ayat 1–5)

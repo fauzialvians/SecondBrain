@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "duduk"
 occurrences:
   - "[[03 Al-Quran/Ayat/085 Al-Buruj/إذ هم عليها - 85-6#Teks ayat|Al-Buruj 85:6]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/فإن رجعك الله - 9-83#Teks ayat|At-Tawbah 9:83]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative indefinite verbal noun ; اسم مرفوع`
   - Sumber: [QAC 85:6:4](https://corpus.quran.com/wordmorphology.jsp?location=%2885%3A6%3A4%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/فإن رجعك الله - 9-83#Teks ayat|At-Tawbah 9:83]]
+  - Bentuk ayat: `بِالْقُعُودِ`
+  - Makna pada ayat: dengan duduk/tinggal
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive verbal noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive verbal noun ; جار ومجرور`
+  - Sumber: [QAC 9:83:20](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A83%3A20%29)
 
 ## Pertanyaan terbuka
 

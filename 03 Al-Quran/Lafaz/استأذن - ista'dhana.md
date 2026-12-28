@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "minta izin"
 occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/وإذا بلغ الأطفال - 24-59#Teks ayat|An-Nur 24:59]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وإذا أنزلت سورة - 9-86#Teks ayat|At-Tawbah 9:86]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,15 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form X) perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular (form X) perfect verb ; فعل ماض`
   - Sumber: [QAC 24:59:8](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A59%3A8%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وإذا أنزلت سورة - 9-86#Teks ayat|At-Tawbah 9:86]]
+  - Bentuk ayat: `اسْتَأْذَنَكَ`
+  - Makna pada ayat: minta izin kepadamu
+  - Fungsi gramatikal: V – 3rd person masculine singular (form X) perfect verb ; PRON – 2nd person masculine singular object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular (form X) perfect verb ; PRON – 2nd person masculine singular object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 9:86:10](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A86%3A10%29)
 
 ## Pertanyaan terbuka
 
