@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ولئن سألتهم من - 29-63#Teks ayat|Al-Ankabut 29:63]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وهو الذي أحياكم - 22-66#Teks ayat|Al-Hajj 22:66]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/والله أنزل من - 16-65#Teks ayat|An-Nahl 16:65]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/من أجل ذلك - 5-32#Teks ayat|Al-Ma'idah 5:32]]"
 cssclasses:
   - arabic-note
 ---
@@ -88,6 +89,22 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular (form IV) perfect verb ; الفاء استئنافية ; فعل ماض`
   - Sumber: [QAC 16:65:6](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A65%3A6%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/من أجل ذلك - 5-32#Teks ayat|Al-Ma'idah 5:32]]
+  - Bentuk ayat: `أَحْيَاهَا`
+  - Makna pada ayat: menghidupkannya
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) perfect verb ; PRON – 3rd person feminine singular object pronoun ; فعل ماض و«ها» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; PRON – 3rd person feminine singular object pronoun ; فعل ماض و«ها» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 5:32:23](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A32%3A23%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/من أجل ذلك - 5-32#Teks ayat|Al-Ma'idah 5:32]]
+  - Bentuk ayat: `أَحْيَا`
+  - Makna pada ayat: ia menghidupkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض`
+  - Sumber: [QAC 5:32:25](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A32%3A25%29)
 
 ## Pertanyaan terbuka
 

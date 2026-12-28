@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "mereka mengulurkan/melepaskan"
 occurrences:
   - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/إن يثقفوكم يكونوا - 60-2#Teks ayat|Al-Mumtahanah 60:2]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-11#Teks ayat|Al-Ma'idah 5:11]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `وٓا۟` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; الواو عاطفة ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 60:2:6](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A2%3A6%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-11#Teks ayat|Al-Ma'idah 5:11]]
+  - Bentuk ayat: `يَبْسُطُوا`
+  - Makna pada ayat: memanjangkan/meluaskan
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 5:11:12](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A11%3A12%29)
 
 ## Pertanyaan terbuka
 

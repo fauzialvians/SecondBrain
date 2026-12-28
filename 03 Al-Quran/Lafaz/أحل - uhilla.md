@@ -6,6 +6,8 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "dihalalkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/أحل لكم صيد - 5-96#Teks ayat|Al-Ma'idah 5:96]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يسألونك ماذا أحل - 5-4#Teks ayat|Al-Ma'idah 5:4]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/اليوم أحل لكم - 5-5#Teks ayat|Al-Ma'idah 5:5]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +42,27 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form IV) passive perfect verb ; فعل ماض مبني للمجهول
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) passive perfect verb ; فعل ماض مبني للمجهول`
   - Sumber: [QAC 5:96:1](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A96%3A1%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يسألونك ماذا أحل - 5-4#Teks ayat|Al-Ma'idah 5:4]]
+  - Bentuk ayat: `أُحِلَّ`
+  - Makna pada ayat: dihalalkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) passive perfect verb ; فعل ماض مبني للمجهول
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) passive perfect verb ; فعل ماض مبني للمجهول`
+  - Sumber: [QAC 5:4:3](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A4%3A3%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يسألونك ماذا أحل - 5-4#Teks ayat|Al-Ma'idah 5:4]]
+  - Bentuk ayat: `أُحِلَّ`
+  - Makna pada ayat: dihalalkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) passive perfect verb ; فعل ماض مبني للمجهول
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) passive perfect verb ; فعل ماض مبني للمجهول`
+  - Sumber: [QAC 5:4:6](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A4%3A6%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/اليوم أحل لكم - 5-5#Teks ayat|Al-Ma'idah 5:5]]
+  - Bentuk ayat: `أُحِلَّ`
+  - Makna pada ayat: dihalalkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) passive perfect verb ; فعل ماض مبني للمجهول
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) passive perfect verb ; فعل ماض مبني للمجهول`
+  - Sumber: [QAC 5:5:2](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A5%3A2%29)
 
 ## Pertanyaan terbuka
 

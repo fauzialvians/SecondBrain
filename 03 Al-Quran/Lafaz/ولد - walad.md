@@ -25,6 +25,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/وقال الذي اشتراه - 12-21#Teks ayat|Yusuf 12:21]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/قالوا اتخذ الله - 10-68#Teks ayat|Yunus 10:68]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/بديع السماوات والأرض - 6-101#Teks ayat|Al-An'am 6:101]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أهل الكتاب لا - 4-171#Teks ayat|An-Nisa 4:171]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يستفتونك قل الله - 4-176#Teks ayat|An-Nisa 4:176]]"
 cssclasses:
   - arabic-note
 ---
@@ -216,6 +218,30 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 6:101:7](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A101%3A7%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أهل الكتاب لا - 4-171#Teks ayat|An-Nisa 4:171]]
+  - Bentuk ayat: `وَلَدٌ`
+  - Makna pada ayat: seorang anak
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 4:171:43](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A171%3A43%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يستفتونك قل الله - 4-176#Teks ayat|An-Nisa 4:176]]
+  - Bentuk ayat: `وَلَدٌ`
+  - Makna pada ayat: seorang anak
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 4:176:12](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A176%3A12%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يستفتونك قل الله - 4-176#Teks ayat|An-Nisa 4:176]]
+  - Bentuk ayat: `وَلَدٌ ۚ`
+  - Makna pada ayat: anak laki-laki
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 4:176:25](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A176%3A25%29)
 
 ## Pertanyaan terbuka
 

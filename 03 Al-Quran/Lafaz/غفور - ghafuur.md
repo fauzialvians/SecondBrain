@@ -70,6 +70,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/اعلموا أن الله - 5-98#Teks ayat|Al-Ma'idah 5:98]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-101#Teks ayat|Al-Ma'idah 5:101]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وإذا جاءك الذين - 6-54#Teks ayat|Al-An'am 6:54]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/والذين آمنوا بالله - 4-152#Teks ayat|An-Nisa 4:152]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/حرمت عليكم الميتة - 5-3#Teks ayat|Al-Ma'idah 5:3]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إلا الذين تابوا - 5-34#Teks ayat|Al-Ma'idah 5:34]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/فمن تاب من - 5-39#Teks ayat|Al-Ma'idah 5:39]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/أفلا يتوبون إلى - 5-74#Teks ayat|Al-Ma'idah 5:74]]"
 cssclasses:
   - arabic-note
 ---
@@ -625,6 +630,46 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 6:54:26](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A54%3A26%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/والذين آمنوا بالله - 4-152#Teks ayat|An-Nisa 4:152]]
+  - Bentuk ayat: `غَفُورًا`
+  - Makna pada ayat: Maha Pengampun
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 4:152:16](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A152%3A16%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/حرمت عليكم الميتة - 5-3#Teks ayat|Al-Ma'idah 5:3]]
+  - Bentuk ayat: `غَفُورٌ`
+  - Makna pada ayat: Maha Pengampun
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 5:3:60](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A3%3A60%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/إلا الذين تابوا - 5-34#Teks ayat|Al-Ma'idah 5:34]]
+  - Bentuk ayat: `غَفُورٌ`
+  - Makna pada ayat: Maha Pengampun
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 5:34:12](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A34%3A12%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/فمن تاب من - 5-39#Teks ayat|Al-Ma'idah 5:39]]
+  - Bentuk ayat: `غَفُورٌ`
+  - Makna pada ayat: Maha Pengampun
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 5:39:13](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A39%3A13%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/أفلا يتوبون إلى - 5-74#Teks ayat|Al-Ma'idah 5:74]]
+  - Bentuk ayat: `غَفُورٌ`
+  - Makna pada ayat: Maha Pengampun
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 5:74:7](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A74%3A7%29)
 
 ## Pertanyaan terbuka
 

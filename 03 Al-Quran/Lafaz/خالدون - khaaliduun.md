@@ -20,6 +20,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/ما كان للمشركين - 9-17#Teks ayat|At-Tawbah 9:17]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/والذين كذبوا بآياتنا - 7-36#Teks ayat|Al-A'raf 7:36]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/والذين آمنوا وعملوا - 7-42#Teks ayat|Al-A'raf 7:42]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ترى كثيرا منهم - 5-80#Teks ayat|Al-Ma'idah 5:80]]"
 cssclasses:
   - arabic-note
 ---
@@ -153,6 +154,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
   - Sumber: [QAC 7:42:15](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A42%3A15%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/ترى كثيرا منهم - 5-80#Teks ayat|Al-Ma'idah 5:80]]
+  - Bentuk ayat: `خَالِدُونَ`
+  - Makna pada ayat: (mereka) kekal
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 5:80:19](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A80%3A19%29)
 
 ## Pertanyaan terbuka
 

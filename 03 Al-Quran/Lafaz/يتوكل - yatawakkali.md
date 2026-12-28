@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وما لنا ألا - 14-12#Teks ayat|Ibrahim 14:12]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/إذ يقول المنافقون - 8-49#Teks ayat|Al-Anfal 8:49]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/قل لن يصيبنا - 9-51#Teks ayat|At-Tawbah 9:51]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-11#Teks ayat|Al-Ma'idah 5:11]]"
 cssclasses:
   - arabic-note
 ---
@@ -110,6 +111,14 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM), `لْ` (segmen QAC IMPV)
   - Morfologi QAC: `REM – prefixed resumption particle ; IMPV – prefixed imperative particle lām ; V – 3rd person masculine singular (form V) imperfect verb, jussive mood ; الفاء استئنافية ; اللام لام الامر ; فعل مضارع مجزوم`
   - Sumber: [QAC 9:51:13](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A51%3A13%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-11#Teks ayat|Al-Ma'idah 5:11]]
+  - Bentuk ayat: `فَلْيَتَوَكَّلِ`
+  - Makna pada ayat: hendaklah bertawakkal
+  - Fungsi gramatikal: SUP – prefixed supplemental particle ; IMPV – prefixed imperative particle lām ; V – 3rd person masculine singular (form V) imperfect verb, jussive mood ; الفاء زائدة ; اللام لام الامر ; فعل مضارع مجزوم
+  - Imbuhan: `فَ` (segmen QAC SUP), `لْ` (segmen QAC IMPV)
+  - Morfologi QAC: `SUP – prefixed supplemental particle ; IMPV – prefixed imperative particle lām ; V – 3rd person masculine singular (form V) imperfect verb, jussive mood ; الفاء زائدة ; اللام لام الامر ; فعل مضارع مجزوم`
+  - Sumber: [QAC 5:11:22](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A11%3A22%29)
 
 ## Pertanyaan terbuka
 

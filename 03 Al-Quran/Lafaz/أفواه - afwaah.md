@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/كيف وإن يظهروا - 9-8#Teks ayat|At-Tawbah 9:8]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/وقالت اليهود عزير - 9-30#Teks ayat|At-Tawbah 9:30]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/يريدون أن يطفئوا - 9-32#Teks ayat|At-Tawbah 9:32]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الرسول لا - 5-41#Teks ayat|Al-Ma'idah 5:41]]"
 cssclasses:
   - arabic-note
 ---
@@ -122,6 +123,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; جار ومجرور و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 9:32:6](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A32%3A6%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الرسول لا - 5-41#Teks ayat|Al-Ma'idah 5:41]]
+  - Bentuk ayat: `بِأَفْوَاهِهِمْ`
+  - Makna pada ayat: dengan mulut mereka
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; جار ومجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِ` (huruf jar prefiks), `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; جار ومجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 5:41:13](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A41%3A13%29)
 
 ## Pertanyaan terbuka
 

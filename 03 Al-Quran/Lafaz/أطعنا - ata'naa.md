@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وقالوا ربنا إنا - 33-67#Teks ayat|Al-Ahzab 33:67]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/ويقولون آمنا بالله - 24-47#Teks ayat|An-Nur 24:47]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/إنما كان قول - 24-51#Teks ayat|An-Nur 24:51]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/واذكروا نعمة الله - 5-7#Teks ayat|Al-Ma'idah 5:7]]"
 cssclasses:
   - arabic-note
 ---
@@ -75,6 +76,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 24:51:15](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A51%3A15%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/واذكروا نعمة الله - 5-7#Teks ayat|Al-Ma'idah 5:7]]
+  - Bentuk ayat: `وَأَطَعْنَا ۖ`
+  - Makna pada ayat: dan kami taat
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 5:7:12](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A7%3A12%29)
 
 ## Pertanyaan terbuka
 

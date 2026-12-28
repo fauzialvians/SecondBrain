@@ -20,6 +20,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/واتل عليهم نبأ - 7-175#Teks ayat|Al-A'raf 7:175]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ولقد كذبت رسل - 6-34#Teks ayat|Al-An'am 6:34]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/لكل نبإ مستقر - 6-67#Teks ayat|Al-An'am 6:67]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/واتل عليهم نبأ - 5-27#Teks ayat|Al-Ma'idah 5:27]]"
 cssclasses:
   - arabic-note
 ---
@@ -162,6 +163,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 6:67:2](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A67%3A2%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/واتل عليهم نبأ - 5-27#Teks ayat|Al-Ma'idah 5:27]]
+  - Bentuk ayat: `نَبَأَ`
+  - Makna pada ayat: berita/cerita
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 5:27:3](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A27%3A3%29)
 
 ## Pertanyaan terbuka
 

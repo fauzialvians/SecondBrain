@@ -50,6 +50,13 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ذلك أدنى أن - 5-108#Teks ayat|Al-Ma'idah 5:108]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إذ قال الحواريون - 5-112#Teks ayat|Al-Ma'idah 5:112]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وأن أقيموا الصلاة - 6-72#Teks ayat|Al-An'am 6:72]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-2#Teks ayat|Al-Ma'idah 5:2]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يسألونك ماذا أحل - 5-4#Teks ayat|Al-Ma'idah 5:4]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/واذكروا نعمة الله - 5-7#Teks ayat|Al-Ma'idah 5:7]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-8#Teks ayat|Al-Ma'idah 5:8]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-11#Teks ayat|Al-Ma'idah 5:11]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-35#Teks ayat|Al-Ma'idah 5:35]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-57#Teks ayat|Al-Ma'idah 5:57]]"
 cssclasses:
   - arabic-note
 ---
@@ -451,6 +458,62 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 6:72:4](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A72%3A4%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-2#Teks ayat|Al-Ma'idah 5:2]]
+  - Bentuk ayat: `وَاتَّقُوا`
+  - Makna pada ayat: dan bertakwalah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 5:2:47](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A2%3A47%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يسألونك ماذا أحل - 5-4#Teks ayat|Al-Ma'idah 5:4]]
+  - Bentuk ayat: `وَاتَّقُوا`
+  - Makna pada ayat: dan bertakwalah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 5:4:26](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A4%3A26%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/واذكروا نعمة الله - 5-7#Teks ayat|Al-Ma'idah 5:7]]
+  - Bentuk ayat: `وَاتَّقُوا`
+  - Makna pada ayat: dan bertakwalah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 5:7:13](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A7%3A13%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-8#Teks ayat|Al-Ma'idah 5:8]]
+  - Bentuk ayat: `وَاتَّقُوا`
+  - Makna pada ayat: dan bertakwalah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; الواو استئنافية ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (segmen QAC REM), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; الواو استئنافية ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 5:8:20](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A8%3A20%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-11#Teks ayat|Al-Ma'idah 5:11]]
+  - Bentuk ayat: `وَاتَّقُوا`
+  - Makna pada ayat: dan bertakwalah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 5:11:18](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A11%3A18%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-35#Teks ayat|Al-Ma'idah 5:35]]
+  - Bentuk ayat: `اتَّقُوا`
+  - Makna pada ayat: bertakwalah
+  - Fungsi gramatikal: V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 5:35:4](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A35%3A4%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-57#Teks ayat|Al-Ma'idah 5:57]]
+  - Bentuk ayat: `وَاتَّقُوا`
+  - Makna pada ayat: dan bertakwalah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; الواو استئنافية ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (segmen QAC REM), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; الواو استئنافية ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 5:57:19](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A57%3A19%29)
 
 ## Pertanyaan terbuka
 

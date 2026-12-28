@@ -12,6 +12,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/ومن يهد الله - 17-97#Teks ayat|Al-Isra 17:97]]"
   - "[[03 Al-Quran/Ayat/011 Hud/ويصنع الفلك وكلما - 11-38#Teks ayat|Hud 11:38]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال ادخلوا في - 7-38#Teks ayat|Al-A'raf 7:38]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وقالت اليهود يد - 5-64#Teks ayat|Al-Ma'idah 5:64]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لقد أخذنا ميثاق - 5-70#Teks ayat|Al-Ma'idah 5:70]]"
 cssclasses:
   - arabic-note
 ---
@@ -89,6 +91,20 @@ cssclasses:
   - Fungsi gramatikal: T – time adverb ; ظرف زمان
   - Morfologi QAC: `T – time adverb ; ظرف زمان`
   - Sumber: [QAC 7:38:14](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A38%3A14%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وقالت اليهود يد - 5-64#Teks ayat|Al-Ma'idah 5:64]]
+  - Bentuk ayat: `كُلَّمَا`
+  - Makna pada ayat: setiap
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 5:64:34](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A64%3A34%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/لقد أخذنا ميثاق - 5-70#Teks ayat|Al-Ma'idah 5:70]]
+  - Bentuk ayat: `كُلَّمَا`
+  - Makna pada ayat: setiap
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 5:70:9](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A70%3A9%29)
 
 ## Pertanyaan terbuka
 

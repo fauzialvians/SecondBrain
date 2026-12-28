@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kamu melampaui batas"
 occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-87#Teks ayat|Al-Ma'idah 5:87]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-2#Teks ayat|Al-Ma'idah 5:2]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural (form VIII) imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 5:87:12](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A87%3A12%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-2#Teks ayat|Al-Ma'idah 5:2]]
+  - Bentuk ayat: `تَعْتَدُوا ۘ`
+  - Makna pada ayat: kamu melampaui batas/aniaya
+  - Fungsi gramatikal: V – 2nd person masculine plural (form VIII) imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural (form VIII) imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 5:2:37](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A2%3A37%29)
 
 ## Pertanyaan terbuka
 

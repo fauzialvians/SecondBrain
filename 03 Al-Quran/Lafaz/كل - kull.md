@@ -296,6 +296,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/بديع السماوات والأرض - 6-101#Teks ayat|Al-An'am 6:101]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ذلكم الله ربكم - 6-102#Teks ayat|Al-An'am 6:102]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ولا تسبوا الذين - 6-108#Teks ayat|Al-An'am 6:108]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يستفتونك قل الله - 4-176#Teks ayat|An-Nisa 4:176]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لقد كفر الذين - 5-17#Teks ayat|Al-Ma'idah 5:17]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أهل الكتاب قد - 5-19#Teks ayat|Al-Ma'idah 5:19]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ألم تعلم أن - 5-40#Teks ayat|Al-Ma'idah 5:40]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وأنزلنا إليك الكتاب - 5-48#Teks ayat|Al-Ma'idah 5:48]]"
 cssclasses:
   - arabic-note
 ---
@@ -2622,6 +2627,44 @@ cssclasses:
   - Imbuhan: `لِ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine noun ; جار ومجرور`
   - Sumber: [QAC 6:108:15](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A108%3A15%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يستفتونك قل الله - 4-176#Teks ayat|An-Nisa 4:176]]
+  - Bentuk ayat: `بِكُلِّ`
+  - Makna pada ayat: dengan/terhadap segala
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 4:176:48](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A176%3A48%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/لقد كفر الذين - 5-17#Teks ayat|Al-Ma'idah 5:17]]
+  - Bentuk ayat: `كُلِّ`
+  - Makna pada ayat: segala
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 5:17:40](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A17%3A40%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أهل الكتاب قد - 5-19#Teks ayat|Al-Ma'idah 5:19]]
+  - Bentuk ayat: `كُلِّ`
+  - Makna pada ayat: segala
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 5:19:26](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A19%3A26%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/ألم تعلم أن - 5-40#Teks ayat|Al-Ma'idah 5:40]]
+  - Bentuk ayat: `كُلِّ`
+  - Makna pada ayat: segala
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 5:40:17](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A40%3A17%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وأنزلنا إليك الكتاب - 5-48#Teks ayat|Al-Ma'idah 5:48]]
+  - Bentuk ayat: `لِكُلٍّ`
+  - Makna pada ayat: bagi tiap-tiap umat
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine indefinite noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 5:48:25](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A48%3A25%29)
 
 ## Pertanyaan terbuka
 

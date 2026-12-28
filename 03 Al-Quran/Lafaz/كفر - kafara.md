@@ -15,6 +15,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/وعد الله الذين - 24-55#Teks ayat|An-Nur 24:55]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/أفرأيت الذي كفر - 19-77#Teks ayat|Maryam 19:77]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/من كفر بالله - 16-106#Teks ayat|An-Nahl 16:106]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ولقد أخذ الله - 5-12#Teks ayat|Al-Ma'idah 5:12]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لقد كفر الذين - 5-17#Teks ayat|Al-Ma'idah 5:17]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لقد كفر الذين - 5-72#Teks ayat|Al-Ma'idah 5:72]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لقد كفر الذين - 5-73#Teks ayat|Al-Ma'idah 5:73]]"
 cssclasses:
   - arabic-note
 ---
@@ -113,6 +117,34 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 16:106:2](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A106%3A2%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/ولقد أخذ الله - 5-12#Teks ayat|Al-Ma'idah 5:12]]
+  - Bentuk ayat: `كَفَرَ`
+  - Makna pada ayat: kafir/ingkar
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 5:12:38](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A12%3A38%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/لقد كفر الذين - 5-17#Teks ayat|Al-Ma'idah 5:17]]
+  - Bentuk ayat: `كَفَرَ`
+  - Makna pada ayat: telah kafir
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 5:17:2](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A17%3A2%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/لقد كفر الذين - 5-72#Teks ayat|Al-Ma'idah 5:72]]
+  - Bentuk ayat: `كَفَرَ`
+  - Makna pada ayat: telah kafir
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 5:72:2](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A72%3A2%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/لقد كفر الذين - 5-73#Teks ayat|Al-Ma'idah 5:73]]
+  - Bentuk ayat: `كَفَرَ`
+  - Makna pada ayat: telah kafir
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 5:73:2](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A73%3A2%29)
 
 ## Pertanyaan terbuka
 

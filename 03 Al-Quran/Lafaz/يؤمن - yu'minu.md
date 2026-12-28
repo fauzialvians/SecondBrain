@@ -20,6 +20,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/ومنهم من يؤمن - 10-40#Teks ayat|Yunus 10:40]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/ومنهم الذين يؤذون - 9-61#Teks ayat|At-Tawbah 9:61]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قل يا أيها الناس - 7-158#Teks ayat|Al-A'raf 7:158]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وإن من أهل - 4-159#Teks ayat|An-Nisa 4:159]]"
 cssclasses:
   - arabic-note
 ---
@@ -167,6 +168,15 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 7:158:26](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A158%3A26%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وإن من أهل - 4-159#Teks ayat|An-Nisa 4:159]]
+  - Bentuk ayat: `لَيُؤْمِنَنَّ`
+  - Makna pada ayat: benar-benar ia akan beriman
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; V – 3rd person masculine singular (form IV) imperfect verb ; EMPH – emphatic suffix nūn ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد
+  - Imbuhan: `لَ` (penanda taukid), `نَّ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 3rd person masculine singular (form IV) imperfect verb ; EMPH – emphatic suffix nūn ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد`
+  - Sumber: [QAC 4:159:6](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A159%3A6%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,7 @@ meaning: "telinga"
 occurrences:
   - "[[03 Al-Quran/Ayat/069 Al-Haqqah/لنجعلها لكم تذكرة - 69-12#Teks ayat|Al-Haqqah 69:12]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/ومنهم الذين يؤذون - 9-61#Teks ayat|At-Tawbah 9:61]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وكتبنا عليهم فيها - 5-45#Teks ayat|Al-Ma'idah 5:45]]"
 cssclasses:
   - arabic-note
 ---
@@ -57,6 +58,22 @@ cssclasses:
   - Fungsi gramatikal: N – nominative feminine noun → Ear ; اسم مرفوع
   - Morfologi QAC: `N – nominative feminine noun → Ear ; اسم مرفوع`
   - Sumber: [QAC 9:61:9](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A61%3A9%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وكتبنا عليهم فيها - 5-45#Teks ayat|Al-Ma'idah 5:45]]
+  - Bentuk ayat: `وَالْأُذُنَ`
+  - Makna pada ayat: dan telinga
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative feminine noun → Ear ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative feminine noun → Ear ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 5:45:11](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A45%3A11%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وكتبنا عليهم فيها - 5-45#Teks ayat|Al-Ma'idah 5:45]]
+  - Bentuk ayat: `بِالْأُذُنِ`
+  - Makna pada ayat: dengan telinga
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine noun → Ear ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine noun → Ear ; جار ومجرور`
+  - Sumber: [QAC 5:45:12](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A45%3A12%29)
 
 ## Pertanyaan terbuka
 

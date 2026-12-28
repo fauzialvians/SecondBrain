@@ -20,6 +20,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/فأراد أن يستفزهم - 17-103#Teks ayat|Al-Isra 17:103]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/له معقبات من - 13-11#Teks ayat|Ar-Ra'd 13:11]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/واستبقا الباب وقدت - 12-25#Teks ayat|Yusuf 12:25]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لقد كفر الذين - 5-17#Teks ayat|Al-Ma'idah 5:17]]"
 cssclasses:
   - arabic-note
 ---
@@ -186,6 +187,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض`
   - Sumber: [QAC 12:25:15](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A25%3A15%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/لقد كفر الذين - 5-17#Teks ayat|Al-Ma'idah 5:17]]
+  - Bentuk ayat: `أَرَادَ`
+  - Makna pada ayat: menghendaki
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض`
+  - Sumber: [QAC 5:17:18](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A17%3A18%29)
 
 ## Pertanyaan terbuka
 

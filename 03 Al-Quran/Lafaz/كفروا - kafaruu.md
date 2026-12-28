@@ -149,6 +149,14 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/الحمد لله الذي - 6-1#Teks ayat|Al-An'am 6:1]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ولو نزلنا عليك - 6-7#Teks ayat|Al-An'am 6:7]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ومنهم من يستمع - 6-25#Teks ayat|Al-An'am 6:25]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إن الذين كفروا - 4-167#Teks ayat|An-Nisa 4:167]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إن الذين كفروا - 4-168#Teks ayat|An-Nisa 4:168]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/حرمت عليكم الميتة - 5-3#Teks ayat|Al-Ma'idah 5:3]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/والذين كفروا وكذبوا - 5-10#Teks ayat|Al-Ma'idah 5:10]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إن الذين كفروا - 5-36#Teks ayat|Al-Ma'idah 5:36]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لقد كفر الذين - 5-73#Teks ayat|Al-Ma'idah 5:73]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لعن الذين كفروا - 5-78#Teks ayat|Al-Ma'idah 5:78]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ترى كثيرا منهم - 5-80#Teks ayat|Al-Ma'idah 5:80]]"
 cssclasses:
   - arabic-note
 ---
@@ -1368,6 +1376,70 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 6:25:27](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A25%3A27%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إن الذين كفروا - 4-167#Teks ayat|An-Nisa 4:167]]
+  - Bentuk ayat: `كَفَرُوا`
+  - Makna pada ayat: kafir/ingkar
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 4:167:3](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A167%3A3%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إن الذين كفروا - 4-168#Teks ayat|An-Nisa 4:168]]
+  - Bentuk ayat: `كَفَرُوا`
+  - Makna pada ayat: kafir/ingkar
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 4:168:3](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A168%3A3%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/حرمت عليكم الميتة - 5-3#Teks ayat|Al-Ma'idah 5:3]]
+  - Bentuk ayat: `كَفَرُوا`
+  - Makna pada ayat: kafir/ingkar
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 5:3:34](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A3%3A34%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/والذين كفروا وكذبوا - 5-10#Teks ayat|Al-Ma'idah 5:10]]
+  - Bentuk ayat: `كَفَرُوا`
+  - Makna pada ayat: kafir/ingkar
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 5:10:2](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A10%3A2%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/إن الذين كفروا - 5-36#Teks ayat|Al-Ma'idah 5:36]]
+  - Bentuk ayat: `كَفَرُوا`
+  - Makna pada ayat: kafir/ingkar
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 5:36:3](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A36%3A3%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/لقد كفر الذين - 5-73#Teks ayat|Al-Ma'idah 5:73]]
+  - Bentuk ayat: `كَفَرُوا`
+  - Makna pada ayat: kafir/ingkar
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 5:73:22](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A73%3A22%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/لعن الذين كفروا - 5-78#Teks ayat|Al-Ma'idah 5:78]]
+  - Bentuk ayat: `كَفَرُوا`
+  - Makna pada ayat: kafir/ingkar
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 5:78:3](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A78%3A3%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/ترى كثيرا منهم - 5-80#Teks ayat|Al-Ma'idah 5:80]]
+  - Bentuk ayat: `كَفَرُوا ۚ`
+  - Makna pada ayat: kafir/ingkar
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 5:80:6](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A80%3A6%29)
 
 ## Pertanyaan terbuka
 

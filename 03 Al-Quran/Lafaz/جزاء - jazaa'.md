@@ -33,6 +33,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/فليضحكوا قليلا وليبكوا - 9-82#Teks ayat|At-Tawbah 9:82]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/فأثابهم الله بما - 5-85#Teks ayat|Al-Ma'idah 5:85]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-95#Teks ayat|Al-Ma'idah 5:95]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إني أريد أن - 5-29#Teks ayat|Al-Ma'idah 5:29]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إنما جزاء الذين - 5-33#Teks ayat|Al-Ma'idah 5:33]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/والسارق والسارقة فاقطعوا - 5-38#Teks ayat|Al-Ma'idah 5:38]]"
 cssclasses:
   - arabic-note
 ---
@@ -294,6 +297,28 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `RSLT – prefixed result particle ; N – nominative masculine indefinite noun ; الفاء واقعة في جواب الشرط ; اسم مرفوع`
   - Sumber: [QAC 5:95:13](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A95%3A13%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/إني أريد أن - 5-29#Teks ayat|Al-Ma'idah 5:29]]
+  - Bentuk ayat: `جَزَاءُ`
+  - Makna pada ayat: pembalasan
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 5:29:12](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A29%3A12%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/إنما جزاء الذين - 5-33#Teks ayat|Al-Ma'idah 5:33]]
+  - Bentuk ayat: `جَزَاءُ`
+  - Makna pada ayat: pembalasan
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 5:33:2](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A33%3A2%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/والسارق والسارقة فاقطعوا - 5-38#Teks ayat|Al-Ma'idah 5:38]]
+  - Bentuk ayat: `جَزَاءً`
+  - Makna pada ayat: pembalasan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 5:38:5](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A38%3A5%29)
 
 ## Pertanyaan terbuka
 

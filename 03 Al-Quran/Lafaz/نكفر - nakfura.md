@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kami kafir"
 occurrences:
   - "[[03 Al-Quran/Ayat/034 Saba/وقال الذين استضعفوا - 34-33#Teks ayat|Saba 34:33]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إن الذين يكفرون - 4-150#Teks ayat|An-Nisa 4:150]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,14 @@ cssclasses:
   - Fungsi gramatikal: V – 1st person plural imperfect verb, subjunctive mood ; فعل مضارع منصوب
   - Morfologi QAC: `V – 1st person plural imperfect verb, subjunctive mood ; فعل مضارع منصوب`
   - Sumber: [QAC 34:33:13](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A33%3A13%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إن الذين يكفرون - 4-150#Teks ayat|An-Nisa 4:150]]
+  - Bentuk ayat: `وَنَكْفُرُ`
+  - Makna pada ayat: dan kami kafir
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person plural imperfect verb ; الواو عاطفة ; فعل مضارع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural imperfect verb ; الواو عاطفة ; فعل مضارع`
+  - Sumber: [QAC 4:150:15](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A150%3A15%29)
 
 ## Pertanyaan terbuka
 

@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/وهو الذي خلق - 11-7#Teks ayat|Hud 11:7]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي جعلكم - 6-165#Teks ayat|Al-An'am 6:165]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-94#Teks ayat|Al-Ma'idah 5:94]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وأنزلنا إليك الكتاب - 5-48#Teks ayat|Al-Ma'idah 5:48]]"
 cssclasses:
   - arabic-note
 ---
@@ -101,6 +102,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 3rd person masculine singular imperfect verb ; EMPH – emphatic suffix nūn ; PRON – 2nd person masculine plural object pronoun ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 5:94:4](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A94%3A4%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وأنزلنا إليك الكتاب - 5-48#Teks ayat|Al-Ma'idah 5:48]]
+  - Bentuk ayat: `لِّيَبْلُوَكُمْ`
+  - Makna pada ayat: Dia hendak menguji kamu
+  - Fungsi gramatikal: PRP – prefixed particle of purpose lām ; V – 3rd person masculine singular imperfect verb, subjunctive mood ; PRON – 2nd person masculine plural object pronoun ; اللام لام التعليل ; فعل مضارع منصوب والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `لِّ` (segmen QAC PRP), `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 3rd person masculine singular imperfect verb, subjunctive mood ; PRON – 2nd person masculine plural object pronoun ; اللام لام التعليل ; فعل مضارع منصوب والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 5:48:37](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A48%3A37%29)
 
 ## Pertanyaan terbuka
 

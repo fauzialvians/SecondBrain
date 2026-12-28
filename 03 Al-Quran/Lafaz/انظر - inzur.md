@@ -25,6 +25,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/انظر كيف كذبوا - 6-24#Teks ayat|Al-An'am 6:24]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قل أرأيتم إن - 6-46#Teks ayat|Al-An'am 6:46]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قل هو القادر - 6-65#Teks ayat|Al-An'am 6:65]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ما المسيح ابن - 5-75#Teks ayat|Al-Ma'idah 5:75]]"
 cssclasses:
   - arabic-note
 ---
@@ -204,6 +205,20 @@ cssclasses:
   - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
   - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
   - Sumber: [QAC 6:65:22](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A65%3A22%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/ما المسيح ابن - 5-75#Teks ayat|Al-Ma'idah 5:75]]
+  - Bentuk ayat: `انظُرْ`
+  - Makna pada ayat: perhatikanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 5:75:17](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A75%3A17%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/ما المسيح ابن - 5-75#Teks ayat|Al-Ma'idah 5:75]]
+  - Bentuk ayat: `انظُرْ`
+  - Makna pada ayat: perhatikanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 5:75:23](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A75%3A23%29)
 
 ## Pertanyaan terbuka
 

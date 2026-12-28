@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/ثم قفينا على - 57-27#Teks ayat|Al-Hadid 57:27]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ولقد كتبنا في - 21-105#Teks ayat|Al-Anbiya 21:105]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وكتبنا له في - 7-145#Teks ayat|Al-A'raf 7:145]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/من أجل ذلك - 5-32#Teks ayat|Al-Ma'idah 5:32]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وكتبنا عليهم فيها - 5-45#Teks ayat|Al-Ma'idah 5:45]]"
 cssclasses:
   - arabic-note
 ---
@@ -60,6 +62,22 @@ cssclasses:
   - Imbuhan: `وَ` (segmen QAC REM), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 1st person plural perfect verb ; PRON – subject pronoun ; الواو استئنافية ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 7:145:1](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A145%3A1%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/من أجل ذلك - 5-32#Teks ayat|Al-Ma'idah 5:32]]
+  - Bentuk ayat: `كَتَبْنَا`
+  - Makna pada ayat: Kami tetapkan
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 5:32:4](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A32%3A4%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وكتبنا عليهم فيها - 5-45#Teks ayat|Al-Ma'idah 5:45]]
+  - Bentuk ayat: `وَكَتَبْنَا`
+  - Makna pada ayat: dan Kami telah menetapkan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 5:45:1](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A45%3A1%29)
 
 ## Pertanyaan terbuka
 

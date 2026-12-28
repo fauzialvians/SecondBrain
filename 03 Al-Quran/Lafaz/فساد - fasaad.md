@@ -12,6 +12,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/تلك الدار الآخرة - 28-83#Teks ayat|Al-Qasas 28:83]]"
   - "[[03 Al-Quran/Ayat/011 Hud/فلولا كان من - 11-116#Teks ayat|Hud 11:116]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/والذين كفروا بعضهم - 8-73#Teks ayat|Al-Anfal 8:73]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/من أجل ذلك - 5-32#Teks ayat|Al-Ma'idah 5:32]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إنما جزاء الذين - 5-33#Teks ayat|Al-Ma'idah 5:33]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وقالت اليهود يد - 5-64#Teks ayat|Al-Ma'idah 5:64]]"
 cssclasses:
   - arabic-note
 ---
@@ -96,6 +99,30 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine indefinite noun ; الواو عاطفة ; اسم مرفوع`
   - Sumber: [QAC 8:73:12](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A73%3A12%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/من أجل ذلك - 5-32#Teks ayat|Al-Ma'idah 5:32]]
+  - Bentuk ayat: `فَسَادٍ`
+  - Makna pada ayat: membuat kerusakan
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 5:32:15](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A32%3A15%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/إنما جزاء الذين - 5-33#Teks ayat|Al-Ma'idah 5:33]]
+  - Bentuk ayat: `فَسَادًا`
+  - Makna pada ayat: kerusakan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 5:33:10](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A33%3A10%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وقالت اليهود يد - 5-64#Teks ayat|Al-Ma'idah 5:64]]
+  - Bentuk ayat: `فَسَادًا ۚ`
+  - Makna pada ayat: (membuat) kerusakan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 5:64:43](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A64%3A43%29)
 
 ## Pertanyaan terbuka
 

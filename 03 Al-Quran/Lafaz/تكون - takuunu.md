@@ -26,6 +26,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قل يا قوم اعملوا - 6-135#Teks ayat|Al-An'am 6:135]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إذ قال الله - 5-110#Teks ayat|Al-Ma'idah 5:110]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قال عيسى ابن - 5-114#Teks ayat|Al-Ma'idah 5:114]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وحسبوا ألا تكون - 5-71#Teks ayat|Al-Ma'idah 5:71]]"
 cssclasses:
   - arabic-note
 ---
@@ -214,6 +215,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person feminine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person feminine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 5:114:12](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A114%3A12%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وحسبوا ألا تكون - 5-71#Teks ayat|Al-Ma'idah 5:71]]
+  - Bentuk ayat: `تَكُونَ`
+  - Makna pada ayat: terjadi
+  - Fungsi gramatikal: V – 3rd person feminine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 3rd person feminine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 5:71:3](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A71%3A3%29)
 
 ## Pertanyaan terbuka
 

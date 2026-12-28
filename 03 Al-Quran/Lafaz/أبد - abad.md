@@ -28,6 +28,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/فإن رجعك الله - 9-83#Teks ayat|At-Tawbah 9:83]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/ولا تصل على - 9-84#Teks ayat|At-Tawbah 9:84]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قال الله هذا - 5-119#Teks ayat|Al-Ma'idah 5:119]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إلا طريق جهنم - 4-169#Teks ayat|An-Nisa 4:169]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قالوا يا موسى إنا - 5-24#Teks ayat|Al-Ma'idah 5:24]]"
 cssclasses:
   - arabic-note
 ---
@@ -239,6 +241,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `T – accusative masculine indefinite time adverb ; ظرف زمان منصوب`
   - Sumber: [QAC 5:119:16](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A119%3A16%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إلا طريق جهنم - 4-169#Teks ayat|An-Nisa 4:169]]
+  - Bentuk ayat: `أَبَدًا ۚ`
+  - Makna pada ayat: selama-lamanya
+  - Fungsi gramatikal: T – accusative masculine indefinite time adverb ; ظرف زمان منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `T – accusative masculine indefinite time adverb ; ظرف زمان منصوب`
+  - Sumber: [QAC 4:169:6](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A169%3A6%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/قالوا يا موسى إنا - 5-24#Teks ayat|Al-Ma'idah 5:24]]
+  - Bentuk ayat: `أَبَدًا`
+  - Makna pada ayat: selama-lamanya
+  - Fungsi gramatikal: T – accusative masculine indefinite time adverb ; ظرف زمان منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `T – accusative masculine indefinite time adverb ; ظرف زمان منصوب`
+  - Sumber: [QAC 5:24:6](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A24%3A6%29)
 
 ## Pertanyaan terbuka
 

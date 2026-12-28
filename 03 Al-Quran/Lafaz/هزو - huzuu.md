@@ -12,6 +12,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وإذا رآك الذين - 21-36#Teks ayat|Al-Anbiya 21:36]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/ذلك جزاؤهم جهنم - 18-106#Teks ayat|Al-Kahf 18:106]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وما نرسل المرسلين - 18-56#Teks ayat|Al-Kahf 18:56]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-57#Teks ayat|Al-Ma'idah 5:57]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذا ناديتم إلى - 5-58#Teks ayat|Al-Ma'idah 5:58]]"
 cssclasses:
   - arabic-note
 ---
@@ -94,6 +96,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 18:56:18](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A56%3A18%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-57#Teks ayat|Al-Ma'idah 5:57]]
+  - Bentuk ayat: `هُزُوًا`
+  - Makna pada ayat: ejekan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 5:57:9](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A57%3A9%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذا ناديتم إلى - 5-58#Teks ayat|Al-Ma'idah 5:58]]
+  - Bentuk ayat: `هُزُوًا`
+  - Makna pada ayat: ejekan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 5:58:6](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A58%3A6%29)
 
 ## Pertanyaan terbuka
 

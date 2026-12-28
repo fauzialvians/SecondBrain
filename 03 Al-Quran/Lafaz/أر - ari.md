@@ -7,6 +7,7 @@ meaning: "perlihatkanlah"
 occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/وقال الذين كفروا - 41-29#Teks ayat|Fussilat 41:29]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولما جاء موسى - 7-143#Teks ayat|Al-A'raf 7:143]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يسألك أهل الكتاب - 4-153#Teks ayat|An-Nisa 4:153]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 2nd person masculine singular (form IV) imperative verb ; PRON – 1st person singular object pronoun ; فعل أمر والياء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 7:143:9](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A143%3A9%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يسألك أهل الكتاب - 4-153#Teks ayat|An-Nisa 4:153]]
+  - Bentuk ayat: `أَرِنَا`
+  - Makna pada ayat: perlihatkan kepada kami
+  - Fungsi gramatikal: V – 2nd person masculine singular (form IV) imperative verb ; PRON – 1st person plural object pronoun ; فعل أمر و«نا» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 2nd person masculine singular (form IV) imperative verb ; PRON – 1st person plural object pronoun ; فعل أمر و«نا» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 4:153:17](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A153%3A17%29)
 
 ## Pertanyaan terbuka
 

@@ -23,6 +23,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/كما أخرجك ربك - 8-5#Teks ayat|Al-Anfal 8:5]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/وما كان صلاتهم - 8-35#Teks ayat|Al-Anfal 8:35]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/جعل الله الكعبة - 5-97#Teks ayat|Al-Ma'idah 5:97]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-2#Teks ayat|Al-Ma'idah 5:2]]"
 cssclasses:
   - arabic-note
 ---
@@ -215,6 +216,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 5:97:4](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A97%3A4%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-2#Teks ayat|Al-Ma'idah 5:2]]
+  - Bentuk ayat: `الْبَيْتَ`
+  - Makna pada ayat: Baitul
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 5:2:17](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A2%3A17%29)
 
 ## Pertanyaan terbuka
 

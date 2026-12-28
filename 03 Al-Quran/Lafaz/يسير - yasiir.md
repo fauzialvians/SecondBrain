@@ -18,6 +18,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/ثم قبضناه إلينا - 25-46#Teks ayat|Al-Furqan 25:46]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ألم تعلم أن - 22-70#Teks ayat|Al-Hajj 22:70]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/ولما فتحوا متاعهم - 12-65#Teks ayat|Yusuf 12:65]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إلا طريق جهنم - 4-169#Teks ayat|An-Nisa 4:169]]"
 cssclasses:
   - arabic-note
 ---
@@ -149,6 +150,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
   - Sumber: [QAC 12:65:25](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A65%3A25%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إلا طريق جهنم - 4-169#Teks ayat|An-Nisa 4:169]]
+  - Bentuk ayat: `يَسِيرًا`
+  - Makna pada ayat: mudah
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 4:169:11](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A169%3A11%29)
 
 ## Pertanyaan terbuka
 

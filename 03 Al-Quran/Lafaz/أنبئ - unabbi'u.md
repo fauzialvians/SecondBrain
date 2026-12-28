@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وإذا تتلى عليهم - 22-72#Teks ayat|Al-Hajj 22:72]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال هذا فراق - 18-78#Teks ayat|Al-Kahf 18:78]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/وقال الذي نجا - 12-45#Teks ayat|Yusuf 12:45]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قل هل أنبئكم - 5-60#Teks ayat|Al-Ma'idah 5:60]]"
 cssclasses:
   - arabic-note
 ---
@@ -91,6 +92,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 1st person singular (form II) imperfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 12:45:9](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A45%3A9%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/قل هل أنبئكم - 5-60#Teks ayat|Al-Ma'idah 5:60]]
+  - Bentuk ayat: `أُنَبِّئُكُم`
+  - Makna pada ayat: aku memberitahukan kepadamu
+  - Fungsi gramatikal: V – 1st person singular (form II) imperfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 1st person singular (form II) imperfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 5:60:3](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A60%3A3%29)
 
 ## Pertanyaan terbuka
 

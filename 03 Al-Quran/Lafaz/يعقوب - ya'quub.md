@@ -15,6 +15,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/وكذلك يجتبيك ربك - 12-6#Teks ayat|Yusuf 12:6]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/واتبعت ملة آبائي - 12-38#Teks ayat|Yusuf 12:38]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ووهبنا له إسحاق - 6-84#Teks ayat|Al-An'am 6:84]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إنا أوحينا إليك - 4-163#Teks ayat|An-Nisa 4:163]]"
 cssclasses:
   - arabic-note
 ---
@@ -117,6 +118,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – accusative proper noun → Yaqub ; الواو عاطفة ; اسم علم منصوب`
   - Sumber: [QAC 6:84:4](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A84%3A4%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إنا أوحينا إليك - 4-163#Teks ayat|An-Nisa 4:163]]
+  - Bentuk ayat: `وَيَعْقُوبَ`
+  - Makna pada ayat: dan Ya'qub
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – genitive proper noun → Yaqub ; الواو عاطفة ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – genitive proper noun → Yaqub ; الواو عاطفة ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 4:163:16](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A163%3A16%29)
 
 ## Pertanyaan terbuka
 

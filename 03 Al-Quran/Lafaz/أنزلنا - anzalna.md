@@ -50,6 +50,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وهو الذي يرسل - 7-57#Teks ayat|Al-A'raf 7:57]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وقالوا لولا أنزل - 6-8#Teks ayat|Al-An'am 6:8]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وهذا كتاب أنزلناه - 6-92#Teks ayat|Al-An'am 6:92]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الناس قد - 4-174#Teks ayat|An-Nisa 4:174]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إنا أنزلنا التوراة - 5-44#Teks ayat|Al-Ma'idah 5:44]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وأنزلنا إليك الكتاب - 5-48#Teks ayat|Al-Ma'idah 5:48]]"
 cssclasses:
   - arabic-note
 ---
@@ -467,6 +470,30 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 6:92:3](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A92%3A3%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الناس قد - 4-174#Teks ayat|An-Nisa 4:174]]
+  - Bentuk ayat: `وَأَنزَلْنَا`
+  - Makna pada ayat: dan Kami telah menurunkan
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; الواو استئنافية ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (segmen QAC REM), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; الواو استئنافية ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 4:174:8](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A174%3A8%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/إنا أنزلنا التوراة - 5-44#Teks ayat|Al-Ma'idah 5:44]]
+  - Bentuk ayat: `أَنزَلْنَا`
+  - Makna pada ayat: Kami telah turunkan
+  - Fungsi gramatikal: V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 5:44:2](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A44%3A2%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وأنزلنا إليك الكتاب - 5-48#Teks ayat|Al-Ma'idah 5:48]]
+  - Bentuk ayat: `وَأَنزَلْنَا`
+  - Makna pada ayat: dan Kami telah menurunkan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 5:48:1](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A48%3A1%29)
 
 ## Pertanyaan terbuka
 

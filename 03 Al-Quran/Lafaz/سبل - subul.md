@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ثم كلي من - 16-69#Teks ayat|An-Nahl 16:69]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وما لنا ألا - 14-12#Teks ayat|Ibrahim 14:12]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وأن هذا صراطي - 6-153#Teks ayat|Al-An'am 6:153]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يهدي به الله - 5-16#Teks ayat|Al-Ma'idah 5:16]]"
 cssclasses:
   - arabic-note
 ---
@@ -115,6 +116,13 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
   - Sumber: [QAC 6:153:8](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A153%3A8%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يهدي به الله - 5-16#Teks ayat|Al-Ma'idah 5:16]]
+  - Bentuk ayat: `سُبُلَ`
+  - Makna pada ayat: jalan
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 5:16:7](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A16%3A7%29)
 
 ## Pertanyaan terbuka
 

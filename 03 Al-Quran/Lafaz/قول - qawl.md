@@ -77,6 +77,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/واذكر ربك في - 7-205#Teks ayat|Al-A'raf 7:205]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وكذلك جعلنا لكل - 6-112#Teks ayat|Al-An'am 6:112]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي خلق - 6-73#Teks ayat|Al-An'am 6:73]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/لا يحب الله - 4-148#Teks ayat|An-Nisa 4:148]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/فبما نقضهم ميثاقهم - 4-155#Teks ayat|An-Nisa 4:155]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وبكفرهم وقولهم على - 4-156#Teks ayat|An-Nisa 4:156]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وقولهم إنا قتلنا - 4-157#Teks ayat|An-Nisa 4:157]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لولا ينهاهم الربانيون - 5-63#Teks ayat|Al-Ma'idah 5:63]]"
 cssclasses:
   - arabic-note
 ---
@@ -705,6 +710,50 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative masculine verbal noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 6:73:11](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A73%3A11%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/لا يحب الله - 4-148#Teks ayat|An-Nisa 4:148]]
+  - Bentuk ayat: `الْقَوْلِ`
+  - Makna pada ayat: ucapan
+  - Fungsi gramatikal: N – genitive masculine verbal noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine verbal noun ; اسم مجرور`
+  - Sumber: [QAC 4:148:7](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A148%3A7%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/فبما نقضهم ميثاقهم - 4-155#Teks ayat|An-Nisa 4:155]]
+  - Bentuk ayat: `وَقَوْلِهِمْ`
+  - Makna pada ayat: dan perkataan mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine verbal noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine verbal noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 4:155:11](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A155%3A11%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وبكفرهم وقولهم على - 4-156#Teks ayat|An-Nisa 4:156]]
+  - Bentuk ayat: `وَقَوْلِهِمْ`
+  - Makna pada ayat: dan perkataan mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine verbal noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine verbal noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 4:156:2](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A156%3A2%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وقولهم إنا قتلنا - 4-157#Teks ayat|An-Nisa 4:157]]
+  - Bentuk ayat: `وَقَوْلِهِمْ`
+  - Makna pada ayat: dan perkataan mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine verbal noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine verbal noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 4:157:1](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A157%3A1%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/لولا ينهاهم الربانيون - 5-63#Teks ayat|Al-Ma'idah 5:63]]
+  - Bentuk ayat: `قَوْلِهِمُ`
+  - Makna pada ayat: ucapan mereka
+  - Fungsi gramatikal: N – genitive masculine verbal noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine verbal noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 5:63:6](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A63%3A6%29)
 
 ## Pertanyaan terbuka
 

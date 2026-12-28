@@ -50,6 +50,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/واتقوا فتنة لا - 8-25#Teks ayat|Al-Anfal 8:25]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وإذا جاءتهم آية - 6-124#Teks ayat|Al-An'am 6:124]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/اعلموا أن الله - 5-98#Teks ayat|Al-Ma'idah 5:98]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-2#Teks ayat|Al-Ma'idah 5:2]]"
 cssclasses:
   - arabic-note
 ---
@@ -430,6 +431,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
   - Sumber: [QAC 5:98:4](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A98%3A4%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-2#Teks ayat|Al-Ma'idah 5:2]]
+  - Bentuk ayat: `شَدِيدُ`
+  - Makna pada ayat: sangat keras
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 5:2:51](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A2%3A51%29)
 
 ## Pertanyaan terbuka
 

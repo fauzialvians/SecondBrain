@@ -59,6 +59,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ومن الإبل اثنين - 6-144#Teks ayat|Al-An'am 6:144]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ذلك أدنى أن - 5-108#Teks ayat|Al-Ma'idah 5:108]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ذلك هدى الله - 6-88#Teks ayat|Al-An'am 6:88]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إن الذين كفروا - 4-168#Teks ayat|An-Nisa 4:168]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/فأما الذين آمنوا - 4-175#Teks ayat|An-Nisa 4:175]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يهدي به الله - 5-16#Teks ayat|Al-Ma'idah 5:16]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-51#Teks ayat|Al-Ma'idah 5:51]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الرسول بلغ - 5-67#Teks ayat|Al-Ma'idah 5:67]]"
 cssclasses:
   - arabic-note
 ---
@@ -518,6 +523,54 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 6:88:4](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A88%3A4%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إن الذين كفروا - 4-168#Teks ayat|An-Nisa 4:168]]
+  - Bentuk ayat: `لِيَهْدِيَهُمْ`
+  - Makna pada ayat: Dia akan menunjukkan mereka
+  - Fungsi gramatikal: PRP – prefixed particle of purpose lām ; V – 3rd person masculine singular imperfect verb, subjunctive mood ; PRON – 3rd person masculine plural object pronoun ; اللام لام التعليل ; فعل مضارع منصوب و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `لِ` (segmen QAC PRP), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 3rd person masculine singular imperfect verb, subjunctive mood ; PRON – 3rd person masculine plural object pronoun ; اللام لام التعليل ; فعل مضارع منصوب و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 4:168:11](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A168%3A11%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/فأما الذين آمنوا - 4-175#Teks ayat|An-Nisa 4:175]]
+  - Bentuk ayat: `وَيَهْدِيهِمْ`
+  - Makna pada ayat: dan Dia/Allah akan memberi petunjuk pada mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb ; PRON – 3rd person masculine plural object pronoun ; الواو عاطفة ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb ; PRON – 3rd person masculine plural object pronoun ; الواو عاطفة ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 4:175:12](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A175%3A12%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يهدي به الله - 5-16#Teks ayat|Al-Ma'idah 5:16]]
+  - Bentuk ayat: `يَهْدِي`
+  - Makna pada ayat: memberi petunjuk
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 5:16:1](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A16%3A1%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يهدي به الله - 5-16#Teks ayat|Al-Ma'idah 5:16]]
+  - Bentuk ayat: `وَيَهْدِيهِمْ`
+  - Makna pada ayat: dan Dia memberi petunjuk mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb ; PRON – 3rd person masculine plural object pronoun ; الواو عاطفة ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb ; PRON – 3rd person masculine plural object pronoun ; الواو عاطفة ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 5:16:15](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A16%3A15%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-51#Teks ayat|Al-Ma'idah 5:51]]
+  - Bentuk ayat: `يَهْدِي`
+  - Makna pada ayat: memberi petunjuk
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 5:51:20](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A51%3A20%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الرسول بلغ - 5-67#Teks ayat|Al-Ma'idah 5:67]]
+  - Bentuk ayat: `يَهْدِي`
+  - Makna pada ayat: Dia memberi petunjuk
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 5:67:22](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A67%3A22%29)
 
 ## Pertanyaan terbuka
 

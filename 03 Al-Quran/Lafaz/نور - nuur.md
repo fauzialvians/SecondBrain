@@ -31,6 +31,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/أومن كان ميتا - 6-122#Teks ayat|Al-An'am 6:122]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/الحمد لله الذي - 6-1#Teks ayat|Al-An'am 6:1]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وما قدروا الله - 6-91#Teks ayat|Al-An'am 6:91]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الناس قد - 4-174#Teks ayat|An-Nisa 4:174]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أهل الكتاب قد - 5-15#Teks ayat|Al-Ma'idah 5:15]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يهدي به الله - 5-16#Teks ayat|Al-Ma'idah 5:16]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إنا أنزلنا التوراة - 5-44#Teks ayat|Al-Ma'idah 5:44]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وقفينا على آثارهم - 5-46#Teks ayat|Al-Ma'idah 5:46]]"
 cssclasses:
   - arabic-note
 ---
@@ -344,6 +349,48 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 6:91:23](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A91%3A23%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الناس قد - 4-174#Teks ayat|An-Nisa 4:174]]
+  - Bentuk ayat: `نُورًا`
+  - Makna pada ayat: cahaya
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 4:174:10](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A174%3A10%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أهل الكتاب قد - 5-15#Teks ayat|Al-Ma'idah 5:15]]
+  - Bentuk ayat: `نُورٌ`
+  - Makna pada ayat: cahaya
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 5:15:21](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A15%3A21%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يهدي به الله - 5-16#Teks ayat|Al-Ma'idah 5:16]]
+  - Bentuk ayat: `النُّورِ`
+  - Makna pada ayat: cahaya/terang
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 5:16:13](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A16%3A13%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/إنا أنزلنا التوراة - 5-44#Teks ayat|Al-Ma'idah 5:44]]
+  - Bentuk ayat: `وَنُورٌ ۚ`
+  - Makna pada ayat: dan cahaya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine indefinite noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine indefinite noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 5:44:6](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A44%3A6%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وقفينا على آثارهم - 5-46#Teks ayat|Al-Ma'idah 5:46]]
+  - Bentuk ayat: `وَنُورٌ`
+  - Makna pada ayat: dan cahaya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine indefinite noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine indefinite noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 5:46:17](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A46%3A17%29)
 
 ## Pertanyaan terbuka
 

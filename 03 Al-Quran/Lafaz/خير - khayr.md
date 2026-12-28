@@ -121,6 +121,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وإن يمسسك الله - 6-17#Teks ayat|Al-An'am 6:17]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وما الحياة الدنيا - 6-32#Teks ayat|Al-An'am 6:32]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قل إني على - 6-57#Teks ayat|Al-An'am 6:57]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إن تبدوا خيرا - 4-149#Teks ayat|An-Nisa 4:149]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الناس قد - 4-170#Teks ayat|An-Nisa 4:170]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أهل الكتاب لا - 4-171#Teks ayat|An-Nisa 4:171]]"
 cssclasses:
   - arabic-note
 ---
@@ -1135,6 +1138,30 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
   - Sumber: [QAC 6:57:21](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A57%3A21%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إن تبدوا خيرا - 4-149#Teks ayat|An-Nisa 4:149]]
+  - Bentuk ayat: `خَيْرًا`
+  - Makna pada ayat: kebaikan
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 4:149:3](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A149%3A3%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الناس قد - 4-170#Teks ayat|An-Nisa 4:170]]
+  - Bentuk ayat: `خَيْرًا`
+  - Makna pada ayat: lebih baik
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 4:170:10](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A170%3A10%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أهل الكتاب لا - 4-171#Teks ayat|An-Nisa 4:171]]
+  - Bentuk ayat: `خَيْرًا`
+  - Makna pada ayat: lebih baik
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 4:171:33](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A171%3A33%29)
 
 ## Pertanyaan terbuka
 

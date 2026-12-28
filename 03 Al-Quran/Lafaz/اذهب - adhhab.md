@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/اذهب أنت وأخوك - 20-42#Teks ayat|Taha 20:42]]"
   - "[[03 Al-Quran/Ayat/020 Taha/قال فاذهب فإن - 20-97#Teks ayat|Taha 20:97]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/قال اذهب فمن - 17-63#Teks ayat|Al-Isra 17:63]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قالوا يا موسى إنا - 5-24#Teks ayat|Al-Ma'idah 5:24]]"
 cssclasses:
   - arabic-note
 ---
@@ -81,6 +82,14 @@ cssclasses:
   - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
   - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
   - Sumber: [QAC 17:63:2](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A63%3A2%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/قالوا يا موسى إنا - 5-24#Teks ayat|Al-Ma'idah 5:24]]
+  - Bentuk ayat: `فَاذْهَبْ`
+  - Makna pada ayat: maka pergilah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine singular imperative verb ; الفاء استئنافية ; فعل أمر
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular imperative verb ; الفاء استئنافية ; فعل أمر`
+  - Sumber: [QAC 5:24:10](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A24%3A10%29)
 
 ## Pertanyaan terbuka
 

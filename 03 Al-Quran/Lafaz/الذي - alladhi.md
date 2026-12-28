@@ -268,6 +268,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي جعل - 6-97#Teks ayat|Al-An'am 6:97]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي أنشأكم - 6-98#Teks ayat|Al-An'am 6:98]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي أنزل - 6-99#Teks ayat|Al-An'am 6:99]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/واذكروا نعمة الله - 5-7#Teks ayat|Al-Ma'idah 5:7]]"
 cssclasses:
   - arabic-note
 ---
@@ -2193,6 +2194,13 @@ cssclasses:
   - Fungsi gramatikal: REL – masculine singular relative pronoun ; اسم موصول
   - Morfologi QAC: `REL – masculine singular relative pronoun ; اسم موصول`
   - Sumber: [QAC 6:99:2](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A99%3A2%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/واذكروا نعمة الله - 5-7#Teks ayat|Al-Ma'idah 5:7]]
+  - Bentuk ayat: `الَّذِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – masculine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 5:7:6](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A7%3A6%29)
 
 ## Pertanyaan terbuka
 

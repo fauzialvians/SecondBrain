@@ -6,6 +6,8 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "orang-orang yang suka mendengarkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/لو خرجوا فيكم - 9-47#Teks ayat|At-Tawbah 9:47]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الرسول لا - 5-41#Teks ayat|Al-Ma'idah 5:41]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/سماعون للكذب أكالون - 5-42#Teks ayat|Al-Ma'idah 5:42]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +41,27 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
   - Sumber: [QAC 9:47:13](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A47%3A13%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الرسول لا - 5-41#Teks ayat|Al-Ma'idah 5:41]]
+  - Bentuk ayat: `سَمَّاعُونَ`
+  - Makna pada ayat: orang-orang yang suka mendengarkan
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 5:41:20](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A41%3A20%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الرسول لا - 5-41#Teks ayat|Al-Ma'idah 5:41]]
+  - Bentuk ayat: `سَمَّاعُونَ`
+  - Makna pada ayat: orang-orang yang suka mendengar
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 5:41:22](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A41%3A22%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/سماعون للكذب أكالون - 5-42#Teks ayat|Al-Ma'idah 5:42]]
+  - Bentuk ayat: `سَمَّاعُونَ`
+  - Makna pada ayat: orang-orang yang suka mendengarkan
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 5:42:1](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A42%3A1%29)
 
 ## Pertanyaan terbuka
 

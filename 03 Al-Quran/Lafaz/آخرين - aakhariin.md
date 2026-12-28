@@ -20,6 +20,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/وأعدوا لهم ما - 8-60#Teks ayat|Al-Anfal 8:60]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وربك الغني ذو - 6-133#Teks ayat|Al-An'am 6:133]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ألم يروا كم - 6-6#Teks ayat|Al-An'am 6:6]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الرسول لا - 5-41#Teks ayat|Al-Ma'idah 5:41]]"
 cssclasses:
   - arabic-note
 ---
@@ -160,6 +161,13 @@ cssclasses:
   - Fungsi gramatikal: ADJ – accusative masculine plural adjective ; صفة منصوبة
   - Morfologi QAC: `ADJ – accusative masculine plural adjective ; صفة منصوبة`
   - Sumber: [QAC 6:6:31](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A6%3A31%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الرسول لا - 5-41#Teks ayat|Al-Ma'idah 5:41]]
+  - Bentuk ayat: `آخَرِينَ`
+  - Makna pada ayat: yang lain
+  - Fungsi gramatikal: ADJ – genitive masculine plural adjective ; صفة مجرورة
+  - Morfologi QAC: `ADJ – genitive masculine plural adjective ; صفة مجرورة`
+  - Sumber: [QAC 5:41:24](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A41%3A24%29)
 
 ## Pertanyaan terbuka
 

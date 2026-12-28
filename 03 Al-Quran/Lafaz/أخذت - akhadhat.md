@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فأخذتهم الرجفة فأصبحوا - 7-91#Teks ayat|Al-A'raf 7:91]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/واختار موسى قومه - 7-155#Teks ayat|Al-A'raf 7:155]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فأخذتهم الرجفة فأصبحوا - 7-78#Teks ayat|Al-A'raf 7:78]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يسألك أهل الكتاب - 4-153#Teks ayat|An-Nisa 4:153]]"
 cssclasses:
   - arabic-note
 ---
@@ -149,6 +150,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person feminine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; الفاء استئنافية ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 7:78:1](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A78%3A1%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يسألك أهل الكتاب - 4-153#Teks ayat|An-Nisa 4:153]]
+  - Bentuk ayat: `فَأَخَذَتْهُمُ`
+  - Makna pada ayat: maka menimpa/menyambar mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 3rd person feminine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; الفاء عاطفة ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (partikel penghubung prefiks), `هُمُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 3rd person feminine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; الفاء عاطفة ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 4:153:20](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A153%3A20%29)
 
 ## Pertanyaan terbuka
 

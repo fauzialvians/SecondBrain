@@ -7,6 +7,7 @@ meaning: "perjalanan"
 occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/فلما جاوزا قال - 18-62#Teks ayat|Al-Kahf 18:62]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/لو كان عرضا - 9-42#Teks ayat|At-Tawbah 9:42]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-6#Teks ayat|Al-Ma'idah 5:6]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 9:42:5](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A42%3A5%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-6#Teks ayat|Al-Ma'idah 5:6]]
+  - Bentuk ayat: `سَفَرٍ`
+  - Makna pada ayat: perjalanan
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 5:6:27](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A6%3A27%29)
 
 ## Pertanyaan terbuka
 

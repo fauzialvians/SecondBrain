@@ -3,9 +3,10 @@ type: quran-lexeme
 lemma: "قُرْبَان"
 root: "[[03 Al-Quran/Akar Kata/Referensi/قرب|قرب]]"
 part_of_speech: "isim (QAC POS N)"
-meaning: "pendekatan diri"
+meaning: "pendekatan diri; kurban"
 occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/فلولا نصرهم الذين - 46-28#Teks ayat|Al-Ahqaf 46:28]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/واتل عليهم نبأ - 5-27#Teks ayat|Al-Ma'idah 5:27]]"
 cssclasses:
   - arabic-note
 ---
@@ -16,7 +17,7 @@ cssclasses:
 > **Lafaz:** قُرْبَان
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/قرب|قرب]]
 > **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
-> **Arti ringkas:** pendekatan diri
+> **Arti ringkas:** pendekatan diri; kurban
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -40,6 +41,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 46:28:8](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A28%3A8%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/واتل عليهم نبأ - 5-27#Teks ayat|Al-Ma'idah 5:27]]
+  - Bentuk ayat: `قُرْبَانًا`
+  - Makna pada ayat: korban
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 5:27:9](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A27%3A9%29)
 
 ## Pertanyaan terbuka
 

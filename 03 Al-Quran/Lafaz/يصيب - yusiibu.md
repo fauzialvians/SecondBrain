@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/قل هل تربصون - 9-52#Teks ayat|At-Tawbah 9:52]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/وجاء المعذرون من - 9-90#Teks ayat|At-Tawbah 9:90]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وإذا جاءتهم آية - 6-124#Teks ayat|Al-An'am 6:124]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وأن احكم بينهم - 5-49#Teks ayat|Al-Ma'idah 5:49]]"
 cssclasses:
   - arabic-note
 ---
@@ -135,6 +136,15 @@ cssclasses:
   - Imbuhan: `سَ` (segmen QAC FUT)
   - Morfologi QAC: `FUT – prefixed future particle sa ; V – 3rd person masculine singular (form IV) imperfect verb ; حرف استقبال ; فعل مضارع`
   - Sumber: [QAC 6:124:19](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A124%3A19%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وأن احكم بينهم - 5-49#Teks ayat|Al-Ma'idah 5:49]]
+  - Bentuk ayat: `يُصِيبَهُم`
+  - Makna pada ayat: menimpakan bencana kepada mereka
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb, subjunctive mood ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع منصوب و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb, subjunctive mood ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع منصوب و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 5:49:26](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A49%3A26%29)
 
 ## Pertanyaan terbuka
 

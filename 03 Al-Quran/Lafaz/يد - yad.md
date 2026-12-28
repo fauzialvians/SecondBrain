@@ -42,6 +42,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ونزع يده فإذا - 7-108#Teks ayat|Al-A'raf 7:108]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وهو الذي يرسل - 7-57#Teks ayat|Al-A'raf 7:57]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وهذا كتاب أنزلناه - 6-92#Teks ayat|Al-An'am 6:92]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لئن بسطت إلي - 5-28#Teks ayat|Al-Ma'idah 5:28]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وقفينا على آثارهم - 5-46#Teks ayat|Al-Ma'idah 5:46]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وأنزلنا إليك الكتاب - 5-48#Teks ayat|Al-Ma'idah 5:48]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وقالت اليهود يد - 5-64#Teks ayat|Al-Ma'idah 5:64]]"
 cssclasses:
   - arabic-note
 ---
@@ -383,6 +387,67 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive feminine dual noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 6:92:8](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A92%3A8%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/لئن بسطت إلي - 5-28#Teks ayat|Al-Ma'idah 5:28]]
+  - Bentuk ayat: `يَدَكَ`
+  - Makna pada ayat: tanganmu
+  - Fungsi gramatikal: N – accusative feminine singular noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative feminine singular noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 5:28:4](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A28%3A4%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/لئن بسطت إلي - 5-28#Teks ayat|Al-Ma'idah 5:28]]
+  - Bentuk ayat: `يَدِيَ`
+  - Makna pada ayat: tanganku
+  - Fungsi gramatikal: N – accusative feminine singular noun ; PRON – 1st person singular possessive pronoun ; اسم منصوب والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `يَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative feminine singular noun ; PRON – 1st person singular possessive pronoun ; اسم منصوب والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 5:28:9](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A28%3A9%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وقفينا على آثارهم - 5-46#Teks ayat|Al-Ma'idah 5:46]]
+  - Bentuk ayat: `يَدَيْهِ`
+  - Makna pada ayat: dua tangannya/sebelumnya
+  - Fungsi gramatikal: N – genitive feminine dual noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine dual noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 5:46:10](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A46%3A10%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وقفينا على آثارهم - 5-46#Teks ayat|Al-Ma'idah 5:46]]
+  - Bentuk ayat: `يَدَيْهِ`
+  - Makna pada ayat: dua tangannya/sebelumnya
+  - Fungsi gramatikal: N – genitive feminine dual noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine dual noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 5:46:21](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A46%3A21%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وأنزلنا إليك الكتاب - 5-48#Teks ayat|Al-Ma'idah 5:48]]
+  - Bentuk ayat: `يَدَيْهِ`
+  - Makna pada ayat: dua tangan/sebelumnya
+  - Fungsi gramatikal: N – genitive feminine dual noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine dual noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 5:48:8](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A48%3A8%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وقالت اليهود يد - 5-64#Teks ayat|Al-Ma'idah 5:64]]
+  - Bentuk ayat: `يَدُ`
+  - Makna pada ayat: tangan
+  - Fungsi gramatikal: N – nominative feminine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 5:64:3](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A64%3A3%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وقالت اليهود يد - 5-64#Teks ayat|Al-Ma'idah 5:64]]
+  - Bentuk ayat: `يَدَاهُ`
+  - Makna pada ayat: kedua tanganNya
+  - Fungsi gramatikal: N – nominative feminine dual noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative feminine dual noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 5:64:12](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A64%3A12%29)
 
 ## Pertanyaan terbuka
 

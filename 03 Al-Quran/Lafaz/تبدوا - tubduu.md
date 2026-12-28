@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kamu menyatakan"
 occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/إن تبدوا شيئا - 33-54#Teks ayat|Al-Ahzab 33:54]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إن تبدوا خيرا - 4-149#Teks ayat|An-Nisa 4:149]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural (form IV) imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 33:54:2](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A54%3A2%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إن تبدوا خيرا - 4-149#Teks ayat|An-Nisa 4:149]]
+  - Bentuk ayat: `تُبْدُوا`
+  - Makna pada ayat: kamu melahirkan
+  - Fungsi gramatikal: V – 2nd person masculine plural (form IV) imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural (form IV) imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 4:149:2](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A149%3A2%29)
 
 ## Pertanyaan terbuka
 

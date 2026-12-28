@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/عليها تسعة عشر - 74-30#Teks ayat|Al-Muddaththir 74:30]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/إذ قال يوسف - 12-4#Teks ayat|Yusuf 12:4]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/إن عدة الشهور - 9-36#Teks ayat|At-Tawbah 9:36]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ولقد أخذ الله - 5-12#Teks ayat|Al-Ma'idah 5:12]]"
 cssclasses:
   - arabic-note
 ---
@@ -56,6 +57,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 9:36:7](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A36%3A7%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/ولقد أخذ الله - 5-12#Teks ayat|Al-Ma'idah 5:12]]
+  - Bentuk ayat: `عَشَرَ`
+  - Makna pada ayat: belas (orang)
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 5:12:10](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A12%3A10%29)
 
 ## Pertanyaan terbuka
 

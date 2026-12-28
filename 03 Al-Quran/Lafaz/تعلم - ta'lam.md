@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/وممن حولكم من - 9-101#Teks ayat|At-Tawbah 9:101]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/عفا الله عنك - 9-43#Teks ayat|At-Tawbah 9:43]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذ قال الله - 5-116#Teks ayat|Al-Ma'idah 5:116]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ألم تعلم أن - 5-40#Teks ayat|Al-Ma'idah 5:40]]"
 cssclasses:
   - arabic-note
 ---
@@ -92,6 +93,13 @@ cssclasses:
   - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 2nd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 5:116:32](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A116%3A32%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/ألم تعلم أن - 5-40#Teks ayat|Al-Ma'idah 5:40]]
+  - Bentuk ayat: `تَعْلَمْ`
+  - Makna pada ayat: kamu mengetahui
+  - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 2nd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 5:40:2](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A40%3A2%29)
 
 ## Pertanyaan terbuka
 

@@ -22,6 +22,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وعنده مفاتح الغيب - 6-59#Teks ayat|Al-An'am 6:59]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قل من ينجيكم - 6-63#Teks ayat|Al-An'am 6:63]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي جعل - 6-97#Teks ayat|Al-An'am 6:97]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يهدي به الله - 5-16#Teks ayat|Al-Ma'idah 5:16]]"
 cssclasses:
   - arabic-note
 ---
@@ -190,6 +191,14 @@ cssclasses:
   - Fungsi gramatikal: N – genitive feminine plural noun ; اسم مجرور
   - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
   - Sumber: [QAC 6:97:9](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A97%3A9%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يهدي به الله - 5-16#Teks ayat|Al-Ma'idah 5:16]]
+  - Bentuk ayat: `الظُّلُمَاتِ`
+  - Makna pada ayat: kegelapan
+  - Fungsi gramatikal: N – genitive feminine plural noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
+  - Sumber: [QAC 5:16:11](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A16%3A11%29)
 
 ## Pertanyaan terbuka
 

@@ -89,6 +89,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-95#Teks ayat|Al-Ma'idah 5:95]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إن تعذبهم فإنهم - 5-118#Teks ayat|Al-Ma'idah 5:118]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/فالق الإصباح وجعل - 6-96#Teks ayat|Al-An'am 6:96]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/بل رفعه الله - 4-158#Teks ayat|An-Nisa 4:158]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/رسلا مبشرين ومنذرين - 4-165#Teks ayat|An-Nisa 4:165]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/والسارق والسارقة فاقطعوا - 5-38#Teks ayat|Al-Ma'idah 5:38]]"
 cssclasses:
   - arabic-note
 ---
@@ -792,6 +795,30 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine singular noun ; اسم مجرور`
   - Sumber: [QAC 6:96:11](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A96%3A11%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/بل رفعه الله - 4-158#Teks ayat|An-Nisa 4:158]]
+  - Bentuk ayat: `عَزِيزًا`
+  - Makna pada ayat: Maha Perkasa
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 4:158:7](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A158%3A7%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/رسلا مبشرين ومنذرين - 4-165#Teks ayat|An-Nisa 4:165]]
+  - Bentuk ayat: `عَزِيزًا`
+  - Makna pada ayat: Maha Perkasa
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 4:165:14](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A165%3A14%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/والسارق والسارقة فاقطعوا - 5-38#Teks ayat|Al-Ma'idah 5:38]]
+  - Bentuk ayat: `عَزِيزٌ`
+  - Makna pada ayat: Maha Perkasa
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 5:38:12](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A38%3A12%29)
 
 ## Pertanyaan terbuka
 

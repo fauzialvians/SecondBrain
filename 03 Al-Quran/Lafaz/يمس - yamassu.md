@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/لا يمسهم فيها - 15-48#Teks ayat|Al-Hijr 15:48]]"
   - "[[03 Al-Quran/Ayat/011 Hud/قيل يا نوح اهبط - 11-48#Teks ayat|Hud 11:48]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/والذين كذبوا بآياتنا - 6-49#Teks ayat|Al-An'am 6:49]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لقد كفر الذين - 5-73#Teks ayat|Al-Ma'idah 5:73]]"
 cssclasses:
   - arabic-note
 ---
@@ -121,6 +122,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 6:49:4](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A49%3A4%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/لقد كفر الذين - 5-73#Teks ayat|Al-Ma'idah 5:73]]
+  - Bentuk ayat: `لَيَمَسَّنَّ`
+  - Makna pada ayat: tentu akan menyentuh
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; V – 3rd person masculine singular imperfect verb ; EMPH – emphatic suffix nūn ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد
+  - Imbuhan: `لَ` (penanda taukid), `نَّ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 3rd person masculine singular imperfect verb ; EMPH – emphatic suffix nūn ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد`
+  - Sumber: [QAC 5:73:20](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A73%3A20%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "mereka dapat memberi mudarat"
 occurrences:
   - "[[03 Al-Quran/Ayat/047 Muhammad/إن الذين كفروا - 47-32#Teks ayat|Muhammad 47:32]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/سماعون للكذب أكالون - 5-42#Teks ayat|Al-Ma'idah 5:42]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,15 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 47:32:17](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A32%3A17%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/سماعون للكذب أكالون - 5-42#Teks ayat|Al-Ma'idah 5:42]]
+  - Bentuk ayat: `يَضُرُّوكَ`
+  - Makna pada ayat: mereka memudharatkan
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; PRON – 2nd person masculine singular object pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `و` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; PRON – 2nd person masculine singular object pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 5:42:16](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A42%3A16%29)
 
 ## Pertanyaan terbuka
 

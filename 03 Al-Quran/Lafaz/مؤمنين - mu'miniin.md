@@ -115,6 +115,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإلى مدين أخاهم - 7-85#Teks ayat|Al-A'raf 7:85]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إذ قال الحواريون - 5-112#Teks ayat|Al-Ma'idah 5:112]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ولو ترى إذ - 6-27#Teks ayat|Al-An'am 6:27]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قال رجلان من - 5-23#Teks ayat|Al-Ma'idah 5:23]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وكيف يحكمونك وعندهم - 5-43#Teks ayat|Al-Ma'idah 5:43]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-54#Teks ayat|Al-Ma'idah 5:54]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-57#Teks ayat|Al-Ma'idah 5:57]]"
 cssclasses:
   - arabic-note
 ---
@@ -1006,6 +1010,36 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural (form IV) active participle ; اسم مجرور`
   - Sumber: [QAC 6:27:16](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A27%3A16%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/قال رجلان من - 5-23#Teks ayat|Al-Ma'idah 5:23]]
+  - Bentuk ayat: `مُّؤْمِنِينَ`
+  - Makna pada ayat: orang-orang yang beriman
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
+  - Sumber: [QAC 5:23:21](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A23%3A21%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وكيف يحكمونك وعندهم - 5-43#Teks ayat|Al-Ma'idah 5:43]]
+  - Bentuk ayat: `بِالْمُؤْمِنِينَ`
+  - Makna pada ayat: dengan orang-orang yang beriman
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine plural (form IV) active participle ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine plural (form IV) active participle ; جار ومجرور`
+  - Sumber: [QAC 5:43:15](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A43%3A15%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-54#Teks ayat|Al-Ma'idah 5:54]]
+  - Bentuk ayat: `الْمُؤْمِنِينَ`
+  - Makna pada ayat: orang-orang mukmin
+  - Fungsi gramatikal: N – genitive masculine plural (form IV) active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural (form IV) active participle ; اسم مجرور`
+  - Sumber: [QAC 5:54:17](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A54%3A17%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-57#Teks ayat|Al-Ma'idah 5:57]]
+  - Bentuk ayat: `مُّؤْمِنِينَ`
+  - Makna pada ayat: orang-orang yang beriman
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
+  - Sumber: [QAC 5:57:23](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A57%3A23%29)
 
 ## Pertanyaan terbuka
 

@@ -39,6 +39,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/وأما الذين سعدوا - 11-108#Teks ayat|Hud 11:108]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/وإذا ما أنزلت - 9-124#Teks ayat|At-Tawbah 9:124]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/وأما الذين في - 9-125#Teks ayat|At-Tawbah 9:125]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/فأما الذين آمنوا - 4-173#Teks ayat|An-Nisa 4:173]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/فأما الذين آمنوا - 4-175#Teks ayat|An-Nisa 4:175]]"
 cssclasses:
   - arabic-note
 ---
@@ -337,6 +339,30 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; EXL – explanation particle ; الواو عاطفة ; حرف تفصيل`
   - Sumber: [QAC 9:125:1](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A125%3A1%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/فأما الذين آمنوا - 4-173#Teks ayat|An-Nisa 4:173]]
+  - Bentuk ayat: `فَأَمَّا`
+  - Makna pada ayat: maka adapun
+  - Fungsi gramatikal: REM – prefixed resumption particle ; EXL – explanation particle ; الفاء استئنافية ; حرف تفصيل
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; EXL – explanation particle ; الفاء استئنافية ; حرف تفصيل`
+  - Sumber: [QAC 4:173:1](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A173%3A1%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/فأما الذين آمنوا - 4-173#Teks ayat|An-Nisa 4:173]]
+  - Bentuk ayat: `وَأَمَّا`
+  - Makna pada ayat: dan adapun
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; EXL – explanation particle ; الواو عاطفة ; حرف تفصيل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; EXL – explanation particle ; الواو عاطفة ; حرف تفصيل`
+  - Sumber: [QAC 4:173:11](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A173%3A11%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/فأما الذين آمنوا - 4-175#Teks ayat|An-Nisa 4:175]]
+  - Bentuk ayat: `فَأَمَّا`
+  - Makna pada ayat: maka adapun
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; EXL – explanation particle ; الفاء عاطفة ; حرف تفصيل
+  - Imbuhan: `فَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; EXL – explanation particle ; الفاء عاطفة ; حرف تفصيل`
+  - Sumber: [QAC 4:175:1](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A175%3A1%29)
 
 ## Pertanyaan terbuka
 

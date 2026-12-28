@@ -116,6 +116,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وتلك حجتنا آتيناها - 6-83#Teks ayat|Al-An'am 6:83]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/فالق الإصباح وجعل - 6-96#Teks ayat|Al-An'am 6:96]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/بديع السماوات والأرض - 6-101#Teks ayat|Al-An'am 6:101]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/لا يحب الله - 4-148#Teks ayat|An-Nisa 4:148]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الناس قد - 4-170#Teks ayat|An-Nisa 4:170]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يستفتونك قل الله - 4-176#Teks ayat|An-Nisa 4:176]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/واذكروا نعمة الله - 5-7#Teks ayat|Al-Ma'idah 5:7]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-54#Teks ayat|Al-Ma'idah 5:54]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قل أتعبدون من - 5-76#Teks ayat|Al-Ma'idah 5:76]]"
 cssclasses:
   - arabic-note
 ---
@@ -1032,6 +1038,54 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 6:101:18](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A101%3A18%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/لا يحب الله - 4-148#Teks ayat|An-Nisa 4:148]]
+  - Bentuk ayat: `عَلِيمًا`
+  - Makna pada ayat: Maha Mengetahui
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 4:148:14](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A148%3A14%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الناس قد - 4-170#Teks ayat|An-Nisa 4:170]]
+  - Bentuk ayat: `عَلِيمًا`
+  - Makna pada ayat: Maha Mengetahui
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 4:170:22](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A170%3A22%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يستفتونك قل الله - 4-176#Teks ayat|An-Nisa 4:176]]
+  - Bentuk ayat: `عَلِيمٌ`
+  - Makna pada ayat: Maha Mengetahui
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 4:176:50](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A176%3A50%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/واذكروا نعمة الله - 5-7#Teks ayat|Al-Ma'idah 5:7]]
+  - Bentuk ayat: `عَلِيمٌ`
+  - Makna pada ayat: Maha Mengetahui
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 5:7:17](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A7%3A17%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-54#Teks ayat|Al-Ma'idah 5:54]]
+  - Bentuk ayat: `عَلِيمٌ`
+  - Makna pada ayat: Maha Mengetahui
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 5:54:37](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A54%3A37%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/قل أتعبدون من - 5-76#Teks ayat|Al-Ma'idah 5:76]]
+  - Bentuk ayat: `الْعَلِيمُ`
+  - Makna pada ayat: Maha Mengetahui
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 5:76:16](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A76%3A16%29)
 
 ## Pertanyaan terbuka
 

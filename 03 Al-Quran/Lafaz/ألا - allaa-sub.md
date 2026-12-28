@@ -28,6 +28,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/وما لهم ألا - 8-34#Teks ayat|Al-Anfal 8:34]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وما لكم ألا - 6-119#Teks ayat|Al-An'am 6:119]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال ما منعك - 7-12#Teks ayat|Al-A'raf 7:12]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-8#Teks ayat|Al-Ma'idah 5:8]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وحسبوا ألا تكون - 5-71#Teks ayat|Al-Ma'idah 5:71]]"
 cssclasses:
   - arabic-note
 ---
@@ -216,6 +218,20 @@ cssclasses:
   - Fungsi gramatikal: SUB – subordinating conjunction ; NEG – negative particle ; حرف مصدري ; حرف نفي
   - Morfologi QAC: `SUB – subordinating conjunction ; NEG – negative particle ; حرف مصدري ; حرف نفي`
   - Sumber: [QAC 7:12:4](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A12%3A4%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-8#Teks ayat|Al-Ma'idah 5:8]]
+  - Bentuk ayat: `أَلَّا`
+  - Makna pada ayat: untuk tidak
+  - Fungsi gramatikal: SUB – subordinating conjunction ; NEG – negative particle ; حرف مصدري ; حرف نفي
+  - Morfologi QAC: `SUB – subordinating conjunction ; NEG – negative particle ; حرف مصدري ; حرف نفي`
+  - Sumber: [QAC 5:8:14](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A8%3A14%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وحسبوا ألا تكون - 5-71#Teks ayat|Al-Ma'idah 5:71]]
+  - Bentuk ayat: `أَلَّا`
+  - Makna pada ayat: bahwa tidak akan
+  - Fungsi gramatikal: SUB – subordinating conjunction ; NEG – negative particle ; حرف مصدري ; حرف نفي
+  - Morfologi QAC: `SUB – subordinating conjunction ; NEG – negative particle ; حرف مصدري ; حرف نفي`
+  - Sumber: [QAC 5:71:2](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A71%3A2%29)
 
 ## Pertanyaan terbuka
 

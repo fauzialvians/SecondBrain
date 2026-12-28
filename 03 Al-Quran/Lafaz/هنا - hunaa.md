@@ -7,6 +7,7 @@ meaning: "di sini"
 occurrences:
   - "[[03 Al-Quran/Ayat/069 Al-Haqqah/فليس له اليوم - 69-35#Teks ayat|Al-Haqqah 69:35]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/أتتركون في ما - 26-146#Teks ayat|Ash-Shu'ara 26:146]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قالوا يا موسى إنا - 5-24#Teks ayat|Al-Ma'idah 5:24]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Imbuhan: `هَا` (segmen QAC VOC)
   - Morfologi QAC: `VOC – prefixed vocative particle ha ; DEM – demonstrative pronoun ; أداة نداء ; اسم اشارة`
   - Sumber: [QAC 26:146:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A146%3A4%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/قالوا يا موسى إنا - 5-24#Teks ayat|Al-Ma'idah 5:24]]
+  - Bentuk ayat: `هَاهُنَا`
+  - Makna pada ayat: di sini
+  - Fungsi gramatikal: VOC – prefixed vocative particle ha ; DEM – demonstrative pronoun ; أداة نداء ; اسم اشارة
+  - Imbuhan: `هَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ha ; DEM – demonstrative pronoun ; أداة نداء ; اسم اشارة`
+  - Sumber: [QAC 5:24:15](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A24%3A15%29)
 
 ## Pertanyaan terbuka
 

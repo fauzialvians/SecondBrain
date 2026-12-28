@@ -3,7 +3,7 @@ type: quran-lexeme
 lemma: "نِسَائ"
 root: "[[03 Al-Quran/Akar Kata/Referensi/نسو|نسو]]"
 part_of_speech: "isim (QAC POS N)"
-meaning: "isteri-isteri"
+meaning: "isteri-isteri; perempuan-perempuan"
 occurrences:
   - "[[03 Al-Quran/Ayat/058 Al-Mujadila/الذين يظاهرون منكم - 58-2#Teks ayat|Al-Mujadila 58:2]]"
   - "[[03 Al-Quran/Ayat/058 Al-Mujadila/والذين يظاهرون من - 58-3#Teks ayat|Al-Mujadila 58:3]]"
@@ -25,6 +25,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وقال الملأ من - 7-127#Teks ayat|Al-A'raf 7:127]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإذ أنجيناكم من - 7-141#Teks ayat|Al-A'raf 7:141]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/إنكم لتأتون الرجال - 7-81#Teks ayat|Al-A'raf 7:81]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يستفتونك قل الله - 4-176#Teks ayat|An-Nisa 4:176]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-6#Teks ayat|Al-Ma'idah 5:6]]"
 cssclasses:
   - arabic-note
 ---
@@ -35,7 +37,7 @@ cssclasses:
 > **Lafaz:** نِسَائ
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/نسو|نسو]]
 > **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
-> **Arti ringkas:** isteri-isteri
+> **Arti ringkas:** isteri-isteri; perempuan-perempuan
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -247,6 +249,23 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
   - Sumber: [QAC 7:81:7](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A81%3A7%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يستفتونك قل الله - 4-176#Teks ayat|An-Nisa 4:176]]
+  - Bentuk ayat: `وَنِسَاءً`
+  - Makna pada ayat: dan perempuan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative feminine plural indefinite noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative feminine plural indefinite noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 4:176:37](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A176%3A37%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-6#Teks ayat|Al-Ma'idah 5:6]]
+  - Bentuk ayat: `النِّسَاءَ`
+  - Makna pada ayat: perempuan
+  - Fungsi gramatikal: N – accusative feminine plural noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine plural noun ; اسم منصوب`
+  - Sumber: [QAC 5:6:36](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A6%3A36%29)
 
 ## Pertanyaan terbuka
 

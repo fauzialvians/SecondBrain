@@ -7,6 +7,7 @@ meaning: "Maha Luas"
 occurrences:
   - "[[03 Al-Quran/Ayat/053 An-Najm/الذين يجتنبون كبائر - 53-32#Teks ayat|An-Najm 53:32]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/وأنكحوا الأيامى منكم - 24-32#Teks ayat|An-Nur 24:32]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-54#Teks ayat|Al-Ma'idah 5:54]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite active participle ; اسم مرفوع`
   - Sumber: [QAC 24:32:16](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A32%3A16%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-54#Teks ayat|Al-Ma'idah 5:54]]
+  - Bentuk ayat: `وَاسِعٌ`
+  - Makna pada ayat: Maha Luas
+  - Fungsi gramatikal: N – nominative masculine indefinite active participle ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite active participle ; اسم مرفوع`
+  - Sumber: [QAC 5:54:36](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A54%3A36%29)
 
 ## Pertanyaan terbuka
 

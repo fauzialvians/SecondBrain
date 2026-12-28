@@ -28,6 +28,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/يحلفون بالله ما - 9-74#Teks ayat|At-Tawbah 9:74]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وأورثنا القوم الذين - 7-137#Teks ayat|Al-A'raf 7:137]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وتمت كلمت ربك - 6-115#Teks ayat|Al-An'am 6:115]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أهل الكتاب لا - 4-171#Teks ayat|An-Nisa 4:171]]"
 cssclasses:
   - arabic-note
 ---
@@ -235,6 +236,15 @@ cssclasses:
   - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
   - Sumber: [QAC 6:115:2](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A115%3A2%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أهل الكتاب لا - 4-171#Teks ayat|An-Nisa 4:171]]
+  - Bentuk ayat: `وَكَلِمَتُهُ`
+  - Makna pada ayat: dan kalimatNya
+  - Fungsi gramatikal: REM – prefixed resumption particle ; N – nominative feminine noun ; PRON – 3rd person masculine singular possessive pronoun ; الواو استئنافية ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (segmen QAC REM), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; N – nominative feminine noun ; PRON – 3rd person masculine singular possessive pronoun ; الواو استئنافية ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 4:171:20](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A171%3A20%29)
 
 ## Pertanyaan terbuka
 

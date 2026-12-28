@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/069 Al-Haqqah/هلك عني سلطانيه - 69-29#Teks ayat|Al-Haqqah 69:29]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/ولقد جاءكم يوسف - 40-34#Teks ayat|Ghafir 40:34]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/إذ أنتم بالعدوة - 8-42#Teks ayat|Al-Anfal 8:42]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يستفتونك قل الله - 4-176#Teks ayat|An-Nisa 4:176]]"
 cssclasses:
   - arabic-note
 ---
@@ -56,6 +57,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 8:42:24](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A42%3A24%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يستفتونك قل الله - 4-176#Teks ayat|An-Nisa 4:176]]
+  - Bentuk ayat: `هَلَكَ`
+  - Makna pada ayat: binasa/meninggal
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 4:176:9](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A176%3A9%29)
 
 ## Pertanyaan terbuka
 

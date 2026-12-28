@@ -20,6 +20,14 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إذ قال الحواريون - 5-112#Teks ayat|Al-Ma'idah 5:112]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قال عيسى ابن - 5-114#Teks ayat|Al-Ma'idah 5:114]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذ قال الله - 5-116#Teks ayat|Al-Ma'idah 5:116]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وبكفرهم وقولهم على - 4-156#Teks ayat|An-Nisa 4:156]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وقولهم إنا قتلنا - 4-157#Teks ayat|An-Nisa 4:157]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أهل الكتاب لا - 4-171#Teks ayat|An-Nisa 4:171]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لقد كفر الذين - 5-17#Teks ayat|Al-Ma'idah 5:17]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وقفينا على آثارهم - 5-46#Teks ayat|Al-Ma'idah 5:46]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لقد كفر الذين - 5-72#Teks ayat|Al-Ma'idah 5:72]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ما المسيح ابن - 5-75#Teks ayat|Al-Ma'idah 5:75]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لعن الذين كفروا - 5-78#Teks ayat|Al-Ma'idah 5:78]]"
 cssclasses:
   - arabic-note
 ---
@@ -154,6 +162,76 @@ cssclasses:
   - Fungsi gramatikal: PN – genitive feminine proper noun → Maryam ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
   - Morfologi QAC: `PN – genitive feminine proper noun → Maryam ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
   - Sumber: [QAC 5:116:6](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A116%3A6%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وبكفرهم وقولهم على - 4-156#Teks ayat|An-Nisa 4:156]]
+  - Bentuk ayat: `مَرْيَمَ`
+  - Makna pada ayat: Maryam
+  - Fungsi gramatikal: PN – genitive feminine proper noun → Maryam ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive feminine proper noun → Maryam ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 4:156:4](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A156%3A4%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وقولهم إنا قتلنا - 4-157#Teks ayat|An-Nisa 4:157]]
+  - Bentuk ayat: `مَرْيَمَ`
+  - Makna pada ayat: Maryam
+  - Fungsi gramatikal: PN – genitive feminine proper noun → Maryam ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive feminine proper noun → Maryam ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 4:157:7](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A157%3A7%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أهل الكتاب لا - 4-171#Teks ayat|An-Nisa 4:171]]
+  - Bentuk ayat: `مَرْيَمَ`
+  - Makna pada ayat: Maryam
+  - Fungsi gramatikal: PN – genitive feminine proper noun → Maryam ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive feminine proper noun → Maryam ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 4:171:17](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A171%3A17%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أهل الكتاب لا - 4-171#Teks ayat|An-Nisa 4:171]]
+  - Bentuk ayat: `مَرْيَمَ`
+  - Makna pada ayat: Maryam
+  - Fungsi gramatikal: PN – genitive feminine proper noun → Maryam ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive feminine proper noun → Maryam ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 4:171:23](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A171%3A23%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/لقد كفر الذين - 5-17#Teks ayat|Al-Ma'idah 5:17]]
+  - Bentuk ayat: `مَرْيَمَ ۚ`
+  - Makna pada ayat: Maryam
+  - Fungsi gramatikal: PN – genitive feminine proper noun → Maryam ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive feminine proper noun → Maryam ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 5:17:10](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A17%3A10%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/لقد كفر الذين - 5-17#Teks ayat|Al-Ma'idah 5:17]]
+  - Bentuk ayat: `مَرْيَمَ`
+  - Makna pada ayat: Maryam
+  - Fungsi gramatikal: PN – genitive feminine proper noun → Maryam ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive feminine proper noun → Maryam ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 5:17:23](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A17%3A23%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وقفينا على آثارهم - 5-46#Teks ayat|Al-Ma'idah 5:46]]
+  - Bentuk ayat: `مَرْيَمَ`
+  - Makna pada ayat: Maryam
+  - Fungsi gramatikal: PN – genitive feminine proper noun → Maryam ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive feminine proper noun → Maryam ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 5:46:6](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A46%3A6%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/لقد كفر الذين - 5-72#Teks ayat|Al-Ma'idah 5:72]]
+  - Bentuk ayat: `مَرْيَمَ ۖ`
+  - Makna pada ayat: Maryam
+  - Fungsi gramatikal: PN – genitive feminine proper noun → Maryam ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive feminine proper noun → Maryam ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 5:72:10](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A72%3A10%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/ما المسيح ابن - 5-75#Teks ayat|Al-Ma'idah 5:75]]
+  - Bentuk ayat: `مَرْيَمَ`
+  - Makna pada ayat: Maryam
+  - Fungsi gramatikal: PN – genitive feminine proper noun → Maryam ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive feminine proper noun → Maryam ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 5:75:4](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A75%3A4%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/لعن الذين كفروا - 5-78#Teks ayat|Al-Ma'idah 5:78]]
+  - Bentuk ayat: `مَرْيَمَ ۚ`
+  - Makna pada ayat: Maryam
+  - Fungsi gramatikal: PN – genitive feminine proper noun → Maryam ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive feminine proper noun → Maryam ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 5:78:12](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A78%3A12%29)
 
 ## Pertanyaan terbuka
 

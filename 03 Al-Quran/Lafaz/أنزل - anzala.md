@@ -45,6 +45,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وما قدروا الله - 6-91#Teks ayat|Al-An'am 6:91]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ومن أظلم ممن - 6-93#Teks ayat|Al-An'am 6:93]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي أنزل - 6-99#Teks ayat|Al-An'am 6:99]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/لكن الله يشهد - 4-166#Teks ayat|An-Nisa 4:166]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إنا أنزلنا التوراة - 5-44#Teks ayat|Al-Ma'idah 5:44]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وكتبنا عليهم فيها - 5-45#Teks ayat|Al-Ma'idah 5:45]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وليحكم أهل الإنجيل - 5-47#Teks ayat|Al-Ma'idah 5:47]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وأنزلنا إليك الكتاب - 5-48#Teks ayat|Al-Ma'idah 5:48]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وأن احكم بينهم - 5-49#Teks ayat|Al-Ma'idah 5:49]]"
 cssclasses:
   - arabic-note
 ---
@@ -383,6 +389,71 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض`
   - Sumber: [QAC 6:99:3](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A99%3A3%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/لكن الله يشهد - 4-166#Teks ayat|An-Nisa 4:166]]
+  - Bentuk ayat: `أَنزَلَ`
+  - Makna pada ayat: Dia menurunkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض`
+  - Sumber: [QAC 4:166:5](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A166%3A5%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/لكن الله يشهد - 4-166#Teks ayat|An-Nisa 4:166]]
+  - Bentuk ayat: `أَنزَلَهُ`
+  - Makna pada ayat: Dia menurunkannya
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) perfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 4:166:7](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A166%3A7%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/إنا أنزلنا التوراة - 5-44#Teks ayat|Al-Ma'idah 5:44]]
+  - Bentuk ayat: `أَنزَلَ`
+  - Makna pada ayat: menurunkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض`
+  - Sumber: [QAC 5:44:37](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A44%3A37%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وكتبنا عليهم فيها - 5-45#Teks ayat|Al-Ma'idah 5:45]]
+  - Bentuk ayat: `أَنزَلَ`
+  - Makna pada ayat: menurunkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض`
+  - Sumber: [QAC 5:45:27](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A45%3A27%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وليحكم أهل الإنجيل - 5-47#Teks ayat|Al-Ma'idah 5:47]]
+  - Bentuk ayat: `أَنزَلَ`
+  - Makna pada ayat: menurunkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض`
+  - Sumber: [QAC 5:47:5](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A47%3A5%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وليحكم أهل الإنجيل - 5-47#Teks ayat|Al-Ma'idah 5:47]]
+  - Bentuk ayat: `أَنزَلَ`
+  - Makna pada ayat: menurunkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض`
+  - Sumber: [QAC 5:47:12](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A47%3A12%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وأنزلنا إليك الكتاب - 5-48#Teks ayat|Al-Ma'idah 5:48]]
+  - Bentuk ayat: `أَنزَلَ`
+  - Makna pada ayat: menurunkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض`
+  - Sumber: [QAC 5:48:16](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A48%3A16%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وأن احكم بينهم - 5-49#Teks ayat|Al-Ma'idah 5:49]]
+  - Bentuk ayat: `أَنزَلَ`
+  - Makna pada ayat: menurunkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض`
+  - Sumber: [QAC 5:49:5](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A49%3A5%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وأن احكم بينهم - 5-49#Teks ayat|Al-Ma'idah 5:49]]
+  - Bentuk ayat: `أَنزَلَ`
+  - Makna pada ayat: menurunkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض`
+  - Sumber: [QAC 5:49:16](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A49%3A16%29)
 
 ## Pertanyaan terbuka
 

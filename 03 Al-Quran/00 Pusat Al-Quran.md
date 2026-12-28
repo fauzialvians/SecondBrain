@@ -9,6 +9,10 @@
 
 ## Peta
 
+### Juz 6
+
+- [[03 Al-Quran/Surah/004 An-Nisa|4 An-Nisa]] (ayat 148–176) · [[03 Al-Quran/Surah/005 Al-Ma'idah|5 Al-Ma'idah]] (ayat 1–81)
+
 ### Juz 7
 
 - [[03 Al-Quran/Surah/005 Al-Ma'idah|5 Al-Ma'idah]] (ayat 82–120) · [[03 Al-Quran/Surah/006 Al-An'am|6 Al-An'am]] (ayat 1–110)

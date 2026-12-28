@@ -30,6 +30,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/ولو يعجل الله - 10-11#Teks ayat|Yunus 10:11]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/إن شر الدواب - 8-55#Teks ayat|Al-Anfal 8:55]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/إن شر الدواب - 8-22#Teks ayat|Al-Anfal 8:22]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قل هل أنبئكم - 5-60#Teks ayat|Al-Ma'idah 5:60]]"
 cssclasses:
   - arabic-note
 ---
@@ -251,6 +252,23 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine singular noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine singular noun ; اسم منصوب`
   - Sumber: [QAC 8:22:2](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A22%3A2%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/قل هل أنبئكم - 5-60#Teks ayat|Al-Ma'idah 5:60]]
+  - Bentuk ayat: `بِشَرٍّ`
+  - Makna pada ayat: dengan yang lebih buruk
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine singular indefinite noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine singular indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 5:60:4](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A60%3A4%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/قل هل أنبئكم - 5-60#Teks ayat|Al-Ma'idah 5:60]]
+  - Bentuk ayat: `شَرٌّ`
+  - Makna pada ayat: lebih buruk
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 5:60:22](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A60%3A22%29)
 
 ## Pertanyaan terbuka
 

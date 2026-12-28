@@ -7,6 +7,7 @@ meaning: "hari Sabtu"
 occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/إنما جعل السبت - 16-124#Teks ayat|An-Nahl 16:124]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/واسألهم عن القرية - 7-163#Teks ayat|Al-A'raf 7:163]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ورفعنا فوقهم الطور - 4-154#Teks ayat|An-Nisa 4:154]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive masculine noun → Sabbath ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 7:163:16](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A163%3A16%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ورفعنا فوقهم الطور - 4-154#Teks ayat|An-Nisa 4:154]]
+  - Bentuk ayat: `السَّبْتِ`
+  - Makna pada ayat: hari Sabtu
+  - Fungsi gramatikal: N – genitive masculine noun → Sabbath ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun → Sabbath ; اسم مجرور`
+  - Sumber: [QAC 4:154:15](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A154%3A15%29)
 
 ## Pertanyaan terbuka
 

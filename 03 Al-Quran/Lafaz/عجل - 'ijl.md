@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/ولقد جاءت رسلنا - 11-69#Teks ayat|Hud 11:69]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/واتخذ قوم موسى - 7-148#Teks ayat|Al-A'raf 7:148]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/إن الذين اتخذوا - 7-152#Teks ayat|Al-A'raf 7:152]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يسألك أهل الكتاب - 4-153#Teks ayat|An-Nisa 4:153]]"
 cssclasses:
   - arabic-note
 ---
@@ -78,6 +79,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine noun → Golden Calf ; اسم منصوب`
   - Sumber: [QAC 7:152:4](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A152%3A4%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يسألك أهل الكتاب - 4-153#Teks ayat|An-Nisa 4:153]]
+  - Bentuk ayat: `الْعِجْلَ`
+  - Makna pada ayat: anak sapi
+  - Fungsi gramatikal: N – accusative masculine noun → Golden Calf ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun → Golden Calf ; اسم منصوب`
+  - Sumber: [QAC 4:153:25](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A153%3A25%29)
 
 ## Pertanyaan terbuka
 

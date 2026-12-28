@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/أفمن شرح الله - 39-22#Teks ayat|Az-Zumar 39:22]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/يحلفون بالله ما - 9-74#Teks ayat|At-Tawbah 9:74]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/فمن يرد الله - 6-125#Teks ayat|Al-An'am 6:125]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/حرمت عليكم الميتة - 5-3#Teks ayat|Al-Ma'idah 5:3]]"
 cssclasses:
   - arabic-note
 ---
@@ -79,6 +80,14 @@ cssclasses:
   - Imbuhan: `لِ` (huruf jar prefiks), `لْ` (artikel penentu isim)
   - Morfologi QAC: `P – prefixed preposition lām ; PN – genitive masculine (form IV) verbal noun → Islam ; جار ومجرور`
   - Sumber: [QAC 6:125:8](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A125%3A8%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/حرمت عليكم الميتة - 5-3#Teks ayat|Al-Ma'idah 5:3]]
+  - Bentuk ayat: `الْإِسْلَامَ`
+  - Makna pada ayat: Islam
+  - Fungsi gramatikal: PN – accusative masculine (form IV) verbal noun → Islam ; اسم علم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `PN – accusative masculine (form IV) verbal noun → Islam ; اسم علم منصوب`
+  - Sumber: [QAC 5:3:49](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A3%3A49%29)
 
 ## Pertanyaan terbuka
 

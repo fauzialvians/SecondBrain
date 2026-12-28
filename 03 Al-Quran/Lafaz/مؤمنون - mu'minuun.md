@@ -32,6 +32,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/أولئك هم المؤمنون - 8-4#Teks ayat|Al-Anfal 8:4]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال الملأ الذين - 7-75#Teks ayat|Al-A'raf 7:75]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وكلوا مما رزقكم - 5-88#Teks ayat|Al-Ma'idah 5:88]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/لكن الراسخون في - 4-162#Teks ayat|An-Nisa 4:162]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-11#Teks ayat|Al-Ma'idah 5:11]]"
 cssclasses:
   - arabic-note
 ---
@@ -269,6 +271,30 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural (form IV) active participle ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural (form IV) active participle ; اسم مرفوع`
   - Sumber: [QAC 5:88:12](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A88%3A12%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/لكن الراسخون في - 4-162#Teks ayat|An-Nisa 4:162]]
+  - Bentuk ayat: `وَالْمُؤْمِنُونَ`
+  - Makna pada ayat: dan orang-orang mukmin
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural (form IV) active participle ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural (form IV) active participle ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 4:162:6](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A162%3A6%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/لكن الراسخون في - 4-162#Teks ayat|An-Nisa 4:162]]
+  - Bentuk ayat: `وَالْمُؤْمِنُونَ`
+  - Makna pada ayat: dan orang-orang yang beriman
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural (form IV) active participle ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural (form IV) active participle ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 4:162:19](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A162%3A19%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-11#Teks ayat|Al-Ma'idah 5:11]]
+  - Bentuk ayat: `الْمُؤْمِنُونَ`
+  - Makna pada ayat: orang-orang mukmin
+  - Fungsi gramatikal: N – nominative masculine plural (form IV) active participle ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural (form IV) active participle ; اسم مرفوع`
+  - Sumber: [QAC 5:11:23](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A11%3A23%29)
 
 ## Pertanyaan terbuka
 

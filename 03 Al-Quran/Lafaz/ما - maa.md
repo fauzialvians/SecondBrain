@@ -11,6 +11,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/اتبعوا ما أنزل - 7-3#Teks ayat|Al-A'raf 7:3]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولقد مكناكم في - 7-10#Teks ayat|Al-A'raf 7:10]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ليس على الذين - 5-93#Teks ayat|Al-Ma'idah 5:93]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/فبما نقضهم ميثاقهم - 4-155#Teks ayat|An-Nisa 4:155]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/فبما نقضهم ميثاقهم - 5-13#Teks ayat|Al-Ma'idah 5:13]]"
 cssclasses:
   - arabic-note
 ---
@@ -80,6 +82,22 @@ cssclasses:
   - Fungsi gramatikal: SUP – supplemental particle ; حرف زائد
   - Morfologi QAC: `SUP – supplemental particle ; حرف زائد`
   - Sumber: [QAC 5:93:11](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A93%3A11%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/فبما نقضهم ميثاقهم - 4-155#Teks ayat|An-Nisa 4:155]]
+  - Bentuk ayat: `فَبِمَا`
+  - Makna pada ayat: maka disebabkan
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; P – prefixed preposition bi ; SUP – supplemental particle ; الفاء عاطفة ; حرف جر ; حرف زائد
+  - Imbuhan: `فَ` (partikel penghubung prefiks), `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; P – prefixed preposition bi ; SUP – supplemental particle ; الفاء عاطفة ; حرف جر ; حرف زائد`
+  - Sumber: [QAC 4:155:1](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A155%3A1%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/فبما نقضهم ميثاقهم - 5-13#Teks ayat|Al-Ma'idah 5:13]]
+  - Bentuk ayat: `فَبِمَا`
+  - Makna pada ayat: maka dengan sebab
+  - Fungsi gramatikal: REM – prefixed resumption particle ; P – prefixed preposition bi ; SUP – supplemental particle ; الفاء استئنافية ; حرف جر ; حرف زائد
+  - Imbuhan: `فَ` (segmen QAC REM), `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; P – prefixed preposition bi ; SUP – supplemental particle ; الفاء استئنافية ; حرف جر ; حرف زائد`
+  - Sumber: [QAC 5:13:1](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A13%3A1%29)
 
 ## Pertanyaan terbuka
 

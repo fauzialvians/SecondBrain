@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "menginginkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/053 An-Najm/إن هي إلا - 53-23#Teks ayat|An-Najm 53:23]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لقد أخذنا ميثاق - 5-70#Teks ayat|Al-Ma'idah 5:70]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person feminine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person feminine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 53:23:19](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A23%3A19%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/لقد أخذنا ميثاق - 5-70#Teks ayat|Al-Ma'idah 5:70]]
+  - Bentuk ayat: `تَهْوَىٰ`
+  - Makna pada ayat: menginginkan
+  - Fungsi gramatikal: V – 3rd person feminine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 3rd person feminine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 5:70:14](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A70%3A14%29)
 
 ## Pertanyaan terbuka
 

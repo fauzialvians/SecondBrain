@@ -111,6 +111,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/من يصرف عنه - 6-16#Teks ayat|Al-An'am 6:16]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وعنده مفاتح الغيب - 6-59#Teks ayat|Al-An'am 6:59]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وإذ قال إبراهيم - 6-74#Teks ayat|Al-An'am 6:74]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يسألك أهل الكتاب - 4-153#Teks ayat|An-Nisa 4:153]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الناس قد - 4-174#Teks ayat|An-Nisa 4:174]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أهل الكتاب قد - 5-15#Teks ayat|Al-Ma'idah 5:15]]"
 cssclasses:
   - arabic-note
 ---
@@ -986,6 +989,30 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – genitive masculine indefinite (form IV) active participle ; صفة مجرورة`
   - Sumber: [QAC 6:74:14](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A74%3A14%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يسألك أهل الكتاب - 4-153#Teks ayat|An-Nisa 4:153]]
+  - Bentuk ayat: `مُّبِينًا`
+  - Makna pada ayat: nyata
+  - Fungsi gramatikal: ADJ – accusative masculine indefinite (form IV) active participle ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine indefinite (form IV) active participle ; صفة منصوبة`
+  - Sumber: [QAC 4:153:37](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A153%3A37%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الناس قد - 4-174#Teks ayat|An-Nisa 4:174]]
+  - Bentuk ayat: `مُّبِينًا`
+  - Makna pada ayat: terang
+  - Fungsi gramatikal: ADJ – accusative masculine indefinite (form IV) active participle ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine indefinite (form IV) active participle ; صفة منصوبة`
+  - Sumber: [QAC 4:174:11](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A174%3A11%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أهل الكتاب قد - 5-15#Teks ayat|Al-Ma'idah 5:15]]
+  - Bentuk ayat: `مُّبِينٌ`
+  - Makna pada ayat: terang/nyata
+  - Fungsi gramatikal: ADJ – nominative masculine indefinite (form IV) active participle ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine indefinite (form IV) active participle ; صفة مرفوعة`
+  - Sumber: [QAC 5:15:23](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A15%3A23%29)
 
 ## Pertanyaan terbuka
 

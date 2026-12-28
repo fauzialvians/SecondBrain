@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "jalan"
 occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/أولئك الذين يدعون - 17-57#Teks ayat|Al-Isra 17:57]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-35#Teks ayat|Al-Ma'idah 5:35]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
   - Sumber: [QAC 17:57:7](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A57%3A7%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-35#Teks ayat|Al-Ma'idah 5:35]]
+  - Bentuk ayat: `الْوَسِيلَةَ`
+  - Makna pada ayat: jalan yang mendekatkan
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 5:35:8](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A35%3A8%29)
 
 ## Pertanyaan terbuka
 

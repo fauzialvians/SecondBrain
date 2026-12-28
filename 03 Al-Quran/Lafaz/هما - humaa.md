@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/إلا تنصروه فقد - 9-40#Teks ayat|At-Tawbah 9:40]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فوسوس لهما الشيطان - 7-20#Teks ayat|Al-A'raf 7:20]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فدلاهما بغرور فلما - 7-22#Teks ayat|Al-A'raf 7:22]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يستفتونك قل الله - 4-176#Teks ayat|An-Nisa 4:176]]"
 cssclasses:
   - arabic-note
 ---
@@ -145,6 +146,14 @@ cssclasses:
   - Imbuhan: `لَ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person dual personal pronoun ; جار ومجرور`
   - Sumber: [QAC 7:22:7](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A22%3A7%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يستفتونك قل الله - 4-176#Teks ayat|An-Nisa 4:176]]
+  - Bentuk ayat: `فَلَهُمَا`
+  - Makna pada ayat: maka bagi keduanya
+  - Fungsi gramatikal: RSLT – prefixed result particle ; P – prefixed preposition lām ; PRON – 3rd person dual personal pronoun ; الفاء واقعة في جواب الشرط ; جار ومجرور
+  - Imbuhan: `فَ` (segmen QAC RSLT), `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `RSLT – prefixed result particle ; P – prefixed preposition lām ; PRON – 3rd person dual personal pronoun ; الفاء واقعة في جواب الشرط ; جار ومجرور`
+  - Sumber: [QAC 4:176:29](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A176%3A29%29)
 
 ## Pertanyaan terbuka
 

@@ -19,6 +19,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/ودخل معه السجن - 12-36#Teks ayat|Yusuf 12:36]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/يا صاحبي السجن أما - 12-41#Teks ayat|Yusuf 12:41]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/وآخرون اعترفوا بذنوبهم - 9-102#Teks ayat|At-Tawbah 9:102]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/واتل عليهم نبأ - 5-27#Teks ayat|Al-Ma'idah 5:27]]"
 cssclasses:
   - arabic-note
 ---
@@ -148,6 +149,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine singular noun ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 9:102:7](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A102%3A7%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/واتل عليهم نبأ - 5-27#Teks ayat|Al-Ma'idah 5:27]]
+  - Bentuk ayat: `الْآخَرِ`
+  - Makna pada ayat: yang lain
+  - Fungsi gramatikal: N – genitive masculine singular noun → Cain ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine singular noun → Cain ; اسم مجرور`
+  - Sumber: [QAC 5:27:16](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A27%3A16%29)
 
 ## Pertanyaan terbuka
 

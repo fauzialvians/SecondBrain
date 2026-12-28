@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "diterima"
 occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/قل أنفقوا طوعا - 9-53#Teks ayat|At-Tawbah 9:53]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/واتل عليهم نبأ - 5-27#Teks ayat|Al-Ma'idah 5:27]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form V) passive imperfect verb, subjunctive mood ; فعل مضارع مبني للمجهول منصوب
   - Morfologi QAC: `V – 3rd person masculine singular (form V) passive imperfect verb, subjunctive mood ; فعل مضارع مبني للمجهول منصوب`
   - Sumber: [QAC 9:53:7](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A53%3A7%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/واتل عليهم نبأ - 5-27#Teks ayat|Al-Ma'idah 5:27]]
+  - Bentuk ayat: `يُتَقَبَّلْ`
+  - Makna pada ayat: diterima
+  - Fungsi gramatikal: V – 3rd person masculine singular (form V) passive imperfect verb, jussive mood ; فعل مضارع مبني للمجهول مجزوم
+  - Morfologi QAC: `V – 3rd person masculine singular (form V) passive imperfect verb, jussive mood ; فعل مضارع مبني للمجهول مجزوم`
+  - Sumber: [QAC 5:27:14](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A27%3A14%29)
 
 ## Pertanyaan terbuka
 

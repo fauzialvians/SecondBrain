@@ -13,6 +13,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فألقوا حبالهم وعصيهم - 26-44#Teks ayat|Ash-Shu'ara 26:44]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/بل متعنا هؤلاء - 21-44#Teks ayat|Al-Anbiya 21:44]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وجاء السحرة فرعون - 7-113#Teks ayat|Al-A'raf 7:113]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قال رجلان من - 5-23#Teks ayat|Al-Ma'idah 5:23]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ومن يتول الله - 5-56#Teks ayat|Al-Ma'idah 5:56]]"
 cssclasses:
   - arabic-note
 ---
@@ -103,6 +105,21 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
   - Sumber: [QAC 7:113:11](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A113%3A11%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/قال رجلان من - 5-23#Teks ayat|Al-Ma'idah 5:23]]
+  - Bentuk ayat: `غَالِبُونَ ۚ`
+  - Makna pada ayat: orang-orang yang mengalahkan/menang
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 5:23:15](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A23%3A15%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/ومن يتول الله - 5-56#Teks ayat|Al-Ma'idah 5:56]]
+  - Bentuk ayat: `الْغَالِبُونَ`
+  - Makna pada ayat: orang-orang yang menang
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 5:56:11](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A56%3A11%29)
 
 ## Pertanyaan terbuka
 

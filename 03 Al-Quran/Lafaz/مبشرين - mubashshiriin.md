@@ -7,6 +7,7 @@ meaning: "para pembawa kabar gembira"
 occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وما نرسل المرسلين - 18-56#Teks ayat|Al-Kahf 18:56]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وما نرسل المرسلين - 6-48#Teks ayat|Al-An'am 6:48]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/رسلا مبشرين ومنذرين - 4-165#Teks ayat|An-Nisa 4:165]]"
 cssclasses:
   - arabic-note
 ---
@@ -47,6 +48,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural (form II) active participle ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural (form II) active participle ; اسم منصوب`
   - Sumber: [QAC 6:48:5](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A48%3A5%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/رسلا مبشرين ومنذرين - 4-165#Teks ayat|An-Nisa 4:165]]
+  - Bentuk ayat: `مُّبَشِّرِينَ`
+  - Makna pada ayat: pembawa berita gembira
+  - Fungsi gramatikal: N – accusative masculine plural (form II) active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural (form II) active participle ; اسم منصوب`
+  - Sumber: [QAC 4:165:2](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A165%3A2%29)
 
 ## Pertanyaan terbuka
 

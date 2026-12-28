@@ -61,6 +61,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يوم يجمع الله - 5-109#Teks ayat|Al-Ma'idah 5:109]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ومنهم من يستمع - 6-25#Teks ayat|Al-An'am 6:25]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي خلق - 6-73#Teks ayat|Al-An'am 6:73]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ويقول الذين آمنوا - 5-53#Teks ayat|Al-Ma'idah 5:53]]"
 cssclasses:
   - arabic-note
 ---
@@ -513,6 +514,14 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 6:73:8](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A73%3A8%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/ويقول الذين آمنوا - 5-53#Teks ayat|Al-Ma'idah 5:53]]
+  - Bentuk ayat: `وَيَقُولُ`
+  - Makna pada ayat: dan akan mengatakan
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular imperfect verb ; الواو استئنافية ; فعل مضارع
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular imperfect verb ; الواو استئنافية ; فعل مضارع`
+  - Sumber: [QAC 5:53:1](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A53%3A1%29)
 
 ## Pertanyaan terbuka
 

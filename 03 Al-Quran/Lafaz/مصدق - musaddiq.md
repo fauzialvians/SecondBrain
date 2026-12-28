@@ -10,6 +10,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/قالوا يا قومنا إنا - 46-30#Teks ayat|Al-Ahqaf 46:30]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/والذي أوحينا إليك - 35-31#Teks ayat|Fatir 35:31]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وهذا كتاب أنزلناه - 6-92#Teks ayat|Al-An'am 6:92]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وقفينا على آثارهم - 5-46#Teks ayat|Al-Ma'idah 5:46]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وأنزلنا إليك الكتاب - 5-48#Teks ayat|Al-Ma'idah 5:48]]"
 cssclasses:
   - arabic-note
 ---
@@ -76,6 +78,31 @@ cssclasses:
   - Fungsi gramatikal: ADJ – nominative masculine (form II) active participle ; صفة مرفوعة
   - Morfologi QAC: `ADJ – nominative masculine (form II) active participle ; صفة مرفوعة`
   - Sumber: [QAC 6:92:5](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A92%3A5%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وقفينا على آثارهم - 5-46#Teks ayat|Al-Ma'idah 5:46]]
+  - Bentuk ayat: `مُصَدِّقًا`
+  - Makna pada ayat: yang membenarkan
+  - Fungsi gramatikal: N – accusative masculine indefinite (form II) active participle ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite (form II) active participle ; اسم منصوب`
+  - Sumber: [QAC 5:46:7](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A46%3A7%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وقفينا على آثارهم - 5-46#Teks ayat|Al-Ma'idah 5:46]]
+  - Bentuk ayat: `وَمُصَدِّقًا`
+  - Makna pada ayat: dan yang membenarkan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite (form II) active participle ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite (form II) active participle ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 5:46:18](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A46%3A18%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وأنزلنا إليك الكتاب - 5-48#Teks ayat|Al-Ma'idah 5:48]]
+  - Bentuk ayat: `مُصَدِّقًا`
+  - Makna pada ayat: yang membenarkan
+  - Fungsi gramatikal: N – accusative masculine indefinite (form II) active participle ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite (form II) active participle ; اسم منصوب`
+  - Sumber: [QAC 5:48:5](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A48%3A5%29)
 
 ## Pertanyaan terbuka
 

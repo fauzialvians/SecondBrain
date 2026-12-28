@@ -21,6 +21,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/أولئك مأواهم النار - 10-8#Teks ayat|Yunus 10:8]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها النبي جاهد - 9-73#Teks ayat|At-Tawbah 9:73]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/ومن يولهم يومئذ - 8-16#Teks ayat|Al-Anfal 8:16]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لقد كفر الذين - 5-72#Teks ayat|Al-Ma'idah 5:72]]"
 cssclasses:
   - arabic-note
 ---
@@ -188,6 +189,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `REM – prefixed resumption particle ; N – nominative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; الواو استئنافية ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 8:16:17](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A16%3A17%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/لقد كفر الذين - 5-72#Teks ayat|Al-Ma'idah 5:72]]
+  - Bentuk ayat: `وَمَأْوَاهُ`
+  - Makna pada ayat: dan tempatnya
+  - Fungsi gramatikal: CIRC – prefixed circumstantial particle ; N – nominative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; الواو حالية ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (segmen QAC CIRC), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CIRC – prefixed circumstantial particle ; N – nominative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; الواو حالية ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 5:72:28](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A72%3A28%29)
 
 ## Pertanyaan terbuka
 

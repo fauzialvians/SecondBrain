@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فأخذتهم الرجفة فأصبحوا - 7-91#Teks ayat|Al-A'raf 7:91]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فأخذتهم الرجفة فأصبحوا - 7-78#Teks ayat|Al-A'raf 7:78]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قد سألها قوم - 5-102#Teks ayat|Al-Ma'idah 5:102]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ويقول الذين آمنوا - 5-53#Teks ayat|Al-Ma'idah 5:53]]"
 cssclasses:
   - arabic-note
 ---
@@ -113,6 +114,14 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض من اخوات «كان» والواو ضمير متصل في محل رفع اسم «اصبح»`
   - Sumber: [QAC 5:102:7](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A102%3A7%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/ويقول الذين آمنوا - 5-53#Teks ayat|Al-Ma'idah 5:53]]
+  - Bentuk ayat: `فَأَصْبَحُوا`
+  - Makna pada ayat: maka mereka menjadi
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; الفاء عاطفة ; فعل ماض من اخوات «كان» والواو ضمير متصل في محل رفع اسم «اصبح»
+  - Imbuhan: `فَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; الفاء عاطفة ; فعل ماض من اخوات «كان» والواو ضمير متصل في محل رفع اسم «اصبح»`
+  - Sumber: [QAC 5:53:14](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A53%3A14%29)
 
 ## Pertanyaan terbuka
 

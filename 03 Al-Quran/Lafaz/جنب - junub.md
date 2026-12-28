@@ -3,9 +3,10 @@ type: quran-lexeme
 lemma: "جُنُب"
 root: "[[03 Al-Quran/Akar Kata/Referensi/جنب|جنب]]"
 part_of_speech: "isim (QAC POS N)"
-meaning: "jauh"
+meaning: "jauh; junub"
 occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وقالت لأخته قصيه - 28-11#Teks ayat|Al-Qasas 28:11]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-6#Teks ayat|Al-Ma'idah 5:6]]"
 cssclasses:
   - arabic-note
 ---
@@ -16,7 +17,7 @@ cssclasses:
 > **Lafaz:** جُنُب
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/جنب|جنب]]
 > **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
-> **Arti ringkas:** jauh
+> **Arti ringkas:** jauh; junub
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -40,6 +41,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine singular indefinite noun ; اسم مجرور`
   - Sumber: [QAC 28:11:7](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A11%3A7%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-6#Teks ayat|Al-Ma'idah 5:6]]
+  - Bentuk ayat: `جُنُبًا`
+  - Makna pada ayat: berjunub
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 5:6:20](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A6%3A20%29)
 
 ## Pertanyaan terbuka
 

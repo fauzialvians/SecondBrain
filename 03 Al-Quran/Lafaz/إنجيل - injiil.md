@@ -10,6 +10,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/إن الله اشترى - 9-111#Teks ayat|At-Tawbah 9:111]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/الذين يتبعون الرسول - 7-157#Teks ayat|Al-A'raf 7:157]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إذ قال الله - 5-110#Teks ayat|Al-Ma'idah 5:110]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وقفينا على آثارهم - 5-46#Teks ayat|Al-Ma'idah 5:46]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وليحكم أهل الإنجيل - 5-47#Teks ayat|Al-Ma'idah 5:47]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ولو أنهم أقاموا - 5-66#Teks ayat|Al-Ma'idah 5:66]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قل يا أهل الكتاب - 5-68#Teks ayat|Al-Ma'idah 5:68]]"
 cssclasses:
   - arabic-note
 ---
@@ -77,6 +81,38 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – accusative proper noun → Injeel ; الواو عاطفة ; اسم علم منصوب`
   - Sumber: [QAC 5:110:26](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A110%3A26%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وقفينا على آثارهم - 5-46#Teks ayat|Al-Ma'idah 5:46]]
+  - Bentuk ayat: `الْإِنجِيلَ`
+  - Makna pada ayat: Injil
+  - Fungsi gramatikal: PN – accusative proper noun → Injeel ; اسم علم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `PN – accusative proper noun → Injeel ; اسم علم منصوب`
+  - Sumber: [QAC 5:46:14](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A46%3A14%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وليحكم أهل الإنجيل - 5-47#Teks ayat|Al-Ma'idah 5:47]]
+  - Bentuk ayat: `الْإِنجِيلِ`
+  - Makna pada ayat: Injil
+  - Fungsi gramatikal: PN – genitive proper noun → Injeel ; اسم علم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `PN – genitive proper noun → Injeel ; اسم علم مجرور`
+  - Sumber: [QAC 5:47:3](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A47%3A3%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/ولو أنهم أقاموا - 5-66#Teks ayat|Al-Ma'idah 5:66]]
+  - Bentuk ayat: `وَالْإِنجِيلَ`
+  - Makna pada ayat: dan Injil
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – accusative proper noun → Injeel ; الواو عاطفة ; اسم علم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – accusative proper noun → Injeel ; الواو عاطفة ; اسم علم منصوب`
+  - Sumber: [QAC 5:66:5](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A66%3A5%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/قل يا أهل الكتاب - 5-68#Teks ayat|Al-Ma'idah 5:68]]
+  - Bentuk ayat: `وَالْإِنجِيلَ`
+  - Makna pada ayat: dan Injil
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – accusative proper noun → Injeel ; الواو عاطفة ; اسم علم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – accusative proper noun → Injeel ; الواو عاطفة ; اسم علم منصوب`
+  - Sumber: [QAC 5:68:10](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A68%3A10%29)
 
 ## Pertanyaan terbuka
 

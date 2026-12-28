@@ -40,6 +40,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/أهؤلاء الذين أقسمتم - 7-49#Teks ayat|Al-A'raf 7:49]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وكذلك فتنا بعضهم - 6-53#Teks ayat|Al-An'am 6:53]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/أولئك الذين آتيناهم - 6-89#Teks ayat|Al-An'am 6:89]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ويقول الذين آمنوا - 5-53#Teks ayat|Al-Ma'idah 5:53]]"
 cssclasses:
   - arabic-note
 ---
@@ -323,6 +324,14 @@ cssclasses:
   - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
   - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
   - Sumber: [QAC 6:89:10](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A89%3A10%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/ويقول الذين آمنوا - 5-53#Teks ayat|Al-Ma'idah 5:53]]
+  - Bentuk ayat: `أَهَٰؤُلَاءِ`
+  - Makna pada ayat: inikah
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; DEM – plural demonstrative pronoun ; الهمزة همزة استفهام ; اسم اشارة
+  - Imbuhan: `أَ` (segmen QAC INTG)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; DEM – plural demonstrative pronoun ; الهمزة همزة استفهام ; اسم اشارة`
+  - Sumber: [QAC 5:53:4](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A53%3A4%29)
 
 ## Pertanyaan terbuka
 

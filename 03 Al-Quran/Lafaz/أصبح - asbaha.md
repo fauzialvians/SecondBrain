@@ -11,6 +11,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وأصبح الذين تمنوا - 28-82#Teks ayat|Al-Qasas 28:82]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وأحيط بثمره فأصبح - 18-42#Teks ayat|Al-Kahf 18:42]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/واضرب لهم مثل - 18-45#Teks ayat|Al-Kahf 18:45]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/فطوعت له نفسه - 5-30#Teks ayat|Al-Ma'idah 5:30]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/فبعث الله غرابا - 5-31#Teks ayat|Al-Ma'idah 5:31]]"
 cssclasses:
   - arabic-note
 ---
@@ -85,6 +87,22 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular (form IV) perfect verb ; الفاء استئنافية ; فعل ماض من اخوات «كان»`
   - Sumber: [QAC 18:45:14](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A45%3A14%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/فطوعت له نفسه - 5-30#Teks ayat|Al-Ma'idah 5:30]]
+  - Bentuk ayat: `فَأَصْبَحَ`
+  - Makna pada ayat: maka jadilah ia
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular (form IV) perfect verb ; الفاء عاطفة ; فعل ماض من اخوات «كان»
+  - Imbuhan: `فَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular (form IV) perfect verb ; الفاء عاطفة ; فعل ماض من اخوات «كان»`
+  - Sumber: [QAC 5:30:7](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A30%3A7%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/فبعث الله غرابا - 5-31#Teks ayat|Al-Ma'idah 5:31]]
+  - Bentuk ayat: `فَأَصْبَحَ`
+  - Makna pada ayat: maka jadilah ia
+  - Fungsi gramatikal: CAUS – prefixed particle of cause ; V – 3rd person masculine singular (form IV) perfect verb ; الفاء سببية ; فعل ماض من اخوات «كان»
+  - Imbuhan: `فَ` (segmen QAC CAUS)
+  - Morfologi QAC: `CAUS – prefixed particle of cause ; V – 3rd person masculine singular (form IV) perfect verb ; الفاء سببية ; فعل ماض من اخوات «كان»`
+  - Sumber: [QAC 5:31:23](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A31%3A23%29)
 
 ## Pertanyaan terbuka
 

@@ -19,6 +19,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/وما لهم ألا - 8-34#Teks ayat|Al-Anfal 8:34]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قل أمر ربي - 7-29#Teks ayat|Al-A'raf 7:29]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/يا بني آدم خذوا - 7-31#Teks ayat|Al-A'raf 7:31]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-2#Teks ayat|Al-Ma'idah 5:2]]"
 cssclasses:
   - arabic-note
 ---
@@ -166,6 +167,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun → Mosque ; اسم مجرور`
   - Sumber: [QAC 7:31:7](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A31%3A7%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-2#Teks ayat|Al-Ma'idah 5:2]]
+  - Bentuk ayat: `الْمَسْجِدِ`
+  - Makna pada ayat: Masjidil
+  - Fungsi gramatikal: N – genitive masculine noun → Masjid al-Haram ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun → Masjid al-Haram ; اسم مجرور`
+  - Sumber: [QAC 5:2:34](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A2%3A34%29)
 
 ## Pertanyaan terbuka
 

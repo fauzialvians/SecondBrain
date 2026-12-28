@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "kera (jamak)"
 occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فلما عتوا عن - 7-166#Teks ayat|Al-A'raf 7:166]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قل هل أنبئكم - 5-60#Teks ayat|Al-Ma'idah 5:60]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine plural indefinite noun → Ape ; اسم منصوب`
   - Sumber: [QAC 7:166:10](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A166%3A10%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/قل هل أنبئكم - 5-60#Teks ayat|Al-Ma'idah 5:60]]
+  - Bentuk ayat: `الْقِرَدَةَ`
+  - Makna pada ayat: kera
+  - Fungsi gramatikal: N – accusative masculine plural noun → Ape ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural noun → Ape ; اسم منصوب`
+  - Sumber: [QAC 5:60:17](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A60%3A17%29)
 
 ## Pertanyaan terbuka
 

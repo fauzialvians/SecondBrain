@@ -17,6 +17,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قال عيسى ابن - 5-114#Teks ayat|Al-Ma'idah 5:114]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذ قال الله - 5-116#Teks ayat|Al-Ma'idah 5:116]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وزكريا ويحيى وعيسى - 6-85#Teks ayat|Al-An'am 6:85]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وقولهم إنا قتلنا - 4-157#Teks ayat|An-Nisa 4:157]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إنا أوحينا إليك - 4-163#Teks ayat|An-Nisa 4:163]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أهل الكتاب لا - 4-171#Teks ayat|An-Nisa 4:171]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وقفينا على آثارهم - 5-46#Teks ayat|Al-Ma'idah 5:46]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لعن الذين كفروا - 5-78#Teks ayat|Al-Ma'idah 5:78]]"
 cssclasses:
   - arabic-note
 ---
@@ -135,6 +140,44 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – accusative proper noun → Jesus ; الواو عاطفة ; اسم علم منصوب`
   - Sumber: [QAC 6:85:3](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A85%3A3%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وقولهم إنا قتلنا - 4-157#Teks ayat|An-Nisa 4:157]]
+  - Bentuk ayat: `عِيسَى`
+  - Makna pada ayat: Isa
+  - Fungsi gramatikal: PN – accusative proper noun → Jesus ; اسم علم منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Jesus ; اسم علم منصوب`
+  - Sumber: [QAC 4:157:5](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A157%3A5%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إنا أوحينا إليك - 4-163#Teks ayat|An-Nisa 4:163]]
+  - Bentuk ayat: `وَعِيسَىٰ`
+  - Makna pada ayat: dan Isa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – genitive proper noun → Jesus ; الواو عاطفة ; اسم علم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – genitive proper noun → Jesus ; الواو عاطفة ; اسم علم مجرور`
+  - Sumber: [QAC 4:163:18](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A163%3A18%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أهل الكتاب لا - 4-171#Teks ayat|An-Nisa 4:171]]
+  - Bentuk ayat: `عِيسَى`
+  - Makna pada ayat: Isa
+  - Fungsi gramatikal: PN – nominative proper noun → Jesus ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Jesus ; اسم علم مرفوع`
+  - Sumber: [QAC 4:171:15](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A171%3A15%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وقفينا على آثارهم - 5-46#Teks ayat|Al-Ma'idah 5:46]]
+  - Bentuk ayat: `بِعِيسَى`
+  - Makna pada ayat: dengan Isa
+  - Fungsi gramatikal: P – prefixed preposition bi ; PN – genitive proper noun → Jesus ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PN – genitive proper noun → Jesus ; جار ومجرور`
+  - Sumber: [QAC 5:46:4](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A46%3A4%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/لعن الذين كفروا - 5-78#Teks ayat|Al-Ma'idah 5:78]]
+  - Bentuk ayat: `وَعِيسَى`
+  - Makna pada ayat: dan Isa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – genitive proper noun → Jesus ; الواو عاطفة ; اسم علم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – genitive proper noun → Jesus ; الواو عاطفة ; اسم علم مجرور`
+  - Sumber: [QAC 5:78:10](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A78%3A10%29)
 
 ## Pertanyaan terbuka
 

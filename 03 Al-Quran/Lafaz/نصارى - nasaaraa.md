@@ -8,6 +8,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/إن الذين آمنوا - 22-17#Teks ayat|Al-Hajj 22:17]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/وقالت اليهود عزير - 9-30#Teks ayat|At-Tawbah 9:30]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لتجدن أشد الناس - 5-82#Teks ayat|Al-Ma'idah 5:82]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ومن الذين قالوا - 5-14#Teks ayat|Al-Ma'idah 5:14]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وقالت اليهود والنصارى - 5-18#Teks ayat|Al-Ma'idah 5:18]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-51#Teks ayat|Al-Ma'idah 5:51]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إن الذين آمنوا - 5-69#Teks ayat|Al-Ma'idah 5:69]]"
 cssclasses:
   - arabic-note
 ---
@@ -57,6 +61,37 @@ cssclasses:
   - Fungsi gramatikal: PN – nominative plural proper noun → Christianity ; اسم علم مرفوع
   - Morfologi QAC: `PN – nominative plural proper noun → Christianity ; اسم علم مرفوع`
   - Sumber: [QAC 5:82:18](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A82%3A18%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/ومن الذين قالوا - 5-14#Teks ayat|Al-Ma'idah 5:14]]
+  - Bentuk ayat: `نَصَارَىٰ`
+  - Makna pada ayat: orang-orang Nasrani
+  - Fungsi gramatikal: PN – nominative plural proper noun → Christianity ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative plural proper noun → Christianity ; اسم علم مرفوع`
+  - Sumber: [QAC 5:14:5](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A14%3A5%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وقالت اليهود والنصارى - 5-18#Teks ayat|Al-Ma'idah 5:18]]
+  - Bentuk ayat: `وَالنَّصَارَىٰ`
+  - Makna pada ayat: dan orang-orang Nasrani
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – nominative plural proper noun → Christianity ; الواو عاطفة ; اسم علم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – nominative plural proper noun → Christianity ; الواو عاطفة ; اسم علم مرفوع`
+  - Sumber: [QAC 5:18:3](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A18%3A3%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-51#Teks ayat|Al-Ma'idah 5:51]]
+  - Bentuk ayat: `وَالنَّصَارَىٰ`
+  - Makna pada ayat: dan orang-orang Nasrani
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – accusative plural proper noun → Christianity ; الواو عاطفة ; اسم علم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – accusative plural proper noun → Christianity ; الواو عاطفة ; اسم علم منصوب`
+  - Sumber: [QAC 5:51:7](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A51%3A7%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/إن الذين آمنوا - 5-69#Teks ayat|Al-Ma'idah 5:69]]
+  - Bentuk ayat: `وَالنَّصَارَىٰ`
+  - Makna pada ayat: dan Nasrani
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – nominative plural proper noun → Christianity ; الواو عاطفة ; اسم علم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – nominative plural proper noun → Christianity ; الواو عاطفة ; اسم علم مرفوع`
+  - Sumber: [QAC 5:69:7](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A69%3A7%29)
 
 ## Pertanyaan terbuka
 

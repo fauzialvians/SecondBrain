@@ -31,6 +31,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قل إني على - 6-57#Teks ayat|Al-An'am 6:57]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ثم ردوا إلى - 6-62#Teks ayat|Al-An'am 6:62]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/أولئك الذين آتيناهم - 6-89#Teks ayat|Al-An'am 6:89]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وكيف يحكمونك وعندهم - 5-43#Teks ayat|Al-Ma'idah 5:43]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/أفحكم الجاهلية يبغون - 5-50#Teks ayat|Al-Ma'idah 5:50]]"
 cssclasses:
   - arabic-note
 ---
@@ -270,6 +272,29 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 6:89:5](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A89%3A5%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وكيف يحكمونك وعندهم - 5-43#Teks ayat|Al-Ma'idah 5:43]]
+  - Bentuk ayat: `حُكْمُ`
+  - Makna pada ayat: hukum-hukum
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 5:43:6](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A43%3A6%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/أفحكم الجاهلية يبغون - 5-50#Teks ayat|Al-Ma'idah 5:50]]
+  - Bentuk ayat: `أَفَحُكْمَ`
+  - Makna pada ayat: apakah hukum
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; N – accusative masculine noun ; الهمزة همزة استفهام ; الفاء زائدة ; اسم منصوب
+  - Imbuhan: `أَ` (segmen QAC INTG), `فَ` (segmen QAC SUP)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; N – accusative masculine noun ; الهمزة همزة استفهام ; الفاء زائدة ; اسم منصوب`
+  - Sumber: [QAC 5:50:1](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A50%3A1%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/أفحكم الجاهلية يبغون - 5-50#Teks ayat|Al-Ma'idah 5:50]]
+  - Bentuk ayat: `حُكْمًا`
+  - Makna pada ayat: hukumNya
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 5:50:8](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A50%3A8%29)
 
 ## Pertanyaan terbuka
 

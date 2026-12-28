@@ -31,6 +31,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/يسألونك عن الساعة - 7-187#Teks ayat|Al-A'raf 7:187]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/يجادلونك في الحق - 8-6#Teks ayat|Al-Anfal 8:6]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/فمن يرد الله - 6-125#Teks ayat|Al-An'am 6:125]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/من أجل ذلك - 5-32#Teks ayat|Al-Ma'idah 5:32]]"
 cssclasses:
   - arabic-note
 ---
@@ -283,6 +284,22 @@ cssclasses:
   - Fungsi gramatikal: ACC – accusative particle ; PREV – preventive particle mā ; كافة ومكفوفة
   - Morfologi QAC: `ACC – accusative particle ; PREV – preventive particle mā ; كافة ومكفوفة`
   - Sumber: [QAC 6:125:17](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A125%3A17%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/من أجل ذلك - 5-32#Teks ayat|Al-Ma'idah 5:32]]
+  - Bentuk ayat: `فَكَأَنَّمَا`
+  - Makna pada ayat: maka seakan-akan
+  - Fungsi gramatikal: RSLT – prefixed result particle ; ACC – accusative particle ; PREV – preventive particle mā ; الفاء واقعة في جواب الشرط ; كافة ومكفوفة
+  - Imbuhan: `فَ` (segmen QAC RSLT)
+  - Morfologi QAC: `RSLT – prefixed result particle ; ACC – accusative particle ; PREV – preventive particle mā ; الفاء واقعة في جواب الشرط ; كافة ومكفوفة`
+  - Sumber: [QAC 5:32:18](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A32%3A18%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/من أجل ذلك - 5-32#Teks ayat|Al-Ma'idah 5:32]]
+  - Bentuk ayat: `فَكَأَنَّمَا`
+  - Makna pada ayat: maka seakan-akan
+  - Fungsi gramatikal: RSLT – prefixed result particle ; ACC – accusative particle ; PREV – preventive particle mā ; الفاء واقعة في جواب الشرط ; كافة ومكفوفة
+  - Imbuhan: `فَ` (segmen QAC RSLT)
+  - Morfologi QAC: `RSLT – prefixed result particle ; ACC – accusative particle ; PREV – preventive particle mā ; الفاء واقعة في جواب الشرط ; كافة ومكفوفة`
+  - Sumber: [QAC 5:32:24](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A32%3A24%29)
 
 ## Pertanyaan terbuka
 

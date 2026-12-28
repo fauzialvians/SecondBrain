@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kamu menurunkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/أو يكون لك - 17-93#Teks ayat|Al-Isra 17:93]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يسألك أهل الكتاب - 4-153#Teks ayat|An-Nisa 4:153]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,13 @@ cssclasses:
   - Fungsi gramatikal: V – 2nd person masculine singular (form II) imperfect verb, subjunctive mood ; فعل مضارع منصوب
   - Morfologi QAC: `V – 2nd person masculine singular (form II) imperfect verb, subjunctive mood ; فعل مضارع منصوب`
   - Sumber: [QAC 17:93:15](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A93%3A15%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يسألك أهل الكتاب - 4-153#Teks ayat|An-Nisa 4:153]]
+  - Bentuk ayat: `تُنَزِّلَ`
+  - Makna pada ayat: kamu menurunkan
+  - Fungsi gramatikal: V – 2nd person masculine singular (form II) imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 2nd person masculine singular (form II) imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 4:153:5](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A153%3A5%29)
 
 ## Pertanyaan terbuka
 

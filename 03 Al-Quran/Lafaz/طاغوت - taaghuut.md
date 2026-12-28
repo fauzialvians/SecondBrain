@@ -7,6 +7,7 @@ meaning: "taghut"
 occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/والذين اجتنبوا الطاغوت - 39-17#Teks ayat|Az-Zumar 39:17]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ولقد بعثنا في - 16-36#Teks ayat|An-Nahl 16:36]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قل هل أنبئكم - 5-60#Teks ayat|Al-Ma'idah 5:60]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – accusative noun ; اسم منصوب`
   - Sumber: [QAC 16:36:11](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A36%3A11%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/قل هل أنبئكم - 5-60#Teks ayat|Al-Ma'idah 5:60]]
+  - Bentuk ayat: `الطَّاغُوتَ ۚ`
+  - Makna pada ayat: Thagut
+  - Fungsi gramatikal: N – accusative noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative noun ; اسم منصوب`
+  - Sumber: [QAC 5:60:20](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A60%3A20%29)
 
 ## Pertanyaan terbuka
 

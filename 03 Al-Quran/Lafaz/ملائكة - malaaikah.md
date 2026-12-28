@@ -57,6 +57,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/هل ينظرون إلا - 6-158#Teks ayat|Al-An'am 6:158]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولقد خلقناكم ثم - 7-11#Teks ayat|Al-A'raf 7:11]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ومن أظلم ممن - 6-93#Teks ayat|Al-An'am 6:93]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/لكن الله يشهد - 4-166#Teks ayat|An-Nisa 4:166]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/لن يستنكف المسيح - 4-172#Teks ayat|An-Nisa 4:172]]"
 cssclasses:
   - arabic-note
 ---
@@ -503,6 +505,22 @@ cssclasses:
   - Imbuhan: `وَ` (segmen QAC CIRC), `الْ` (artikel penentu isim)
   - Morfologi QAC: `CIRC – prefixed circumstantial particle ; N – nominative masculine plural noun ; الواو حالية ; اسم مرفوع`
   - Sumber: [QAC 6:93:30](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A93%3A30%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/لكن الله يشهد - 4-166#Teks ayat|An-Nisa 4:166]]
+  - Bentuk ayat: `وَالْمَلَائِكَةُ`
+  - Makna pada ayat: dan Malaikat-Malaikat
+  - Fungsi gramatikal: CIRC – prefixed circumstantial particle ; N – nominative masculine plural noun ; الواو حالية ; اسم مرفوع
+  - Imbuhan: `وَ` (segmen QAC CIRC), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CIRC – prefixed circumstantial particle ; N – nominative masculine plural noun ; الواو حالية ; اسم مرفوع`
+  - Sumber: [QAC 4:166:9](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A166%3A9%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/لن يستنكف المسيح - 4-172#Teks ayat|An-Nisa 4:172]]
+  - Bentuk ayat: `الْمَلَائِكَةُ`
+  - Makna pada ayat: Malaikat
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 4:172:9](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A172%3A9%29)
 
 ## Pertanyaan terbuka
 

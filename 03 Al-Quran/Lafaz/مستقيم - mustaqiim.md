@@ -34,6 +34,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال فبما أغويتني - 7-16#Teks ayat|Al-A'raf 7:16]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/والذين كذبوا بآياتنا - 6-39#Teks ayat|Al-An'am 6:39]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ومن آبائهم وذرياتهم - 6-87#Teks ayat|Al-An'am 6:87]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/فأما الذين آمنوا - 4-175#Teks ayat|An-Nisa 4:175]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يهدي به الله - 5-16#Teks ayat|Al-Ma'idah 5:16]]"
 cssclasses:
   - arabic-note
 ---
@@ -293,6 +295,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – genitive masculine indefinite (form X) active participle ; صفة مجرورة`
   - Sumber: [QAC 6:87:9](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A87%3A9%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/فأما الذين آمنوا - 4-175#Teks ayat|An-Nisa 4:175]]
+  - Bentuk ayat: `مُّسْتَقِيمًا`
+  - Makna pada ayat: lurus
+  - Fungsi gramatikal: ADJ – accusative masculine indefinite (form X) active participle ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine indefinite (form X) active participle ; صفة منصوبة`
+  - Sumber: [QAC 4:175:15](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A175%3A15%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يهدي به الله - 5-16#Teks ayat|Al-Ma'idah 5:16]]
+  - Bentuk ayat: `مُّسْتَقِيمٍ`
+  - Makna pada ayat: lurus
+  - Fungsi gramatikal: ADJ – genitive masculine indefinite (form X) active participle ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive masculine indefinite (form X) active participle ; صفة مجرورة`
+  - Sumber: [QAC 5:16:18](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A16%3A18%29)
 
 ## Pertanyaan terbuka
 

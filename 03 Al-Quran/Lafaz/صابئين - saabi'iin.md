@@ -6,6 +6,7 @@ part_of_speech: "nama khusus (QAC POS PN)"
 meaning: "orang-orang Shabi-in"
 occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/إن الذين آمنوا - 22-17#Teks ayat|Al-Hajj 22:17]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إن الذين آمنوا - 5-69#Teks ayat|Al-Ma'idah 5:69]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – accusative masculine plural active participle → Sabians ; الواو عاطفة ; اسم علم منصوب`
   - Sumber: [QAC 22:17:6](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A17%3A6%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/إن الذين آمنوا - 5-69#Teks ayat|Al-Ma'idah 5:69]]
+  - Bentuk ayat: `وَالصَّابِئُونَ`
+  - Makna pada ayat: dan Shabi-in
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – nominative masculine plural active participle → Sabians ; الواو عاطفة ; اسم علم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – nominative masculine plural active participle → Sabians ; الواو عاطفة ; اسم علم مرفوع`
+  - Sumber: [QAC 5:69:6](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A69%3A6%29)
 
 ## Pertanyaan terbuka
 

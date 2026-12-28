@@ -3,10 +3,11 @@ type: quran-lexeme
 lemma: "أَذِلَّة"
 root: "[[03 Al-Quran/Akar Kata/Referensi/ذلل|ذلل]]"
 part_of_speech: "sifat (QAC POS ADJ/N)"
-meaning: "rendah/hina"
+meaning: "rendah/hina; lemah lembut"
 occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/قالت إن الملوك - 27-34#Teks ayat|An-Naml 27:34]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/ارجع إليهم فلنأتينهم - 27-37#Teks ayat|An-Naml 27:37]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-54#Teks ayat|Al-Ma'idah 5:54]]"
 cssclasses:
   - arabic-note
 ---
@@ -17,7 +18,7 @@ cssclasses:
 > **Lafaz:** أَذِلَّة
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/ذلل|ذلل]]
 > **Kedudukan:** <span class="pos-isim">sifat (QAC POS ADJ/N)</span>
-> **Arti ringkas:** rendah/hina
+> **Arti ringkas:** rendah/hina; lemah lembut
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -50,6 +51,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine plural indefinite noun ; اسم منصوب`
   - Sumber: [QAC 27:37:11](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A37%3A11%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-54#Teks ayat|Al-Ma'idah 5:54]]
+  - Bentuk ayat: `أَذِلَّةٍ`
+  - Makna pada ayat: lemah-lembut
+  - Fungsi gramatikal: ADJ – genitive masculine plural indefinite adjective ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive masculine plural indefinite adjective ; صفة مجرورة`
+  - Sumber: [QAC 5:54:15](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A54%3A15%29)
 
 ## Pertanyaan terbuka
 

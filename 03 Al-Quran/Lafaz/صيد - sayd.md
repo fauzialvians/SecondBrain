@@ -3,11 +3,12 @@ type: quran-lexeme
 lemma: "صَيْد"
 root: "[[03 Al-Quran/Akar Kata/Referensi/صيد|صيد]]"
 part_of_speech: "isim (QAC POS N)"
-meaning: "binatang buruan"
+meaning: "binatang buruan; berburu"
 occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-94#Teks ayat|Al-Ma'idah 5:94]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-95#Teks ayat|Al-Ma'idah 5:95]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/أحل لكم صيد - 5-96#Teks ayat|Al-Ma'idah 5:96]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-1#Teks ayat|Al-Ma'idah 5:1]]"
 cssclasses:
   - arabic-note
 ---
@@ -18,7 +19,7 @@ cssclasses:
 > **Lafaz:** صَيْد
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/صيد|صيد]]
 > **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
-> **Arti ringkas:** binatang buruan
+> **Arti ringkas:** binatang buruan; berburu
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -64,6 +65,14 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 5:96:11](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A96%3A11%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-1#Teks ayat|Al-Ma'idah 5:1]]
+  - Bentuk ayat: `الصَّيْدِ`
+  - Makna pada ayat: berburu
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 5:1:16](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A1%3A16%29)
 
 ## Pertanyaan terbuka
 

@@ -3,9 +3,10 @@ type: quran-lexeme
 lemma: "انتَهُوا"
 root: "[[03 Al-Quran/Akar Kata/Referensi/نهي|نهي]]"
 part_of_speech: "fiil (QAC POS V)"
-meaning: "tinggalkanlah"
+meaning: "tinggalkanlah; hentikanlah"
 occurrences:
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/ما أفاء الله - 59-7#Teks ayat|Al-Hashr 59:7]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أهل الكتاب لا - 4-171#Teks ayat|An-Nisa 4:171]]"
 cssclasses:
   - arabic-note
 ---
@@ -16,7 +17,7 @@ cssclasses:
 > **Lafaz:** انتَهُوا
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/نهي|نهي]]
 > **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
-> **Arti ringkas:** tinggalkanlah
+> **Arti ringkas:** tinggalkanlah; hentikanlah
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC RSLT), `وا۟` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `RSLT – prefixed result particle ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; الفاء واقعة في جواب الشرط ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 59:7:31](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A7%3A31%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أهل الكتاب لا - 4-171#Teks ayat|An-Nisa 4:171]]
+  - Bentuk ayat: `انتَهُوا`
+  - Makna pada ayat: hentikanlah
+  - Fungsi gramatikal: V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 4:171:32](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A171%3A32%29)
 
 ## Pertanyaan terbuka
 
