@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/أم يقولون افتراه - 10-38#Teks ayat|Yunus 10:38]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/يحذر المنافقون أن - 9-64#Teks ayat|At-Tawbah 9:64]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/وإذا أنزلت سورة - 9-86#Teks ayat|At-Tawbah 9:86]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإن كنتم في - 2-23#Teks ayat|Al-Baqarah 2:23]"
 cssclasses:
   - arabic-note
 ---
@@ -104,6 +105,14 @@ cssclasses:
   - Morfologi QAC: `N – nominative feminine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 9:86:3](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A86%3A3%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإن كنتم في - 2-23#Teks ayat|Al-Baqarah 2:23]]
+  - Bentuk ayat: `بِسُورَةٍ`
+  - Makna pada ayat: dengan sebuah surat
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine indefinite noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 2:23:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A23%3A10%29)
 ## Pertanyaan terbuka
 
 ## Tautan

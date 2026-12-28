@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قل هلم شهداءكم - 6-150#Teks ayat|Al-An'am 6:150]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وأنزلنا إليك الكتاب - 5-48#Teks ayat|Al-Ma'idah 5:48]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وأن احكم بينهم - 5-49#Teks ayat|Al-Ma'idah 5:49]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولن ترضى عنك - 2-120#Teks ayat|Al-Baqarah 2:120]"
 cssclasses:
   - arabic-note
 ---
@@ -98,6 +99,13 @@ cssclasses:
   - Morfologi QAC: `V – 2nd person masculine singular (form VIII) imperfect verb, jussive mood ; فعل مضارع مجزوم`
   - Sumber: [QAC 5:49:8](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A49%3A8%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولن ترضى عنك - 2-120#Teks ayat|Al-Baqarah 2:120]]
+  - Bentuk ayat: `تَتَّبِعَ`
+  - Makna pada ayat: kamu mengikuti
+  - Fungsi gramatikal: V – 2nd person masculine singular (form VIII) imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 2nd person masculine singular (form VIII) imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 2:120:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A120%3A8%29)
 ## Pertanyaan terbuka
 
 ## Tautan

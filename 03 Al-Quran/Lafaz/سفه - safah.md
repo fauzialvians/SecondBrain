@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "kebodohan"
 occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قد خسر الذين - 6-140#Teks ayat|Al-An'am 6:140]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومن يرغب عن - 2-130#Teks ayat|Al-Baqarah 2:130]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,13 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 6:140:6](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A140%3A6%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومن يرغب عن - 2-130#Teks ayat|Al-Baqarah 2:130]]
+  - Bentuk ayat: `سَفِهَ`
+  - Makna pada ayat: membodohi
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 2:130:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A130%3A8%29)
 ## Pertanyaan terbuka
 
 ## Tautan

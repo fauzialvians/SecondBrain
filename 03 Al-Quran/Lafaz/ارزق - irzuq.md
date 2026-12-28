@@ -7,6 +7,7 @@ meaning: "berilah rezeki"
 occurrences:
   - "[[03 Al-Quran/Ayat/014 Ibrahim/ربنا إني أسكنت - 14-37#Teks ayat|Ibrahim 14:37]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قال عيسى ابن - 5-114#Teks ayat|Al-Ma'idah 5:114]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال إبراهيم - 2-126#Teks ayat|Al-Baqarah 2:126]"
 cssclasses:
   - arabic-note
 ---
@@ -52,6 +53,14 @@ cssclasses:
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; PRON – 1st person plural object pronoun ; الواو عاطفة ; فعل أمر و«نا» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 5:114:19](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A114%3A19%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال إبراهيم - 2-126#Teks ayat|Al-Baqarah 2:126]]
+  - Bentuk ayat: `وَارْزُقْ`
+  - Makna pada ayat: dan berilah rezki
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; الواو عاطفة ; فعل أمر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; الواو عاطفة ; فعل أمر`
+  - Sumber: [QAC 2:126:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A126%3A9%29)
 ## Pertanyaan terbuka
 
 ## Tautan

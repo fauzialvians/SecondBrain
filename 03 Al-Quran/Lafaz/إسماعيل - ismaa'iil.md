@@ -12,6 +12,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وإسماعيل واليسع ويونس - 6-86#Teks ayat|Al-An'am 6:86]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/إنا أوحينا إليك - 4-163#Teks ayat|An-Nisa 4:163]]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/قل آمنا بالله - 3-84#Teks ayat|Ali 'Imran 3:84]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ جعلنا البيت - 2-125#Teks ayat|Al-Baqarah 2:125]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ يرفع إبراهيم - 2-127#Teks ayat|Al-Baqarah 2:127]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أم كنتم شهداء - 2-133#Teks ayat|Al-Baqarah 2:133]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قولوا آمنا بالله - 2-136#Teks ayat|Al-Baqarah 2:136]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أم تقولون إن - 2-140#Teks ayat|Al-Baqarah 2:140]"
 cssclasses:
   - arabic-note
 ---
@@ -92,6 +97,46 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – genitive masculine proper noun → Ishmael ; الواو عاطفة ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
   - Sumber: [QAC 3:84:11](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A84%3A11%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ جعلنا البيت - 2-125#Teks ayat|Al-Baqarah 2:125]]
+  - Bentuk ayat: `وَإِسْمَاعِيلَ`
+  - Makna pada ayat: dan Ismail
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – genitive masculine proper noun → Ishmael ; الواو عاطفة ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – genitive masculine proper noun → Ishmael ; الواو عاطفة ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 2:125:15](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A125%3A15%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ يرفع إبراهيم - 2-127#Teks ayat|Al-Baqarah 2:127]]
+  - Bentuk ayat: `وَإِسْمَاعِيلُ`
+  - Makna pada ayat: dan Ismail
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – nominative masculine proper noun → Ishmael ; الواو عاطفة ; اسم علم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – nominative masculine proper noun → Ishmael ; الواو عاطفة ; اسم علم مرفوع`
+  - Sumber: [QAC 2:127:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A127%3A7%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أم كنتم شهداء - 2-133#Teks ayat|Al-Baqarah 2:133]]
+  - Bentuk ayat: `وَإِسْمَاعِيلَ`
+  - Makna pada ayat: dan Ismail
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – genitive masculine proper noun → Ishmael ; الواو عاطفة ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – genitive masculine proper noun → Ishmael ; الواو عاطفة ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 2:133:21](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A133%3A21%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قولوا آمنا بالله - 2-136#Teks ayat|Al-Baqarah 2:136]]
+  - Bentuk ayat: `وَإِسْمَاعِيلَ`
+  - Makna pada ayat: dan Ismail
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – genitive masculine proper noun → Ishmael ; الواو عاطفة ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – genitive masculine proper noun → Ishmael ; الواو عاطفة ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 2:136:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A136%3A11%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أم تقولون إن - 2-140#Teks ayat|Al-Baqarah 2:140]]
+  - Bentuk ayat: `وَإِسْمَاعِيلَ`
+  - Makna pada ayat: dan Ismail
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – accusative masculine proper noun → Ishmael ; الواو عاطفة ; اسم علم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – accusative masculine proper noun → Ishmael ; الواو عاطفة ; اسم علم منصوب`
+  - Sumber: [QAC 2:140:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A140%3A5%29)
 ## Pertanyaan terbuka
 
 ## Tautan

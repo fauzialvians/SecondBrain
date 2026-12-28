@@ -85,6 +85,8 @@ occurrences:
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/ومن يبتغ غير - 3-85#Teks ayat|Ali 'Imran 3:85]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقاتلوهم حتى لا - 2-193#Teks ayat|Al-Baqarah 2:193]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/يسألونك عن الشهر - 2-217#Teks ayat|Al-Baqarah 2:217]"
+  - "[03 Al-Quran/Ayat/001 Al-Fatihah/مالك يوم الدين - 1-4#Teks ayat|Al-Fatihah 1:4]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ووصى بها إبراهيم - 2-132#Teks ayat|Al-Baqarah 2:132]"
 cssclasses:
   - arabic-note
 ---
@@ -840,6 +842,20 @@ cssclasses:
   - Imbuhan: `هِ` (imbuhan/akhiran terlepas dari identitas canonical)
   - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 2:217:42](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A217%3A42%29)
+
+- [[03 Al-Quran/Ayat/001 Al-Fatihah/مالك يوم الدين - 1-4#Teks ayat|Al-Fatihah 1:4]]
+  - Bentuk ayat: `الدِّينِ`
+  - Makna pada ayat: pembalasan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 1:4:3](https://corpus.quran.com/wordmorphology.jsp?location=%281%3A4%3A3%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ووصى بها إبراهيم - 2-132#Teks ayat|Al-Baqarah 2:132]]
+  - Bentuk ayat: `الدِّينَ`
+  - Makna pada ayat: agama
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 2:132:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A132%3A11%29)
 ## Pertanyaan terbuka
 
 ## Tautan

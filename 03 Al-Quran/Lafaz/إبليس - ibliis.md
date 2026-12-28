@@ -15,6 +15,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/إلا إبليس أبى - 15-31#Teks ayat|Al-Hijr 15:31]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/قال يا إبليس ما - 15-32#Teks ayat|Al-Hijr 15:32]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولقد خلقناكم ثم - 7-11#Teks ayat|Al-A'raf 7:11]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قلنا للملائكة - 2-34#Teks ayat|Al-Baqarah 2:34]"
 cssclasses:
   - arabic-note
 ---
@@ -114,6 +115,13 @@ cssclasses:
   - Morfologi QAC: `PN – accusative masculine proper noun → Iblis ; اسم علم منصوب`
   - Sumber: [QAC 7:11:12](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A11%3A12%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قلنا للملائكة - 2-34#Teks ayat|Al-Baqarah 2:34]]
+  - Bentuk ayat: `إِبْلِيسَ`
+  - Makna pada ayat: iblis
+  - Fungsi gramatikal: PN – accusative masculine proper noun → Iblis ; اسم علم منصوب
+  - Morfologi QAC: `PN – accusative masculine proper noun → Iblis ; اسم علم منصوب`
+  - Sumber: [QAC 2:34:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A34%3A8%29)
 ## Pertanyaan terbuka
 
 ## Tautan

@@ -6,6 +6,7 @@ part_of_speech: "nomina tanya (QAC POS INTG)"
 meaning: "siapa"
 occurrences:
   - "[[03 Al-Quran/Ayat/068 Al-Qalam/بأييكم المفتون - 68-6#Teks ayat|Al-Qalam 68:6]]"
+  - "[03 Al-Quran/Ayat/001 Al-Fatihah/إياك نعبد وإياك - 1-5#Teks ayat|Al-Fatihah 1:5]"
 cssclasses:
   - arabic-note
 ---
@@ -43,6 +44,14 @@ cssclasses:
   - Morfologi QAC: `P – prefixed preposition bi ; INTG – genitive interrogative noun ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 68:6:1](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A6%3A1%29)
 
+
+- [[03 Al-Quran/Ayat/001 Al-Fatihah/إياك نعبد وإياك - 1-5#Teks ayat|Al-Fatihah 1:5]]
+  - Bentuk ayat: `وَإِيَّاكَ`
+  - Makna pada ayat: dan hanya kepadaMu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRON – 2nd person masculine singular personal pronoun → Allah ; الواو عاطفة ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `كَ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 2nd person masculine singular personal pronoun → Allah ; الواو عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 1:5:3](https://corpus.quran.com/wordmorphology.jsp?location=%281%3A5%3A3%29)
 ## Pertanyaan terbuka
 
 ## Tautan

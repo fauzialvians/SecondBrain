@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/107 Al-Maun/فويل للمصلين - 107-4#Teks ayat|Al-Ma'un 107:4]]"
   - "[[03 Al-Quran/Ayat/070 Al-Maarij/إلا المصلين - 70-22#Teks ayat|Al-Ma'arij 70:22]]"
   - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/قالوا لم نك - 74-43#Teks ayat|Al-Muddaththir 74:43]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ جعلنا البيت - 2-125#Teks ayat|Al-Baqarah 2:125]"
 cssclasses:
   - arabic-note
 ---
@@ -60,6 +61,13 @@ cssclasses:
   - Morfologi QAC: `N – genitive masculine plural (form II) active participle ; اسم مجرور`
   - Sumber: [QAC 74:43:5](https://corpus.quran.com/wordmorphology.jsp?location=%2874%3A43%3A5%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ جعلنا البيت - 2-125#Teks ayat|Al-Baqarah 2:125]]
+  - Bentuk ayat: `مُصَلًّى ۖ`
+  - Makna pada ayat: tempat sholat
+  - Fungsi gramatikal: N – accusative noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative noun ; اسم منصوب`
+  - Sumber: [QAC 2:125:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A125%3A11%29)
 ## Pertanyaan terbuka
 
 ## Tautan

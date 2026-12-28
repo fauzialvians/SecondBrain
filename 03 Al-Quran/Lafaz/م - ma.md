@@ -25,6 +25,7 @@ occurrences:
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/ها أنتم هؤلاء حاججتم - 3-66#Teks ayat|Ali 'Imran 3:66]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/يا أهل الكتاب لم - 3-70#Teks ayat|Ali 'Imran 3:70]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/يا أهل الكتاب لم - 3-71#Teks ayat|Ali 'Imran 3:71]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا قيل لهم - 2-91#Teks ayat|Al-Baqarah 2:91]"
 cssclasses:
   - arabic-note
 ---
@@ -213,6 +214,14 @@ cssclasses:
   - Imbuhan: `لِ` (imbuhan prefiks)
   - Morfologi QAC: `P – prefixed preposition lām ; INTG – interrogative noun ; جار ومجرور`
   - Sumber: [QAC 3:71:3](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A71%3A3%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا قيل لهم - 2-91#Teks ayat|Al-Baqarah 2:91]]
+  - Bentuk ayat: `فَلِمَ`
+  - Makna pada ayat: maka mengapa
+  - Fungsi gramatikal: SUP – prefixed supplemental particle ; P – prefixed preposition lām ; INTG – interrogative noun ; الفاء زائدة ; جار ومجرور
+  - Imbuhan: `فَ` (partikel fa prefiks), `لِ` (imbuhan prefiks)
+  - Morfologi QAC: `SUP – prefixed supplemental particle ; P – prefixed preposition lām ; INTG – interrogative noun ; الفاء زائدة ; جار ومجرور`
+  - Sumber: [QAC 2:91:22](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A91%3A22%29)
 ## Pertanyaan terbuka
 
 ## Tautan

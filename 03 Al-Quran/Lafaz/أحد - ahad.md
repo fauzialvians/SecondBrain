@@ -74,6 +74,9 @@ occurrences:
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/قل آمنا بالله - 3-84#Teks ayat|Ali 'Imran 3:84]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين كفروا - 3-91#Teks ayat|Ali 'Imran 3:91]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/كتب عليكم إذا - 2-180#Teks ayat|Al-Baqarah 2:180]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولتجدنهم أحرص الناس - 2-96#Teks ayat|Al-Baqarah 2:96]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/واتبعوا ما تتلو - 2-102#Teks ayat|Al-Baqarah 2:102]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قولوا آمنا بالله - 2-136#Teks ayat|Al-Baqarah 2:136]"
 cssclasses:
   - arabic-note
 ---
@@ -675,6 +678,35 @@ cssclasses:
   - Imbuhan: `كُمُ` (imbuhan/akhiran terlepas dari identitas canonical)
   - Morfologi QAC: `N – accusative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 2:180:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A180%3A5%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولتجدنهم أحرص الناس - 2-96#Teks ayat|Al-Baqarah 2:96]]
+  - Bentuk ayat: `أَحَدُهُمْ`
+  - Makna pada ayat: masing-masing mereka
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:96:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A96%3A10%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/واتبعوا ما تتلو - 2-102#Teks ayat|Al-Baqarah 2:102]]
+  - Bentuk ayat: `أَحَدٍ`
+  - Makna pada ayat: seseorang
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 2:102:27](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A102%3A27%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/واتبعوا ما تتلو - 2-102#Teks ayat|Al-Baqarah 2:102]]
+  - Bentuk ayat: `أَحَدٍ`
+  - Makna pada ayat: seseorang
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 2:102:48](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A102%3A48%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قولوا آمنا بالله - 2-136#Teks ayat|Al-Baqarah 2:136]]
+  - Bentuk ayat: `أَحَدٍ`
+  - Makna pada ayat: seseorang
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 2:136:27](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A136%3A27%29)
 ## Pertanyaan terbuka
 
 ## Tautan

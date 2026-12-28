@@ -47,6 +47,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/والذين إذا فعلوا - 3-135#Teks ayat|Ali 'Imran 3:135]]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومن حيث خرجت - 2-150#Teks ayat|Al-Baqarah 2:150]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومن الناس من - 2-165#Teks ayat|Al-Baqarah 2:165]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وظللنا عليكم الغمام - 2-57#Teks ayat|Al-Baqarah 2:57]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فبدل الذين ظلموا - 2-59#Teks ayat|Al-Baqarah 2:59]"
 cssclasses:
   - arabic-note
 ---
@@ -410,6 +412,28 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
   - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 2:165:20](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A165%3A20%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وظللنا عليكم الغمام - 2-57#Teks ayat|Al-Baqarah 2:57]]
+  - Bentuk ayat: `ظَلَمُونَا`
+  - Makna pada ayat: mereka menganiaya Kami
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; PRON – 1st person plural object pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل و«نا» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نَا` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; PRON – 1st person plural object pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل و«نا» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 2:57:14](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A57%3A14%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فبدل الذين ظلموا - 2-59#Teks ayat|Al-Baqarah 2:59]]
+  - Bentuk ayat: `ظَلَمُوا`
+  - Makna pada ayat: (mereka) dzalim
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:59:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A59%3A3%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فبدل الذين ظلموا - 2-59#Teks ayat|Al-Baqarah 2:59]]
+  - Bentuk ayat: `ظَلَمُوا`
+  - Makna pada ayat: dzalim
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:59:12](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A59%3A12%29)
 ## Pertanyaan terbuka
 
 

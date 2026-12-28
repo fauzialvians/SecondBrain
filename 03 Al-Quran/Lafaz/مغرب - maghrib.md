@@ -11,6 +11,7 @@ occurrences:
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تر إلى - 2-258#Teks ayat|Al-Baqarah 2:258]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/سيقول السفهاء من - 2-142#Teks ayat|Al-Baqarah 2:142]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/ليس البر أن - 2-177#Teks ayat|Al-Baqarah 2:177]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولله المشرق والمغرب - 2-115#Teks ayat|Al-Baqarah 2:115]"
 cssclasses:
   - arabic-note
 ---
@@ -85,6 +86,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun ; الواو عاطفة ; اسم مجرور`
   - Sumber: [QAC 2:177:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A177%3A8%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولله المشرق والمغرب - 2-115#Teks ayat|Al-Baqarah 2:115]]
+  - Bentuk ayat: `وَالْمَغْرِبُ ۚ`
+  - Makna pada ayat: dan barat
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 2:115:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A115%3A3%29)
 ## Pertanyaan terbuka
 
 ## Tautan

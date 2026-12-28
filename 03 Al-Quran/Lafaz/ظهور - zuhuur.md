@@ -15,6 +15,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ولقد جئتمونا فرادى - 6-94#Teks ayat|Al-An'am 6:94]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وإذ أخذ الله - 3-187#Teks ayat|Ali 'Imran 3:187]]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/يسألونك عن الأهلة - 2-189#Teks ayat|Al-Baqarah 2:189]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولما جاءهم رسول - 2-101#Teks ayat|Al-Baqarah 2:101]"
 cssclasses:
   - arabic-note
 ---
@@ -131,6 +132,14 @@ cssclasses:
   - Imbuhan: `هَا` (imbuhan/akhiran terlepas dari identitas canonical)
   - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مجرور و«ها» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 2:189:15](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A189%3A15%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولما جاءهم رسول - 2-101#Teks ayat|Al-Baqarah 2:101]]
+  - Bentuk ayat: `ظُهُورِهِمْ`
+  - Makna pada ayat: punggung mereka
+  - Fungsi gramatikal: N – genitive masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:101:19](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A101%3A19%29)
 ## Pertanyaan terbuka
 
 ## Tautan

@@ -32,6 +32,7 @@ occurrences:
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/ورسولا إلى بني - 3-49#Teks ayat|Ali 'Imran 3:49]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن مثل عيسى - 3-59#Teks ayat|Ali 'Imran 3:59]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقال لهم نبيهم - 2-247#Teks ayat|Al-Baqarah 2:247]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/بديع السماوات والأرض - 2-117#Teks ayat|Al-Baqarah 2:117]"
 cssclasses:
   - arabic-note
 ---
@@ -267,6 +268,14 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 2:247:13](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A247%3A13%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/بديع السماوات والأرض - 2-117#Teks ayat|Al-Baqarah 2:117]]
+  - Bentuk ayat: `فَيَكُونُ`
+  - Makna pada ayat: maka jadilah ia
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular imperfect verb ; الفاء عاطفة ; فعل مضارع
+  - Imbuhan: `فَ` (partikel fa prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular imperfect verb ; الفاء عاطفة ; فعل مضارع`
+  - Sumber: [QAC 2:117:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A117%3A11%29)
 ## Pertanyaan terbuka
 
 ## Tautan

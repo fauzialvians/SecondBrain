@@ -15,6 +15,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-57#Teks ayat|Al-Ma'idah 5:57]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذا ناديتم إلى - 5-58#Teks ayat|Al-Ma'idah 5:58]]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا طلقتم النساء - 2-231#Teks ayat|Al-Baqarah 2:231]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال موسى - 2-67#Teks ayat|Al-Baqarah 2:67]"
 cssclasses:
   - arabic-note
 ---
@@ -121,6 +122,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 2:231:25](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A231%3A25%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال موسى - 2-67#Teks ayat|Al-Baqarah 2:67]]
+  - Bentuk ayat: `هُزُوًا ۖ`
+  - Makna pada ayat: bahan ejekan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 2:67:13](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A67%3A13%29)
 ## Pertanyaan terbuka
 
 ## Tautan

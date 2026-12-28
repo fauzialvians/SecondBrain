@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وإذ قال موسى - 14-6#Teks ayat|Ibrahim 14:6]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإذ أنجيناكم من - 7-141#Teks ayat|Al-A'raf 7:141]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/فلم تقتلوهم ولكن - 8-17#Teks ayat|Al-Anfal 8:17]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ نجيناكم من - 2-49#Teks ayat|Al-Baqarah 2:49]"
 cssclasses:
   - arabic-note
 ---
@@ -77,6 +78,13 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 8:17:16](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A17%3A16%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ نجيناكم من - 2-49#Teks ayat|Al-Baqarah 2:49]]
+  - Bentuk ayat: `بَلَاءٌ`
+  - Makna pada ayat: cobaan
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 2:49:15](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A49%3A15%29)
 ## Pertanyaan terbuka
 
 - Gloss Quran.com untuk `بَلَاءً` (8:17:16) adalah “cobaan”, sedangkan terjemahan Kemenag memakai “kemenangan”. Perlu dibandingkan dengan rujukan leksikal.

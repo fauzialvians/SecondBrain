@@ -100,6 +100,8 @@ occurrences:
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/في الدنيا والآخرة - 2-220#Teks ayat|Al-Baqarah 2:220]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/والمطلقات يتربصن بأنفسهن - 2-228#Teks ayat|Al-Baqarah 2:228]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/والذين يتوفون منكم - 2-240#Teks ayat|Al-Baqarah 2:240]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قالوا سبحانك لا - 2-32#Teks ayat|Al-Baqarah 2:32]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ربنا وابعث فيهم - 2-129#Teks ayat|Al-Baqarah 2:129]"
 cssclasses:
   - arabic-note
 ---
@@ -879,6 +881,20 @@ cssclasses:
   - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
   - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
   - Sumber: [QAC 2:240:27](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A240%3A27%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قالوا سبحانك لا - 2-32#Teks ayat|Al-Baqarah 2:32]]
+  - Bentuk ayat: `الْحَكِيمُ`
+  - Makna pada ayat: Maha Bijaksana
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 2:32:12](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A32%3A12%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ربنا وابعث فيهم - 2-129#Teks ayat|Al-Baqarah 2:129]]
+  - Bentuk ayat: `الْحَكِيمُ`
+  - Makna pada ayat: Maha Bijaksana
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 2:129:16](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A129%3A16%29)
 ## Pertanyaan terbuka
 
 

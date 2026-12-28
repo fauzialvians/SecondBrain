@@ -26,6 +26,7 @@ occurrences:
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن أولى الناس - 3-68#Teks ayat|Ali 'Imran 3:68]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/إذ تبرأ الذين - 2-166#Teks ayat|Al-Baqarah 2:166]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقال الذين اتبعوا - 2-167#Teks ayat|Al-Baqarah 2:167]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/واتبعوا ما تتلو - 2-102#Teks ayat|Al-Baqarah 2:102]"
 cssclasses:
   - arabic-note
 ---
@@ -233,6 +234,14 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
   - Morfologi QAC: `V – 3rd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 2:167:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A167%3A3%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/واتبعوا ما تتلو - 2-102#Teks ayat|Al-Baqarah 2:102]]
+  - Bentuk ayat: `وَاتَّبَعُوا`
+  - Makna pada ayat: dan mereka mengikuti
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:102:1](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A102%3A1%29)
 ## Pertanyaan terbuka
 
 ## Tautan

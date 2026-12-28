@@ -26,6 +26,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/يا أيها الذين آمنوا - 3-118#Teks ayat|Ali 'Imran 3:118]]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/يا أهل الكتاب لم - 3-65#Teks ayat|Ali 'Imran 3:65]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/كذلك يبين الله - 2-242#Teks ayat|Al-Baqarah 2:242]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أتأمرون الناس بالبر - 2-44#Teks ayat|Al-Baqarah 2:44]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فقلنا اضربوه ببعضها - 2-73#Teks ayat|Al-Baqarah 2:73]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا لقوا الذين - 2-76#Teks ayat|Al-Baqarah 2:76]"
 cssclasses:
   - arabic-note
 ---
@@ -220,6 +223,27 @@ cssclasses:
   - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
   - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 2:242:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A242%3A7%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أتأمرون الناس بالبر - 2-44#Teks ayat|Al-Baqarah 2:44]]
+  - Bentuk ayat: `تَعْقِلُونَ`
+  - Makna pada ayat: kalian menggunakan akal
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:44:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A44%3A10%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فقلنا اضربوه ببعضها - 2-73#Teks ayat|Al-Baqarah 2:73]]
+  - Bentuk ayat: `تَعْقِلُونَ`
+  - Makna pada ayat: kalian menggunakan akal
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:73:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A73%3A11%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا لقوا الذين - 2-76#Teks ayat|Al-Baqarah 2:76]]
+  - Bentuk ayat: `تَعْقِلُونَ`
+  - Makna pada ayat: kalian menggunakan akal
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:76:23](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A76%3A23%29)
 ## Pertanyaan terbuka
 
 

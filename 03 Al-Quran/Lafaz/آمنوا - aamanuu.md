@@ -244,6 +244,16 @@ occurrences:
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/أم حسبتم أن - 2-214#Teks ayat|Al-Baqarah 2:214]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين آمنوا - 2-218#Teks ayat|Al-Baqarah 2:218]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/فلما فصل طالوت - 2-249#Teks ayat|Al-Baqarah 2:249]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يخادعون الله والذين - 2-9#Teks ayat|Al-Baqarah 2:9]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا لقوا الذين - 2-14#Teks ayat|Al-Baqarah 2:14]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وبشر الذين آمنوا - 2-25#Teks ayat|Al-Baqarah 2:25]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن الله لا - 2-26#Teks ayat|Al-Baqarah 2:26]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين آمنوا - 2-62#Teks ayat|Al-Baqarah 2:62]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا لقوا الذين - 2-76#Teks ayat|Al-Baqarah 2:76]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/والذين آمنوا وعملوا - 2-82#Teks ayat|Al-Baqarah 2:82]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولو أنهم آمنوا - 2-103#Teks ayat|Al-Baqarah 2:103]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-104#Teks ayat|Al-Baqarah 2:104]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فإن آمنوا بمثل - 2-137#Teks ayat|Al-Baqarah 2:137]"
 cssclasses:
   - arabic-note
 ---
@@ -2234,6 +2244,76 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
   - Morfologi QAC: `V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 2:249:34](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A249%3A34%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يخادعون الله والذين - 2-9#Teks ayat|Al-Baqarah 2:9]]
+  - Bentuk ayat: `آمَنُوا`
+  - Makna pada ayat: beriman
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:9:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A9%3A4%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا لقوا الذين - 2-14#Teks ayat|Al-Baqarah 2:14]]
+  - Bentuk ayat: `آمَنُوا`
+  - Makna pada ayat: beriman
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:14:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A14%3A4%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وبشر الذين آمنوا - 2-25#Teks ayat|Al-Baqarah 2:25]]
+  - Bentuk ayat: `آمَنُوا`
+  - Makna pada ayat: beriman
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:25:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A25%3A3%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إن الله لا - 2-26#Teks ayat|Al-Baqarah 2:26]]
+  - Bentuk ayat: `آمَنُوا`
+  - Makna pada ayat: beriman
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:26:14](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A26%3A14%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين آمنوا - 2-62#Teks ayat|Al-Baqarah 2:62]]
+  - Bentuk ayat: `آمَنُوا`
+  - Makna pada ayat: beriman
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:62:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A62%3A3%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا لقوا الذين - 2-76#Teks ayat|Al-Baqarah 2:76]]
+  - Bentuk ayat: `آمَنُوا`
+  - Makna pada ayat: beriman
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:76:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A76%3A4%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/والذين آمنوا وعملوا - 2-82#Teks ayat|Al-Baqarah 2:82]]
+  - Bentuk ayat: `آمَنُوا`
+  - Makna pada ayat: beriman
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:82:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A82%3A2%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولو أنهم آمنوا - 2-103#Teks ayat|Al-Baqarah 2:103]]
+  - Bentuk ayat: `آمَنُوا`
+  - Makna pada ayat: beriman
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:103:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A103%3A3%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-104#Teks ayat|Al-Baqarah 2:104]]
+  - Bentuk ayat: `آمَنُوا`
+  - Makna pada ayat: beriman
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:104:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A104%3A3%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فإن آمنوا بمثل - 2-137#Teks ayat|Al-Baqarah 2:137]]
+  - Bentuk ayat: `آمَنُوا`
+  - Makna pada ayat: mereka beriman
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:137:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A137%3A2%29)
 ## Pertanyaan terbuka
 
 ## Tautan

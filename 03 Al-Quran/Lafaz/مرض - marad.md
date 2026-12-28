@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/وأما الذين في - 9-125#Teks ayat|At-Tawbah 9:125]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/إذ يقول المنافقون - 8-49#Teks ayat|Al-Anfal 8:49]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/فترى الذين في - 5-52#Teks ayat|Al-Ma'idah 5:52]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/في قلوبهم مرض - 2-10#Teks ayat|Al-Baqarah 2:10]"
 cssclasses:
   - arabic-note
 ---
@@ -132,6 +133,20 @@ cssclasses:
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 5:52:5](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A52%3A5%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/في قلوبهم مرض - 2-10#Teks ayat|Al-Baqarah 2:10]]
+  - Bentuk ayat: `مَّرَضٌ`
+  - Makna pada ayat: penyakit
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 2:10:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A10%3A3%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/في قلوبهم مرض - 2-10#Teks ayat|Al-Baqarah 2:10]]
+  - Bentuk ayat: `مَرَضًا ۖ`
+  - Makna pada ayat: penyakit
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 2:10:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A10%3A6%29)
 ## Pertanyaan terbuka
 
 

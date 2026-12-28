@@ -15,6 +15,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن يشاقق الرسول - 4-115#Teks ayat|An-Nisa 4:115]]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/لا إكراه في - 2-256#Teks ayat|Al-Baqarah 2:256]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/أو كالذي مر - 2-259#Teks ayat|Al-Baqarah 2:259]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ود كثير من - 2-109#Teks ayat|Al-Baqarah 2:109]"
 cssclasses:
   - arabic-note
 ---
@@ -113,6 +114,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form V) perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular (form V) perfect verb ; فعل ماض`
   - Sumber: [QAC 2:259:58](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A259%3A58%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ود كثير من - 2-109#Teks ayat|Al-Baqarah 2:109]]
+  - Bentuk ayat: `تَبَيَّنَ`
+  - Makna pada ayat: jelas/nyata
+  - Fungsi gramatikal: V – 3rd person masculine singular (form V) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form V) perfect verb ; فعل ماض`
+  - Sumber: [QAC 2:109:19](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A109%3A19%29)
 ## Pertanyaan terbuka
 
 ## Tautan

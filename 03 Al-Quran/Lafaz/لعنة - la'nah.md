@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ونادى أصحاب الجنة - 7-44#Teks ayat|Al-A'raf 7:44]]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/أولئك جزاؤهم أن - 3-87#Teks ayat|Ali 'Imran 3:87]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين كفروا - 2-161#Teks ayat|Al-Baqarah 2:161]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولما جاءهم كتاب - 2-89#Teks ayat|Al-Baqarah 2:89]"
 cssclasses:
   - arabic-note
 ---
@@ -136,6 +137,14 @@ cssclasses:
   - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
   - Sumber: [QAC 2:161:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A161%3A9%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولما جاءهم كتاب - 2-89#Teks ayat|Al-Baqarah 2:89]]
+  - Bentuk ayat: `فَلَعْنَةُ`
+  - Makna pada ayat: maka kutukan
+  - Fungsi gramatikal: REM – prefixed resumption particle ; N – nominative feminine noun ; الفاء استئنافية ; اسم مرفوع
+  - Imbuhan: `فَ` (partikel fa prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; N – nominative feminine noun ; الفاء استئنافية ; اسم مرفوع`
+  - Sumber: [QAC 2:89:23](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A89%3A23%29)
 ## Pertanyaan terbuka
 
 ## Tautan

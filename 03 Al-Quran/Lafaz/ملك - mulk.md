@@ -46,6 +46,8 @@ occurrences:
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقال لهم نبيهم - 2-247#Teks ayat|Al-Baqarah 2:247]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقال لهم نبيهم - 2-248#Teks ayat|Al-Baqarah 2:248]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/فهزموهم بإذن الله - 2-251#Teks ayat|Al-Baqarah 2:251]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/واتبعوا ما تتلو - 2-102#Teks ayat|Al-Baqarah 2:102]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تعلم أن - 2-107#Teks ayat|Al-Baqarah 2:107]"
 cssclasses:
   - arabic-note
 ---
@@ -420,6 +422,20 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 2:251:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A251%3A9%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/واتبعوا ما تتلو - 2-102#Teks ayat|Al-Baqarah 2:102]]
+  - Bentuk ayat: `مُلْكِ`
+  - Makna pada ayat: kerajaan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 2:102:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A102%3A6%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تعلم أن - 2-107#Teks ayat|Al-Baqarah 2:107]]
+  - Bentuk ayat: `مُلْكُ`
+  - Makna pada ayat: kerajaan
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 2:107:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A107%3A6%29)
 ## Pertanyaan terbuka
 
 ## Tautan

@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ولو أننا نزلنا - 6-111#Teks ayat|Al-An'am 6:111]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ولو نزلنا عليك - 6-7#Teks ayat|Al-An'am 6:7]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين أوتوا - 4-47#Teks ayat|An-Nisa 4:47]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإن كنتم في - 2-23#Teks ayat|Al-Baqarah 2:23]"
 cssclasses:
   - arabic-note
 ---
@@ -135,6 +136,13 @@ cssclasses:
   - Morfologi QAC: `V – 1st person plural (form II) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 4:47:7](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A47%3A7%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإن كنتم في - 2-23#Teks ayat|Al-Baqarah 2:23]]
+  - Bentuk ayat: `نَزَّلْنَا`
+  - Makna pada ayat: Kami turunkan
+  - Fungsi gramatikal: V – 1st person plural (form II) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 1st person plural (form II) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:23:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A23%3A6%29)
 ## Pertanyaan terbuka
 
 

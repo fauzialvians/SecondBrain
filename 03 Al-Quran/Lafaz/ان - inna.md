@@ -1454,6 +1454,40 @@ occurrences:
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقال لهم نبيهم - 2-248#Teks ayat|Al-Baqarah 2:248]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/فلما فصل طالوت - 2-249#Teks ayat|Al-Baqarah 2:249]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/تلك آيات الله - 2-252#Teks ayat|Al-Baqarah 2:252]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين كفروا - 2-6#Teks ayat|Al-Baqarah 2:6]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ألا إنهم هم - 2-12#Teks ayat|Al-Baqarah 2:12]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا قيل لهم - 2-13#Teks ayat|Al-Baqarah 2:13]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا لقوا الذين - 2-14#Teks ayat|Al-Baqarah 2:14]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يكاد البرق يخطف - 2-20#Teks ayat|Al-Baqarah 2:20]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن الله لا - 2-26#Teks ayat|Al-Baqarah 2:26]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال ربك - 2-30#Teks ayat|Al-Baqarah 2:30]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قالوا سبحانك لا - 2-32#Teks ayat|Al-Baqarah 2:32]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قال يا آدم أنبئهم - 2-33#Teks ayat|Al-Baqarah 2:33]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فتلقى آدم من - 2-37#Teks ayat|Al-Baqarah 2:37]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/واستعينوا بالصبر والصلاة - 2-45#Teks ayat|Al-Baqarah 2:45]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال موسى - 2-54#Teks ayat|Al-Baqarah 2:54]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قلتم يا موسى - 2-61#Teks ayat|Al-Baqarah 2:61]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين آمنوا - 2-62#Teks ayat|Al-Baqarah 2:62]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال موسى - 2-67#Teks ayat|Al-Baqarah 2:67]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قالوا ادع لنا - 2-68#Teks ayat|Al-Baqarah 2:68]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قالوا ادع لنا - 2-69#Teks ayat|Al-Baqarah 2:69]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قالوا ادع لنا - 2-70#Teks ayat|Al-Baqarah 2:70]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قال إنه يقول - 2-71#Teks ayat|Al-Baqarah 2:71]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ثم قست قلوبكم - 2-74#Teks ayat|Al-Baqarah 2:74]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قل من كان عدوا - 2-97#Teks ayat|Al-Baqarah 2:97]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/من كان عدوا - 2-98#Teks ayat|Al-Baqarah 2:98]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ود كثير من - 2-109#Teks ayat|Al-Baqarah 2:109]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وأقيموا الصلاة وآتوا - 2-110#Teks ayat|Al-Baqarah 2:110]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولله المشرق والمغرب - 2-115#Teks ayat|Al-Baqarah 2:115]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إنا أرسلناك بالحق - 2-119#Teks ayat|Al-Baqarah 2:119]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولن ترضى عنك - 2-120#Teks ayat|Al-Baqarah 2:120]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ ابتلى إبراهيم - 2-124#Teks ayat|Al-Baqarah 2:124]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ يرفع إبراهيم - 2-127#Teks ayat|Al-Baqarah 2:127]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ربنا واجعلنا مسلمين - 2-128#Teks ayat|Al-Baqarah 2:128]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ربنا وابعث فيهم - 2-129#Teks ayat|Al-Baqarah 2:129]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومن يرغب عن - 2-130#Teks ayat|Al-Baqarah 2:130]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ووصى بها إبراهيم - 2-132#Teks ayat|Al-Baqarah 2:132]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أم تقولون إن - 2-140#Teks ayat|Al-Baqarah 2:140]"
 cssclasses:
   - arabic-note
 ---
@@ -14433,6 +14467,326 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `كَ` (imbuhan/akhiran terlepas dari identitas canonical)
   - Morfologi QAC: `REM – prefixed resumption particle ; ACC – accusative particle ; PRON – 2nd person masculine singular object pronoun ; الواو استئنافية ; حرف نصب والكاف ضمير متصل في محل نصب اسم «ان»`
   - Sumber: [QAC 2:252:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A252%3A7%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين كفروا - 2-6#Teks ayat|Al-Baqarah 2:6]]
+  - Bentuk ayat: `إِنَّ`
+  - Makna pada ayat: sesungguhnya
+  - Fungsi gramatikal: ACC – accusative particle ; حرف نصب
+  - Morfologi QAC: `ACC – accusative particle ; حرف نصب`
+  - Sumber: [QAC 2:6:1](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A6%3A1%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ألا إنهم هم - 2-12#Teks ayat|Al-Baqarah 2:12]]
+  - Bentuk ayat: `إِنَّهُمْ`
+  - Makna pada ayat: sesungguhnya mereka
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; حرف نصب و«هم» ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `هُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; حرف نصب و«هم» ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 2:12:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A12%3A2%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا قيل لهم - 2-13#Teks ayat|Al-Baqarah 2:13]]
+  - Bentuk ayat: `إِنَّهُمْ`
+  - Makna pada ayat: sesungguhnya mereka
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; حرف نصب و«هم» ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `هُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; حرف نصب و«هم» ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 2:13:14](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A13%3A14%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا لقوا الذين - 2-14#Teks ayat|Al-Baqarah 2:14]]
+  - Bentuk ayat: `إِنَّا`
+  - Makna pada ayat: sesungguhnya kami
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 1st person plural object pronoun ; حرف نصب و«نا» ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `ا` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 1st person plural object pronoun ; حرف نصب و«نا» ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 2:14:12](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A14%3A12%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يكاد البرق يخطف - 2-20#Teks ayat|Al-Baqarah 2:20]]
+  - Bentuk ayat: `إِنَّ`
+  - Makna pada ayat: sesungguhnya
+  - Fungsi gramatikal: ACC – accusative particle ; حرف نصب
+  - Morfologi QAC: `ACC – accusative particle ; حرف نصب`
+  - Sumber: [QAC 2:20:20](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A20%3A20%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إن الله لا - 2-26#Teks ayat|Al-Baqarah 2:26]]
+  - Bentuk ayat: `۞ إِنَّ`
+  - Makna pada ayat: sesungguhnya
+  - Fungsi gramatikal: ACC – accusative particle ; حرف نصب
+  - Morfologi QAC: `ACC – accusative particle ; حرف نصب`
+  - Sumber: [QAC 2:26:1](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A26%3A1%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال ربك - 2-30#Teks ayat|Al-Baqarah 2:30]]
+  - Bentuk ayat: `إِنِّي`
+  - Makna pada ayat: sesungguhnya Aku
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 1st person singular object pronoun ; حرف نصب والياء ضمير متصل في محل نصب اسم «ان»
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 1st person singular object pronoun ; حرف نصب والياء ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 2:30:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A30%3A5%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال ربك - 2-30#Teks ayat|Al-Baqarah 2:30]]
+  - Bentuk ayat: `إِنِّي`
+  - Makna pada ayat: sesungguhnya Aku
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 1st person singular object pronoun ; حرف نصب والياء ضمير متصل في محل نصب اسم «ان»
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 1st person singular object pronoun ; حرف نصب والياء ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 2:30:24](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A30%3A24%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قالوا سبحانك لا - 2-32#Teks ayat|Al-Baqarah 2:32]]
+  - Bentuk ayat: `إِنَّكَ`
+  - Makna pada ayat: sesungguhnya Engkau
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 2nd person masculine singular object pronoun ; حرف نصب والكاف ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `كَ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 2nd person masculine singular object pronoun ; حرف نصب والكاف ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 2:32:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A32%3A9%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قال يا آدم أنبئهم - 2-33#Teks ayat|Al-Baqarah 2:33]]
+  - Bentuk ayat: `إِنِّي`
+  - Makna pada ayat: sesungguhnya Aku
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 1st person singular object pronoun ; حرف نصب والياء ضمير متصل في محل نصب اسم «ان»
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 1st person singular object pronoun ; حرف نصب والياء ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 2:33:12](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A33%3A12%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فتلقى آدم من - 2-37#Teks ayat|Al-Baqarah 2:37]]
+  - Bentuk ayat: `إِنَّهُ`
+  - Makna pada ayat: sesungguhnya Dia
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 3rd person masculine singular object pronoun ; حرف نصب والهاء ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `هُ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 3rd person masculine singular object pronoun ; حرف نصب والهاء ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 2:37:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A37%3A8%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/واستعينوا بالصبر والصلاة - 2-45#Teks ayat|Al-Baqarah 2:45]]
+  - Bentuk ayat: `وَإِنَّهَا`
+  - Makna pada ayat: dan sesungguhnya ia
+  - Fungsi gramatikal: REM – prefixed resumption particle ; ACC – accusative particle ; PRON – 3rd person feminine singular object pronoun ; الواو استئنافية ; حرف نصب و«ها» ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هَا` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `REM – prefixed resumption particle ; ACC – accusative particle ; PRON – 3rd person feminine singular object pronoun ; الواو استئنافية ; حرف نصب و«ها» ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 2:45:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A45%3A4%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال موسى - 2-54#Teks ayat|Al-Baqarah 2:54]]
+  - Bentuk ayat: `إِنَّكُمْ`
+  - Makna pada ayat: sesungguhnya kalian
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 2nd person masculine plural object pronoun ; حرف نصب والكاف ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `كُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 2nd person masculine plural object pronoun ; حرف نصب والكاف ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 2:54:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A54%3A6%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال موسى - 2-54#Teks ayat|Al-Baqarah 2:54]]
+  - Bentuk ayat: `إِنَّهُ`
+  - Makna pada ayat: sesungguhnya Dia
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 3rd person masculine singular object pronoun ; حرف نصب والهاء ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `هُ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 3rd person masculine singular object pronoun ; حرف نصب والهاء ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 2:54:23](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A54%3A23%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قلتم يا موسى - 2-61#Teks ayat|Al-Baqarah 2:61]]
+  - Bentuk ayat: `فَإِنَّ`
+  - Makna pada ayat: maka sesungguhnya
+  - Fungsi gramatikal: REM – prefixed resumption particle ; ACC – accusative particle ; الفاء استئنافية ; حرف نصب
+  - Imbuhan: `فَ` (partikel fa prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; ACC – accusative particle ; الفاء استئنافية ; حرف نصب`
+  - Sumber: [QAC 2:61:33](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A61%3A33%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين آمنوا - 2-62#Teks ayat|Al-Baqarah 2:62]]
+  - Bentuk ayat: `إِنَّ`
+  - Makna pada ayat: sesungguhnya
+  - Fungsi gramatikal: ACC – accusative particle ; حرف نصب
+  - Morfologi QAC: `ACC – accusative particle ; حرف نصب`
+  - Sumber: [QAC 2:62:1](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A62%3A1%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال موسى - 2-67#Teks ayat|Al-Baqarah 2:67]]
+  - Bentuk ayat: `إِنَّ`
+  - Makna pada ayat: sesungguhnya
+  - Fungsi gramatikal: ACC – accusative particle ; حرف نصب
+  - Morfologi QAC: `ACC – accusative particle ; حرف نصب`
+  - Sumber: [QAC 2:67:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A67%3A5%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قالوا ادع لنا - 2-68#Teks ayat|Al-Baqarah 2:68]]
+  - Bentuk ayat: `إِنَّهُ`
+  - Makna pada ayat: sesungguhnya Dia
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 3rd person masculine singular object pronoun ; حرف نصب والهاء ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `هُ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 3rd person masculine singular object pronoun ; حرف نصب والهاء ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 2:68:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A68%3A10%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قالوا ادع لنا - 2-68#Teks ayat|Al-Baqarah 2:68]]
+  - Bentuk ayat: `إِنَّهَا`
+  - Makna pada ayat: bahwasanya ia
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 3rd person feminine singular object pronoun ; حرف نصب و«ها» ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `هَا` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 3rd person feminine singular object pronoun ; حرف نصب و«ها» ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 2:68:12](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A68%3A12%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قالوا ادع لنا - 2-69#Teks ayat|Al-Baqarah 2:69]]
+  - Bentuk ayat: `إِنَّهُ`
+  - Makna pada ayat: sesungguhnya Dia
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 3rd person masculine singular object pronoun ; حرف نصب والهاء ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `هُ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 3rd person masculine singular object pronoun ; حرف نصب والهاء ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 2:69:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A69%3A10%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قالوا ادع لنا - 2-69#Teks ayat|Al-Baqarah 2:69]]
+  - Bentuk ayat: `إِنَّهَا`
+  - Makna pada ayat: bahwasanya ia
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 3rd person feminine singular object pronoun ; حرف نصب و«ها» ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `هَا` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 3rd person feminine singular object pronoun ; حرف نصب و«ها» ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 2:69:12](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A69%3A12%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قالوا ادع لنا - 2-70#Teks ayat|Al-Baqarah 2:70]]
+  - Bentuk ayat: `إِنَّ`
+  - Makna pada ayat: sesungguhnya
+  - Fungsi gramatikal: ACC – accusative particle ; حرف نصب
+  - Morfologi QAC: `ACC – accusative particle ; حرف نصب`
+  - Sumber: [QAC 2:70:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A70%3A9%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قالوا ادع لنا - 2-70#Teks ayat|Al-Baqarah 2:70]]
+  - Bentuk ayat: `وَإِنَّا`
+  - Makna pada ayat: dan sesungguhnya kami
+  - Fungsi gramatikal: REM – prefixed resumption particle ; ACC – accusative particle ; PRON – 1st person plural object pronoun ; الواو استئنافية ; حرف نصب و«نا» ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `ا` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `REM – prefixed resumption particle ; ACC – accusative particle ; PRON – 1st person plural object pronoun ; الواو استئنافية ; حرف نصب و«نا» ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 2:70:13](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A70%3A13%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قال إنه يقول - 2-71#Teks ayat|Al-Baqarah 2:71]]
+  - Bentuk ayat: `إِنَّهُ`
+  - Makna pada ayat: sesungguhnya Dia
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 3rd person masculine singular object pronoun ; حرف نصب والهاء ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `هُ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 3rd person masculine singular object pronoun ; حرف نصب والهاء ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 2:71:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A71%3A2%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قال إنه يقول - 2-71#Teks ayat|Al-Baqarah 2:71]]
+  - Bentuk ayat: `إِنَّهَا`
+  - Makna pada ayat: bahwasanya ia
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 3rd person feminine singular object pronoun ; حرف نصب و«ها» ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `هَا` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 3rd person feminine singular object pronoun ; حرف نصب و«ها» ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 2:71:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A71%3A4%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ثم قست قلوبكم - 2-74#Teks ayat|Al-Baqarah 2:74]]
+  - Bentuk ayat: `وَإِنَّ`
+  - Makna pada ayat: dan sesungguhnya
+  - Fungsi gramatikal: REM – prefixed resumption particle ; ACC – accusative particle ; الواو استئنافية ; حرف نصب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; ACC – accusative particle ; الواو استئنافية ; حرف نصب`
+  - Sumber: [QAC 2:74:12](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A74%3A12%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ثم قست قلوبكم - 2-74#Teks ayat|Al-Baqarah 2:74]]
+  - Bentuk ayat: `وَإِنَّ`
+  - Makna pada ayat: dan sesungguhnya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; الواو عاطفة ; حرف نصب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; الواو عاطفة ; حرف نصب`
+  - Sumber: [QAC 2:74:19](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A74%3A19%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ثم قست قلوبكم - 2-74#Teks ayat|Al-Baqarah 2:74]]
+  - Bentuk ayat: `وَإِنَّ`
+  - Makna pada ayat: dan sesungguhnya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; الواو عاطفة ; حرف نصب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; الواو عاطفة ; حرف نصب`
+  - Sumber: [QAC 2:74:26](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A74%3A26%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قل من كان عدوا - 2-97#Teks ayat|Al-Baqarah 2:97]]
+  - Bentuk ayat: `فَإِنَّهُ`
+  - Makna pada ayat: maka sesungguhnya dia
+  - Fungsi gramatikal: RSLT – prefixed result particle ; ACC – accusative particle ; PRON – 3rd person masculine singular object pronoun ; الفاء واقعة في جواب الشرط ; حرف نصب والهاء ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `فَ` (partikel fa prefiks), `هُ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `RSLT – prefixed result particle ; ACC – accusative particle ; PRON – 3rd person masculine singular object pronoun ; الفاء واقعة في جواب الشرط ; حرف نصب والهاء ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 2:97:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A97%3A6%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/من كان عدوا - 2-98#Teks ayat|Al-Baqarah 2:98]]
+  - Bentuk ayat: `فَإِنَّ`
+  - Makna pada ayat: maka sesungguhnya
+  - Fungsi gramatikal: RSLT – prefixed result particle ; ACC – accusative particle ; الفاء واقعة في جواب الشرط ; حرف نصب
+  - Imbuhan: `فَ` (partikel fa prefiks)
+  - Morfologi QAC: `RSLT – prefixed result particle ; ACC – accusative particle ; الفاء واقعة في جواب الشرط ; حرف نصب`
+  - Sumber: [QAC 2:98:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A98%3A9%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ود كثير من - 2-109#Teks ayat|Al-Baqarah 2:109]]
+  - Bentuk ayat: `إِنَّ`
+  - Makna pada ayat: sesungguhnya
+  - Fungsi gramatikal: ACC – accusative particle ; حرف نصب
+  - Morfologi QAC: `ACC – accusative particle ; حرف نصب`
+  - Sumber: [QAC 2:109:28](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A109%3A28%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وأقيموا الصلاة وآتوا - 2-110#Teks ayat|Al-Baqarah 2:110]]
+  - Bentuk ayat: `إِنَّ`
+  - Makna pada ayat: sesungguhnya
+  - Fungsi gramatikal: ACC – accusative particle ; حرف نصب
+  - Morfologi QAC: `ACC – accusative particle ; حرف نصب`
+  - Sumber: [QAC 2:110:13](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A110%3A13%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولله المشرق والمغرب - 2-115#Teks ayat|Al-Baqarah 2:115]]
+  - Bentuk ayat: `إِنَّ`
+  - Makna pada ayat: sesungguhnya
+  - Fungsi gramatikal: ACC – accusative particle ; حرف نصب
+  - Morfologi QAC: `ACC – accusative particle ; حرف نصب`
+  - Sumber: [QAC 2:115:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A115%3A9%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إنا أرسلناك بالحق - 2-119#Teks ayat|Al-Baqarah 2:119]]
+  - Bentuk ayat: `إِنَّا`
+  - Makna pada ayat: sesungguhnya Kami
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 1st person plural object pronoun ; حرف نصب و«نا» ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `ا` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 1st person plural object pronoun ; حرف نصب و«نا» ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 2:119:1](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A119%3A1%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولن ترضى عنك - 2-120#Teks ayat|Al-Baqarah 2:120]]
+  - Bentuk ayat: `إِنَّ`
+  - Makna pada ayat: sesungguhnya
+  - Fungsi gramatikal: ACC – accusative particle ; حرف نصب
+  - Morfologi QAC: `ACC – accusative particle ; حرف نصب`
+  - Sumber: [QAC 2:120:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A120%3A11%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ ابتلى إبراهيم - 2-124#Teks ayat|Al-Baqarah 2:124]]
+  - Bentuk ayat: `إِنِّي`
+  - Makna pada ayat: sesungguhnya Aku
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 1st person singular object pronoun ; حرف نصب والياء ضمير متصل في محل نصب اسم «ان»
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 1st person singular object pronoun ; حرف نصب والياء ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 2:124:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A124%3A8%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ يرفع إبراهيم - 2-127#Teks ayat|Al-Baqarah 2:127]]
+  - Bentuk ayat: `إِنَّكَ`
+  - Makna pada ayat: sesungguhnya Engkau
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 2nd person masculine singular object pronoun ; حرف نصب والكاف ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `كَ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 2nd person masculine singular object pronoun ; حرف نصب والكاف ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 2:127:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A127%3A11%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ربنا واجعلنا مسلمين - 2-128#Teks ayat|Al-Baqarah 2:128]]
+  - Bentuk ayat: `إِنَّكَ`
+  - Makna pada ayat: sesungguhnya Engkau
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 2nd person masculine singular object pronoun ; حرف نصب والكاف ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `كَ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 2nd person masculine singular object pronoun ; حرف نصب والكاف ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 2:128:14](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A128%3A14%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ربنا وابعث فيهم - 2-129#Teks ayat|Al-Baqarah 2:129]]
+  - Bentuk ayat: `إِنَّكَ`
+  - Makna pada ayat: sesungguhnya Engkau
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 2nd person masculine singular object pronoun ; حرف نصب والكاف ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `كَ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 2nd person masculine singular object pronoun ; حرف نصب والكاف ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 2:129:13](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A129%3A13%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومن يرغب عن - 2-130#Teks ayat|Al-Baqarah 2:130]]
+  - Bentuk ayat: `وَإِنَّهُ`
+  - Makna pada ayat: dan sesungguhnya ia
+  - Fungsi gramatikal: REM – prefixed resumption particle ; ACC – accusative particle ; PRON – 3rd person masculine singular object pronoun ; الواو استئنافية ; حرف نصب والهاء ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هُ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `REM – prefixed resumption particle ; ACC – accusative particle ; PRON – 3rd person masculine singular object pronoun ; الواو استئنافية ; حرف نصب والهاء ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 2:130:14](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A130%3A14%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ووصى بها إبراهيم - 2-132#Teks ayat|Al-Baqarah 2:132]]
+  - Bentuk ayat: `إِنَّ`
+  - Makna pada ayat: sesungguhnya
+  - Fungsi gramatikal: ACC – accusative particle ; حرف نصب
+  - Morfologi QAC: `ACC – accusative particle ; حرف نصب`
+  - Sumber: [QAC 2:132:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A132%3A7%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أم تقولون إن - 2-140#Teks ayat|Al-Baqarah 2:140]]
+  - Bentuk ayat: `إِنَّ`
+  - Makna pada ayat: sesungguhnya
+  - Fungsi gramatikal: ACC – accusative particle ; حرف نصب
+  - Morfologi QAC: `ACC – accusative particle ; حرف نصب`
+  - Sumber: [QAC 2:140:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A140%3A3%29)
 ## Pertanyaan terbuka
 
 ## Tautan

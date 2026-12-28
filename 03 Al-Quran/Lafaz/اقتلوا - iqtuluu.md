@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ودوا لو تكفرون - 4-89#Teks ayat|An-Nisa 4:89]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ستجدون آخرين يريدون - 4-91#Teks ayat|An-Nisa 4:91]]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/واقتلوهم حيث ثقفتموهم - 2-191#Teks ayat|Al-Baqarah 2:191]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال موسى - 2-54#Teks ayat|Al-Baqarah 2:54]"
 cssclasses:
   - arabic-note
 ---
@@ -115,6 +116,14 @@ cssclasses:
   - Imbuhan: `فَ` (partikel fa prefiks), `هُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
   - Morfologi QAC: `RSLT – prefixed result particle ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; الفاء واقعة في جواب الشرط ; فعل أمر والواو ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 2:191:22](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A191%3A22%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال موسى - 2-54#Teks ayat|Al-Baqarah 2:54]]
+  - Bentuk ayat: `فَاقْتُلُوا`
+  - Makna pada ayat: maka bunuhlah
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; الفاء عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `فَ` (partikel fa prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; الفاء عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:54:14](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A54%3A14%29)
 ## Pertanyaan terbuka
 
 ## Tautan

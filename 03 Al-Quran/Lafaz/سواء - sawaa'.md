@@ -30,6 +30,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ودوا لو تكفرون - 4-89#Teks ayat|An-Nisa 4:89]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ليسوا سواء من - 3-113#Teks ayat|Ali 'Imran 3:113]]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/قل يا أهل الكتاب - 3-64#Teks ayat|Ali 'Imran 3:64]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين كفروا - 2-6#Teks ayat|Al-Baqarah 2:6]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أم تريدون أن - 2-108#Teks ayat|Al-Baqarah 2:108]"
 cssclasses:
   - arabic-note
 ---
@@ -250,6 +252,20 @@ cssclasses:
   - Fungsi gramatikal: ADJ – genitive masculine indefinite adjective ; صفة مجرورة
   - Morfologi QAC: `ADJ – genitive masculine indefinite adjective ; صفة مجرورة`
   - Sumber: [QAC 3:64:7](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A64%3A7%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين كفروا - 2-6#Teks ayat|Al-Baqarah 2:6]]
+  - Bentuk ayat: `سَوَاءٌ`
+  - Makna pada ayat: sama
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 2:6:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A6%3A4%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أم تريدون أن - 2-108#Teks ayat|Al-Baqarah 2:108]]
+  - Bentuk ayat: `سَوَاءَ`
+  - Makna pada ayat: lurus
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 2:108:17](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A108%3A17%29)
 ## Pertanyaan terbuka
 
 

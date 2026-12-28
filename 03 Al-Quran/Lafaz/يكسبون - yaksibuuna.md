@@ -18,6 +18,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولو أن أهل - 7-96#Teks ayat|Al-A'raf 7:96]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وذروا ظاهر الإثم - 6-120#Teks ayat|Al-An'am 6:120]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وكذلك نولي بعض - 6-129#Teks ayat|Al-An'am 6:129]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فويل للذين يكتبون - 2-79#Teks ayat|Al-Baqarah 2:79]"
 cssclasses:
   - arabic-note
 ---
@@ -150,6 +151,13 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 6:129:8](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A129%3A8%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فويل للذين يكتبون - 2-79#Teks ayat|Al-Baqarah 2:79]]
+  - Bentuk ayat: `يَكْسِبُونَ`
+  - Makna pada ayat: mereka kerjakan
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:79:24](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A79%3A24%29)
 ## Pertanyaan terbuka
 
 ## Tautan

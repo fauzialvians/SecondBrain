@@ -41,6 +41,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يوصيكم الله في - 4-11#Teks ayat|An-Nisa 4:11]]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/إذ قال الله - 3-55#Teks ayat|Ali 'Imran 3:55]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/زين للذين كفروا - 2-212#Teks ayat|Al-Baqarah 2:212]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن الله لا - 2-26#Teks ayat|Al-Baqarah 2:26]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ أخذنا ميثاقكم - 2-63#Teks ayat|Al-Baqarah 2:63]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ أخذنا ميثاقكم - 2-93#Teks ayat|Al-Baqarah 2:93]"
 cssclasses:
   - arabic-note
 ---
@@ -379,6 +382,30 @@ cssclasses:
   - Imbuhan: `هُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
   - Morfologi QAC: `LOC – accusative masculine location adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف مكان منصوب و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 2:212:12](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A212%3A12%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إن الله لا - 2-26#Teks ayat|Al-Baqarah 2:26]]
+  - Bentuk ayat: `فَوْقَهَا ۚ`
+  - Makna pada ayat: lebih rendah darinya
+  - Fungsi gramatikal: LOC – accusative masculine location adverb ; PRON – 3rd person feminine singular possessive pronoun ; ظرف مكان منصوب و«ها» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هَا` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `LOC – accusative masculine location adverb ; PRON – 3rd person feminine singular possessive pronoun ; ظرف مكان منصوب و«ها» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:26:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A26%3A11%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ أخذنا ميثاقكم - 2-63#Teks ayat|Al-Baqarah 2:63]]
+  - Bentuk ayat: `فَوْقَكُمُ`
+  - Makna pada ayat: diatasmu
+  - Fungsi gramatikal: LOC – accusative masculine location adverb ; PRON – 2nd person masculine plural possessive pronoun ; ظرف مكان منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمُ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `LOC – accusative masculine location adverb ; PRON – 2nd person masculine plural possessive pronoun ; ظرف مكان منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:63:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A63%3A5%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ أخذنا ميثاقكم - 2-93#Teks ayat|Al-Baqarah 2:93]]
+  - Bentuk ayat: `فَوْقَكُمُ`
+  - Makna pada ayat: diatasmu
+  - Fungsi gramatikal: LOC – accusative masculine location adverb ; PRON – 2nd person masculine plural possessive pronoun ; ظرف مكان منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمُ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `LOC – accusative masculine location adverb ; PRON – 2nd person masculine plural possessive pronoun ; ظرف مكان منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:93:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A93%3A5%29)
 ## Pertanyaan terbuka
 
 ## Tautan

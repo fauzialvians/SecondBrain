@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/إن إبراهيم كان - 16-120#Teks ayat|An-Nahl 16:120]]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/وكذلك جعلناكم أمة - 2-143#Teks ayat|Al-Baqarah 2:143]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/كان الناس أمة - 2-213#Teks ayat|Al-Baqarah 2:213]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ربنا واجعلنا مسلمين - 2-128#Teks ayat|Al-Baqarah 2:128]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative feminine singular indefinite noun ; اسم منصوب
   - Morfologi QAC: `N – accusative feminine singular indefinite noun ; اسم منصوب`
   - Sumber: [QAC 2:213:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A213%3A3%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ربنا واجعلنا مسلمين - 2-128#Teks ayat|Al-Baqarah 2:128]]
+  - Bentuk ayat: `أُمَّةً`
+  - Makna pada ayat: umat
+  - Fungsi gramatikal: N – accusative feminine singular indefinite noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 2:128:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A128%3A7%29)
 ## Pertanyaan terbuka
 
 ## Tautan

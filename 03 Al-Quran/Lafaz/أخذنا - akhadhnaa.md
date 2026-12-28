@@ -26,6 +26,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ورفعنا فوقهم الطور - 4-154#Teks ayat|An-Nisa 4:154]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ومن الذين قالوا - 5-14#Teks ayat|Al-Ma'idah 5:14]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لقد أخذنا ميثاق - 5-70#Teks ayat|Al-Ma'idah 5:70]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ أخذنا ميثاقكم - 2-63#Teks ayat|Al-Baqarah 2:63]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ أخذنا ميثاق - 2-83#Teks ayat|Al-Baqarah 2:83]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ أخذنا ميثاقكم - 2-84#Teks ayat|Al-Baqarah 2:84]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ أخذنا ميثاقكم - 2-93#Teks ayat|Al-Baqarah 2:93]"
 cssclasses:
   - arabic-note
 ---
@@ -241,6 +245,34 @@ cssclasses:
   - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 5:70:2](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A70%3A2%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ أخذنا ميثاقكم - 2-63#Teks ayat|Al-Baqarah 2:63]]
+  - Bentuk ayat: `أَخَذْنَا`
+  - Makna pada ayat: Kami mengambil
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:63:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A63%3A2%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ أخذنا ميثاق - 2-83#Teks ayat|Al-Baqarah 2:83]]
+  - Bentuk ayat: `أَخَذْنَا`
+  - Makna pada ayat: Kami mengambil
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:83:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A83%3A2%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ أخذنا ميثاقكم - 2-84#Teks ayat|Al-Baqarah 2:84]]
+  - Bentuk ayat: `أَخَذْنَا`
+  - Makna pada ayat: Kami mengambil
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:84:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A84%3A2%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ أخذنا ميثاقكم - 2-93#Teks ayat|Al-Baqarah 2:93]]
+  - Bentuk ayat: `أَخَذْنَا`
+  - Makna pada ayat: Kami mengambil
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:93:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A93%3A2%29)
 ## Pertanyaan terbuka
 
 ## Tautan

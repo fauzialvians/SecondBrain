@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذ قال موسى - 5-20#Teks ayat|Al-Ma'idah 5:20]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ضربت عليهم الذلة - 3-112#Teks ayat|Ali 'Imran 3:112]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/لقد سمع الله - 3-181#Teks ayat|Ali 'Imran 3:181]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا قيل لهم - 2-91#Teks ayat|Al-Baqarah 2:91]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +69,13 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
   - Sumber: [QAC 3:181:16](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A181%3A16%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا قيل لهم - 2-91#Teks ayat|Al-Baqarah 2:91]]
+  - Bentuk ayat: `أَنبِيَاءَ`
+  - Makna pada ayat: Nabi-Nabi
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 2:91:24](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A91%3A24%29)
 ## Pertanyaan terbuka
 
 ## Tautan

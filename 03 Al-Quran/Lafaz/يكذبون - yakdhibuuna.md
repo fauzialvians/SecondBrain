@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "mereka berdusta"
 occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/فأعقبهم نفاقا في - 9-77#Teks ayat|At-Tawbah 9:77]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/في قلوبهم مرض - 2-10#Teks ayat|Al-Baqarah 2:10]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,13 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 9:77:15](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A77%3A15%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/في قلوبهم مرض - 2-10#Teks ayat|Al-Baqarah 2:10]]
+  - Bentuk ayat: `يَكْذِبُونَ`
+  - Makna pada ayat: berdusta
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:10:12](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A10%3A12%29)
 ## Pertanyaan terbuka
 
 ## Tautan

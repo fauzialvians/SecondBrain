@@ -29,6 +29,8 @@ occurrences:
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/ذرية بعضها من - 3-34#Teks ayat|Ali 'Imran 3:34]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/فلما وضعتها قالت - 3-36#Teks ayat|Ali 'Imran 3:36]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/هنالك دعا زكريا - 3-38#Teks ayat|Ali 'Imran 3:38]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ ابتلى إبراهيم - 2-124#Teks ayat|Al-Baqarah 2:124]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ربنا واجعلنا مسلمين - 2-128#Teks ayat|Al-Baqarah 2:128]"
 cssclasses:
   - arabic-note
 ---
@@ -273,6 +275,22 @@ cssclasses:
   - Fungsi gramatikal: N – accusative feminine indefinite noun ; اسم منصوب
   - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 3:38:11](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A38%3A11%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ ابتلى إبراهيم - 2-124#Teks ayat|Al-Baqarah 2:124]]
+  - Bentuk ayat: `ذُرِّيَّتِي ۖ`
+  - Makna pada ayat: keturunanku
+  - Fungsi gramatikal: N – genitive feminine noun ; PRON – 1st person singular possessive pronoun ; اسم مجرور والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – genitive feminine noun ; PRON – 1st person singular possessive pronoun ; اسم مجرور والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:124:14](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A124%3A14%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ربنا واجعلنا مسلمين - 2-128#Teks ayat|Al-Baqarah 2:128]]
+  - Bentuk ayat: `ذُرِّيَّتِنَا`
+  - Makna pada ayat: keturunan/anak cucu kami
+  - Fungsi gramatikal: N – genitive feminine noun ; PRON – 1st person plural possessive pronoun ; اسم مجرور و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – genitive feminine noun ; PRON – 1st person plural possessive pronoun ; اسم مجرور و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:128:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A128%3A6%29)
 ## Pertanyaan terbuka
 
 ## Tautan

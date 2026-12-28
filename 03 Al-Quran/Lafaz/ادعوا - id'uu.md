@@ -24,6 +24,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قل أمر ربي - 7-29#Teks ayat|Al-A'raf 7:29]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ادعوا ربكم تضرعا - 7-55#Teks ayat|Al-A'raf 7:55]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولا تفسدوا في - 7-56#Teks ayat|Al-A'raf 7:56]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإن كنتم في - 2-23#Teks ayat|Al-Baqarah 2:23]"
 cssclasses:
   - arabic-note
 ---
@@ -219,6 +220,14 @@ cssclasses:
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 7:56:7](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A56%3A7%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإن كنتم في - 2-23#Teks ayat|Al-Baqarah 2:23]]
+  - Bentuk ayat: `وَادْعُوا`
+  - Makna pada ayat: dan panggillah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:23:13](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A23%3A13%29)
 ## Pertanyaan terbuka
 
 ## Tautan

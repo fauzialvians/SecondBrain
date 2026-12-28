@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "halilintar"
 occurrences:
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/ويسبح الرعد بحمده - 13-13#Teks ayat|Ar-Ra'd 13:13]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أو كصيب من - 2-19#Teks ayat|Al-Baqarah 2:19]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,13 @@ cssclasses:
   - Morfologi QAC: `N – accusative feminine plural noun → Lightning ; اسم منصوب`
   - Sumber: [QAC 13:13:8](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A13%3A8%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أو كصيب من - 2-19#Teks ayat|Al-Baqarah 2:19]]
+  - Bentuk ayat: `الصَّوَاعِقِ`
+  - Makna pada ayat: petir
+  - Fungsi gramatikal: N – genitive feminine plural noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
+  - Sumber: [QAC 2:19:14](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A19%3A14%29)
 ## Pertanyaan terbuka
 
 ## Tautan

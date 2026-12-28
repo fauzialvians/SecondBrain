@@ -84,6 +84,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-51#Teks ayat|An-Nisa 4:51]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/فلا وربك لا - 4-65#Teks ayat|An-Nisa 4:65]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/يؤمنون بالله واليوم - 3-114#Teks ayat|Ali 'Imran 3:114]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الذين يؤمنون بالغيب - 2-3#Teks ayat|Al-Baqarah 2:3]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/والذين يؤمنون بما - 2-4#Teks ayat|Al-Baqarah 2:4]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين كفروا - 2-6#Teks ayat|Al-Baqarah 2:6]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقالوا قلوبنا غلف - 2-88#Teks ayat|Al-Baqarah 2:88]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أوكلما عاهدوا عهدا - 2-100#Teks ayat|Al-Baqarah 2:100]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الذين آتيناهم الكتاب - 2-121#Teks ayat|Al-Baqarah 2:121]"
 cssclasses:
   - arabic-note
 ---
@@ -769,6 +775,48 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 3:114:1](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A114%3A1%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الذين يؤمنون بالغيب - 2-3#Teks ayat|Al-Baqarah 2:3]]
+  - Bentuk ayat: `يُؤْمِنُونَ`
+  - Makna pada ayat: beriman
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:3:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A3%3A2%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/والذين يؤمنون بما - 2-4#Teks ayat|Al-Baqarah 2:4]]
+  - Bentuk ayat: `يُؤْمِنُونَ`
+  - Makna pada ayat: beriman
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:4:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A4%3A2%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين كفروا - 2-6#Teks ayat|Al-Baqarah 2:6]]
+  - Bentuk ayat: `يُؤْمِنُونَ`
+  - Makna pada ayat: mereka beriman
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:6:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A6%3A11%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقالوا قلوبنا غلف - 2-88#Teks ayat|Al-Baqarah 2:88]]
+  - Bentuk ayat: `يُؤْمِنُونَ`
+  - Makna pada ayat: mereka yang beriman
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:88:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A88%3A10%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أوكلما عاهدوا عهدا - 2-100#Teks ayat|Al-Baqarah 2:100]]
+  - Bentuk ayat: `يُؤْمِنُونَ`
+  - Makna pada ayat: mereka beriman
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:100:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A100%3A10%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الذين آتيناهم الكتاب - 2-121#Teks ayat|Al-Baqarah 2:121]]
+  - Bentuk ayat: `يُؤْمِنُونَ`
+  - Makna pada ayat: mereka beriman
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:121:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A121%3A8%29)
 ## Pertanyaan terbuka
 
 ## Tautan

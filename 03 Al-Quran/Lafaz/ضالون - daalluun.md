@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/قال ومن يقنط - 15-56#Teks ayat|Al-Hijr 15:56]]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين كفروا - 3-90#Teks ayat|Ali 'Imran 3:90]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/ليس عليكم جناح - 2-198#Teks ayat|Al-Baqarah 2:198]"
+  - "[03 Al-Quran/Ayat/001 Al-Fatihah/صراط الذين أنعمت - 1-7#Teks ayat|Al-Fatihah 1:7]"
 cssclasses:
   - arabic-note
 ---
@@ -113,6 +114,13 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
   - Sumber: [QAC 2:198:26](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A198%3A26%29)
+
+- [[03 Al-Quran/Ayat/001 Al-Fatihah/صراط الذين أنعمت - 1-7#Teks ayat|Al-Fatihah 1:7]]
+  - Bentuk ayat: `الضَّالِّينَ`
+  - Makna pada ayat: orang-orang yang sesat
+  - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 1:7:9](https://corpus.quran.com/wordmorphology.jsp?location=%281%3A7%3A9%29)
 ## Pertanyaan terbuka
 
 ## Tautan

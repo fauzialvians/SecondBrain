@@ -18,6 +18,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وأن أقيموا الصلاة - 6-72#Teks ayat|Al-An'am 6:72]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-77#Teks ayat|An-Nisa 4:77]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/فإذا قضيتم الصلاة - 4-103#Teks ayat|An-Nisa 4:103]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وأقيموا الصلاة وآتوا - 2-43#Teks ayat|Al-Baqarah 2:43]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ أخذنا ميثاق - 2-83#Teks ayat|Al-Baqarah 2:83]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وأقيموا الصلاة وآتوا - 2-110#Teks ayat|Al-Baqarah 2:110]"
 cssclasses:
   - arabic-note
 ---
@@ -150,6 +153,30 @@ cssclasses:
   - Morfologi QAC: `RSLT – prefixed result particle ; V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; الفاء واقعة في جواب الشرط ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 4:103:12](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A103%3A12%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وأقيموا الصلاة وآتوا - 2-43#Teks ayat|Al-Baqarah 2:43]]
+  - Bentuk ayat: `وَأَقِيمُوا`
+  - Makna pada ayat: dan dirikanlah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:43:1](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A43%3A1%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ أخذنا ميثاق - 2-83#Teks ayat|Al-Baqarah 2:83]]
+  - Bentuk ayat: `وَأَقِيمُوا`
+  - Makna pada ayat: dan dirikanlah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:83:19](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A83%3A19%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وأقيموا الصلاة وآتوا - 2-110#Teks ayat|Al-Baqarah 2:110]]
+  - Bentuk ayat: `وَأَقِيمُوا`
+  - Makna pada ayat: dan dirikanlah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:110:1](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A110%3A1%29)
 ## Pertanyaan terbuka
 
 ## Tautan

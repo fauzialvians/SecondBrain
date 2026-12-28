@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "pembebasan dari dosa"
 occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإذ قيل لهم - 7-161#Teks ayat|Al-A'raf 7:161]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قلنا ادخلوا - 2-58#Teks ayat|Al-Baqarah 2:58]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,13 @@ cssclasses:
   - Morfologi QAC: `N – nominative feminine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 7:161:12](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A161%3A12%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قلنا ادخلوا - 2-58#Teks ayat|Al-Baqarah 2:58]]
+  - Bentuk ayat: `حِطَّةٌ`
+  - Makna pada ayat: bebaskan dosa
+  - Fungsi gramatikal: N – nominative feminine indefinite noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 2:58:15](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A58%3A15%29)
 ## Pertanyaan terbuka
 
 ## Tautan

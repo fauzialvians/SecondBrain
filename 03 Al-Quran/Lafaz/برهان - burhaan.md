@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/أم اتخذوا من - 21-24#Teks ayat|Al-Anbiya 21:24]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/ولقد همت به - 12-24#Teks ayat|Yusuf 12:24]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الناس قد - 4-174#Teks ayat|An-Nisa 4:174]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقالوا لن يدخل - 2-111#Teks ayat|Al-Baqarah 2:111]"
 cssclasses:
   - arabic-note
 ---
@@ -87,6 +88,14 @@ cssclasses:
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 4:174:5](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A174%3A5%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقالوا لن يدخل - 2-111#Teks ayat|Al-Baqarah 2:111]]
+  - Bentuk ayat: `بُرْهَانَكُمْ`
+  - Makna pada ayat: bukti kebenaranmu
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:111:15](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A111%3A15%29)
 ## Pertanyaan terbuka
 
 ## Tautan

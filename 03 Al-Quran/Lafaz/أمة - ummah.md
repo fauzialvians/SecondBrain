@@ -44,6 +44,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ولتكن منكم أمة - 3-104#Teks ayat|Ali 'Imran 3:104]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/كنتم خير أمة - 3-110#Teks ayat|Ali 'Imran 3:110]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ليسوا سواء من - 3-113#Teks ayat|Ali 'Imran 3:113]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/تلك أمة قد - 2-134#Teks ayat|Al-Baqarah 2:134]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/تلك أمة قد - 2-141#Teks ayat|Al-Baqarah 2:141]"
 cssclasses:
   - arabic-note
 ---
@@ -417,6 +419,20 @@ cssclasses:
   - Morfologi QAC: `N – nominative feminine singular indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 3:113:6](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A113%3A6%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/تلك أمة قد - 2-134#Teks ayat|Al-Baqarah 2:134]]
+  - Bentuk ayat: `أُمَّةٌ`
+  - Makna pada ayat: umat
+  - Fungsi gramatikal: N – nominative feminine singular indefinite noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 2:134:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A134%3A2%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/تلك أمة قد - 2-141#Teks ayat|Al-Baqarah 2:141]]
+  - Bentuk ayat: `أُمَّةٌ`
+  - Makna pada ayat: umat
+  - Fungsi gramatikal: N – nominative feminine singular indefinite noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 2:141:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A141%3A2%29)
 ## Pertanyaan terbuka
 
 ## Tautan

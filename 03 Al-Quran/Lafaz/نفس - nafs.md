@@ -128,6 +128,10 @@ occurrences:
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومن الناس من - 2-207#Teks ayat|Al-Baqarah 2:207]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا طلقتم النساء - 2-231#Teks ayat|Al-Baqarah 2:231]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/والوالدات يرضعن أولادهن - 2-233#Teks ayat|Al-Baqarah 2:233]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/واتقوا يوما لا - 2-48#Teks ayat|Al-Baqarah 2:48]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قتلتم نفسا - 2-72#Teks ayat|Al-Baqarah 2:72]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/واتقوا يوما لا - 2-123#Teks ayat|Al-Baqarah 2:123]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومن يرغب عن - 2-130#Teks ayat|Al-Baqarah 2:130]"
 cssclasses:
   - arabic-note
 ---
@@ -1287,6 +1291,49 @@ cssclasses:
   - Fungsi gramatikal: N – nominative feminine singular indefinite noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative feminine singular indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 2:233:19](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A233%3A19%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/واتقوا يوما لا - 2-48#Teks ayat|Al-Baqarah 2:48]]
+  - Bentuk ayat: `نَفْسٌ`
+  - Makna pada ayat: seseorang
+  - Fungsi gramatikal: N – nominative feminine singular indefinite noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 2:48:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A48%3A5%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/واتقوا يوما لا - 2-48#Teks ayat|Al-Baqarah 2:48]]
+  - Bentuk ayat: `نَّفْسٍ`
+  - Makna pada ayat: orang lain
+  - Fungsi gramatikal: N – genitive feminine singular indefinite noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive feminine singular indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 2:48:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A48%3A7%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قتلتم نفسا - 2-72#Teks ayat|Al-Baqarah 2:72]]
+  - Bentuk ayat: `نَفْسًا`
+  - Makna pada ayat: seseorang
+  - Fungsi gramatikal: N – accusative feminine singular indefinite noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 2:72:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A72%3A3%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/واتقوا يوما لا - 2-123#Teks ayat|Al-Baqarah 2:123]]
+  - Bentuk ayat: `نَفْسٌ`
+  - Makna pada ayat: seseorang
+  - Fungsi gramatikal: N – nominative feminine singular indefinite noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 2:123:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A123%3A5%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/واتقوا يوما لا - 2-123#Teks ayat|Al-Baqarah 2:123]]
+  - Bentuk ayat: `نَّفْسٍ`
+  - Makna pada ayat: seseorang
+  - Fungsi gramatikal: N – genitive feminine singular indefinite noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive feminine singular indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 2:123:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A123%3A7%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومن يرغب عن - 2-130#Teks ayat|Al-Baqarah 2:130]]
+  - Bentuk ayat: `نَفْسَهُ ۚ`
+  - Makna pada ayat: dirinya sendiri
+  - Fungsi gramatikal: N – accusative feminine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – accusative feminine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:130:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A130%3A9%29)
 ## Pertanyaan terbuka
 
 ## Tautan

@@ -144,6 +144,9 @@ occurrences:
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/قل يا أهل الكتاب - 3-64#Teks ayat|Ali 'Imran 3:64]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/ما كان لبشر - 3-79#Teks ayat|Ali 'Imran 3:79]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومن الناس من - 2-165#Teks ayat|Al-Baqarah 2:165]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإن كنتم في - 2-23#Teks ayat|Al-Baqarah 2:23]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قل إن كانت - 2-94#Teks ayat|Al-Baqarah 2:94]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تعلم أن - 2-107#Teks ayat|Al-Baqarah 2:107]"
 cssclasses:
   - arabic-note
 ---
@@ -1264,6 +1267,27 @@ cssclasses:
   - Fungsi gramatikal: N – genitive noun ; اسم مجرور
   - Morfologi QAC: `N – genitive noun ; اسم مجرور`
   - Sumber: [QAC 2:165:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A165%3A6%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإن كنتم في - 2-23#Teks ayat|Al-Baqarah 2:23]]
+  - Bentuk ayat: `دُونِ`
+  - Makna pada ayat: selain
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 2:23:16](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A23%3A16%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قل إن كانت - 2-94#Teks ayat|Al-Baqarah 2:94]]
+  - Bentuk ayat: `دُونِ`
+  - Makna pada ayat: selain
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 2:94:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A94%3A11%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تعلم أن - 2-107#Teks ayat|Al-Baqarah 2:107]]
+  - Bentuk ayat: `دُونِ`
+  - Makna pada ayat: selain
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 2:107:12](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A107%3A12%29)
 ## Pertanyaan terbuka
 
 

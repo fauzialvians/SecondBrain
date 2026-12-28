@@ -7,6 +7,7 @@ meaning: "yang mengeluarkan/menampakkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/يحذر المنافقون أن - 9-64#Teks ayat|At-Tawbah 9:64]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/إن الله فالق - 6-95#Teks ayat|Al-An'am 6:95]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قتلتم نفسا - 2-72#Teks ayat|Al-Baqarah 2:72]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,13 @@ cssclasses:
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine (form IV) active participle ; الواو عاطفة ; اسم مرفوع`
   - Sumber: [QAC 6:95:10](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A95%3A10%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قتلتم نفسا - 2-72#Teks ayat|Al-Baqarah 2:72]]
+  - Bentuk ayat: `مُخْرِجٌ`
+  - Makna pada ayat: mengeluarkan
+  - Fungsi gramatikal: N – nominative masculine indefinite (form IV) active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine indefinite (form IV) active participle ; اسم مرفوع`
+  - Sumber: [QAC 2:72:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A72%3A7%29)
 ## Pertanyaan terbuka
 
 ## Tautan

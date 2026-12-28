@@ -24,6 +24,11 @@ occurrences:
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/وإن منهم لفريقا - 3-78#Teks ayat|Ali 'Imran 3:78]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/الذين آتيناهم الكتاب - 2-146#Teks ayat|Al-Baqarah 2:146]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولا تأكلوا أموالكم - 2-188#Teks ayat|Al-Baqarah 2:188]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أفتطمعون أن يؤمنوا - 2-75#Teks ayat|Al-Baqarah 2:75]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ثم أنتم هؤلاء - 2-85#Teks ayat|Al-Baqarah 2:85]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولقد آتينا موسى - 2-87#Teks ayat|Al-Baqarah 2:87]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أوكلما عاهدوا عهدا - 2-100#Teks ayat|Al-Baqarah 2:100]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولما جاءهم رسول - 2-101#Teks ayat|Al-Baqarah 2:101]"
 cssclasses:
   - arabic-note
 ---
@@ -235,6 +240,50 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 2:188:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A188%3A11%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أفتطمعون أن يؤمنوا - 2-75#Teks ayat|Al-Baqarah 2:75]]
+  - Bentuk ayat: `فَرِيقٌ`
+  - Makna pada ayat: segolongan
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 2:75:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A75%3A7%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ثم أنتم هؤلاء - 2-85#Teks ayat|Al-Baqarah 2:85]]
+  - Bentuk ayat: `فَرِيقًا`
+  - Makna pada ayat: segolongan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 2:85:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A85%3A7%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولقد آتينا موسى - 2-87#Teks ayat|Al-Baqarah 2:87]]
+  - Bentuk ayat: `فَفَرِيقًا`
+  - Makna pada ayat: maka beberapa golongan
+  - Fungsi gramatikal: REM – prefixed resumption particle ; N – accusative masculine indefinite noun ; الفاء استئنافية ; اسم منصوب
+  - Imbuhan: `فَ` (partikel fa prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; N – accusative masculine indefinite noun ; الفاء استئنافية ; اسم منصوب`
+  - Sumber: [QAC 2:87:25](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A87%3A25%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولقد آتينا موسى - 2-87#Teks ayat|Al-Baqarah 2:87]]
+  - Bentuk ayat: `وَفَرِيقًا`
+  - Makna pada ayat: dan beberapa golongan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 2:87:27](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A87%3A27%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أوكلما عاهدوا عهدا - 2-100#Teks ayat|Al-Baqarah 2:100]]
+  - Bentuk ayat: `فَرِيقٌ`
+  - Makna pada ayat: segolongan
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 2:100:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A100%3A5%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولما جاءهم رسول - 2-101#Teks ayat|Al-Baqarah 2:101]]
+  - Bentuk ayat: `فَرِيقٌ`
+  - Makna pada ayat: segolongan
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 2:101:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A101%3A11%29)
 ## Pertanyaan terbuka
 
 ## Tautan

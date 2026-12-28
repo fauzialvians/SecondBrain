@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "adalah keduanya"
 occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ما المسيح ابن - 5-75#Teks ayat|Al-Ma'idah 5:75]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فأزلهما الشيطان عنها - 2-36#Teks ayat|Al-Baqarah 2:36]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,13 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine dual perfect verb ; PRON – subject pronoun ; فعل ماض والألف ضمير متصل في محل رفع اسم «كان»`
   - Sumber: [QAC 5:75:14](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A75%3A14%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فأزلهما الشيطان عنها - 2-36#Teks ayat|Al-Baqarah 2:36]]
+  - Bentuk ayat: `كَانَا`
+  - Makna pada ayat: adalah keduanya
+  - Fungsi gramatikal: V – 3rd person masculine dual perfect verb ; PRON – subject pronoun ; فعل ماض والألف ضمير متصل في محل رفع اسم «كان»
+  - Morfologi QAC: `V – 3rd person masculine dual perfect verb ; PRON – subject pronoun ; فعل ماض والألف ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 2:36:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A36%3A6%29)
 ## Pertanyaan terbuka
 
 ## Tautan

@@ -7,6 +7,7 @@ meaning: "meninggikan"
 occurrences:
   - "[[03 Al-Quran/Ayat/058 Al-Mujadila/يا أيها الذين آمنوا - 58-11#Teks ayat|Al-Mujadila 58:11]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/من كان يريد - 35-10#Teks ayat|Fatir 35:10]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ يرفع إبراهيم - 2-127#Teks ayat|Al-Baqarah 2:127]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,13 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل مضارع والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 35:10:14](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A10%3A14%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ يرفع إبراهيم - 2-127#Teks ayat|Al-Baqarah 2:127]]
+  - Bentuk ayat: `يَرْفَعُ`
+  - Makna pada ayat: meninggikan
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 2:127:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A127%3A2%29)
 ## Pertanyaan terbuka
 
 

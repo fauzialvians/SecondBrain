@@ -26,6 +26,11 @@ occurrences:
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/بلى من أوفى - 3-76#Teks ayat|Ali 'Imran 3:76]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين يشترون - 3-77#Teks ayat|Ali 'Imran 3:77]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/ليس البر أن - 2-177#Teks ayat|Al-Baqarah 2:177]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الذين ينقضون عهد - 2-27#Teks ayat|Al-Baqarah 2:27]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا بني إسرائيل اذكروا - 2-40#Teks ayat|Al-Baqarah 2:40]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقالوا لن تمسنا - 2-80#Teks ayat|Al-Baqarah 2:80]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أوكلما عاهدوا عهدا - 2-100#Teks ayat|Al-Baqarah 2:100]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ ابتلى إبراهيم - 2-124#Teks ayat|Al-Baqarah 2:124]"
 cssclasses:
   - arabic-note
 ---
@@ -234,6 +239,59 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks), `هِمْ` (imbuhan/akhiran terlepas dari identitas canonical)
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; جار ومجرور و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 2:177:37](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A177%3A37%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الذين ينقضون عهد - 2-27#Teks ayat|Al-Baqarah 2:27]]
+  - Bentuk ayat: `عَهْدَ`
+  - Makna pada ayat: perjanjian
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 2:27:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A27%3A3%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا بني إسرائيل اذكروا - 2-40#Teks ayat|Al-Baqarah 2:40]]
+  - Bentuk ayat: `بِعَهْدِي`
+  - Makna pada ayat: dengan janji kepadaKu
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; PRON – 1st person singular possessive pronoun ; جار ومجرور والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِ` (huruf jar prefiks), `ي` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; PRON – 1st person singular possessive pronoun ; جار ومجرور والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:40:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A40%3A9%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا بني إسرائيل اذكروا - 2-40#Teks ayat|Al-Baqarah 2:40]]
+  - Bentuk ayat: `بِعَهْدِكُمْ`
+  - Makna pada ayat: dengan janji kalian
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; جار ومجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِ` (huruf jar prefiks), `كُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; جار ومجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:40:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A40%3A11%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقالوا لن تمسنا - 2-80#Teks ayat|Al-Baqarah 2:80]]
+  - Bentuk ayat: `عَهْدًا`
+  - Makna pada ayat: janji
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 2:80:12](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A80%3A12%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقالوا لن تمسنا - 2-80#Teks ayat|Al-Baqarah 2:80]]
+  - Bentuk ayat: `عَهْدَهُ ۖ`
+  - Makna pada ayat: janjiNya
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:80:16](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A80%3A16%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أوكلما عاهدوا عهدا - 2-100#Teks ayat|Al-Baqarah 2:100]]
+  - Bentuk ayat: `عَهْدًا`
+  - Makna pada ayat: janji
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 2:100:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A100%3A3%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ ابتلى إبراهيم - 2-124#Teks ayat|Al-Baqarah 2:124]]
+  - Bentuk ayat: `عَهْدِي`
+  - Makna pada ayat: janjiKu
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:124:18](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A124%3A18%29)
 ## Pertanyaan terbuka
 
 ## Tautan

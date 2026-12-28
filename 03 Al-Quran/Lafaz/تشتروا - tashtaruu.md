@@ -7,6 +7,7 @@ meaning: "kamu menukar/membeli"
 occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ولا تشتروا بعهد - 16-95#Teks ayat|An-Nahl 16:95]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إنا أنزلنا التوراة - 5-44#Teks ayat|Al-Ma'idah 5:44]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وآمنوا بما أنزلت - 2-41#Teks ayat|Al-Baqarah 2:41]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,13 @@ cssclasses:
   - Morfologi QAC: `V – 2nd person masculine plural (form VIII) imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 5:44:29](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A44%3A29%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وآمنوا بما أنزلت - 2-41#Teks ayat|Al-Baqarah 2:41]]
+  - Bentuk ayat: `تَشْتَرُوا`
+  - Makna pada ayat: kamu tukar
+  - Fungsi gramatikal: V – 2nd person masculine plural (form VIII) imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 2nd person masculine plural (form VIII) imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:41:13](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A41%3A13%29)
 ## Pertanyaan terbuka
 
 ## Tautan

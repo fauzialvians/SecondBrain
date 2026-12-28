@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/يا بني آدم لا - 7-27#Teks ayat|Al-A'raf 7:27]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/فبعث الله غرابا - 5-31#Teks ayat|Al-Ma'idah 5:31]]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقال الذين اتبعوا - 2-167#Teks ayat|Al-Baqarah 2:167]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فقلنا اضربوه ببعضها - 2-73#Teks ayat|Al-Baqarah 2:73]"
 cssclasses:
   - arabic-note
 ---
@@ -141,6 +142,14 @@ cssclasses:
   - Imbuhan: `هِمُ` (imbuhan/akhiran terlepas dari identitas canonical)
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 2:167:14](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A167%3A14%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فقلنا اضربوه ببعضها - 2-73#Teks ayat|Al-Baqarah 2:73]]
+  - Bentuk ayat: `وَيُرِيكُمْ`
+  - Makna pada ayat: dan Dia memperlihatkan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form IV) imperfect verb ; PRON – 2nd person masculine plural object pronoun ; الواو عاطفة ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `كُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form IV) imperfect verb ; PRON – 2nd person masculine plural object pronoun ; الواو عاطفة ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 2:73:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A73%3A8%29)
 ## Pertanyaan terbuka
 
 - QAC menandai `لِيُرِيَهُمَا` (7:27:14) sebagai pasif, sedangkan gloss dan terjemahan Kemenag memaknainya aktif. Perlu dibandingkan dengan rujukan i‘rab.

@@ -152,6 +152,8 @@ occurrences:
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-178#Teks ayat|Al-Baqarah 2:178]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-183#Teks ayat|Al-Baqarah 2:183]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-208#Teks ayat|Al-Baqarah 2:208]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الناس اعبدوا - 2-21#Teks ayat|Al-Baqarah 2:21]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-104#Teks ayat|Al-Baqarah 2:104]"
 cssclasses:
   - arabic-note
 ---
@@ -1349,6 +1351,22 @@ cssclasses:
   - Imbuhan: `يَ` (imbuhan prefiks)
   - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – nominative noun ; أداة نداء ; اسم مرفوع`
   - Sumber: [QAC 2:208:1](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A208%3A1%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الناس اعبدوا - 2-21#Teks ayat|Al-Baqarah 2:21]]
+  - Bentuk ayat: `يَا أَيُّهَا`
+  - Makna pada ayat: wahai
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – nominative noun ; أداة نداء ; اسم مرفوع
+  - Imbuhan: `يَ` (imbuhan prefiks)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – nominative noun ; أداة نداء ; اسم مرفوع`
+  - Sumber: [QAC 2:21:1](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A21%3A1%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-104#Teks ayat|Al-Baqarah 2:104]]
+  - Bentuk ayat: `يَا أَيُّهَا`
+  - Makna pada ayat: wahai
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – nominative noun ; أداة نداء ; اسم مرفوع
+  - Imbuhan: `يَ` (imbuhan prefiks)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – nominative noun ; أداة نداء ; اسم مرفوع`
+  - Sumber: [QAC 2:104:1](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A104%3A1%29)
 ## Pertanyaan terbuka
 
 ## Tautan

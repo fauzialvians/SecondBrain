@@ -87,6 +87,7 @@ occurrences:
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/هو الذي يصوركم - 3-6#Teks ayat|Ali 'Imran 3:6]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/فكيف إذا جمعناهم - 3-25#Teks ayat|Ali 'Imran 3:25]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/كيف يهدي الله - 3-86#Teks ayat|Ali 'Imran 3:86]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/كيف تكفرون بالله - 2-28#Teks ayat|Al-Baqarah 2:28]"
 cssclasses:
   - arabic-note
 ---
@@ -709,6 +710,13 @@ cssclasses:
   - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
   - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
   - Sumber: [QAC 3:86:1](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A86%3A1%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/كيف تكفرون بالله - 2-28#Teks ayat|Al-Baqarah 2:28]]
+  - Bentuk ayat: `كَيْفَ`
+  - Makna pada ayat: bagaimana
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 2:28:1](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A28%3A1%29)
 ## Pertanyaan terbuka
 
 ## Tautan

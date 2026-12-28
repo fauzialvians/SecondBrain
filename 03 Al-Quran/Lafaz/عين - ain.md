@@ -21,6 +21,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وقطعناهم اثنتي عشرة - 7-160#Teks ayat|Al-A'raf 7:160]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وكتبنا عليهم فيها - 5-45#Teks ayat|Al-Ma'idah 5:45]]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/قد كان لكم - 3-13#Teks ayat|Ali 'Imran 3:13]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ استسقى موسى - 2-60#Teks ayat|Al-Baqarah 2:60]"
 cssclasses:
   - arabic-note
 ---
@@ -186,6 +187,13 @@ cssclasses:
   - Fungsi gramatikal: N – genitive feminine noun → Eye ; اسم مجرور
   - Morfologi QAC: `N – genitive feminine noun → Eye ; اسم مجرور`
   - Sumber: [QAC 3:13:18](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A13%3A18%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ استسقى موسى - 2-60#Teks ayat|Al-Baqarah 2:60]]
+  - Bentuk ayat: `عَيْنًا ۖ`
+  - Makna pada ayat: mata air
+  - Fungsi gramatikal: N – accusative feminine indefinite noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 2:60:13](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A60%3A13%29)
 ## Pertanyaan terbuka
 
 ## Tautan

@@ -15,6 +15,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي خلق - 6-73#Teks ayat|Al-An'am 6:73]]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/قالت رب أنى - 3-47#Teks ayat|Ali 'Imran 3:47]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن مثل عيسى - 3-59#Teks ayat|Ali 'Imran 3:59]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/بديع السماوات والأرض - 2-117#Teks ayat|Al-Baqarah 2:117]"
 cssclasses:
   - arabic-note
 ---
@@ -115,6 +116,13 @@ cssclasses:
   - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
   - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
   - Sumber: [QAC 3:59:14](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A59%3A14%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/بديع السماوات والأرض - 2-117#Teks ayat|Al-Baqarah 2:117]]
+  - Bentuk ayat: `كُن`
+  - Makna pada ayat: jadilah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 2:117:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A117%3A10%29)
 ## Pertanyaan terbuka
 
 ## Tautan

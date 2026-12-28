@@ -42,6 +42,10 @@ occurrences:
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/ورسولا إلى بني - 3-49#Teks ayat|Ali 'Imran 3:49]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/سل بني إسرائيل - 2-211#Teks ayat|Al-Baqarah 2:211]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تر إلى - 2-246#Teks ayat|Al-Baqarah 2:246]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا بني إسرائيل اذكروا - 2-40#Teks ayat|Al-Baqarah 2:40]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا بني إسرائيل اذكروا - 2-47#Teks ayat|Al-Baqarah 2:47]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ أخذنا ميثاق - 2-83#Teks ayat|Al-Baqarah 2:83]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا بني إسرائيل اذكروا - 2-122#Teks ayat|Al-Baqarah 2:122]"
 cssclasses:
   - arabic-note
 ---
@@ -344,6 +348,34 @@ cssclasses:
   - Fungsi gramatikal: PN – genitive proper noun → Israel ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
   - Morfologi QAC: `PN – genitive proper noun → Israel ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
   - Sumber: [QAC 2:246:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A246%3A7%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا بني إسرائيل اذكروا - 2-40#Teks ayat|Al-Baqarah 2:40]]
+  - Bentuk ayat: `إِسْرَائِيلَ`
+  - Makna pada ayat: Israil
+  - Fungsi gramatikal: PN – genitive proper noun → Israel ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive proper noun → Israel ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 2:40:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A40%3A2%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا بني إسرائيل اذكروا - 2-47#Teks ayat|Al-Baqarah 2:47]]
+  - Bentuk ayat: `إِسْرَائِيلَ`
+  - Makna pada ayat: Israil
+  - Fungsi gramatikal: PN – genitive proper noun → Israel ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive proper noun → Israel ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 2:47:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A47%3A2%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ أخذنا ميثاق - 2-83#Teks ayat|Al-Baqarah 2:83]]
+  - Bentuk ayat: `إِسْرَائِيلَ`
+  - Makna pada ayat: Israil
+  - Fungsi gramatikal: PN – genitive proper noun → Israel ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive proper noun → Israel ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 2:83:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A83%3A5%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا بني إسرائيل اذكروا - 2-122#Teks ayat|Al-Baqarah 2:122]]
+  - Bentuk ayat: `إِسْرَائِيلَ`
+  - Makna pada ayat: Israil
+  - Fungsi gramatikal: PN – genitive proper noun → Israel ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive proper noun → Israel ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 2:122:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A122%3A2%29)
 ## Pertanyaan terbuka
 
 

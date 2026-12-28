@@ -39,6 +39,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/وإذا جاءهم أمر - 4-83#Teks ayat|An-Nisa 4:83]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ولولا فضل الله - 4-113#Teks ayat|An-Nisa 4:113]]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/فهزموهم بإذن الله - 2-251#Teks ayat|Al-Baqarah 2:251]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ثم توليتم من - 2-64#Teks ayat|Al-Baqarah 2:64]"
 cssclasses:
   - arabic-note
 ---
@@ -329,6 +330,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional particle ; الواو استئنافية ; حرف شرط`
   - Sumber: [QAC 2:251:14](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A251%3A14%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ثم توليتم من - 2-64#Teks ayat|Al-Baqarah 2:64]]
+  - Bentuk ayat: `فَلَوْلَا`
+  - Makna pada ayat: maka jika tidak
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional particle ; الفاء استئنافية ; حرف شرط
+  - Imbuhan: `فَ` (partikel fa prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional particle ; الفاء استئنافية ; حرف شرط`
+  - Sumber: [QAC 2:64:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A64%3A6%29)
 ## Pertanyaan terbuka
 
 

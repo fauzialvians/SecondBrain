@@ -29,6 +29,7 @@ occurrences:
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولكل وجهة هو - 2-148#Teks ayat|Al-Baqarah 2:148]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/كما أرسلنا فيكم - 2-151#Teks ayat|Al-Baqarah 2:151]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/فإن خفتم فرجالا - 2-239#Teks ayat|Al-Baqarah 2:239]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وآمنوا بما أنزلت - 2-41#Teks ayat|Al-Baqarah 2:41]"
 cssclasses:
   - arabic-note
 ---
@@ -246,6 +247,13 @@ cssclasses:
   - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع اسم «كان»
   - Morfologi QAC: `V – 2nd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع اسم «كان»`
   - Sumber: [QAC 2:239:14](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A239%3A14%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وآمنوا بما أنزلت - 2-41#Teks ayat|Al-Baqarah 2:41]]
+  - Bentuk ayat: `تَكُونُوا`
+  - Makna pada ayat: kalian menjadi
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع اسم «كان»
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 2:41:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A41%3A8%29)
 ## Pertanyaan terbuka
 
 

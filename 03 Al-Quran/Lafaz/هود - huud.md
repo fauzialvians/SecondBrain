@@ -12,6 +12,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/وأتبعوا في هذه - 11-60#Teks ayat|Hud 11:60]]"
   - "[[03 Al-Quran/Ayat/011 Hud/ويا قوم لا يجرمنكم - 11-89#Teks ayat|Hud 11:89]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإلى عاد أخاهم - 7-65#Teks ayat|Al-A'raf 7:65]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقالوا لن يدخل - 2-111#Teks ayat|Al-Baqarah 2:111]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقالوا كونوا هودا - 2-135#Teks ayat|Al-Baqarah 2:135]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أم تقولون إن - 2-140#Teks ayat|Al-Baqarah 2:140]"
 cssclasses:
   - arabic-note
 ---
@@ -95,6 +98,27 @@ cssclasses:
   - Morfologi QAC: `PN – accusative masculine indefinite proper noun → Hud ; اسم علم منصوب`
   - Sumber: [QAC 7:65:4](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A65%3A4%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقالوا لن يدخل - 2-111#Teks ayat|Al-Baqarah 2:111]]
+  - Bentuk ayat: `هُودًا`
+  - Makna pada ayat: Yahudi
+  - Fungsi gramatikal: PN – accusative masculine indefinite proper noun → Judaism ; اسم علم منصوب
+  - Morfologi QAC: `PN – accusative masculine indefinite proper noun → Judaism ; اسم علم منصوب`
+  - Sumber: [QAC 2:111:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A111%3A8%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقالوا كونوا هودا - 2-135#Teks ayat|Al-Baqarah 2:135]]
+  - Bentuk ayat: `هُودًا`
+  - Makna pada ayat: Yahudi
+  - Fungsi gramatikal: PN – accusative masculine indefinite proper noun → Judaism ; اسم علم منصوب
+  - Morfologi QAC: `PN – accusative masculine indefinite proper noun → Judaism ; اسم علم منصوب`
+  - Sumber: [QAC 2:135:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A135%3A3%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أم تقولون إن - 2-140#Teks ayat|Al-Baqarah 2:140]]
+  - Bentuk ayat: `هُودًا`
+  - Makna pada ayat: orang Yahudi
+  - Fungsi gramatikal: PN – accusative masculine indefinite proper noun → Judaism ; اسم علم منصوب
+  - Morfologi QAC: `PN – accusative masculine indefinite proper noun → Judaism ; اسم علم منصوب`
+  - Sumber: [QAC 2:140:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A140%3A10%29)
 ## Pertanyaan terbuka
 
 ## Tautan

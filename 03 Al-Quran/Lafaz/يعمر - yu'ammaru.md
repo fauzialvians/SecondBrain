@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "dipanjangkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/035 Fatir/والله خلقكم من - 35-11#Teks ayat|Fatir 35:11]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولتجدنهم أحرص الناس - 2-96#Teks ayat|Al-Baqarah 2:96]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,20 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine singular (form II) passive imperfect verb ; فعل مضارع مبني للمجهول`
   - Sumber: [QAC 35:11:20](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A11%3A20%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولتجدنهم أحرص الناس - 2-96#Teks ayat|Al-Baqarah 2:96]]
+  - Bentuk ayat: `يُعَمَّرُ`
+  - Makna pada ayat: diberi umur
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) passive imperfect verb ; فعل مضارع مبني للمجهول
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) passive imperfect verb ; فعل مضارع مبني للمجهول`
+  - Sumber: [QAC 2:96:12](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A96%3A12%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولتجدنهم أحرص الناس - 2-96#Teks ayat|Al-Baqarah 2:96]]
+  - Bentuk ayat: `يُعَمَّرَ ۗ`
+  - Makna pada ayat: dipanjangkan umur
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) passive imperfect verb, subjunctive mood ; فعل مضارع مبني للمجهول منصوب
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) passive imperfect verb, subjunctive mood ; فعل مضارع مبني للمجهول منصوب`
+  - Sumber: [QAC 2:96:21](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A96%3A21%29)
 ## Pertanyaan terbuka
 
 ## Tautan

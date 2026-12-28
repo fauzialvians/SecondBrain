@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/في بيوت أذن - 24-36#Teks ayat|An-Nur 24:36]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/الذين أخرجوا من - 22-40#Teks ayat|Al-Hajj 22:40]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ولا تأكلوا مما - 6-121#Teks ayat|Al-An'am 6:121]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومن أظلم ممن - 2-114#Teks ayat|Al-Baqarah 2:114]"
 cssclasses:
   - arabic-note
 ---
@@ -57,6 +58,13 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine singular passive imperfect verb, jussive mood ; فعل مضارع مبني للمجهول مجزوم`
   - Sumber: [QAC 6:121:5](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A121%3A5%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومن أظلم ممن - 2-114#Teks ayat|Al-Baqarah 2:114]]
+  - Bentuk ayat: `يُذْكَرَ`
+  - Makna pada ayat: disebut
+  - Fungsi gramatikal: V – 3rd person masculine singular passive imperfect verb, subjunctive mood ; فعل مضارع مبني للمجهول منصوب
+  - Morfologi QAC: `V – 3rd person masculine singular passive imperfect verb, subjunctive mood ; فعل مضارع مبني للمجهول منصوب`
+  - Sumber: [QAC 2:114:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A114%3A8%29)
 ## Pertanyaan terbuka
 
 ## Tautan

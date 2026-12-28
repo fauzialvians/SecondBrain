@@ -25,6 +25,9 @@ occurrences:
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولا تنكحوا المشركات - 2-221#Teks ayat|Al-Baqarah 2:221]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/فإن طلقها فلا - 2-230#Teks ayat|Al-Baqarah 2:230]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/كذلك يبين الله - 2-242#Teks ayat|Al-Baqarah 2:242]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قالوا ادع لنا - 2-68#Teks ayat|Al-Baqarah 2:68]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قالوا ادع لنا - 2-69#Teks ayat|Al-Baqarah 2:69]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قالوا ادع لنا - 2-70#Teks ayat|Al-Baqarah 2:70]"
 cssclasses:
   - arabic-note
 ---
@@ -200,6 +203,27 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form II) imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular (form II) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 2:242:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A242%3A2%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قالوا ادع لنا - 2-68#Teks ayat|Al-Baqarah 2:68]]
+  - Bentuk ayat: `يُبَيِّن`
+  - Makna pada ayat: agar Dia menerangkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 2:68:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A68%3A5%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قالوا ادع لنا - 2-69#Teks ayat|Al-Baqarah 2:69]]
+  - Bentuk ayat: `يُبَيِّن`
+  - Makna pada ayat: agar Dia menerangkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 2:69:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A69%3A5%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قالوا ادع لنا - 2-70#Teks ayat|Al-Baqarah 2:70]]
+  - Bentuk ayat: `يُبَيِّن`
+  - Makna pada ayat: agar Dia menerangkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 2:70:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A70%3A5%29)
 ## Pertanyaan terbuka
 
 ## Tautan

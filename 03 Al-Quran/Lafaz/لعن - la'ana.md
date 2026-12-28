@@ -15,6 +15,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/أولئك الذين لعنهم - 4-52#Teks ayat|An-Nisa 4:52]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن يقتل مؤمنا - 4-93#Teks ayat|An-Nisa 4:93]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/لعنه الله وقال - 4-118#Teks ayat|An-Nisa 4:118]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقالوا قلوبنا غلف - 2-88#Teks ayat|Al-Baqarah 2:88]"
 cssclasses:
   - arabic-note
 ---
@@ -130,6 +131,14 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 4:118:1](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A118%3A1%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقالوا قلوبنا غلف - 2-88#Teks ayat|Al-Baqarah 2:88]]
+  - Bentuk ayat: `لَّعَنَهُمُ`
+  - Makna pada ayat: mengutuk mereka
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُمُ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 2:88:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A88%3A5%29)
 ## Pertanyaan terbuka
 
 ## Tautan

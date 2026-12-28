@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/قال هم أولاء - 20-84#Teks ayat|Taha 20:84]]"
   - "[[03 Al-Quran/Ayat/020 Taha/فاصبر على ما - 20-130#Teks ayat|Taha 20:130]]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/قد نرى تقلب - 2-144#Teks ayat|Al-Baqarah 2:144]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولن ترضى عنك - 2-120#Teks ayat|Al-Baqarah 2:120]"
 cssclasses:
   - arabic-note
 ---
@@ -88,6 +89,13 @@ cssclasses:
   - Imbuhan: `هَا` (imbuhan/akhiran terlepas dari identitas canonical)
   - Morfologi QAC: `V – 2nd person masculine singular imperfect verb ; PRON – 3rd person feminine singular object pronoun ; فعل مضارع و«ها» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 2:144:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A144%3A9%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولن ترضى عنك - 2-120#Teks ayat|Al-Baqarah 2:120]]
+  - Bentuk ayat: `تَرْضَىٰ`
+  - Makna pada ayat: senang
+  - Fungsi gramatikal: V – 3rd person feminine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 3rd person feminine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 2:120:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A120%3A2%29)
 ## Pertanyaan terbuka
 
 ## Tautan

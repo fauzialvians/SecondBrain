@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "mereka menipu"
 occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/إن المنافقين يخادعون - 4-142#Teks ayat|An-Nisa 4:142]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يخادعون الله والذين - 2-9#Teks ayat|Al-Baqarah 2:9]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,13 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine plural (form III) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 4:142:3](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A142%3A3%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يخادعون الله والذين - 2-9#Teks ayat|Al-Baqarah 2:9]]
+  - Bentuk ayat: `يُخَادِعُونَ`
+  - Makna pada ayat: mereka hendak menipu
+  - Fungsi gramatikal: V – 3rd person masculine plural (form III) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 3rd person masculine plural (form III) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:9:1](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A9%3A1%29)
 ## Pertanyaan terbuka
 
 ## Tautan

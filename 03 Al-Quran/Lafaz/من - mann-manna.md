@@ -7,6 +7,7 @@ meaning: "manna"
 occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/يا بني إسرائيل قد - 20-80#Teks ayat|Taha 20:80]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وقطعناهم اثنتي عشرة - 7-160#Teks ayat|Al-A'raf 7:160]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وظللنا عليكم الغمام - 2-57#Teks ayat|Al-Baqarah 2:57]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,13 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 7:160:31](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A160%3A31%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وظللنا عليكم الغمام - 2-57#Teks ayat|Al-Baqarah 2:57]]
+  - Bentuk ayat: `الْمَنَّ`
+  - Makna pada ayat: manna (makanan manis seperti madu)
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 2:57:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A57%3A6%29)
 ## Pertanyaan terbuka
 
 ## Tautan

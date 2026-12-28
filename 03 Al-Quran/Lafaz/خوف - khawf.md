@@ -27,6 +27,9 @@ occurrences:
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/الذين ينفقون أموالهم - 2-274#Teks ayat|Al-Baqarah 2:274]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين آمنوا - 2-277#Teks ayat|Al-Baqarah 2:277]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولنبلونكم بشيء من - 2-155#Teks ayat|Al-Baqarah 2:155]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قلنا اهبطوا منها - 2-38#Teks ayat|Al-Baqarah 2:38]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين آمنوا - 2-62#Teks ayat|Al-Baqarah 2:62]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/بلى من أسلم - 2-112#Teks ayat|Al-Baqarah 2:112]"
 cssclasses:
   - arabic-note
 ---
@@ -234,6 +237,27 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 2:155:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A155%3A4%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قلنا اهبطوا منها - 2-38#Teks ayat|Al-Baqarah 2:38]]
+  - Bentuk ayat: `خَوْفٌ`
+  - Makna pada ayat: takut
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 2:38:13](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A38%3A13%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين آمنوا - 2-62#Teks ayat|Al-Baqarah 2:62]]
+  - Bentuk ayat: `خَوْفٌ`
+  - Makna pada ayat: ada kekhawatiran
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 2:62:20](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A62%3A20%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/بلى من أسلم - 2-112#Teks ayat|Al-Baqarah 2:112]]
+  - Bentuk ayat: `خَوْفٌ`
+  - Makna pada ayat: takut/khawatir
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 2:112:13](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A112%3A13%29)
 ## Pertanyaan terbuka
 
 ## Tautan

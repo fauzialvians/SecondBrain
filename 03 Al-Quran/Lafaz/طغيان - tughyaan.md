@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ونقلب أفئدتهم وأبصارهم - 6-110#Teks ayat|Al-An'am 6:110]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وقالت اليهود يد - 5-64#Teks ayat|Al-Ma'idah 5:64]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قل يا أهل الكتاب - 5-68#Teks ayat|Al-Ma'idah 5:68]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الله يستهزئ بهم - 2-15#Teks ayat|Al-Baqarah 2:15]"
 cssclasses:
   - arabic-note
 ---
@@ -108,6 +109,14 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine indefinite verbal noun ; اسم منصوب`
   - Sumber: [QAC 5:68:24](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A68%3A24%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الله يستهزئ بهم - 2-15#Teks ayat|Al-Baqarah 2:15]]
+  - Bentuk ayat: `طُغْيَانِهِمْ`
+  - Makna pada ayat: kedurhakaan mereka
+  - Fungsi gramatikal: N – genitive masculine verbal noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – genitive masculine verbal noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:15:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A15%3A6%29)
 ## Pertanyaan terbuka
 
 ## Tautan

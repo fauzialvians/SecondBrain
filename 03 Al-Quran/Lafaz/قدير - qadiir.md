@@ -47,6 +47,9 @@ occurrences:
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/قل اللهم مالك - 3-26#Teks ayat|Ali 'Imran 3:26]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/قل إن تخفوا - 3-29#Teks ayat|Ali 'Imran 3:29]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولكل وجهة هو - 2-148#Teks ayat|Al-Baqarah 2:148]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يكاد البرق يخطف - 2-20#Teks ayat|Al-Baqarah 2:20]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ما ننسخ من - 2-106#Teks ayat|Al-Baqarah 2:106]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ود كثير من - 2-109#Teks ayat|Al-Baqarah 2:109]"
 cssclasses:
   - arabic-note
 ---
@@ -407,6 +410,27 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 2:148:19](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A148%3A19%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يكاد البرق يخطف - 2-20#Teks ayat|Al-Baqarah 2:20]]
+  - Bentuk ayat: `قَدِيرٌ`
+  - Makna pada ayat: Maha Kuasa
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 2:20:25](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A20%3A25%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ما ننسخ من - 2-106#Teks ayat|Al-Baqarah 2:106]]
+  - Bentuk ayat: `قَدِيرٌ`
+  - Makna pada ayat: Maha Kuasa
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 2:106:19](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A106%3A19%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ود كثير من - 2-109#Teks ayat|Al-Baqarah 2:109]]
+  - Bentuk ayat: `قَدِيرٌ`
+  - Makna pada ayat: Maha Kuasa
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 2:109:33](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A109%3A33%29)
 ## Pertanyaan terbuka
 
 

@@ -16,6 +16,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وما لنا لا - 5-84#Teks ayat|Al-Ma'idah 5:84]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/إن الذين يكفرون - 4-150#Teks ayat|An-Nisa 4:150]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/الذين قالوا إن - 3-183#Teks ayat|Ali 'Imran 3:183]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا قيل لهم - 2-13#Teks ayat|Al-Baqarah 2:13]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قلتم يا موسى - 2-55#Teks ayat|Al-Baqarah 2:55]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا قيل لهم - 2-91#Teks ayat|Al-Baqarah 2:91]"
 cssclasses:
   - arabic-note
 ---
@@ -124,6 +127,28 @@ cssclasses:
   - Morfologi QAC: `V – 1st person plural (form IV) imperfect verb, subjunctive mood ; فعل مضارع منصوب`
   - Sumber: [QAC 3:183:8](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A183%3A8%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا قيل لهم - 2-13#Teks ayat|Al-Baqarah 2:13]]
+  - Bentuk ayat: `أَنُؤْمِنُ`
+  - Makna pada ayat: apakah kami beriman
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; V – 1st person plural (form IV) imperfect verb ; الهمزة همزة استفهام ; فعل مضارع
+  - Imbuhan: `أَ` (imbuhan prefiks)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; V – 1st person plural (form IV) imperfect verb ; الهمزة همزة استفهام ; فعل مضارع`
+  - Sumber: [QAC 2:13:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A13%3A9%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قلتم يا موسى - 2-55#Teks ayat|Al-Baqarah 2:55]]
+  - Bentuk ayat: `نُّؤْمِنَ`
+  - Makna pada ayat: beriman
+  - Fungsi gramatikal: V – 1st person plural (form IV) imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 1st person plural (form IV) imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 2:55:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A55%3A5%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا قيل لهم - 2-91#Teks ayat|Al-Baqarah 2:91]]
+  - Bentuk ayat: `نُؤْمِنُ`
+  - Makna pada ayat: kami beriman
+  - Fungsi gramatikal: V – 1st person plural (form IV) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 1st person plural (form IV) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 2:91:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A91%3A9%29)
 ## Pertanyaan terbuka
 
 ## Tautan

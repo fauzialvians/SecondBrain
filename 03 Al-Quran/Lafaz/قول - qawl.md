@@ -92,6 +92,9 @@ occurrences:
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/قول معروف ومغفرة - 2-263#Teks ayat|Al-Baqarah 2:263]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومن الناس من - 2-204#Teks ayat|Al-Baqarah 2:204]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولا جناح عليكم - 2-235#Teks ayat|Al-Baqarah 2:235]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فبدل الذين ظلموا - 2-59#Teks ayat|Al-Baqarah 2:59]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقالت اليهود ليست - 2-113#Teks ayat|Al-Baqarah 2:113]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقال الذين لا - 2-118#Teks ayat|Al-Baqarah 2:118]"
 cssclasses:
   - arabic-note
 ---
@@ -843,6 +846,29 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine indefinite verbal noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine indefinite verbal noun ; اسم منصوب`
   - Sumber: [QAC 2:235:25](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A235%3A25%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فبدل الذين ظلموا - 2-59#Teks ayat|Al-Baqarah 2:59]]
+  - Bentuk ayat: `قَوْلًا`
+  - Makna pada ayat: perkataan
+  - Fungsi gramatikal: N – accusative masculine indefinite verbal noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine indefinite verbal noun ; اسم منصوب`
+  - Sumber: [QAC 2:59:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A59%3A4%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقالت اليهود ليست - 2-113#Teks ayat|Al-Baqarah 2:113]]
+  - Bentuk ayat: `قَوْلِهِمْ ۚ`
+  - Makna pada ayat: ucapan mereka
+  - Fungsi gramatikal: N – genitive masculine verbal noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – genitive masculine verbal noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:113:22](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A113%3A22%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقال الذين لا - 2-118#Teks ayat|Al-Baqarah 2:118]]
+  - Bentuk ayat: `قَوْلِهِمْ ۘ`
+  - Makna pada ayat: ucapan mereka
+  - Fungsi gramatikal: N – genitive masculine verbal noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – genitive masculine verbal noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:118:17](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A118%3A17%29)
 ## Pertanyaan terbuka
 
 ## Tautan

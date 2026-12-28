@@ -432,6 +432,19 @@ occurrences:
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الناس كلوا - 2-168#Teks ayat|Al-Baqarah 2:168]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا تولى سعى - 2-205#Teks ayat|Al-Baqarah 2:205]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/فهزموهم بإذن الله - 2-251#Teks ayat|Al-Baqarah 2:251]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا قيل لهم - 2-11#Teks ayat|Al-Baqarah 2:11]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الذي جعل لكم - 2-22#Teks ayat|Al-Baqarah 2:22]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الذين ينقضون عهد - 2-27#Teks ayat|Al-Baqarah 2:27]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/هو الذي خلق - 2-29#Teks ayat|Al-Baqarah 2:29]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال ربك - 2-30#Teks ayat|Al-Baqarah 2:30]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قال يا آدم أنبئهم - 2-33#Teks ayat|Al-Baqarah 2:33]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فأزلهما الشيطان عنها - 2-36#Teks ayat|Al-Baqarah 2:36]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ استسقى موسى - 2-60#Teks ayat|Al-Baqarah 2:60]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قلتم يا موسى - 2-61#Teks ayat|Al-Baqarah 2:61]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قال إنه يقول - 2-71#Teks ayat|Al-Baqarah 2:71]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تعلم أن - 2-107#Teks ayat|Al-Baqarah 2:107]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقالوا اتخذ الله - 2-116#Teks ayat|Al-Baqarah 2:116]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/بديع السماوات والأرض - 2-117#Teks ayat|Al-Baqarah 2:117]"
 cssclasses:
   - arabic-note
 ---
@@ -4039,6 +4052,101 @@ cssclasses:
   - Fungsi gramatikal: N – nominative feminine noun → Earth ; اسم مرفوع
   - Morfologi QAC: `N – nominative feminine noun → Earth ; اسم مرفوع`
   - Sumber: [QAC 2:251:21](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A251%3A21%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا قيل لهم - 2-11#Teks ayat|Al-Baqarah 2:11]]
+  - Bentuk ayat: `الْأَرْضِ`
+  - Makna pada ayat: bumi
+  - Fungsi gramatikal: N – genitive feminine noun → Earth ; اسم مجرور
+  - Morfologi QAC: `N – genitive feminine noun → Earth ; اسم مجرور`
+  - Sumber: [QAC 2:11:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A11%3A7%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الذي جعل لكم - 2-22#Teks ayat|Al-Baqarah 2:22]]
+  - Bentuk ayat: `الْأَرْضَ`
+  - Makna pada ayat: bumi
+  - Fungsi gramatikal: N – accusative feminine noun → Earth ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine noun → Earth ; اسم منصوب`
+  - Sumber: [QAC 2:22:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A22%3A4%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الذين ينقضون عهد - 2-27#Teks ayat|Al-Baqarah 2:27]]
+  - Bentuk ayat: `الْأَرْضِ ۚ`
+  - Makna pada ayat: bumi
+  - Fungsi gramatikal: N – genitive feminine noun → Earth ; اسم مجرور
+  - Morfologi QAC: `N – genitive feminine noun → Earth ; اسم مجرور`
+  - Sumber: [QAC 2:27:17](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A27%3A17%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/هو الذي خلق - 2-29#Teks ayat|Al-Baqarah 2:29]]
+  - Bentuk ayat: `الْأَرْضِ`
+  - Makna pada ayat: bumi
+  - Fungsi gramatikal: N – genitive feminine noun → Earth ; اسم مجرور
+  - Morfologi QAC: `N – genitive feminine noun → Earth ; اسم مجرور`
+  - Sumber: [QAC 2:29:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A29%3A7%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال ربك - 2-30#Teks ayat|Al-Baqarah 2:30]]
+  - Bentuk ayat: `الْأَرْضِ`
+  - Makna pada ayat: bumi
+  - Fungsi gramatikal: N – genitive feminine noun → Earth ; اسم مجرور
+  - Morfologi QAC: `N – genitive feminine noun → Earth ; اسم مجرور`
+  - Sumber: [QAC 2:30:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A30%3A8%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قال يا آدم أنبئهم - 2-33#Teks ayat|Al-Baqarah 2:33]]
+  - Bentuk ayat: `وَالْأَرْضِ`
+  - Makna pada ayat: dan bumi
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive feminine noun → Earth ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive feminine noun → Earth ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 2:33:16](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A33%3A16%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فأزلهما الشيطان عنها - 2-36#Teks ayat|Al-Baqarah 2:36]]
+  - Bentuk ayat: `الْأَرْضِ`
+  - Makna pada ayat: bumi
+  - Fungsi gramatikal: N – genitive feminine noun → Earth ; اسم مجرور
+  - Morfologi QAC: `N – genitive feminine noun → Earth ; اسم مجرور`
+  - Sumber: [QAC 2:36:15](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A36%3A15%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ استسقى موسى - 2-60#Teks ayat|Al-Baqarah 2:60]]
+  - Bentuk ayat: `الْأَرْضِ`
+  - Makna pada ayat: bumi
+  - Fungsi gramatikal: N – genitive feminine noun → Earth ; اسم مجرور
+  - Morfologi QAC: `N – genitive feminine noun → Earth ; اسم مجرور`
+  - Sumber: [QAC 2:60:27](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A60%3A27%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قلتم يا موسى - 2-61#Teks ayat|Al-Baqarah 2:61]]
+  - Bentuk ayat: `الْأَرْضُ`
+  - Makna pada ayat: bumi
+  - Fungsi gramatikal: N – nominative feminine noun → Earth ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine noun → Earth ; اسم مرفوع`
+  - Sumber: [QAC 2:61:16](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A61%3A16%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قال إنه يقول - 2-71#Teks ayat|Al-Baqarah 2:71]]
+  - Bentuk ayat: `الْأَرْضَ`
+  - Makna pada ayat: bumi/tanah
+  - Fungsi gramatikal: N – accusative feminine noun → Earth ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine noun → Earth ; اسم منصوب`
+  - Sumber: [QAC 2:71:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A71%3A9%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تعلم أن - 2-107#Teks ayat|Al-Baqarah 2:107]]
+  - Bentuk ayat: `وَالْأَرْضِ ۗ`
+  - Makna pada ayat: dan bumi
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive feminine noun → Earth ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive feminine noun → Earth ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 2:107:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A107%3A8%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقالوا اتخذ الله - 2-116#Teks ayat|Al-Baqarah 2:116]]
+  - Bentuk ayat: `وَالْأَرْضِ ۖ`
+  - Makna pada ayat: dan bumi
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive feminine noun → Earth ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive feminine noun → Earth ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 2:116:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A116%3A11%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/بديع السماوات والأرض - 2-117#Teks ayat|Al-Baqarah 2:117]]
+  - Bentuk ayat: `وَالْأَرْضِ ۖ`
+  - Makna pada ayat: dan bumi
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive feminine noun → Earth ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive feminine noun → Earth ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 2:117:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A117%3A3%29)
 ## Pertanyaan terbuka
 
 ## Tautan

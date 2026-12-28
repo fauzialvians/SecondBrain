@@ -58,6 +58,16 @@ occurrences:
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/ما كان إبراهيم - 3-67#Teks ayat|Ali 'Imran 3:67]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن أولى الناس - 3-68#Teks ayat|Ali 'Imran 3:68]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/قل آمنا بالله - 3-84#Teks ayat|Ali 'Imran 3:84]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ ابتلى إبراهيم - 2-124#Teks ayat|Al-Baqarah 2:124]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ جعلنا البيت - 2-125#Teks ayat|Al-Baqarah 2:125]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال إبراهيم - 2-126#Teks ayat|Al-Baqarah 2:126]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ يرفع إبراهيم - 2-127#Teks ayat|Al-Baqarah 2:127]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومن يرغب عن - 2-130#Teks ayat|Al-Baqarah 2:130]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ووصى بها إبراهيم - 2-132#Teks ayat|Al-Baqarah 2:132]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أم كنتم شهداء - 2-133#Teks ayat|Al-Baqarah 2:133]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقالوا كونوا هودا - 2-135#Teks ayat|Al-Baqarah 2:135]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قولوا آمنا بالله - 2-136#Teks ayat|Al-Baqarah 2:136]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أم تقولون إن - 2-140#Teks ayat|Al-Baqarah 2:140]"
 cssclasses:
   - arabic-note
 ---
@@ -505,6 +515,83 @@ cssclasses:
   - Fungsi gramatikal: PN – genitive masculine proper noun → Ibrahim ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
   - Morfologi QAC: `PN – genitive masculine proper noun → Ibrahim ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
   - Sumber: [QAC 3:84:10](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A84%3A10%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ ابتلى إبراهيم - 2-124#Teks ayat|Al-Baqarah 2:124]]
+  - Bentuk ayat: `إِبْرَاهِيمَ`
+  - Makna pada ayat: Ibrahim
+  - Fungsi gramatikal: PN – accusative masculine proper noun → Ibrahim ; اسم علم منصوب
+  - Morfologi QAC: `PN – accusative masculine proper noun → Ibrahim ; اسم علم منصوب`
+  - Sumber: [QAC 2:124:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A124%3A3%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ جعلنا البيت - 2-125#Teks ayat|Al-Baqarah 2:125]]
+  - Bentuk ayat: `إِبْرَاهِيمَ`
+  - Makna pada ayat: Ibrahim
+  - Fungsi gramatikal: PN – genitive masculine proper noun → Ibrahim ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive masculine proper noun → Ibrahim ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 2:125:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A125%3A10%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ جعلنا البيت - 2-125#Teks ayat|Al-Baqarah 2:125]]
+  - Bentuk ayat: `إِبْرَاهِيمَ`
+  - Makna pada ayat: Ibrahim
+  - Fungsi gramatikal: PN – genitive masculine proper noun → Ibrahim ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive masculine proper noun → Ibrahim ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 2:125:14](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A125%3A14%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال إبراهيم - 2-126#Teks ayat|Al-Baqarah 2:126]]
+  - Bentuk ayat: `إِبْرَاهِيمُ`
+  - Makna pada ayat: Ibrahim
+  - Fungsi gramatikal: PN – nominative masculine proper noun → Ibrahim ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative masculine proper noun → Ibrahim ; اسم علم مرفوع`
+  - Sumber: [QAC 2:126:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A126%3A3%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ يرفع إبراهيم - 2-127#Teks ayat|Al-Baqarah 2:127]]
+  - Bentuk ayat: `إِبْرَاهِيمُ`
+  - Makna pada ayat: Ibrahim
+  - Fungsi gramatikal: PN – nominative masculine proper noun → Ibrahim ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative masculine proper noun → Ibrahim ; اسم علم مرفوع`
+  - Sumber: [QAC 2:127:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A127%3A3%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومن يرغب عن - 2-130#Teks ayat|Al-Baqarah 2:130]]
+  - Bentuk ayat: `إِبْرَاهِيمَ`
+  - Makna pada ayat: Ibrahim
+  - Fungsi gramatikal: PN – genitive masculine proper noun → Ibrahim ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive masculine proper noun → Ibrahim ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 2:130:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A130%3A5%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ووصى بها إبراهيم - 2-132#Teks ayat|Al-Baqarah 2:132]]
+  - Bentuk ayat: `إِبْرَاهِيمُ`
+  - Makna pada ayat: Ibrahim
+  - Fungsi gramatikal: PN – nominative masculine proper noun → Ibrahim ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative masculine proper noun → Ibrahim ; اسم علم مرفوع`
+  - Sumber: [QAC 2:132:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A132%3A3%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أم كنتم شهداء - 2-133#Teks ayat|Al-Baqarah 2:133]]
+  - Bentuk ayat: `إِبْرَاهِيمَ`
+  - Makna pada ayat: Ibrahim
+  - Fungsi gramatikal: PN – genitive masculine proper noun → Ibrahim ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive masculine proper noun → Ibrahim ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 2:133:20](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A133%3A20%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقالوا كونوا هودا - 2-135#Teks ayat|Al-Baqarah 2:135]]
+  - Bentuk ayat: `إِبْرَاهِيمَ`
+  - Makna pada ayat: Ibrahim
+  - Fungsi gramatikal: PN – genitive masculine proper noun → Ibrahim ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive masculine proper noun → Ibrahim ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 2:135:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A135%3A10%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قولوا آمنا بالله - 2-136#Teks ayat|Al-Baqarah 2:136]]
+  - Bentuk ayat: `إِبْرَاهِيمَ`
+  - Makna pada ayat: Ibrahim
+  - Fungsi gramatikal: PN – genitive masculine proper noun → Ibrahim ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive masculine proper noun → Ibrahim ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 2:136:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A136%3A10%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أم تقولون إن - 2-140#Teks ayat|Al-Baqarah 2:140]]
+  - Bentuk ayat: `إِبْرَاهِيمَ`
+  - Makna pada ayat: Ibrahim
+  - Fungsi gramatikal: PN – accusative masculine proper noun → Ibrahim ; اسم علم منصوب
+  - Morfologi QAC: `PN – accusative masculine proper noun → Ibrahim ; اسم علم منصوب`
+  - Sumber: [QAC 2:140:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A140%3A4%29)
 ## Pertanyaan terbuka
 
 ## Tautan

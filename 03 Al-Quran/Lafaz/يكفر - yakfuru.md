@@ -15,6 +15,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-136#Teks ayat|An-Nisa 4:136]]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/لا إكراه في - 2-256#Teks ayat|Al-Baqarah 2:256]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن الدين عند - 3-19#Teks ayat|Ali 'Imran 3:19]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولقد أنزلنا إليك - 2-99#Teks ayat|Al-Baqarah 2:99]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الذين آتيناهم الكتاب - 2-121#Teks ayat|Al-Baqarah 2:121]"
 cssclasses:
   - arabic-note
 ---
@@ -113,6 +115,20 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
   - Sumber: [QAC 3:19:20](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A19%3A20%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولقد أنزلنا إليك - 2-99#Teks ayat|Al-Baqarah 2:99]]
+  - Bentuk ayat: `يَكْفُرُ`
+  - Makna pada ayat: mengingkari
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 2:99:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A99%3A7%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الذين آتيناهم الكتاب - 2-121#Teks ayat|Al-Baqarah 2:121]]
+  - Bentuk ayat: `يَكْفُرْ`
+  - Makna pada ayat: ingkar
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 2:121:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A121%3A11%29)
 ## Pertanyaan terbuka
 
 ## Tautan

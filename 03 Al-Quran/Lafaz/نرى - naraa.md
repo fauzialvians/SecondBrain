@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال الملأ الذين - 7-66#Teks ayat|Al-A'raf 7:66]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ولقد جئتمونا فرادى - 6-94#Teks ayat|Al-An'am 6:94]]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/قد نرى تقلب - 2-144#Teks ayat|Al-Baqarah 2:144]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قلتم يا موسى - 2-55#Teks ayat|Al-Baqarah 2:55]"
 cssclasses:
   - arabic-note
 ---
@@ -161,6 +162,13 @@ cssclasses:
   - Fungsi gramatikal: V – 1st person plural imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 1st person plural imperfect verb ; فعل مضارع`
   - Sumber: [QAC 2:144:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A144%3A2%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قلتم يا موسى - 2-55#Teks ayat|Al-Baqarah 2:55]]
+  - Bentuk ayat: `نَرَى`
+  - Makna pada ayat: kami melihat
+  - Fungsi gramatikal: V – 1st person plural imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 1st person plural imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 2:55:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A55%3A8%29)
 ## Pertanyaan terbuka
 
 ## Tautan

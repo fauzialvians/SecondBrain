@@ -23,6 +23,14 @@ occurrences:
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/وإذا تتلى عليهم - 8-31#Teks ayat|Al-Anfal 8:31]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولقد خلقناكم ثم - 7-11#Teks ayat|Al-A'raf 7:11]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ورفعنا فوقهم الطور - 4-154#Teks ayat|An-Nisa 4:154]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قلنا للملائكة - 2-34#Teks ayat|Al-Baqarah 2:34]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقلنا يا آدم اسكن - 2-35#Teks ayat|Al-Baqarah 2:35]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فأزلهما الشيطان عنها - 2-36#Teks ayat|Al-Baqarah 2:36]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قلنا اهبطوا منها - 2-38#Teks ayat|Al-Baqarah 2:38]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قلنا ادخلوا - 2-58#Teks ayat|Al-Baqarah 2:58]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ استسقى موسى - 2-60#Teks ayat|Al-Baqarah 2:60]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولقد علمتم الذين - 2-65#Teks ayat|Al-Baqarah 2:65]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فقلنا اضربوه ببعضها - 2-73#Teks ayat|Al-Baqarah 2:73]"
 cssclasses:
   - arabic-note
 ---
@@ -204,6 +212,67 @@ cssclasses:
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 4:154:10](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A154%3A10%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قلنا للملائكة - 2-34#Teks ayat|Al-Baqarah 2:34]]
+  - Bentuk ayat: `قُلْنَا`
+  - Makna pada ayat: Kami berfirman
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:34:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A34%3A2%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقلنا يا آدم اسكن - 2-35#Teks ayat|Al-Baqarah 2:35]]
+  - Bentuk ayat: `وَقُلْنَا`
+  - Makna pada ayat: dan Kami berfirman
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:35:1](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A35%3A1%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فأزلهما الشيطان عنها - 2-36#Teks ayat|Al-Baqarah 2:36]]
+  - Bentuk ayat: `وَقُلْنَا`
+  - Makna pada ayat: dan Kami berfirman
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 1st person plural perfect verb ; PRON – subject pronoun ; الواو استئنافية ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 1st person plural perfect verb ; PRON – subject pronoun ; الواو استئنافية ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:36:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A36%3A8%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قلنا اهبطوا منها - 2-38#Teks ayat|Al-Baqarah 2:38]]
+  - Bentuk ayat: `قُلْنَا`
+  - Makna pada ayat: Kami berfirman
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:38:1](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A38%3A1%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قلنا ادخلوا - 2-58#Teks ayat|Al-Baqarah 2:58]]
+  - Bentuk ayat: `قُلْنَا`
+  - Makna pada ayat: Kami berfirman
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:58:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A58%3A2%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ استسقى موسى - 2-60#Teks ayat|Al-Baqarah 2:60]]
+  - Bentuk ayat: `فَقُلْنَا`
+  - Makna pada ayat: Kami mengatakan
+  - Fungsi gramatikal: CAUS – prefixed particle of cause ; V – 1st person plural perfect verb ; PRON – subject pronoun ; الفاء سببية ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `فَ` (partikel fa prefiks)
+  - Morfologi QAC: `CAUS – prefixed particle of cause ; V – 1st person plural perfect verb ; PRON – subject pronoun ; الفاء سببية ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:60:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A60%3A5%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولقد علمتم الذين - 2-65#Teks ayat|Al-Baqarah 2:65]]
+  - Bentuk ayat: `فَقُلْنَا`
+  - Makna pada ayat: maka Kami berfirman
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 1st person plural perfect verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `فَ` (partikel fa prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 1st person plural perfect verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:65:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A65%3A8%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فقلنا اضربوه ببعضها - 2-73#Teks ayat|Al-Baqarah 2:73]]
+  - Bentuk ayat: `فَقُلْنَا`
+  - Makna pada ayat: maka Kami berfirman
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 1st person plural perfect verb ; PRON – subject pronoun ; الفاء عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `فَ` (partikel fa prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 1st person plural perfect verb ; PRON – subject pronoun ; الفاء عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:73:1](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A73%3A1%29)
 ## Pertanyaan terbuka
 
 ## Tautan

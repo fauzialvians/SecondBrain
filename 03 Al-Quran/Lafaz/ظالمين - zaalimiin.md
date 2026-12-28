@@ -96,6 +96,9 @@ occurrences:
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولئن أتيت الذين - 2-145#Teks ayat|Al-Baqarah 2:145]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقاتلوهم حتى لا - 2-193#Teks ayat|Al-Baqarah 2:193]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تر إلى - 2-246#Teks ayat|Al-Baqarah 2:246]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقلنا يا آدم اسكن - 2-35#Teks ayat|Al-Baqarah 2:35]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولن يتمنوه أبدا - 2-95#Teks ayat|Al-Baqarah 2:95]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ ابتلى إبراهيم - 2-124#Teks ayat|Al-Baqarah 2:124]"
 cssclasses:
   - arabic-note
 ---
@@ -837,6 +840,28 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine plural active participle ; جار ومجرور`
   - Sumber: [QAC 2:246:54](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A246%3A54%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقلنا يا آدم اسكن - 2-35#Teks ayat|Al-Baqarah 2:35]]
+  - Bentuk ayat: `الظَّالِمِينَ`
+  - Makna pada ayat: orang-orang yang dzalim
+  - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 2:35:18](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A35%3A18%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولن يتمنوه أبدا - 2-95#Teks ayat|Al-Baqarah 2:95]]
+  - Bentuk ayat: `بِالظَّالِمِينَ`
+  - Makna pada ayat: terhadap orang-orang yang aniaya
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine plural active participle ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine plural active participle ; جار ومجرور`
+  - Sumber: [QAC 2:95:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A95%3A9%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ ابتلى إبراهيم - 2-124#Teks ayat|Al-Baqarah 2:124]]
+  - Bentuk ayat: `الظَّالِمِينَ`
+  - Makna pada ayat: orang-orang yang dzalim
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 2:124:19](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A124%3A19%29)
 ## Pertanyaan terbuka
 
 

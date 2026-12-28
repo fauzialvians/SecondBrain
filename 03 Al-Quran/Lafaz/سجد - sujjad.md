@@ -15,6 +15,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/ورفع أبويه على - 12-100#Teks ayat|Yusuf 12:100]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإذ قيل لهم - 7-161#Teks ayat|Al-A'raf 7:161]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ورفعنا فوقهم الطور - 4-154#Teks ayat|An-Nisa 4:154]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قلنا ادخلوا - 2-58#Teks ayat|Al-Baqarah 2:58]"
 cssclasses:
   - arabic-note
 ---
@@ -122,6 +123,13 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine plural indefinite active participle ; اسم منصوب`
   - Sumber: [QAC 4:154:9](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A154%3A9%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قلنا ادخلوا - 2-58#Teks ayat|Al-Baqarah 2:58]]
+  - Bentuk ayat: `سُجَّدًا`
+  - Makna pada ayat: bersujud
+  - Fungsi gramatikal: N – accusative masculine plural indefinite active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural indefinite active participle ; اسم منصوب`
+  - Sumber: [QAC 2:58:13](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A58%3A13%29)
 ## Pertanyaan terbuka
 
 ## Tautan

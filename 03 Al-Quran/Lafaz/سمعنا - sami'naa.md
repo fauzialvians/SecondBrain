@@ -20,6 +20,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/من الذين هادوا - 4-46#Teks ayat|An-Nisa 4:46]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ربنا إننا سمعنا - 3-193#Teks ayat|Ali 'Imran 3:193]]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/آمن الرسول بما - 2-285#Teks ayat|Al-Baqarah 2:285]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ أخذنا ميثاقكم - 2-93#Teks ayat|Al-Baqarah 2:93]"
 cssclasses:
   - arabic-note
 ---
@@ -175,6 +176,13 @@ cssclasses:
   - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
   - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 2:285:22](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A285%3A22%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ أخذنا ميثاقكم - 2-93#Teks ayat|Al-Baqarah 2:93]]
+  - Bentuk ayat: `سَمِعْنَا`
+  - Makna pada ayat: kami mendengar
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:93:13](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A93%3A13%29)
 ## Pertanyaan terbuka
 
 

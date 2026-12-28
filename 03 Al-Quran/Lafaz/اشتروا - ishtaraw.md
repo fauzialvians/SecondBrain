@@ -9,6 +9,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين اشتروا - 3-177#Teks ayat|Ali 'Imran 3:177]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وإذ أخذ الله - 3-187#Teks ayat|Ali 'Imran 3:187]]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/أولئك الذين اشتروا - 2-175#Teks ayat|Al-Baqarah 2:175]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أولئك الذين اشتروا - 2-16#Teks ayat|Al-Baqarah 2:16]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أولئك الذين اشتروا - 2-86#Teks ayat|Al-Baqarah 2:86]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/بئسما اشتروا به - 2-90#Teks ayat|Al-Baqarah 2:90]"
 cssclasses:
   - arabic-note
 ---
@@ -67,6 +70,27 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
   - Morfologi QAC: `V – 3rd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 2:175:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A175%3A3%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أولئك الذين اشتروا - 2-16#Teks ayat|Al-Baqarah 2:16]]
+  - Bentuk ayat: `اشْتَرَوُا`
+  - Makna pada ayat: mereka membeli
+  - Fungsi gramatikal: V – 3rd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 3rd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:16:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A16%3A3%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أولئك الذين اشتروا - 2-86#Teks ayat|Al-Baqarah 2:86]]
+  - Bentuk ayat: `اشْتَرَوُا`
+  - Makna pada ayat: (mereka) membeli
+  - Fungsi gramatikal: V – 3rd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 3rd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:86:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A86%3A3%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/بئسما اشتروا به - 2-90#Teks ayat|Al-Baqarah 2:90]]
+  - Bentuk ayat: `اشْتَرَوْا`
+  - Makna pada ayat: mereka menjual
+  - Fungsi gramatikal: V – 3rd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 3rd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:90:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A90%3A2%29)
 ## Pertanyaan terbuka
 
 ## Tautan

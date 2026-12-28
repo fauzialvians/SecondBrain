@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وما منع الناس - 18-55#Teks ayat|Al-Kahf 18:55]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/وما منعهم أن - 9-54#Teks ayat|At-Tawbah 9:54]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال ما منعك - 7-12#Teks ayat|Al-A'raf 7:12]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومن أظلم ممن - 2-114#Teks ayat|Al-Baqarah 2:114]"
 cssclasses:
   - arabic-note
 ---
@@ -98,6 +99,13 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 2nd person masculine singular object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 7:12:3](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A12%3A3%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومن أظلم ممن - 2-114#Teks ayat|Al-Baqarah 2:114]]
+  - Bentuk ayat: `مَّنَعَ`
+  - Makna pada ayat: mencegah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 2:114:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A114%3A4%29)
 ## Pertanyaan terbuka
 
 ## Tautan

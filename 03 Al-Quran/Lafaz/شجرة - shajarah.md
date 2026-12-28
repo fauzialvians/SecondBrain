@@ -22,6 +22,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ويا آدم اسكن أنت - 7-19#Teks ayat|Al-A'raf 7:19]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فوسوس لهما الشيطان - 7-20#Teks ayat|Al-A'raf 7:20]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فدلاهما بغرور فلما - 7-22#Teks ayat|Al-A'raf 7:22]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقلنا يا آدم اسكن - 2-35#Teks ayat|Al-Baqarah 2:35]"
 cssclasses:
   - arabic-note
 ---
@@ -195,6 +196,13 @@ cssclasses:
   - Morfologi QAC: `N – genitive feminine noun → Tree ; اسم مجرور`
   - Sumber: [QAC 7:22:21](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A22%3A21%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقلنا يا آدم اسكن - 2-35#Teks ayat|Al-Baqarah 2:35]]
+  - Bentuk ayat: `الشَّجَرَةَ`
+  - Makna pada ayat: pohon
+  - Fungsi gramatikal: N – accusative feminine noun → Tree ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine noun → Tree ; اسم منصوب`
+  - Sumber: [QAC 2:35:15](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A35%3A15%29)
 ## Pertanyaan terbuka
 
 ## Tautan

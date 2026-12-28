@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ونزع يده فإذا - 26-33#Teks ayat|Ash-Shu'ara 26:33]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/ولقد جعلنا في - 15-16#Teks ayat|Al-Hijr 15:16]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ونزع يده فإذا - 7-108#Teks ayat|Al-A'raf 7:108]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قالوا ادع لنا - 2-69#Teks ayat|Al-Baqarah 2:69]"
 cssclasses:
   - arabic-note
 ---
@@ -67,6 +68,13 @@ cssclasses:
   - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural active participle ; جار ومجرور`
   - Sumber: [QAC 7:108:6](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A108%3A6%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قالوا ادع لنا - 2-69#Teks ayat|Al-Baqarah 2:69]]
+  - Bentuk ayat: `النَّاظِرِينَ`
+  - Makna pada ayat: orang-orang yang memandang
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 2:69:18](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A69%3A18%29)
 ## Pertanyaan terbuka
 
 ## Tautan

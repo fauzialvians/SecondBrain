@@ -30,6 +30,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/وماذا عليهم لو - 4-39#Teks ayat|An-Nisa 4:39]]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/يسألونك ماذا ينفقون - 2-215#Teks ayat|Al-Baqarah 2:215]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/يسألونك عن الخمر - 2-219#Teks ayat|Al-Baqarah 2:219]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن الله لا - 2-26#Teks ayat|Al-Baqarah 2:26]"
 cssclasses:
   - arabic-note
 ---
@@ -237,6 +238,13 @@ cssclasses:
   - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
   - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
   - Sumber: [QAC 2:219:16](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A219%3A16%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إن الله لا - 2-26#Teks ayat|Al-Baqarah 2:26]]
+  - Bentuk ayat: `مَاذَا`
+  - Makna pada ayat: apa yang
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 2:26:24](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A26%3A24%29)
 ## Pertanyaan terbuka
 
 

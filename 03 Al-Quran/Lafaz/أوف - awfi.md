@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "sempurnakanlah"
 occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/فلما دخلوا عليه - 12-88#Teks ayat|Yusuf 12:88]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا بني إسرائيل اذكروا - 2-40#Teks ayat|Al-Baqarah 2:40]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,13 @@ cssclasses:
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular (form IV) imperative verb ; الفاء استئنافية ; فعل أمر`
   - Sumber: [QAC 12:88:13](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A88%3A13%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا بني إسرائيل اذكروا - 2-40#Teks ayat|Al-Baqarah 2:40]]
+  - Bentuk ayat: `أُوفِ`
+  - Makna pada ayat: Aku penuhi
+  - Fungsi gramatikal: V – 1st person singular (form IV) imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 1st person singular (form IV) imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 2:40:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A40%3A10%29)
 ## Pertanyaan terbuka
 
 ## Tautan

@@ -13,6 +13,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/عفا الله عنك - 9-43#Teks ayat|At-Tawbah 9:43]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذ قال الله - 5-116#Teks ayat|Al-Ma'idah 5:116]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ألم تعلم أن - 5-40#Teks ayat|Al-Ma'idah 5:40]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ما ننسخ من - 2-106#Teks ayat|Al-Baqarah 2:106]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تعلم أن - 2-107#Teks ayat|Al-Baqarah 2:107]"
 cssclasses:
   - arabic-note
 ---
@@ -101,6 +103,20 @@ cssclasses:
   - Morfologi QAC: `V – 2nd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
   - Sumber: [QAC 5:40:2](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A40%3A2%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ما ننسخ من - 2-106#Teks ayat|Al-Baqarah 2:106]]
+  - Bentuk ayat: `تَعْلَمْ`
+  - Makna pada ayat: kamu ketahui
+  - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 2nd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 2:106:13](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A106%3A13%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تعلم أن - 2-107#Teks ayat|Al-Baqarah 2:107]]
+  - Bentuk ayat: `تَعْلَمْ`
+  - Makna pada ayat: kamu ketahui
+  - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 2nd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 2:107:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A107%3A2%29)
 ## Pertanyaan terbuka
 
 ## Tautan

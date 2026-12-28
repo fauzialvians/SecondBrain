@@ -10,6 +10,7 @@ occurrences:
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/لن تنالوا البر - 3-92#Teks ayat|Ali 'Imran 3:92]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/ليس البر أن - 2-177#Teks ayat|Al-Baqarah 2:177]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/يسألونك عن الأهلة - 2-189#Teks ayat|Al-Baqarah 2:189]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أتأمرون الناس بالبر - 2-44#Teks ayat|Al-Baqarah 2:44]"
 cssclasses:
   - arabic-note
 ---
@@ -89,6 +90,14 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 2:189:17](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A189%3A17%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أتأمرون الناس بالبر - 2-44#Teks ayat|Al-Baqarah 2:44]]
+  - Bentuk ayat: `بِالْبِرِّ`
+  - Makna pada ayat: dengan (berbuat) kebaikan
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 2:44:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A44%3A3%29)
 ## Pertanyaan terbuka
 
 ## Tautan

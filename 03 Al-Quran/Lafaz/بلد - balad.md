@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وإذ قال إبراهيم - 14-35#Teks ayat|Ibrahim 14:35]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وهو الذي يرسل - 7-57#Teks ayat|Al-A'raf 7:57]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/والبلد الطيب يخرج - 7-58#Teks ayat|Al-A'raf 7:58]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال إبراهيم - 2-126#Teks ayat|Al-Baqarah 2:126]"
 cssclasses:
   - arabic-note
 ---
@@ -104,6 +105,13 @@ cssclasses:
   - Morfologi QAC: `REM – prefixed resumption particle ; N – nominative masculine noun ; الواو استئنافية ; اسم مرفوع`
   - Sumber: [QAC 7:58:1](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A58%3A1%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال إبراهيم - 2-126#Teks ayat|Al-Baqarah 2:126]]
+  - Bentuk ayat: `بَلَدًا`
+  - Makna pada ayat: negeri
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 2:126:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A126%3A7%29)
 ## Pertanyaan terbuka
 
 ## Tautan

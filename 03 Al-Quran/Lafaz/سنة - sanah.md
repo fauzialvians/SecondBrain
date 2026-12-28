@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ويستعجلونك بالعذاب ولن - 22-47#Teks ayat|Al-Hajj 22:47]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قال فإنها محرمة - 5-26#Teks ayat|Al-Ma'idah 5:26]]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/الله لا إله - 2-255#Teks ayat|Al-Baqarah 2:255]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولتجدنهم أحرص الناس - 2-96#Teks ayat|Al-Baqarah 2:96]"
 cssclasses:
   - arabic-note
 ---
@@ -95,6 +96,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative feminine indefinite noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative feminine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 2:255:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A255%3A10%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولتجدنهم أحرص الناس - 2-96#Teks ayat|Al-Baqarah 2:96]]
+  - Bentuk ayat: `سَنَةٍ`
+  - Makna pada ayat: tahun
+  - Fungsi gramatikal: N – genitive feminine indefinite noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 2:96:14](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A96%3A14%29)
 ## Pertanyaan terbuka
 
 

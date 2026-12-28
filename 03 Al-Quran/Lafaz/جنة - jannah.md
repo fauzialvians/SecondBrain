@@ -70,6 +70,9 @@ occurrences:
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/أيود أحدكم أن - 2-266#Teks ayat|Al-Baqarah 2:266]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/أم حسبتم أن - 2-214#Teks ayat|Al-Baqarah 2:214]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولا تنكحوا المشركات - 2-221#Teks ayat|Al-Baqarah 2:221]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقلنا يا آدم اسكن - 2-35#Teks ayat|Al-Baqarah 2:35]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/والذين آمنوا وعملوا - 2-82#Teks ayat|Al-Baqarah 2:82]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقالوا لن يدخل - 2-111#Teks ayat|Al-Baqarah 2:111]"
 cssclasses:
   - arabic-note
 ---
@@ -624,6 +627,27 @@ cssclasses:
   - Fungsi gramatikal: PN – genitive feminine proper noun → Paradise ; اسم علم مجرور
   - Morfologi QAC: `PN – genitive feminine proper noun → Paradise ; اسم علم مجرور`
   - Sumber: [QAC 2:221:32](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A221%3A32%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقلنا يا آدم اسكن - 2-35#Teks ayat|Al-Baqarah 2:35]]
+  - Bentuk ayat: `الْجَنَّةَ`
+  - Makna pada ayat: surga
+  - Fungsi gramatikal: PN – accusative feminine proper noun → Paradise ; اسم علم منصوب
+  - Morfologi QAC: `PN – accusative feminine proper noun → Paradise ; اسم علم منصوب`
+  - Sumber: [QAC 2:35:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A35%3A6%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/والذين آمنوا وعملوا - 2-82#Teks ayat|Al-Baqarah 2:82]]
+  - Bentuk ayat: `الْجَنَّةِ ۖ`
+  - Makna pada ayat: surga
+  - Fungsi gramatikal: PN – genitive feminine proper noun → Paradise ; اسم علم مجرور
+  - Morfologi QAC: `PN – genitive feminine proper noun → Paradise ; اسم علم مجرور`
+  - Sumber: [QAC 2:82:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A82%3A7%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقالوا لن يدخل - 2-111#Teks ayat|Al-Baqarah 2:111]]
+  - Bentuk ayat: `الْجَنَّةَ`
+  - Makna pada ayat: surga
+  - Fungsi gramatikal: PN – accusative feminine proper noun → Paradise ; اسم علم منصوب
+  - Morfologi QAC: `PN – accusative feminine proper noun → Paradise ; اسم علم منصوب`
+  - Sumber: [QAC 2:111:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A111%3A4%29)
 ## Pertanyaan terbuka
 
 ## Tautan

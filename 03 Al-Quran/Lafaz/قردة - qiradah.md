@@ -7,6 +7,7 @@ meaning: "kera (jamak)"
 occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فلما عتوا عن - 7-166#Teks ayat|Al-A'raf 7:166]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قل هل أنبئكم - 5-60#Teks ayat|Al-Ma'idah 5:60]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولقد علمتم الذين - 2-65#Teks ayat|Al-Baqarah 2:65]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,13 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine plural noun → Ape ; اسم منصوب`
   - Sumber: [QAC 5:60:17](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A60%3A17%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولقد علمتم الذين - 2-65#Teks ayat|Al-Baqarah 2:65]]
+  - Bentuk ayat: `قِرَدَةً`
+  - Makna pada ayat: kera
+  - Fungsi gramatikal: N – accusative masculine plural indefinite noun → Ape ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural indefinite noun → Ape ; اسم منصوب`
+  - Sumber: [QAC 2:65:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A65%3A11%29)
 ## Pertanyaan terbuka
 
 ## Tautan

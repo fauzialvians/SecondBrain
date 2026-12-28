@@ -466,6 +466,21 @@ occurrences:
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقال لهم نبيهم - 2-247#Teks ayat|Al-Baqarah 2:247]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقال لهم نبيهم - 2-248#Teks ayat|Al-Baqarah 2:248]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/فلما فصل طالوت - 2-249#Teks ayat|Al-Baqarah 2:249]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال ربك - 2-30#Teks ayat|Al-Baqarah 2:30]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وعلم آدم الأسماء - 2-31#Teks ayat|Al-Baqarah 2:31]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قال يا آدم أنبئهم - 2-33#Teks ayat|Al-Baqarah 2:33]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال موسى - 2-54#Teks ayat|Al-Baqarah 2:54]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قلتم يا موسى - 2-61#Teks ayat|Al-Baqarah 2:61]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال موسى - 2-67#Teks ayat|Al-Baqarah 2:67]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قالوا ادع لنا - 2-68#Teks ayat|Al-Baqarah 2:68]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قالوا ادع لنا - 2-69#Teks ayat|Al-Baqarah 2:69]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قال إنه يقول - 2-71#Teks ayat|Al-Baqarah 2:71]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقالت اليهود ليست - 2-113#Teks ayat|Al-Baqarah 2:113]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقال الذين لا - 2-118#Teks ayat|Al-Baqarah 2:118]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ ابتلى إبراهيم - 2-124#Teks ayat|Al-Baqarah 2:124]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال إبراهيم - 2-126#Teks ayat|Al-Baqarah 2:126]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إذ قال له ربه - 2-131#Teks ayat|Al-Baqarah 2:131]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أم كنتم شهداء - 2-133#Teks ayat|Al-Baqarah 2:133]"
 cssclasses:
   - arabic-note
 ---
@@ -4157,6 +4172,169 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 2:249:43](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A249%3A43%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال ربك - 2-30#Teks ayat|Al-Baqarah 2:30]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: berfirman
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 2:30:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A30%3A2%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال ربك - 2-30#Teks ayat|Al-Baqarah 2:30]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: Dia berfirman
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 2:30:23](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A30%3A23%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وعلم آدم الأسماء - 2-31#Teks ayat|Al-Baqarah 2:31]]
+  - Bentuk ayat: `فَقَالَ`
+  - Makna pada ayat: maka Dia berfirman
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular perfect verb ; الفاء عاطفة ; فعل ماض
+  - Imbuhan: `فَ` (partikel fa prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular perfect verb ; الفاء عاطفة ; فعل ماض`
+  - Sumber: [QAC 2:31:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A31%3A9%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قال يا آدم أنبئهم - 2-33#Teks ayat|Al-Baqarah 2:33]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: Dia berfirman
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 2:33:1](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A33%3A1%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قال يا آدم أنبئهم - 2-33#Teks ayat|Al-Baqarah 2:33]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: Dia berfirman
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 2:33:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A33%3A8%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال موسى - 2-54#Teks ayat|Al-Baqarah 2:54]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 2:54:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A54%3A2%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قلتم يا موسى - 2-61#Teks ayat|Al-Baqarah 2:61]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Musa) berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 2:61:23](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A61%3A23%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال موسى - 2-67#Teks ayat|Al-Baqarah 2:67]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 2:67:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A67%3A2%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال موسى - 2-67#Teks ayat|Al-Baqarah 2:67]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Musa) berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 2:67:14](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A67%3A14%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قالوا ادع لنا - 2-68#Teks ayat|Al-Baqarah 2:68]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Musa) berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 2:68:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A68%3A9%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قالوا ادع لنا - 2-69#Teks ayat|Al-Baqarah 2:69]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Musa) berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 2:69:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A69%3A9%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قال إنه يقول - 2-71#Teks ayat|Al-Baqarah 2:71]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: (Musa) berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 2:71:1](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A71%3A1%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقالت اليهود ليست - 2-113#Teks ayat|Al-Baqarah 2:113]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 2:113:17](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A113%3A17%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقال الذين لا - 2-118#Teks ayat|Al-Baqarah 2:118]]
+  - Bentuk ayat: `وَقَالَ`
+  - Makna pada ayat: dan berkata
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الواو استئنافية ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الواو استئنافية ; فعل ماض`
+  - Sumber: [QAC 2:118:1](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A118%3A1%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقال الذين لا - 2-118#Teks ayat|Al-Baqarah 2:118]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: mengatakan
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 2:118:12](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A118%3A12%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ ابتلى إبراهيم - 2-124#Teks ayat|Al-Baqarah 2:124]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: Dia berfirman
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 2:124:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A124%3A7%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ ابتلى إبراهيم - 2-124#Teks ayat|Al-Baqarah 2:124]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: ia berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 2:124:12](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A124%3A12%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ ابتلى إبراهيم - 2-124#Teks ayat|Al-Baqarah 2:124]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: Dia berfirman
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 2:124:15](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A124%3A15%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال إبراهيم - 2-126#Teks ayat|Al-Baqarah 2:126]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 2:126:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A126%3A2%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال إبراهيم - 2-126#Teks ayat|Al-Baqarah 2:126]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: Dia berfirman
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 2:126:19](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A126%3A19%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إذ قال له ربه - 2-131#Teks ayat|Al-Baqarah 2:131]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: berfirman
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 2:131:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A131%3A2%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إذ قال له ربه - 2-131#Teks ayat|Al-Baqarah 2:131]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: dia berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 2:131:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A131%3A6%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أم كنتم شهداء - 2-133#Teks ayat|Al-Baqarah 2:133]]
+  - Bentuk ayat: `قَالَ`
+  - Makna pada ayat: dia berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 2:133:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A133%3A9%29)
 ## Pertanyaan terbuka
 
 ## Tautan

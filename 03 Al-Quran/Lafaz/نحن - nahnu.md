@@ -79,6 +79,14 @@ occurrences:
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/فلما أحس عيسى - 3-52#Teks ayat|Ali 'Imran 3:52]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/قل آمنا بالله - 3-84#Teks ayat|Ali 'Imran 3:84]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقال لهم نبيهم - 2-247#Teks ayat|Al-Baqarah 2:247]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا قيل لهم - 2-11#Teks ayat|Al-Baqarah 2:11]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا لقوا الذين - 2-14#Teks ayat|Al-Baqarah 2:14]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال ربك - 2-30#Teks ayat|Al-Baqarah 2:30]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/واتبعوا ما تتلو - 2-102#Teks ayat|Al-Baqarah 2:102]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أم كنتم شهداء - 2-133#Teks ayat|Al-Baqarah 2:133]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قولوا آمنا بالله - 2-136#Teks ayat|Al-Baqarah 2:136]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/صبغة الله ومن - 2-138#Teks ayat|Al-Baqarah 2:138]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قل أتحاجوننا في - 2-139#Teks ayat|Al-Baqarah 2:139]"
 cssclasses:
   - arabic-note
 ---
@@ -674,6 +682,67 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CIRC – prefixed circumstantial particle ; PRON – 1st person plural personal pronoun ; الواو حالية ; ضمير منفصل`
   - Sumber: [QAC 2:247:17](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A247%3A17%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا قيل لهم - 2-11#Teks ayat|Al-Baqarah 2:11]]
+  - Bentuk ayat: `نَحْنُ`
+  - Makna pada ayat: kami
+  - Fungsi gramatikal: PRON – 1st person plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 1st person plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 2:11:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A11%3A10%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا لقوا الذين - 2-14#Teks ayat|Al-Baqarah 2:14]]
+  - Bentuk ayat: `نَحْنُ`
+  - Makna pada ayat: kami
+  - Fungsi gramatikal: PRON – 1st person plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 1st person plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 2:14:15](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A14%3A15%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال ربك - 2-30#Teks ayat|Al-Baqarah 2:30]]
+  - Bentuk ayat: `وَنَحْنُ`
+  - Makna pada ayat: dan kami
+  - Fungsi gramatikal: CIRC – prefixed circumstantial particle ; PRON – 1st person plural personal pronoun ; الواو حالية ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CIRC – prefixed circumstantial particle ; PRON – 1st person plural personal pronoun ; الواو حالية ; ضمير منفصل`
+  - Sumber: [QAC 2:30:18](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A30%3A18%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/واتبعوا ما تتلو - 2-102#Teks ayat|Al-Baqarah 2:102]]
+  - Bentuk ayat: `نَحْنُ`
+  - Makna pada ayat: kami
+  - Fungsi gramatikal: PRON – 1st person plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 1st person plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 2:102:31](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A102%3A31%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أم كنتم شهداء - 2-133#Teks ayat|Al-Baqarah 2:133]]
+  - Bentuk ayat: `وَنَحْنُ`
+  - Makna pada ayat: dan kami
+  - Fungsi gramatikal: CIRC – prefixed circumstantial particle ; PRON – 1st person plural personal pronoun ; الواو حالية ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CIRC – prefixed circumstantial particle ; PRON – 1st person plural personal pronoun ; الواو حالية ; ضمير منفصل`
+  - Sumber: [QAC 2:133:25](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A133%3A25%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قولوا آمنا بالله - 2-136#Teks ayat|Al-Baqarah 2:136]]
+  - Bentuk ayat: `وَنَحْنُ`
+  - Makna pada ayat: dan kami
+  - Fungsi gramatikal: CIRC – prefixed circumstantial particle ; PRON – 1st person plural personal pronoun ; الواو حالية ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CIRC – prefixed circumstantial particle ; PRON – 1st person plural personal pronoun ; الواو حالية ; ضمير منفصل`
+  - Sumber: [QAC 2:136:29](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A136%3A29%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/صبغة الله ومن - 2-138#Teks ayat|Al-Baqarah 2:138]]
+  - Bentuk ayat: `وَنَحْنُ`
+  - Makna pada ayat: dan kami
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRON – 1st person plural personal pronoun ; الواو عاطفة ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 1st person plural personal pronoun ; الواو عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 2:138:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A138%3A8%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قل أتحاجوننا في - 2-139#Teks ayat|Al-Baqarah 2:139]]
+  - Bentuk ayat: `وَنَحْنُ`
+  - Makna pada ayat: dan kami
+  - Fungsi gramatikal: REM – prefixed resumption particle ; PRON – 1st person plural personal pronoun ; الواو استئنافية ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; PRON – 1st person plural personal pronoun ; الواو استئنافية ; ضمير منفصل`
+  - Sumber: [QAC 2:139:12](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A139%3A12%29)
 ## Pertanyaan terbuka
 
 

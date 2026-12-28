@@ -7,6 +7,7 @@ meaning: "serupa"
 occurrences:
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/قل من رب - 13-16#Teks ayat|Ar-Ra'd 13:16]]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/هو الذي أنزل - 3-7#Teks ayat|Ali 'Imran 3:7]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قالوا ادع لنا - 2-70#Teks ayat|Al-Baqarah 2:70]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form VI) perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular (form VI) perfect verb ; فعل ماض`
   - Sumber: [QAC 3:7:21](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A7%3A21%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قالوا ادع لنا - 2-70#Teks ayat|Al-Baqarah 2:70]]
+  - Bentuk ayat: `تَشَابَهَ`
+  - Makna pada ayat: samar/tidak jelas
+  - Fungsi gramatikal: V – 3rd person masculine singular (form VI) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form VI) perfect verb ; فعل ماض`
+  - Sumber: [QAC 2:70:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A70%3A11%29)
 ## Pertanyaan terbuka
 
 ## Tautan

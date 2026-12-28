@@ -74,6 +74,10 @@ occurrences:
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن الله اصطفى - 3-33#Teks ayat|Ali 'Imran 3:33]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/وإذ قالت الملائكة - 3-42#Teks ayat|Ali 'Imran 3:42]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/فهزموهم بإذن الله - 2-251#Teks ayat|Al-Baqarah 2:251]"
+  - "[03 Al-Quran/Ayat/001 Al-Fatihah/الحمد لله رب - 1-2#Teks ayat|Al-Fatihah 1:2]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا بني إسرائيل اذكروا - 2-47#Teks ayat|Al-Baqarah 2:47]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا بني إسرائيل اذكروا - 2-122#Teks ayat|Al-Baqarah 2:122]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إذ قال له ربه - 2-131#Teks ayat|Al-Baqarah 2:131]"
 cssclasses:
   - arabic-note
 ---
@@ -651,6 +655,34 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
   - Sumber: [QAC 2:251:27](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A251%3A27%29)
+
+- [[03 Al-Quran/Ayat/001 Al-Fatihah/الحمد لله رب - 1-2#Teks ayat|Al-Fatihah 1:2]]
+  - Bentuk ayat: `الْعَالَمِينَ`
+  - Makna pada ayat: alam semesta
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 1:2:4](https://corpus.quran.com/wordmorphology.jsp?location=%281%3A2%3A4%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا بني إسرائيل اذكروا - 2-47#Teks ayat|Al-Baqarah 2:47]]
+  - Bentuk ayat: `الْعَالَمِينَ`
+  - Makna pada ayat: seluruh umat
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 2:47:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A47%3A11%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا بني إسرائيل اذكروا - 2-122#Teks ayat|Al-Baqarah 2:122]]
+  - Bentuk ayat: `الْعَالَمِينَ`
+  - Makna pada ayat: segala umat
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 2:122:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A122%3A11%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إذ قال له ربه - 2-131#Teks ayat|Al-Baqarah 2:131]]
+  - Bentuk ayat: `الْعَالَمِينَ`
+  - Makna pada ayat: semesta alam
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 2:131:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A131%3A9%29)
 ## Pertanyaan terbuka
 
 ## Tautan

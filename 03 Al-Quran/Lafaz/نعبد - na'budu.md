@@ -11,6 +11,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/قالوا يا صالح قد - 11-62#Teks ayat|Hud 11:62]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قالوا أجئتنا لنعبد - 7-70#Teks ayat|Al-A'raf 7:70]]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/قل يا أهل الكتاب - 3-64#Teks ayat|Ali 'Imran 3:64]"
+  - "[03 Al-Quran/Ayat/001 Al-Fatihah/إياك نعبد وإياك - 1-5#Teks ayat|Al-Fatihah 1:5]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أم كنتم شهداء - 2-133#Teks ayat|Al-Baqarah 2:133]"
 cssclasses:
   - arabic-note
 ---
@@ -83,6 +85,20 @@ cssclasses:
   - Fungsi gramatikal: V – 1st person plural imperfect verb, subjunctive mood ; فعل مضارع منصوب
   - Morfologi QAC: `V – 1st person plural imperfect verb, subjunctive mood ; فعل مضارع منصوب`
   - Sumber: [QAC 3:64:11](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A64%3A11%29)
+
+- [[03 Al-Quran/Ayat/001 Al-Fatihah/إياك نعبد وإياك - 1-5#Teks ayat|Al-Fatihah 1:5]]
+  - Bentuk ayat: `نَعْبُدُ`
+  - Makna pada ayat: kami menyembah
+  - Fungsi gramatikal: V – 1st person plural imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 1st person plural imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 1:5:2](https://corpus.quran.com/wordmorphology.jsp?location=%281%3A5%3A2%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أم كنتم شهداء - 2-133#Teks ayat|Al-Baqarah 2:133]]
+  - Bentuk ayat: `نَعْبُدُ`
+  - Makna pada ayat: kami akan menyembah
+  - Fungsi gramatikal: V – 1st person plural imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 1st person plural imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 2:133:16](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A133%3A16%29)
 ## Pertanyaan terbuka
 
 ## Tautan

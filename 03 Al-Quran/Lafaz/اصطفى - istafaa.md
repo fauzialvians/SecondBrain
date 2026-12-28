@@ -11,6 +11,7 @@ occurrences:
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن الله اصطفى - 3-33#Teks ayat|Ali 'Imran 3:33]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/وإذ قالت الملائكة - 3-42#Teks ayat|Ali 'Imran 3:42]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقال لهم نبيهم - 2-247#Teks ayat|Al-Baqarah 2:247]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ووصى بها إبراهيم - 2-132#Teks ayat|Al-Baqarah 2:132]"
 cssclasses:
   - arabic-note
 ---
@@ -94,6 +95,13 @@ cssclasses:
   - Imbuhan: `هُ` (imbuhan/akhiran terlepas dari identitas canonical)
   - Morfologi QAC: `V – 3rd person masculine singular (form VIII) perfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 2:247:29](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A247%3A29%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ووصى بها إبراهيم - 2-132#Teks ayat|Al-Baqarah 2:132]]
+  - Bentuk ayat: `اصْطَفَىٰ`
+  - Makna pada ayat: telah memilih
+  - Fungsi gramatikal: V – 3rd person masculine singular (form VIII) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form VIII) perfect verb ; فعل ماض`
+  - Sumber: [QAC 2:132:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A132%3A9%29)
 ## Pertanyaan terbuka
 
 ## Tautan

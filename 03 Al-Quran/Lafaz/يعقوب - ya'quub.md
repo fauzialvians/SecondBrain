@@ -17,6 +17,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ووهبنا له إسحاق - 6-84#Teks ayat|Al-An'am 6:84]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/إنا أوحينا إليك - 4-163#Teks ayat|An-Nisa 4:163]]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/قل آمنا بالله - 3-84#Teks ayat|Ali 'Imran 3:84]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ووصى بها إبراهيم - 2-132#Teks ayat|Al-Baqarah 2:132]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أم كنتم شهداء - 2-133#Teks ayat|Al-Baqarah 2:133]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قولوا آمنا بالله - 2-136#Teks ayat|Al-Baqarah 2:136]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أم تقولون إن - 2-140#Teks ayat|Al-Baqarah 2:140]"
 cssclasses:
   - arabic-note
 ---
@@ -136,6 +140,37 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – genitive proper noun → Yaqub ; الواو عاطفة ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
   - Sumber: [QAC 3:84:13](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A84%3A13%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ووصى بها إبراهيم - 2-132#Teks ayat|Al-Baqarah 2:132]]
+  - Bentuk ayat: `وَيَعْقُوبُ`
+  - Makna pada ayat: dan Yaqub
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – nominative proper noun → Yaqub ; الواو عاطفة ; اسم علم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – nominative proper noun → Yaqub ; الواو عاطفة ; اسم علم مرفوع`
+  - Sumber: [QAC 2:132:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A132%3A5%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أم كنتم شهداء - 2-133#Teks ayat|Al-Baqarah 2:133]]
+  - Bentuk ayat: `يَعْقُوبَ`
+  - Makna pada ayat: Yaqub
+  - Fungsi gramatikal: PN – accusative proper noun → Yaqub ; اسم علم منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Yaqub ; اسم علم منصوب`
+  - Sumber: [QAC 2:133:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A133%3A6%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قولوا آمنا بالله - 2-136#Teks ayat|Al-Baqarah 2:136]]
+  - Bentuk ayat: `وَيَعْقُوبَ`
+  - Makna pada ayat: dan Yaqub
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – genitive proper noun → Yaqub ; الواو عاطفة ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – genitive proper noun → Yaqub ; الواو عاطفة ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 2:136:13](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A136%3A13%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أم تقولون إن - 2-140#Teks ayat|Al-Baqarah 2:140]]
+  - Bentuk ayat: `وَيَعْقُوبَ`
+  - Makna pada ayat: dan Yaqub
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – accusative proper noun → Yaqub ; الواو عاطفة ; اسم علم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – accusative proper noun → Yaqub ; الواو عاطفة ; اسم علم منصوب`
+  - Sumber: [QAC 2:140:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A140%3A7%29)
 ## Pertanyaan terbuka
 
 ## Tautan

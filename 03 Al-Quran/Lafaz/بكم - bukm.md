@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/إن شر الدواب - 8-22#Teks ayat|Al-Anfal 8:22]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/والذين كذبوا بآياتنا - 6-39#Teks ayat|Al-An'am 6:39]]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومثل الذين كفروا - 2-171#Teks ayat|Al-Baqarah 2:171]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/صم بكم عمي - 2-18#Teks ayat|Al-Baqarah 2:18]"
 cssclasses:
   - arabic-note
 ---
@@ -69,6 +70,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative plural indefinite noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative plural indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 2:171:14](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A171%3A14%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/صم بكم عمي - 2-18#Teks ayat|Al-Baqarah 2:18]]
+  - Bentuk ayat: `بُكْمٌ`
+  - Makna pada ayat: (mereka) bisu
+  - Fungsi gramatikal: N – nominative plural indefinite noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative plural indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 2:18:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A18%3A2%29)
 ## Pertanyaan terbuka
 
 ## Tautan

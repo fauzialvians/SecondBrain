@@ -137,6 +137,12 @@ occurrences:
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومنهم من يقول - 2-201#Teks ayat|Al-Baqarah 2:201]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/يسألونك عن الشهر - 2-217#Teks ayat|Al-Baqarah 2:217]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولا تنكحوا المشركات - 2-221#Teks ayat|Al-Baqarah 2:221]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/مثلهم كمثل الذي - 2-17#Teks ayat|Al-Baqarah 2:17]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فإن لم تفعلوا - 2-24#Teks ayat|Al-Baqarah 2:24]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/والذين كفروا وكذبوا - 2-39#Teks ayat|Al-Baqarah 2:39]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقالوا لن تمسنا - 2-80#Teks ayat|Al-Baqarah 2:80]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/بلى من كسب - 2-81#Teks ayat|Al-Baqarah 2:81]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال إبراهيم - 2-126#Teks ayat|Al-Baqarah 2:126]"
 cssclasses:
   - arabic-note
 ---
@@ -1255,6 +1261,48 @@ cssclasses:
   - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
   - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
   - Sumber: [QAC 2:221:28](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A221%3A28%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/مثلهم كمثل الذي - 2-17#Teks ayat|Al-Baqarah 2:17]]
+  - Bentuk ayat: `نَارًا`
+  - Makna pada ayat: api
+  - Fungsi gramatikal: N – accusative feminine indefinite noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 2:17:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A17%3A5%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فإن لم تفعلوا - 2-24#Teks ayat|Al-Baqarah 2:24]]
+  - Bentuk ayat: `النَّارَ`
+  - Makna pada ayat: api neraka
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 2:24:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A24%3A7%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/والذين كفروا وكذبوا - 2-39#Teks ayat|Al-Baqarah 2:39]]
+  - Bentuk ayat: `النَّارِ ۖ`
+  - Makna pada ayat: neraka
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 2:39:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A39%3A7%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقالوا لن تمسنا - 2-80#Teks ayat|Al-Baqarah 2:80]]
+  - Bentuk ayat: `النَّارُ`
+  - Makna pada ayat: neraka
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 2:80:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A80%3A4%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/بلى من كسب - 2-81#Teks ayat|Al-Baqarah 2:81]]
+  - Bentuk ayat: `النَّارِ ۖ`
+  - Makna pada ayat: neraka
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 2:81:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A81%3A10%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال إبراهيم - 2-126#Teks ayat|Al-Baqarah 2:126]]
+  - Bentuk ayat: `النَّارِ ۖ`
+  - Makna pada ayat: neraka
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 2:126:28](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A126%3A28%29)
 ## Pertanyaan terbuka
 
 ## Tautan

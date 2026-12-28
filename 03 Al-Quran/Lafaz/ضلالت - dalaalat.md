@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال يا قوم ليس - 7-61#Teks ayat|Al-A'raf 7:61]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-44#Teks ayat|An-Nisa 4:44]]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/أولئك الذين اشتروا - 2-175#Teks ayat|Al-Baqarah 2:175]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أولئك الذين اشتروا - 2-16#Teks ayat|Al-Baqarah 2:16]"
 cssclasses:
   - arabic-note
 ---
@@ -105,6 +106,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
   - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
   - Sumber: [QAC 2:175:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A175%3A4%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أولئك الذين اشتروا - 2-16#Teks ayat|Al-Baqarah 2:16]]
+  - Bentuk ayat: `الضَّلَالَةَ`
+  - Makna pada ayat: kesesatan
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 2:16:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A16%3A4%29)
 ## Pertanyaan terbuka
 
 ## Tautan

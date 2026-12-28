@@ -30,6 +30,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/يؤمنون بالله واليوم - 3-114#Teks ayat|Ali 'Imran 3:114]]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/فنادته الملائكة وهو - 3-39#Teks ayat|Ali 'Imran 3:39]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/ويكلم الناس في - 3-46#Teks ayat|Ali 'Imran 3:46]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومن يرغب عن - 2-130#Teks ayat|Al-Baqarah 2:130]"
 cssclasses:
   - arabic-note
 ---
@@ -253,6 +254,13 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
   - Sumber: [QAC 3:46:7](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A46%3A7%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومن يرغب عن - 2-130#Teks ayat|Al-Baqarah 2:130]]
+  - Bentuk ayat: `الصَّالِحِينَ`
+  - Makna pada ayat: orang-orang yang soleh
+  - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 2:130:18](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A130%3A18%29)
 ## Pertanyaan terbuka
 
 

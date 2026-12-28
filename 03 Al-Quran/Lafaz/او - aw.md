@@ -211,6 +211,13 @@ occurrences:
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/لا جناح عليكم - 2-236#Teks ayat|Al-Baqarah 2:236]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإن طلقتموهن من - 2-237#Teks ayat|Al-Baqarah 2:237]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/فإن خفتم فرجالا - 2-239#Teks ayat|Al-Baqarah 2:239]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أو كصيب من - 2-19#Teks ayat|Al-Baqarah 2:19]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ثم قست قلوبكم - 2-74#Teks ayat|Al-Baqarah 2:74]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ما ننسخ من - 2-106#Teks ayat|Al-Baqarah 2:106]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقالوا لن يدخل - 2-111#Teks ayat|Al-Baqarah 2:111]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقال الذين لا - 2-118#Teks ayat|Al-Baqarah 2:118]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقالوا كونوا هودا - 2-135#Teks ayat|Al-Baqarah 2:135]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أم تقولون إن - 2-140#Teks ayat|Al-Baqarah 2:140]"
 cssclasses:
   - arabic-note
 ---
@@ -2142,6 +2149,62 @@ cssclasses:
   - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
   - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
   - Sumber: [QAC 2:239:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A239%3A4%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أو كصيب من - 2-19#Teks ayat|Al-Baqarah 2:19]]
+  - Bentuk ayat: `أَوْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 2:19:1](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A19%3A1%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ثم قست قلوبكم - 2-74#Teks ayat|Al-Baqarah 2:74]]
+  - Bentuk ayat: `أَوْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 2:74:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A74%3A9%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ما ننسخ من - 2-106#Teks ayat|Al-Baqarah 2:106]]
+  - Bentuk ayat: `أَوْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 2:106:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A106%3A5%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ما ننسخ من - 2-106#Teks ayat|Al-Baqarah 2:106]]
+  - Bentuk ayat: `أَوْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 2:106:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A106%3A10%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقالوا لن يدخل - 2-111#Teks ayat|Al-Baqarah 2:111]]
+  - Bentuk ayat: `أَوْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 2:111:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A111%3A9%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقال الذين لا - 2-118#Teks ayat|Al-Baqarah 2:118]]
+  - Bentuk ayat: `أَوْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 2:118:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A118%3A8%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقالوا كونوا هودا - 2-135#Teks ayat|Al-Baqarah 2:135]]
+  - Bentuk ayat: `أَوْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 2:135:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A135%3A4%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أم تقولون إن - 2-140#Teks ayat|Al-Baqarah 2:140]]
+  - Bentuk ayat: `أَوْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 2:140:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A140%3A11%29)
 ## Pertanyaan terbuka
 
 ## Tautan

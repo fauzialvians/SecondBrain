@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وإن كادوا ليفتنونك - 17-73#Teks ayat|Al-Isra 17:73]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وإن كادوا ليستفزونك - 17-76#Teks ayat|Al-Isra 17:76]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولما رجع موسى - 7-150#Teks ayat|Al-A'raf 7:150]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قال إنه يقول - 2-71#Teks ayat|Al-Baqarah 2:71]"
 cssclasses:
   - arabic-note
 ---
@@ -69,6 +70,13 @@ cssclasses:
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع اسم «كاد»`
   - Sumber: [QAC 7:150:29](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A150%3A29%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قال إنه يقول - 2-71#Teks ayat|Al-Baqarah 2:71]]
+  - Bentuk ayat: `كَادُوا`
+  - Makna pada ayat: hampir
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع اسم «كاد»
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع اسم «كاد»`
+  - Sumber: [QAC 2:71:23](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A71%3A23%29)
 ## Pertanyaan terbuka
 
 

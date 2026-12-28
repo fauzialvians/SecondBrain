@@ -17,6 +17,11 @@ occurrences:
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/فنادته الملائكة وهو - 3-39#Teks ayat|Ali 'Imran 3:39]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/ومصدقا لما بين - 3-50#Teks ayat|Ali 'Imran 3:50]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/وإذ أخذ الله - 3-81#Teks ayat|Ali 'Imran 3:81]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وآمنوا بما أنزلت - 2-41#Teks ayat|Al-Baqarah 2:41]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولما جاءهم كتاب - 2-89#Teks ayat|Al-Baqarah 2:89]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا قيل لهم - 2-91#Teks ayat|Al-Baqarah 2:91]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قل من كان عدوا - 2-97#Teks ayat|Al-Baqarah 2:97]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولما جاءهم رسول - 2-101#Teks ayat|Al-Baqarah 2:101]"
 cssclasses:
   - arabic-note
 ---
@@ -146,6 +151,41 @@ cssclasses:
   - Fungsi gramatikal: ADJ – nominative masculine indefinite (form II) active participle ; صفة مرفوعة
   - Morfologi QAC: `ADJ – nominative masculine indefinite (form II) active participle ; صفة مرفوعة`
   - Sumber: [QAC 3:81:14](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A81%3A14%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وآمنوا بما أنزلت - 2-41#Teks ayat|Al-Baqarah 2:41]]
+  - Bentuk ayat: `مُصَدِّقًا`
+  - Makna pada ayat: yang membenarkan
+  - Fungsi gramatikal: N – accusative masculine indefinite (form II) active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine indefinite (form II) active participle ; اسم منصوب`
+  - Sumber: [QAC 2:41:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A41%3A4%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولما جاءهم كتاب - 2-89#Teks ayat|Al-Baqarah 2:89]]
+  - Bentuk ayat: `مُصَدِّقٌ`
+  - Makna pada ayat: membenarkan
+  - Fungsi gramatikal: ADJ – nominative masculine indefinite (form II) active participle ; صفة مرفوعة
+  - Morfologi QAC: `ADJ – nominative masculine indefinite (form II) active participle ; صفة مرفوعة`
+  - Sumber: [QAC 2:89:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A89%3A7%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا قيل لهم - 2-91#Teks ayat|Al-Baqarah 2:91]]
+  - Bentuk ayat: `مُصَدِّقًا`
+  - Makna pada ayat: membenarkan
+  - Fungsi gramatikal: N – accusative masculine indefinite (form II) active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine indefinite (form II) active participle ; اسم منصوب`
+  - Sumber: [QAC 2:91:18](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A91%3A18%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قل من كان عدوا - 2-97#Teks ayat|Al-Baqarah 2:97]]
+  - Bentuk ayat: `مُصَدِّقًا`
+  - Makna pada ayat: membenarkan
+  - Fungsi gramatikal: N – accusative masculine indefinite (form II) active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine indefinite (form II) active participle ; اسم منصوب`
+  - Sumber: [QAC 2:97:12](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A97%3A12%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولما جاءهم رسول - 2-101#Teks ayat|Al-Baqarah 2:101]]
+  - Bentuk ayat: `مُصَدِّقٌ`
+  - Makna pada ayat: membenarkan
+  - Fungsi gramatikal: ADJ – nominative masculine indefinite (form II) active participle ; صفة مرفوعة
+  - Morfologi QAC: `ADJ – nominative masculine indefinite (form II) active participle ; صفة مرفوعة`
+  - Sumber: [QAC 2:101:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A101%3A7%29)
 ## Pertanyaan terbuka
 
 

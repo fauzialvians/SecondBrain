@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kalian telah menganiaya"
 occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ولن ينفعكم اليوم - 43-39#Teks ayat|Az-Zukhruf 43:39]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال موسى - 2-54#Teks ayat|Al-Baqarah 2:54]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,13 @@ cssclasses:
   - Morfologi QAC: `V – 2nd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 43:39:5](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A39%3A5%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال موسى - 2-54#Teks ayat|Al-Baqarah 2:54]]
+  - Bentuk ayat: `ظَلَمْتُمْ`
+  - Makna pada ayat: kalian telah menganiaya
+  - Fungsi gramatikal: V – 2nd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 2nd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:54:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A54%3A7%29)
 ## Pertanyaan terbuka
 
 ## Tautan

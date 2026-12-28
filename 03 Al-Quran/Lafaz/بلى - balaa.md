@@ -25,6 +25,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/بلى إن تصبروا - 3-125#Teks ayat|Ali 'Imran 3:125]]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال إبراهيم - 2-260#Teks ayat|Al-Baqarah 2:260]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/بلى من أوفى - 3-76#Teks ayat|Ali 'Imran 3:76]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/بلى من كسب - 2-81#Teks ayat|Al-Baqarah 2:81]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/بلى من أسلم - 2-112#Teks ayat|Al-Baqarah 2:112]"
 cssclasses:
   - arabic-note
 ---
@@ -194,6 +196,20 @@ cssclasses:
   - Fungsi gramatikal: ANS – answer particle ; حرف جواب
   - Morfologi QAC: `ANS – answer particle ; حرف جواب`
   - Sumber: [QAC 3:76:1](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A76%3A1%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/بلى من كسب - 2-81#Teks ayat|Al-Baqarah 2:81]]
+  - Bentuk ayat: `بَلَىٰ`
+  - Makna pada ayat: ya
+  - Fungsi gramatikal: ANS – answer particle ; حرف جواب
+  - Morfologi QAC: `ANS – answer particle ; حرف جواب`
+  - Sumber: [QAC 2:81:1](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A81%3A1%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/بلى من أسلم - 2-112#Teks ayat|Al-Baqarah 2:112]]
+  - Bentuk ayat: `بَلَىٰ`
+  - Makna pada ayat: bahkan
+  - Fungsi gramatikal: ANS – answer particle ; حرف جواب
+  - Morfologi QAC: `ANS – answer particle ; حرف جواب`
+  - Sumber: [QAC 2:112:1](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A112%3A1%29)
 ## Pertanyaan terbuka
 
 ## Tautan

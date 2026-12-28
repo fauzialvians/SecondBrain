@@ -36,6 +36,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قل من ينجيكم - 6-63#Teks ayat|Al-An'am 6:63]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي جعل - 6-97#Teks ayat|Al-An'am 6:97]]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن في خلق السماوات - 2-164#Teks ayat|Al-Baqarah 2:164]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ فرقنا بكم - 2-50#Teks ayat|Al-Baqarah 2:50]"
 cssclasses:
   - arabic-note
 ---
@@ -319,6 +320,13 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 2:164:13](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A164%3A13%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ فرقنا بكم - 2-50#Teks ayat|Al-Baqarah 2:50]]
+  - Bentuk ayat: `الْبَحْرَ`
+  - Makna pada ayat: lautan
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 2:50:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A50%3A4%29)
 ## Pertanyaan terbuka
 
 

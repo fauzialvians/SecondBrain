@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "khalifah/penguasa"
 occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/يا داوود إنا جعلناك - 38-26#Teks ayat|Sad 38:26]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال ربك - 2-30#Teks ayat|Al-Baqarah 2:30]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,13 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 38:26:4](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A26%3A4%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال ربك - 2-30#Teks ayat|Al-Baqarah 2:30]]
+  - Bentuk ayat: `خَلِيفَةً ۖ`
+  - Makna pada ayat: khalifah (wakil)
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 2:30:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A30%3A9%29)
 ## Pertanyaan terbuka
 
 ## Tautan

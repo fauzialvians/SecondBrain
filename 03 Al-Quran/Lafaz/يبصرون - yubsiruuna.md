@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولقد ذرأنا لجهنم - 7-179#Teks ayat|Al-A'raf 7:179]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ألهم أرجل يمشون - 7-195#Teks ayat|Al-A'raf 7:195]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإن تدعوهم إلى - 7-198#Teks ayat|Al-A'raf 7:198]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/مثلهم كمثل الذي - 2-17#Teks ayat|Al-Baqarah 2:17]"
 cssclasses:
   - arabic-note
 ---
@@ -132,6 +133,13 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 7:198:12](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A198%3A12%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/مثلهم كمثل الذي - 2-17#Teks ayat|Al-Baqarah 2:17]]
+  - Bentuk ayat: `يُبْصِرُونَ`
+  - Makna pada ayat: mereka melihat
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:17:17](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A17%3A17%29)
 ## Pertanyaan terbuka
 
 ## Tautan

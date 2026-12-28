@@ -31,6 +31,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ولكم نصف ما - 4-12#Teks ayat|An-Nisa 4:12]]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/قالت رب أنى - 3-47#Teks ayat|Ali 'Imran 3:47]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/والوالدات يرضعن أولادهن - 2-233#Teks ayat|Al-Baqarah 2:233]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقالوا اتخذ الله - 2-116#Teks ayat|Al-Baqarah 2:116]"
 cssclasses:
   - arabic-note
 ---
@@ -318,6 +319,13 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks), `هِ` (imbuhan/akhiran terlepas dari identitas canonical)
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 2:233:29](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A233%3A29%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقالوا اتخذ الله - 2-116#Teks ayat|Al-Baqarah 2:116]]
+  - Bentuk ayat: `وَلَدًا ۗ`
+  - Makna pada ayat: anak
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 2:116:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A116%3A4%29)
 ## Pertanyaan terbuka
 
 

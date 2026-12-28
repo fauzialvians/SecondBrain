@@ -75,6 +75,9 @@ occurrences:
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/نساؤكم حرث لكم - 2-223#Teks ayat|Al-Baqarah 2:223]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا طلقتم النساء - 2-231#Teks ayat|Al-Baqarah 2:231]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/والوالدات يرضعن أولادهن - 2-233#Teks ayat|Al-Baqarah 2:233]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فإن لم تفعلوا - 2-24#Teks ayat|Al-Baqarah 2:24]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/واتقوا يوما لا - 2-48#Teks ayat|Al-Baqarah 2:48]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/واتقوا يوما لا - 2-123#Teks ayat|Al-Baqarah 2:123]"
 cssclasses:
   - arabic-note
 ---
@@ -684,6 +687,30 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; الواو استئنافية ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 2:233:57](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A233%3A57%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فإن لم تفعلوا - 2-24#Teks ayat|Al-Baqarah 2:24]]
+  - Bentuk ayat: `فَاتَّقُوا`
+  - Makna pada ayat: maka takutlah kalian
+  - Fungsi gramatikal: RSLT – prefixed result particle ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; الفاء واقعة في جواب الشرط ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `فَ` (partikel fa prefiks)
+  - Morfologi QAC: `RSLT – prefixed result particle ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; الفاء واقعة في جواب الشرط ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:24:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A24%3A6%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/واتقوا يوما لا - 2-48#Teks ayat|Al-Baqarah 2:48]]
+  - Bentuk ayat: `وَاتَّقُوا`
+  - Makna pada ayat: dan takutlah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:48:1](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A48%3A1%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/واتقوا يوما لا - 2-123#Teks ayat|Al-Baqarah 2:123]]
+  - Bentuk ayat: `وَاتَّقُوا`
+  - Makna pada ayat: dan takutlah kamu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:123:1](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A123%3A1%29)
 ## Pertanyaan terbuka
 
 

@@ -40,6 +40,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-59#Teks ayat|An-Nisa 4:59]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/وإذا حييتم بتحية - 4-86#Teks ayat|An-Nisa 4:86]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن أحسن دينا - 4-125#Teks ayat|An-Nisa 4:125]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/صبغة الله ومن - 2-138#Teks ayat|Al-Baqarah 2:138]"
 cssclasses:
   - arabic-note
 ---
@@ -326,6 +327,13 @@ cssclasses:
   - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
   - Sumber: [QAC 4:125:2](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A125%3A2%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/صبغة الله ومن - 2-138#Teks ayat|Al-Baqarah 2:138]]
+  - Bentuk ayat: `أَحْسَنُ`
+  - Makna pada ayat: lebih baik
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 2:138:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A138%3A4%29)
 ## Pertanyaan terbuka
 
 ## Tautan

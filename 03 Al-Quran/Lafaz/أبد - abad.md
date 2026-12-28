@@ -32,6 +32,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قالوا يا موسى إنا - 5-24#Teks ayat|Al-Ma'idah 5:24]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/والذين آمنوا وعملوا - 4-57#Teks ayat|An-Nisa 4:57]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/والذين آمنوا وعملوا - 4-122#Teks ayat|An-Nisa 4:122]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولن يتمنوه أبدا - 2-95#Teks ayat|Al-Baqarah 2:95]"
 cssclasses:
   - arabic-note
 ---
@@ -276,6 +277,13 @@ cssclasses:
   - Morfologi QAC: `T – accusative masculine indefinite time adverb ; ظرف زمان منصوب`
   - Sumber: [QAC 4:122:13](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A122%3A13%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولن يتمنوه أبدا - 2-95#Teks ayat|Al-Baqarah 2:95]]
+  - Bentuk ayat: `أَبَدًا`
+  - Makna pada ayat: selama-lamanya
+  - Fungsi gramatikal: T – accusative masculine indefinite time adverb ; ظرف زمان منصوب
+  - Morfologi QAC: `T – accusative masculine indefinite time adverb ; ظرف زمان منصوب`
+  - Sumber: [QAC 2:95:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A95%3A3%29)
 ## Pertanyaan terbuka
 
 ## Tautan

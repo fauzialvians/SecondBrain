@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فلما جاءهم الحق - 28-48#Teks ayat|Al-Qasas 28:48]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ليكفروا بما آتيناهم - 16-55#Teks ayat|An-Nahl 16:55]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-60#Teks ayat|An-Nisa 4:60]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/بئسما اشتروا به - 2-90#Teks ayat|Al-Baqarah 2:90]"
 cssclasses:
   - arabic-note
 ---
@@ -77,6 +78,13 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 4:60:23](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A60%3A23%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/بئسما اشتروا به - 2-90#Teks ayat|Al-Baqarah 2:90]]
+  - Bentuk ayat: `يَكْفُرُوا`
+  - Makna pada ayat: mereka kafir
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:90:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A90%3A6%29)
 ## Pertanyaan terbuka
 
 - QAC menandai fiil ini manshub (lam sebagai penjelas tujuan/akibat), sedangkan terjemahan Kemenag memaknainya sebagai perintah (“biarkanlah”). Perlu dibandingkan dengan rujukan i‘rab.

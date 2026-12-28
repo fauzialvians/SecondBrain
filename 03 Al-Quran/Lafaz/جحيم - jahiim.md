@@ -30,6 +30,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/ما كان للنبي - 9-113#Teks ayat|At-Tawbah 9:113]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/والذين كفروا وكذبوا - 5-86#Teks ayat|Al-Ma'idah 5:86]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/والذين كفروا وكذبوا - 5-10#Teks ayat|Al-Ma'idah 5:10]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إنا أرسلناك بالحق - 2-119#Teks ayat|Al-Baqarah 2:119]"
 cssclasses:
   - arabic-note
 ---
@@ -261,6 +262,13 @@ cssclasses:
   - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
   - Sumber: [QAC 5:10:7](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A10%3A7%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إنا أرسلناك بالحق - 2-119#Teks ayat|Al-Baqarah 2:119]]
+  - Bentuk ayat: `الْجَحِيمِ`
+  - Makna pada ayat: neraka
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 2:119:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A119%3A10%29)
 ## Pertanyaan terbuka
 
 ## Tautan

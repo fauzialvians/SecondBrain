@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وحاجه قومه قال - 6-80#Teks ayat|Al-An'am 6:80]]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/يا أهل الكتاب لم - 3-65#Teks ayat|Ali 'Imran 3:65]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/ها أنتم هؤلاء حاججتم - 3-66#Teks ayat|Ali 'Imran 3:66]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قل أتحاجوننا في - 2-139#Teks ayat|Al-Baqarah 2:139]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,14 @@ cssclasses:
   - Fungsi gramatikal: V – 2nd person masculine plural (form III) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
   - Morfologi QAC: `V – 2nd person masculine plural (form III) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 3:66:9](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A66%3A9%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قل أتحاجوننا في - 2-139#Teks ayat|Al-Baqarah 2:139]]
+  - Bentuk ayat: `أَتُحَاجُّونَنَا`
+  - Makna pada ayat: apakah kamu akan memperdebatkan Kami
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; V – 2nd person masculine plural (form III) imperfect verb ; PRON – subject pronoun ; PRON – 1st person plural object pronoun ; الهمزة همزة استفهام ; فعل مضارع والواو ضمير متصل في محل رفع فاعل و«نا» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `أَ` (imbuhan prefiks), `نَا` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; V – 2nd person masculine plural (form III) imperfect verb ; PRON – subject pronoun ; PRON – 1st person plural object pronoun ; الهمزة همزة استفهام ; فعل مضارع والواو ضمير متصل في محل رفع فاعل و«نا» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 2:139:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A139%3A2%29)
 ## Pertanyaan terbuka
 
 - QAC menandai `أَتُحَاجُّونِّي` (6:80:4) sebagai pasif, sedangkan gloss dan terjemahan Kemenag memaknainya aktif. Perlu dibandingkan dengan rujukan i‘rab.

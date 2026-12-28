@@ -82,6 +82,7 @@ occurrences:
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/في الدنيا والآخرة - 2-220#Teks ayat|Al-Baqarah 2:220]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا طلقتم النساء - 2-232#Teks ayat|Al-Baqarah 2:232]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولا جناح عليكم - 2-235#Teks ayat|Al-Baqarah 2:235]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أولا يعلمون أن - 2-77#Teks ayat|Al-Baqarah 2:77]"
 cssclasses:
   - arabic-note
 ---
@@ -747,6 +748,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 2:235:38](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A235%3A38%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أولا يعلمون أن - 2-77#Teks ayat|Al-Baqarah 2:77]]
+  - Bentuk ayat: `يَعْلَمُ`
+  - Makna pada ayat: mengetahui
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 2:77:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A77%3A5%29)
 ## Pertanyaan terbuka
 
 ## Tautan

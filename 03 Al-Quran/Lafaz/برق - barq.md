@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/ومن آياته يريكم - 30-24#Teks ayat|Ar-Rum 30:24]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/ألم تر أن - 24-43#Teks ayat|An-Nur 24:43]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/هو الذي يريكم - 13-12#Teks ayat|Ar-Ra'd 13:12]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أو كصيب من - 2-19#Teks ayat|Al-Baqarah 2:19]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يكاد البرق يخطف - 2-20#Teks ayat|Al-Baqarah 2:20]"
 cssclasses:
   - arabic-note
 ---
@@ -60,6 +62,21 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine noun → Lightning ; اسم منصوب`
   - Sumber: [QAC 13:12:4](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A12%3A4%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أو كصيب من - 2-19#Teks ayat|Al-Baqarah 2:19]]
+  - Bentuk ayat: `وَبَرْقٌ`
+  - Makna pada ayat: dan kilat
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine indefinite noun → Lightning ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine indefinite noun → Lightning ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 2:19:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A19%3A8%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يكاد البرق يخطف - 2-20#Teks ayat|Al-Baqarah 2:20]]
+  - Bentuk ayat: `الْبَرْقُ`
+  - Makna pada ayat: kilat
+  - Fungsi gramatikal: N – nominative masculine noun → Lightning ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun → Lightning ; اسم مرفوع`
+  - Sumber: [QAC 2:20:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A20%3A2%29)
 ## Pertanyaan terbuka
 
 ## Tautan

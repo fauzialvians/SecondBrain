@@ -20,6 +20,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ولسليمان الريح عاصفة - 21-81#Teks ayat|Al-Anbiya 21:81]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ووهبنا له إسحاق - 6-84#Teks ayat|Al-An'am 6:84]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/إنا أوحينا إليك - 4-163#Teks ayat|An-Nisa 4:163]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/واتبعوا ما تتلو - 2-102#Teks ayat|Al-Baqarah 2:102]"
 cssclasses:
   - arabic-note
 ---
@@ -159,6 +160,20 @@ cssclasses:
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – genitive proper noun → Solomon ; الواو عاطفة ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
   - Sumber: [QAC 4:163:22](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A163%3A22%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/واتبعوا ما تتلو - 2-102#Teks ayat|Al-Baqarah 2:102]]
+  - Bentuk ayat: `سُلَيْمَانَ ۖ`
+  - Makna pada ayat: Sulaiman
+  - Fungsi gramatikal: PN – genitive proper noun → Solomon ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive proper noun → Solomon ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 2:102:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A102%3A7%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/واتبعوا ما تتلو - 2-102#Teks ayat|Al-Baqarah 2:102]]
+  - Bentuk ayat: `سُلَيْمَانُ`
+  - Makna pada ayat: Sulaiman
+  - Fungsi gramatikal: PN – nominative proper noun → Solomon ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Solomon ; اسم علم مرفوع`
+  - Sumber: [QAC 2:102:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A102%3A10%29)
 ## Pertanyaan terbuka
 
 ## Tautan

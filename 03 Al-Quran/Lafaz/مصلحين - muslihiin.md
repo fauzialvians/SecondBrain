@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فلما أن أراد - 28-19#Teks ayat|Al-Qasas 28:19]]"
   - "[[03 Al-Quran/Ayat/011 Hud/وما كان ربك - 11-117#Teks ayat|Hud 11:117]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/والذين يمسكون بالكتاب - 7-170#Teks ayat|Al-A'raf 7:170]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا قيل لهم - 2-11#Teks ayat|Al-Baqarah 2:11]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,13 @@ cssclasses:
   - Morfologi QAC: `N – genitive masculine plural (form IV) active participle ; اسم مجرور`
   - Sumber: [QAC 7:170:10](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A170%3A10%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا قيل لهم - 2-11#Teks ayat|Al-Baqarah 2:11]]
+  - Bentuk ayat: `مُصْلِحُونَ`
+  - Makna pada ayat: orang-orang yang melakukan perbaikan
+  - Fungsi gramatikal: N – nominative masculine plural (form IV) active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural (form IV) active participle ; اسم مرفوع`
+  - Sumber: [QAC 2:11:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A11%3A11%29)
 ## Pertanyaan terbuka
 
 ## Tautan

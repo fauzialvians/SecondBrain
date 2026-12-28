@@ -102,6 +102,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يوصيكم الله في - 4-11#Teks ayat|An-Nisa 4:11]]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/لا إكراه في - 2-256#Teks ayat|Al-Baqarah 2:256]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/لا يكلف الله - 2-286#Teks ayat|Al-Baqarah 2:286]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/تلك أمة قد - 2-134#Teks ayat|Al-Baqarah 2:134]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/تلك أمة قد - 2-141#Teks ayat|Al-Baqarah 2:141]"
 cssclasses:
   - arabic-note
 ---
@@ -962,6 +964,22 @@ cssclasses:
   - Imbuhan: `لَ` (huruf taqlīd prefiks)
   - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person feminine singular personal pronoun ; جار ومجرور`
   - Sumber: [QAC 2:286:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A286%3A7%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/تلك أمة قد - 2-134#Teks ayat|Al-Baqarah 2:134]]
+  - Bentuk ayat: `لَهَا`
+  - Makna pada ayat: baginya
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person feminine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf taqlīd prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person feminine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:134:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A134%3A5%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/تلك أمة قد - 2-141#Teks ayat|Al-Baqarah 2:141]]
+  - Bentuk ayat: `لَهَا`
+  - Makna pada ayat: baginya
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person feminine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf taqlīd prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person feminine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:141:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A141%3A5%29)
 ## Pertanyaan terbuka
 
 ## Tautan

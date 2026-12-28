@@ -44,6 +44,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ونزعنا ما في - 7-43#Teks ayat|Al-A'raf 7:43]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/الحمد لله الذي - 6-1#Teks ayat|Al-An'am 6:1]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/فقطع دابر القوم - 6-45#Teks ayat|Al-An'am 6:45]]"
+  - "[03 Al-Quran/Ayat/001 Al-Fatihah/الحمد لله رب - 1-2#Teks ayat|Al-Fatihah 1:2]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال ربك - 2-30#Teks ayat|Al-Baqarah 2:30]"
 cssclasses:
   - arabic-note
 ---
@@ -402,6 +404,21 @@ cssclasses:
   - Morfologi QAC: `REM – prefixed resumption particle ; N – nominative masculine noun ; الواو استئنافية ; اسم مرفوع`
   - Sumber: [QAC 6:45:6](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A45%3A6%29)
 
+
+- [[03 Al-Quran/Ayat/001 Al-Fatihah/الحمد لله رب - 1-2#Teks ayat|Al-Fatihah 1:2]]
+  - Bentuk ayat: `الْحَمْدُ`
+  - Makna pada ayat: pujian
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 1:2:1](https://corpus.quran.com/wordmorphology.jsp?location=%281%3A2%3A1%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال ربك - 2-30#Teks ayat|Al-Baqarah 2:30]]
+  - Bentuk ayat: `بِحَمْدِكَ`
+  - Makna pada ayat: dengan memujiMu
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; جار ومجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِ` (huruf jar prefiks), `كَ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; جار ومجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:30:20](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A30%3A20%29)
 ## Pertanyaan terbuka
 
 ## Tautan

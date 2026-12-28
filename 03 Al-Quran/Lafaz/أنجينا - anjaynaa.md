@@ -18,6 +18,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فكذبوه فأنجيناه والذين - 7-64#Teks ayat|Al-A'raf 7:64]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فأنجيناه والذين معه - 7-72#Teks ayat|Al-A'raf 7:72]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فأنجيناه وأهله إلا - 7-83#Teks ayat|Al-A'raf 7:83]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ فرقنا بكم - 2-50#Teks ayat|Al-Baqarah 2:50]"
 cssclasses:
   - arabic-note
 ---
@@ -158,6 +159,14 @@ cssclasses:
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; الفاء استئنافية ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 7:83:1](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A83%3A1%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ فرقنا بكم - 2-50#Teks ayat|Al-Baqarah 2:50]]
+  - Bentuk ayat: `فَأَنجَيْنَاكُمْ`
+  - Makna pada ayat: maka Kami selamatkan kalian
+  - Fungsi gramatikal: CAUS – prefixed particle of cause ; V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; PRON – 2nd person masculine plural object pronoun ; الفاء سببية ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (partikel fa prefiks), `كُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `CAUS – prefixed particle of cause ; V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; PRON – 2nd person masculine plural object pronoun ; الفاء سببية ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 2:50:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A50%3A5%29)
 ## Pertanyaan terbuka
 
 ## Tautan

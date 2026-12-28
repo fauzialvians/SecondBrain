@@ -33,6 +33,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يوصيكم الله في - 4-11#Teks ayat|An-Nisa 4:11]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ولكم نصف ما - 4-12#Teks ayat|An-Nisa 4:12]]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإلهكم إله واحد - 2-163#Teks ayat|Al-Baqarah 2:163]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قلتم يا موسى - 2-61#Teks ayat|Al-Baqarah 2:61]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أم كنتم شهداء - 2-133#Teks ayat|Al-Baqarah 2:133]"
 cssclasses:
   - arabic-note
 ---
@@ -285,6 +287,20 @@ cssclasses:
   - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
   - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
   - Sumber: [QAC 2:163:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A163%3A3%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قلتم يا موسى - 2-61#Teks ayat|Al-Baqarah 2:61]]
+  - Bentuk ayat: `وَاحِدٍ`
+  - Makna pada ayat: satu macam
+  - Fungsi gramatikal: ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة
+  - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
+  - Sumber: [QAC 2:61:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A61%3A8%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أم كنتم شهداء - 2-133#Teks ayat|Al-Baqarah 2:133]]
+  - Bentuk ayat: `وَاحِدًا`
+  - Makna pada ayat: satu/Esa
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 2:133:24](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A133%3A24%29)
 ## Pertanyaan terbuka
 
 

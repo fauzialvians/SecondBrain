@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/وأعوذ بك رب - 23-98#Teks ayat|Al-Mu'minun 23:98]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/قالت إني أعوذ - 19-18#Teks ayat|Maryam 19:18]]"
   - "[[03 Al-Quran/Ayat/011 Hud/قال رب إني - 11-47#Teks ayat|Hud 11:47]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال موسى - 2-67#Teks ayat|Al-Baqarah 2:67]"
 cssclasses:
   - arabic-note
 ---
@@ -83,6 +84,13 @@ cssclasses:
   - Morfologi QAC: `V – 1st person singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 11:47:4](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A47%3A4%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال موسى - 2-67#Teks ayat|Al-Baqarah 2:67]]
+  - Bentuk ayat: `أَعُوذُ`
+  - Makna pada ayat: aku berlindung
+  - Fungsi gramatikal: V – 1st person singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 1st person singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 2:67:15](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A67%3A15%29)
 ## Pertanyaan terbuka
 
 ## Tautan

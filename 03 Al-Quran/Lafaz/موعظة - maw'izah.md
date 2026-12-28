@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وقفينا على آثارهم - 5-46#Teks ayat|Al-Ma'idah 5:46]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/هذا بيان للناس - 3-138#Teks ayat|Ali 'Imran 3:138]]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/الذين يأكلون الربا - 2-275#Teks ayat|Al-Baqarah 2:275]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فجعلناها نكالا لما - 2-66#Teks ayat|Al-Baqarah 2:66]"
 cssclasses:
   - arabic-note
 ---
@@ -107,6 +108,14 @@ cssclasses:
   - Fungsi gramatikal: N – nominative feminine indefinite noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative feminine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 2:275:28](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A275%3A28%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فجعلناها نكالا لما - 2-66#Teks ayat|Al-Baqarah 2:66]]
+  - Bentuk ayat: `وَمَوْعِظَةً`
+  - Makna pada ayat: dan pelajaran
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative feminine indefinite noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative feminine indefinite noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 2:66:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A66%3A8%29)
 ## Pertanyaan terbuka
 
 ## Tautan

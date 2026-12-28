@@ -53,6 +53,12 @@ occurrences:
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/ورسولا إلى بني - 3-49#Teks ayat|Ali 'Imran 3:49]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/سل بني إسرائيل - 2-211#Teks ayat|Al-Baqarah 2:211]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تر إلى - 2-246#Teks ayat|Al-Baqarah 2:246]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا بني إسرائيل اذكروا - 2-40#Teks ayat|Al-Baqarah 2:40]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا بني إسرائيل اذكروا - 2-47#Teks ayat|Al-Baqarah 2:47]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ أخذنا ميثاق - 2-83#Teks ayat|Al-Baqarah 2:83]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا بني إسرائيل اذكروا - 2-122#Teks ayat|Al-Baqarah 2:122]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ووصى بها إبراهيم - 2-132#Teks ayat|Al-Baqarah 2:132]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أم كنتم شهداء - 2-133#Teks ayat|Al-Baqarah 2:133]"
 cssclasses:
   - arabic-note
 ---
@@ -454,6 +460,53 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine plural noun → Children of Israel ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine plural noun → Children of Israel ; اسم مجرور`
   - Sumber: [QAC 2:246:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A246%3A6%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا بني إسرائيل اذكروا - 2-40#Teks ayat|Al-Baqarah 2:40]]
+  - Bentuk ayat: `يَا بَنِي`
+  - Makna pada ayat: Wahai keturunan
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – accusative masculine plural noun → Children of Israel ; أداة نداء ; اسم منصوب
+  - Imbuhan: `يَ` (imbuhan prefiks)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – accusative masculine plural noun → Children of Israel ; أداة نداء ; اسم منصوب`
+  - Sumber: [QAC 2:40:1](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A40%3A1%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا بني إسرائيل اذكروا - 2-47#Teks ayat|Al-Baqarah 2:47]]
+  - Bentuk ayat: `يَا بَنِي`
+  - Makna pada ayat: Wahai keturunan
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – accusative masculine plural noun → Children of Israel ; أداة نداء ; اسم منصوب
+  - Imbuhan: `يَ` (imbuhan prefiks)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – accusative masculine plural noun → Children of Israel ; أداة نداء ; اسم منصوب`
+  - Sumber: [QAC 2:47:1](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A47%3A1%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ أخذنا ميثاق - 2-83#Teks ayat|Al-Baqarah 2:83]]
+  - Bentuk ayat: `بَنِي`
+  - Makna pada ayat: Bani
+  - Fungsi gramatikal: N – genitive masculine plural noun → Children of Israel ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural noun → Children of Israel ; اسم مجرور`
+  - Sumber: [QAC 2:83:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A83%3A4%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا بني إسرائيل اذكروا - 2-122#Teks ayat|Al-Baqarah 2:122]]
+  - Bentuk ayat: `يَا بَنِي`
+  - Makna pada ayat: Wahai keturunan
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – accusative masculine plural noun → Children of Israel ; أداة نداء ; اسم منصوب
+  - Imbuhan: `يَ` (imbuhan prefiks)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – accusative masculine plural noun → Children of Israel ; أداة نداء ; اسم منصوب`
+  - Sumber: [QAC 2:122:1](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A122%3A1%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ووصى بها إبراهيم - 2-132#Teks ayat|Al-Baqarah 2:132]]
+  - Bentuk ayat: `بَنِيهِ`
+  - Makna pada ayat: anak-anaknya
+  - Fungsi gramatikal: N – accusative masculine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:132:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A132%3A4%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أم كنتم شهداء - 2-133#Teks ayat|Al-Baqarah 2:133]]
+  - Bentuk ayat: `لِبَنِيهِ`
+  - Makna pada ayat: kepada anak-anaknya
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `لِ` (imbuhan prefiks), `هِ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:133:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A133%3A10%29)
 ## Pertanyaan terbuka
 
 ## Tautan

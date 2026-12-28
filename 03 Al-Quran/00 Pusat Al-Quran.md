@@ -9,6 +9,10 @@
 
 ## Peta
 
+### Juz 1
+
+- [[03 Al-Quran/Surah/001 Al-Fatihah|1 Al-Fatihah]] (ayat 1–7) · [[03 Al-Quran/Surah/002 Al-Baqarah|2 Al-Baqarah]] (ayat 1–141)
+
 ### Juz 2
 
 - [[03 Al-Quran/Surah/002 Al-Baqarah|2 Al-Baqarah]] (ayat 142–252)

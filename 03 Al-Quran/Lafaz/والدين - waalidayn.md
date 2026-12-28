@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/للرجال نصيب مما - 4-7#Teks ayat|An-Nisa 4:7]]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/كتب عليكم إذا - 2-180#Teks ayat|Al-Baqarah 2:180]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/يسألونك ماذا ينفقون - 2-215#Teks ayat|Al-Baqarah 2:215]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ أخذنا ميثاق - 2-83#Teks ayat|Al-Baqarah 2:83]"
 cssclasses:
   - arabic-note
 ---
@@ -112,6 +113,14 @@ cssclasses:
   - Imbuhan: `فَ` (partikel fa prefiks), `لِ` (imbuhan prefiks)
   - Morfologi QAC: `RSLT – prefixed result particle ; P – prefixed preposition lām ; N – genitive masculine dual noun ; الفاء واقعة في جواب الشرط ; جار ومجرور`
   - Sumber: [QAC 2:215:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A215%3A9%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ أخذنا ميثاق - 2-83#Teks ayat|Al-Baqarah 2:83]]
+  - Bentuk ayat: `وَبِالْوَالِدَيْنِ`
+  - Makna pada ayat: dan kepada orang tua
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; P – prefixed preposition bi ; N – genitive masculine dual noun ; الواو عاطفة ; جار ومجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – prefixed preposition bi ; N – genitive masculine dual noun ; الواو عاطفة ; جار ومجرور`
+  - Sumber: [QAC 2:83:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A83%3A10%29)
 ## Pertanyaan terbuka
 
 ## Tautan

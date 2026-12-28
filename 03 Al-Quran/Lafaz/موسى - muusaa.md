@@ -125,6 +125,17 @@ occurrences:
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/قل آمنا بالله - 3-84#Teks ayat|Ali 'Imran 3:84]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تر إلى - 2-246#Teks ayat|Al-Baqarah 2:246]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقال لهم نبيهم - 2-248#Teks ayat|Al-Baqarah 2:248]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ واعدنا موسى - 2-51#Teks ayat|Al-Baqarah 2:51]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ آتينا موسى - 2-53#Teks ayat|Al-Baqarah 2:53]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال موسى - 2-54#Teks ayat|Al-Baqarah 2:54]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قلتم يا موسى - 2-55#Teks ayat|Al-Baqarah 2:55]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ استسقى موسى - 2-60#Teks ayat|Al-Baqarah 2:60]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قلتم يا موسى - 2-61#Teks ayat|Al-Baqarah 2:61]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال موسى - 2-67#Teks ayat|Al-Baqarah 2:67]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولقد آتينا موسى - 2-87#Teks ayat|Al-Baqarah 2:87]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولقد جاءكم موسى - 2-92#Teks ayat|Al-Baqarah 2:92]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أم تريدون أن - 2-108#Teks ayat|Al-Baqarah 2:108]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قولوا آمنا بالله - 2-136#Teks ayat|Al-Baqarah 2:136]"
 cssclasses:
   - arabic-note
 ---
@@ -1058,6 +1069,85 @@ cssclasses:
   - Fungsi gramatikal: PN – genitive masculine proper noun → Musa ; اسم علم مجرور
   - Morfologi QAC: `PN – genitive masculine proper noun → Musa ; اسم علم مجرور`
   - Sumber: [QAC 2:248:18](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A248%3A18%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ واعدنا موسى - 2-51#Teks ayat|Al-Baqarah 2:51]]
+  - Bentuk ayat: `مُوسَىٰ`
+  - Makna pada ayat: Musa
+  - Fungsi gramatikal: PN – accusative masculine proper noun → Musa ; اسم علم منصوب
+  - Morfologi QAC: `PN – accusative masculine proper noun → Musa ; اسم علم منصوب`
+  - Sumber: [QAC 2:51:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A51%3A3%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ آتينا موسى - 2-53#Teks ayat|Al-Baqarah 2:53]]
+  - Bentuk ayat: `مُوسَى`
+  - Makna pada ayat: Musa
+  - Fungsi gramatikal: PN – accusative masculine proper noun → Musa ; اسم علم منصوب
+  - Morfologi QAC: `PN – accusative masculine proper noun → Musa ; اسم علم منصوب`
+  - Sumber: [QAC 2:53:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A53%3A3%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال موسى - 2-54#Teks ayat|Al-Baqarah 2:54]]
+  - Bentuk ayat: `مُوسَىٰ`
+  - Makna pada ayat: Musa
+  - Fungsi gramatikal: PN – nominative masculine proper noun → Musa ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative masculine proper noun → Musa ; اسم علم مرفوع`
+  - Sumber: [QAC 2:54:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A54%3A3%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قلتم يا موسى - 2-55#Teks ayat|Al-Baqarah 2:55]]
+  - Bentuk ayat: `يَا مُوسَىٰ`
+  - Makna pada ayat: wahai musa
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; PN – nominative masculine proper noun → Musa ; أداة نداء ; اسم علم مرفوع
+  - Imbuhan: `يَ` (imbuhan prefiks)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; PN – nominative masculine proper noun → Musa ; أداة نداء ; اسم علم مرفوع`
+  - Sumber: [QAC 2:55:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A55%3A3%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ استسقى موسى - 2-60#Teks ayat|Al-Baqarah 2:60]]
+  - Bentuk ayat: `مُوسَىٰ`
+  - Makna pada ayat: Musa
+  - Fungsi gramatikal: PN – nominative masculine proper noun → Musa ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative masculine proper noun → Musa ; اسم علم مرفوع`
+  - Sumber: [QAC 2:60:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A60%3A3%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قلتم يا موسى - 2-61#Teks ayat|Al-Baqarah 2:61]]
+  - Bentuk ayat: `يَا مُوسَىٰ`
+  - Makna pada ayat: wahai musa
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; PN – nominative masculine proper noun → Musa ; أداة نداء ; اسم علم مرفوع
+  - Imbuhan: `يَ` (imbuhan prefiks)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; PN – nominative masculine proper noun → Musa ; أداة نداء ; اسم علم مرفوع`
+  - Sumber: [QAC 2:61:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A61%3A3%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال موسى - 2-67#Teks ayat|Al-Baqarah 2:67]]
+  - Bentuk ayat: `مُوسَىٰ`
+  - Makna pada ayat: Musa
+  - Fungsi gramatikal: PN – nominative masculine proper noun → Musa ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative masculine proper noun → Musa ; اسم علم مرفوع`
+  - Sumber: [QAC 2:67:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A67%3A3%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولقد آتينا موسى - 2-87#Teks ayat|Al-Baqarah 2:87]]
+  - Bentuk ayat: `مُوسَى`
+  - Makna pada ayat: Musa
+  - Fungsi gramatikal: PN – accusative masculine proper noun → Musa ; اسم علم منصوب
+  - Morfologi QAC: `PN – accusative masculine proper noun → Musa ; اسم علم منصوب`
+  - Sumber: [QAC 2:87:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A87%3A3%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولقد جاءكم موسى - 2-92#Teks ayat|Al-Baqarah 2:92]]
+  - Bentuk ayat: `مُّوسَىٰ`
+  - Makna pada ayat: Musa
+  - Fungsi gramatikal: PN – nominative masculine proper noun → Musa ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative masculine proper noun → Musa ; اسم علم مرفوع`
+  - Sumber: [QAC 2:92:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A92%3A3%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أم تريدون أن - 2-108#Teks ayat|Al-Baqarah 2:108]]
+  - Bentuk ayat: `مُوسَىٰ`
+  - Makna pada ayat: Musa
+  - Fungsi gramatikal: PN – nominative masculine proper noun → Musa ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative masculine proper noun → Musa ; اسم علم مرفوع`
+  - Sumber: [QAC 2:108:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A108%3A8%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قولوا آمنا بالله - 2-136#Teks ayat|Al-Baqarah 2:136]]
+  - Bentuk ayat: `مُوسَىٰ`
+  - Makna pada ayat: Musa
+  - Fungsi gramatikal: PN – nominative masculine proper noun → Musa ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative masculine proper noun → Musa ; اسم علم مرفوع`
+  - Sumber: [QAC 2:136:17](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A136%3A17%29)
 ## Pertanyaan terbuka
 
 ## Tautan

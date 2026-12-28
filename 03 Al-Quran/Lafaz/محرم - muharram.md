@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/014 Ibrahim/ربنا إني أسكنت - 14-37#Teks ayat|Ibrahim 14:37]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وقالوا ما في - 6-139#Teks ayat|Al-An'am 6:139]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قل لا أجد - 6-145#Teks ayat|Al-An'am 6:145]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ثم أنتم هؤلاء - 2-85#Teks ayat|Al-Baqarah 2:85]"
 cssclasses:
   - arabic-note
 ---
@@ -60,6 +61,13 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine indefinite (form II) passive participle ; اسم منصوب`
   - Sumber: [QAC 6:145:8](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A145%3A8%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ثم أنتم هؤلاء - 2-85#Teks ayat|Al-Baqarah 2:85]]
+  - Bentuk ayat: `مُحَرَّمٌ`
+  - Makna pada ayat: terlarang
+  - Fungsi gramatikal: N – nominative masculine indefinite (form II) passive participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine indefinite (form II) passive participle ; اسم مرفوع`
+  - Sumber: [QAC 2:85:20](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A85%3A20%29)
 ## Pertanyaan terbuka
 
 ## Tautan

@@ -7,6 +7,7 @@ meaning: "aku berserah diri"
 occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/قيل لها ادخلي - 27-44#Teks ayat|An-Naml 27:44]]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/فإن حاجوك فقل - 3-20#Teks ayat|Ali 'Imran 3:20]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إذ قال له ربه - 2-131#Teks ayat|Al-Baqarah 2:131]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,13 @@ cssclasses:
   - Fungsi gramatikal: V – 1st person singular (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل
   - Morfologi QAC: `V – 1st person singular (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 3:20:4](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A20%3A4%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إذ قال له ربه - 2-131#Teks ayat|Al-Baqarah 2:131]]
+  - Bentuk ayat: `أَسْلَمْتُ`
+  - Makna pada ayat: aku tunduk/patuh
+  - Fungsi gramatikal: V – 1st person singular (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 1st person singular (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:131:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A131%3A7%29)
 ## Pertanyaan terbuka
 
 ## Tautan

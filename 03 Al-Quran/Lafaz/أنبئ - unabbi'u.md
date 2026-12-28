@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قل هل أنبئكم - 5-60#Teks ayat|Al-Ma'idah 5:60]]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/قل أؤنبئكم بخير - 3-15#Teks ayat|Ali 'Imran 3:15]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/ورسولا إلى بني - 3-49#Teks ayat|Ali 'Imran 3:49]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قال يا آدم أنبئهم - 2-33#Teks ayat|Al-Baqarah 2:33]"
 cssclasses:
   - arabic-note
 ---
@@ -120,6 +121,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `كُم` (imbuhan/akhiran terlepas dari identitas canonical)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person singular (form II) imperfect verb ; PRON – 2nd person masculine plural object pronoun ; الواو عاطفة ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 3:49:31](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A49%3A31%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قال يا آدم أنبئهم - 2-33#Teks ayat|Al-Baqarah 2:33]]
+  - Bentuk ayat: `أَنبِئْهُم`
+  - Makna pada ayat: terangkan kepada mereka
+  - Fungsi gramatikal: V – 2nd person masculine singular (form IV) imperative verb ; PRON – 3rd person masculine plural object pronoun ; فعل أمر و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُم` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `V – 2nd person masculine singular (form IV) imperative verb ; PRON – 3rd person masculine plural object pronoun ; فعل أمر و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 2:33:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A33%3A3%29)
 ## Pertanyaan terbuka
 
 ## Tautan

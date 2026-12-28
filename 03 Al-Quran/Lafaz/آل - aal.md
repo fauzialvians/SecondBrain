@@ -26,6 +26,8 @@ occurrences:
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/كدأب آل فرعون - 3-11#Teks ayat|Ali 'Imran 3:11]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن الله اصطفى - 3-33#Teks ayat|Ali 'Imran 3:33]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقال لهم نبيهم - 2-248#Teks ayat|Al-Baqarah 2:248]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ نجيناكم من - 2-49#Teks ayat|Al-Baqarah 2:49]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ فرقنا بكم - 2-50#Teks ayat|Al-Baqarah 2:50]"
 cssclasses:
   - arabic-note
 ---
@@ -226,6 +228,20 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine noun ; الواو عاطفة ; اسم مرفوع`
   - Sumber: [QAC 2:248:19](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A248%3A19%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ نجيناكم من - 2-49#Teks ayat|Al-Baqarah 2:49]]
+  - Bentuk ayat: `آلِ`
+  - Makna pada ayat: keluarga/pengikut
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 2:49:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A49%3A4%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ فرقنا بكم - 2-50#Teks ayat|Al-Baqarah 2:50]]
+  - Bentuk ayat: `آلَ`
+  - Makna pada ayat: keluarga/pengikut
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 2:50:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A50%3A7%29)
 ## Pertanyaan terbuka
 
 

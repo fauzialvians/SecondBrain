@@ -13,6 +13,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/وما أرسلنا من - 4-64#Teks ayat|An-Nisa 4:64]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/واللذان يأتيانها منكم - 4-16#Teks ayat|An-Nisa 4:16]]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/إلا الذين تابوا - 2-160#Teks ayat|Al-Baqarah 2:160]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فتلقى آدم من - 2-37#Teks ayat|Al-Baqarah 2:37]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال موسى - 2-54#Teks ayat|Al-Baqarah 2:54]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ربنا واجعلنا مسلمين - 2-128#Teks ayat|Al-Baqarah 2:128]"
 cssclasses:
   - arabic-note
 ---
@@ -102,6 +105,27 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine singular active participle ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine singular active participle ; اسم مرفوع`
   - Sumber: [QAC 2:160:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A160%3A10%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فتلقى آدم من - 2-37#Teks ayat|Al-Baqarah 2:37]]
+  - Bentuk ayat: `التَّوَّابُ`
+  - Makna pada ayat: Maha Penerima Taubat
+  - Fungsi gramatikal: N – nominative masculine singular active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular active participle ; اسم مرفوع`
+  - Sumber: [QAC 2:37:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A37%3A10%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال موسى - 2-54#Teks ayat|Al-Baqarah 2:54]]
+  - Bentuk ayat: `التَّوَّابُ`
+  - Makna pada ayat: Maha Penerima taubat
+  - Fungsi gramatikal: N – nominative masculine singular active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular active participle ; اسم مرفوع`
+  - Sumber: [QAC 2:54:25](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A54%3A25%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ربنا واجعلنا مسلمين - 2-128#Teks ayat|Al-Baqarah 2:128]]
+  - Bentuk ayat: `التَّوَّابُ`
+  - Makna pada ayat: Maha Penerima taubat
+  - Fungsi gramatikal: N – nominative masculine singular active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular active participle ; اسم مرفوع`
+  - Sumber: [QAC 2:128:16](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A128%3A16%29)
 ## Pertanyaan terbuka
 
 ## Tautan

@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "tertutup"
 occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/فبما نقضهم ميثاقهم - 4-155#Teks ayat|An-Nisa 4:155]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقالوا قلوبنا غلف - 2-88#Teks ayat|Al-Baqarah 2:88]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,13 @@ cssclasses:
   - Morfologi QAC: `N – nominative masculine plural indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 4:155:13](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A155%3A13%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقالوا قلوبنا غلف - 2-88#Teks ayat|Al-Baqarah 2:88]]
+  - Bentuk ayat: `غُلْفٌ ۚ`
+  - Makna pada ayat: tertutup
+  - Fungsi gramatikal: N – nominative masculine plural indefinite noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 2:88:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A88%3A3%29)
 ## Pertanyaan terbuka
 
 ## Tautan

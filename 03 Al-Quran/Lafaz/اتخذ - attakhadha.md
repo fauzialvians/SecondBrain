@@ -25,6 +25,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/قالوا اتخذ الله - 10-68#Teks ayat|Yunus 10:68]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/واتخذ قوم موسى - 7-148#Teks ayat|Al-A'raf 7:148]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن أحسن دينا - 4-125#Teks ayat|An-Nisa 4:125]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقالوا اتخذ الله - 2-116#Teks ayat|Al-Baqarah 2:116]"
 cssclasses:
   - arabic-note
 ---
@@ -200,6 +201,13 @@ cssclasses:
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular (form VIII) perfect verb ; الواو استئنافية ; فعل ماض`
   - Sumber: [QAC 4:125:14](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A125%3A14%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقالوا اتخذ الله - 2-116#Teks ayat|Al-Baqarah 2:116]]
+  - Bentuk ayat: `اتَّخَذَ`
+  - Makna pada ayat: mempunyai
+  - Fungsi gramatikal: V – 3rd person masculine singular (form VIII) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form VIII) perfect verb ; فعل ماض`
+  - Sumber: [QAC 2:116:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A116%3A2%29)
 ## Pertanyaan terbuka
 
 ## Tautan

@@ -23,6 +23,7 @@ occurrences:
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال إبراهيم - 2-260#Teks ayat|Al-Baqarah 2:260]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإن كنتم على - 2-283#Teks ayat|Al-Baqarah 2:283]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومن الناس من - 2-204#Teks ayat|Al-Baqarah 2:204]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قل من كان عدوا - 2-97#Teks ayat|Al-Baqarah 2:97]"
 cssclasses:
   - arabic-note
 ---
@@ -206,6 +207,14 @@ cssclasses:
   - Imbuhan: `هِ` (imbuhan/akhiran terlepas dari identitas canonical)
   - Morfologi QAC: `N – genitive feminine singular noun → Heart ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 2:204:14](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A204%3A14%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قل من كان عدوا - 2-97#Teks ayat|Al-Baqarah 2:97]]
+  - Bentuk ayat: `قَلْبِكَ`
+  - Makna pada ayat: hatimu
+  - Fungsi gramatikal: N – genitive feminine singular noun → Heart ; PRON – 2nd person masculine singular possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – genitive feminine singular noun → Heart ; PRON – 2nd person masculine singular possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:97:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A97%3A9%29)
 ## Pertanyaan terbuka
 
 ## Tautan

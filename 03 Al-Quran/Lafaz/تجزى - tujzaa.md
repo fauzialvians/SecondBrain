@@ -9,6 +9,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وخلق الله السماوات - 45-22#Teks ayat|Al-Jathiyah 45:22]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/اليوم تجزى كل - 40-17#Teks ayat|Ghafir 40:17]]"
   - "[[03 Al-Quran/Ayat/020 Taha/إن الساعة آتية - 20-15#Teks ayat|Taha 20:15]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/واتقوا يوما لا - 2-48#Teks ayat|Al-Baqarah 2:48]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/واتقوا يوما لا - 2-123#Teks ayat|Al-Baqarah 2:123]"
 cssclasses:
   - arabic-note
 ---
@@ -67,6 +69,20 @@ cssclasses:
   - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 3rd person feminine singular passive imperfect verb, subjunctive mood ; اللام لام التعليل ; فعل مضارع مبني للمجهول منصوب`
   - Sumber: [QAC 20:15:6](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A15%3A6%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/واتقوا يوما لا - 2-48#Teks ayat|Al-Baqarah 2:48]]
+  - Bentuk ayat: `تَجْزِي`
+  - Makna pada ayat: dapat membela
+  - Fungsi gramatikal: V – 3rd person feminine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person feminine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 2:48:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A48%3A4%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/واتقوا يوما لا - 2-123#Teks ayat|Al-Baqarah 2:123]]
+  - Bentuk ayat: `تَجْزِي`
+  - Makna pada ayat: menggantikan
+  - Fungsi gramatikal: V – 3rd person feminine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person feminine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 2:123:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A123%3A4%29)
 ## Pertanyaan terbuka
 
 ## Tautan

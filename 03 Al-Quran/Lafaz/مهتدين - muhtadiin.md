@@ -19,6 +19,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فريقا هدى وفريقا - 7-30#Teks ayat|Al-A'raf 7:30]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قل إني نهيت - 6-56#Teks ayat|Al-An'am 6:56]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/الذين آمنوا ولم - 6-82#Teks ayat|Al-An'am 6:82]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أولئك الذين اشتروا - 2-16#Teks ayat|Al-Baqarah 2:16]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قالوا ادع لنا - 2-70#Teks ayat|Al-Baqarah 2:70]"
 cssclasses:
   - arabic-note
 ---
@@ -153,6 +155,21 @@ cssclasses:
   - Morfologi QAC: `N – nominative masculine plural (form VIII) active participle ; اسم مرفوع`
   - Sumber: [QAC 6:82:11](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A82%3A11%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أولئك الذين اشتروا - 2-16#Teks ayat|Al-Baqarah 2:16]]
+  - Bentuk ayat: `مُهْتَدِينَ`
+  - Makna pada ayat: orang-orang yang mendapat petunjuk
+  - Fungsi gramatikal: N – accusative masculine plural (form VIII) active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural (form VIII) active participle ; اسم منصوب`
+  - Sumber: [QAC 2:16:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A16%3A11%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قالوا ادع لنا - 2-70#Teks ayat|Al-Baqarah 2:70]]
+  - Bentuk ayat: `لَمُهْتَدُونَ`
+  - Makna pada ayat: sungguh orang-orang yang mendapat petunjuk
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – nominative masculine plural (form VIII) active participle ; اللام لام التوكيد ; اسم مرفوع
+  - Imbuhan: `لَ` (huruf taqlīd prefiks)
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine plural (form VIII) active participle ; اللام لام التوكيد ; اسم مرفوع`
+  - Sumber: [QAC 2:70:17](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A70%3A17%29)
 ## Pertanyaan terbuka
 
 ## Tautan

@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "tunjukilah"
 occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/إذ دخلوا على - 38-22#Teks ayat|Sad 38:22]]"
+  - "[03 Al-Quran/Ayat/001 Al-Fatihah/اهدنا الصراط المستقيم - 1-6#Teks ayat|Al-Fatihah 1:6]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,14 @@ cssclasses:
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; PRON – 1st person plural object pronoun ; الواو عاطفة ; فعل أمر و«نا» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 38:22:20](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A22%3A20%29)
 
+
+- [[03 Al-Quran/Ayat/001 Al-Fatihah/اهدنا الصراط المستقيم - 1-6#Teks ayat|Al-Fatihah 1:6]]
+  - Bentuk ayat: `اهْدِنَا`
+  - Makna pada ayat: tunjukkan kami
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; PRON – 1st person plural object pronoun ; PRON – implicit subject pronoun → Allah ; فعل أمر و«نا» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نَا` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; PRON – 1st person plural object pronoun ; PRON – implicit subject pronoun → Allah ; فعل أمر و«نا» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 1:6:1](https://corpus.quran.com/wordmorphology.jsp?location=%281%3A6%3A1%29)
 ## Pertanyaan terbuka
 
 ## Tautan

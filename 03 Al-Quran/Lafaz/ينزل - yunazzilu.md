@@ -21,6 +21,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وقالوا لولا نزل - 6-37#Teks ayat|Al-An'am 6:37]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وكيف أخاف ما - 6-81#Teks ayat|Al-An'am 6:81]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/سنلقي في قلوب - 3-151#Teks ayat|Ali 'Imran 3:151]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/بئسما اشتروا به - 2-90#Teks ayat|Al-Baqarah 2:90]"
 cssclasses:
   - arabic-note
 ---
@@ -166,6 +167,13 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine singular (form II) imperfect verb, jussive mood ; فعل مضارع مجزوم`
   - Sumber: [QAC 3:151:12](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A151%3A12%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/بئسما اشتروا به - 2-90#Teks ayat|Al-Baqarah 2:90]]
+  - Bentuk ayat: `يُنَزِّلَ`
+  - Makna pada ayat: menurunkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 2:90:12](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A90%3A12%29)
 ## Pertanyaan terbuka
 
 

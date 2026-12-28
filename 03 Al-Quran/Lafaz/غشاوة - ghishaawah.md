@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "tutupan"
 occurrences:
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/أفرأيت من اتخذ - 45-23#Teks ayat|Al-Jathiyah 45:23]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ختم الله على - 2-7#Teks ayat|Al-Baqarah 2:7]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,13 @@ cssclasses:
   - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 45:23:17](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A23%3A17%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ختم الله على - 2-7#Teks ayat|Al-Baqarah 2:7]]
+  - Bentuk ayat: `غِشَاوَةٌ ۖ`
+  - Makna pada ayat: tutup/tabir
+  - Fungsi gramatikal: N – nominative feminine indefinite noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 2:7:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A7%3A9%29)
 ## Pertanyaan terbuka
 
 ## Tautan

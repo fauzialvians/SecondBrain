@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "anai-anai"
 occurrences:
   - "[[03 Al-Quran/Ayat/101 Al-Qariah/يوم يكون الناس - 101-4#Teks ayat|Al-Qari'ah 101:4]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الذي جعل لكم - 2-22#Teks ayat|Al-Baqarah 2:22]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,13 @@ cssclasses:
   - Morfologi QAC: `P – prefixed preposition ka ; N – genitive masculine noun ; جار ومجرور`
   - Sumber: [QAC 101:4:4](https://corpus.quran.com/wordmorphology.jsp?location=%28101%3A4%3A4%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الذي جعل لكم - 2-22#Teks ayat|Al-Baqarah 2:22]]
+  - Bentuk ayat: `فِرَاشًا`
+  - Makna pada ayat: hamparan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 2:22:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A22%3A5%29)
 ## Pertanyaan terbuka
 
 ## Tautan

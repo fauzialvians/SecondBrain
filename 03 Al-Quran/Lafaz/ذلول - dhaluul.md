@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "mudah dipergunakan"
 occurrences:
   - "[[03 Al-Quran/Ayat/067 Al-Mulk/هو الذي جعل - 67-15#Teks ayat|Al-Mulk 67:15]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قال إنه يقول - 2-71#Teks ayat|Al-Baqarah 2:71]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,13 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
   - Sumber: [QAC 67:15:6](https://corpus.quran.com/wordmorphology.jsp?location=%2867%3A15%3A6%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قال إنه يقول - 2-71#Teks ayat|Al-Baqarah 2:71]]
+  - Bentuk ayat: `ذَلُولٌ`
+  - Makna pada ayat: pernah dipakai
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 2:71:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A71%3A7%29)
 ## Pertanyaan terbuka
 
 

@@ -93,6 +93,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ربنا وآتنا ما - 3-194#Teks ayat|Ali 'Imran 3:194]]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/تلك الرسل فضلنا - 2-253#Teks ayat|Al-Baqarah 2:253]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/آمن الرسول بما - 2-285#Teks ayat|Al-Baqarah 2:285]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولقد آتينا موسى - 2-87#Teks ayat|Al-Baqarah 2:87]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/من كان عدوا - 2-98#Teks ayat|Al-Baqarah 2:98]"
 cssclasses:
   - arabic-note
 ---
@@ -922,6 +924,22 @@ cssclasses:
   - Imbuhan: `هِ` (imbuhan/akhiran terlepas dari identitas canonical)
   - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 2:285:20](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A285%3A20%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولقد آتينا موسى - 2-87#Teks ayat|Al-Baqarah 2:87]]
+  - Bentuk ayat: `بِالرُّسُلِ ۖ`
+  - Makna pada ayat: dengan Rasul-Rasul
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine plural noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine plural noun ; جار ومجرور`
+  - Sumber: [QAC 2:87:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A87%3A8%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/من كان عدوا - 2-98#Teks ayat|Al-Baqarah 2:98]]
+  - Bentuk ayat: `وَرُسُلِهِ`
+  - Makna pada ayat: dan Rasul-RasulNya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; الواو عاطفة ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هِ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; الواو عاطفة ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:98:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A98%3A6%29)
 ## Pertanyaan terbuka
 
 

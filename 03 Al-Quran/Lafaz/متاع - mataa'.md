@@ -38,6 +38,7 @@ occurrences:
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/لا جناح عليكم - 2-236#Teks ayat|Al-Baqarah 2:236]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/والذين يتوفون منكم - 2-240#Teks ayat|Al-Baqarah 2:240]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/وللمطلقات متاع بالمعروف - 2-241#Teks ayat|Al-Baqarah 2:241]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فأزلهما الشيطان عنها - 2-36#Teks ayat|Al-Baqarah 2:36]"
 cssclasses:
   - arabic-note
 ---
@@ -327,6 +328,14 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 2:241:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A241%3A2%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فأزلهما الشيطان عنها - 2-36#Teks ayat|Al-Baqarah 2:36]]
+  - Bentuk ayat: `وَمَتَاعٌ`
+  - Makna pada ayat: dan kesenangan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine indefinite noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine indefinite noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 2:36:17](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A36%3A17%29)
 ## Pertanyaan terbuka
 
 ## Tautan

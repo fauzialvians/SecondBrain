@@ -7,6 +7,7 @@ meaning: "orang-orang yang rukuk"
 occurrences:
   - "[[03 Al-Quran/Ayat/048 Al-Fath/محمد رسول الله - 48-29#Teks ayat|Al-Fath 48:29]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وإذ بوأنا لإبراهيم - 22-26#Teks ayat|Al-Hajj 22:26]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ جعلنا البيت - 2-125#Teks ayat|Al-Baqarah 2:125]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural active participle ; الواو عاطفة ; اسم مجرور`
   - Sumber: [QAC 22:26:15](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A26%3A15%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ جعلنا البيت - 2-125#Teks ayat|Al-Baqarah 2:125]]
+  - Bentuk ayat: `وَالرُّكَّعِ`
+  - Makna pada ayat: dan orang-orang yang ruku
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural active participle ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural active participle ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 2:125:21](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A125%3A21%29)
 ## Pertanyaan terbuka
 
 ## Tautan

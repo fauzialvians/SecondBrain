@@ -83,6 +83,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/كنتم خير أمة - 3-110#Teks ayat|Ali 'Imran 3:110]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ولكم نصف ما - 4-12#Teks ayat|An-Nisa 4:12]]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تر إلى - 2-243#Teks ayat|Al-Baqarah 2:243]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أوكلما عاهدوا عهدا - 2-100#Teks ayat|Al-Baqarah 2:100]"
 cssclasses:
   - arabic-note
 ---
@@ -758,6 +759,14 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine singular noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine singular noun ; اسم منصوب`
   - Sumber: [QAC 2:243:25](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A243%3A25%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أوكلما عاهدوا عهدا - 2-100#Teks ayat|Al-Baqarah 2:100]]
+  - Bentuk ayat: `أَكْثَرُهُمْ`
+  - Makna pada ayat: kebanyakan mereka
+  - Fungsi gramatikal: N – nominative masculine singular noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – nominative masculine singular noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:100:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A100%3A8%29)
 ## Pertanyaan terbuka
 
 

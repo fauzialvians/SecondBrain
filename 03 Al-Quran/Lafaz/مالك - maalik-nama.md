@@ -7,6 +7,7 @@ meaning: "Malik"
 occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ونادوا يا مالك ليقض - 43-77#Teks ayat|Az-Zukhruf 43:77]]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/قل اللهم مالك - 3-26#Teks ayat|Ali 'Imran 3:26]"
+  - "[03 Al-Quran/Ayat/001 Al-Fatihah/مالك يوم الدين - 1-4#Teks ayat|Al-Fatihah 1:4]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine active participle ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine active participle ; اسم منصوب`
   - Sumber: [QAC 3:26:3](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A26%3A3%29)
+
+- [[03 Al-Quran/Ayat/001 Al-Fatihah/مالك يوم الدين - 1-4#Teks ayat|Al-Fatihah 1:4]]
+  - Bentuk ayat: `مَالِكِ`
+  - Makna pada ayat: Penguasa
+  - Fungsi gramatikal: N – genitive masculine active participle ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine active participle ; اسم مجرور`
+  - Sumber: [QAC 1:4:1](https://corpus.quran.com/wordmorphology.jsp?location=%281%3A4%3A1%29)
 ## Pertanyaan terbuka
 
 ## Tautan

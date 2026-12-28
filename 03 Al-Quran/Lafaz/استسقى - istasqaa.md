@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "meminta air"
 occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وقطعناهم اثنتي عشرة - 7-160#Teks ayat|Al-A'raf 7:160]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ استسقى موسى - 2-60#Teks ayat|Al-Baqarah 2:60]"
 cssclasses:
   - arabic-note
 ---
@@ -43,6 +44,13 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine singular (form X) perfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 7:160:10](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A160%3A10%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ استسقى موسى - 2-60#Teks ayat|Al-Baqarah 2:60]]
+  - Bentuk ayat: `اسْتَسْقَىٰ`
+  - Makna pada ayat: memohon air
+  - Fungsi gramatikal: V – 3rd person masculine singular (form X) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form X) perfect verb ; فعل ماض`
+  - Sumber: [QAC 2:60:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A60%3A2%29)
 ## Pertanyaan terbuka
 
 ## Tautan

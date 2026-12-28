@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/واسألهم عن القرية - 7-163#Teks ayat|Al-A'raf 7:163]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ورفعنا فوقهم الطور - 4-154#Teks ayat|An-Nisa 4:154]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين أوتوا - 4-47#Teks ayat|An-Nisa 4:47]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولقد علمتم الذين - 2-65#Teks ayat|Al-Baqarah 2:65]"
 cssclasses:
   - arabic-note
 ---
@@ -77,6 +78,13 @@ cssclasses:
   - Morfologi QAC: `N – genitive masculine noun → Sabbath ; اسم مجرور`
   - Sumber: [QAC 4:47:24](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A47%3A24%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولقد علمتم الذين - 2-65#Teks ayat|Al-Baqarah 2:65]]
+  - Bentuk ayat: `السَّبْتِ`
+  - Makna pada ayat: hari Sabtu
+  - Fungsi gramatikal: N – genitive masculine noun → Sabbath ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun → Sabbath ; اسم مجرور`
+  - Sumber: [QAC 2:65:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A65%3A7%29)
 ## Pertanyaan terbuka
 
 ## Tautan

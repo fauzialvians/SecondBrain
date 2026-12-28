@@ -24,6 +24,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/أولئك لم يكونوا - 11-20#Teks ayat|Hud 11:20]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/قل من يرزقكم - 10-31#Teks ayat|Yunus 10:31]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قل أرأيتم إن - 6-46#Teks ayat|Al-An'am 6:46]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ختم الله على - 2-7#Teks ayat|Al-Baqarah 2:7]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يكاد البرق يخطف - 2-20#Teks ayat|Al-Baqarah 2:20]"
 cssclasses:
   - arabic-note
 ---
@@ -218,6 +220,22 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 6:46:6](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A46%3A6%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ختم الله على - 2-7#Teks ayat|Al-Baqarah 2:7]]
+  - Bentuk ayat: `سَمْعِهِمْ ۖ`
+  - Makna pada ayat: pendengaran mereka
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:7:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A7%3A6%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يكاد البرق يخطف - 2-20#Teks ayat|Al-Baqarah 2:20]]
+  - Bentuk ayat: `بِسَمْعِهِمْ`
+  - Makna pada ayat: dengan pendengaran mereka
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; جار ومجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِ` (huruf jar prefiks), `هِمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; جار ومجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:20:18](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A20%3A18%29)
 ## Pertanyaan terbuka
 
 

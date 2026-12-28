@@ -7,6 +7,7 @@ meaning: "menggerakkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/035 Fatir/والله الذي أرسل - 35-9#Teks ayat|Fatir 35:9]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/الله الذي يرسل - 30-48#Teks ayat|Ar-Rum 30:48]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قال إنه يقول - 2-71#Teks ayat|Al-Baqarah 2:71]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,13 @@ cssclasses:
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person feminine singular (form IV) imperfect verb ; الفاء استئنافية ; فعل مضارع`
   - Sumber: [QAC 30:48:5](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A48%3A5%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قال إنه يقول - 2-71#Teks ayat|Al-Baqarah 2:71]]
+  - Bentuk ayat: `تُثِيرُ`
+  - Makna pada ayat: membajak
+  - Fungsi gramatikal: V – 3rd person feminine singular (form IV) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person feminine singular (form IV) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 2:71:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A71%3A8%29)
 ## Pertanyaan terbuka
 
 ## Tautan

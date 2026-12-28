@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال فإن اتبعتني - 18-70#Teks ayat|Al-Kahf 18:70]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/وما تسألهم عليه - 12-104#Teks ayat|Yusuf 12:104]]"
   - "[[03 Al-Quran/Ayat/011 Hud/قال يا نوح إنه - 11-46#Teks ayat|Hud 11:46]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إنا أرسلناك بالحق - 2-119#Teks ayat|Al-Baqarah 2:119]"
 cssclasses:
   - arabic-note
 ---
@@ -93,6 +94,13 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person feminine singular imperfect verb, jussive mood ; PRON – 1st person singular object pronoun ; فعل مضارع مجزوم والياء المحذوفة ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 11:46:12](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A46%3A12%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إنا أرسلناك بالحق - 2-119#Teks ayat|Al-Baqarah 2:119]]
+  - Bentuk ayat: `تُسْأَلُ`
+  - Makna pada ayat: kamu ditanya
+  - Fungsi gramatikal: V – 2nd person masculine singular passive imperfect verb ; فعل مضارع مبني للمجهول
+  - Morfologi QAC: `V – 2nd person masculine singular passive imperfect verb ; فعل مضارع مبني للمجهول`
+  - Sumber: [QAC 2:119:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A119%3A7%29)
 ## Pertanyaan terbuka
 
 - QAC menandai `تَسْأَلْنِ` (11:46:12) sebagai orang ketiga feminin, sedangkan gloss dan terjemahan Kemenag memaknainya orang kedua. Perlu dibandingkan dengan rujukan i‘rab.

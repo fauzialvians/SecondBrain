@@ -7,6 +7,7 @@ meaning: "orang-orang Shabi-in"
 occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/إن الذين آمنوا - 22-17#Teks ayat|Al-Hajj 22:17]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إن الذين آمنوا - 5-69#Teks ayat|Al-Ma'idah 5:69]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين آمنوا - 2-62#Teks ayat|Al-Baqarah 2:62]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – nominative masculine plural active participle → Sabians ; الواو عاطفة ; اسم علم مرفوع`
   - Sumber: [QAC 5:69:6](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A69%3A6%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين آمنوا - 2-62#Teks ayat|Al-Baqarah 2:62]]
+  - Bentuk ayat: `وَالصَّابِئِينَ`
+  - Makna pada ayat: dan Shabi'in
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – accusative masculine plural active participle → Sabians ; الواو عاطفة ; اسم علم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – accusative masculine plural active participle → Sabians ; الواو عاطفة ; اسم علم منصوب`
+  - Sumber: [QAC 2:62:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A62%3A7%29)
 ## Pertanyaan terbuka
 
 ## Tautan

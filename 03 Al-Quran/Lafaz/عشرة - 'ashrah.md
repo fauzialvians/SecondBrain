@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "belas; sepuluh"
 occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وقطعناهم اثنتي عشرة - 7-160#Teks ayat|Al-A'raf 7:160]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ استسقى موسى - 2-60#Teks ayat|Al-Baqarah 2:60]"
 cssclasses:
   - arabic-note
 ---
@@ -47,6 +48,13 @@ cssclasses:
   - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
   - Sumber: [QAC 7:160:19](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A160%3A19%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ استسقى موسى - 2-60#Teks ayat|Al-Baqarah 2:60]]
+  - Bentuk ayat: `عَشْرَةَ`
+  - Makna pada ayat: belas
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 2:60:12](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A60%3A12%29)
 ## Pertanyaan terbuka
 
 ## Tautan

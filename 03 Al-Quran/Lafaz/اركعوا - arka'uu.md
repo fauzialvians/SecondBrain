@@ -7,6 +7,7 @@ meaning: "tunduklah"
 occurrences:
   - "[[03 Al-Quran/Ayat/077 Al-Mursalat/وإذا قيل لهم - 77-48#Teks ayat|Al-Mursalat 77:48]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/يا أيها الذين آمنوا - 22-77#Teks ayat|Al-Hajj 22:77]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وأقيموا الصلاة وآتوا - 2-43#Teks ayat|Al-Baqarah 2:43]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,14 @@ cssclasses:
   - Morfologi QAC: `V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 22:77:4](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A77%3A4%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وأقيموا الصلاة وآتوا - 2-43#Teks ayat|Al-Baqarah 2:43]]
+  - Bentuk ayat: `وَارْكَعُوا`
+  - Makna pada ayat: dan ruku'lah kamu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:43:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A43%3A5%29)
 ## Pertanyaan terbuka
 
 

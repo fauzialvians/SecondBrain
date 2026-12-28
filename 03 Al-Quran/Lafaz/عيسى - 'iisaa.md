@@ -28,6 +28,8 @@ occurrences:
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/إذ قال الله - 3-55#Teks ayat|Ali 'Imran 3:55]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن مثل عيسى - 3-59#Teks ayat|Ali 'Imran 3:59]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/قل آمنا بالله - 3-84#Teks ayat|Ali 'Imran 3:84]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولقد آتينا موسى - 2-87#Teks ayat|Al-Baqarah 2:87]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قولوا آمنا بالله - 2-136#Teks ayat|Al-Baqarah 2:136]"
 cssclasses:
   - arabic-note
 ---
@@ -229,6 +231,21 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – nominative proper noun → Jesus ; الواو عاطفة ; اسم علم مرفوع`
   - Sumber: [QAC 3:84:18](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A84%3A18%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولقد آتينا موسى - 2-87#Teks ayat|Al-Baqarah 2:87]]
+  - Bentuk ayat: `عِيسَى`
+  - Makna pada ayat: Isa
+  - Fungsi gramatikal: PN – accusative proper noun → Jesus ; اسم علم منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Jesus ; اسم علم منصوب`
+  - Sumber: [QAC 2:87:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A87%3A10%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قولوا آمنا بالله - 2-136#Teks ayat|Al-Baqarah 2:136]]
+  - Bentuk ayat: `وَعِيسَىٰ`
+  - Makna pada ayat: dan Isa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – nominative proper noun → Jesus ; الواو عاطفة ; اسم علم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – nominative proper noun → Jesus ; الواو عاطفة ; اسم علم مرفوع`
+  - Sumber: [QAC 2:136:18](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A136%3A18%29)
 ## Pertanyaan terbuka
 
 

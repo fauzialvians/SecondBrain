@@ -7,6 +7,7 @@ meaning: "mohonlah pertolongan"
 occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال موسى لقومه - 7-128#Teks ayat|Al-A'raf 7:128]]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-153#Teks ayat|Al-Baqarah 2:153]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/واستعينوا بالصبر والصلاة - 2-45#Teks ayat|Al-Baqarah 2:45]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Fungsi gramatikal: V – 2nd person masculine plural (form X) imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل
   - Morfologi QAC: `V – 2nd person masculine plural (form X) imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 2:153:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A153%3A4%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/واستعينوا بالصبر والصلاة - 2-45#Teks ayat|Al-Baqarah 2:45]]
+  - Bentuk ayat: `وَاسْتَعِينُوا`
+  - Makna pada ayat: dan mohonlah pertolongan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form X) imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form X) imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:45:1](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A45%3A1%29)
 ## Pertanyaan terbuka
 
 ## Tautan

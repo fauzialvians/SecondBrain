@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وقالوا إن نتبع - 28-57#Teks ayat|Al-Qasas 28:57]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وإذ قال إبراهيم - 14-35#Teks ayat|Ibrahim 14:35]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/فيه آيات بينات - 3-97#Teks ayat|Ali 'Imran 3:97]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال إبراهيم - 2-126#Teks ayat|Al-Baqarah 2:126]"
 cssclasses:
   - arabic-note
 ---
@@ -78,6 +79,13 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine indefinite active participle ; اسم منصوب`
   - Sumber: [QAC 3:97:9](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A97%3A9%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال إبراهيم - 2-126#Teks ayat|Al-Baqarah 2:126]]
+  - Bentuk ayat: `آمِنًا`
+  - Makna pada ayat: aman
+  - Fungsi gramatikal: ADJ – accusative masculine indefinite active participle ; صفة منصوبة
+  - Morfologi QAC: `ADJ – accusative masculine indefinite active participle ; صفة منصوبة`
+  - Sumber: [QAC 2:126:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A126%3A8%29)
 ## Pertanyaan terbuka
 
 ## Tautan

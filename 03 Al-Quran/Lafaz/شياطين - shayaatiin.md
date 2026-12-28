@@ -20,6 +20,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/يا بني آدم لا - 7-27#Teks ayat|Al-A'raf 7:27]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فريقا هدى وفريقا - 7-30#Teks ayat|Al-A'raf 7:30]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قل أندعو من - 6-71#Teks ayat|Al-An'am 6:71]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا لقوا الذين - 2-14#Teks ayat|Al-Baqarah 2:14]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/واتبعوا ما تتلو - 2-102#Teks ayat|Al-Baqarah 2:102]"
 cssclasses:
   - arabic-note
 ---
@@ -167,6 +169,28 @@ cssclasses:
   - Morfologi QAC: `PN – nominative masculine plural proper noun → Satan ; اسم علم مرفوع`
   - Sumber: [QAC 6:71:20](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A71%3A20%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا لقوا الذين - 2-14#Teks ayat|Al-Baqarah 2:14]]
+  - Bentuk ayat: `شَيَاطِينِهِمْ`
+  - Makna pada ayat: syaitan-syaitan mereka
+  - Fungsi gramatikal: N – genitive masculine plural noun → Satan ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – genitive masculine plural noun → Satan ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:14:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A14%3A10%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/واتبعوا ما تتلو - 2-102#Teks ayat|Al-Baqarah 2:102]]
+  - Bentuk ayat: `الشَّيَاطِينُ`
+  - Makna pada ayat: syaitan
+  - Fungsi gramatikal: PN – nominative masculine plural proper noun → Satan ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative masculine plural proper noun → Satan ; اسم علم مرفوع`
+  - Sumber: [QAC 2:102:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A102%3A4%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/واتبعوا ما تتلو - 2-102#Teks ayat|Al-Baqarah 2:102]]
+  - Bentuk ayat: `الشَّيَاطِينَ`
+  - Makna pada ayat: syaitan
+  - Fungsi gramatikal: PN – accusative masculine plural proper noun → Satan ; اسم علم منصوب
+  - Morfologi QAC: `PN – accusative masculine plural proper noun → Satan ; اسم علم منصوب`
+  - Sumber: [QAC 2:102:12](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A102%3A12%29)
 ## Pertanyaan terbuka
 
 ## Tautan

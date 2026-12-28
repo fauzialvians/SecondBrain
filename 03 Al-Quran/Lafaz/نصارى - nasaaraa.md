@@ -12,6 +12,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وقالت اليهود والنصارى - 5-18#Teks ayat|Al-Ma'idah 5:18]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-51#Teks ayat|Al-Ma'idah 5:51]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إن الذين آمنوا - 5-69#Teks ayat|Al-Ma'idah 5:69]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين آمنوا - 2-62#Teks ayat|Al-Baqarah 2:62]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقالوا لن يدخل - 2-111#Teks ayat|Al-Baqarah 2:111]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقالت اليهود ليست - 2-113#Teks ayat|Al-Baqarah 2:113]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولن ترضى عنك - 2-120#Teks ayat|Al-Baqarah 2:120]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقالوا كونوا هودا - 2-135#Teks ayat|Al-Baqarah 2:135]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أم تقولون إن - 2-140#Teks ayat|Al-Baqarah 2:140]"
 cssclasses:
   - arabic-note
 ---
@@ -93,6 +99,56 @@ cssclasses:
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – nominative plural proper noun → Christianity ; الواو عاطفة ; اسم علم مرفوع`
   - Sumber: [QAC 5:69:7](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A69%3A7%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين آمنوا - 2-62#Teks ayat|Al-Baqarah 2:62]]
+  - Bentuk ayat: `وَالنَّصَارَىٰ`
+  - Makna pada ayat: dan Nasrani
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – accusative plural proper noun → Christianity ; الواو عاطفة ; اسم علم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – accusative plural proper noun → Christianity ; الواو عاطفة ; اسم علم منصوب`
+  - Sumber: [QAC 2:62:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A62%3A6%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقالوا لن يدخل - 2-111#Teks ayat|Al-Baqarah 2:111]]
+  - Bentuk ayat: `نَصَارَىٰ ۗ`
+  - Makna pada ayat: Nasrani
+  - Fungsi gramatikal: PN – accusative plural proper noun → Christianity ; اسم علم منصوب
+  - Morfologi QAC: `PN – accusative plural proper noun → Christianity ; اسم علم منصوب`
+  - Sumber: [QAC 2:111:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A111%3A10%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقالت اليهود ليست - 2-113#Teks ayat|Al-Baqarah 2:113]]
+  - Bentuk ayat: `النَّصَارَىٰ`
+  - Makna pada ayat: Nasrani
+  - Fungsi gramatikal: PN – nominative plural proper noun → Christianity ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative plural proper noun → Christianity ; اسم علم مرفوع`
+  - Sumber: [QAC 2:113:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A113%3A4%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقالت اليهود ليست - 2-113#Teks ayat|Al-Baqarah 2:113]]
+  - Bentuk ayat: `النَّصَارَىٰ`
+  - Makna pada ayat: Nasrani
+  - Fungsi gramatikal: PN – nominative plural proper noun → Christianity ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative plural proper noun → Christianity ; اسم علم مرفوع`
+  - Sumber: [QAC 2:113:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A113%3A8%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولن ترضى عنك - 2-120#Teks ayat|Al-Baqarah 2:120]]
+  - Bentuk ayat: `النَّصَارَىٰ`
+  - Makna pada ayat: orang Nasrani
+  - Fungsi gramatikal: PN – nominative plural proper noun → Christianity ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative plural proper noun → Christianity ; اسم علم مرفوع`
+  - Sumber: [QAC 2:120:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A120%3A6%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقالوا كونوا هودا - 2-135#Teks ayat|Al-Baqarah 2:135]]
+  - Bentuk ayat: `نَصَارَىٰ`
+  - Makna pada ayat: Nasrani
+  - Fungsi gramatikal: PN – accusative plural proper noun → Christianity ; اسم علم منصوب
+  - Morfologi QAC: `PN – accusative plural proper noun → Christianity ; اسم علم منصوب`
+  - Sumber: [QAC 2:135:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A135%3A5%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أم تقولون إن - 2-140#Teks ayat|Al-Baqarah 2:140]]
+  - Bentuk ayat: `نَصَارَىٰ ۗ`
+  - Makna pada ayat: Nasrani
+  - Fungsi gramatikal: PN – accusative plural proper noun → Christianity ; اسم علم منصوب
+  - Morfologi QAC: `PN – accusative plural proper noun → Christianity ; اسم علم منصوب`
+  - Sumber: [QAC 2:140:12](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A140%3A12%29)
 ## Pertanyaan terbuka
 
 ## Tautan

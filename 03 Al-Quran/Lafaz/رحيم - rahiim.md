@@ -115,6 +115,11 @@ occurrences:
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/ثم أفيضوا من - 2-199#Teks ayat|Al-Baqarah 2:199]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين آمنوا - 2-218#Teks ayat|Al-Baqarah 2:218]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/للذين يؤلون من - 2-226#Teks ayat|Al-Baqarah 2:226]"
+  - "[03 Al-Quran/Ayat/001 Al-Fatihah/بسم الله الرحمن - 1-1#Teks ayat|Al-Fatihah 1:1]"
+  - "[03 Al-Quran/Ayat/001 Al-Fatihah/الرحمن الرحيم - 1-3#Teks ayat|Al-Fatihah 1:3]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فتلقى آدم من - 2-37#Teks ayat|Al-Baqarah 2:37]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال موسى - 2-54#Teks ayat|Al-Baqarah 2:54]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ربنا واجعلنا مسلمين - 2-128#Teks ayat|Al-Baqarah 2:128]"
 cssclasses:
   - arabic-note
 ---
@@ -1012,6 +1017,41 @@ cssclasses:
   - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
   - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
   - Sumber: [QAC 2:226:13](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A226%3A13%29)
+
+- [[03 Al-Quran/Ayat/001 Al-Fatihah/بسم الله الرحمن - 1-1#Teks ayat|Al-Fatihah 1:1]]
+  - Bentuk ayat: `الرَّحِيمِ`
+  - Makna pada ayat: Maha Penyayang
+  - Fungsi gramatikal: ADJ – genitive masculine singular adjective ; صفة مجرورة
+  - Morfologi QAC: `ADJ – genitive masculine singular adjective ; صفة مجرورة`
+  - Sumber: [QAC 1:1:4](https://corpus.quran.com/wordmorphology.jsp?location=%281%3A1%3A4%29)
+
+- [[03 Al-Quran/Ayat/001 Al-Fatihah/الرحمن الرحيم - 1-3#Teks ayat|Al-Fatihah 1:3]]
+  - Bentuk ayat: `الرَّحِيمِ`
+  - Makna pada ayat: Maha Penyayang
+  - Fungsi gramatikal: ADJ – genitive masculine singular adjective ; صفة مجرورة
+  - Morfologi QAC: `ADJ – genitive masculine singular adjective ; صفة مجرورة`
+  - Sumber: [QAC 1:3:2](https://corpus.quran.com/wordmorphology.jsp?location=%281%3A3%3A2%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فتلقى آدم من - 2-37#Teks ayat|Al-Baqarah 2:37]]
+  - Bentuk ayat: `الرَّحِيمُ`
+  - Makna pada ayat: Maha Penyayang
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 2:37:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A37%3A11%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال موسى - 2-54#Teks ayat|Al-Baqarah 2:54]]
+  - Bentuk ayat: `الرَّحِيمُ`
+  - Makna pada ayat: Maha Penyayang
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 2:54:26](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A54%3A26%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ربنا واجعلنا مسلمين - 2-128#Teks ayat|Al-Baqarah 2:128]]
+  - Bentuk ayat: `الرَّحِيمُ`
+  - Makna pada ayat: Maha Penyayang
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 2:128:17](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A128%3A17%29)
 ## Pertanyaan terbuka
 
 

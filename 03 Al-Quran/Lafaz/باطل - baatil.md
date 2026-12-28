@@ -29,6 +29,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/الذين يذكرون الله - 3-191#Teks ayat|Ali 'Imran 3:191]]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/يا أهل الكتاب لم - 3-71#Teks ayat|Ali 'Imran 3:71]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولا تأكلوا أموالكم - 2-188#Teks ayat|Al-Baqarah 2:188]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولا تلبسوا الحق - 2-42#Teks ayat|Al-Baqarah 2:42]"
 cssclasses:
   - arabic-note
 ---
@@ -258,6 +259,14 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine active participle ; جار ومجرور`
   - Sumber: [QAC 2:188:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A188%3A5%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولا تلبسوا الحق - 2-42#Teks ayat|Al-Baqarah 2:42]]
+  - Bentuk ayat: `بِالْبَاطِلِ`
+  - Makna pada ayat: dengan yang bathil
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine active participle ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine active participle ; جار ومجرور`
+  - Sumber: [QAC 2:42:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A42%3A4%29)
 ## Pertanyaan terbuka
 
 ## Tautan

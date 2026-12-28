@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "diperolok-olokkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/وقد نزل عليكم - 4-140#Teks ayat|An-Nisa 4:140]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الله يستهزئ بهم - 2-15#Teks ayat|Al-Baqarah 2:15]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,13 @@ cssclasses:
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form X) passive imperfect verb ; الواو عاطفة ; فعل مضارع مبني للمجهول`
   - Sumber: [QAC 4:140:13](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A140%3A13%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الله يستهزئ بهم - 2-15#Teks ayat|Al-Baqarah 2:15]]
+  - Bentuk ayat: `يَسْتَهْزِئُ`
+  - Makna pada ayat: akan memperolok-olok
+  - Fungsi gramatikal: V – 3rd person masculine singular (form X) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form X) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 2:15:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A15%3A2%29)
 ## Pertanyaan terbuka
 
 ## Tautan

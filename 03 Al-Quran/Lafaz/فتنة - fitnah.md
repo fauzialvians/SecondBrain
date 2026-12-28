@@ -38,6 +38,7 @@ occurrences:
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/واقتلوهم حيث ثقفتموهم - 2-191#Teks ayat|Al-Baqarah 2:191]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقاتلوهم حتى لا - 2-193#Teks ayat|Al-Baqarah 2:193]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/يسألونك عن الشهر - 2-217#Teks ayat|Al-Baqarah 2:217]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/واتبعوا ما تتلو - 2-102#Teks ayat|Al-Baqarah 2:102]"
 cssclasses:
   - arabic-note
 ---
@@ -331,6 +332,13 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `REM – prefixed resumption particle ; N – nominative feminine noun ; الواو استئنافية ; اسم مرفوع`
   - Sumber: [QAC 2:217:25](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A217%3A25%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/واتبعوا ما تتلو - 2-102#Teks ayat|Al-Baqarah 2:102]]
+  - Bentuk ayat: `فِتْنَةٌ`
+  - Makna pada ayat: cobaan
+  - Fungsi gramatikal: N – nominative feminine indefinite noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 2:102:32](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A102%3A32%29)
 ## Pertanyaan terbuka
 
 - Gloss Quran.com untuk `فِتْنَتُهُمْ` (6:23:4) adalah “fitnah mereka”, sedangkan terjemahan Kemenag memakai “jawaban atas kebohongan mereka”. Perlu dibandingkan dengan rujukan leksikal.
