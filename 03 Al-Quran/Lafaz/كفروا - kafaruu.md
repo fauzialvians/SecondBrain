@@ -173,6 +173,15 @@ occurrences:
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/يا أيها الذين آمنوا - 3-156#Teks ayat|Ali 'Imran 3:156]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ولا يحسبن الذين - 3-178#Teks ayat|Ali 'Imran 3:178]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/لا يغرنك تقلب - 3-196#Teks ayat|Ali 'Imran 3:196]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الله ولي الذين - 2-257#Teks ayat|Al-Baqarah 2:257]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/من قبل هدى - 3-4#Teks ayat|Ali 'Imran 3:4]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين كفروا - 3-10#Teks ayat|Ali 'Imran 3:10]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/قل للذين كفروا - 3-12#Teks ayat|Ali 'Imran 3:12]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/إذ قال الله - 3-55#Teks ayat|Ali 'Imran 3:55]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/فأما الذين كفروا - 3-56#Teks ayat|Ali 'Imran 3:56]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/كيف يهدي الله - 3-86#Teks ayat|Ali 'Imran 3:86]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين كفروا - 3-90#Teks ayat|Ali 'Imran 3:90]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين كفروا - 3-91#Teks ayat|Ali 'Imran 3:91]"
 cssclasses:
   - arabic-note
 ---
@@ -1593,6 +1602,76 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 3:196:5](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A196%3A5%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الله ولي الذين - 2-257#Teks ayat|Al-Baqarah 2:257]]
+  - Bentuk ayat: `كَفَرُوا`
+  - Makna pada ayat: kafir/ingkar
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:257:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A257%3A11%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/من قبل هدى - 3-4#Teks ayat|Ali 'Imran 3:4]]
+  - Bentuk ayat: `كَفَرُوا`
+  - Makna pada ayat: kafir/ingkar
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 3:4:9](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A4%3A9%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين كفروا - 3-10#Teks ayat|Ali 'Imran 3:10]]
+  - Bentuk ayat: `كَفَرُوا`
+  - Makna pada ayat: kafir/ingkar
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 3:10:3](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A10%3A3%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قل للذين كفروا - 3-12#Teks ayat|Ali 'Imran 3:12]]
+  - Bentuk ayat: `كَفَرُوا`
+  - Makna pada ayat: kafir/ingkar
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 3:12:3](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A12%3A3%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إذ قال الله - 3-55#Teks ayat|Ali 'Imran 3:55]]
+  - Bentuk ayat: `كَفَرُوا`
+  - Makna pada ayat: kafir/ingkar
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 3:55:12](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A55%3A12%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إذ قال الله - 3-55#Teks ayat|Ali 'Imran 3:55]]
+  - Bentuk ayat: `كَفَرُوا`
+  - Makna pada ayat: kafir/ingkar
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 3:55:18](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A55%3A18%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فأما الذين كفروا - 3-56#Teks ayat|Ali 'Imran 3:56]]
+  - Bentuk ayat: `كَفَرُوا`
+  - Makna pada ayat: kafir/ingkar
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 3:56:3](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A56%3A3%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/كيف يهدي الله - 3-86#Teks ayat|Ali 'Imran 3:86]]
+  - Bentuk ayat: `كَفَرُوا`
+  - Makna pada ayat: kafir/ingkar
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 3:86:5](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A86%3A5%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين كفروا - 3-90#Teks ayat|Ali 'Imran 3:90]]
+  - Bentuk ayat: `كَفَرُوا`
+  - Makna pada ayat: kafir/ingkar
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 3:90:3](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A90%3A3%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين كفروا - 3-91#Teks ayat|Ali 'Imran 3:91]]
+  - Bentuk ayat: `كَفَرُوا`
+  - Makna pada ayat: kafir/ingkar
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 3:91:3](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A91%3A3%29)
 ## Pertanyaan terbuka
 
 ## Tautan

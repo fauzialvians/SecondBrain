@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "mereka ditundukkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ثم نكسوا على - 21-65#Teks ayat|Al-Anbiya 21:65]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أو كالذي مر - 2-259#Teks ayat|Al-Baqarah 2:259]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine plural passive perfect verb ; PRON – subject pronoun ; فعل ماض مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
   - Sumber: [QAC 21:65:2](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A65%3A2%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أو كالذي مر - 2-259#Teks ayat|Al-Baqarah 2:259]]
+  - Bentuk ayat: `نَكْسُوهَا`
+  - Makna pada ayat: Kami membungkusnya
+  - Fungsi gramatikal: V – 1st person plural imperfect verb ; PRON – 3rd person feminine singular object pronoun ; فعل مضارع و«ها» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هَا` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `V – 1st person plural imperfect verb ; PRON – 3rd person feminine singular object pronoun ; فعل مضارع و«ها» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 2:259:55](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A259%3A55%29)
 ## Pertanyaan terbuka
 
 ## Tautan

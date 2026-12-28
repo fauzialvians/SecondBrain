@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "para pengatur tipu daya"
 occurrences:
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/وإذ يمكر بك - 8-30#Teks ayat|Al-Anfal 8:30]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ومكروا ومكر الله - 3-54#Teks ayat|Ali 'Imran 3:54]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,13 @@ cssclasses:
   - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
   - Sumber: [QAC 8:30:16](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A30%3A16%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ومكروا ومكر الله - 3-54#Teks ayat|Ali 'Imran 3:54]]
+  - Bentuk ayat: `الْمَاكِرِينَ`
+  - Makna pada ayat: pembuat tipu daya
+  - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 3:54:6](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A54%3A6%29)
 ## Pertanyaan terbuka
 
 ## Tautan

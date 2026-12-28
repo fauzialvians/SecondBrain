@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/أمن هو قانت - 39-9#Teks ayat|Az-Zumar 39:9]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/لا تجعلوا دعاء - 24-63#Teks ayat|An-Nur 24:63]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/يحذر المنافقون أن - 9-64#Teks ayat|At-Tawbah 9:64]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/لا يتخذ المؤمنون - 3-28#Teks ayat|Ali 'Imran 3:28]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/يوم تجد كل - 3-30#Teks ayat|Ali 'Imran 3:30]"
 cssclasses:
   - arabic-note
 ---
@@ -57,6 +59,22 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 9:64:1](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A64%3A1%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/لا يتخذ المؤمنون - 3-28#Teks ayat|Ali 'Imran 3:28]]
+  - Bentuk ayat: `وَيُحَذِّرُكُمُ`
+  - Makna pada ayat: dan memperingatkan kamu
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular (form II) imperfect verb ; PRON – 2nd person masculine plural object pronoun ; الواو استئنافية ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `كُمُ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular (form II) imperfect verb ; PRON – 2nd person masculine plural object pronoun ; الواو استئنافية ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 3:28:22](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A28%3A22%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/يوم تجد كل - 3-30#Teks ayat|Ali 'Imran 3:30]]
+  - Bentuk ayat: `وَيُحَذِّرُكُمُ`
+  - Makna pada ayat: dan memperingatkan kamu
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular (form II) imperfect verb ; PRON – 2nd person masculine plural object pronoun ; الواو استئنافية ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `كُمُ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular (form II) imperfect verb ; PRON – 2nd person masculine plural object pronoun ; الواو استئنافية ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 3:30:21](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A30%3A21%29)
 ## Pertanyaan terbuka
 
 ## Tautan

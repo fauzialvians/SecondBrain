@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "Kami memberi/menganugerahkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/ثم قفينا على - 57-27#Teks ayat|Al-Hadid 57:27]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/تلك الرسل فضلنا - 2-253#Teks ayat|Al-Baqarah 2:253]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,14 @@ cssclasses:
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 57:27:32](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A27%3A32%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/تلك الرسل فضلنا - 2-253#Teks ayat|Al-Baqarah 2:253]]
+  - Bentuk ayat: `وَآتَيْنَا`
+  - Makna pada ayat: dan Kami berikan
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; الواو استئنافية ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; الواو استئنافية ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:253:14](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A253%3A14%29)
 ## Pertanyaan terbuka
 
 ## Tautan

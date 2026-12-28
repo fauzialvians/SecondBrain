@@ -7,6 +7,7 @@ meaning: "petunjuk"
 occurrences:
   - "[[03 Al-Quran/Ayat/096 Al-Alaq/أرأيت إن كان - 96-11#Teks ayat|Al-‘Alaq 96:11]]"
   - "[[03 Al-Quran/Ayat/092 Al-Layl/إن علينا للهدى - 92-12#Teks ayat|Al-Layl 92:12]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ليس عليك هداهم - 2-272#Teks ayat|Al-Baqarah 2:272]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,14 @@ cssclasses:
   - Morfologi QAC: `EMPH – emphatic prefix lām ; N – accusative masculine noun ; اللام لام التوكيد ; اسم منصوب`
   - Sumber: [QAC 92:12:3](https://corpus.quran.com/wordmorphology.jsp?location=%2892%3A12%3A3%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ليس عليك هداهم - 2-272#Teks ayat|Al-Baqarah 2:272]]
+  - Bentuk ayat: `هُدَاهُمْ`
+  - Makna pada ayat: menjadikan mereka mendapat petunjuk
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:272:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A272%3A3%29)
 ## Pertanyaan terbuka
 
 ## Tautan

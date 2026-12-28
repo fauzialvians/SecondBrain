@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "kalam/pena"
 occurrences:
   - "[[03 Al-Quran/Ayat/031 Luqman/ولو أنما في - 31-27#Teks ayat|Luqman 31:27]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ذلك من أنباء - 3-44#Teks ayat|Ali 'Imran 3:44]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Morfologi QAC: `N – nominative masculine plural indefinite noun → Pen ; اسم مرفوع`
   - Sumber: [QAC 31:27:7](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A27%3A7%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ذلك من أنباء - 3-44#Teks ayat|Ali 'Imran 3:44]]
+  - Bentuk ayat: `أَقْلَامَهُمْ`
+  - Makna pada ayat: anak-anak panah mereka
+  - Fungsi gramatikal: N – accusative masculine plural noun → Pen ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – accusative masculine plural noun → Pen ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 3:44:12](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A44%3A12%29)
 ## Pertanyaan terbuka
 
 ## Tautan

@@ -77,6 +77,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/من الذين هادوا - 4-46#Teks ayat|An-Nisa 4:46]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن أحسن دينا - 4-125#Teks ayat|An-Nisa 4:125]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/إلا الذين تابوا - 4-146#Teks ayat|An-Nisa 4:146]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/لا إكراه في - 2-256#Teks ayat|Al-Baqarah 2:256]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن الدين عند - 3-19#Teks ayat|Ali 'Imran 3:19]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ذلك بأنهم قالوا - 3-24#Teks ayat|Ali 'Imran 3:24]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ولا تؤمنوا إلا - 3-73#Teks ayat|Ali 'Imran 3:73]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/أفغير دين الله - 3-83#Teks ayat|Ali 'Imran 3:83]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ومن يبتغ غير - 3-85#Teks ayat|Ali 'Imran 3:85]"
 cssclasses:
   - arabic-note
 ---
@@ -765,6 +771,50 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 4:146:8](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A146%3A8%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/لا إكراه في - 2-256#Teks ayat|Al-Baqarah 2:256]]
+  - Bentuk ayat: `الدِّينِ ۖ`
+  - Makna pada ayat: agama
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 2:256:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A256%3A4%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن الدين عند - 3-19#Teks ayat|Ali 'Imran 3:19]]
+  - Bentuk ayat: `الدِّينَ`
+  - Makna pada ayat: agama
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 3:19:2](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A19%3A2%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ذلك بأنهم قالوا - 3-24#Teks ayat|Ali 'Imran 3:24]]
+  - Bentuk ayat: `دِينِهِم`
+  - Makna pada ayat: agama mereka
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِم` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 3:24:12](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A24%3A12%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ولا تؤمنوا إلا - 3-73#Teks ayat|Ali 'Imran 3:73]]
+  - Bentuk ayat: `دِينَكُمْ`
+  - Makna pada ayat: agamamu
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 3:73:6](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A73%3A6%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/أفغير دين الله - 3-83#Teks ayat|Ali 'Imran 3:83]]
+  - Bentuk ayat: `دِينِ`
+  - Makna pada ayat: agama
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 3:83:2](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A83%3A2%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ومن يبتغ غير - 3-85#Teks ayat|Ali 'Imran 3:85]]
+  - Bentuk ayat: `دِينًا`
+  - Makna pada ayat: agama
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 3:85:5](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A85%3A5%29)
 ## Pertanyaan terbuka
 
 ## Tautan

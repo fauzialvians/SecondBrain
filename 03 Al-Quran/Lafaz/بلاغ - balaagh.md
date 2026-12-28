@@ -19,6 +19,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/014 Ibrahim/هذا بلاغ للناس - 14-52#Teks ayat|Ibrahim 14:52]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وأطيعوا الله وأطيعوا - 5-92#Teks ayat|Al-Ma'idah 5:92]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ما على الرسول - 5-99#Teks ayat|Al-Ma'idah 5:99]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/فإن حاجوك فقل - 3-20#Teks ayat|Ali 'Imran 3:20]"
 cssclasses:
   - arabic-note
 ---
@@ -160,6 +161,13 @@ cssclasses:
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 5:99:5](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A99%3A5%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فإن حاجوك فقل - 3-20#Teks ayat|Ali 'Imran 3:20]]
+  - Bentuk ayat: `الْبَلَاغُ ۗ`
+  - Makna pada ayat: menyampaikan
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 3:20:23](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A20%3A23%29)
 ## Pertanyaan terbuka
 
 

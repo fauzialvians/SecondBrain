@@ -22,6 +22,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/وما كان لمؤمن - 4-92#Teks ayat|An-Nisa 4:92]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وإذ أخذ الله - 3-187#Teks ayat|Ali 'Imran 3:187]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/وكيف تأخذونه وقد - 4-21#Teks ayat|An-Nisa 4:21]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/وإذ أخذ الله - 3-81#Teks ayat|Ali 'Imran 3:81]"
 cssclasses:
   - arabic-note
 ---
@@ -206,6 +207,13 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 4:21:10](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A21%3A10%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وإذ أخذ الله - 3-81#Teks ayat|Ali 'Imran 3:81]]
+  - Bentuk ayat: `مِيثَاقَ`
+  - Makna pada ayat: perjanjian
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 3:81:4](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A81%3A4%29)
 ## Pertanyaan terbuka
 
 ## Tautan

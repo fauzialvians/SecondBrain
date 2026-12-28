@@ -74,6 +74,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إن تعذبهم فإنهم - 5-118#Teks ayat|Al-Ma'idah 5:118]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ولو شاء الله - 6-107#Teks ayat|Al-An'am 6:107]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قالوا يا موسى إنا - 5-24#Teks ayat|Al-Ma'idah 5:24]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/لا يكلف الله - 2-286#Teks ayat|Al-Baqarah 2:286]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ربنا لا تزغ - 3-8#Teks ayat|Ali 'Imran 3:8]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/إذ قالت امرأت - 3-35#Teks ayat|Ali 'Imran 3:35]"
 cssclasses:
   - arabic-note
 ---
@@ -634,6 +637,27 @@ cssclasses:
   - Morfologi QAC: `PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل`
   - Sumber: [QAC 5:24:11](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A24%3A11%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/لا يكلف الله - 2-286#Teks ayat|Al-Baqarah 2:286]]
+  - Bentuk ayat: `أَنتَ`
+  - Makna pada ayat: Engkau
+  - Fungsi gramatikal: PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 2:286:44](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A286%3A44%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ربنا لا تزغ - 3-8#Teks ayat|Ali 'Imran 3:8]]
+  - Bentuk ayat: `أَنتَ`
+  - Makna pada ayat: Engkau
+  - Fungsi gramatikal: PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 3:8:14](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A8%3A14%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إذ قالت امرأت - 3-35#Teks ayat|Ali 'Imran 3:35]]
+  - Bentuk ayat: `أَنتَ`
+  - Makna pada ayat: Engkau
+  - Fungsi gramatikal: PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 3:35:16](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A35%3A16%29)
 ## Pertanyaan terbuka
 
 ## Tautan

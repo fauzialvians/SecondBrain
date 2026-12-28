@@ -30,6 +30,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن أحسن دينا - 4-125#Teks ayat|An-Nisa 4:125]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/والذين إذا فعلوا - 3-135#Teks ayat|Ali 'Imran 3:135]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/إن ينصركم الله - 3-160#Teks ayat|Ali 'Imran 3:160]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الله لا إله - 2-255#Teks ayat|Al-Baqarah 2:255]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/فلما أحس عيسى - 3-52#Teks ayat|Ali 'Imran 3:52]"
 cssclasses:
   - arabic-note
 ---
@@ -256,6 +258,20 @@ cssclasses:
   - Morfologi QAC: `RSLT – prefixed result particle ; INTG – interrogative noun ; الفاء واقعة في جواب الشرط ; اسم استفهام`
   - Sumber: [QAC 3:160:9](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A160%3A9%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الله لا إله - 2-255#Teks ayat|Al-Baqarah 2:255]]
+  - Bentuk ayat: `مَن`
+  - Makna pada ayat: siapakah
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 2:255:20](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A255%3A20%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فلما أحس عيسى - 3-52#Teks ayat|Ali 'Imran 3:52]]
+  - Bentuk ayat: `مَنْ`
+  - Makna pada ayat: siapa
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 3:52:7](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A52%3A7%29)
 ## Pertanyaan terbuka
 
 

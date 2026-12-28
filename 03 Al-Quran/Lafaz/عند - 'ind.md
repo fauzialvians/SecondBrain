@@ -161,6 +161,19 @@ occurrences:
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/فاستجاب لهم ربهم - 3-195#Teks ayat|Ali 'Imran 3:195]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/لكن الذين اتقوا - 3-198#Teks ayat|Ali 'Imran 3:198]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وإن من أهل - 3-199#Teks ayat|Ali 'Imran 3:199]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الله لا إله - 2-255#Teks ayat|Al-Baqarah 2:255]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الذين ينفقون أموالهم - 2-262#Teks ayat|Al-Baqarah 2:262]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الذين ينفقون أموالهم - 2-274#Teks ayat|Al-Baqarah 2:274]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين آمنوا - 2-277#Teks ayat|Al-Baqarah 2:277]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-282#Teks ayat|Al-Baqarah 2:282]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/هو الذي أنزل - 3-7#Teks ayat|Ali 'Imran 3:7]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/زين للناس حب - 3-14#Teks ayat|Ali 'Imran 3:14]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/قل أؤنبئكم بخير - 3-15#Teks ayat|Ali 'Imran 3:15]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن الدين عند - 3-19#Teks ayat|Ali 'Imran 3:19]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/فتقبلها ربها بقبول - 3-37#Teks ayat|Ali 'Imran 3:37]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن مثل عيسى - 3-59#Teks ayat|Ali 'Imran 3:59]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ولا تؤمنوا إلا - 3-73#Teks ayat|Ali 'Imran 3:73]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/وإن منهم لفريقا - 3-78#Teks ayat|Ali 'Imran 3:78]"
 cssclasses:
   - arabic-note
 ---
@@ -1494,6 +1507,114 @@ cssclasses:
   - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
   - Sumber: [QAC 3:199:25](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A199%3A25%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الله لا إله - 2-255#Teks ayat|Al-Baqarah 2:255]]
+  - Bentuk ayat: `عِندَهُ`
+  - Makna pada ayat: disisiNya
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 3rd person masculine singular possessive pronoun ; ظرف مكان منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 3rd person masculine singular possessive pronoun ; ظرف مكان منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:255:24](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A255%3A24%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الذين ينفقون أموالهم - 2-262#Teks ayat|Al-Baqarah 2:262]]
+  - Bentuk ayat: `عِندَ`
+  - Makna pada ayat: disisi
+  - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 2:262:17](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A262%3A17%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الذين ينفقون أموالهم - 2-274#Teks ayat|Al-Baqarah 2:274]]
+  - Bentuk ayat: `عِندَ`
+  - Makna pada ayat: disisi
+  - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 2:274:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A274%3A10%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين آمنوا - 2-277#Teks ayat|Al-Baqarah 2:277]]
+  - Bentuk ayat: `عِندَ`
+  - Makna pada ayat: disisi
+  - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 2:277:12](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A277%3A12%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-282#Teks ayat|Al-Baqarah 2:282]]
+  - Bentuk ayat: `عِندَ`
+  - Makna pada ayat: disisi
+  - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 2:282:89](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A282%3A89%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/هو الذي أنزل - 3-7#Teks ayat|Ali 'Imran 3:7]]
+  - Bentuk ayat: `عِندِ`
+  - Makna pada ayat: sisi
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 3:7:40](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A7%3A40%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/زين للناس حب - 3-14#Teks ayat|Ali 'Imran 3:14]]
+  - Bentuk ayat: `عِندَهُ`
+  - Makna pada ayat: di sisiNya
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 3rd person masculine singular possessive pronoun ; ظرف مكان منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 3rd person masculine singular possessive pronoun ; ظرف مكان منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 3:14:22](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A14%3A22%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قل أؤنبئكم بخير - 3-15#Teks ayat|Ali 'Imran 3:15]]
+  - Bentuk ayat: `عِندَ`
+  - Makna pada ayat: di sisi
+  - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 3:15:8](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A15%3A8%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن الدين عند - 3-19#Teks ayat|Ali 'Imran 3:19]]
+  - Bentuk ayat: `عِندَ`
+  - Makna pada ayat: di sisi
+  - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 3:19:3](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A19%3A3%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فتقبلها ربها بقبول - 3-37#Teks ayat|Ali 'Imran 3:37]]
+  - Bentuk ayat: `عِندَهَا`
+  - Makna pada ayat: di sisinya
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 3rd person feminine singular possessive pronoun ; ظرف مكان منصوب و«ها» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هَا` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 3rd person feminine singular possessive pronoun ; ظرف مكان منصوب و«ها» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 3:37:16](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A37%3A16%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فتقبلها ربها بقبول - 3-37#Teks ayat|Ali 'Imran 3:37]]
+  - Bentuk ayat: `عِندِ`
+  - Makna pada ayat: sisi
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 3:37:26](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A37%3A26%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن مثل عيسى - 3-59#Teks ayat|Ali 'Imran 3:59]]
+  - Bentuk ayat: `عِندَ`
+  - Makna pada ayat: di sisi
+  - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 3:59:4](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A59%3A4%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ولا تؤمنوا إلا - 3-73#Teks ayat|Ali 'Imran 3:73]]
+  - Bentuk ayat: `عِندَ`
+  - Makna pada ayat: di sisi
+  - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 3:73:20](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A73%3A20%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وإن منهم لفريقا - 3-78#Teks ayat|Ali 'Imran 3:78]]
+  - Bentuk ayat: `عِندِ`
+  - Makna pada ayat: sisi
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 3:78:17](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A78%3A17%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وإن منهم لفريقا - 3-78#Teks ayat|Ali 'Imran 3:78]]
+  - Bentuk ayat: `عِندِ`
+  - Makna pada ayat: sisi
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 3:78:22](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A78%3A22%29)
 ## Pertanyaan terbuka
 
 ## Tautan

@@ -19,6 +19,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وهو الذي يرسل - 7-57#Teks ayat|Al-A'raf 7:57]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إذ قال الله - 5-110#Teks ayat|Al-Ma'idah 5:110]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/إنما يستجيب الذين - 6-36#Teks ayat|Al-An'am 6:36]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال إبراهيم - 2-260#Teks ayat|Al-Baqarah 2:260]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ورسولا إلى بني - 3-49#Teks ayat|Ali 'Imran 3:49]"
 cssclasses:
   - arabic-note
 ---
@@ -159,6 +161,20 @@ cssclasses:
   - Morfologi QAC: `REM – prefixed resumption particle ; N – nominative plural noun ; الواو استئنافية ; اسم مرفوع`
   - Sumber: [QAC 6:36:5](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A36%3A5%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال إبراهيم - 2-260#Teks ayat|Al-Baqarah 2:260]]
+  - Bentuk ayat: `الْمَوْتَىٰ ۖ`
+  - Makna pada ayat: orang-orang mati
+  - Fungsi gramatikal: N – nominative plural noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative plural noun ; اسم مرفوع`
+  - Sumber: [QAC 2:260:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A260%3A8%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ورسولا إلى بني - 3-49#Teks ayat|Ali 'Imran 3:49]]
+  - Bentuk ayat: `الْمَوْتَىٰ`
+  - Makna pada ayat: orang mati
+  - Fungsi gramatikal: N – accusative plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative plural noun ; اسم منصوب`
+  - Sumber: [QAC 3:49:28](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A49%3A28%29)
 ## Pertanyaan terbuka
 
 

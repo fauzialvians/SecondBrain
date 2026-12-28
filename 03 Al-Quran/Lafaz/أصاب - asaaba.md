@@ -24,6 +24,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/إذ تصعدون ولا - 3-153#Teks ayat|Ali 'Imran 3:153]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وما أصابكم يوم - 3-166#Teks ayat|Ali 'Imran 3:166]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/الذين استجابوا لله - 3-172#Teks ayat|Ali 'Imran 3:172]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-264#Teks ayat|Al-Baqarah 2:264]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومثل الذين ينفقون - 2-265#Teks ayat|Al-Baqarah 2:265]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أيود أحدكم أن - 2-266#Teks ayat|Al-Baqarah 2:266]"
 cssclasses:
   - arabic-note
 ---
@@ -222,6 +225,38 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 3:172:8](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A172%3A8%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-264#Teks ayat|Al-Baqarah 2:264]]
+  - Bentuk ayat: `فَأَصَابَهُ`
+  - Makna pada ayat: kemudian menimpanya
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular (form IV) perfect verb ; PRON – 3rd person masculine singular object pronoun ; الفاء استئنافية ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (partikel fa prefiks), `هُ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular (form IV) perfect verb ; PRON – 3rd person masculine singular object pronoun ; الفاء استئنافية ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 2:264:24](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A264%3A24%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومثل الذين ينفقون - 2-265#Teks ayat|Al-Baqarah 2:265]]
+  - Bentuk ayat: `أَصَابَهَا`
+  - Makna pada ayat: menimpanya/menyiramnya
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) perfect verb ; PRON – 3rd person feminine singular object pronoun ; فعل ماض و«ها» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هَا` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; PRON – 3rd person feminine singular object pronoun ; فعل ماض و«ها» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 2:265:14](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A265%3A14%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أيود أحدكم أن - 2-266#Teks ayat|Al-Baqarah 2:266]]
+  - Bentuk ayat: `وَأَصَابَهُ`
+  - Makna pada ayat: dan menimpanya/datang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form IV) perfect verb ; PRON – 3rd person masculine singular object pronoun ; الواو عاطفة ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هُ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form IV) perfect verb ; PRON – 3rd person masculine singular object pronoun ; الواو عاطفة ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 2:266:19](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A266%3A19%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أيود أحدكم أن - 2-266#Teks ayat|Al-Baqarah 2:266]]
+  - Bentuk ayat: `فَأَصَابَهَا`
+  - Makna pada ayat: maka menimpanya
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular (form IV) perfect verb ; PRON – 3rd person feminine singular object pronoun ; الفاء استئنافية ; فعل ماض و«ها» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (partikel fa prefiks), `هَا` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular (form IV) perfect verb ; PRON – 3rd person feminine singular object pronoun ; الفاء استئنافية ; فعل ماض و«ها» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 2:266:24](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A266%3A24%29)
 ## Pertanyaan terbuka
 
 

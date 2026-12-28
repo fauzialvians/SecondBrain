@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/019 Maryam/فحملته فانتبذت به - 19-22#Teks ayat|Maryam 19:22]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/هو الذي خلقكم - 7-189#Teks ayat|Al-A'raf 7:189]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وعلى الذين هادوا - 6-146#Teks ayat|Al-An'am 6:146]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/لا يكلف الله - 2-286#Teks ayat|Al-Baqarah 2:286]"
 cssclasses:
   - arabic-note
 ---
@@ -78,6 +79,14 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 6:146:16](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A146%3A16%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/لا يكلف الله - 2-286#Teks ayat|Al-Baqarah 2:286]]
+  - Bentuk ayat: `حَمَلْتَهُ`
+  - Makna pada ayat: Engkau bebankannya
+  - Fungsi gramatikal: V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 2:286:26](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A286%3A26%29)
 ## Pertanyaan terbuka
 
 ## Tautan

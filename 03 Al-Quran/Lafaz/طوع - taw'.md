@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/ثم استوى إلى - 41-11#Teks ayat|Fussilat 41:11]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/ولله يسجد من - 13-15#Teks ayat|Ar-Ra'd 13:15]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/قل أنفقوا طوعا - 9-53#Teks ayat|At-Tawbah 9:53]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/أفغير دين الله - 3-83#Teks ayat|Ali 'Imran 3:83]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,13 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 9:53:3](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A53%3A3%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/أفغير دين الله - 3-83#Teks ayat|Ali 'Imran 3:83]]
+  - Bentuk ayat: `طَوْعًا`
+  - Makna pada ayat: dengan suka
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 3:83:11](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A83%3A11%29)
 ## Pertanyaan terbuka
 
 ## Tautan

@@ -18,6 +18,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/سماعون للكذب أكالون - 5-42#Teks ayat|Al-Ma'idah 5:42]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ويستفتونك في النساء - 4-127#Teks ayat|An-Nisa 4:127]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-135#Teks ayat|An-Nisa 4:135]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/شهد الله أنه - 3-18#Teks ayat|Ali 'Imran 3:18]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين يكفرون - 3-21#Teks ayat|Ali 'Imran 3:21]"
 cssclasses:
   - arabic-note
 ---
@@ -150,6 +152,22 @@ cssclasses:
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
   - Sumber: [QAC 4:135:6](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A135%3A6%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/شهد الله أنه - 3-18#Teks ayat|Ali 'Imran 3:18]]
+  - Bentuk ayat: `بِالْقِسْطِ ۚ`
+  - Makna pada ayat: dengan keadilan
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 3:18:12](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A18%3A12%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين يكفرون - 3-21#Teks ayat|Ali 'Imran 3:21]]
+  - Bentuk ayat: `بِالْقِسْطِ`
+  - Makna pada ayat: dengan keadilan
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 3:21:13](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A21%3A13%29)
 ## Pertanyaan terbuka
 
 ## Tautan

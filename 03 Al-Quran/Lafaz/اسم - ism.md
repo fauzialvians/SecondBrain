@@ -29,6 +29,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ولا تأكلوا مما - 6-121#Teks ayat|Al-An'am 6:121]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وقالوا هذه أنعام - 6-138#Teks ayat|Al-An'am 6:138]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يسألونك ماذا أحل - 5-4#Teks ayat|Al-Ma'idah 5:4]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/إذ قالت الملائكة - 3-45#Teks ayat|Ali 'Imran 3:45]"
 cssclasses:
   - arabic-note
 ---
@@ -236,6 +237,14 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 5:4:23](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A4%3A23%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إذ قالت الملائكة - 3-45#Teks ayat|Ali 'Imran 3:45]]
+  - Bentuk ayat: `اسْمُهُ`
+  - Makna pada ayat: namanya
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 3:45:10](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A45%3A10%29)
 ## Pertanyaan terbuka
 
 ## Tautan

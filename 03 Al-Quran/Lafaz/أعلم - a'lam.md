@@ -47,6 +47,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن لم يستطع - 4-25#Teks ayat|An-Nisa 4:25]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/والله أعلم بأعدائكم - 4-45#Teks ayat|An-Nisa 4:45]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وليعلم الذين نافقوا - 3-167#Teks ayat|Ali 'Imran 3:167]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/فلما وضعتها قالت - 3-36#Teks ayat|Ali 'Imran 3:36]"
 cssclasses:
   - arabic-note
 ---
@@ -406,6 +407,13 @@ cssclasses:
   - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
   - Sumber: [QAC 3:167:31](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A167%3A31%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فلما وضعتها قالت - 3-36#Teks ayat|Ali 'Imran 3:36]]
+  - Bentuk ayat: `أَعْلَمُ`
+  - Makna pada ayat: lebih mengetahui
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 3:36:9](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A36%3A9%29)
 ## Pertanyaan terbuka
 
 ## Tautan

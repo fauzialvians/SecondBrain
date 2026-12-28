@@ -14,6 +14,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يومئذ يود الذين - 4-42#Teks ayat|An-Nisa 4:42]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ودوا لو تكفرون - 4-89#Teks ayat|An-Nisa 4:89]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/وإذا كنت فيهم - 4-102#Teks ayat|An-Nisa 4:102]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/يوم تجد كل - 3-30#Teks ayat|Ali 'Imran 3:30]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ودت طائفة من - 3-69#Teks ayat|Ali 'Imran 3:69]"
 cssclasses:
   - arabic-note
 ---
@@ -108,6 +110,20 @@ cssclasses:
   - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
   - Sumber: [QAC 4:102:31](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A102%3A31%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/يوم تجد كل - 3-30#Teks ayat|Ali 'Imran 3:30]]
+  - Bentuk ayat: `لَوْ`
+  - Makna pada ayat: sekiranya
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 3:30:15](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A30%3A15%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ودت طائفة من - 3-69#Teks ayat|Ali 'Imran 3:69]]
+  - Bentuk ayat: `لَوْ`
+  - Makna pada ayat: sekiranya
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 3:69:6](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A69%3A6%29)
 ## Pertanyaan terbuka
 
 

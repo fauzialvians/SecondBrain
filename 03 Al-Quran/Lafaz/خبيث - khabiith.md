@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قل لا يستوي - 5-100#Teks ayat|Al-Ma'idah 5:100]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ما كان الله - 3-179#Teks ayat|Ali 'Imran 3:179]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/وآتوا اليتامى أموالهم - 4-2#Teks ayat|An-Nisa 4:2]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-267#Teks ayat|Al-Baqarah 2:267]"
 cssclasses:
   - arabic-note
 ---
@@ -84,6 +85,13 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine singular noun ; اسم منصوب`
   - Sumber: [QAC 4:2:6](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A2%3A6%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-267#Teks ayat|Al-Baqarah 2:267]]
+  - Bentuk ayat: `الْخَبِيثَ`
+  - Makna pada ayat: yang buruk-buruk
+  - Fungsi gramatikal: N – accusative masculine singular noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine singular noun ; اسم منصوب`
+  - Sumber: [QAC 2:267:16](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A267%3A16%29)
 ## Pertanyaan terbuka
 
 ## Tautan

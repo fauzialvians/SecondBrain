@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/أولا يرون أنهم - 9-126#Teks ayat|At-Tawbah 9:126]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-28#Teks ayat|At-Tawbah 9:28]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/إنما النسيء زيادة - 9-37#Teks ayat|At-Tawbah 9:37]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أو كالذي مر - 2-259#Teks ayat|Al-Baqarah 2:259]"
 cssclasses:
   - arabic-note
 ---
@@ -86,6 +87,20 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 9:37:13](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A37%3A13%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أو كالذي مر - 2-259#Teks ayat|Al-Baqarah 2:259]]
+  - Bentuk ayat: `عَامٍ`
+  - Makna pada ayat: tahun
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 2:259:20](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A259%3A20%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أو كالذي مر - 2-259#Teks ayat|Al-Baqarah 2:259]]
+  - Bentuk ayat: `عَامٍ`
+  - Makna pada ayat: tahun
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 2:259:36](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A259%3A36%29)
 ## Pertanyaan terbuka
 
 ## Tautan

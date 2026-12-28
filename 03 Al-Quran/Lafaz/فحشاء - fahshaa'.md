@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/إن الله يأمر - 16-90#Teks ayat|An-Nahl 16:90]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/ولقد همت به - 12-24#Teks ayat|Yusuf 12:24]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإذا فعلوا فاحشة - 7-28#Teks ayat|Al-A'raf 7:28]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الشيطان يعدكم الفقر - 2-268#Teks ayat|Al-Baqarah 2:268]"
 cssclasses:
   - arabic-note
 ---
@@ -77,6 +78,14 @@ cssclasses:
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine singular noun ; جار ومجرور`
   - Sumber: [QAC 7:28:16](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A28%3A16%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الشيطان يعدكم الفقر - 2-268#Teks ayat|Al-Baqarah 2:268]]
+  - Bentuk ayat: `بِالْفَحْشَاءِ ۖ`
+  - Makna pada ayat: dengan berbuat kejahatan
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine singular noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine singular noun ; جار ومجرور`
+  - Sumber: [QAC 2:268:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A268%3A5%29)
 ## Pertanyaan terbuka
 
 ## Tautan

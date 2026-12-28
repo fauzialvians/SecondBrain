@@ -25,6 +25,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قل تعالوا أتل - 6-151#Teks ayat|Al-An'am 6:151]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين كفروا - 3-116#Teks ayat|Ali 'Imran 3:116]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يوصيكم الله في - 4-11#Teks ayat|An-Nisa 4:11]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين كفروا - 3-10#Teks ayat|Ali 'Imran 3:10]"
 cssclasses:
   - arabic-note
 ---
@@ -231,6 +232,14 @@ cssclasses:
   - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 4:11:4](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A11%3A4%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين كفروا - 3-10#Teks ayat|Ali 'Imran 3:10]]
+  - Bentuk ayat: `أَوْلَادُهُم`
+  - Makna pada ayat: anak-anak mereka
+  - Fungsi gramatikal: N – nominative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُم` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – nominative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 3:10:9](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A10%3A9%29)
 ## Pertanyaan terbuka
 
 ## Tautan

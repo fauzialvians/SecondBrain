@@ -19,6 +19,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-136#Teks ayat|An-Nisa 4:136]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ما كان الله - 3-179#Teks ayat|Ali 'Imran 3:179]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ربنا إننا سمعنا - 3-193#Teks ayat|Ali 'Imran 3:193]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/وقالت طائفة من - 3-72#Teks ayat|Ali 'Imran 3:72]"
 cssclasses:
   - arabic-note
 ---
@@ -159,6 +160,13 @@ cssclasses:
   - Morfologi QAC: `V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 3:193:8](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A193%3A8%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وقالت طائفة من - 3-72#Teks ayat|Ali 'Imran 3:72]]
+  - Bentuk ayat: `آمِنُوا`
+  - Makna pada ayat: berimanlah kamu
+  - Fungsi gramatikal: V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 3:72:6](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A72%3A6%29)
 ## Pertanyaan terbuka
 
 ## Tautan

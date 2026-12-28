@@ -36,6 +36,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/يا أيها الذين آمنوا - 3-118#Teks ayat|Ali 'Imran 3:118]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ها أنتم أولاء تحبونهم - 3-119#Teks ayat|Ali 'Imran 3:119]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ثم أنزل عليكم - 3-154#Teks ayat|Ali 'Imran 3:154]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/قل إن تخفوا - 3-29#Teks ayat|Ali 'Imran 3:29]"
 cssclasses:
   - arabic-note
 ---
@@ -338,6 +339,14 @@ cssclasses:
   - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
   - Sumber: [QAC 3:154:75](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A154%3A75%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قل إن تخفوا - 3-29#Teks ayat|Ali 'Imran 3:29]]
+  - Bentuk ayat: `صُدُورِكُمْ`
+  - Makna pada ayat: dadamu/hatimu
+  - Fungsi gramatikal: N – genitive masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 3:29:6](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A29%3A6%29)
 ## Pertanyaan terbuka
 
 ## Tautan

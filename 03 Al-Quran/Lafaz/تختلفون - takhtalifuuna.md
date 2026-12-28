@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ولا تكونوا كالتي - 16-92#Teks ayat|An-Nahl 16:92]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قل أغير الله - 6-164#Teks ayat|Al-An'am 6:164]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وأنزلنا إليك الكتاب - 5-48#Teks ayat|Al-Ma'idah 5:48]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/إذ قال الله - 3-55#Teks ayat|Ali 'Imran 3:55]"
 cssclasses:
   - arabic-note
 ---
@@ -77,6 +78,13 @@ cssclasses:
   - Morfologi QAC: `V – 2nd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 5:48:51](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A48%3A51%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إذ قال الله - 3-55#Teks ayat|Ali 'Imran 3:55]]
+  - Bentuk ayat: `تَخْتَلِفُونَ`
+  - Makna pada ayat: kamu perselisihkan
+  - Fungsi gramatikal: V – 2nd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 2nd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 3:55:30](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A55%3A30%29)
 ## Pertanyaan terbuka
 
 ## Tautan

@@ -33,6 +33,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وكتبنا عليهم فيها - 5-45#Teks ayat|Al-Ma'idah 5:45]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/فمن افترى على - 3-94#Teks ayat|Ali 'Imran 3:94]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ليس لك من - 3-128#Teks ayat|Ali 'Imran 3:128]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-254#Teks ayat|Al-Baqarah 2:254]"
 cssclasses:
   - arabic-note
 ---
@@ -281,6 +282,13 @@ cssclasses:
   - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
   - Sumber: [QAC 3:128:12](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A128%3A12%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-254#Teks ayat|Al-Baqarah 2:254]]
+  - Bentuk ayat: `الظَّالِمُونَ`
+  - Makna pada ayat: orang-orang yang dzalim
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 2:254:21](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A254%3A21%29)
 ## Pertanyaan terbuka
 
 

@@ -20,6 +20,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال له صاحبه - 18-37#Teks ayat|Al-Kahf 18:37]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/يتوارى من القوم - 16-59#Teks ayat|An-Nahl 16:59]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/وإن تعجب فعجب - 13-5#Teks ayat|Ar-Ra'd 13:5]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-264#Teks ayat|Al-Baqarah 2:264]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن مثل عيسى - 3-59#Teks ayat|Ali 'Imran 3:59]"
 cssclasses:
   - arabic-note
 ---
@@ -168,6 +170,20 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine indefinite noun → Dust ; اسم منصوب`
   - Sumber: [QAC 13:5:7](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A5%3A7%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-264#Teks ayat|Al-Baqarah 2:264]]
+  - Bentuk ayat: `تُرَابٌ`
+  - Makna pada ayat: tanah/debu
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 2:264:23](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A264%3A23%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن مثل عيسى - 3-59#Teks ayat|Ali 'Imran 3:59]]
+  - Bentuk ayat: `تُرَابٍ`
+  - Makna pada ayat: tanah
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 3:59:10](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A59%3A10%29)
 ## Pertanyaan terbuka
 
 ## Tautan

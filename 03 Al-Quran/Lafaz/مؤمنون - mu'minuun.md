@@ -37,6 +37,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/كنتم خير أمة - 3-110#Teks ayat|Ali 'Imran 3:110]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/إذ همت طائفتان - 3-122#Teks ayat|Ali 'Imran 3:122]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/إن ينصركم الله - 3-160#Teks ayat|Ali 'Imran 3:160]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/آمن الرسول بما - 2-285#Teks ayat|Al-Baqarah 2:285]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/لا يتخذ المؤمنون - 3-28#Teks ayat|Ali 'Imran 3:28]"
 cssclasses:
   - arabic-note
 ---
@@ -323,6 +325,21 @@ cssclasses:
   - Morfologi QAC: `N – nominative masculine plural (form IV) active participle ; اسم مرفوع`
   - Sumber: [QAC 3:160:18](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A160%3A18%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/آمن الرسول بما - 2-285#Teks ayat|Al-Baqarah 2:285]]
+  - Bentuk ayat: `وَالْمُؤْمِنُونَ ۚ`
+  - Makna pada ayat: dan orang-orang mukmin
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural (form IV) active participle ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural (form IV) active participle ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 2:285:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A285%3A8%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/لا يتخذ المؤمنون - 3-28#Teks ayat|Ali 'Imran 3:28]]
+  - Bentuk ayat: `الْمُؤْمِنُونَ`
+  - Makna pada ayat: orang-orang mukmin
+  - Fungsi gramatikal: N – nominative masculine plural (form IV) active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural (form IV) active participle ; اسم مرفوع`
+  - Sumber: [QAC 3:28:3](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A28%3A3%29)
 ## Pertanyaan terbuka
 
 ## Tautan

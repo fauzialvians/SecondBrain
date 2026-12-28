@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "mereka mengusir"
 occurrences:
   - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها الذين آمنوا - 60-1#Teks ayat|Al-Mumtahanah 60:1]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الله ولي الذين - 2-257#Teks ayat|Al-Baqarah 2:257]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,14 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 60:1:18](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A1%3A18%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الله ولي الذين - 2-257#Teks ayat|Al-Baqarah 2:257]]
+  - Bentuk ayat: `يُخْرِجُونَهُم`
+  - Makna pada ayat: mengeluarkan mereka
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُم` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 2:257:14](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A257%3A14%29)
 ## Pertanyaan terbuka
 
 

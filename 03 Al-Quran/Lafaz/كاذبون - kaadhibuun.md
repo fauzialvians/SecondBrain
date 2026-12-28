@@ -30,6 +30,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/عفا الله عنك - 9-43#Teks ayat|At-Tawbah 9:43]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال الملأ الذين - 7-66#Teks ayat|Al-A'raf 7:66]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/بل بدا لهم - 6-28#Teks ayat|Al-An'am 6:28]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/فمن حاجك فيه - 3-61#Teks ayat|Ali 'Imran 3:61]"
 cssclasses:
   - arabic-note
 ---
@@ -263,6 +264,13 @@ cssclasses:
   - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine plural active participle ; اللام لام التوكيد ; اسم مرفوع`
   - Sumber: [QAC 6:28:16](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A28%3A16%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فمن حاجك فيه - 3-61#Teks ayat|Ali 'Imran 3:61]]
+  - Bentuk ayat: `الْكَاذِبِينَ`
+  - Makna pada ayat: orang-orang yang berdusta
+  - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 3:61:25](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A61%3A25%29)
 ## Pertanyaan terbuka
 
 

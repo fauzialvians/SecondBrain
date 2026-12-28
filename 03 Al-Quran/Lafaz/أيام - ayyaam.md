@@ -24,6 +24,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/إن ربكم الله - 7-54#Teks ayat|Al-A'raf 7:54]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لا يؤاخذكم الله - 5-89#Teks ayat|Al-Ma'idah 5:89]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/إن يمسسكم قرح - 3-140#Teks ayat|Ali 'Imran 3:140]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ذلك بأنهم قالوا - 3-24#Teks ayat|Ali 'Imran 3:24]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/قال رب اجعل - 3-41#Teks ayat|Ali 'Imran 3:41]"
 cssclasses:
   - arabic-note
 ---
@@ -203,6 +205,20 @@ cssclasses:
   - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
   - Sumber: [QAC 3:140:10](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A140%3A10%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ذلك بأنهم قالوا - 3-24#Teks ayat|Ali 'Imran 3:24]]
+  - Bentuk ayat: `أَيَّامًا`
+  - Makna pada ayat: beberapa hari
+  - Fungsi gramatikal: T – accusative feminine plural indefinite time adverb ; ظرف زمان منصوب
+  - Morfologi QAC: `T – accusative feminine plural indefinite time adverb ; ظرف زمان منصوب`
+  - Sumber: [QAC 3:24:8](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A24%3A8%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قال رب اجعل - 3-41#Teks ayat|Ali 'Imran 3:41]]
+  - Bentuk ayat: `أَيَّامٍ`
+  - Makna pada ayat: hari
+  - Fungsi gramatikal: N – genitive masculine plural indefinite noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 3:41:12](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A41%3A12%29)
 ## Pertanyaan terbuka
 
 

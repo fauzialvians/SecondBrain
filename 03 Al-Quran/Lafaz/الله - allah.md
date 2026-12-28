@@ -1583,6 +1583,93 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/إنما التوبة على - 4-17#Teks ayat|An-Nisa 4:17]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-19#Teks ayat|An-Nisa 4:19]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/حرمت عليكم أمهاتكم - 4-23#Teks ayat|An-Nisa 4:23]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/تلك الرسل فضلنا - 2-253#Teks ayat|Al-Baqarah 2:253]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الله لا إله - 2-255#Teks ayat|Al-Baqarah 2:255]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/لا إكراه في - 2-256#Teks ayat|Al-Baqarah 2:256]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الله ولي الذين - 2-257#Teks ayat|Al-Baqarah 2:257]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تر إلى - 2-258#Teks ayat|Al-Baqarah 2:258]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أو كالذي مر - 2-259#Teks ayat|Al-Baqarah 2:259]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال إبراهيم - 2-260#Teks ayat|Al-Baqarah 2:260]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/مثل الذين ينفقون - 2-261#Teks ayat|Al-Baqarah 2:261]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الذين ينفقون أموالهم - 2-262#Teks ayat|Al-Baqarah 2:262]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قول معروف ومغفرة - 2-263#Teks ayat|Al-Baqarah 2:263]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-264#Teks ayat|Al-Baqarah 2:264]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومثل الذين ينفقون - 2-265#Teks ayat|Al-Baqarah 2:265]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أيود أحدكم أن - 2-266#Teks ayat|Al-Baqarah 2:266]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-267#Teks ayat|Al-Baqarah 2:267]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الشيطان يعدكم الفقر - 2-268#Teks ayat|Al-Baqarah 2:268]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وما أنفقتم من - 2-270#Teks ayat|Al-Baqarah 2:270]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن تبدوا الصدقات - 2-271#Teks ayat|Al-Baqarah 2:271]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ليس عليك هداهم - 2-272#Teks ayat|Al-Baqarah 2:272]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/للفقراء الذين أحصروا - 2-273#Teks ayat|Al-Baqarah 2:273]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الذين يأكلون الربا - 2-275#Teks ayat|Al-Baqarah 2:275]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يمحق الله الربا - 2-276#Teks ayat|Al-Baqarah 2:276]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-278#Teks ayat|Al-Baqarah 2:278]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فإن لم تفعلوا - 2-279#Teks ayat|Al-Baqarah 2:279]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/واتقوا يوما ترجعون - 2-281#Teks ayat|Al-Baqarah 2:281]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-282#Teks ayat|Al-Baqarah 2:282]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإن كنتم على - 2-283#Teks ayat|Al-Baqarah 2:283]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/لله ما في السماوات - 2-284#Teks ayat|Al-Baqarah 2:284]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/آمن الرسول بما - 2-285#Teks ayat|Al-Baqarah 2:285]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/لا يكلف الله - 2-286#Teks ayat|Al-Baqarah 2:286]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/الله لا إله - 3-2#Teks ayat|Ali 'Imran 3:2]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/من قبل هدى - 3-4#Teks ayat|Ali 'Imran 3:4]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن الله لا - 3-5#Teks ayat|Ali 'Imran 3:5]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/هو الذي أنزل - 3-7#Teks ayat|Ali 'Imran 3:7]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ربنا إنك جامع - 3-9#Teks ayat|Ali 'Imran 3:9]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين كفروا - 3-10#Teks ayat|Ali 'Imran 3:10]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/كدأب آل فرعون - 3-11#Teks ayat|Ali 'Imran 3:11]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/قد كان لكم - 3-13#Teks ayat|Ali 'Imran 3:13]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/زين للناس حب - 3-14#Teks ayat|Ali 'Imran 3:14]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/قل أؤنبئكم بخير - 3-15#Teks ayat|Ali 'Imran 3:15]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/شهد الله أنه - 3-18#Teks ayat|Ali 'Imran 3:18]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن الدين عند - 3-19#Teks ayat|Ali 'Imran 3:19]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/فإن حاجوك فقل - 3-20#Teks ayat|Ali 'Imran 3:20]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين يكفرون - 3-21#Teks ayat|Ali 'Imran 3:21]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ألم تر إلى - 3-23#Teks ayat|Ali 'Imran 3:23]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/لا يتخذ المؤمنون - 3-28#Teks ayat|Ali 'Imran 3:28]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/قل إن تخفوا - 3-29#Teks ayat|Ali 'Imran 3:29]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/يوم تجد كل - 3-30#Teks ayat|Ali 'Imran 3:30]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/قل إن كنتم - 3-31#Teks ayat|Ali 'Imran 3:31]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/قل أطيعوا الله - 3-32#Teks ayat|Ali 'Imran 3:32]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن الله اصطفى - 3-33#Teks ayat|Ali 'Imran 3:33]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ذرية بعضها من - 3-34#Teks ayat|Ali 'Imran 3:34]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/فلما وضعتها قالت - 3-36#Teks ayat|Ali 'Imran 3:36]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/فتقبلها ربها بقبول - 3-37#Teks ayat|Ali 'Imran 3:37]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/فنادته الملائكة وهو - 3-39#Teks ayat|Ali 'Imran 3:39]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/قال رب أنى - 3-40#Teks ayat|Ali 'Imran 3:40]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/وإذ قالت الملائكة - 3-42#Teks ayat|Ali 'Imran 3:42]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/إذ قالت الملائكة - 3-45#Teks ayat|Ali 'Imran 3:45]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/قالت رب أنى - 3-47#Teks ayat|Ali 'Imran 3:47]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ورسولا إلى بني - 3-49#Teks ayat|Ali 'Imran 3:49]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ومصدقا لما بين - 3-50#Teks ayat|Ali 'Imran 3:50]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن الله ربي - 3-51#Teks ayat|Ali 'Imran 3:51]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/فلما أحس عيسى - 3-52#Teks ayat|Ali 'Imran 3:52]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ومكروا ومكر الله - 3-54#Teks ayat|Ali 'Imran 3:54]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/إذ قال الله - 3-55#Teks ayat|Ali 'Imran 3:55]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/وأما الذين آمنوا - 3-57#Teks ayat|Ali 'Imran 3:57]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن مثل عيسى - 3-59#Teks ayat|Ali 'Imran 3:59]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/فمن حاجك فيه - 3-61#Teks ayat|Ali 'Imran 3:61]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن هذا لهو - 3-62#Teks ayat|Ali 'Imran 3:62]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/فإن تولوا فإن - 3-63#Teks ayat|Ali 'Imran 3:63]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/قل يا أهل الكتاب - 3-64#Teks ayat|Ali 'Imran 3:64]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ها أنتم هؤلاء حاججتم - 3-66#Teks ayat|Ali 'Imran 3:66]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن أولى الناس - 3-68#Teks ayat|Ali 'Imran 3:68]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/يا أهل الكتاب لم - 3-70#Teks ayat|Ali 'Imran 3:70]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ولا تؤمنوا إلا - 3-73#Teks ayat|Ali 'Imran 3:73]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/يختص برحمته من - 3-74#Teks ayat|Ali 'Imran 3:74]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ومن أهل الكتاب - 3-75#Teks ayat|Ali 'Imran 3:75]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/بلى من أوفى - 3-76#Teks ayat|Ali 'Imran 3:76]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين يشترون - 3-77#Teks ayat|Ali 'Imran 3:77]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/وإن منهم لفريقا - 3-78#Teks ayat|Ali 'Imran 3:78]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ما كان لبشر - 3-79#Teks ayat|Ali 'Imran 3:79]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/وإذ أخذ الله - 3-81#Teks ayat|Ali 'Imran 3:81]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/أفغير دين الله - 3-83#Teks ayat|Ali 'Imran 3:83]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/قل آمنا بالله - 3-84#Teks ayat|Ali 'Imran 3:84]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/كيف يهدي الله - 3-86#Teks ayat|Ali 'Imran 3:86]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/أولئك جزاؤهم أن - 3-87#Teks ayat|Ali 'Imran 3:87]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/إلا الذين تابوا - 3-89#Teks ayat|Ali 'Imran 3:89]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/لن تنالوا البر - 3-92#Teks ayat|Ali 'Imran 3:92]"
 cssclasses:
   - arabic-note
 ---
@@ -18237,6 +18324,1024 @@ cssclasses:
   - Morfologi QAC: `PN – accusative proper noun → Allah ; لفظ الجلالة منصوب`
   - Sumber: [QAC 4:23:51](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A23%3A51%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/تلك الرسل فضلنا - 2-253#Teks ayat|Al-Baqarah 2:253]]
+  - Bentuk ayat: `اللَّهُ ۖ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 2:253:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A253%3A10%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/تلك الرسل فضلنا - 2-253#Teks ayat|Al-Baqarah 2:253]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 2:253:24](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A253%3A24%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/تلك الرسل فضلنا - 2-253#Teks ayat|Al-Baqarah 2:253]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 2:253:45](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A253%3A45%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/تلك الرسل فضلنا - 2-253#Teks ayat|Al-Baqarah 2:253]]
+  - Bentuk ayat: `اللَّهَ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – accusative proper noun → Allah ; لفظ الجلالة منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Allah ; لفظ الجلالة منصوب`
+  - Sumber: [QAC 2:253:49](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A253%3A49%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الله لا إله - 2-255#Teks ayat|Al-Baqarah 2:255]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 2:255:1](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A255%3A1%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/لا إكراه في - 2-256#Teks ayat|Al-Baqarah 2:256]]
+  - Bentuk ayat: `بِاللَّهِ`
+  - Makna pada ayat: kepada Allah
+  - Fungsi gramatikal: P – prefixed preposition bi ; PN – genitive proper noun → Allah ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PN – genitive proper noun → Allah ; جار ومجرور`
+  - Sumber: [QAC 2:256:14](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A256%3A14%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/لا إكراه في - 2-256#Teks ayat|Al-Baqarah 2:256]]
+  - Bentuk ayat: `وَاللَّهُ`
+  - Makna pada ayat: dan Allah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; PN – nominative proper noun → Allah ; الواو استئنافية ; لفظ الجلالة مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; PN – nominative proper noun → Allah ; الواو استئنافية ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 2:256:22](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A256%3A22%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الله ولي الذين - 2-257#Teks ayat|Al-Baqarah 2:257]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 2:257:1](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A257%3A1%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تر إلى - 2-258#Teks ayat|Al-Baqarah 2:258]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 2:258:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A258%3A11%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تر إلى - 2-258#Teks ayat|Al-Baqarah 2:258]]
+  - Bentuk ayat: `اللَّهَ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – accusative proper noun → Allah ; لفظ الجلالة منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Allah ; لفظ الجلالة منصوب`
+  - Sumber: [QAC 2:258:27](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A258%3A27%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تر إلى - 2-258#Teks ayat|Al-Baqarah 2:258]]
+  - Bentuk ayat: `وَاللَّهُ`
+  - Makna pada ayat: dan Allah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; PN – nominative proper noun → Allah ; الواو استئنافية ; لفظ الجلالة مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; PN – nominative proper noun → Allah ; الواو استئنافية ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 2:258:39](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A258%3A39%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أو كالذي مر - 2-259#Teks ayat|Al-Baqarah 2:259]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 2:259:14](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A259%3A14%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أو كالذي مر - 2-259#Teks ayat|Al-Baqarah 2:259]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 2:259:18](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A259%3A18%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أو كالذي مر - 2-259#Teks ayat|Al-Baqarah 2:259]]
+  - Bentuk ayat: `اللَّهَ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – accusative proper noun → Allah ; لفظ الجلالة منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Allah ; لفظ الجلالة منصوب`
+  - Sumber: [QAC 2:259:63](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A259%3A63%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال إبراهيم - 2-260#Teks ayat|Al-Baqarah 2:260]]
+  - Bentuk ayat: `اللَّهَ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – accusative proper noun → Allah ; لفظ الجلالة منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Allah ; لفظ الجلالة منصوب`
+  - Sumber: [QAC 2:260:37](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A260%3A37%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/مثل الذين ينفقون - 2-261#Teks ayat|Al-Baqarah 2:261]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 2:261:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A261%3A7%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/مثل الذين ينفقون - 2-261#Teks ayat|Al-Baqarah 2:261]]
+  - Bentuk ayat: `وَاللَّهُ`
+  - Makna pada ayat: dan Allah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; PN – nominative proper noun → Allah ; الواو استئنافية ; لفظ الجلالة مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; PN – nominative proper noun → Allah ; الواو استئنافية ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 2:261:18](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A261%3A18%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/مثل الذين ينفقون - 2-261#Teks ayat|Al-Baqarah 2:261]]
+  - Bentuk ayat: `وَاللَّهُ`
+  - Makna pada ayat: dan Allah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; PN – nominative proper noun → Allah ; الواو استئنافية ; لفظ الجلالة مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; PN – nominative proper noun → Allah ; الواو استئنافية ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 2:261:22](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A261%3A22%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الذين ينفقون أموالهم - 2-262#Teks ayat|Al-Baqarah 2:262]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 2:262:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A262%3A6%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قول معروف ومغفرة - 2-263#Teks ayat|Al-Baqarah 2:263]]
+  - Bentuk ayat: `وَاللَّهُ`
+  - Makna pada ayat: dan Allah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; PN – nominative proper noun → Allah ; الواو استئنافية ; لفظ الجلالة مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; PN – nominative proper noun → Allah ; الواو استئنافية ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 2:263:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A263%3A9%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-264#Teks ayat|Al-Baqarah 2:264]]
+  - Bentuk ayat: `بِاللَّهِ`
+  - Makna pada ayat: kepada Allah
+  - Fungsi gramatikal: P – prefixed preposition bi ; PN – genitive proper noun → Allah ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PN – genitive proper noun → Allah ; جار ومجرور`
+  - Sumber: [QAC 2:264:16](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A264%3A16%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-264#Teks ayat|Al-Baqarah 2:264]]
+  - Bentuk ayat: `وَاللَّهُ`
+  - Makna pada ayat: dan Allah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; PN – nominative proper noun → Allah ; الواو استئنافية ; لفظ الجلالة مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; PN – nominative proper noun → Allah ; الواو استئنافية ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 2:264:34](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A264%3A34%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومثل الذين ينفقون - 2-265#Teks ayat|Al-Baqarah 2:265]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 2:265:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A265%3A7%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومثل الذين ينفقون - 2-265#Teks ayat|Al-Baqarah 2:265]]
+  - Bentuk ayat: `وَاللَّهُ`
+  - Makna pada ayat: dan Allah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; PN – nominative proper noun → Allah ; الواو استئنافية ; لفظ الجلالة مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; PN – nominative proper noun → Allah ; الواو استئنافية ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 2:265:24](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A265%3A24%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أيود أحدكم أن - 2-266#Teks ayat|Al-Baqarah 2:266]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 2:266:31](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A266%3A31%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-267#Teks ayat|Al-Baqarah 2:267]]
+  - Bentuk ayat: `اللَّهَ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – accusative proper noun → Allah ; لفظ الجلالة منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Allah ; لفظ الجلالة منصوب`
+  - Sumber: [QAC 2:267:27](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A267%3A27%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الشيطان يعدكم الفقر - 2-268#Teks ayat|Al-Baqarah 2:268]]
+  - Bentuk ayat: `وَاللَّهُ`
+  - Makna pada ayat: dan Allah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – nominative proper noun → Allah ; الواو عاطفة ; لفظ الجلالة مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – nominative proper noun → Allah ; الواو عاطفة ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 2:268:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A268%3A6%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الشيطان يعدكم الفقر - 2-268#Teks ayat|Al-Baqarah 2:268]]
+  - Bentuk ayat: `وَاللَّهُ`
+  - Makna pada ayat: dan Allah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; PN – nominative proper noun → Allah ; الواو استئنافية ; لفظ الجلالة مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; PN – nominative proper noun → Allah ; الواو استئنافية ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 2:268:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A268%3A11%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وما أنفقتم من - 2-270#Teks ayat|Al-Baqarah 2:270]]
+  - Bentuk ayat: `اللَّهَ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – accusative proper noun → Allah ; لفظ الجلالة منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Allah ; لفظ الجلالة منصوب`
+  - Sumber: [QAC 2:270:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A270%3A10%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إن تبدوا الصدقات - 2-271#Teks ayat|Al-Baqarah 2:271]]
+  - Bentuk ayat: `وَاللَّهُ`
+  - Makna pada ayat: dan Allah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – nominative proper noun → Allah ; الواو عاطفة ; لفظ الجلالة مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – nominative proper noun → Allah ; الواو عاطفة ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 2:271:17](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A271%3A17%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ليس عليك هداهم - 2-272#Teks ayat|Al-Baqarah 2:272]]
+  - Bentuk ayat: `اللَّهَ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – accusative proper noun → Allah ; لفظ الجلالة منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Allah ; لفظ الجلالة منصوب`
+  - Sumber: [QAC 2:272:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A272%3A5%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ليس عليك هداهم - 2-272#Teks ayat|Al-Baqarah 2:272]]
+  - Bentuk ayat: `اللَّهِ ۚ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 2:272:19](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A272%3A19%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/للفقراء الذين أحصروا - 2-273#Teks ayat|Al-Baqarah 2:273]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 2:273:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A273%3A6%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/للفقراء الذين أحصروا - 2-273#Teks ayat|Al-Baqarah 2:273]]
+  - Bentuk ayat: `اللَّهَ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – accusative proper noun → Allah ; لفظ الجلالة منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Allah ; لفظ الجلالة منصوب`
+  - Sumber: [QAC 2:273:28](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A273%3A28%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الذين يأكلون الربا - 2-275#Teks ayat|Al-Baqarah 2:275]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 2:275:22](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A275%3A22%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الذين يأكلون الربا - 2-275#Teks ayat|Al-Baqarah 2:275]]
+  - Bentuk ayat: `اللَّهِ ۖ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 2:275:37](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A275%3A37%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يمحق الله الربا - 2-276#Teks ayat|Al-Baqarah 2:276]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 2:276:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A276%3A2%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يمحق الله الربا - 2-276#Teks ayat|Al-Baqarah 2:276]]
+  - Bentuk ayat: `وَاللَّهُ`
+  - Makna pada ayat: dan Allah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; PN – nominative proper noun → Allah ; الواو استئنافية ; لفظ الجلالة مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; PN – nominative proper noun → Allah ; الواو استئنافية ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 2:276:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A276%3A6%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-278#Teks ayat|Al-Baqarah 2:278]]
+  - Bentuk ayat: `اللَّهَ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – accusative proper noun → Allah ; لفظ الجلالة منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Allah ; لفظ الجلالة منصوب`
+  - Sumber: [QAC 2:278:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A278%3A5%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فإن لم تفعلوا - 2-279#Teks ayat|Al-Baqarah 2:279]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 2:279:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A279%3A7%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/واتقوا يوما ترجعون - 2-281#Teks ayat|Al-Baqarah 2:281]]
+  - Bentuk ayat: `اللَّهِ ۖ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 2:281:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A281%3A6%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-282#Teks ayat|Al-Baqarah 2:282]]
+  - Bentuk ayat: `اللَّهُ ۚ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 2:282:22](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A282%3A22%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-282#Teks ayat|Al-Baqarah 2:282]]
+  - Bentuk ayat: `اللَّهَ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – accusative proper noun → Allah ; لفظ الجلالة منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Allah ; لفظ الجلالة منصوب`
+  - Sumber: [QAC 2:282:29](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A282%3A29%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-282#Teks ayat|Al-Baqarah 2:282]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 2:282:90](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A282%3A90%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-282#Teks ayat|Al-Baqarah 2:282]]
+  - Bentuk ayat: `اللَّهَ ۖ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – accusative proper noun → Allah ; لفظ الجلالة منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Allah ; لفظ الجلالة منصوب`
+  - Sumber: [QAC 2:282:122](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A282%3A122%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-282#Teks ayat|Al-Baqarah 2:282]]
+  - Bentuk ayat: `اللَّهُ ۗ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 2:282:124](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A282%3A124%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-282#Teks ayat|Al-Baqarah 2:282]]
+  - Bentuk ayat: `وَاللَّهُ`
+  - Makna pada ayat: dan Allah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – nominative proper noun → Allah ; الواو عاطفة ; لفظ الجلالة مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – nominative proper noun → Allah ; الواو عاطفة ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 2:282:125](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A282%3A125%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإن كنتم على - 2-283#Teks ayat|Al-Baqarah 2:283]]
+  - Bentuk ayat: `اللَّهَ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – accusative proper noun → Allah ; لفظ الجلالة منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Allah ; لفظ الجلالة منصوب`
+  - Sumber: [QAC 2:283:19](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A283%3A19%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإن كنتم على - 2-283#Teks ayat|Al-Baqarah 2:283]]
+  - Bentuk ayat: `وَاللَّهُ`
+  - Makna pada ayat: dan Allah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; PN – nominative proper noun → Allah ; الواو استئنافية ; لفظ الجلالة مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; PN – nominative proper noun → Allah ; الواو استئنافية ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 2:283:29](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A283%3A29%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/لله ما في السماوات - 2-284#Teks ayat|Al-Baqarah 2:284]]
+  - Bentuk ayat: `لِّلَّهِ`
+  - Makna pada ayat: milik Allah
+  - Fungsi gramatikal: P – prefixed preposition lām ; PN – genitive proper noun → Allah ; جار ومجرور
+  - Imbuhan: `لِّ` (imbuhan prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PN – genitive proper noun → Allah ; جار ومجرور`
+  - Sumber: [QAC 2:284:1](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A284%3A1%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/لله ما في السماوات - 2-284#Teks ayat|Al-Baqarah 2:284]]
+  - Bentuk ayat: `اللَّهُ ۖ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 2:284:17](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A284%3A17%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/لله ما في السماوات - 2-284#Teks ayat|Al-Baqarah 2:284]]
+  - Bentuk ayat: `وَاللَّهُ`
+  - Makna pada ayat: dan Allah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; PN – nominative proper noun → Allah ; الواو استئنافية ; لفظ الجلالة مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; PN – nominative proper noun → Allah ; الواو استئنافية ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 2:284:24](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A284%3A24%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/آمن الرسول بما - 2-285#Teks ayat|Al-Baqarah 2:285]]
+  - Bentuk ayat: `بِاللَّهِ`
+  - Makna pada ayat: kepada Allah
+  - Fungsi gramatikal: P – prefixed preposition bi ; PN – genitive proper noun → Allah ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PN – genitive proper noun → Allah ; جار ومجرور`
+  - Sumber: [QAC 2:285:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A285%3A11%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/لا يكلف الله - 2-286#Teks ayat|Al-Baqarah 2:286]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 2:286:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A286%3A3%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/الله لا إله - 3-2#Teks ayat|Ali 'Imran 3:2]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 3:2:1](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A2%3A1%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/من قبل هدى - 3-4#Teks ayat|Ali 'Imran 3:4]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 3:4:11](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A4%3A11%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/من قبل هدى - 3-4#Teks ayat|Ali 'Imran 3:4]]
+  - Bentuk ayat: `وَاللَّهُ`
+  - Makna pada ayat: dan Allah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; PN – nominative proper noun → Allah ; الواو استئنافية ; لفظ الجلالة مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; PN – nominative proper noun → Allah ; الواو استئنافية ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 3:4:15](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A4%3A15%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن الله لا - 3-5#Teks ayat|Ali 'Imran 3:5]]
+  - Bentuk ayat: `اللَّهَ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – accusative proper noun → Allah ; لفظ الجلالة منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Allah ; لفظ الجلالة منصوب`
+  - Sumber: [QAC 3:5:2](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A5%3A2%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/هو الذي أنزل - 3-7#Teks ayat|Ali 'Imran 3:7]]
+  - Bentuk ayat: `اللَّهُ ۗ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 3:7:31](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A7%3A31%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ربنا إنك جامع - 3-9#Teks ayat|Ali 'Imran 3:9]]
+  - Bentuk ayat: `اللَّهَ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – accusative proper noun → Allah ; لفظ الجلالة منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Allah ; لفظ الجلالة منصوب`
+  - Sumber: [QAC 3:9:10](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A9%3A10%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين كفروا - 3-10#Teks ayat|Ali 'Imran 3:10]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 3:10:11](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A10%3A11%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/كدأب آل فرعون - 3-11#Teks ayat|Ali 'Imran 3:11]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 3:11:10](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A11%3A10%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/كدأب آل فرعون - 3-11#Teks ayat|Ali 'Imran 3:11]]
+  - Bentuk ayat: `وَاللَّهُ`
+  - Makna pada ayat: dan Allah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; PN – nominative proper noun → Allah ; الواو استئنافية ; لفظ الجلالة مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; PN – nominative proper noun → Allah ; الواو استئنافية ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 3:11:12](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A11%3A12%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قد كان لكم - 3-13#Teks ayat|Ali 'Imran 3:13]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 3:13:12](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A13%3A12%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قد كان لكم - 3-13#Teks ayat|Ali 'Imran 3:13]]
+  - Bentuk ayat: `وَاللَّهُ`
+  - Makna pada ayat: dan Allah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; PN – nominative proper noun → Allah ; الواو استئنافية ; لفظ الجلالة مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; PN – nominative proper noun → Allah ; الواو استئنافية ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 3:13:19](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A13%3A19%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/زين للناس حب - 3-14#Teks ayat|Ali 'Imran 3:14]]
+  - Bentuk ayat: `وَاللَّهُ`
+  - Makna pada ayat: dan Allah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; PN – nominative proper noun → Allah ; الواو استئنافية ; لفظ الجلالة مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; PN – nominative proper noun → Allah ; الواو استئنافية ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 3:14:21](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A14%3A21%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قل أؤنبئكم بخير - 3-15#Teks ayat|Ali 'Imran 3:15]]
+  - Bentuk ayat: `اللَّهِ ۗ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 3:15:21](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A15%3A21%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قل أؤنبئكم بخير - 3-15#Teks ayat|Ali 'Imran 3:15]]
+  - Bentuk ayat: `وَاللَّهُ`
+  - Makna pada ayat: dan Allah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; PN – nominative proper noun → Allah ; الواو استئنافية ; لفظ الجلالة مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; PN – nominative proper noun → Allah ; الواو استئنافية ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 3:15:22](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A15%3A22%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/شهد الله أنه - 3-18#Teks ayat|Ali 'Imran 3:18]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 3:18:2](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A18%3A2%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن الدين عند - 3-19#Teks ayat|Ali 'Imran 3:19]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 3:19:4](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A19%3A4%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن الدين عند - 3-19#Teks ayat|Ali 'Imran 3:19]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 3:19:22](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A19%3A22%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن الدين عند - 3-19#Teks ayat|Ali 'Imran 3:19]]
+  - Bentuk ayat: `اللَّهَ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – accusative proper noun → Allah ; لفظ الجلالة منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Allah ; لفظ الجلالة منصوب`
+  - Sumber: [QAC 3:19:24](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A19%3A24%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فإن حاجوك فقل - 3-20#Teks ayat|Ali 'Imran 3:20]]
+  - Bentuk ayat: `وَاللَّهُ`
+  - Makna pada ayat: dan Allah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; PN – nominative proper noun → Allah ; الواو استئنافية ; لفظ الجلالة مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; PN – nominative proper noun → Allah ; الواو استئنافية ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 3:20:24](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A20%3A24%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين يكفرون - 3-21#Teks ayat|Ali 'Imran 3:21]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 3:21:5](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A21%3A5%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ألم تر إلى - 3-23#Teks ayat|Ali 'Imran 3:23]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 3:23:12](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A23%3A12%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/لا يتخذ المؤمنون - 3-28#Teks ayat|Ali 'Imran 3:28]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 3:28:14](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A28%3A14%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/لا يتخذ المؤمنون - 3-28#Teks ayat|Ali 'Imran 3:28]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 3:28:23](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A28%3A23%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/لا يتخذ المؤمنون - 3-28#Teks ayat|Ali 'Imran 3:28]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 3:28:26](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A28%3A26%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قل إن تخفوا - 3-29#Teks ayat|Ali 'Imran 3:29]]
+  - Bentuk ayat: `اللَّهُ ۗ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 3:29:10](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A29%3A10%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قل إن تخفوا - 3-29#Teks ayat|Ali 'Imran 3:29]]
+  - Bentuk ayat: `وَاللَّهُ`
+  - Makna pada ayat: dan Allah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; PN – nominative proper noun → Allah ; الواو استئنافية ; لفظ الجلالة مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; PN – nominative proper noun → Allah ; الواو استئنافية ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 3:29:18](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A29%3A18%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/يوم تجد كل - 3-30#Teks ayat|Ali 'Imran 3:30]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 3:30:22](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A30%3A22%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/يوم تجد كل - 3-30#Teks ayat|Ali 'Imran 3:30]]
+  - Bentuk ayat: `وَاللَّهُ`
+  - Makna pada ayat: dan Allah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; PN – nominative proper noun → Allah ; الواو استئنافية ; لفظ الجلالة مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; PN – nominative proper noun → Allah ; الواو استئنافية ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 3:30:24](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A30%3A24%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قل إن كنتم - 3-31#Teks ayat|Ali 'Imran 3:31]]
+  - Bentuk ayat: `اللَّهَ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – accusative proper noun → Allah ; لفظ الجلالة منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Allah ; لفظ الجلالة منصوب`
+  - Sumber: [QAC 3:31:5](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A31%3A5%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قل إن كنتم - 3-31#Teks ayat|Ali 'Imran 3:31]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 3:31:8](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A31%3A8%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قل إن كنتم - 3-31#Teks ayat|Ali 'Imran 3:31]]
+  - Bentuk ayat: `وَاللَّهُ`
+  - Makna pada ayat: dan Allah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; PN – nominative proper noun → Allah ; الواو استئنافية ; لفظ الجلالة مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; PN – nominative proper noun → Allah ; الواو استئنافية ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 3:31:12](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A31%3A12%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قل أطيعوا الله - 3-32#Teks ayat|Ali 'Imran 3:32]]
+  - Bentuk ayat: `اللَّهَ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – accusative proper noun → Allah ; لفظ الجلالة منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Allah ; لفظ الجلالة منصوب`
+  - Sumber: [QAC 3:32:3](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A32%3A3%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قل أطيعوا الله - 3-32#Teks ayat|Ali 'Imran 3:32]]
+  - Bentuk ayat: `اللَّهَ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – accusative proper noun → Allah ; لفظ الجلالة منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Allah ; لفظ الجلالة منصوب`
+  - Sumber: [QAC 3:32:8](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A32%3A8%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن الله اصطفى - 3-33#Teks ayat|Ali 'Imran 3:33]]
+  - Bentuk ayat: `اللَّهَ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – accusative proper noun → Allah ; لفظ الجلالة منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Allah ; لفظ الجلالة منصوب`
+  - Sumber: [QAC 3:33:2](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A33%3A2%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ذرية بعضها من - 3-34#Teks ayat|Ali 'Imran 3:34]]
+  - Bentuk ayat: `وَاللَّهُ`
+  - Makna pada ayat: dan Allah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; PN – nominative proper noun → Allah ; الواو استئنافية ; لفظ الجلالة مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; PN – nominative proper noun → Allah ; الواو استئنافية ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 3:34:5](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A34%3A5%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فلما وضعتها قالت - 3-36#Teks ayat|Ali 'Imran 3:36]]
+  - Bentuk ayat: `وَاللَّهُ`
+  - Makna pada ayat: dan Allah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; PN – nominative proper noun → Allah ; الواو استئنافية ; لفظ الجلالة مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; PN – nominative proper noun → Allah ; الواو استئنافية ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 3:36:8](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A36%3A8%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فتقبلها ربها بقبول - 3-37#Teks ayat|Ali 'Imran 3:37]]
+  - Bentuk ayat: `اللَّهِ ۖ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 3:37:27](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A37%3A27%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فتقبلها ربها بقبول - 3-37#Teks ayat|Ali 'Imran 3:37]]
+  - Bentuk ayat: `اللَّهَ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – accusative proper noun → Allah ; لفظ الجلالة منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Allah ; لفظ الجلالة منصوب`
+  - Sumber: [QAC 3:37:29](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A37%3A29%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فنادته الملائكة وهو - 3-39#Teks ayat|Ali 'Imran 3:39]]
+  - Bentuk ayat: `اللَّهَ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – accusative proper noun → Allah ; لفظ الجلالة منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Allah ; لفظ الجلالة منصوب`
+  - Sumber: [QAC 3:39:9](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A39%3A9%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فنادته الملائكة وهو - 3-39#Teks ayat|Ali 'Imran 3:39]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 3:39:15](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A39%3A15%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قال رب أنى - 3-40#Teks ayat|Ali 'Imran 3:40]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 3:40:14](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A40%3A14%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وإذ قالت الملائكة - 3-42#Teks ayat|Ali 'Imran 3:42]]
+  - Bentuk ayat: `اللَّهَ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – accusative proper noun → Allah ; لفظ الجلالة منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Allah ; لفظ الجلالة منصوب`
+  - Sumber: [QAC 3:42:6](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A42%3A6%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إذ قالت الملائكة - 3-45#Teks ayat|Ali 'Imran 3:45]]
+  - Bentuk ayat: `اللَّهَ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – accusative proper noun → Allah ; لفظ الجلالة منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Allah ; لفظ الجلالة منصوب`
+  - Sumber: [QAC 3:45:6](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A45%3A6%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قالت رب أنى - 3-47#Teks ayat|Ali 'Imran 3:47]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 3:47:12](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A47%3A12%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ورسولا إلى بني - 3-49#Teks ayat|Ali 'Imran 3:49]]
+  - Bentuk ayat: `اللَّهِ ۖ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 3:49:23](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A49%3A23%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ورسولا إلى بني - 3-49#Teks ayat|Ali 'Imran 3:49]]
+  - Bentuk ayat: `اللَّهِ ۖ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 3:49:30](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A49%3A30%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ومصدقا لما بين - 3-50#Teks ayat|Ali 'Imran 3:50]]
+  - Bentuk ayat: `اللَّهَ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – accusative proper noun → Allah ; لفظ الجلالة منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Allah ; لفظ الجلالة منصوب`
+  - Sumber: [QAC 3:50:18](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A50%3A18%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن الله ربي - 3-51#Teks ayat|Ali 'Imran 3:51]]
+  - Bentuk ayat: `اللَّهَ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – accusative proper noun → Allah ; لفظ الجلالة منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Allah ; لفظ الجلالة منصوب`
+  - Sumber: [QAC 3:51:2](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A51%3A2%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فلما أحس عيسى - 3-52#Teks ayat|Ali 'Imran 3:52]]
+  - Bentuk ayat: `اللَّهِ ۖ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 3:52:10](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A52%3A10%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فلما أحس عيسى - 3-52#Teks ayat|Ali 'Imran 3:52]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 3:52:15](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A52%3A15%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فلما أحس عيسى - 3-52#Teks ayat|Ali 'Imran 3:52]]
+  - Bentuk ayat: `بِاللَّهِ`
+  - Makna pada ayat: kepada Allah
+  - Fungsi gramatikal: P – prefixed preposition bi ; PN – genitive proper noun → Allah ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PN – genitive proper noun → Allah ; جار ومجرور`
+  - Sumber: [QAC 3:52:17](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A52%3A17%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ومكروا ومكر الله - 3-54#Teks ayat|Ali 'Imran 3:54]]
+  - Bentuk ayat: `اللَّهُ ۖ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 3:54:3](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A54%3A3%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ومكروا ومكر الله - 3-54#Teks ayat|Ali 'Imran 3:54]]
+  - Bentuk ayat: `وَاللَّهُ`
+  - Makna pada ayat: dan Allah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; PN – nominative proper noun → Allah ; الواو استئنافية ; لفظ الجلالة مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; PN – nominative proper noun → Allah ; الواو استئنافية ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 3:54:4](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A54%3A4%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إذ قال الله - 3-55#Teks ayat|Ali 'Imran 3:55]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 3:55:3](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A55%3A3%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وأما الذين آمنوا - 3-57#Teks ayat|Ali 'Imran 3:57]]
+  - Bentuk ayat: `وَاللَّهُ`
+  - Makna pada ayat: dan Allah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; PN – nominative proper noun → Allah ; الواو استئنافية ; لفظ الجلالة مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; PN – nominative proper noun → Allah ; الواو استئنافية ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 3:57:8](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A57%3A8%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن مثل عيسى - 3-59#Teks ayat|Ali 'Imran 3:59]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 3:59:5](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A59%3A5%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فمن حاجك فيه - 3-61#Teks ayat|Ali 'Imran 3:61]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 3:61:23](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A61%3A23%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن هذا لهو - 3-62#Teks ayat|Ali 'Imran 3:62]]
+  - Bentuk ayat: `اللَّهُ ۚ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 3:62:10](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A62%3A10%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن هذا لهو - 3-62#Teks ayat|Ali 'Imran 3:62]]
+  - Bentuk ayat: `اللَّهَ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – accusative proper noun → Allah ; لفظ الجلالة منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Allah ; لفظ الجلالة منصوب`
+  - Sumber: [QAC 3:62:12](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A62%3A12%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فإن تولوا فإن - 3-63#Teks ayat|Ali 'Imran 3:63]]
+  - Bentuk ayat: `اللَّهَ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – accusative proper noun → Allah ; لفظ الجلالة منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Allah ; لفظ الجلالة منصوب`
+  - Sumber: [QAC 3:63:4](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A63%3A4%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قل يا أهل الكتاب - 3-64#Teks ayat|Ali 'Imran 3:64]]
+  - Bentuk ayat: `اللَّهَ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – accusative proper noun → Allah ; لفظ الجلالة منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Allah ; لفظ الجلالة منصوب`
+  - Sumber: [QAC 3:64:13](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A64%3A13%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قل يا أهل الكتاب - 3-64#Teks ayat|Ali 'Imran 3:64]]
+  - Bentuk ayat: `اللَّهِ ۚ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 3:64:25](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A64%3A25%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ها أنتم هؤلاء حاججتم - 3-66#Teks ayat|Ali 'Imran 3:66]]
+  - Bentuk ayat: `وَاللَّهُ`
+  - Makna pada ayat: dan Allah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; PN – nominative proper noun → Allah ; الواو استئنافية ; لفظ الجلالة مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; PN – nominative proper noun → Allah ; الواو استئنافية ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 3:66:15](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A66%3A15%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن أولى الناس - 3-68#Teks ayat|Ali 'Imran 3:68]]
+  - Bentuk ayat: `وَاللَّهُ`
+  - Makna pada ayat: dan Allah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; PN – nominative proper noun → Allah ; الواو استئنافية ; لفظ الجلالة مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; PN – nominative proper noun → Allah ; الواو استئنافية ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 3:68:11](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A68%3A11%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/يا أهل الكتاب لم - 3-70#Teks ayat|Ali 'Imran 3:70]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 3:70:6](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A70%3A6%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ولا تؤمنوا إلا - 3-73#Teks ayat|Ali 'Imran 3:73]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 3:73:11](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A73%3A11%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ولا تؤمنوا إلا - 3-73#Teks ayat|Ali 'Imran 3:73]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 3:73:26](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A73%3A26%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ولا تؤمنوا إلا - 3-73#Teks ayat|Ali 'Imran 3:73]]
+  - Bentuk ayat: `وَاللَّهُ`
+  - Makna pada ayat: dan Allah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; PN – nominative proper noun → Allah ; الواو استئنافية ; لفظ الجلالة مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; PN – nominative proper noun → Allah ; الواو استئنافية ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 3:73:30](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A73%3A30%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/يختص برحمته من - 3-74#Teks ayat|Ali 'Imran 3:74]]
+  - Bentuk ayat: `وَاللَّهُ`
+  - Makna pada ayat: dan Allah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; PN – nominative proper noun → Allah ; الواو استئنافية ; لفظ الجلالة مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; PN – nominative proper noun → Allah ; الواو استئنافية ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 3:74:5](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A74%3A5%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ومن أهل الكتاب - 3-75#Teks ayat|Ali 'Imran 3:75]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 3:75:33](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A75%3A33%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/بلى من أوفى - 3-76#Teks ayat|Ali 'Imran 3:76]]
+  - Bentuk ayat: `اللَّهَ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – accusative proper noun → Allah ; لفظ الجلالة منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Allah ; لفظ الجلالة منصوب`
+  - Sumber: [QAC 3:76:7](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A76%3A7%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين يشترون - 3-77#Teks ayat|Ali 'Imran 3:77]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 3:77:5](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A77%3A5%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين يشترون - 3-77#Teks ayat|Ali 'Imran 3:77]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 3:77:17](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A77%3A17%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وإن منهم لفريقا - 3-78#Teks ayat|Ali 'Imran 3:78]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 3:78:18](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A78%3A18%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وإن منهم لفريقا - 3-78#Teks ayat|Ali 'Imran 3:78]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 3:78:23](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A78%3A23%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وإن منهم لفريقا - 3-78#Teks ayat|Ali 'Imran 3:78]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 3:78:26](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A78%3A26%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ما كان لبشر - 3-79#Teks ayat|Ali 'Imran 3:79]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 3:79:6](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A79%3A6%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ما كان لبشر - 3-79#Teks ayat|Ali 'Imran 3:79]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 3:79:18](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A79%3A18%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وإذ أخذ الله - 3-81#Teks ayat|Ali 'Imran 3:81]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 3:81:3](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A81%3A3%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/أفغير دين الله - 3-83#Teks ayat|Ali 'Imran 3:83]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 3:83:3](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A83%3A3%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قل آمنا بالله - 3-84#Teks ayat|Ali 'Imran 3:84]]
+  - Bentuk ayat: `بِاللَّهِ`
+  - Makna pada ayat: kepada Allah
+  - Fungsi gramatikal: P – prefixed preposition bi ; PN – genitive proper noun → Allah ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PN – genitive proper noun → Allah ; جار ومجرور`
+  - Sumber: [QAC 3:84:3](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A84%3A3%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/كيف يهدي الله - 3-86#Teks ayat|Ali 'Imran 3:86]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 3:86:3](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A86%3A3%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/كيف يهدي الله - 3-86#Teks ayat|Ali 'Imran 3:86]]
+  - Bentuk ayat: `وَاللَّهُ`
+  - Makna pada ayat: dan Allah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; PN – nominative proper noun → Allah ; الواو استئنافية ; لفظ الجلالة مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; PN – nominative proper noun → Allah ; الواو استئنافية ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 3:86:14](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A86%3A14%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/أولئك جزاؤهم أن - 3-87#Teks ayat|Ali 'Imran 3:87]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 3:87:6](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A87%3A6%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إلا الذين تابوا - 3-89#Teks ayat|Ali 'Imran 3:89]]
+  - Bentuk ayat: `اللَّهَ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – accusative proper noun → Allah ; لفظ الجلالة منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Allah ; لفظ الجلالة منصوب`
+  - Sumber: [QAC 3:89:9](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A89%3A9%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/لن تنالوا البر - 3-92#Teks ayat|Ali 'Imran 3:92]]
+  - Bentuk ayat: `اللَّهَ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – accusative proper noun → Allah ; لفظ الجلالة منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Allah ; لفظ الجلالة منصوب`
+  - Sumber: [QAC 3:92:13](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A92%3A13%29)
 ## Pertanyaan terbuka
 
 ## Tautan

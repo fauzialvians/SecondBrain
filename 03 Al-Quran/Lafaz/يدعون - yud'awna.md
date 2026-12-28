@@ -7,6 +7,7 @@ meaning: "mereka di seru/di panggil"
 occurrences:
   - "[[03 Al-Quran/Ayat/068 Al-Qalam/يوم يكشف عن - 68-42#Teks ayat|Al-Qalam 68:42]]"
   - "[[03 Al-Quran/Ayat/068 Al-Qalam/خاشعة أبصارهم ترهقهم - 68-43#Teks ayat|Al-Qalam 68:43]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ألم تر إلى - 3-23#Teks ayat|Ali 'Imran 3:23]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,13 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
   - Sumber: [QAC 68:43:7](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A43%3A7%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ألم تر إلى - 3-23#Teks ayat|Ali 'Imran 3:23]]
+  - Bentuk ayat: `يُدْعَوْنَ`
+  - Makna pada ayat: mereka diseru
+  - Fungsi gramatikal: V – 3rd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل
+  - Morfologi QAC: `V – 3rd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
+  - Sumber: [QAC 3:23:9](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A23%3A9%29)
 ## Pertanyaan terbuka
 
 

@@ -18,6 +18,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/واذكر ربك في - 7-205#Teks ayat|Al-A'raf 7:205]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/إنا أنزلنا إليك - 4-105#Teks ayat|An-Nisa 4:105]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ولولا فضل الله - 4-113#Teks ayat|An-Nisa 4:113]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/الحق من ربك - 3-60#Teks ayat|Ali 'Imran 3:60]"
 cssclasses:
   - arabic-note
 ---
@@ -139,6 +140,13 @@ cssclasses:
   - Morfologi QAC: `V – 2nd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
   - Sumber: [QAC 4:113:27](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A113%3A27%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/الحق من ربك - 3-60#Teks ayat|Ali 'Imran 3:60]]
+  - Bentuk ayat: `تَكُن`
+  - Makna pada ayat: kamu termasuk
+  - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 2nd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 3:60:5](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A60%3A5%29)
 ## Pertanyaan terbuka
 
 - QAC menandai `تَكُن` (4:105:13) sebagai orang ketiga feminin, sedangkan gloss dan terjemahan Kemenag memaknainya orang kedua. Perlu dibandingkan dengan rujukan i‘rab.

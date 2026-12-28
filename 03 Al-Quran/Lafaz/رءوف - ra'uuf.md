@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/أو يأخذهم على - 16-47#Teks ayat|An-Nahl 16:47]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/لقد تاب الله - 9-117#Teks ayat|At-Tawbah 9:117]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/لقد جاءكم رسول - 9-128#Teks ayat|At-Tawbah 9:128]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/يوم تجد كل - 3-30#Teks ayat|Ali 'Imran 3:30]"
 cssclasses:
   - arabic-note
 ---
@@ -109,6 +110,13 @@ cssclasses:
   - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
   - Sumber: [QAC 9:128:13](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A128%3A13%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/يوم تجد كل - 3-30#Teks ayat|Ali 'Imran 3:30]]
+  - Bentuk ayat: `رَءُوفٌ`
+  - Makna pada ayat: Maha Penyayang
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 3:30:25](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A30%3A25%29)
 ## Pertanyaan terbuka
 
 

@@ -7,6 +7,7 @@ meaning: "riya"
 occurrences:
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/ولا تكونوا كالذين - 8-47#Teks ayat|Al-Anfal 8:47]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/والذين ينفقون أموالهم - 4-38#Teks ayat|An-Nisa 4:38]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-264#Teks ayat|Al-Baqarah 2:264]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,13 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine (form III) verbal noun ; اسم منصوب`
   - Sumber: [QAC 4:38:4](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A38%3A4%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-264#Teks ayat|Al-Baqarah 2:264]]
+  - Bentuk ayat: `رِئَاءَ`
+  - Makna pada ayat: riya (ingin dilihat)
+  - Fungsi gramatikal: N – accusative masculine (form III) verbal noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine (form III) verbal noun ; اسم منصوب`
+  - Sumber: [QAC 2:264:12](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A264%3A12%29)
 ## Pertanyaan terbuka
 
 ## Tautan

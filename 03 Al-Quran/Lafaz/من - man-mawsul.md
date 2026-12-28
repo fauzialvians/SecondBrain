@@ -470,6 +470,20 @@ occurrences:
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/أفمن اتبع رضوان - 3-162#Teks ayat|Ali 'Imran 3:162]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ما كان الله - 3-179#Teks ayat|Ali 'Imran 3:179]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وإن من أهل - 3-199#Teks ayat|Ali 'Imran 3:199]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/تلك الرسل فضلنا - 2-253#Teks ayat|Al-Baqarah 2:253]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/مثل الذين ينفقون - 2-261#Teks ayat|Al-Baqarah 2:261]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يؤتي الحكمة من - 2-269#Teks ayat|Al-Baqarah 2:269]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ليس عليك هداهم - 2-272#Teks ayat|Al-Baqarah 2:272]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/لله ما في السماوات - 2-284#Teks ayat|Al-Baqarah 2:284]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/قد كان لكم - 3-13#Teks ayat|Ali 'Imran 3:13]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/فإن حاجوك فقل - 3-20#Teks ayat|Ali 'Imran 3:20]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/قل اللهم مالك - 3-26#Teks ayat|Ali 'Imran 3:26]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/تولج الليل في - 3-27#Teks ayat|Ali 'Imran 3:27]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/فتقبلها ربها بقبول - 3-37#Teks ayat|Ali 'Imran 3:37]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ولا تؤمنوا إلا - 3-73#Teks ayat|Ali 'Imran 3:73]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/يختص برحمته من - 3-74#Teks ayat|Ali 'Imran 3:74]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ومن أهل الكتاب - 3-75#Teks ayat|Ali 'Imran 3:75]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/أفغير دين الله - 3-83#Teks ayat|Ali 'Imran 3:83]"
 cssclasses:
   - arabic-note
 ---
@@ -4679,6 +4693,157 @@ cssclasses:
   - Morfologi QAC: `EMPH – emphatic prefix lām ; REL – relative pronoun ; اللام لام التوكيد ; اسم موصول`
   - Sumber: [QAC 3:199:5](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A199%3A5%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/تلك الرسل فضلنا - 2-253#Teks ayat|Al-Baqarah 2:253]]
+  - Bentuk ayat: `مَّن`
+  - Makna pada ayat: orang
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 2:253:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A253%3A8%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/تلك الرسل فضلنا - 2-253#Teks ayat|Al-Baqarah 2:253]]
+  - Bentuk ayat: `مَّنْ`
+  - Makna pada ayat: orang
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 2:253:38](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A253%3A38%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/تلك الرسل فضلنا - 2-253#Teks ayat|Al-Baqarah 2:253]]
+  - Bentuk ayat: `مَّن`
+  - Makna pada ayat: orang
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 2:253:41](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A253%3A41%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/مثل الذين ينفقون - 2-261#Teks ayat|Al-Baqarah 2:261]]
+  - Bentuk ayat: `لِمَن`
+  - Makna pada ayat: bagi siapa yang
+  - Fungsi gramatikal: P – prefixed preposition lām ; REL – relative pronoun ; جار ومجرور
+  - Imbuhan: `لِ` (imbuhan prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; REL – relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:261:20](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A261%3A20%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يؤتي الحكمة من - 2-269#Teks ayat|Al-Baqarah 2:269]]
+  - Bentuk ayat: `مَن`
+  - Makna pada ayat: siapa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 2:269:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A269%3A3%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ليس عليك هداهم - 2-272#Teks ayat|Al-Baqarah 2:272]]
+  - Bentuk ayat: `مَن`
+  - Makna pada ayat: orang/siapa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 2:272:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A272%3A7%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/لله ما في السماوات - 2-284#Teks ayat|Al-Baqarah 2:284]]
+  - Bentuk ayat: `لِمَن`
+  - Makna pada ayat: kepada siapa
+  - Fungsi gramatikal: P – prefixed preposition lām ; REL – relative pronoun ; جار ومجرور
+  - Imbuhan: `لِ` (imbuhan prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; REL – relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:284:19](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A284%3A19%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/لله ما في السماوات - 2-284#Teks ayat|Al-Baqarah 2:284]]
+  - Bentuk ayat: `مَن`
+  - Makna pada ayat: siapa/orang
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 2:284:22](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A284%3A22%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قد كان لكم - 3-13#Teks ayat|Ali 'Imran 3:13]]
+  - Bentuk ayat: `مَن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 3:13:22](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A13%3A22%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فإن حاجوك فقل - 3-20#Teks ayat|Ali 'Imran 3:20]]
+  - Bentuk ayat: `وَمَنِ`
+  - Makna pada ayat: dan orang yang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 3:20:7](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A20%3A7%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قل اللهم مالك - 3-26#Teks ayat|Ali 'Imran 3:26]]
+  - Bentuk ayat: `مَن`
+  - Makna pada ayat: orang
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 3:26:7](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A26%3A7%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قل اللهم مالك - 3-26#Teks ayat|Ali 'Imran 3:26]]
+  - Bentuk ayat: `مَن`
+  - Makna pada ayat: orang
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 3:26:14](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A26%3A14%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قل اللهم مالك - 3-26#Teks ayat|Ali 'Imran 3:26]]
+  - Bentuk ayat: `مَن`
+  - Makna pada ayat: orang
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 3:26:17](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A26%3A17%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/تولج الليل في - 3-27#Teks ayat|Ali 'Imran 3:27]]
+  - Bentuk ayat: `مَن`
+  - Makna pada ayat: orang
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 3:27:18](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A27%3A18%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فتقبلها ربها بقبول - 3-37#Teks ayat|Ali 'Imran 3:37]]
+  - Bentuk ayat: `مَن`
+  - Makna pada ayat: dari siapa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 3:37:31](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A37%3A31%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ولا تؤمنوا إلا - 3-73#Teks ayat|Ali 'Imran 3:73]]
+  - Bentuk ayat: `لِمَن`
+  - Makna pada ayat: kepada orang
+  - Fungsi gramatikal: P – prefixed preposition lām ; REL – relative pronoun ; جار ومجرور
+  - Imbuhan: `لِ` (imbuhan prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; REL – relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 3:73:4](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A73%3A4%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ولا تؤمنوا إلا - 3-73#Teks ayat|Ali 'Imran 3:73]]
+  - Bentuk ayat: `مَن`
+  - Makna pada ayat: siapa/orang
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 3:73:28](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A73%3A28%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/يختص برحمته من - 3-74#Teks ayat|Ali 'Imran 3:74]]
+  - Bentuk ayat: `مَن`
+  - Makna pada ayat: siapa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 3:74:3](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A74%3A3%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ومن أهل الكتاب - 3-75#Teks ayat|Ali 'Imran 3:75]]
+  - Bentuk ayat: `مَنْ`
+  - Makna pada ayat: orang
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 3:75:4](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A75%3A4%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ومن أهل الكتاب - 3-75#Teks ayat|Ali 'Imran 3:75]]
+  - Bentuk ayat: `مَّنْ`
+  - Makna pada ayat: orang
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 3:75:11](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A75%3A11%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/أفغير دين الله - 3-83#Teks ayat|Ali 'Imran 3:83]]
+  - Bentuk ayat: `مَن`
+  - Makna pada ayat: orang/segala apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 3:83:7](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A83%3A7%29)
 ## Pertanyaan terbuka
 
 - QAC menandai `لِّمَنِ` (23:84:2) sebagai REL (mawshul), sedangkan gloss Quran.com dan terjemahan Kemenag memaknainya pertanyaan “siapakah”. Perlu dibandingkan dengan rujukan i‘rab.

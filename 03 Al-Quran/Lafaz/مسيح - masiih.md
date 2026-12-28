@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لقد كفر الذين - 5-17#Teks ayat|Al-Ma'idah 5:17]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لقد كفر الذين - 5-72#Teks ayat|Al-Ma'idah 5:72]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ما المسيح ابن - 5-75#Teks ayat|Al-Ma'idah 5:75]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/إذ قالت الملائكة - 3-45#Teks ayat|Ali 'Imran 3:45]"
 cssclasses:
   - arabic-note
 ---
@@ -120,6 +121,13 @@ cssclasses:
   - Morfologi QAC: `PN – nominative proper noun → Messiah ; اسم علم مرفوع`
   - Sumber: [QAC 5:75:2](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A75%3A2%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إذ قالت الملائكة - 3-45#Teks ayat|Ali 'Imran 3:45]]
+  - Bentuk ayat: `الْمَسِيحُ`
+  - Makna pada ayat: Al Masih
+  - Fungsi gramatikal: PN – nominative proper noun → Messiah ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Messiah ; اسم علم مرفوع`
+  - Sumber: [QAC 3:45:11](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A45%3A11%29)
 ## Pertanyaan terbuka
 
 ## Tautan

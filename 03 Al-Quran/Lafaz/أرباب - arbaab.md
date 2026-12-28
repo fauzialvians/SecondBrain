@@ -7,6 +7,8 @@ meaning: "tuhan-tuhan"
 occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/يا صاحبي السجن أأرباب - 12-39#Teks ayat|Yusuf 12:39]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/اتخذوا أحبارهم ورهبانهم - 9-31#Teks ayat|At-Tawbah 9:31]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/قل يا أهل الكتاب - 3-64#Teks ayat|Ali 'Imran 3:64]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ولا يأمركم أن - 3-80#Teks ayat|Ali 'Imran 3:80]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +53,20 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine plural indefinite noun ; اسم منصوب`
   - Sumber: [QAC 9:31:4](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A31%3A4%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قل يا أهل الكتاب - 3-64#Teks ayat|Ali 'Imran 3:64]]
+  - Bentuk ayat: `أَرْبَابًا`
+  - Makna pada ayat: Tuhan
+  - Fungsi gramatikal: N – accusative masculine plural indefinite noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 3:64:22](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A64%3A22%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ولا يأمركم أن - 3-80#Teks ayat|Ali 'Imran 3:80]]
+  - Bentuk ayat: `أَرْبَابًا ۗ`
+  - Makna pada ayat: (sebagai) Tuhan
+  - Fungsi gramatikal: N – accusative masculine plural indefinite noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 3:80:7](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A80%3A7%29)
 ## Pertanyaan terbuka
 
 ## Tautan

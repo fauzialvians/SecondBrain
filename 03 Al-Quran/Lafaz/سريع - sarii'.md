@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي جعلكم - 6-165#Teks ayat|Al-An'am 6:165]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يسألونك ماذا أحل - 5-4#Teks ayat|Al-Ma'idah 5:4]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وإن من أهل - 3-199#Teks ayat|Ali 'Imran 3:199]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن الدين عند - 3-19#Teks ayat|Ali 'Imran 3:19]"
 cssclasses:
   - arabic-note
 ---
@@ -98,6 +99,13 @@ cssclasses:
   - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
   - Sumber: [QAC 3:199:29](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A199%3A29%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن الدين عند - 3-19#Teks ayat|Ali 'Imran 3:19]]
+  - Bentuk ayat: `سَرِيعُ`
+  - Makna pada ayat: sangat cepat
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 3:19:25](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A19%3A25%29)
 ## Pertanyaan terbuka
 
 ## Tautan

@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kamu mengakui/bersaksi"
 occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قل أي شيء - 6-19#Teks ayat|Al-An'am 6:19]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/يا أهل الكتاب لم - 3-70#Teks ayat|Ali 'Imran 3:70]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,13 @@ cssclasses:
   - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; اللام لام التوكيد ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 6:19:20](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A19%3A20%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/يا أهل الكتاب لم - 3-70#Teks ayat|Ali 'Imran 3:70]]
+  - Bentuk ayat: `تَشْهَدُونَ`
+  - Makna pada ayat: (kamu) menyaksikan
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 3:70:8](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A70%3A8%29)
 ## Pertanyaan terbuka
 
 ## Tautan

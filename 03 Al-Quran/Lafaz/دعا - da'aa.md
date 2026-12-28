@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/أمن يجيب المضطر - 27-62#Teks ayat|An-Naml 27:62]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/وإذا مس الإنسان - 10-12#Teks ayat|Yunus 10:12]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/يا أيها الذين آمنوا - 8-24#Teks ayat|Al-Anfal 8:24]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/هنالك دعا زكريا - 3-38#Teks ayat|Ali 'Imran 3:38]"
 cssclasses:
   - arabic-note
 ---
@@ -117,6 +118,13 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 8:24:8](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A24%3A8%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/هنالك دعا زكريا - 3-38#Teks ayat|Ali 'Imran 3:38]]
+  - Bentuk ayat: `دَعَا`
+  - Makna pada ayat: berdoa
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 3:38:2](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A38%3A2%29)
 ## Pertanyaan terbuka
 
 ## Tautan

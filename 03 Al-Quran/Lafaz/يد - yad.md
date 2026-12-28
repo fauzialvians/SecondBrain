@@ -46,6 +46,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وقفينا على آثارهم - 5-46#Teks ayat|Al-Ma'idah 5:46]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وأنزلنا إليك الكتاب - 5-48#Teks ayat|Al-Ma'idah 5:48]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وقالت اليهود يد - 5-64#Teks ayat|Al-Ma'idah 5:64]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/نزل عليك الكتاب - 3-3#Teks ayat|Ali 'Imran 3:3]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/قل اللهم مالك - 3-26#Teks ayat|Ali 'Imran 3:26]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ومصدقا لما بين - 3-50#Teks ayat|Ali 'Imran 3:50]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ولا تؤمنوا إلا - 3-73#Teks ayat|Ali 'Imran 3:73]"
 cssclasses:
   - arabic-note
 ---
@@ -449,6 +453,38 @@ cssclasses:
   - Morfologi QAC: `N – nominative feminine dual noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 5:64:12](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A64%3A12%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/نزل عليك الكتاب - 3-3#Teks ayat|Ali 'Imran 3:3]]
+  - Bentuk ayat: `يَدَيْهِ`
+  - Makna pada ayat: dua tangannya
+  - Fungsi gramatikal: N – genitive feminine dual noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – genitive feminine dual noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 3:3:8](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A3%3A8%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قل اللهم مالك - 3-26#Teks ayat|Ali 'Imran 3:26]]
+  - Bentuk ayat: `بِيَدِكَ`
+  - Makna pada ayat: dengan tangan Engkau
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine singular noun ; PRON – 2nd person masculine singular possessive pronoun ; جار ومجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِ` (huruf jar prefiks), `كَ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine singular noun ; PRON – 2nd person masculine singular possessive pronoun ; جار ومجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 3:26:19](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A26%3A19%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ومصدقا لما بين - 3-50#Teks ayat|Ali 'Imran 3:50]]
+  - Bentuk ayat: `يَدَيَّ`
+  - Makna pada ayat: tanganku/sebelumku
+  - Fungsi gramatikal: N – genitive feminine dual noun ; PRON – 1st person singular possessive pronoun ; اسم مجرور والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `يَّ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – genitive feminine dual noun ; PRON – 1st person singular possessive pronoun ; اسم مجرور والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 3:50:4](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A50%3A4%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ولا تؤمنوا إلا - 3-73#Teks ayat|Ali 'Imran 3:73]]
+  - Bentuk ayat: `بِيَدِ`
+  - Makna pada ayat: di tangan
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine singular noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine singular noun ; جار ومجرور`
+  - Sumber: [QAC 3:73:25](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A73%3A25%29)
 ## Pertanyaan terbuka
 
 ## Tautan

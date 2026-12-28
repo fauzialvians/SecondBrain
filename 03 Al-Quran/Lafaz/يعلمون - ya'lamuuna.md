@@ -79,6 +79,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي جعل - 6-97#Teks ayat|Al-An'am 6:97]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وكذلك نصرف الآيات - 6-105#Teks ayat|Al-An'am 6:105]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/والذين إذا فعلوا - 3-135#Teks ayat|Ali 'Imran 3:135]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ومن أهل الكتاب - 3-75#Teks ayat|Ali 'Imran 3:75]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/وإن منهم لفريقا - 3-78#Teks ayat|Ali 'Imran 3:78]"
 cssclasses:
   - arabic-note
 ---
@@ -707,6 +709,20 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 3:135:23](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A135%3A23%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ومن أهل الكتاب - 3-75#Teks ayat|Ali 'Imran 3:75]]
+  - Bentuk ayat: `يَعْلَمُونَ`
+  - Makna pada ayat: (mereka) mengetahui
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 3:75:36](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A75%3A36%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وإن منهم لفريقا - 3-78#Teks ayat|Ali 'Imran 3:78]]
+  - Bentuk ayat: `يَعْلَمُونَ`
+  - Makna pada ayat: (mereka) mengetahui
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 3:78:29](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A78%3A29%29)
 ## Pertanyaan terbuka
 
 ## Tautan

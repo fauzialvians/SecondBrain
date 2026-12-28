@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/قال اذهب فمن - 17-63#Teks ayat|Al-Isra 17:63]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/رب إنهن أضللن - 14-36#Teks ayat|Ibrahim 14:36]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال اخرج منها - 7-18#Teks ayat|Al-A'raf 7:18]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ولا تؤمنوا إلا - 3-73#Teks ayat|Ali 'Imran 3:73]"
 cssclasses:
   - arabic-note
 ---
@@ -72,6 +73,13 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 2nd person masculine singular object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 7:18:7](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A18%3A7%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ولا تؤمنوا إلا - 3-73#Teks ayat|Ali 'Imran 3:73]]
+  - Bentuk ayat: `تَبِعَ`
+  - Makna pada ayat: yang mengikuti
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 3:73:5](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A73%3A5%29)
 ## Pertanyaan terbuka
 
 ## Tautan

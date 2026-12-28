@@ -49,6 +49,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/فاستجاب لهم ربهم - 3-195#Teks ayat|Ali 'Imran 3:195]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/لكن الذين اتقوا - 3-198#Teks ayat|Ali 'Imran 3:198]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/تلك حدود الله - 4-13#Teks ayat|An-Nisa 4:13]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أيود أحدكم أن - 2-266#Teks ayat|Al-Baqarah 2:266]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/قل أؤنبئكم بخير - 3-15#Teks ayat|Ali 'Imran 3:15]"
 cssclasses:
   - arabic-note
 ---
@@ -458,6 +460,20 @@ cssclasses:
   - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
   - Sumber: [QAC 4:13:13](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A13%3A13%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أيود أحدكم أن - 2-266#Teks ayat|Al-Baqarah 2:266]]
+  - Bentuk ayat: `الْأَنْهَارُ`
+  - Makna pada ayat: sungai-sungai
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 2:266:13](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A266%3A13%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قل أؤنبئكم بخير - 3-15#Teks ayat|Ali 'Imran 3:15]]
+  - Bentuk ayat: `الْأَنْهَارُ`
+  - Makna pada ayat: sungai-sungai
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 3:15:14](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A15%3A14%29)
 ## Pertanyaan terbuka
 
 ## Tautan

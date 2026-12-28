@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/الآن خفف الله - 8-66#Teks ayat|Al-Anfal 8:66]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/أم حسبتم أن - 3-142#Teks ayat|Ali 'Imran 3:142]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وكأين من نبي - 3-146#Teks ayat|Ali 'Imran 3:146]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/الصابرين والصادقين والقانتين - 3-17#Teks ayat|Ali 'Imran 3:17]"
 cssclasses:
   - arabic-note
 ---
@@ -140,6 +141,13 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
   - Sumber: [QAC 3:146:21](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A146%3A21%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/الصابرين والصادقين والقانتين - 3-17#Teks ayat|Ali 'Imran 3:17]]
+  - Bentuk ayat: `الصَّابِرِينَ`
+  - Makna pada ayat: orang-orang yang sabar
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 3:17:1](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A17%3A1%29)
 ## Pertanyaan terbuka
 
 ## Tautan

@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/إنما مثل الحياة - 10-24#Teks ayat|Yunus 10:24]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/والبلد الطيب يخرج - 7-58#Teks ayat|Al-A'raf 7:58]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي أنزل - 6-99#Teks ayat|Al-An'am 6:99]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/فتقبلها ربها بقبول - 3-37#Teks ayat|Ali 'Imran 3:37]"
 cssclasses:
   - arabic-note
 ---
@@ -105,6 +106,13 @@ cssclasses:
   - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
   - Sumber: [QAC 6:99:9](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A99%3A9%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فتقبلها ربها بقبول - 3-37#Teks ayat|Ali 'Imran 3:37]]
+  - Bentuk ayat: `نَبَاتًا`
+  - Makna pada ayat: dengan pertumbuhan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 3:37:6](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A37%3A6%29)
 ## Pertanyaan terbuka
 
 ## Tautan

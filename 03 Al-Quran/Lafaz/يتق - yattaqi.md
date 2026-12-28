@@ -10,6 +10,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/065 At-Talaq/ذلك أمر الله - 65-5#Teks ayat|At-Talaq 65:5]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/ومن يطع الله - 24-52#Teks ayat|An-Nur 24:52]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/قالوا أإنك لأنت - 12-90#Teks ayat|Yusuf 12:90]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-282#Teks ayat|Al-Baqarah 2:282]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإن كنتم على - 2-283#Teks ayat|Al-Baqarah 2:283]"
 cssclasses:
   - arabic-note
 ---
@@ -75,6 +77,22 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine singular (form VIII) imperfect verb, jussive mood ; فعل مضارع مجزوم`
   - Sumber: [QAC 12:90:16](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A90%3A16%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-282#Teks ayat|Al-Baqarah 2:282]]
+  - Bentuk ayat: `وَلْيَتَّقِ`
+  - Makna pada ayat: dan hendaklah ia bertakwa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; IMPV – prefixed imperative particle lām ; V – 3rd person masculine singular (form VIII) imperfect verb, jussive mood ; الواو عاطفة ; اللام لام الامر ; فعل مضارع مجزوم
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `لْ` (imbuhan prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; IMPV – prefixed imperative particle lām ; V – 3rd person masculine singular (form VIII) imperfect verb, jussive mood ; الواو عاطفة ; اللام لام الامر ; فعل مضارع مجزوم`
+  - Sumber: [QAC 2:282:28](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A282%3A28%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإن كنتم على - 2-283#Teks ayat|Al-Baqarah 2:283]]
+  - Bentuk ayat: `وَلْيَتَّقِ`
+  - Makna pada ayat: maka hendaklah bertakwa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; IMPV – prefixed imperative particle lām ; V – 3rd person masculine singular (form VIII) imperfect verb, jussive mood ; الواو عاطفة ; اللام لام الامر ; فعل مضارع مجزوم
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `لْ` (imbuhan prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; IMPV – prefixed imperative particle lām ; V – 3rd person masculine singular (form VIII) imperfect verb, jussive mood ; الواو عاطفة ; اللام لام الامر ; فعل مضارع مجزوم`
+  - Sumber: [QAC 2:283:18](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A283%3A18%29)
 ## Pertanyaan terbuka
 
 

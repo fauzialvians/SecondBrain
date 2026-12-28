@@ -54,6 +54,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ولو شاء الله - 6-107#Teks ayat|Al-An'am 6:107]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وأنزلنا إليك الكتاب - 5-48#Teks ayat|Al-Ma'idah 5:48]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/إلا الذين يصلون - 4-90#Teks ayat|An-Nisa 4:90]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/تلك الرسل فضلنا - 2-253#Teks ayat|Al-Baqarah 2:253]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الله لا إله - 2-255#Teks ayat|Al-Baqarah 2:255]"
 cssclasses:
   - arabic-note
 ---
@@ -432,6 +434,27 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 4:90:19](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A90%3A19%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/تلك الرسل فضلنا - 2-253#Teks ayat|Al-Baqarah 2:253]]
+  - Bentuk ayat: `شَاءَ`
+  - Makna pada ayat: menghendaki
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 2:253:23](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A253%3A23%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/تلك الرسل فضلنا - 2-253#Teks ayat|Al-Baqarah 2:253]]
+  - Bentuk ayat: `شَاءَ`
+  - Makna pada ayat: menghendaki
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 2:253:44](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A253%3A44%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الله لا إله - 2-255#Teks ayat|Al-Baqarah 2:255]]
+  - Bentuk ayat: `شَاءَ ۚ`
+  - Makna pada ayat: Dia kehendaki
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 2:255:40](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A255%3A40%29)
 ## Pertanyaan terbuka
 
 ## Tautan

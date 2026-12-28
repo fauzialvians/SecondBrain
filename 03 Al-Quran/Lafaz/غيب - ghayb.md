@@ -50,6 +50,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي خلق - 6-73#Teks ayat|Al-An'am 6:73]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/الرجال قوامون على - 4-34#Teks ayat|An-Nisa 4:34]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ما كان الله - 3-179#Teks ayat|Ali 'Imran 3:179]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ذلك من أنباء - 3-44#Teks ayat|Ali 'Imran 3:44]"
 cssclasses:
   - arabic-note
 ---
@@ -442,6 +443,13 @@ cssclasses:
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 3:179:20](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A179%3A20%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ذلك من أنباء - 3-44#Teks ayat|Ali 'Imran 3:44]]
+  - Bentuk ayat: `الْغَيْبِ`
+  - Makna pada ayat: gaib
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 3:44:4](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A44%3A4%29)
 ## Pertanyaan terbuka
 
 ## Tautan

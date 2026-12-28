@@ -28,6 +28,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وزكريا ويحيى وعيسى - 6-85#Teks ayat|Al-An'am 6:85]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن يطع الله - 4-69#Teks ayat|An-Nisa 4:69]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/يؤمنون بالله واليوم - 3-114#Teks ayat|Ali 'Imran 3:114]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/فنادته الملائكة وهو - 3-39#Teks ayat|Ali 'Imran 3:39]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ويكلم الناس في - 3-46#Teks ayat|Ali 'Imran 3:46]"
 cssclasses:
   - arabic-note
 ---
@@ -237,6 +239,20 @@ cssclasses:
   - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
   - Sumber: [QAC 3:114:15](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A114%3A15%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فنادته الملائكة وهو - 3-39#Teks ayat|Ali 'Imran 3:39]]
+  - Bentuk ayat: `الصَّالِحِينَ`
+  - Makna pada ayat: orang-orang yang saleh
+  - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 3:39:20](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A39%3A20%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ويكلم الناس في - 3-46#Teks ayat|Ali 'Imran 3:46]]
+  - Bentuk ayat: `الصَّالِحِينَ`
+  - Makna pada ayat: orang-orang yang saleh
+  - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 3:46:7](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A46%3A7%29)
 ## Pertanyaan terbuka
 
 

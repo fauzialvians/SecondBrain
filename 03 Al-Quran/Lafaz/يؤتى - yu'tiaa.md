@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/062 Al-Jumuah/ذلك فضل الله - 62-4#Teks ayat|Al-Jumu'ah 62:4]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/سابقوا إلى مغفرة - 57-21#Teks ayat|Al-Hadid 57:21]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/لئلا يعلم أهل - 57-29#Teks ayat|Al-Hadid 57:29]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ما كان لبشر - 3-79#Teks ayat|Ali 'Imran 3:79]"
 cssclasses:
   - arabic-note
 ---
@@ -63,6 +64,14 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل مضارع والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 57:29:16](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A29%3A16%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ما كان لبشر - 3-79#Teks ayat|Ali 'Imran 3:79]]
+  - Bentuk ayat: `يُؤْتِيَهُ`
+  - Makna pada ayat: memberikannya
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb, subjunctive mood ; PRON – 3rd person masculine singular object pronoun ; فعل مضارع منصوب والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb, subjunctive mood ; PRON – 3rd person masculine singular object pronoun ; فعل مضارع منصوب والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 3:79:5](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A79%3A5%29)
 ## Pertanyaan terbuka
 
 ## Tautan

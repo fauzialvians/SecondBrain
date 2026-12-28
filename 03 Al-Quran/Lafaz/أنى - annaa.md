@@ -27,6 +27,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/بديع السماوات والأرض - 6-101#Teks ayat|Al-An'am 6:101]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ما المسيح ابن - 5-75#Teks ayat|Al-Ma'idah 5:75]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/أولما أصابتكم مصيبة - 3-165#Teks ayat|Ali 'Imran 3:165]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أو كالذي مر - 2-259#Teks ayat|Al-Baqarah 2:259]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/فتقبلها ربها بقبول - 3-37#Teks ayat|Ali 'Imran 3:37]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/قال رب أنى - 3-40#Teks ayat|Ali 'Imran 3:40]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/قالت رب أنى - 3-47#Teks ayat|Ali 'Imran 3:47]"
 cssclasses:
   - arabic-note
 ---
@@ -222,6 +226,34 @@ cssclasses:
   - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
   - Sumber: [QAC 3:165:8](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A165%3A8%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أو كالذي مر - 2-259#Teks ayat|Al-Baqarah 2:259]]
+  - Bentuk ayat: `أَنَّىٰ`
+  - Makna pada ayat: bagaimana
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 2:259:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A259%3A11%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فتقبلها ربها بقبول - 3-37#Teks ayat|Ali 'Imran 3:37]]
+  - Bentuk ayat: `أَنَّىٰ`
+  - Makna pada ayat: dari mana
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 3:37:20](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A37%3A20%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قال رب أنى - 3-40#Teks ayat|Ali 'Imran 3:40]]
+  - Bentuk ayat: `أَنَّىٰ`
+  - Makna pada ayat: bagaimana
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 3:40:3](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A40%3A3%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قالت رب أنى - 3-47#Teks ayat|Ali 'Imran 3:47]]
+  - Bentuk ayat: `أَنَّىٰ`
+  - Makna pada ayat: bagaimana
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 3:47:3](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A47%3A3%29)
 ## Pertanyaan terbuka
 
 ## Tautan

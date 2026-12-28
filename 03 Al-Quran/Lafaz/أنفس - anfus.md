@@ -125,6 +125,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/الذين قالوا لإخوانهم - 3-168#Teks ayat|Ali 'Imran 3:168]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ولا يحسبن الذين - 3-178#Teks ayat|Ali 'Imran 3:178]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/لتبلون في أموالكم - 3-186#Teks ayat|Ali 'Imran 3:186]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومثل الذين ينفقون - 2-265#Teks ayat|Al-Baqarah 2:265]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ليس عليك هداهم - 2-272#Teks ayat|Al-Baqarah 2:272]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/لله ما في السماوات - 2-284#Teks ayat|Al-Baqarah 2:284]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/فمن حاجك فيه - 3-61#Teks ayat|Ali 'Imran 3:61]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ودت طائفة من - 3-69#Teks ayat|Ali 'Imran 3:69]"
 cssclasses:
   - arabic-note
 ---
@@ -1282,6 +1287,54 @@ cssclasses:
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive feminine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 3:186:4](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A186%3A4%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومثل الذين ينفقون - 2-265#Teks ayat|Al-Baqarah 2:265]]
+  - Bentuk ayat: `أَنفُسِهِمْ`
+  - Makna pada ayat: diri/jiwa mereka
+  - Fungsi gramatikal: N – genitive feminine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – genitive feminine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:265:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A265%3A10%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ليس عليك هداهم - 2-272#Teks ayat|Al-Baqarah 2:272]]
+  - Bentuk ayat: `فَلِأَنفُسِكُمْ ۚ`
+  - Makna pada ayat: maka untuk dirimu sendiri
+  - Fungsi gramatikal: REM – prefixed resumption particle ; P – prefixed preposition lām ; N – genitive feminine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; الفاء استئنافية ; جار ومجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `فَ` (partikel fa prefiks), `لِ` (imbuhan prefiks), `كُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `REM – prefixed resumption particle ; P – prefixed preposition lām ; N – genitive feminine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; الفاء استئنافية ; جار ومجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:272:13](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A272%3A13%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/لله ما في السماوات - 2-284#Teks ayat|Al-Baqarah 2:284]]
+  - Bentuk ayat: `أَنفُسِكُمْ`
+  - Makna pada ayat: diri kalian sendiri
+  - Fungsi gramatikal: N – genitive feminine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – genitive feminine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:284:12](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A284%3A12%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فمن حاجك فيه - 3-61#Teks ayat|Ali 'Imran 3:61]]
+  - Bentuk ayat: `وَأَنفُسَنَا`
+  - Makna pada ayat: dan diri-diri kami
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative feminine plural noun ; PRON – 1st person plural possessive pronoun ; الواو عاطفة ; اسم منصوب و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `نَا` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative feminine plural noun ; PRON – 1st person plural possessive pronoun ; الواو عاطفة ; اسم منصوب و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 3:61:17](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A61%3A17%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فمن حاجك فيه - 3-61#Teks ayat|Ali 'Imran 3:61]]
+  - Bentuk ayat: `وَأَنفُسَكُمْ`
+  - Makna pada ayat: dan diri-diri kamu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative feminine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; الواو عاطفة ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `كُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative feminine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; الواو عاطفة ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 3:61:18](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A61%3A18%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ودت طائفة من - 3-69#Teks ayat|Ali 'Imran 3:69]]
+  - Bentuk ayat: `أَنفُسَهُمْ`
+  - Makna pada ayat: diri mereka sendiri
+  - Fungsi gramatikal: N – accusative feminine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – accusative feminine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 3:69:11](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A69%3A11%29)
 ## Pertanyaan terbuka
 
 ## Tautan

@@ -10,6 +10,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذا قيل لهم - 5-104#Teks ayat|Al-Ma'idah 5:104]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/وإذا قيل لهم - 4-61#Teks ayat|An-Nisa 4:61]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وليعلم الذين نافقوا - 3-167#Teks ayat|Ali 'Imran 3:167]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/فمن حاجك فيه - 3-61#Teks ayat|Ali 'Imran 3:61]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/قل يا أهل الكتاب - 3-64#Teks ayat|Ali 'Imran 3:64]"
 cssclasses:
   - arabic-note
 ---
@@ -78,6 +80,20 @@ cssclasses:
   - Morfologi QAC: `V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 3:167:6](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A167%3A6%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فمن حاجك فيه - 3-61#Teks ayat|Ali 'Imran 3:61]]
+  - Bentuk ayat: `تَعَالَوْا`
+  - Makna pada ayat: marilah
+  - Fungsi gramatikal: V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 3:61:11](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A61%3A11%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قل يا أهل الكتاب - 3-64#Teks ayat|Ali 'Imran 3:64]]
+  - Bentuk ayat: `تَعَالَوْا`
+  - Makna pada ayat: marilah
+  - Fungsi gramatikal: V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 3:64:4](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A64%3A4%29)
 ## Pertanyaan terbuka
 
 

@@ -26,6 +26,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فأنجيناه وأهله إلا - 7-83#Teks ayat|Al-A'raf 7:83]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/وإن امرأة خافت - 4-128#Teks ayat|An-Nisa 4:128]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ولكم نصف ما - 4-12#Teks ayat|An-Nisa 4:12]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/إذ قالت امرأت - 3-35#Teks ayat|Ali 'Imran 3:35]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/قال رب أنى - 3-40#Teks ayat|Ali 'Imran 3:40]"
 cssclasses:
   - arabic-note
 ---
@@ -239,6 +241,21 @@ cssclasses:
   - Morfologi QAC: `N – nominative feminine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 4:12:56](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A12%3A56%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إذ قالت امرأت - 3-35#Teks ayat|Ali 'Imran 3:35]]
+  - Bentuk ayat: `امْرَأَتُ`
+  - Makna pada ayat: isteri
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 3:35:3](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A35%3A3%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قال رب أنى - 3-40#Teks ayat|Ali 'Imran 3:40]]
+  - Bentuk ayat: `وَامْرَأَتِي`
+  - Makna pada ayat: dan isteriku
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative feminine noun ; PRON – 1st person singular possessive pronoun ; الواو عاطفة ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `ي` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative feminine noun ; PRON – 1st person singular possessive pronoun ; الواو عاطفة ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 3:40:10](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A40%3A10%29)
 ## Pertanyaan terbuka
 
 ## Tautan

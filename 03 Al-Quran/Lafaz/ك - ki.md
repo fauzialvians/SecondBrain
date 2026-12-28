@@ -6,6 +6,7 @@ part_of_speech: "pronomina (QAC POS PRON)"
 meaning: "kamu (perempuan)"
 occurrences:
   - "[[03 Al-Quran/Ayat/019 Maryam/قال إنما أنا - 19-19#Teks ayat|Maryam 19:19]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/فتقبلها ربها بقبول - 3-37#Teks ayat|Ali 'Imran 3:37]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,14 @@ cssclasses:
   - Morfologi QAC: `P – prefixed preposition lām ; PRON – 2nd person feminine singular personal pronoun ; جار ومجرور`
   - Sumber: [QAC 19:19:7](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A19%3A7%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فتقبلها ربها بقبول - 3-37#Teks ayat|Ali 'Imran 3:37]]
+  - Bentuk ayat: `لَكِ`
+  - Makna pada ayat: bagimu
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 2nd person feminine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf taqlīd prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 2nd person feminine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 3:37:21](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A37%3A21%29)
 ## Pertanyaan terbuka
 
 ## Tautan

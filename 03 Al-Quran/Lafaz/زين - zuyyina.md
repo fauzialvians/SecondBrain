@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/وإذا مس الإنسان - 10-12#Teks ayat|Yunus 10:12]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/إنما النسيء زيادة - 9-37#Teks ayat|At-Tawbah 9:37]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/أومن كان ميتا - 6-122#Teks ayat|Al-An'am 6:122]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/زين للناس حب - 3-14#Teks ayat|Ali 'Imran 3:14]"
 cssclasses:
   - arabic-note
 ---
@@ -97,6 +98,13 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine singular (form II) passive perfect verb ; فعل ماض مبني للمجهول`
   - Sumber: [QAC 6:122:20](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A122%3A20%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/زين للناس حب - 3-14#Teks ayat|Ali 'Imran 3:14]]
+  - Bentuk ayat: `زُيِّنَ`
+  - Makna pada ayat: dijadikan indah (pandangan)
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) passive perfect verb ; فعل ماض مبني للمجهول
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) passive perfect verb ; فعل ماض مبني للمجهول`
+  - Sumber: [QAC 3:14:1](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A14%3A1%29)
 ## Pertanyaan terbuka
 
 ## Tautan

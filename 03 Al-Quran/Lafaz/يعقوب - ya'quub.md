@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/واتبعت ملة آبائي - 12-38#Teks ayat|Yusuf 12:38]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ووهبنا له إسحاق - 6-84#Teks ayat|Al-An'am 6:84]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/إنا أوحينا إليك - 4-163#Teks ayat|An-Nisa 4:163]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/قل آمنا بالله - 3-84#Teks ayat|Ali 'Imran 3:84]"
 cssclasses:
   - arabic-note
 ---
@@ -127,6 +128,14 @@ cssclasses:
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – genitive proper noun → Yaqub ; الواو عاطفة ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
   - Sumber: [QAC 4:163:16](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A163%3A16%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قل آمنا بالله - 3-84#Teks ayat|Ali 'Imran 3:84]]
+  - Bentuk ayat: `وَيَعْقُوبَ`
+  - Makna pada ayat: dan Yakub
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – genitive proper noun → Yaqub ; الواو عاطفة ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – genitive proper noun → Yaqub ; الواو عاطفة ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 3:84:13](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A84%3A13%29)
 ## Pertanyaan terbuka
 
 ## Tautan

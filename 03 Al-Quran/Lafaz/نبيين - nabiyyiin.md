@@ -13,6 +13,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/إنا أوحينا إليك - 4-163#Teks ayat|An-Nisa 4:163]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إنا أنزلنا التوراة - 5-44#Teks ayat|Al-Ma'idah 5:44]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن يطع الله - 4-69#Teks ayat|An-Nisa 4:69]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين يكفرون - 3-21#Teks ayat|Ali 'Imran 3:21]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ولا يأمركم أن - 3-80#Teks ayat|Ali 'Imran 3:80]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/وإذ أخذ الله - 3-81#Teks ayat|Ali 'Imran 3:81]"
 cssclasses:
   - arabic-note
 ---
@@ -104,6 +107,28 @@ cssclasses:
   - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
   - Sumber: [QAC 4:69:12](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A69%3A12%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين يكفرون - 3-21#Teks ayat|Ali 'Imran 3:21]]
+  - Bentuk ayat: `النَّبِيِّينَ`
+  - Makna pada ayat: para Nabi
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 3:21:7](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A21%3A7%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ولا يأمركم أن - 3-80#Teks ayat|Ali 'Imran 3:80]]
+  - Bentuk ayat: `وَالنَّبِيِّينَ`
+  - Makna pada ayat: dan para Nabi
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 3:80:6](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A80%3A6%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وإذ أخذ الله - 3-81#Teks ayat|Ali 'Imran 3:81]]
+  - Bentuk ayat: `النَّبِيِّينَ`
+  - Makna pada ayat: para Nabi
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 3:81:5](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A81%3A5%29)
 ## Pertanyaan terbuka
 
 ## Tautan

@@ -38,6 +38,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/أفمن اتبع رضوان - 3-162#Teks ayat|Ali 'Imran 3:162]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وإذ أخذ الله - 3-187#Teks ayat|Ali 'Imran 3:187]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/متاع قليل ثم - 3-197#Teks ayat|Ali 'Imran 3:197]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/قل للذين كفروا - 3-12#Teks ayat|Ali 'Imran 3:12]"
 cssclasses:
   - arabic-note
 ---
@@ -340,6 +341,14 @@ cssclasses:
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الواو استئنافية ; فعل ماض`
   - Sumber: [QAC 3:197:6](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A197%3A6%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قل للذين كفروا - 3-12#Teks ayat|Ali 'Imran 3:12]]
+  - Bentuk ayat: `وَبِئْسَ`
+  - Makna pada ayat: dan seburuk-buruk
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الواو استئنافية ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الواو استئنافية ; فعل ماض`
+  - Sumber: [QAC 3:12:8](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A12%3A8%29)
 ## Pertanyaan terbuka
 
 ## Tautan

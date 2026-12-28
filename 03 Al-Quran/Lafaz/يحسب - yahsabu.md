@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/ولا يحسبن الذين - 8-59#Teks ayat|Al-Anfal 8:59]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ولا يحسبن الذين - 3-178#Teks ayat|Ali 'Imran 3:178]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ولا يحسبن الذين - 3-180#Teks ayat|Ali 'Imran 3:180]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/للفقراء الذين أحصروا - 2-273#Teks ayat|Al-Baqarah 2:273]"
 cssclasses:
   - arabic-note
 ---
@@ -117,6 +118,14 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; EMPH – emphatic suffix nūn ; فعل مضارع والنون للتوكيد`
   - Sumber: [QAC 3:180:2](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A180%3A2%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/للفقراء الذين أحصروا - 2-273#Teks ayat|Al-Baqarah 2:273]]
+  - Bentuk ayat: `يَحْسَبُهُمُ`
+  - Makna pada ayat: menyangka mereka
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُمُ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 2:273:12](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A273%3A12%29)
 ## Pertanyaan terbuka
 
 ## Tautan

@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/فإن تابوا وأقاموا - 9-11#Teks ayat|At-Tawbah 9:11]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/والذين يمسكون بالكتاب - 7-170#Teks ayat|Al-A'raf 7:170]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ولو أنهم أقاموا - 5-66#Teks ayat|Al-Ma'idah 5:66]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين آمنوا - 2-277#Teks ayat|Al-Baqarah 2:277]"
 cssclasses:
   - arabic-note
 ---
@@ -113,6 +114,14 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 5:66:3](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A66%3A3%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين آمنوا - 2-277#Teks ayat|Al-Baqarah 2:277]]
+  - Bentuk ayat: `وَأَقَامُوا`
+  - Makna pada ayat: dan (mereka) mendirikan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:277:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A277%3A6%29)
 ## Pertanyaan terbuka
 
 ## Tautan

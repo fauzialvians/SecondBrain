@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/لو خرجوا فيكم - 9-47#Teks ayat|At-Tawbah 9:47]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/الذين يصدون عن - 7-45#Teks ayat|Al-A'raf 7:45]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/أفحكم الجاهلية يبغون - 5-50#Teks ayat|Al-Ma'idah 5:50]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/أفغير دين الله - 3-83#Teks ayat|Ali 'Imran 3:83]"
 cssclasses:
   - arabic-note
 ---
@@ -108,6 +109,13 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 5:50:3](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A50%3A3%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/أفغير دين الله - 3-83#Teks ayat|Ali 'Imran 3:83]]
+  - Bentuk ayat: `يَبْغُونَ`
+  - Makna pada ayat: mereka mencari
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 3:83:4](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A83%3A4%29)
 ## Pertanyaan terbuka
 
 ## Tautan

@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن يعمل من - 4-124#Teks ayat|An-Nisa 4:124]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/فاستجاب لهم ربهم - 3-195#Teks ayat|Ali 'Imran 3:195]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يوصيكم الله في - 4-11#Teks ayat|An-Nisa 4:11]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/فلما وضعتها قالت - 3-36#Teks ayat|Ali 'Imran 3:36]"
 cssclasses:
   - arabic-note
 ---
@@ -132,6 +133,13 @@ cssclasses:
   - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine noun ; جار ومجرور`
   - Sumber: [QAC 4:11:5](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A11%3A5%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فلما وضعتها قالت - 3-36#Teks ayat|Ali 'Imran 3:36]]
+  - Bentuk ayat: `الذَّكَرُ`
+  - Makna pada ayat: anak laki-laki
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 3:36:13](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A36%3A13%29)
 ## Pertanyaan terbuka
 
 ## Tautan

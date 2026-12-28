@@ -29,6 +29,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وسارعوا إلى مغفرة - 3-133#Teks ayat|Ali 'Imran 3:133]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/أولئك جزاؤهم مغفرة - 3-136#Teks ayat|Ali 'Imran 3:136]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ولئن قتلتم في - 3-157#Teks ayat|Ali 'Imran 3:157]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قول معروف ومغفرة - 2-263#Teks ayat|Al-Baqarah 2:263]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الشيطان يعدكم الفقر - 2-268#Teks ayat|Al-Baqarah 2:268]"
 cssclasses:
   - arabic-note
 ---
@@ -255,6 +257,21 @@ cssclasses:
   - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative feminine indefinite noun ; اللام لام التوكيد ; اسم مرفوع`
   - Sumber: [QAC 3:157:8](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A157%3A8%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قول معروف ومغفرة - 2-263#Teks ayat|Al-Baqarah 2:263]]
+  - Bentuk ayat: `وَمَغْفِرَةٌ`
+  - Makna pada ayat: dan pemberian maaf
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative feminine indefinite noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative feminine indefinite noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 2:263:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A263%3A3%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الشيطان يعدكم الفقر - 2-268#Teks ayat|Al-Baqarah 2:268]]
+  - Bentuk ayat: `مَّغْفِرَةً`
+  - Makna pada ayat: ampunan
+  - Fungsi gramatikal: N – accusative feminine indefinite noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 2:268:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A268%3A8%29)
 ## Pertanyaan terbuka
 
 

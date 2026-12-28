@@ -7,6 +7,7 @@ meaning: "orang-orang yang ragu"
 occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/فإن كنت في - 10-94#Teks ayat|Yunus 10:94]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/أفغير الله أبتغي - 6-114#Teks ayat|Al-An'am 6:114]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/الحق من ربك - 3-60#Teks ayat|Ali 'Imran 3:60]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,13 @@ cssclasses:
   - Morfologi QAC: `N – genitive masculine plural (form VIII) active participle ; اسم مجرور`
   - Sumber: [QAC 6:114:23](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A114%3A23%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/الحق من ربك - 3-60#Teks ayat|Ali 'Imran 3:60]]
+  - Bentuk ayat: `الْمُمْتَرِينَ`
+  - Makna pada ayat: orang-orang yang ragu-ragu
+  - Fungsi gramatikal: N – genitive masculine plural (form VIII) active participle ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural (form VIII) active participle ; اسم مجرور`
+  - Sumber: [QAC 3:60:7](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A60%3A7%29)
 ## Pertanyaan terbuka
 
 ## Tautan

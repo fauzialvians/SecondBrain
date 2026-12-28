@@ -93,6 +93,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو القاهر فوق - 6-61#Teks ayat|Al-An'am 6:61]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ذلك هدى الله - 6-88#Teks ayat|Al-An'am 6:88]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/لعنه الله وقال - 4-118#Teks ayat|An-Nisa 4:118]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/قل أؤنبئكم بخير - 3-15#Teks ayat|Ali 'Imran 3:15]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/فإن حاجوك فقل - 3-20#Teks ayat|Ali 'Imran 3:20]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/يوم تجد كل - 3-30#Teks ayat|Ali 'Imran 3:30]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ما كان لبشر - 3-79#Teks ayat|Ali 'Imran 3:79]"
 cssclasses:
   - arabic-note
 ---
@@ -906,6 +910,37 @@ cssclasses:
   - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 4:118:6](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A118%3A6%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قل أؤنبئكم بخير - 3-15#Teks ayat|Ali 'Imran 3:15]]
+  - Bentuk ayat: `بِالْعِبَادِ`
+  - Makna pada ayat: pada hamba-hambaNya
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine plural noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine plural noun ; جار ومجرور`
+  - Sumber: [QAC 3:15:24](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A15%3A24%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فإن حاجوك فقل - 3-20#Teks ayat|Ali 'Imran 3:20]]
+  - Bentuk ayat: `بِالْعِبَادِ`
+  - Makna pada ayat: pada hamba-hambaNya
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine plural noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine plural noun ; جار ومجرور`
+  - Sumber: [QAC 3:20:26](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A20%3A26%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/يوم تجد كل - 3-30#Teks ayat|Ali 'Imran 3:30]]
+  - Bentuk ayat: `بِالْعِبَادِ`
+  - Makna pada ayat: pada hamba-hambaNya
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine plural noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine plural noun ; جار ومجرور`
+  - Sumber: [QAC 3:30:26](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A30%3A26%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ما كان لبشر - 3-79#Teks ayat|Ali 'Imran 3:79]]
+  - Bentuk ayat: `عِبَادًا`
+  - Makna pada ayat: penyembah-penyembah
+  - Fungsi gramatikal: N – accusative masculine plural indefinite noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 3:79:14](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A79%3A14%29)
 ## Pertanyaan terbuka
 
 ## Tautan

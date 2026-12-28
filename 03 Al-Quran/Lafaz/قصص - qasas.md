@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/لقد كان في - 12-111#Teks ayat|Yusuf 12:111]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/نحن نقص عليك - 12-3#Teks ayat|Yusuf 12:3]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولو شئنا لرفعناه - 7-176#Teks ayat|Al-A'raf 7:176]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن هذا لهو - 3-62#Teks ayat|Ali 'Imran 3:62]"
 cssclasses:
   - arabic-note
 ---
@@ -69,6 +70,13 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 7:176:28](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A176%3A28%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن هذا لهو - 3-62#Teks ayat|Ali 'Imran 3:62]]
+  - Bentuk ayat: `الْقَصَصُ`
+  - Makna pada ayat: cerita
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 3:62:4](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A62%3A4%29)
 ## Pertanyaan terbuka
 
 ## Tautan

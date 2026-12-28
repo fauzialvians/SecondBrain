@@ -12,6 +12,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/الذين يتبعون الرسول - 7-157#Teks ayat|Al-A'raf 7:157]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإذا فعلوا فاحشة - 7-28#Teks ayat|Al-A'raf 7:28]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/إن الله يأمركم - 4-58#Teks ayat|An-Nisa 4:58]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الشيطان يعدكم الفقر - 2-268#Teks ayat|Al-Baqarah 2:268]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ولا يأمركم أن - 3-80#Teks ayat|Ali 'Imran 3:80]"
 cssclasses:
   - arabic-note
 ---
@@ -92,6 +94,30 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 4:58:3](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A58%3A3%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الشيطان يعدكم الفقر - 2-268#Teks ayat|Al-Baqarah 2:268]]
+  - Bentuk ayat: `وَيَأْمُرُكُم`
+  - Makna pada ayat: dan ia menyuruh kamu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb ; PRON – 2nd person masculine plural object pronoun ; الواو عاطفة ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `كُم` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb ; PRON – 2nd person masculine plural object pronoun ; الواو عاطفة ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 2:268:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A268%3A4%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ولا يأمركم أن - 3-80#Teks ayat|Ali 'Imran 3:80]]
+  - Bentuk ayat: `يَأْمُرَكُمْ`
+  - Makna pada ayat: ia menyuruhmu
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, subjunctive mood ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع منصوب والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, subjunctive mood ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع منصوب والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 3:80:2](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A80%3A2%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ولا يأمركم أن - 3-80#Teks ayat|Ali 'Imran 3:80]]
+  - Bentuk ayat: `أَيَأْمُرُكُم`
+  - Makna pada ayat: apakah ia menyuruh kamu
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; V – 3rd person masculine singular imperfect verb ; PRON – 2nd person masculine plural object pronoun ; الهمزة همزة استفهام ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `أَ` (imbuhan prefiks), `كُم` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; V – 3rd person masculine singular imperfect verb ; PRON – 2nd person masculine plural object pronoun ; الهمزة همزة استفهام ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 3:80:8](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A80%3A8%29)
 ## Pertanyaan terbuka
 
 ## Tautan

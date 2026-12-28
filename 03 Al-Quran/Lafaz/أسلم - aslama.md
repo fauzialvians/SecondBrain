@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/072 Al-Jinn/وأنا منا المسلمون - 72-14#Teks ayat|Al-Jinn 72:14]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قل أغير الله - 6-14#Teks ayat|Al-An'am 6:14]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن أحسن دينا - 4-125#Teks ayat|An-Nisa 4:125]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/أفغير دين الله - 3-83#Teks ayat|Ali 'Imran 3:83]"
 cssclasses:
   - arabic-note
 ---
@@ -57,6 +58,13 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض`
   - Sumber: [QAC 4:125:5](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A125%3A5%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/أفغير دين الله - 3-83#Teks ayat|Ali 'Imran 3:83]]
+  - Bentuk ayat: `أَسْلَمَ`
+  - Makna pada ayat: menyerahkan diri
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض`
+  - Sumber: [QAC 3:83:6](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A83%3A6%29)
 ## Pertanyaan terbuka
 
 

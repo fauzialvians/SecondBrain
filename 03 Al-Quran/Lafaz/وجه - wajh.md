@@ -30,6 +30,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ولا تطرد الذين - 6-52#Teks ayat|Al-An'am 6:52]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/إني وجهت وجهي - 6-79#Teks ayat|Al-An'am 6:79]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن أحسن دينا - 4-125#Teks ayat|An-Nisa 4:125]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ليس عليك هداهم - 2-272#Teks ayat|Al-Baqarah 2:272]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/فإن حاجوك فقل - 3-20#Teks ayat|Ali 'Imran 3:20]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/وقالت طائفة من - 3-72#Teks ayat|Ali 'Imran 3:72]"
 cssclasses:
   - arabic-note
 ---
@@ -268,6 +271,28 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 4:125:6](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A125%3A6%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ليس عليك هداهم - 2-272#Teks ayat|Al-Baqarah 2:272]]
+  - Bentuk ayat: `وَجْهِ`
+  - Makna pada ayat: wajah/keridhaan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 2:272:18](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A272%3A18%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فإن حاجوك فقل - 3-20#Teks ayat|Ali 'Imran 3:20]]
+  - Bentuk ayat: `وَجْهِيَ`
+  - Makna pada ayat: diriku
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم منصوب والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `يَ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم منصوب والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 3:20:5](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A20%3A5%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وقالت طائفة من - 3-72#Teks ayat|Ali 'Imran 3:72]]
+  - Bentuk ayat: `وَجْهَ`
+  - Makna pada ayat: permulaan
+  - Fungsi gramatikal: T – accusative masculine time adverb ; ظرف زمان منصوب
+  - Morfologi QAC: `T – accusative masculine time adverb ; ظرف زمان منصوب`
+  - Sumber: [QAC 3:72:12](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A72%3A12%29)
 ## Pertanyaan terbuka
 
 ## Tautan

@@ -21,6 +21,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/كل نفس ذائقة - 21-35#Teks ayat|Al-Anbiya 21:35]]"
   - "[[03 Al-Quran/Ayat/011 Hud/ولا ينفعكم نصحي - 11-34#Teks ayat|Hud 11:34]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/هو يحيي ويميت - 10-56#Teks ayat|Yunus 10:56]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/واتقوا يوما ترجعون - 2-281#Teks ayat|Al-Baqarah 2:281]"
 cssclasses:
   - arabic-note
 ---
@@ -176,6 +177,13 @@ cssclasses:
   - Morfologi QAC: `V – 2nd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
   - Sumber: [QAC 10:56:5](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A56%3A5%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/واتقوا يوما ترجعون - 2-281#Teks ayat|Al-Baqarah 2:281]]
+  - Bentuk ayat: `تُرْجَعُونَ`
+  - Makna pada ayat: kalian dikembalikan
+  - Fungsi gramatikal: V – 2nd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل
+  - Morfologi QAC: `V – 2nd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
+  - Sumber: [QAC 2:281:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A281%3A3%29)
 ## Pertanyaan terbuka
 
 ## Tautan

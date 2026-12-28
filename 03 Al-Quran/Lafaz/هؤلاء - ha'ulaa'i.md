@@ -46,6 +46,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/أينما تكونوا يدرككم - 4-78#Teks ayat|An-Nisa 4:78]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ها أنتم هؤلاء جادلتم - 4-109#Teks ayat|An-Nisa 4:109]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/مذبذبين بين ذلك - 4-143#Teks ayat|An-Nisa 4:143]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ها أنتم هؤلاء حاججتم - 3-66#Teks ayat|Ali 'Imran 3:66]"
 cssclasses:
   - arabic-note
 ---
@@ -380,6 +381,13 @@ cssclasses:
   - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
   - Sumber: [QAC 4:143:9](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A143%3A9%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ها أنتم هؤلاء حاججتم - 3-66#Teks ayat|Ali 'Imran 3:66]]
+  - Bentuk ayat: `هَٰؤُلَاءِ`
+  - Makna pada ayat: (kamu) ini
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 3:66:2](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A66%3A2%29)
 ## Pertanyaan terbuka
 
 - QAC menandai `هَٰؤُلَاءِ` (4:109:2) sebagai isim maushul, sedangkan gloss Quran.com menulis “adalah”. Fungsi dan artinya perlu dibandingkan dengan rujukan i‘rab.

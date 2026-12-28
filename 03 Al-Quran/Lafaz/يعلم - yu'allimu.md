@@ -9,6 +9,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ولقد نعلم أنهم - 16-103#Teks ayat|An-Nahl 16:103]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/وكذلك يجتبيك ربك - 12-6#Teks ayat|Yusuf 12:6]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/لقد من الله - 3-164#Teks ayat|Ali 'Imran 3:164]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-282#Teks ayat|Al-Baqarah 2:282]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ويعلمه الكتاب والحكمة - 3-48#Teks ayat|Ali 'Imran 3:48]"
 cssclasses:
   - arabic-note
 ---
@@ -73,6 +75,22 @@ cssclasses:
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form II) imperfect verb ; PRON – 3rd person masculine plural object pronoun ; الواو عاطفة ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 3:164:16](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A164%3A16%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-282#Teks ayat|Al-Baqarah 2:282]]
+  - Bentuk ayat: `وَيُعَلِّمُكُمُ`
+  - Makna pada ayat: dan mengajarmu
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular (form II) imperfect verb ; PRON – 2nd person masculine plural object pronoun ; الواو استئنافية ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `كُمُ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular (form II) imperfect verb ; PRON – 2nd person masculine plural object pronoun ; الواو استئنافية ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 2:282:123](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A282%3A123%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ويعلمه الكتاب والحكمة - 3-48#Teks ayat|Ali 'Imran 3:48]]
+  - Bentuk ayat: `وَيُعَلِّمُهُ`
+  - Makna pada ayat: dan Dia mengajarkan kepadamu
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular (form II) imperfect verb ; PRON – 3rd person masculine singular object pronoun ; الواو استئنافية ; فعل مضارع والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هُ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular (form II) imperfect verb ; PRON – 3rd person masculine singular object pronoun ; الواو استئنافية ; فعل مضارع والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 3:48:1](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A48%3A1%29)
 ## Pertanyaan terbuka
 
 ## Tautan

@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "dia telah berpegang"
 occurrences:
   - "[[03 Al-Quran/Ayat/031 Luqman/ومن يسلم وجهه - 31-22#Teks ayat|Luqman 31:22]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/لا إكراه في - 2-256#Teks ayat|Al-Baqarah 2:256]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine singular (form X) perfect verb ; فعل ماض`
   - Sumber: [QAC 31:22:9](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A22%3A9%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/لا إكراه في - 2-256#Teks ayat|Al-Baqarah 2:256]]
+  - Bentuk ayat: `اسْتَمْسَكَ`
+  - Makna pada ayat: ia telah berpegang
+  - Fungsi gramatikal: V – 3rd person masculine singular (form X) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form X) perfect verb ; فعل ماض`
+  - Sumber: [QAC 2:256:16](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A256%3A16%29)
 ## Pertanyaan terbuka
 
 ## Tautan

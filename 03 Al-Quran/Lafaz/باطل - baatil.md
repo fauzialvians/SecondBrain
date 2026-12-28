@@ -27,6 +27,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/وأخذهم الربا وقد - 4-161#Teks ayat|An-Nisa 4:161]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-29#Teks ayat|An-Nisa 4:29]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/الذين يذكرون الله - 3-191#Teks ayat|Ali 'Imran 3:191]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/يا أهل الكتاب لم - 3-71#Teks ayat|Ali 'Imran 3:71]"
 cssclasses:
   - arabic-note
 ---
@@ -240,6 +241,14 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine indefinite active participle ; اسم منصوب`
   - Sumber: [QAC 3:191:17](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A191%3A17%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/يا أهل الكتاب لم - 3-71#Teks ayat|Ali 'Imran 3:71]]
+  - Bentuk ayat: `بِالْبَاطِلِ`
+  - Makna pada ayat: dengan yang bathil
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine active participle ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine active participle ; جار ومجرور`
+  - Sumber: [QAC 3:71:6](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A71%3A6%29)
 ## Pertanyaan terbuka
 
 ## Tautan

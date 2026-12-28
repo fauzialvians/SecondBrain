@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "diterima"
 occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/وما منعهم أن - 9-54#Teks ayat|At-Tawbah 9:54]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين كفروا - 3-90#Teks ayat|Ali 'Imran 3:90]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person feminine singular passive imperfect verb, subjunctive mood ; فعل مضارع مبني للمجهول منصوب`
   - Sumber: [QAC 9:54:4](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A54%3A4%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين كفروا - 3-90#Teks ayat|Ali 'Imran 3:90]]
+  - Bentuk ayat: `تُقْبَلَ`
+  - Makna pada ayat: diterima
+  - Fungsi gramatikal: V – 3rd person feminine singular passive imperfect verb, subjunctive mood ; فعل مضارع مبني للمجهول منصوب
+  - Morfologi QAC: `V – 3rd person feminine singular passive imperfect verb, subjunctive mood ; فعل مضارع مبني للمجهول منصوب`
+  - Sumber: [QAC 3:90:10](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A90%3A10%29)
 ## Pertanyaan terbuka
 
 ## Tautan

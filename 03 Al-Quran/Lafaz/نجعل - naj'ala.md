@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/ونريد أن نمن - 28-5#Teks ayat|Al-Qasas 28:5]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/قال كذلك قال - 19-21#Teks ayat|Maryam 19:21]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وعرضوا على ربك - 18-48#Teks ayat|Al-Kahf 18:48]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أو كالذي مر - 2-259#Teks ayat|Al-Baqarah 2:259]"
 cssclasses:
   - arabic-note
 ---
@@ -99,6 +100,14 @@ cssclasses:
   - Morfologi QAC: `V – 1st person plural imperfect verb, subjunctive mood ; فعل مضارع منصوب`
   - Sumber: [QAC 18:48:14](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A48%3A14%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أو كالذي مر - 2-259#Teks ayat|Al-Baqarah 2:259]]
+  - Bentuk ayat: `وَلِنَجْعَلَكَ`
+  - Makna pada ayat: dan Kami akan jadikan kamu
+  - Fungsi gramatikal: REM – prefixed resumption particle ; PRP – prefixed particle of purpose lām ; V – 1st person plural imperfect verb, subjunctive mood ; PRON – 2nd person masculine singular object pronoun ; الواو استئنافية ; اللام لام التعليل ; فعل مضارع منصوب والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `لِ` (imbuhan prefiks), `كَ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `REM – prefixed resumption particle ; PRP – prefixed particle of purpose lām ; V – 1st person plural imperfect verb, subjunctive mood ; PRON – 2nd person masculine singular object pronoun ; الواو استئنافية ; اللام لام التعليل ; فعل مضارع منصوب والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 2:259:46](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A259%3A46%29)
 ## Pertanyaan terbuka
 
 ## Tautan

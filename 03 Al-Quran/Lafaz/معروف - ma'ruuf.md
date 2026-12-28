@@ -27,6 +27,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/وابتلوا اليتامى حتى - 4-6#Teks ayat|An-Nisa 4:6]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/وإذا حضر القسمة - 4-8#Teks ayat|An-Nisa 4:8]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-19#Teks ayat|An-Nisa 4:19]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قول معروف ومغفرة - 2-263#Teks ayat|Al-Baqarah 2:263]"
 cssclasses:
   - arabic-note
 ---
@@ -242,6 +243,13 @@ cssclasses:
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine passive participle ; جار ومجرور`
   - Sumber: [QAC 4:19:23](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A19%3A23%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قول معروف ومغفرة - 2-263#Teks ayat|Al-Baqarah 2:263]]
+  - Bentuk ayat: `مَّعْرُوفٌ`
+  - Makna pada ayat: yang baik
+  - Fungsi gramatikal: ADJ – nominative masculine indefinite passive participle ; صفة مرفوعة
+  - Morfologi QAC: `ADJ – nominative masculine indefinite passive participle ; صفة مرفوعة`
+  - Sumber: [QAC 2:263:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A263%3A2%29)
 ## Pertanyaan terbuka
 
 

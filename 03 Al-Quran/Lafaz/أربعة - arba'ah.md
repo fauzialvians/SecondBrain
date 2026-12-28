@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/فسيحوا في الأرض - 9-2#Teks ayat|At-Tawbah 9:2]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/إن عدة الشهور - 9-36#Teks ayat|At-Tawbah 9:36]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/واللاتي يأتين الفاحشة - 4-15#Teks ayat|An-Nisa 4:15]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال إبراهيم - 2-260#Teks ayat|Al-Baqarah 2:260]"
 cssclasses:
   - arabic-note
 ---
@@ -84,6 +85,13 @@ cssclasses:
   - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 4:15:8](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A15%3A8%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال إبراهيم - 2-260#Teks ayat|Al-Baqarah 2:260]]
+  - Bentuk ayat: `أَرْبَعَةً`
+  - Makna pada ayat: empat
+  - Fungsi gramatikal: N – accusative feminine indefinite noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 2:260:19](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A260%3A19%29)
 ## Pertanyaan terbuka
 
 ## Tautan

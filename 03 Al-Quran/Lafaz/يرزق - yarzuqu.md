@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/ليجزيهم الله أحسن - 24-38#Teks ayat|An-Nur 24:38]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/والذين هاجروا في - 22-58#Teks ayat|Al-Hajj 22:58]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/قل من يرزقكم - 10-31#Teks ayat|Yunus 10:31]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/فتقبلها ربها بقبول - 3-37#Teks ayat|Ali 'Imran 3:37]"
 cssclasses:
   - arabic-note
 ---
@@ -119,6 +120,13 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 10:31:3](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A31%3A3%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فتقبلها ربها بقبول - 3-37#Teks ayat|Ali 'Imran 3:37]]
+  - Bentuk ayat: `يَرْزُقُ`
+  - Makna pada ayat: dia memberi rezki
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 3:37:30](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A37%3A30%29)
 ## Pertanyaan terbuka
 
 ## Tautan

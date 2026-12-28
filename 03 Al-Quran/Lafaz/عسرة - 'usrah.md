@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "kesulitan"
 occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/لقد تاب الله - 9-117#Teks ayat|At-Tawbah 9:117]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإن كان ذو - 2-280#Teks ayat|Al-Baqarah 2:280]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,13 @@ cssclasses:
   - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
   - Sumber: [QAC 9:117:12](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A117%3A12%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإن كان ذو - 2-280#Teks ayat|Al-Baqarah 2:280]]
+  - Bentuk ayat: `عُسْرَةٍ`
+  - Makna pada ayat: kesukaran
+  - Fungsi gramatikal: N – genitive feminine indefinite noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 2:280:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A280%3A4%29)
 ## Pertanyaan terbuka
 
 ## Tautan

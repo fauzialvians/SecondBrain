@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "takwa"
 occurrences:
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/يا أيها الذين آمنوا - 3-102#Teks ayat|Ali 'Imran 3:102]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/لا يتخذ المؤمنون - 3-28#Teks ayat|Ali 'Imran 3:28]"
 cssclasses:
   - arabic-note
 ---
@@ -43,6 +44,13 @@ cssclasses:
   - Morfologi QAC: `N – genitive feminine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 3:102:7](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A102%3A7%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/لا يتخذ المؤمنون - 3-28#Teks ayat|Ali 'Imran 3:28]]
+  - Bentuk ayat: `تُقَاةً ۗ`
+  - Makna pada ayat: suatu yang ditakuti
+  - Fungsi gramatikal: N – accusative feminine singular indefinite verbal noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine singular indefinite verbal noun ; اسم منصوب`
+  - Sumber: [QAC 3:28:21](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A28%3A21%29)
 ## Pertanyaan terbuka
 
 ## Tautan

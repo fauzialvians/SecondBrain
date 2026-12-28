@@ -36,6 +36,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يهدي به الله - 5-16#Teks ayat|Al-Ma'idah 5:16]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إنا أنزلنا التوراة - 5-44#Teks ayat|Al-Ma'idah 5:44]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وقفينا على آثارهم - 5-46#Teks ayat|Al-Ma'idah 5:46]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الله ولي الذين - 2-257#Teks ayat|Al-Baqarah 2:257]"
 cssclasses:
   - arabic-note
 ---
@@ -392,6 +393,20 @@ cssclasses:
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine indefinite noun ; الواو عاطفة ; اسم مرفوع`
   - Sumber: [QAC 5:46:17](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A46%3A17%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الله ولي الذين - 2-257#Teks ayat|Al-Baqarah 2:257]]
+  - Bentuk ayat: `النُّورِ ۖ`
+  - Makna pada ayat: cahaya
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 2:257:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A257%3A9%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الله ولي الذين - 2-257#Teks ayat|Al-Baqarah 2:257]]
+  - Bentuk ayat: `النُّورِ`
+  - Makna pada ayat: cahaya
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 2:257:16](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A257%3A16%29)
 ## Pertanyaan terbuka
 
 

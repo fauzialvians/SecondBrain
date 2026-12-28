@@ -51,6 +51,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وله ما سكن - 6-13#Teks ayat|Al-An'am 6:13]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي يتوفاكم - 6-60#Teks ayat|Al-An'am 6:60]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/إن في خلق - 3-190#Teks ayat|Ali 'Imran 3:190]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الذين ينفقون أموالهم - 2-274#Teks ayat|Al-Baqarah 2:274]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/تولج الليل في - 3-27#Teks ayat|Ali 'Imran 3:27]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/وقالت طائفة من - 3-72#Teks ayat|Ali 'Imran 3:72]"
 cssclasses:
   - arabic-note
 ---
@@ -496,6 +499,35 @@ cssclasses:
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun ; الواو عاطفة ; اسم مجرور`
   - Sumber: [QAC 3:190:8](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A190%3A8%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الذين ينفقون أموالهم - 2-274#Teks ayat|Al-Baqarah 2:274]]
+  - Bentuk ayat: `وَالنَّهَارِ`
+  - Makna pada ayat: dan siang hari
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 2:274:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A274%3A5%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/تولج الليل في - 3-27#Teks ayat|Ali 'Imran 3:27]]
+  - Bentuk ayat: `النَّهَارِ`
+  - Makna pada ayat: siang
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 3:27:4](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A27%3A4%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/تولج الليل في - 3-27#Teks ayat|Ali 'Imran 3:27]]
+  - Bentuk ayat: `النَّهَارَ`
+  - Makna pada ayat: siang
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 3:27:6](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A27%3A6%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وقالت طائفة من - 3-72#Teks ayat|Ali 'Imran 3:72]]
+  - Bentuk ayat: `النَّهَارِ`
+  - Makna pada ayat: siang
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 3:72:13](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A72%3A13%29)
 ## Pertanyaan terbuka
 
 ## Tautan

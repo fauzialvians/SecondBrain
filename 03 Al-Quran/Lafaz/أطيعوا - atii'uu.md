@@ -27,6 +27,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وأطيعوا الله وأطيعوا - 5-92#Teks ayat|Al-Ma'idah 5:92]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-59#Teks ayat|An-Nisa 4:59]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وأطيعوا الله والرسول - 3-132#Teks ayat|Ali 'Imran 3:132]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/قل أطيعوا الله - 3-32#Teks ayat|Ali 'Imran 3:32]"
 cssclasses:
   - arabic-note
 ---
@@ -280,6 +281,13 @@ cssclasses:
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 3:132:1](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A132%3A1%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قل أطيعوا الله - 3-32#Teks ayat|Ali 'Imran 3:32]]
+  - Bentuk ayat: `أَطِيعُوا`
+  - Makna pada ayat: taatlah
+  - Fungsi gramatikal: V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 3:32:2](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A32%3A2%29)
 ## Pertanyaan terbuka
 
 ## Tautan

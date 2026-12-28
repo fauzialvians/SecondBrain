@@ -7,6 +7,8 @@ meaning: "ia beriman"
 occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/وما كان لنفس - 10-100#Teks ayat|Yunus 10:100]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الرسول لا - 5-41#Teks ayat|Al-Ma'idah 5:41]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال إبراهيم - 2-260#Teks ayat|Al-Baqarah 2:260]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/وإذ أخذ الله - 3-81#Teks ayat|Ali 'Imran 3:81]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +50,21 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person feminine singular (form IV) imperfect verb, jussive mood ; فعل مضارع مجزوم`
   - Sumber: [QAC 5:41:15](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A41%3A15%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال إبراهيم - 2-260#Teks ayat|Al-Baqarah 2:260]]
+  - Bentuk ayat: `تُؤْمِن ۖ`
+  - Makna pada ayat: kamu percaya
+  - Fungsi gramatikal: V – 2nd person masculine singular (form IV) imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 2nd person masculine singular (form IV) imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 2:260:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A260%3A11%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وإذ أخذ الله - 3-81#Teks ayat|Ali 'Imran 3:81]]
+  - Bentuk ayat: `لَتُؤْمِنُنَّ`
+  - Makna pada ayat: sungguh kamu akan beriman
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; V – 2nd person masculine plural (form IV) imperfect verb ; EMPH – emphatic suffix nūn ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد
+  - Imbuhan: `لَ` (huruf taqlīd prefiks)
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 2nd person masculine plural (form IV) imperfect verb ; EMPH – emphatic suffix nūn ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد`
+  - Sumber: [QAC 3:81:17](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A81%3A17%29)
 ## Pertanyaan terbuka
 
 ## Tautan

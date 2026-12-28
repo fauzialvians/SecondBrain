@@ -23,6 +23,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإذ أخذ ربك - 7-172#Teks ayat|Al-A'raf 7:172]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ولو ترى إذ - 6-30#Teks ayat|Al-An'am 6:30]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/بلى إن تصبروا - 3-125#Teks ayat|Ali 'Imran 3:125]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال إبراهيم - 2-260#Teks ayat|Al-Baqarah 2:260]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/بلى من أوفى - 3-76#Teks ayat|Ali 'Imran 3:76]"
 cssclasses:
   - arabic-note
 ---
@@ -178,6 +180,20 @@ cssclasses:
   - Morfologi QAC: `ANS – answer particle ; حرف جواب`
   - Sumber: [QAC 3:125:1](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A125%3A1%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال إبراهيم - 2-260#Teks ayat|Al-Baqarah 2:260]]
+  - Bentuk ayat: `بَلَىٰ`
+  - Makna pada ayat: ya
+  - Fungsi gramatikal: ANS – answer particle ; حرف جواب
+  - Morfologi QAC: `ANS – answer particle ; حرف جواب`
+  - Sumber: [QAC 2:260:13](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A260%3A13%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/بلى من أوفى - 3-76#Teks ayat|Ali 'Imran 3:76]]
+  - Bentuk ayat: `بَلَىٰ`
+  - Makna pada ayat: ya/benar
+  - Fungsi gramatikal: ANS – answer particle ; حرف جواب
+  - Morfologi QAC: `ANS – answer particle ; حرف جواب`
+  - Sumber: [QAC 3:76:1](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A76%3A1%29)
 ## Pertanyaan terbuka
 
 ## Tautan

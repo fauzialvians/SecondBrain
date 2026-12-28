@@ -18,6 +18,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/وإذا كنت فيهم - 4-102#Teks ayat|An-Nisa 4:102]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ولولا فضل الله - 4-113#Teks ayat|An-Nisa 4:113]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ثم أنزل عليكم - 3-154#Teks ayat|Ali 'Imran 3:154]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ودت طائفة من - 3-69#Teks ayat|Ali 'Imran 3:69]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/وقالت طائفة من - 3-72#Teks ayat|Ali 'Imran 3:72]"
 cssclasses:
   - arabic-note
 ---
@@ -193,6 +195,20 @@ cssclasses:
   - Morfologi QAC: `CIRC – prefixed circumstantial particle ; N – nominative feminine singular indefinite noun ; الواو حالية ; اسم مرفوع`
   - Sumber: [QAC 3:154:12](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A154%3A12%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ودت طائفة من - 3-69#Teks ayat|Ali 'Imran 3:69]]
+  - Bentuk ayat: `طَّائِفَةٌ`
+  - Makna pada ayat: segolongan
+  - Fungsi gramatikal: N – nominative feminine singular indefinite noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 3:69:2](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A69%3A2%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وقالت طائفة من - 3-72#Teks ayat|Ali 'Imran 3:72]]
+  - Bentuk ayat: `طَّائِفَةٌ`
+  - Makna pada ayat: segolongan
+  - Fungsi gramatikal: N – nominative feminine singular indefinite noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 3:72:2](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A72%3A2%29)
 ## Pertanyaan terbuka
 
 ## Tautan

@@ -122,6 +122,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذ قال موسى - 5-20#Teks ayat|Al-Ma'idah 5:20]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قالوا يا موسى إن - 5-22#Teks ayat|Al-Ma'idah 5:22]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قالوا يا موسى إنا - 5-24#Teks ayat|Al-Ma'idah 5:24]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/قل آمنا بالله - 3-84#Teks ayat|Ali 'Imran 3:84]"
 cssclasses:
   - arabic-note
 ---
@@ -1034,6 +1035,13 @@ cssclasses:
   - Morfologi QAC: `VOC – prefixed vocative particle ya ; PN – accusative masculine proper noun → Musa ; أداة نداء ; اسم علم منصوب`
   - Sumber: [QAC 5:24:2](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A24%3A2%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قل آمنا بالله - 3-84#Teks ayat|Ali 'Imran 3:84]]
+  - Bentuk ayat: `مُوسَىٰ`
+  - Makna pada ayat: (kepada) Musa
+  - Fungsi gramatikal: PN – nominative masculine proper noun → Musa ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative masculine proper noun → Musa ; اسم علم مرفوع`
+  - Sumber: [QAC 3:84:17](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A84%3A17%29)
 ## Pertanyaan terbuka
 
 ## Tautan

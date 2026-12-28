@@ -47,6 +47,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ولا تكونوا كالذين - 3-105#Teks ayat|Ali 'Imran 3:105]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/الذين قالوا إن - 3-183#Teks ayat|Ali 'Imran 3:183]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/فإن كذبوك فقد - 3-184#Teks ayat|Ali 'Imran 3:184]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/تلك الرسل فضلنا - 2-253#Teks ayat|Al-Baqarah 2:253]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/كيف يهدي الله - 3-86#Teks ayat|Ali 'Imran 3:86]"
 cssclasses:
   - arabic-note
 ---
@@ -411,6 +413,27 @@ cssclasses:
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine plural noun ; جار ومجرور`
   - Sumber: [QAC 3:184:9](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A184%3A9%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/تلك الرسل فضلنا - 2-253#Teks ayat|Al-Baqarah 2:253]]
+  - Bentuk ayat: `الْبَيِّنَاتِ`
+  - Makna pada ayat: keterangan/mukjizat
+  - Fungsi gramatikal: N – accusative feminine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine plural noun ; اسم منصوب`
+  - Sumber: [QAC 2:253:18](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A253%3A18%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/تلك الرسل فضلنا - 2-253#Teks ayat|Al-Baqarah 2:253]]
+  - Bentuk ayat: `الْبَيِّنَاتُ`
+  - Makna pada ayat: keterangan-keterangan
+  - Fungsi gramatikal: N – nominative feminine plural noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 2:253:34](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A253%3A34%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/كيف يهدي الله - 3-86#Teks ayat|Ali 'Imran 3:86]]
+  - Bentuk ayat: `الْبَيِّنَاتُ ۚ`
+  - Makna pada ayat: keterangan-keterangan
+  - Fungsi gramatikal: N – nominative feminine plural noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 3:86:13](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A86%3A13%29)
 ## Pertanyaan terbuka
 
 

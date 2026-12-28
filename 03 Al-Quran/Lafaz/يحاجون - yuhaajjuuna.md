@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "mereka membantah"
 occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/والذين يحاجون في - 42-16#Teks ayat|Ash-Shuraa 42:16]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ولا تؤمنوا إلا - 3-73#Teks ayat|Ali 'Imran 3:73]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine plural (form III) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 42:16:2](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A16%3A2%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ولا تؤمنوا إلا - 3-73#Teks ayat|Ali 'Imran 3:73]]
+  - Bentuk ayat: `يُحَاجُّوكُمْ`
+  - Makna pada ayat: mereka membantahmu
+  - Fungsi gramatikal: V – 3rd person masculine plural (form III) imperfect verb, subjunctive mood ; PRON – subject pronoun ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `V – 3rd person masculine plural (form III) imperfect verb, subjunctive mood ; PRON – subject pronoun ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 3:73:19](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A73%3A19%29)
 ## Pertanyaan terbuka
 
 ## Tautan

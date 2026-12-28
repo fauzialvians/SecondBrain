@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "keledai"
 occurrences:
   - "[[03 Al-Quran/Ayat/062 Al-Jumuah/مثل الذين حملوا - 62-5#Teks ayat|Al-Jumu'ah 62:5]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أو كالذي مر - 2-259#Teks ayat|Al-Baqarah 2:259]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,14 @@ cssclasses:
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 62:5:9](https://corpus.quran.com/wordmorphology.jsp?location=%2862%3A5%3A9%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أو كالذي مر - 2-259#Teks ayat|Al-Baqarah 2:259]]
+  - Bentuk ayat: `حِمَارِكَ`
+  - Makna pada ayat: keledai kamu
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:259:45](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A259%3A45%29)
 ## Pertanyaan terbuka
 
 

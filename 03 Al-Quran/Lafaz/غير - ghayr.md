@@ -135,6 +135,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ثم أنزل عليكم - 3-154#Teks ayat|Ali 'Imran 3:154]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/لقد سمع الله - 3-181#Teks ayat|Ali 'Imran 3:181]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ولكم نصف ما - 4-12#Teks ayat|An-Nisa 4:12]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين يكفرون - 3-21#Teks ayat|Ali 'Imran 3:21]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/تولج الليل في - 3-27#Teks ayat|Ali 'Imran 3:27]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/فتقبلها ربها بقبول - 3-37#Teks ayat|Ali 'Imran 3:37]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/أفغير دين الله - 3-83#Teks ayat|Ali 'Imran 3:83]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ومن يبتغ غير - 3-85#Teks ayat|Ali 'Imran 3:85]"
 cssclasses:
   - arabic-note
 ---
@@ -1190,6 +1195,45 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 4:12:81](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A12%3A81%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين يكفرون - 3-21#Teks ayat|Ali 'Imran 3:21]]
+  - Bentuk ayat: `بِغَيْرِ`
+  - Makna pada ayat: bukan/tanpa
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 3:21:8](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A21%3A8%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/تولج الليل في - 3-27#Teks ayat|Ali 'Imran 3:27]]
+  - Bentuk ayat: `بِغَيْرِ`
+  - Makna pada ayat: dengan tidak/tanpa
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 3:27:20](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A27%3A20%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فتقبلها ربها بقبول - 3-37#Teks ayat|Ali 'Imran 3:37]]
+  - Bentuk ayat: `بِغَيْرِ`
+  - Makna pada ayat: dengan tidak
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 3:37:33](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A37%3A33%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/أفغير دين الله - 3-83#Teks ayat|Ali 'Imran 3:83]]
+  - Bentuk ayat: `أَفَغَيْرَ`
+  - Makna pada ayat: maka apakah selain
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; N – accusative masculine noun ; الهمزة همزة استفهام ; الفاء زائدة ; اسم منصوب
+  - Imbuhan: `أَ` (imbuhan prefiks), `فَ` (partikel fa prefiks)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; N – accusative masculine noun ; الهمزة همزة استفهام ; الفاء زائدة ; اسم منصوب`
+  - Sumber: [QAC 3:83:1](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A83%3A1%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ومن يبتغ غير - 3-85#Teks ayat|Ali 'Imran 3:85]]
+  - Bentuk ayat: `غَيْرَ`
+  - Makna pada ayat: selain
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 3:85:3](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A85%3A3%29)
 ## Pertanyaan terbuka
 
 ## Tautan

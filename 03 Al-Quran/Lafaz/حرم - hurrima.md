@@ -7,6 +7,7 @@ meaning: "diharamkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/الزاني لا ينكح - 24-3#Teks ayat|An-Nur 24:3]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/أحل لكم صيد - 5-96#Teks ayat|Al-Ma'idah 5:96]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ومصدقا لما بين - 3-50#Teks ayat|Ali 'Imran 3:50]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,13 @@ cssclasses:
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form II) passive perfect verb ; الواو عاطفة ; فعل ماض مبني للمجهول`
   - Sumber: [QAC 5:96:9](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A96%3A9%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ومصدقا لما بين - 3-50#Teks ayat|Ali 'Imran 3:50]]
+  - Bentuk ayat: `حُرِّمَ`
+  - Makna pada ayat: diharamkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) passive perfect verb ; فعل ماض مبني للمجهول
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) passive perfect verb ; فعل ماض مبني للمجهول`
+  - Sumber: [QAC 3:50:11](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A50%3A11%29)
 ## Pertanyaan terbuka
 
 ## Tautan

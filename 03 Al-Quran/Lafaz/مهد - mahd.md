@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/019 Maryam/فأشارت إليه قالوا - 19-29#Teks ayat|Maryam 19:29]]"
   - "[[03 Al-Quran/Ayat/020 Taha/الذي جعل لكم - 20-53#Teks ayat|Taha 20:53]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إذ قال الله - 5-110#Teks ayat|Al-Ma'idah 5:110]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ويكلم الناس في - 3-46#Teks ayat|Ali 'Imran 3:46]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +69,13 @@ cssclasses:
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 5:110:19](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A110%3A19%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ويكلم الناس في - 3-46#Teks ayat|Ali 'Imran 3:46]]
+  - Bentuk ayat: `الْمَهْدِ`
+  - Makna pada ayat: buaian
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 3:46:4](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A46%3A4%29)
 ## Pertanyaan terbuka
 
 ## Tautan

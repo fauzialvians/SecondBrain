@@ -10,6 +10,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/ولبثوا في كهفهم - 18-25#Teks ayat|Al-Kahf 18:25]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/يا أيها النبي حرض - 8-65#Teks ayat|Al-Anfal 8:65]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/الآن خفف الله - 8-66#Teks ayat|Al-Anfal 8:66]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أو كالذي مر - 2-259#Teks ayat|Al-Baqarah 2:259]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/مثل الذين ينفقون - 2-261#Teks ayat|Al-Baqarah 2:261]"
 cssclasses:
   - arabic-note
 ---
@@ -75,6 +77,27 @@ cssclasses:
   - Morfologi QAC: `N – nominative feminine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 8:66:12](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A66%3A12%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أو كالذي مر - 2-259#Teks ayat|Al-Baqarah 2:259]]
+  - Bentuk ayat: `مِائَةَ`
+  - Makna pada ayat: seratus
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 2:259:19](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A259%3A19%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أو كالذي مر - 2-259#Teks ayat|Al-Baqarah 2:259]]
+  - Bentuk ayat: `مِائَةَ`
+  - Makna pada ayat: seratus
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 2:259:35](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A259%3A35%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/مثل الذين ينفقون - 2-261#Teks ayat|Al-Baqarah 2:261]]
+  - Bentuk ayat: `مِّائَةُ`
+  - Makna pada ayat: seratus
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 2:261:16](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A261%3A16%29)
 ## Pertanyaan terbuka
 
 ## Tautan

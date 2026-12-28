@@ -7,6 +7,7 @@ meaning: "yang ditandai"
 occurrences:
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/مسومة عند ربك - 51-34#Teks ayat|Adh-Dhariyat 51:34]]"
   - "[[03 Al-Quran/Ayat/011 Hud/مسومة عند ربك - 11-83#Teks ayat|Hud 11:83]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/زين للناس حب - 3-14#Teks ayat|Ali 'Imran 3:14]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,13 @@ cssclasses:
   - Morfologi QAC: `N – accusative feminine indefinite (form II) passive participle ; اسم منصوب`
   - Sumber: [QAC 11:83:1](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A83%3A1%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/زين للناس حب - 3-14#Teks ayat|Ali 'Imran 3:14]]
+  - Bentuk ayat: `الْمُسَوَّمَةِ`
+  - Makna pada ayat: yang pilihan
+  - Fungsi gramatikal: ADJ – genitive feminine (form II) passive participle ; صفة مجرورة
+  - Morfologi QAC: `ADJ – genitive feminine (form II) passive participle ; صفة مجرورة`
+  - Sumber: [QAC 3:14:14](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A14%3A14%29)
 ## Pertanyaan terbuka
 
 

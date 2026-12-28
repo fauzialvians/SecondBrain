@@ -26,6 +26,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لقد كفر الذين - 5-17#Teks ayat|Al-Ma'idah 5:17]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ما المسيح ابن - 5-75#Teks ayat|Al-Ma'idah 5:75]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يوصيكم الله في - 4-11#Teks ayat|An-Nisa 4:11]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/هو الذي أنزل - 3-7#Teks ayat|Ali 'Imran 3:7]"
 cssclasses:
   - arabic-note
 ---
@@ -239,6 +240,13 @@ cssclasses:
   - Morfologi QAC: `RSLT – prefixed result particle ; P – prefixed preposition lām ; N – genitive feminine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; الفاء واقعة في جواب الشرط ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 4:11:47](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A11%3A47%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/هو الذي أنزل - 3-7#Teks ayat|Ali 'Imran 3:7]]
+  - Bentuk ayat: `أُمُّ`
+  - Makna pada ayat: isi pokok
+  - Fungsi gramatikal: N – nominative feminine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 3:7:10](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A7%3A10%29)
 ## Pertanyaan terbuka
 
 ## Tautan

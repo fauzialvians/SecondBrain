@@ -12,6 +12,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فتولى عنهم وقال - 7-79#Teks ayat|Al-A'raf 7:79]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ها أنتم أولاء تحبونهم - 3-119#Teks ayat|Ali 'Imran 3:119]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ولقد صدقكم الله - 3-152#Teks ayat|Ali 'Imran 3:152]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/قل إن كنتم - 3-31#Teks ayat|Ali 'Imran 3:31]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/لن تنالوا البر - 3-92#Teks ayat|Ali 'Imran 3:92]"
 cssclasses:
   - arabic-note
 ---
@@ -98,6 +100,20 @@ cssclasses:
   - Morfologi QAC: `V – 2nd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 3:152:20](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A152%3A20%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قل إن كنتم - 3-31#Teks ayat|Ali 'Imran 3:31]]
+  - Bentuk ayat: `تُحِبُّونَ`
+  - Makna pada ayat: mencintai
+  - Fungsi gramatikal: V – 2nd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 2nd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 3:31:4](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A31%3A4%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/لن تنالوا البر - 3-92#Teks ayat|Ali 'Imran 3:92]]
+  - Bentuk ayat: `تُحِبُّونَ ۚ`
+  - Makna pada ayat: kamu mencintai
+  - Fungsi gramatikal: V – 2nd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 2nd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 3:92:7](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A92%3A7%29)
 ## Pertanyaan terbuka
 
 ## Tautan

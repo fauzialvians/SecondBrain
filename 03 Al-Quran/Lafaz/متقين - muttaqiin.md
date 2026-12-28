@@ -47,6 +47,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وما يفعلوا من - 3-115#Teks ayat|Ali 'Imran 3:115]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وسارعوا إلى مغفرة - 3-133#Teks ayat|Ali 'Imran 3:133]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/هذا بيان للناس - 3-138#Teks ayat|Ali 'Imran 3:138]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/بلى من أوفى - 3-76#Teks ayat|Ali 'Imran 3:76]"
 cssclasses:
   - arabic-note
 ---
@@ -411,6 +412,13 @@ cssclasses:
   - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural (form VIII) active participle ; جار ومجرور`
   - Sumber: [QAC 3:138:6](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A138%3A6%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/بلى من أوفى - 3-76#Teks ayat|Ali 'Imran 3:76]]
+  - Bentuk ayat: `الْمُتَّقِينَ`
+  - Makna pada ayat: orang-orang yang bertakwa
+  - Fungsi gramatikal: N – accusative masculine plural (form VIII) active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural (form VIII) active participle ; اسم منصوب`
+  - Sumber: [QAC 3:76:9](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A76%3A9%29)
 ## Pertanyaan terbuka
 
 ## Tautan

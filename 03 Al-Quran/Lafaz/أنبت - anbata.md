@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "Dia menumbuhkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/071 Nuh/والله أنبتكم من - 71-17#Teks ayat|Nuh 71:17]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/فتقبلها ربها بقبول - 3-37#Teks ayat|Ali 'Imran 3:37]"
 cssclasses:
   - arabic-note
 ---
@@ -43,6 +44,14 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 71:17:2](https://corpus.quran.com/wordmorphology.jsp?location=%2871%3A17%3A2%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فتقبلها ربها بقبول - 3-37#Teks ayat|Ali 'Imran 3:37]]
+  - Bentuk ayat: `وَأَنبَتَهَا`
+  - Makna pada ayat: dan Dia menumbuhkannya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form IV) perfect verb ; PRON – 3rd person feminine singular object pronoun ; الواو عاطفة ; فعل ماض و«ها» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هَا` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form IV) perfect verb ; PRON – 3rd person feminine singular object pronoun ; الواو عاطفة ; فعل ماض و«ها» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 3:37:5](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A37%3A5%29)
 ## Pertanyaan terbuka
 
 ## Tautan

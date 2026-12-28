@@ -37,6 +37,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وما على الذين - 6-69#Teks ayat|Al-An'am 6:69]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يسألونك ماذا أحل - 5-4#Teks ayat|Al-Ma'idah 5:4]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وإن من أهل - 3-199#Teks ayat|Ali 'Imran 3:199]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن الدين عند - 3-19#Teks ayat|Ali 'Imran 3:19]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/تولج الليل في - 3-27#Teks ayat|Ali 'Imran 3:27]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/فتقبلها ربها بقبول - 3-37#Teks ayat|Ali 'Imran 3:37]"
 cssclasses:
   - arabic-note
 ---
@@ -347,6 +350,27 @@ cssclasses:
   - Morfologi QAC: `N – genitive masculine (form III) verbal noun ; اسم مجرور`
   - Sumber: [QAC 3:199:30](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A199%3A30%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن الدين عند - 3-19#Teks ayat|Ali 'Imran 3:19]]
+  - Bentuk ayat: `الْحِسَابِ`
+  - Makna pada ayat: membuat perhitungan
+  - Fungsi gramatikal: N – genitive masculine (form III) verbal noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine (form III) verbal noun ; اسم مجرور`
+  - Sumber: [QAC 3:19:26](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A19%3A26%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/تولج الليل في - 3-27#Teks ayat|Ali 'Imran 3:27]]
+  - Bentuk ayat: `حِسَابٍ`
+  - Makna pada ayat: perhitungan
+  - Fungsi gramatikal: N – genitive masculine indefinite (form III) verbal noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine indefinite (form III) verbal noun ; اسم مجرور`
+  - Sumber: [QAC 3:27:21](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A27%3A21%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فتقبلها ربها بقبول - 3-37#Teks ayat|Ali 'Imran 3:37]]
+  - Bentuk ayat: `حِسَابٍ`
+  - Makna pada ayat: perhitungan
+  - Fungsi gramatikal: N – genitive masculine indefinite (form III) verbal noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine indefinite (form III) verbal noun ; اسم مجرور`
+  - Sumber: [QAC 3:37:34](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A37%3A34%29)
 ## Pertanyaan terbuka
 
 ## Tautan

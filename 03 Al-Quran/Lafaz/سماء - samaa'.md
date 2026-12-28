@@ -114,6 +114,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وإن كان كبر - 6-35#Teks ayat|Al-An'am 6:35]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي أنزل - 6-99#Teks ayat|Al-An'am 6:99]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يسألك أهل الكتاب - 4-153#Teks ayat|An-Nisa 4:153]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن الله لا - 3-5#Teks ayat|Ali 'Imran 3:5]"
 cssclasses:
   - arabic-note
 ---
@@ -1030,6 +1031,13 @@ cssclasses:
   - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
   - Sumber: [QAC 4:153:9](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A153%3A9%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن الله لا - 3-5#Teks ayat|Ali 'Imran 3:5]]
+  - Bentuk ayat: `السَّمَاءِ`
+  - Makna pada ayat: langit
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 3:5:11](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A5%3A11%29)
 ## Pertanyaan terbuka
 
 ## Tautan

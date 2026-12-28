@@ -7,6 +7,7 @@ meaning: "tetapkanlah"
 occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/واكتب لنا في - 7-156#Teks ayat|Al-A'raf 7:156]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذا سمعوا ما - 5-83#Teks ayat|Al-Ma'idah 5:83]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ربنا آمنا بما - 3-53#Teks ayat|Ali 'Imran 3:53]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,14 @@ cssclasses:
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular imperative verb ; PRON – 1st person plural object pronoun ; الفاء استئنافية ; فعل أمر و«نا» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 5:83:19](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A83%3A19%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ربنا آمنا بما - 3-53#Teks ayat|Ali 'Imran 3:53]]
+  - Bentuk ayat: `فَاكْتُبْنَا`
+  - Makna pada ayat: maka catatlah kami
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine singular imperative verb ; PRON – 1st person plural object pronoun ; الفاء استئنافية ; فعل أمر و«نا» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (partikel fa prefiks), `نَا` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular imperative verb ; PRON – 1st person plural object pronoun ; الفاء استئنافية ; فعل أمر و«نا» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 3:53:7](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A53%3A7%29)
 ## Pertanyaan terbuka
 
 ## Tautan

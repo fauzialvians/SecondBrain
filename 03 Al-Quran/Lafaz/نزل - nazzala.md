@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال قد وقع - 7-71#Teks ayat|Al-A'raf 7:71]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-136#Teks ayat|An-Nisa 4:136]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/وقد نزل عليكم - 4-140#Teks ayat|An-Nisa 4:140]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/نزل عليك الكتاب - 3-3#Teks ayat|Ali 'Imran 3:3]"
 cssclasses:
   - arabic-note
 ---
@@ -123,6 +124,13 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine singular (form II) perfect verb ; فعل ماض`
   - Sumber: [QAC 4:140:2](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A140%3A2%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/نزل عليك الكتاب - 3-3#Teks ayat|Ali 'Imran 3:3]]
+  - Bentuk ayat: `نَزَّلَ`
+  - Makna pada ayat: Dia telah menurunkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) perfect verb ; فعل ماض`
+  - Sumber: [QAC 3:3:1](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A3%3A1%29)
 ## Pertanyaan terbuka
 
 ## Tautan

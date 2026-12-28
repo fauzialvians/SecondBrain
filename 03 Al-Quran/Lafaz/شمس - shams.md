@@ -36,6 +36,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/إن ربكم الله - 7-54#Teks ayat|Al-A'raf 7:54]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/فلما رأى الشمس - 6-78#Teks ayat|Al-An'am 6:78]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/فالق الإصباح وجعل - 6-96#Teks ayat|Al-An'am 6:96]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تر إلى - 2-258#Teks ayat|Al-Baqarah 2:258]"
 cssclasses:
   - arabic-note
 ---
@@ -320,6 +321,14 @@ cssclasses:
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative feminine noun → Sun ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 6:96:6](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A96%3A6%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تر إلى - 2-258#Teks ayat|Al-Baqarah 2:258]]
+  - Bentuk ayat: `بِالشَّمْسِ`
+  - Makna pada ayat: dengan matahari
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine noun → Sun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine noun → Sun ; جار ومجرور`
+  - Sumber: [QAC 2:258:29](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A258%3A29%29)
 ## Pertanyaan terbuka
 
 ## Tautan

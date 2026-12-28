@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/قال أجئتنا لتخرجنا - 20-57#Teks ayat|Taha 20:57]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/الر كتاب أنزلناه - 14-1#Teks ayat|Ibrahim 14:1]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إذ قال الله - 5-110#Teks ayat|Al-Ma'idah 5:110]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/تولج الليل في - 3-27#Teks ayat|Ali 'Imran 3:27]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,22 @@ cssclasses:
   - Morfologi QAC: `V – 2nd person masculine singular (form IV) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 5:110:44](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A110%3A44%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/تولج الليل في - 3-27#Teks ayat|Ali 'Imran 3:27]]
+  - Bentuk ayat: `وَتُخْرِجُ`
+  - Makna pada ayat: dan Engkau keluarkan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form IV) imperfect verb ; الواو عاطفة ; فعل مضارع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form IV) imperfect verb ; الواو عاطفة ; فعل مضارع`
+  - Sumber: [QAC 3:27:9](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A27%3A9%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/تولج الليل في - 3-27#Teks ayat|Ali 'Imran 3:27]]
+  - Bentuk ayat: `وَتُخْرِجُ`
+  - Makna pada ayat: dan Engkau keluarkan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form IV) imperfect verb ; الواو عاطفة ; فعل مضارع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form IV) imperfect verb ; الواو عاطفة ; فعل مضارع`
+  - Sumber: [QAC 3:27:13](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A27%3A13%29)
 ## Pertanyaan terbuka
 
 ## Tautan

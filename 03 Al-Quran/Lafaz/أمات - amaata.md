@@ -7,6 +7,7 @@ meaning: "mematikan"
 occurrences:
   - "[[03 Al-Quran/Ayat/080 Abasa/ثم أماته فأقبره - 80-21#Teks ayat|'Abasa 80:21]]"
   - "[[03 Al-Quran/Ayat/053 An-Najm/وأنه هو أمات - 53-44#Teks ayat|An-Najm 53:44]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أو كالذي مر - 2-259#Teks ayat|Al-Baqarah 2:259]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,14 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض`
   - Sumber: [QAC 53:44:3](https://corpus.quran.com/wordmorphology.jsp?location=%2853%3A44%3A3%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أو كالذي مر - 2-259#Teks ayat|Al-Baqarah 2:259]]
+  - Bentuk ayat: `فَأَمَاتَهُ`
+  - Makna pada ayat: maka mematikannya
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular (form IV) perfect verb ; PRON – 3rd person masculine singular object pronoun ; الفاء عاطفة ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (partikel fa prefiks), `هُ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular (form IV) perfect verb ; PRON – 3rd person masculine singular object pronoun ; الفاء عاطفة ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 2:259:17](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A259%3A17%29)
 ## Pertanyaan terbuka
 
 ## Tautan

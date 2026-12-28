@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فلما عتوا عن - 7-166#Teks ayat|Al-A'raf 7:166]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-8#Teks ayat|Al-Ma'idah 5:8]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-135#Teks ayat|An-Nisa 4:135]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ما كان لبشر - 3-79#Teks ayat|Ali 'Imran 3:79]"
 cssclasses:
   - arabic-note
 ---
@@ -87,6 +88,20 @@ cssclasses:
   - Morfologi QAC: `V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع اسم «كون»`
   - Sumber: [QAC 4:135:4](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A135%3A4%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ما كان لبشر - 3-79#Teks ayat|Ali 'Imran 3:79]]
+  - Bentuk ayat: `كُونُوا`
+  - Makna pada ayat: adalah/jadilah kamu
+  - Fungsi gramatikal: V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع اسم «كون»
+  - Morfologi QAC: `V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع اسم «كون»`
+  - Sumber: [QAC 3:79:13](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A79%3A13%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ما كان لبشر - 3-79#Teks ayat|Ali 'Imran 3:79]]
+  - Bentuk ayat: `كُونُوا`
+  - Makna pada ayat: kamu menjadi
+  - Fungsi gramatikal: V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع اسم «كون»
+  - Morfologi QAC: `V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع اسم «كون»`
+  - Sumber: [QAC 3:79:20](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A79%3A20%29)
 ## Pertanyaan terbuka
 
 

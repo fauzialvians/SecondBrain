@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "orang bodoh"
 occurrences:
   - "[[03 Al-Quran/Ayat/072 Al-Jinn/وأنه كان يقول - 72-4#Teks ayat|Al-Jinn 72:4]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-282#Teks ayat|Al-Baqarah 2:282]"
 cssclasses:
   - arabic-note
 ---
@@ -43,6 +44,13 @@ cssclasses:
   - Morfologi QAC: `N – nominative masculine noun ; PRON – 1st person plural possessive pronoun ; اسم مرفوع و«نا» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 72:4:4](https://corpus.quran.com/wordmorphology.jsp?location=%2872%3A4%3A4%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-282#Teks ayat|Al-Baqarah 2:282]]
+  - Bentuk ayat: `سَفِيهًا`
+  - Makna pada ayat: lemah akal
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 2:282:40](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A282%3A40%29)
 ## Pertanyaan terbuka
 
 ## Tautan

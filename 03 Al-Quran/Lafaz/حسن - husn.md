@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/الذين آمنوا وعملوا - 13-29#Teks ayat|Ar-Ra'd 13:29]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/فآتاهم الله ثواب - 3-148#Teks ayat|Ali 'Imran 3:148]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/فاستجاب لهم ربهم - 3-195#Teks ayat|Ali 'Imran 3:195]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/زين للناس حب - 3-14#Teks ayat|Ali 'Imran 3:14]"
 cssclasses:
   - arabic-note
 ---
@@ -132,6 +133,13 @@ cssclasses:
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 3:195:42](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A195%3A42%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/زين للناس حب - 3-14#Teks ayat|Ali 'Imran 3:14]]
+  - Bentuk ayat: `حُسْنُ`
+  - Makna pada ayat: yang terbaik
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 3:14:23](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A14%3A23%29)
 ## Pertanyaan terbuka
 
 ## Tautan

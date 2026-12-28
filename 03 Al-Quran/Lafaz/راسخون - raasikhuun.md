@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "orang-orang yang mendalam"
 occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/لكن الراسخون في - 4-162#Teks ayat|An-Nisa 4:162]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/هو الذي أنزل - 3-7#Teks ayat|Ali 'Imran 3:7]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
   - Sumber: [QAC 4:162:2](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A162%3A2%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/هو الذي أنزل - 3-7#Teks ayat|Ali 'Imran 3:7]]
+  - Bentuk ayat: `وَالرَّاسِخُونَ`
+  - Makna pada ayat: dan orang-orang yang mendalam
+  - Fungsi gramatikal: REM – prefixed resumption particle ; N – nominative masculine plural active participle ; الواو استئنافية ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; N – nominative masculine plural active participle ; الواو استئنافية ; اسم مرفوع`
+  - Sumber: [QAC 3:7:32](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A7%3A32%29)
 ## Pertanyaan terbuka
 
 ## Tautan

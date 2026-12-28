@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kamu mempercayai"
 occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/قالوا يا أبانا ما - 12-11#Teks ayat|Yusuf 12:11]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ومن أهل الكتاب - 3-75#Teks ayat|Ali 'Imran 3:75]"
 cssclasses:
   - arabic-note
 ---
@@ -43,6 +44,22 @@ cssclasses:
   - Morfologi QAC: `V – 2nd person masculine singular imperfect verb ; PRON – 1st person plural object pronoun ; فعل مضارع و«نا» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 12:11:6](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A11%3A6%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ومن أهل الكتاب - 3-75#Teks ayat|Ali 'Imran 3:75]]
+  - Bentuk ayat: `تَأْمَنْهُ`
+  - Makna pada ayat: kamu mempercayakannya
+  - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb, jussive mood ; PRON – 3rd person masculine singular object pronoun ; فعل مضارع مجزوم والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `V – 2nd person masculine singular imperfect verb, jussive mood ; PRON – 3rd person masculine singular object pronoun ; فعل مضارع مجزوم والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 3:75:6](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A75%3A6%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ومن أهل الكتاب - 3-75#Teks ayat|Ali 'Imran 3:75]]
+  - Bentuk ayat: `تَأْمَنْهُ`
+  - Makna pada ayat: kamu mempercayakannya
+  - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb, jussive mood ; PRON – 3rd person masculine singular object pronoun ; فعل مضارع مجزوم والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `V – 2nd person masculine singular imperfect verb, jussive mood ; PRON – 3rd person masculine singular object pronoun ; فعل مضارع مجزوم والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 3:75:13](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A75%3A13%29)
 ## Pertanyaan terbuka
 
 ## Tautan

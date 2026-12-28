@@ -40,6 +40,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/الذين قال لهم - 3-173#Teks ayat|Ali 'Imran 3:173]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين اشتروا - 3-177#Teks ayat|Ali 'Imran 3:177]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ربنا إننا سمعنا - 3-193#Teks ayat|Ali 'Imran 3:193]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/كيف يهدي الله - 3-86#Teks ayat|Ali 'Imran 3:86]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين كفروا - 3-90#Teks ayat|Ali 'Imran 3:90]"
 cssclasses:
   - arabic-note
 ---
@@ -396,6 +398,22 @@ cssclasses:
   - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine (form IV) verbal noun ; جار ومجرور`
   - Sumber: [QAC 3:193:6](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A193%3A6%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/كيف يهدي الله - 3-86#Teks ayat|Ali 'Imran 3:86]]
+  - Bentuk ayat: `إِيمَانِهِمْ`
+  - Makna pada ayat: iman mereka
+  - Fungsi gramatikal: N – genitive masculine (form IV) verbal noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – genitive masculine (form IV) verbal noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 3:86:7](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A86%3A7%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين كفروا - 3-90#Teks ayat|Ali 'Imran 3:90]]
+  - Bentuk ayat: `إِيمَانِهِمْ`
+  - Makna pada ayat: iman mereka
+  - Fungsi gramatikal: N – genitive masculine (form IV) verbal noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – genitive masculine (form IV) verbal noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 3:90:5](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A90%3A5%29)
 ## Pertanyaan terbuka
 
 

@@ -39,6 +39,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ورفعنا فوقهم الطور - 4-154#Teks ayat|An-Nisa 4:154]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ولو أنهم أقاموا - 5-66#Teks ayat|Al-Ma'idah 5:66]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يوصيكم الله في - 4-11#Teks ayat|An-Nisa 4:11]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/إذ قال الله - 3-55#Teks ayat|Ali 'Imran 3:55]"
 cssclasses:
   - arabic-note
 ---
@@ -362,6 +363,13 @@ cssclasses:
   - Morfologi QAC: `LOC – accusative masculine location adverb ; ظرف مكان منصوب`
   - Sumber: [QAC 4:11:12](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A11%3A12%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إذ قال الله - 3-55#Teks ayat|Ali 'Imran 3:55]]
+  - Bentuk ayat: `فَوْقَ`
+  - Makna pada ayat: di atas
+  - Fungsi gramatikal: LOC – accusative masculine location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative masculine location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 3:55:16](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A55%3A16%29)
 ## Pertanyaan terbuka
 
 ## Tautan

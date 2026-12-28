@@ -14,6 +14,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وليحكم أهل الإنجيل - 5-47#Teks ayat|Al-Ma'idah 5:47]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ولو أنهم أقاموا - 5-66#Teks ayat|Al-Ma'idah 5:66]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قل يا أهل الكتاب - 5-68#Teks ayat|Al-Ma'idah 5:68]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/نزل عليك الكتاب - 3-3#Teks ayat|Ali 'Imran 3:3]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ويعلمه الكتاب والحكمة - 3-48#Teks ayat|Ali 'Imran 3:48]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/يا أهل الكتاب لم - 3-65#Teks ayat|Ali 'Imran 3:65]"
 cssclasses:
   - arabic-note
 ---
@@ -114,6 +117,30 @@ cssclasses:
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – accusative proper noun → Injeel ; الواو عاطفة ; اسم علم منصوب`
   - Sumber: [QAC 5:68:10](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A68%3A10%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/نزل عليك الكتاب - 3-3#Teks ayat|Ali 'Imran 3:3]]
+  - Bentuk ayat: `وَالْإِنجِيلَ`
+  - Makna pada ayat: dan Injil
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – accusative proper noun → Injeel ; الواو عاطفة ; اسم علم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – accusative proper noun → Injeel ; الواو عاطفة ; اسم علم منصوب`
+  - Sumber: [QAC 3:3:11](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A3%3A11%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ويعلمه الكتاب والحكمة - 3-48#Teks ayat|Ali 'Imran 3:48]]
+  - Bentuk ayat: `وَالْإِنجِيلَ`
+  - Makna pada ayat: dan Injil
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – accusative proper noun → Injeel ; الواو عاطفة ; اسم علم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – accusative proper noun → Injeel ; الواو عاطفة ; اسم علم منصوب`
+  - Sumber: [QAC 3:48:5](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A48%3A5%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/يا أهل الكتاب لم - 3-65#Teks ayat|Ali 'Imran 3:65]]
+  - Bentuk ayat: `وَالْإِنجِيلُ`
+  - Makna pada ayat: dan Injil
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – nominative proper noun → Injeel ; الواو عاطفة ; اسم علم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – nominative proper noun → Injeel ; الواو عاطفة ; اسم علم مرفوع`
+  - Sumber: [QAC 3:65:10](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A65%3A10%29)
 ## Pertanyaan terbuka
 
 

@@ -28,6 +28,13 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لقد كفر الذين - 5-72#Teks ayat|Al-Ma'idah 5:72]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ما المسيح ابن - 5-75#Teks ayat|Al-Ma'idah 5:75]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لعن الذين كفروا - 5-78#Teks ayat|Al-Ma'idah 5:78]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/تلك الرسل فضلنا - 2-253#Teks ayat|Al-Baqarah 2:253]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/فلما وضعتها قالت - 3-36#Teks ayat|Ali 'Imran 3:36]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/فتقبلها ربها بقبول - 3-37#Teks ayat|Ali 'Imran 3:37]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/وإذ قالت الملائكة - 3-42#Teks ayat|Ali 'Imran 3:42]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/يا مريم اقنتي لربك - 3-43#Teks ayat|Ali 'Imran 3:43]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ذلك من أنباء - 3-44#Teks ayat|Ali 'Imran 3:44]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/إذ قالت الملائكة - 3-45#Teks ayat|Ali 'Imran 3:45]"
 cssclasses:
   - arabic-note
 ---
@@ -233,6 +240,66 @@ cssclasses:
   - Morfologi QAC: `PN – genitive feminine proper noun → Maryam ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
   - Sumber: [QAC 5:78:12](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A78%3A12%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/تلك الرسل فضلنا - 2-253#Teks ayat|Al-Baqarah 2:253]]
+  - Bentuk ayat: `مَرْيَمَ`
+  - Makna pada ayat: Maryam
+  - Fungsi gramatikal: PN – genitive feminine proper noun → Maryam ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive feminine proper noun → Maryam ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 2:253:17](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A253%3A17%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فلما وضعتها قالت - 3-36#Teks ayat|Ali 'Imran 3:36]]
+  - Bentuk ayat: `مَرْيَمَ`
+  - Makna pada ayat: Maryam
+  - Fungsi gramatikal: PN – accusative feminine proper noun → Maryam ; اسم علم منصوب
+  - Morfologi QAC: `PN – accusative feminine proper noun → Maryam ; اسم علم منصوب`
+  - Sumber: [QAC 3:36:17](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A36%3A17%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فتقبلها ربها بقبول - 3-37#Teks ayat|Ali 'Imran 3:37]]
+  - Bentuk ayat: `يَا مَرْيَمُ`
+  - Makna pada ayat: Wahai Maryam!
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; PN – nominative feminine proper noun → Maryam ; أداة نداء ; اسم علم مرفوع
+  - Imbuhan: `يَ` (imbuhan prefiks)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; PN – nominative feminine proper noun → Maryam ; أداة نداء ; اسم علم مرفوع`
+  - Sumber: [QAC 3:37:19](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A37%3A19%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وإذ قالت الملائكة - 3-42#Teks ayat|Ali 'Imran 3:42]]
+  - Bentuk ayat: `يَا مَرْيَمُ`
+  - Makna pada ayat: Wahai Maryam!
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; PN – nominative feminine proper noun → Maryam ; أداة نداء ; اسم علم مرفوع
+  - Imbuhan: `يَ` (imbuhan prefiks)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; PN – nominative feminine proper noun → Maryam ; أداة نداء ; اسم علم مرفوع`
+  - Sumber: [QAC 3:42:4](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A42%3A4%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/يا مريم اقنتي لربك - 3-43#Teks ayat|Ali 'Imran 3:43]]
+  - Bentuk ayat: `يَا مَرْيَمُ`
+  - Makna pada ayat: Wahai Maryam!
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; PN – nominative feminine proper noun → Maryam ; أداة نداء ; اسم علم مرفوع
+  - Imbuhan: `يَ` (imbuhan prefiks)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; PN – nominative feminine proper noun → Maryam ; أداة نداء ; اسم علم مرفوع`
+  - Sumber: [QAC 3:43:1](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A43%3A1%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ذلك من أنباء - 3-44#Teks ayat|Ali 'Imran 3:44]]
+  - Bentuk ayat: `مَرْيَمَ`
+  - Makna pada ayat: Maryam
+  - Fungsi gramatikal: PN – accusative feminine proper noun → Maryam ; اسم علم منصوب
+  - Morfologi QAC: `PN – accusative feminine proper noun → Maryam ; اسم علم منصوب`
+  - Sumber: [QAC 3:44:15](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A44%3A15%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إذ قالت الملائكة - 3-45#Teks ayat|Ali 'Imran 3:45]]
+  - Bentuk ayat: `يَا مَرْيَمُ`
+  - Makna pada ayat: Wahai Maryam!
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; PN – nominative feminine proper noun → Maryam ; أداة نداء ; اسم علم مرفوع
+  - Imbuhan: `يَ` (imbuhan prefiks)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; PN – nominative feminine proper noun → Maryam ; أداة نداء ; اسم علم مرفوع`
+  - Sumber: [QAC 3:45:4](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A45%3A4%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إذ قالت الملائكة - 3-45#Teks ayat|Ali 'Imran 3:45]]
+  - Bentuk ayat: `مَرْيَمَ`
+  - Makna pada ayat: maryam
+  - Fungsi gramatikal: PN – genitive feminine proper noun → Maryam ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive feminine proper noun → Maryam ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 3:45:14](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A45%3A14%29)
 ## Pertanyaan terbuka
 
 

@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "kursi"
 occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/ولقد فتنا سليمان - 38-34#Teks ayat|Sad 38:34]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الله لا إله - 2-255#Teks ayat|Al-Baqarah 2:255]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,14 @@ cssclasses:
   - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 38:34:6](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A34%3A6%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الله لا إله - 2-255#Teks ayat|Al-Baqarah 2:255]]
+  - Bentuk ayat: `كُرْسِيُّهُ`
+  - Makna pada ayat: kekuasaanNya
+  - Fungsi gramatikal: N – nominative masculine noun → Allah's Throne ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – nominative masculine noun → Allah's Throne ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:255:42](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A255%3A42%29)
 ## Pertanyaan terbuka
 
 ## Tautan

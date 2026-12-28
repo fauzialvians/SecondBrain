@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/قالوا أإذا متنا - 23-82#Teks ayat|Al-Mu'minun 23:82]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وقالوا أإذا كنا - 17-49#Teks ayat|Al-Isra 17:49]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/ذلك جزاؤهم بأنهم - 17-98#Teks ayat|Al-Isra 17:98]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أو كالذي مر - 2-259#Teks ayat|Al-Baqarah 2:259]"
 cssclasses:
   - arabic-note
 ---
@@ -146,6 +147,13 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine plural indefinite noun → Bone ; اسم منصوب`
   - Sumber: [QAC 17:98:9](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A98%3A9%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أو كالذي مر - 2-259#Teks ayat|Al-Baqarah 2:259]]
+  - Bentuk ayat: `الْعِظَامِ`
+  - Makna pada ayat: tulang belulang
+  - Fungsi gramatikal: N – genitive masculine plural noun → Bone ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural noun → Bone ; اسم مجرور`
+  - Sumber: [QAC 2:259:51](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A259%3A51%29)
 ## Pertanyaan terbuka
 
 ## Tautan

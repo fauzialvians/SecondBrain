@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/أحل لكم صيد - 5-96#Teks ayat|Al-Ma'idah 5:96]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وأن أقيموا الصلاة - 6-72#Teks ayat|Al-An'am 6:72]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ولئن متم أو - 3-158#Teks ayat|Ali 'Imran 3:158]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/قل للذين كفروا - 3-12#Teks ayat|Ali 'Imran 3:12]"
 cssclasses:
   - arabic-note
 ---
@@ -96,6 +97,14 @@ cssclasses:
   - Morfologi QAC: `V – 2nd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
   - Sumber: [QAC 3:158:7](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A158%3A7%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قل للذين كفروا - 3-12#Teks ayat|Ali 'Imran 3:12]]
+  - Bentuk ayat: `وَتُحْشَرُونَ`
+  - Makna pada ayat: dan kamu akan digiring
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural passive imperfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural passive imperfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
+  - Sumber: [QAC 3:12:5](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A12%3A5%29)
 ## Pertanyaan terbuka
 
 

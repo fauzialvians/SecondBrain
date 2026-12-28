@@ -7,6 +7,7 @@ meaning: "memancung"
 occurrences:
   - "[[03 Al-Quran/Ayat/047 Muhammad/فإذا لقيتم الذين - 47-4#Teks ayat|Muhammad 47:4]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/فراغ عليهم ضربا - 37-93#Teks ayat|As-Saffat 37:93]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/للفقراء الذين أحصروا - 2-273#Teks ayat|Al-Baqarah 2:273]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,13 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 37:93:3](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A93%3A3%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/للفقراء الذين أحصروا - 2-273#Teks ayat|Al-Baqarah 2:273]]
+  - Bentuk ayat: `ضَرْبًا`
+  - Makna pada ayat: berusaha
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 2:273:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A273%3A9%29)
 ## Pertanyaan terbuka
 
 ## Tautan

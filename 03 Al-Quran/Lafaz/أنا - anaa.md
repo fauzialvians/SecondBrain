@@ -68,6 +68,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/إني وجهت وجهي - 6-79#Teks ayat|Al-An'am 6:79]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قد جاءكم بصائر - 6-104#Teks ayat|Al-An'am 6:104]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لئن بسطت إلي - 5-28#Teks ayat|Al-Ma'idah 5:28]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تر إلى - 2-258#Teks ayat|Al-Baqarah 2:258]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/وإذ أخذ الله - 3-81#Teks ayat|Ali 'Imran 3:81]"
 cssclasses:
   - arabic-note
 ---
@@ -567,6 +569,21 @@ cssclasses:
   - Morfologi QAC: `PRON – 1st person singular personal pronoun ; ضمير منفصل`
   - Sumber: [QAC 5:28:7](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A28%3A7%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تر إلى - 2-258#Teks ayat|Al-Baqarah 2:258]]
+  - Bentuk ayat: `أَنَا`
+  - Makna pada ayat: saya
+  - Fungsi gramatikal: PRON – 1st person singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 1st person singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 2:258:21](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A258%3A21%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وإذ أخذ الله - 3-81#Teks ayat|Ali 'Imran 3:81]]
+  - Bentuk ayat: `وَأَنَا`
+  - Makna pada ayat: dan Aku
+  - Fungsi gramatikal: REM – prefixed resumption particle ; PRON – 1st person singular personal pronoun ; الواو استئنافية ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `ا` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `REM – prefixed resumption particle ; PRON – 1st person singular personal pronoun ; الواو استئنافية ; ضمير منفصل`
+  - Sumber: [QAC 3:81:30](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A81%3A30%29)
 ## Pertanyaan terbuka
 
 ## Tautan

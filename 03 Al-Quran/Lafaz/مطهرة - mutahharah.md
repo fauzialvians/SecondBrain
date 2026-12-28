@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/080 Abasa/مرفوعة مطهرة - 80-14#Teks ayat|'Abasa 80:14]]"
   - "[[03 Al-Quran/Ayat/098 Al-Bayyinah/رسول من الله - 98-2#Teks ayat|Al-Bayyinah 98:2]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/والذين آمنوا وعملوا - 4-57#Teks ayat|An-Nisa 4:57]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/قل أؤنبئكم بخير - 3-15#Teks ayat|Ali 'Imran 3:15]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,13 @@ cssclasses:
   - Morfologi QAC: `ADJ – nominative feminine indefinite (form II) passive participle ; صفة مرفوعة`
   - Sumber: [QAC 4:57:17](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A57%3A17%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قل أؤنبئكم بخير - 3-15#Teks ayat|Ali 'Imran 3:15]]
+  - Bentuk ayat: `مُّطَهَّرَةٌ`
+  - Makna pada ayat: yang disucikan
+  - Fungsi gramatikal: ADJ – nominative feminine indefinite (form II) passive participle ; صفة مرفوعة
+  - Morfologi QAC: `ADJ – nominative feminine indefinite (form II) passive participle ; صفة مرفوعة`
+  - Sumber: [QAC 3:15:18](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A15%3A18%29)
 ## Pertanyaan terbuka
 
 ## Tautan

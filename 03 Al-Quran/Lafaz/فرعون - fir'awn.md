@@ -69,6 +69,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولقد أخذنا آل - 7-130#Teks ayat|Al-A'raf 7:130]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وأورثنا القوم الذين - 7-137#Teks ayat|Al-A'raf 7:137]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإذ أنجيناكم من - 7-141#Teks ayat|Al-A'raf 7:141]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/كدأب آل فرعون - 3-11#Teks ayat|Ali 'Imran 3:11]"
 cssclasses:
   - arabic-note
 ---
@@ -604,6 +605,13 @@ cssclasses:
   - Morfologi QAC: `PN – genitive masculine proper noun → Pharaoh ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
   - Sumber: [QAC 7:141:5](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A141%3A5%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/كدأب آل فرعون - 3-11#Teks ayat|Ali 'Imran 3:11]]
+  - Bentuk ayat: `فِرْعَوْنَ`
+  - Makna pada ayat: Firaun
+  - Fungsi gramatikal: PN – genitive masculine proper noun → Pharaoh ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive masculine proper noun → Pharaoh ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 3:11:3](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A11%3A3%29)
 ## Pertanyaan terbuka
 
 ## Tautan

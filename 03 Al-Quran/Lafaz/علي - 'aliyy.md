@@ -15,6 +15,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/019 Maryam/ووهبنا لهم من - 19-50#Teks ayat|Maryam 19:50]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/ورفعناه مكانا عليا - 19-57#Teks ayat|Maryam 19:57]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/الرجال قوامون على - 4-34#Teks ayat|An-Nisa 4:34]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الله لا إله - 2-255#Teks ayat|Al-Baqarah 2:255]"
 cssclasses:
   - arabic-note
 ---
@@ -123,6 +124,13 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
   - Sumber: [QAC 4:34:39](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A34%3A39%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الله لا إله - 2-255#Teks ayat|Al-Baqarah 2:255]]
+  - Bentuk ayat: `الْعَلِيُّ`
+  - Makna pada ayat: Maha Tinggi
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 2:255:49](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A255%3A49%29)
 ## Pertanyaan terbuka
 
 ## Tautan

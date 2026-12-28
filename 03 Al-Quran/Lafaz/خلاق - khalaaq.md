@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "bagian"
 occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/كالذين من قبلكم - 9-69#Teks ayat|At-Tawbah 9:69]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين يشترون - 3-77#Teks ayat|Ali 'Imran 3:77]"
 cssclasses:
   - arabic-note
 ---
@@ -61,6 +62,13 @@ cssclasses:
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; جار ومجرور و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 9:69:20](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A69%3A20%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين يشترون - 3-77#Teks ayat|Ali 'Imran 3:77]]
+  - Bentuk ayat: `خَلَاقَ`
+  - Makna pada ayat: mendapat bagian
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 3:77:11](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A77%3A11%29)
 ## Pertanyaan terbuka
 
 ## Tautan

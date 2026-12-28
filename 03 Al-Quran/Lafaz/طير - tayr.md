@@ -20,6 +20,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/ودخل معه السجن - 12-36#Teks ayat|Yusuf 12:36]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/يا صاحبي السجن أما - 12-41#Teks ayat|Yusuf 12:41]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إذ قال الله - 5-110#Teks ayat|Al-Ma'idah 5:110]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال إبراهيم - 2-260#Teks ayat|Al-Baqarah 2:260]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ورسولا إلى بني - 3-49#Teks ayat|Ali 'Imran 3:49]"
 cssclasses:
   - arabic-note
 ---
@@ -174,6 +176,27 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine indefinite noun → Bird ; اسم منصوب`
   - Sumber: [QAC 5:110:37](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A110%3A37%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال إبراهيم - 2-260#Teks ayat|Al-Baqarah 2:260]]
+  - Bentuk ayat: `الطَّيْرِ`
+  - Makna pada ayat: burung
+  - Fungsi gramatikal: N – genitive masculine noun → Bird ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun → Bird ; اسم مجرور`
+  - Sumber: [QAC 2:260:21](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A260%3A21%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ورسولا إلى بني - 3-49#Teks ayat|Ali 'Imran 3:49]]
+  - Bentuk ayat: `الطَّيْرِ`
+  - Makna pada ayat: burung
+  - Fungsi gramatikal: N – genitive masculine noun → Bird ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun → Bird ; اسم مجرور`
+  - Sumber: [QAC 3:49:17](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A49%3A17%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ورسولا إلى بني - 3-49#Teks ayat|Ali 'Imran 3:49]]
+  - Bentuk ayat: `طَيْرًا`
+  - Makna pada ayat: seekor burung
+  - Fungsi gramatikal: N – accusative masculine indefinite noun → Bird ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine indefinite noun → Bird ; اسم منصوب`
+  - Sumber: [QAC 3:49:21](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A49%3A21%29)
 ## Pertanyaan terbuka
 
 ## Tautan

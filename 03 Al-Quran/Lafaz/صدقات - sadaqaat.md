@@ -10,6 +10,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/ومنهم من يلمزك - 9-58#Teks ayat|At-Tawbah 9:58]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/إنما الصدقات للفقراء - 9-60#Teks ayat|At-Tawbah 9:60]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/الذين يلمزون المطوعين - 9-79#Teks ayat|At-Tawbah 9:79]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-264#Teks ayat|Al-Baqarah 2:264]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن تبدوا الصدقات - 2-271#Teks ayat|Al-Baqarah 2:271]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يمحق الله الربا - 2-276#Teks ayat|Al-Baqarah 2:276]"
 cssclasses:
   - arabic-note
 ---
@@ -78,6 +81,28 @@ cssclasses:
   - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
   - Sumber: [QAC 9:79:7](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A79%3A7%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-264#Teks ayat|Al-Baqarah 2:264]]
+  - Bentuk ayat: `صَدَقَاتِكُم`
+  - Makna pada ayat: sedekahmu
+  - Fungsi gramatikal: N – accusative feminine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُم` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – accusative feminine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:264:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A264%3A6%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إن تبدوا الصدقات - 2-271#Teks ayat|Al-Baqarah 2:271]]
+  - Bentuk ayat: `الصَّدَقَاتِ`
+  - Makna pada ayat: sedekah
+  - Fungsi gramatikal: N – accusative feminine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine plural noun ; اسم منصوب`
+  - Sumber: [QAC 2:271:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A271%3A3%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يمحق الله الربا - 2-276#Teks ayat|Al-Baqarah 2:276]]
+  - Bentuk ayat: `الصَّدَقَاتِ ۗ`
+  - Makna pada ayat: sedekah
+  - Fungsi gramatikal: N – accusative feminine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine plural noun ; اسم منصوب`
+  - Sumber: [QAC 2:276:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A276%3A5%29)
 ## Pertanyaan terbuka
 
 

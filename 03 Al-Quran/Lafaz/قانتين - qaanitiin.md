@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/066 At-Tahrim/ومريم ابنت عمران - 66-12#Teks ayat|At-Tahrim 66:12]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/إن المسلمين والمسلمات - 33-35#Teks ayat|Al-Ahzab 33:35]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/وله من في - 30-26#Teks ayat|Ar-Rum 30:26]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/الصابرين والصادقين والقانتين - 3-17#Teks ayat|Ali 'Imran 3:17]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,14 @@ cssclasses:
   - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
   - Sumber: [QAC 30:26:8](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A26%3A8%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/الصابرين والصادقين والقانتين - 3-17#Teks ayat|Ali 'Imran 3:17]]
+  - Bentuk ayat: `وَالْقَانِتِينَ`
+  - Makna pada ayat: dan orang-orang yang tetap taat
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural active participle ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural active participle ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 3:17:3](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A17%3A3%29)
 ## Pertanyaan terbuka
 
 

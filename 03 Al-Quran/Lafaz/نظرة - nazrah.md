@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "pandangan"
 occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/فنظر نظرة في - 37-88#Teks ayat|As-Saffat 37:88]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإن كان ذو - 2-280#Teks ayat|Al-Baqarah 2:280]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 37:88:2](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A88%3A2%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإن كان ذو - 2-280#Teks ayat|Al-Baqarah 2:280]]
+  - Bentuk ayat: `فَنَظِرَةٌ`
+  - Makna pada ayat: maka berilah tangguh
+  - Fungsi gramatikal: REM – prefixed resumption particle ; N – nominative feminine indefinite noun ; الفاء استئنافية ; اسم مرفوع
+  - Imbuhan: `فَ` (partikel fa prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; N – nominative feminine indefinite noun ; الفاء استئنافية ; اسم مرفوع`
+  - Sumber: [QAC 2:280:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A280%3A5%29)
 ## Pertanyaan terbuka
 
 ## Tautan

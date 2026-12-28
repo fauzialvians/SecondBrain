@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "orang yang berdosa"
 occurrences:
   - "[[03 Al-Quran/Ayat/076 Al-Insan/فاصبر لحكم ربك - 76-24#Teks ayat|Al-Insan 76:24]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإن كنتم على - 2-283#Teks ayat|Al-Baqarah 2:283]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,13 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine singular indefinite active participle ; اسم منصوب`
   - Sumber: [QAC 76:24:7](https://corpus.quran.com/wordmorphology.jsp?location=%2876%3A24%3A7%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإن كنتم على - 2-283#Teks ayat|Al-Baqarah 2:283]]
+  - Bentuk ayat: `آثِمٌ`
+  - Makna pada ayat: berdosa
+  - Fungsi gramatikal: N – nominative masculine singular indefinite active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular indefinite active participle ; اسم مرفوع`
+  - Sumber: [QAC 2:283:27](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A283%3A27%29)
 ## Pertanyaan terbuka
 
 

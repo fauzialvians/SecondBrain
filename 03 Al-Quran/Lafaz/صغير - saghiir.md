@@ -7,6 +7,7 @@ meaning: "yang kecil"
 occurrences:
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/وكل صغير وكبير - 54-53#Teks ayat|Al-Qamar 54:53]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/واخفض لهما جناح - 17-24#Teks ayat|Al-Isra 17:24]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-282#Teks ayat|Al-Baqarah 2:282]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,13 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
   - Sumber: [QAC 17:24:12](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A24%3A12%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-282#Teks ayat|Al-Baqarah 2:282]]
+  - Bentuk ayat: `صَغِيرًا`
+  - Makna pada ayat: kecil
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 2:282:82](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A282%3A82%29)
 ## Pertanyaan terbuka
 
 

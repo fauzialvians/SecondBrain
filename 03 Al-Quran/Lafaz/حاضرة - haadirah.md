@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "yang dekat"
 occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/واسألهم عن القرية - 7-163#Teks ayat|Al-A'raf 7:163]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-282#Teks ayat|Al-Baqarah 2:282]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Morfologi QAC: `N – accusative feminine active participle ; اسم منصوب`
   - Sumber: [QAC 7:163:6](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A163%3A6%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-282#Teks ayat|Al-Baqarah 2:282]]
+  - Bentuk ayat: `حَاضِرَةً`
+  - Makna pada ayat: tunai
+  - Fungsi gramatikal: ADJ – accusative feminine indefinite active participle ; صفة منصوبة
+  - Morfologi QAC: `ADJ – accusative feminine indefinite active participle ; صفة منصوبة`
+  - Sumber: [QAC 2:282:100](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A282%3A100%29)
 ## Pertanyaan terbuka
 
 ## Tautan

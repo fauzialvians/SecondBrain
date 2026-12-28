@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "terhormat"
 occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها الذين آمنوا - 33-69#Teks ayat|Al-Ahzab 33:69]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/إذ قالت الملائكة - 3-45#Teks ayat|Ali 'Imran 3:45]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,13 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 33:69:16](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A69%3A16%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إذ قالت الملائكة - 3-45#Teks ayat|Ali 'Imran 3:45]]
+  - Bentuk ayat: `وَجِيهًا`
+  - Makna pada ayat: terkemuka
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 3:45:15](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A45%3A15%29)
 ## Pertanyaan terbuka
 
 ## Tautan

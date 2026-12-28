@@ -7,6 +7,7 @@ meaning: "kamu membawa; menghalau"
 occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/ولا على الذين - 9-92#Teks ayat|At-Tawbah 9:92]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولو شئنا لرفعناه - 7-176#Teks ayat|Al-A'raf 7:176]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/لا يكلف الله - 2-286#Teks ayat|Al-Baqarah 2:286]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,21 @@ cssclasses:
   - Morfologi QAC: `V – 2nd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
   - Sumber: [QAC 7:176:15](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A176%3A15%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/لا يكلف الله - 2-286#Teks ayat|Al-Baqarah 2:286]]
+  - Bentuk ayat: `تَحْمِلْ`
+  - Makna pada ayat: Engkau bebankan
+  - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 2nd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 2:286:22](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A286%3A22%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/لا يكلف الله - 2-286#Teks ayat|Al-Baqarah 2:286]]
+  - Bentuk ayat: `تُحَمِّلْنَا`
+  - Makna pada ayat: Engkau pikulkan pada kami
+  - Fungsi gramatikal: V – 2nd person masculine singular (form II) imperfect verb, jussive mood ; PRON – 1st person plural object pronoun ; فعل مضارع مجزوم و«نا» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نَا` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `V – 2nd person masculine singular (form II) imperfect verb, jussive mood ; PRON – 1st person plural object pronoun ; فعل مضارع مجزوم و«نا» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 2:286:33](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A286%3A33%29)
 ## Pertanyaan terbuka
 
 ## Tautan

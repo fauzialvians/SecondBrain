@@ -9,6 +9,10 @@
 
 ## Peta
 
+### Juz 3
+
+- [[03 Al-Quran/Surah/002 Al-Baqarah|2 Al-Baqarah]] (ayat 253–286) · [[03 Al-Quran/Surah/003 Ali 'Imran|3 Ali 'Imran]] (ayat 1–92)
+
 ### Juz 4
 
 - [[03 Al-Quran/Surah/003 Ali 'Imran|3 Ali 'Imran]] (ayat 93–200) · [[03 Al-Quran/Surah/004 An-Nisa|4 An-Nisa]] (ayat 1–23)

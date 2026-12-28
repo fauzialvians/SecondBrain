@@ -25,6 +25,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/وأن استغفروا ربكم - 11-3#Teks ayat|Hud 11:3]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/هو الذي خلقكم - 6-2#Teks ayat|Al-An'am 6:2]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي يتوفاكم - 6-60#Teks ayat|Al-An'am 6:60]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-282#Teks ayat|Al-Baqarah 2:282]"
 cssclasses:
   - arabic-note
 ---
@@ -213,6 +214,13 @@ cssclasses:
   - Morfologi QAC: `ADJ – nominative masculine indefinite (form II) passive participle ; صفة مرفوعة`
   - Sumber: [QAC 6:60:14](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A60%3A14%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-282#Teks ayat|Al-Baqarah 2:282]]
+  - Bentuk ayat: `مُّسَمًّى`
+  - Makna pada ayat: yang ditentukan
+  - Fungsi gramatikal: ADJ – genitive masculine indefinite (form II) passive participle ; صفة مجرورة
+  - Morfologi QAC: `ADJ – genitive masculine indefinite (form II) passive participle ; صفة مجرورة`
+  - Sumber: [QAC 2:282:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A282%3A9%29)
 ## Pertanyaan terbuka
 
 

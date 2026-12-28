@@ -25,6 +25,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/وقال الملك ائتوني - 12-54#Teks ayat|Yusuf 12:54]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/ذلك من أنباء - 12-102#Teks ayat|Yusuf 12:102]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/واستبقا الباب وقدت - 12-25#Teks ayat|Yusuf 12:25]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ذلك من أنباء - 3-44#Teks ayat|Ali 'Imran 3:44]"
 cssclasses:
   - arabic-note
 ---
@@ -229,6 +230,22 @@ cssclasses:
   - Morfologi QAC: `LOC – location adverb ; ظرف مكان`
   - Sumber: [QAC 12:25:9](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A25%3A9%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ذلك من أنباء - 3-44#Teks ayat|Ali 'Imran 3:44]]
+  - Bentuk ayat: `لَدَيْهِمْ`
+  - Makna pada ayat: disisi mereka
+  - Fungsi gramatikal: LOC – location adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف مكان و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `LOC – location adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف مكان و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 3:44:9](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A44%3A9%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ذلك من أنباء - 3-44#Teks ayat|Ali 'Imran 3:44]]
+  - Bentuk ayat: `لَدَيْهِمْ`
+  - Makna pada ayat: di sisi mereka
+  - Fungsi gramatikal: LOC – location adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف مكان و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `LOC – location adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف مكان و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 3:44:18](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A44%3A18%29)
 ## Pertanyaan terbuka
 
 ## Tautan

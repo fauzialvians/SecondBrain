@@ -20,6 +20,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لقد أخذنا ميثاق - 5-70#Teks ayat|Al-Ma'idah 5:70]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-77#Teks ayat|An-Nisa 4:77]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/يا أيها الذين آمنوا - 3-100#Teks ayat|Ali 'Imran 3:100]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ألم تر إلى - 3-23#Teks ayat|Ali 'Imran 3:23]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/وإن منهم لفريقا - 3-78#Teks ayat|Ali 'Imran 3:78]"
 cssclasses:
   - arabic-note
 ---
@@ -202,6 +204,21 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 3:100:6](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A100%3A6%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ألم تر إلى - 3-23#Teks ayat|Ali 'Imran 3:23]]
+  - Bentuk ayat: `فَرِيقٌ`
+  - Makna pada ayat: segolongan/sebagian
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 3:23:17](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A23%3A17%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وإن منهم لفريقا - 3-78#Teks ayat|Ali 'Imran 3:78]]
+  - Bentuk ayat: `لَفَرِيقًا`
+  - Makna pada ayat: ada segolongan
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – accusative masculine indefinite noun ; اللام لام التوكيد ; اسم منصوب
+  - Imbuhan: `لَ` (huruf taqlīd prefiks)
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – accusative masculine indefinite noun ; اللام لام التوكيد ; اسم منصوب`
+  - Sumber: [QAC 3:78:3](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A78%3A3%29)
 ## Pertanyaan terbuka
 
 ## Tautan

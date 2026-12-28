@@ -11,6 +11,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-51#Teks ayat|An-Nisa 4:51]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-60#Teks ayat|An-Nisa 4:60]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/الذين آمنوا يقاتلون - 4-76#Teks ayat|An-Nisa 4:76]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/لا إكراه في - 2-256#Teks ayat|Al-Baqarah 2:256]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الله ولي الذين - 2-257#Teks ayat|Al-Baqarah 2:257]"
 cssclasses:
   - arabic-note
 ---
@@ -86,6 +88,21 @@ cssclasses:
   - Morfologi QAC: `N – genitive noun ; اسم مجرور`
   - Sumber: [QAC 4:76:12](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A76%3A12%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/لا إكراه في - 2-256#Teks ayat|Al-Baqarah 2:256]]
+  - Bentuk ayat: `بِالطَّاغُوتِ`
+  - Makna pada ayat: kepada Taghut (berhala)
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive noun ; جار ومجرور`
+  - Sumber: [QAC 2:256:12](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A256%3A12%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الله ولي الذين - 2-257#Teks ayat|Al-Baqarah 2:257]]
+  - Bentuk ayat: `الطَّاغُوتُ`
+  - Makna pada ayat: berhala
+  - Fungsi gramatikal: N – nominative noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative noun ; اسم مرفوع`
+  - Sumber: [QAC 2:257:13](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A257%3A13%29)
 ## Pertanyaan terbuka
 
 ## Tautan

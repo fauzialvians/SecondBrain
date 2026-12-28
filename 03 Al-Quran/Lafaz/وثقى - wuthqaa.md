@@ -6,6 +6,7 @@ part_of_speech: "sifat (QAC POS ADJ)"
 meaning: "teguh/kokoh"
 occurrences:
   - "[[03 Al-Quran/Ayat/031 Luqman/ومن يسلم وجهه - 31-22#Teks ayat|Luqman 31:22]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/لا إكراه في - 2-256#Teks ayat|Al-Baqarah 2:256]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,13 @@ cssclasses:
   - Morfologi QAC: `ADJ – accusative feminine singular adjective ; صفة منصوبة`
   - Sumber: [QAC 31:22:11](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A22%3A11%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/لا إكراه في - 2-256#Teks ayat|Al-Baqarah 2:256]]
+  - Bentuk ayat: `الْوُثْقَىٰ`
+  - Makna pada ayat: yang teguh
+  - Fungsi gramatikal: ADJ – genitive feminine singular adjective ; صفة مجرورة
+  - Morfologi QAC: `ADJ – genitive feminine singular adjective ; صفة مجرورة`
+  - Sumber: [QAC 2:256:18](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A256%3A18%29)
 ## Pertanyaan terbuka
 
 ## Tautan

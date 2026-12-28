@@ -6,6 +6,7 @@ part_of_speech: "harf jar + pronomina orang pertama tunggal (QAC POS P + PRON)"
 meaning: "kepadaku"
 occurrences:
   - "[[03 Al-Quran/Ayat/072 Al-Jinn/قل أوحي إلي - 72-1#Teks ayat|Al-Jinn 72:1]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/إذ قال الله - 3-55#Teks ayat|Ali 'Imran 3:55]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,20 @@ cssclasses:
   - Morfologi QAC: `P – preposition ; PRON – 1st person singular object pronoun ; جار ومجرور`
   - Sumber: [QAC 72:1:3](https://corpus.quran.com/wordmorphology.jsp?location=%2872%3A1%3A3%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إذ قال الله - 3-55#Teks ayat|Ali 'Imran 3:55]]
+  - Bentuk ayat: `إِلَيَّ`
+  - Makna pada ayat: kepadaKu
+  - Fungsi gramatikal: P – preposition ; PRON – 1st person singular object pronoun ; جار ومجرور
+  - Morfologi QAC: `P – preposition ; PRON – 1st person singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 3:55:8](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A55%3A8%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إذ قال الله - 3-55#Teks ayat|Ali 'Imran 3:55]]
+  - Bentuk ayat: `إِلَيَّ`
+  - Makna pada ayat: kepadaKu
+  - Fungsi gramatikal: P – preposition ; PRON – 1st person singular object pronoun ; جار ومجرور
+  - Morfologi QAC: `P – preposition ; PRON – 1st person singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 3:55:23](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A55%3A23%29)
 ## Pertanyaan terbuka
 
 ## Tautan

@@ -6,6 +6,7 @@ part_of_speech: "fiil mudhari orang pertama jamak"
 meaning: "kami memanggil"
 occurrences:
   - "[[03 Al-Quran/Ayat/096 Al-Alaq/سندع الزبانية - 96-18#Teks ayat|Al-‘Alaq 96:18]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/فمن حاجك فيه - 3-61#Teks ayat|Ali 'Imran 3:61]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,13 @@ cssclasses:
   - Morfologi QAC: `FUT – prefixed future particle sa ; V – 1st person plural imperfect verb حرف استقبال; فعل مضارع`
   - Sumber: [QAC 96:18:1](https://corpus.quran.com/wordmorphology.jsp?location=%2896%3A18%3A1%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فمن حاجك فيه - 3-61#Teks ayat|Ali 'Imran 3:61]]
+  - Bentuk ayat: `نَدْعُ`
+  - Makna pada ayat: kita memanggil
+  - Fungsi gramatikal: V – 1st person plural imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 1st person plural imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 3:61:12](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A61%3A12%29)
 ## Pertanyaan terbuka
 
 ## Tautan

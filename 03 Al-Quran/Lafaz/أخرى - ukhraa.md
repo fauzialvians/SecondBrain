@@ -29,6 +29,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قل أي شيء - 6-19#Teks ayat|Al-An'am 6:19]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/وإذا كنت فيهم - 4-102#Teks ayat|An-Nisa 4:102]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/إذ تصعدون ولا - 3-153#Teks ayat|Ali 'Imran 3:153]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-282#Teks ayat|Al-Baqarah 2:282]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/قد كان لكم - 3-13#Teks ayat|Ali 'Imran 3:13]"
 cssclasses:
   - arabic-note
 ---
@@ -237,6 +239,21 @@ cssclasses:
   - Morfologi QAC: `N – genitive feminine singular noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 3:153:10](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A153%3A10%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-282#Teks ayat|Al-Baqarah 2:282]]
+  - Bentuk ayat: `الْأُخْرَىٰ ۚ`
+  - Makna pada ayat: yang lain
+  - Fungsi gramatikal: N – accusative feminine singular noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine singular noun ; اسم منصوب`
+  - Sumber: [QAC 2:282:71](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A282%3A71%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قد كان لكم - 3-13#Teks ayat|Ali 'Imran 3:13]]
+  - Bentuk ayat: `وَأُخْرَىٰ`
+  - Makna pada ayat: dan yang lain
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative feminine singular noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative feminine singular noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 3:13:13](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A13%3A13%29)
 ## Pertanyaan terbuka
 
 - Gloss Quran.com untuk `أُخْرَاكُمْ` (3:153:10) adalah “yang lain di antara kamu”, sedangkan terjemahan Kemenag memakai “belakang”. Perlu dibandingkan dengan rujukan leksikal.

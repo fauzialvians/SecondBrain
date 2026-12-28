@@ -13,6 +13,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وقفينا على آثارهم - 5-46#Teks ayat|Al-Ma'idah 5:46]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وأنزلنا إليك الكتاب - 5-48#Teks ayat|Al-Ma'idah 5:48]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين أوتوا - 4-47#Teks ayat|An-Nisa 4:47]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/نزل عليك الكتاب - 3-3#Teks ayat|Ali 'Imran 3:3]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/فنادته الملائكة وهو - 3-39#Teks ayat|Ali 'Imran 3:39]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ومصدقا لما بين - 3-50#Teks ayat|Ali 'Imran 3:50]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/وإذ أخذ الله - 3-81#Teks ayat|Ali 'Imran 3:81]"
 cssclasses:
   - arabic-note
 ---
@@ -113,6 +117,35 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine indefinite (form II) active participle ; اسم منصوب`
   - Sumber: [QAC 4:47:8](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A47%3A8%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/نزل عليك الكتاب - 3-3#Teks ayat|Ali 'Imran 3:3]]
+  - Bentuk ayat: `مُصَدِّقًا`
+  - Makna pada ayat: membenarkan
+  - Fungsi gramatikal: N – accusative masculine indefinite (form II) active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine indefinite (form II) active participle ; اسم منصوب`
+  - Sumber: [QAC 3:3:5](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A3%3A5%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فنادته الملائكة وهو - 3-39#Teks ayat|Ali 'Imran 3:39]]
+  - Bentuk ayat: `مُصَدِّقًا`
+  - Makna pada ayat: membenarkan
+  - Fungsi gramatikal: N – accusative masculine indefinite (form II) active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine indefinite (form II) active participle ; اسم منصوب`
+  - Sumber: [QAC 3:39:12](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A39%3A12%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ومصدقا لما بين - 3-50#Teks ayat|Ali 'Imran 3:50]]
+  - Bentuk ayat: `وَمُصَدِّقًا`
+  - Makna pada ayat: dan membenarkan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite (form II) active participle ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite (form II) active participle ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 3:50:1](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A50%3A1%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وإذ أخذ الله - 3-81#Teks ayat|Ali 'Imran 3:81]]
+  - Bentuk ayat: `مُّصَدِّقٌ`
+  - Makna pada ayat: membenarkan
+  - Fungsi gramatikal: ADJ – nominative masculine indefinite (form II) active participle ; صفة مرفوعة
+  - Morfologi QAC: `ADJ – nominative masculine indefinite (form II) active participle ; صفة مرفوعة`
+  - Sumber: [QAC 3:81:14](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A81%3A14%29)
 ## Pertanyaan terbuka
 
 

@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/لكل أمة جعلنا - 22-67#Teks ayat|Al-Hajj 22:67]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ادع إلى سبيل - 16-125#Teks ayat|An-Nahl 16:125]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولما وقع عليهم - 7-134#Teks ayat|Al-A'raf 7:134]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال إبراهيم - 2-260#Teks ayat|Al-Baqarah 2:260]"
 cssclasses:
   - arabic-note
 ---
@@ -83,6 +84,14 @@ cssclasses:
   - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
   - Sumber: [QAC 7:134:7](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A134%3A7%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال إبراهيم - 2-260#Teks ayat|Al-Baqarah 2:260]]
+  - Bentuk ayat: `ادْعُهُنَّ`
+  - Makna pada ayat: panggillah dia
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; PRON – 3rd person feminine plural object pronoun ; فعل أمر و«هن» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُنَّ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; PRON – 3rd person feminine plural object pronoun ; فعل أمر و«هن» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 2:260:32](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A260%3A32%29)
 ## Pertanyaan terbuka
 
 ## Tautan

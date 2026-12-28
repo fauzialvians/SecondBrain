@@ -19,6 +19,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ولكم نصف ما - 4-12#Teks ayat|An-Nisa 4:12]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/واللاتي يأتين الفاحشة - 4-15#Teks ayat|An-Nisa 4:15]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/حرمت عليكم أمهاتكم - 4-23#Teks ayat|An-Nisa 4:23]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/هو الذي أنزل - 3-7#Teks ayat|Ali 'Imran 3:7]"
 cssclasses:
   - arabic-note
 ---
@@ -202,6 +203,13 @@ cssclasses:
   - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person feminine plural personal pronoun ; جار ومجرور`
   - Sumber: [QAC 4:23:33](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A23%3A33%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/هو الذي أنزل - 3-7#Teks ayat|Ali 'Imran 3:7]]
+  - Bentuk ayat: `هُنَّ`
+  - Makna pada ayat: itulah
+  - Fungsi gramatikal: PRON – 3rd person feminine plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person feminine plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 3:7:9](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A7%3A9%29)
 ## Pertanyaan terbuka
 
 
