@@ -14,6 +14,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/وما منعهم أن - 9-54#Teks ayat|At-Tawbah 9:54]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/ليس على الضعفاء - 9-91#Teks ayat|At-Tawbah 9:91]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/ولا على الذين - 9-92#Teks ayat|At-Tawbah 9:92]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/الذين يقيمون الصلاة - 8-3#Teks ayat|Al-Anfal 8:3]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/إن الذين كفروا - 8-36#Teks ayat|Al-Anfal 8:36]]"
 cssclasses:
   - arabic-note
 ---
@@ -113,6 +115,31 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 9:92:23](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A92%3A23%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/الذين يقيمون الصلاة - 8-3#Teks ayat|Al-Anfal 8:3]]
+  - Bentuk ayat: `يُنفِقُونَ`
+  - Makna pada ayat: mereka menafkahkan
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 8:3:6](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A3%3A6%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/إن الذين كفروا - 8-36#Teks ayat|Al-Anfal 8:36]]
+  - Bentuk ayat: `يُنفِقُونَ`
+  - Makna pada ayat: mereka akan menafkahkan
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 8:36:4](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A36%3A4%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/إن الذين كفروا - 8-36#Teks ayat|Al-Anfal 8:36]]
+  - Bentuk ayat: `فَسَيُنفِقُونَهَا`
+  - Makna pada ayat: maka mereka menafkahkannya
+  - Fungsi gramatikal: REM – prefixed resumption particle ; FUT – prefixed future particle sa ; V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; PRON – 3rd person feminine singular object pronoun ; الفاء استئنافية ; حرف استقبال ; فعل مضارع والواو ضمير متصل في محل رفع فاعل و«ها» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (segmen QAC REM), `سَ` (segmen QAC FUT), `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; FUT – prefixed future particle sa ; V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; PRON – 3rd person feminine singular object pronoun ; الفاء استئنافية ; حرف استقبال ; فعل مضارع والواو ضمير متصل في محل رفع فاعل و«ها» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 8:36:10](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A36%3A10%29)
 
 ## Pertanyaan terbuka
 

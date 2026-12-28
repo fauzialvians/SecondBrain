@@ -3,7 +3,7 @@ type: quran-lexeme
 lemma: "أَدْنَىٰ"
 root: "[[03 Al-Quran/Akar Kata/Referensi/دنو|دنو]]"
 part_of_speech: "zharf (QAC POS T)"
-meaning: "kurang"
+meaning: "kurang; yang rendah"
 occurrences:
   - "[[03 Al-Quran/Ayat/073 Al-Muzzammil/۞ إن ربك يعلم - 73-20#Teks ayat|Al-Muzzammil 73:20]]"
   - "[[03 Al-Quran/Ayat/058 Al-Mujadila/ألم تر أن - 58-7#Teks ayat|Al-Mujadila 58:7]]"
@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي قل - 33-59#Teks ayat|Al-Ahzab 33:59]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/في أدنى الأرض - 30-3#Teks ayat|Ar-Rum 30:3]]"
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/ولنذيقنهم من العذاب - 32-21#Teks ayat|As-Sajdah 32:21]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فخلف من بعدهم - 7-169#Teks ayat|Al-A'raf 7:169]]"
 cssclasses:
   - arabic-note
 ---
@@ -22,7 +23,7 @@ cssclasses:
 > **Lafaz:** أَدْنَىٰ
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/دنو|دنو]]
 > **Kedudukan:** <span class="pos-isim">zharf (QAC POS T)</span>
-> **Arti ringkas:** kurang
+> **Arti ringkas:** kurang; yang rendah
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -89,6 +90,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
   - Sumber: [QAC 32:21:4](https://corpus.quran.com/wordmorphology.jsp?location=%2832%3A21%3A4%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فخلف من بعدهم - 7-169#Teks ayat|Al-A'raf 7:169]]
+  - Bentuk ayat: `الْأَدْنَىٰ`
+  - Makna pada ayat: yang rendah
+  - Fungsi gramatikal: N – genitive masculine singular noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine singular noun ; اسم مجرور`
+  - Sumber: [QAC 7:169:10](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A169%3A10%29)
 
 ## Pertanyaan terbuka
 

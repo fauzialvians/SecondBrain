@@ -40,6 +40,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/ثم قيل للذين - 10-52#Teks ayat|Yunus 10:52]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-38#Teks ayat|At-Tawbah 9:38]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/ولو أرادوا الخروج - 9-46#Teks ayat|At-Tawbah 9:46]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإذ قيل لهم - 7-161#Teks ayat|Al-A'raf 7:161]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فبدل الذين ظلموا - 7-162#Teks ayat|Al-A'raf 7:162]]"
 cssclasses:
   - arabic-note
 ---
@@ -340,6 +342,20 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular passive perfect verb ; الواو عاطفة ; فعل ماض مبني للمجهول`
   - Sumber: [QAC 9:46:12](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A46%3A12%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإذ قيل لهم - 7-161#Teks ayat|Al-A'raf 7:161]]
+  - Bentuk ayat: `قِيلَ`
+  - Makna pada ayat: dikatakan
+  - Fungsi gramatikal: V – 3rd person masculine singular passive perfect verb ; فعل ماض مبني للمجهول
+  - Morfologi QAC: `V – 3rd person masculine singular passive perfect verb ; فعل ماض مبني للمجهول`
+  - Sumber: [QAC 7:161:2](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A161%3A2%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فبدل الذين ظلموا - 7-162#Teks ayat|Al-A'raf 7:162]]
+  - Bentuk ayat: `قِيلَ`
+  - Makna pada ayat: dikatakan
+  - Fungsi gramatikal: V – 3rd person masculine singular passive perfect verb ; فعل ماض مبني للمجهول
+  - Morfologi QAC: `V – 3rd person masculine singular passive perfect verb ; فعل ماض مبني للمجهول`
+  - Sumber: [QAC 7:162:8](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A162%3A8%29)
 
 ## Pertanyaan terbuka
 

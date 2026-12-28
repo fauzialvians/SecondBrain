@@ -64,6 +64,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/ثم بعثنا من - 10-74#Teks ayat|Yunus 10:74]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/ثم ننجي رسلنا - 10-103#Teks ayat|Yunus 10:103]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/ألم يأتهم نبأ - 9-70#Teks ayat|At-Tawbah 9:70]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/تلك القرى نقص - 7-101#Teks ayat|Al-A'raf 7:101]]"
 cssclasses:
   - arabic-note
 ---
@@ -608,6 +609,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 9:70:17](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A70%3A17%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/تلك القرى نقص - 7-101#Teks ayat|Al-A'raf 7:101]]
+  - Bentuk ayat: `رُسُلُهُم`
+  - Makna pada ayat: Rasul-Rasul mereka
+  - Fungsi gramatikal: N – nominative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 7:101:9](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A101%3A9%29)
 
 ## Pertanyaan terbuka
 

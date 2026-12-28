@@ -18,6 +18,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/حتى إذا استيأس - 12-110#Teks ayat|Yusuf 12:110]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/وإن يريدوا أن - 8-62#Teks ayat|Al-Anfal 8:62]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/إن الذين آمنوا - 8-72#Teks ayat|Al-Anfal 8:72]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولا يستطيعون لهم - 7-192#Teks ayat|Al-A'raf 7:192]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/والذين تدعون من - 7-197#Teks ayat|Al-A'raf 7:197]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/وما جعله الله - 8-10#Teks ayat|Al-Anfal 8:10]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/واذكروا إذ أنتم - 8-26#Teks ayat|Al-Anfal 8:26]]"
 cssclasses:
   - arabic-note
 ---
@@ -149,6 +153,40 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 8:72:35](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A72%3A35%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولا يستطيعون لهم - 7-192#Teks ayat|Al-A'raf 7:192]]
+  - Bentuk ayat: `نَصْرًا`
+  - Makna pada ayat: pertolongan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 7:192:4](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A192%3A4%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/والذين تدعون من - 7-197#Teks ayat|Al-A'raf 7:197]]
+  - Bentuk ayat: `نَصْرَكُمْ`
+  - Makna pada ayat: menolong kamu
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 7:197:7](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A197%3A7%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/وما جعله الله - 8-10#Teks ayat|Al-Anfal 8:10]]
+  - Bentuk ayat: `النَّصْرُ`
+  - Makna pada ayat: pertolongan/kemenangan
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 8:10:10](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A10%3A10%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/واذكروا إذ أنتم - 8-26#Teks ayat|Al-Anfal 8:26]]
+  - Bentuk ayat: `بِنَصْرِهِ`
+  - Makna pada ayat: dengan pertolonganNya
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِ` (huruf jar prefiks), `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 8:26:14](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A26%3A14%29)
 
 ## Pertanyaan terbuka
 

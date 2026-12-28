@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "gangguan"
 occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/وإما ينزغنك من - 41-36#Teks ayat|Fussilat 41:36]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإما ينزغنك من - 7-200#Teks ayat|Al-A'raf 7:200]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 41:36:5](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A36%3A5%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإما ينزغنك من - 7-200#Teks ayat|Al-A'raf 7:200]]
+  - Bentuk ayat: `نَزْغٌ`
+  - Makna pada ayat: tipuan/godaan
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 7:200:5](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A200%3A5%29)
 
 ## Pertanyaan terbuka
 

@@ -19,6 +19,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/019 Maryam/لا يسمعون فيها - 19-62#Teks ayat|Maryam 19:62]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/والله أنزل من - 16-65#Teks ayat|An-Nahl 16:65]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/هو الذي جعل - 10-67#Teks ayat|Yunus 10:67]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/أولم يهد للذين - 7-100#Teks ayat|Al-A'raf 7:100]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولقد ذرأنا لجهنم - 7-179#Teks ayat|Al-A'raf 7:179]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ألهم أرجل يمشون - 7-195#Teks ayat|Al-A'raf 7:195]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/ولا تكونوا كالذين - 8-21#Teks ayat|Al-Anfal 8:21]]"
 cssclasses:
   - arabic-note
 ---
@@ -159,6 +163,38 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 10:67:15](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A67%3A15%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/أولم يهد للذين - 7-100#Teks ayat|Al-A'raf 7:100]]
+  - Bentuk ayat: `يَسْمَعُونَ`
+  - Makna pada ayat: mereka dapat mendengar
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 7:100:19](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A100%3A19%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولقد ذرأنا لجهنم - 7-179#Teks ayat|Al-A'raf 7:179]]
+  - Bentuk ayat: `يَسْمَعُونَ`
+  - Makna pada ayat: mendengar
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 7:179:21](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A179%3A21%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ألهم أرجل يمشون - 7-195#Teks ayat|Al-A'raf 7:195]]
+  - Bentuk ayat: `يَسْمَعُونَ`
+  - Makna pada ayat: mereka mendengar
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 7:195:18](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A195%3A18%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/ولا تكونوا كالذين - 8-21#Teks ayat|Al-Anfal 8:21]]
+  - Bentuk ayat: `يَسْمَعُونَ`
+  - Makna pada ayat: mereka mendengar
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 8:21:8](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A21%3A8%29)
 
 ## Pertanyaan terbuka
 

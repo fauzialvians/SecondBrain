@@ -62,6 +62,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/وراودته التي هو - 12-23#Teks ayat|Yusuf 12:23]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/عفا الله عنك - 9-43#Teks ayat|At-Tawbah 9:43]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/لقد ابتغوا الفتنة - 9-48#Teks ayat|At-Tawbah 9:48]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وقالوا مهما تأتنا - 7-132#Teks ayat|Al-A'raf 7:132]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولما وقع عليهم - 7-134#Teks ayat|Al-A'raf 7:134]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/وإذ يمكر بك - 8-30#Teks ayat|Al-Anfal 8:30]]"
 cssclasses:
   - arabic-note
 ---
@@ -585,6 +588,30 @@ cssclasses:
   - Imbuhan: `لَ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition lām ; PRON – 2nd person masculine singular personal pronoun ; جار ومجرور`
   - Sumber: [QAC 9:48:7](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A48%3A7%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وقالوا مهما تأتنا - 7-132#Teks ayat|Al-A'raf 7:132]]
+  - Bentuk ayat: `لَكَ`
+  - Makna pada ayat: kepadamu
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 2nd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 2nd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 7:132:11](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A132%3A11%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولما وقع عليهم - 7-134#Teks ayat|Al-A'raf 7:134]]
+  - Bentuk ayat: `لَكَ`
+  - Makna pada ayat: kepadamu
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 2nd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 2nd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 7:134:18](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A134%3A18%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/وإذ يمكر بك - 8-30#Teks ayat|Al-Anfal 8:30]]
+  - Bentuk ayat: `بِكَ`
+  - Makna pada ayat: terhadap kamu
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 2nd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 2nd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 8:30:3](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A30%3A3%29)
 
 ## Pertanyaan terbuka
 

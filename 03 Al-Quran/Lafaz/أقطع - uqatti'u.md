@@ -7,6 +7,7 @@ meaning: "aku memotong"
 occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال آمنتم له - 26-49#Teks ayat|Ash-Shu'ara 26:49]]"
   - "[[03 Al-Quran/Ayat/020 Taha/قال آمنتم له - 20-71#Teks ayat|Taha 20:71]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/لأقطعن أيديكم وأرجلكم - 7-124#Teks ayat|Al-A'raf 7:124]]"
 cssclasses:
   - arabic-note
 ---
@@ -52,6 +53,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `REM – prefixed resumption particle ; EMPH – emphatic prefix lām ; V – 1st person singular (form II) imperfect verb ; EMPH – emphatic suffix nūn ; الفاء استئنافية ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد`
   - Sumber: [QAC 20:71:13](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A71%3A13%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/لأقطعن أيديكم وأرجلكم - 7-124#Teks ayat|Al-A'raf 7:124]]
+  - Bentuk ayat: `لَأُقَطِّعَنَّ`
+  - Makna pada ayat: sungguh aku akan memotong
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; V – 1st person singular (form II) imperfect verb ; EMPH – emphatic suffix nūn ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد
+  - Imbuhan: `لَ` (penanda taukid), `نَّ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 1st person singular (form II) imperfect verb ; EMPH – emphatic suffix nūn ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد`
+  - Sumber: [QAC 7:124:1](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A124%3A1%29)
 
 ## Pertanyaan terbuka
 

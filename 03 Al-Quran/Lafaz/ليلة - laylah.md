@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/097 Al-Qadr/وما أدراك ما - 97-2#Teks ayat|Al-Qadr 97:2]]"
   - "[[03 Al-Quran/Ayat/097 Al-Qadr/ليلة القدر خير - 97-3#Teks ayat|Al-Qadr 97:3]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/إنا أنزلناه في - 44-3#Teks ayat|Ad-Dukhan 44:3]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وواعدنا موسى ثلاثين - 7-142#Teks ayat|Al-A'raf 7:142]]"
 cssclasses:
   - arabic-note
 ---
@@ -64,6 +65,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 44:3:4](https://corpus.quran.com/wordmorphology.jsp?location=%2844%3A3%3A4%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وواعدنا موسى ثلاثين - 7-142#Teks ayat|Al-A'raf 7:142]]
+  - Bentuk ayat: `لَيْلَةً`
+  - Makna pada ayat: malam
+  - Fungsi gramatikal: N – accusative feminine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 7:142:4](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A142%3A4%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وواعدنا موسى ثلاثين - 7-142#Teks ayat|Al-A'raf 7:142]]
+  - Bentuk ayat: `لَيْلَةً ۚ`
+  - Makna pada ayat: malam
+  - Fungsi gramatikal: N – accusative feminine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 7:142:11](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A142%3A11%29)
 
 ## Pertanyaan terbuka
 

@@ -70,6 +70,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/إلا تنصروه فقد - 9-40#Teks ayat|At-Tawbah 9:40]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/إنما الصدقات للفقراء - 9-60#Teks ayat|At-Tawbah 9:60]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/والمؤمنون والمؤمنات بعضهم - 9-71#Teks ayat|At-Tawbah 9:71]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/وما جعله الله - 8-10#Teks ayat|Al-Anfal 8:10]]"
 cssclasses:
   - arabic-note
 ---
@@ -617,6 +618,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
   - Sumber: [QAC 9:71:24](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A71%3A24%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/وما جعله الله - 8-10#Teks ayat|Al-Anfal 8:10]]
+  - Bentuk ayat: `حَكِيمٌ`
+  - Makna pada ayat: Maha Bijaksana
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 8:10:18](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A10%3A18%29)
 
 ## Pertanyaan terbuka
 

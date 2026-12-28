@@ -218,6 +218,24 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/يحلفون بالله ما - 9-74#Teks ayat|At-Tawbah 9:74]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/فرح المخلفون بمقعدهم - 9-81#Teks ayat|At-Tawbah 9:81]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/وإذا أنزلت سورة - 9-86#Teks ayat|At-Tawbah 9:86]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ثم بدلنا مكان - 7-95#Teks ayat|Al-A'raf 7:95]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قالوا أرجه وأخاه - 7-111#Teks ayat|Al-A'raf 7:111]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وجاء السحرة فرعون - 7-113#Teks ayat|Al-A'raf 7:113]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قالوا يا موسى إما - 7-115#Teks ayat|Al-A'raf 7:115]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قالوا آمنا برب - 7-121#Teks ayat|Al-A'raf 7:121]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قالوا إنا إلى - 7-125#Teks ayat|Al-A'raf 7:125]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قالوا أوذينا من - 7-129#Teks ayat|Al-A'raf 7:129]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فإذا جاءتهم الحسنة - 7-131#Teks ayat|Al-A'raf 7:131]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وقالوا مهما تأتنا - 7-132#Teks ayat|Al-A'raf 7:132]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولما وقع عليهم - 7-134#Teks ayat|Al-A'raf 7:134]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وجاوزنا ببني إسرائيل - 7-138#Teks ayat|Al-A'raf 7:138]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولما سقط في - 7-149#Teks ayat|Al-A'raf 7:149]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإذ قالت أمة - 7-164#Teks ayat|Al-A'raf 7:164]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإذ أخذ ربك - 7-172#Teks ayat|Al-A'raf 7:172]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإذا لم تأتهم - 7-203#Teks ayat|Al-A'raf 7:203]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/ولا تكونوا كالذين - 8-21#Teks ayat|Al-Anfal 8:21]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/وإذا تتلى عليهم - 8-31#Teks ayat|Al-Anfal 8:31]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/وإذ قالوا اللهم - 8-32#Teks ayat|Al-Anfal 8:32]]"
 cssclasses:
   - arabic-note
 ---
@@ -2024,6 +2042,150 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 9:86:14](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A86%3A14%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ثم بدلنا مكان - 7-95#Teks ayat|Al-A'raf 7:95]]
+  - Bentuk ayat: `وَّقَالُوا`
+  - Makna pada ayat: dan mereka berkata
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَّ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 7:95:8](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A95%3A8%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قالوا أرجه وأخاه - 7-111#Teks ayat|Al-A'raf 7:111]]
+  - Bentuk ayat: `قَالُوا`
+  - Makna pada ayat: mereka berkata
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 7:111:1](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A111%3A1%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وجاء السحرة فرعون - 7-113#Teks ayat|Al-A'raf 7:113]]
+  - Bentuk ayat: `قَالُوا`
+  - Makna pada ayat: mereka mengatakan
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 7:113:4](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A113%3A4%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قالوا يا موسى إما - 7-115#Teks ayat|Al-A'raf 7:115]]
+  - Bentuk ayat: `قَالُوا`
+  - Makna pada ayat: mereka berkata
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 7:115:1](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A115%3A1%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قالوا آمنا برب - 7-121#Teks ayat|Al-A'raf 7:121]]
+  - Bentuk ayat: `قَالُوا`
+  - Makna pada ayat: mereka berkata
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 7:121:1](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A121%3A1%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قالوا إنا إلى - 7-125#Teks ayat|Al-A'raf 7:125]]
+  - Bentuk ayat: `قَالُوا`
+  - Makna pada ayat: mereka berkata
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 7:125:1](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A125%3A1%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قالوا أوذينا من - 7-129#Teks ayat|Al-A'raf 7:129]]
+  - Bentuk ayat: `قَالُوا`
+  - Makna pada ayat: mereka berkata
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 7:129:1](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A129%3A1%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فإذا جاءتهم الحسنة - 7-131#Teks ayat|Al-A'raf 7:131]]
+  - Bentuk ayat: `قَالُوا`
+  - Makna pada ayat: mereka berkata
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 7:131:4](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A131%3A4%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وقالوا مهما تأتنا - 7-132#Teks ayat|Al-A'raf 7:132]]
+  - Bentuk ayat: `وَقَالُوا`
+  - Makna pada ayat: dan mereka berkata
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 7:132:1](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A132%3A1%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولما وقع عليهم - 7-134#Teks ayat|Al-A'raf 7:134]]
+  - Bentuk ayat: `قَالُوا`
+  - Makna pada ayat: mereka berkata
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 7:134:5](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A134%3A5%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وجاوزنا ببني إسرائيل - 7-138#Teks ayat|Al-A'raf 7:138]]
+  - Bentuk ayat: `قَالُوا`
+  - Makna pada ayat: (Bani Israil) berkata
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 7:138:12](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A138%3A12%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولما سقط في - 7-149#Teks ayat|Al-A'raf 7:149]]
+  - Bentuk ayat: `قَالُوا`
+  - Makna pada ayat: mereka berkata
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 7:149:9](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A149%3A9%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإذ قالت أمة - 7-164#Teks ayat|Al-A'raf 7:164]]
+  - Bentuk ayat: `قَالُوا`
+  - Makna pada ayat: mereka berkata
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 7:164:14](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A164%3A14%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإذ أخذ ربك - 7-172#Teks ayat|Al-A'raf 7:172]]
+  - Bentuk ayat: `قَالُوا`
+  - Makna pada ayat: mereka berkata
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 7:172:15](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A172%3A15%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإذا لم تأتهم - 7-203#Teks ayat|Al-A'raf 7:203]]
+  - Bentuk ayat: `قَالُوا`
+  - Makna pada ayat: mereka berkata
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 7:203:5](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A203%3A5%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/ولا تكونوا كالذين - 8-21#Teks ayat|Al-Anfal 8:21]]
+  - Bentuk ayat: `قَالُوا`
+  - Makna pada ayat: (mereka) berkata
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 8:21:4](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A21%3A4%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/وإذا تتلى عليهم - 8-31#Teks ayat|Al-Anfal 8:31]]
+  - Bentuk ayat: `قَالُوا`
+  - Makna pada ayat: mereka berkata
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 8:31:5](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A31%3A5%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/وإذ قالوا اللهم - 8-32#Teks ayat|Al-Anfal 8:32]]
+  - Bentuk ayat: `قَالُوا`
+  - Makna pada ayat: mereka berkata
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 8:32:2](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A32%3A2%29)
 
 ## Pertanyaan terbuka
 

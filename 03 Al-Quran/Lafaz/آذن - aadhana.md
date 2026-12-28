@@ -7,6 +7,7 @@ meaning: "aku memberi izin"
 occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال آمنتم له - 26-49#Teks ayat|Ash-Shu'ara 26:49]]"
   - "[[03 Al-Quran/Ayat/020 Taha/قال آمنتم له - 20-71#Teks ayat|Taha 20:71]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال فرعون آمنتم - 7-123#Teks ayat|Al-A'raf 7:123]]"
 cssclasses:
   - arabic-note
 ---
@@ -47,6 +48,13 @@ cssclasses:
   - Fungsi gramatikal: V – 1st person singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
   - Morfologi QAC: `V – 1st person singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
   - Sumber: [QAC 20:71:6](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A71%3A6%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قال فرعون آمنتم - 7-123#Teks ayat|Al-A'raf 7:123]]
+  - Bentuk ayat: `آذَنَ`
+  - Makna pada ayat: memberi izin
+  - Fungsi gramatikal: V – 1st person singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 1st person singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 7:123:7](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A123%3A7%29)
 
 ## Pertanyaan terbuka
 

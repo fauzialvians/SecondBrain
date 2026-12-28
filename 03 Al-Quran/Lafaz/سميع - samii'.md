@@ -33,6 +33,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/إذ أنتم بالعدوة - 8-42#Teks ayat|Al-Anfal 8:42]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/ذلك بأن الله - 8-53#Teks ayat|Al-Anfal 8:53]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/وإن جنحوا للسلم - 8-61#Teks ayat|Al-Anfal 8:61]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإما ينزغنك من - 7-200#Teks ayat|Al-A'raf 7:200]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/فلم تقتلوهم ولكن - 8-17#Teks ayat|Al-Anfal 8:17]]"
 cssclasses:
   - arabic-note
 ---
@@ -286,6 +288,22 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
   - Sumber: [QAC 8:61:11](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A61%3A11%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإما ينزغنك من - 7-200#Teks ayat|Al-A'raf 7:200]]
+  - Bentuk ayat: `سَمِيعٌ`
+  - Makna pada ayat: Maha Mendengar
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 7:200:9](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A200%3A9%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/فلم تقتلوهم ولكن - 8-17#Teks ayat|Al-Anfal 8:17]]
+  - Bentuk ayat: `سَمِيعٌ`
+  - Makna pada ayat: Maha Mendengar
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 8:17:20](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A17%3A20%29)
 
 ## Pertanyaan terbuka
 

@@ -37,6 +37,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/ولو يعجل الله - 10-11#Teks ayat|Yunus 10:11]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/قل لا أملك - 10-49#Teks ayat|Yunus 10:49]]"
   - "[[03 Al-Quran/Ayat/011 Hud/وأن استغفروا ربكم - 11-3#Teks ayat|Hud 11:3]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فلما كشفنا عنهم - 7-135#Teks ayat|Al-A'raf 7:135]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/أولم ينظروا في - 7-185#Teks ayat|Al-A'raf 7:185]]"
 cssclasses:
   - arabic-note
 ---
@@ -366,6 +368,23 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 11:3:11](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A3%3A11%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فلما كشفنا عنهم - 7-135#Teks ayat|Al-A'raf 7:135]]
+  - Bentuk ayat: `أَجَلٍ`
+  - Makna pada ayat: waktu yang ditentukan
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 7:135:6](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A135%3A6%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/أولم ينظروا في - 7-185#Teks ayat|Al-A'raf 7:185]]
+  - Bentuk ayat: `أَجَلُهُمْ ۖ`
+  - Makna pada ayat: waktu mereka
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 7:185:18](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A185%3A18%29)
 
 ## Pertanyaan terbuka
 

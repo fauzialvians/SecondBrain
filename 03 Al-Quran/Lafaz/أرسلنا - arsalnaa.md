@@ -65,6 +65,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/014 Ibrahim/ولقد أرسلنا موسى - 14-5#Teks ayat|Ibrahim 14:5]]"
   - "[[03 Al-Quran/Ayat/011 Hud/ولقد أرسلنا نوحا - 11-25#Teks ayat|Hud 11:25]]"
   - "[[03 Al-Quran/Ayat/011 Hud/ولقد أرسلنا موسى - 11-96#Teks ayat|Hud 11:96]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وما أرسلنا في - 7-94#Teks ayat|Al-A'raf 7:94]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فأرسلنا عليهم الطوفان - 7-133#Teks ayat|Al-A'raf 7:133]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فبدل الذين ظلموا - 7-162#Teks ayat|Al-A'raf 7:162]]"
 cssclasses:
   - arabic-note
 ---
@@ -592,6 +595,30 @@ cssclasses:
   - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 11:96:2](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A96%3A2%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وما أرسلنا في - 7-94#Teks ayat|Al-A'raf 7:94]]
+  - Bentuk ayat: `أَرْسَلْنَا`
+  - Makna pada ayat: Kami mengutus
+  - Fungsi gramatikal: V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 7:94:2](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A94%3A2%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فأرسلنا عليهم الطوفان - 7-133#Teks ayat|Al-A'raf 7:133]]
+  - Bentuk ayat: `فَأَرْسَلْنَا`
+  - Makna pada ayat: maka Kami kirimkan
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `فَ` (segmen QAC REM), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 7:133:1](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A133%3A1%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فبدل الذين ظلموا - 7-162#Teks ayat|Al-A'raf 7:162]]
+  - Bentuk ayat: `فَأَرْسَلْنَا`
+  - Makna pada ayat: maka Kami kirimkan
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `فَ` (segmen QAC REM), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 7:162:10](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A162%3A10%29)
 
 ## Pertanyaan terbuka
 

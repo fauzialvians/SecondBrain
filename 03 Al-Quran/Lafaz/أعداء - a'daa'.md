@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/وإذا حشر الناس - 46-6#Teks ayat|Al-Ahqaf 46:6]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/ويوم يحشر أعداء - 41-19#Teks ayat|Fussilat 41:19]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/ذلك جزاء أعداء - 41-28#Teks ayat|Fussilat 41:28]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولما رجع موسى - 7-150#Teks ayat|Al-A'raf 7:150]]"
 cssclasses:
   - arabic-note
 ---
@@ -66,6 +67,14 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
   - Sumber: [QAC 41:28:3](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A28%3A3%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولما رجع موسى - 7-150#Teks ayat|Al-A'raf 7:150]]
+  - Bentuk ayat: `الْأَعْدَاءَ`
+  - Makna pada ayat: musuh-musuh
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 7:150:34](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A150%3A34%29)
 
 ## Pertanyaan terbuka
 

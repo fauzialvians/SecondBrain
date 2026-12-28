@@ -185,6 +185,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/إن تصبك حسنة - 9-50#Teks ayat|At-Tawbah 9:50]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/كالذين من قبلكم - 9-69#Teks ayat|At-Tawbah 9:69]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/ألم يأتهم نبأ - 9-70#Teks ayat|At-Tawbah 9:70]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/تلك القرى نقص - 7-101#Teks ayat|Al-A'raf 7:101]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال فرعون آمنتم - 7-123#Teks ayat|Al-A'raf 7:123]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قالوا أوذينا من - 7-129#Teks ayat|Al-A'raf 7:129]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/واختار موسى قومه - 7-155#Teks ayat|Al-A'raf 7:155]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/أو تقولوا إنما - 7-173#Teks ayat|Al-A'raf 7:173]]"
 cssclasses:
   - arabic-note
 ---
@@ -1717,6 +1722,41 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 9:70:6](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A70%3A6%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/تلك القرى نقص - 7-101#Teks ayat|Al-A'raf 7:101]]
+  - Bentuk ayat: `قَبْلُ ۚ`
+  - Makna pada ayat: sebelum
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 7:101:17](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A101%3A17%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قال فرعون آمنتم - 7-123#Teks ayat|Al-A'raf 7:123]]
+  - Bentuk ayat: `قَبْلَ`
+  - Makna pada ayat: sebelum
+  - Fungsi gramatikal: T – accusative time adverb ; ظرف زمان منصوب
+  - Morfologi QAC: `T – accusative time adverb ; ظرف زمان منصوب`
+  - Sumber: [QAC 7:123:5](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A123%3A5%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قالوا أوذينا من - 7-129#Teks ayat|Al-A'raf 7:129]]
+  - Bentuk ayat: `قَبْلِ`
+  - Makna pada ayat: sebelum
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 7:129:4](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A129%3A4%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/واختار موسى قومه - 7-155#Teks ayat|Al-A'raf 7:155]]
+  - Bentuk ayat: `قَبْلُ`
+  - Makna pada ayat: sebelum
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 7:155:16](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A155%3A16%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/أو تقولوا إنما - 7-173#Teks ayat|Al-A'raf 7:173]]
+  - Bentuk ayat: `قَبْلُ`
+  - Makna pada ayat: sebelum
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 7:173:7](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A173%3A7%29)
 
 ## Pertanyaan terbuka
 

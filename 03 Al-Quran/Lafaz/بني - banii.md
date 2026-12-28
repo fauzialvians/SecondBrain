@@ -34,6 +34,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وإذ قال إبراهيم - 14-35#Teks ayat|Ibrahim 14:35]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/وجاوزنا ببني إسرائيل - 10-90#Teks ayat|Yunus 10:90]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/ولقد بوأنا بني - 10-93#Teks ayat|Yunus 10:93]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/حقيق على أن - 7-105#Teks ayat|Al-A'raf 7:105]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولما وقع عليهم - 7-134#Teks ayat|Al-A'raf 7:134]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وأورثنا القوم الذين - 7-137#Teks ayat|Al-A'raf 7:137]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وجاوزنا ببني إسرائيل - 7-138#Teks ayat|Al-A'raf 7:138]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإذ أخذ ربك - 7-172#Teks ayat|Al-A'raf 7:172]]"
 cssclasses:
   - arabic-note
 ---
@@ -294,6 +299,42 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural noun → Children of Israel ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural noun → Children of Israel ; اسم مرفوع`
   - Sumber: [QAC 10:93:3](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A93%3A3%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/حقيق على أن - 7-105#Teks ayat|Al-A'raf 7:105]]
+  - Bentuk ayat: `بَنِي`
+  - Makna pada ayat: orang-orang
+  - Fungsi gramatikal: N – accusative masculine plural noun → Children of Israel ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun → Children of Israel ; اسم منصوب`
+  - Sumber: [QAC 7:105:17](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A105%3A17%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولما وقع عليهم - 7-134#Teks ayat|Al-A'raf 7:134]]
+  - Bentuk ayat: `بَنِي`
+  - Makna pada ayat: Bani
+  - Fungsi gramatikal: N – accusative masculine plural noun → Children of Israel ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun → Children of Israel ; اسم منصوب`
+  - Sumber: [QAC 7:134:21](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A134%3A21%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وأورثنا القوم الذين - 7-137#Teks ayat|Al-A'raf 7:137]]
+  - Bentuk ayat: `بَنِي`
+  - Makna pada ayat: Bani
+  - Fungsi gramatikal: N – genitive masculine plural noun → Children of Israel ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural noun → Children of Israel ; اسم مجرور`
+  - Sumber: [QAC 7:137:17](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A137%3A17%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وجاوزنا ببني إسرائيل - 7-138#Teks ayat|Al-A'raf 7:138]]
+  - Bentuk ayat: `بِبَنِي`
+  - Makna pada ayat: Bani
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine plural noun → Children of Israel ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine plural noun → Children of Israel ; جار ومجرور`
+  - Sumber: [QAC 7:138:2](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A138%3A2%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإذ أخذ ربك - 7-172#Teks ayat|Al-A'raf 7:172]]
+  - Bentuk ayat: `بَنِي`
+  - Makna pada ayat: anak-anak
+  - Fungsi gramatikal: N – genitive masculine plural noun → Children of Adam ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural noun → Children of Adam ; اسم مجرور`
+  - Sumber: [QAC 7:172:5](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A172%3A5%29)
 
 ## Pertanyaan terbuka
 

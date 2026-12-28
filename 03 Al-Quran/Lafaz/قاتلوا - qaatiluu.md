@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/قاتلوهم يعذبهم الله - 9-14#Teks ayat|At-Tawbah 9:14]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/قاتلوا الذين لا - 9-29#Teks ayat|At-Tawbah 9:29]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/إن عدة الشهور - 9-36#Teks ayat|At-Tawbah 9:36]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/وقاتلوهم حتى لا - 8-39#Teks ayat|Al-Anfal 8:39]]"
 cssclasses:
   - arabic-note
 ---
@@ -86,6 +87,15 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form III) imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 9:36:26](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A36%3A26%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/وقاتلوهم حتى لا - 8-39#Teks ayat|Al-Anfal 8:39]]
+  - Bentuk ayat: `وَقَاتِلُوهُمْ`
+  - Makna pada ayat: dan perangilah mereka
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine plural (form III) imperative verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; الواو استئنافية ; فعل أمر والواو ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (segmen QAC REM), `و` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine plural (form III) imperative verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; الواو استئنافية ; فعل أمر والواو ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 8:39:1](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A39%3A1%29)
 
 ## Pertanyaan terbuka
 

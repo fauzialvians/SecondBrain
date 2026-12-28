@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/ورفع أبويه على - 12-100#Teks ayat|Yusuf 12:100]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/الله الذي خلق - 14-32#Teks ayat|Ibrahim 14:32]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/إلا تنصروه فقد - 9-40#Teks ayat|At-Tawbah 9:40]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/كما أخرجك ربك - 8-5#Teks ayat|Al-Anfal 8:5]]"
 cssclasses:
   - arabic-note
 ---
@@ -129,6 +130,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 9:40:7](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A40%3A7%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/كما أخرجك ربك - 8-5#Teks ayat|Al-Anfal 8:5]]
+  - Bentuk ayat: `أَخْرَجَكَ`
+  - Makna pada ayat: mengeluarkan/menyuruh kamu pergi
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) perfect verb ; PRON – 2nd person masculine singular object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; PRON – 2nd person masculine singular object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 8:5:2](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A5%3A2%29)
 
 ## Pertanyaan terbuka
 

@@ -64,6 +64,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/وما تكون في - 10-61#Teks ayat|Yunus 10:61]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/إن الذين آمنوا - 8-72#Teks ayat|Al-Anfal 8:72]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/أم حسبتم أن - 9-16#Teks ayat|At-Tawbah 9:16]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قالوا أوذينا من - 7-129#Teks ayat|Al-A'raf 7:129]]"
 cssclasses:
   - arabic-note
 ---
@@ -563,6 +564,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 9:16:24](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A16%3A24%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قالوا أوذينا من - 7-129#Teks ayat|Al-A'raf 7:129]]
+  - Bentuk ayat: `تَعْمَلُونَ`
+  - Makna pada ayat: kamu kerjakan/perbuat
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 7:129:22](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A129%3A22%29)
 
 ## Pertanyaan terbuka
 

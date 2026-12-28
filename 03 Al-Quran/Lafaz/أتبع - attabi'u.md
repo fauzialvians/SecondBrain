@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/قل فأتوا بكتاب - 28-49#Teks ayat|Al-Qasas 28:49]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال له موسى - 18-66#Teks ayat|Al-Kahf 18:66]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/وإذا تتلى عليهم - 10-15#Teks ayat|Yunus 10:15]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإذا لم تأتهم - 7-203#Teks ayat|Al-A'raf 7:203]]"
 cssclasses:
   - arabic-note
 ---
@@ -67,6 +68,13 @@ cssclasses:
   - Fungsi gramatikal: V – 1st person singular (form VIII) imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 1st person singular (form VIII) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 10:15:27](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A15%3A27%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإذا لم تأتهم - 7-203#Teks ayat|Al-A'raf 7:203]]
+  - Bentuk ayat: `أَتَّبِعُ`
+  - Makna pada ayat: aku mengikuti
+  - Fungsi gramatikal: V – 1st person singular (form VIII) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 1st person singular (form VIII) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 7:203:10](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A203%3A10%29)
 
 ## Pertanyaan terbuka
 

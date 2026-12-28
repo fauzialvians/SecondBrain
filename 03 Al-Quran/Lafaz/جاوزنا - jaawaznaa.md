@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "Kami seberangkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/وجاوزنا ببني إسرائيل - 10-90#Teks ayat|Yunus 10:90]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وجاوزنا ببني إسرائيل - 7-138#Teks ayat|Al-A'raf 7:138]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural (form III) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 10:90:1](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A90%3A1%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وجاوزنا ببني إسرائيل - 7-138#Teks ayat|Al-A'raf 7:138]]
+  - Bentuk ayat: `وَجَاوَزْنَا`
+  - Makna pada ayat: dan Kami seberangkan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person plural (form III) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural (form III) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 7:138:1](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A138%3A1%29)
 
 ## Pertanyaan terbuka
 

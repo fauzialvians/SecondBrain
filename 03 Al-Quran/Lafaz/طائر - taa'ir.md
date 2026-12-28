@@ -7,6 +7,7 @@ meaning: "kesialan"
 occurrences:
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/قالوا طائركم معكم - 36-19#Teks ayat|Ya-Sin 36:19]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/قالوا اطيرنا بك - 27-47#Teks ayat|An-Naml 27:47]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فإذا جاءتهم الحسنة - 7-131#Teks ayat|Al-A'raf 7:131]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative masculine active participle ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 27:47:7](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A47%3A7%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فإذا جاءتهم الحسنة - 7-131#Teks ayat|Al-A'raf 7:131]]
+  - Bentuk ayat: `طَائِرُهُمْ`
+  - Makna pada ayat: kesialan mereka
+  - Fungsi gramatikal: N – nominative masculine active participle ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine active participle ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 7:131:16](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A131%3A16%29)
 
 ## Pertanyaan terbuka
 

@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/ويوم يقول نادوا - 18-52#Teks ayat|Al-Kahf 18:52]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/للذين استجابوا لربهم - 13-18#Teks ayat|Ar-Ra'd 13:18]]"
   - "[[03 Al-Quran/Ayat/011 Hud/فإلم يستجيبوا لكم - 11-14#Teks ayat|Hud 11:14]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/إن الذين تدعون - 7-194#Teks ayat|Al-A'raf 7:194]]"
 cssclasses:
   - arabic-note
 ---
@@ -76,6 +77,14 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form X) imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 11:14:2](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A14%3A2%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/إن الذين تدعون - 7-194#Teks ayat|Al-A'raf 7:194]]
+  - Bentuk ayat: `فَلْيَسْتَجِيبُوا`
+  - Makna pada ayat: supaya mereka memperkenankan
+  - Fungsi gramatikal: REM – prefixed resumption particle ; IMPV – prefixed imperative particle lām ; V – 3rd person masculine plural (form X) imperfect verb, jussive mood ; PRON – subject pronoun ; الفاء استئنافية ; اللام لام الامر ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `فَ` (segmen QAC REM), `لْ` (segmen QAC IMPV), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `REM – prefixed resumption particle ; IMPV – prefixed imperative particle lām ; V – 3rd person masculine plural (form X) imperfect verb, jussive mood ; PRON – subject pronoun ; الفاء استئنافية ; اللام لام الامر ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 7:194:10](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A194%3A10%29)
 
 ## Pertanyaan terbuka
 

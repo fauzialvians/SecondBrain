@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/بل الله فاعبد - 39-66#Teks ayat|Az-Zumar 39:66]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وعلمناه صنعة لبوس - 21-80#Teks ayat|Al-Anbiya 21:80]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/هو الذي يسيركم - 10-22#Teks ayat|Yunus 10:22]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال يا موسى إني - 7-144#Teks ayat|Al-A'raf 7:144]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/هو الذي خلقكم - 7-189#Teks ayat|Al-A'raf 7:189]]"
 cssclasses:
   - arabic-note
 ---
@@ -57,6 +59,22 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
   - Sumber: [QAC 10:22:41](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A22%3A41%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قال يا موسى إني - 7-144#Teks ayat|Al-A'raf 7:144]]
+  - Bentuk ayat: `الشَّاكِرِينَ`
+  - Makna pada ayat: orang-orang yang bersyukur
+  - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 7:144:14](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A144%3A14%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/هو الذي خلقكم - 7-189#Teks ayat|Al-A'raf 7:189]]
+  - Bentuk ayat: `الشَّاكِرِينَ`
+  - Makna pada ayat: orang-orang yang bersyukur
+  - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 7:189:29](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A189%3A29%29)
 
 ## Pertanyaan terbuka
 

@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/ويقولون متى هذا - 32-28#Teks ayat|As-Sajdah 32:28]]"
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/قل يوم الفتح - 32-29#Teks ayat|As-Sajdah 32:29]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فافتح بيني وبينهم - 26-118#Teks ayat|Ash-Shu'ara 26:118]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/إن تستفتحوا فقد - 8-19#Teks ayat|Al-Anfal 8:19]]"
 cssclasses:
   - arabic-note
 ---
@@ -113,6 +114,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 26:118:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A118%3A4%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/إن تستفتحوا فقد - 8-19#Teks ayat|Al-Anfal 8:19]]
+  - Bentuk ayat: `الْفَتْحُ ۖ`
+  - Makna pada ayat: keputusan/kemenangan
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 8:19:5](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A19%3A5%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "Kami menambah"
 occurrences:
   - "[[03 Al-Quran/Ayat/078 An-Naba/فذوقوا فلن نزيدكم - 78-30#Teks ayat|An-Naba 78:30]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإذ قيل لهم - 7-161#Teks ayat|Al-A'raf 7:161]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 1st person plural imperfect verb, subjunctive mood ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع منصوب والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 78:30:3](https://corpus.quran.com/wordmorphology.jsp?location=%2878%3A30%3A3%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإذ قيل لهم - 7-161#Teks ayat|Al-A'raf 7:161]]
+  - Bentuk ayat: `سَنَزِيدُ`
+  - Makna pada ayat: akan Kami tambah
+  - Fungsi gramatikal: FUT – prefixed future particle sa ; V – 1st person plural imperfect verb ; حرف استقبال ; فعل مضارع
+  - Imbuhan: `سَ` (segmen QAC FUT)
+  - Morfologi QAC: `FUT – prefixed future particle sa ; V – 1st person plural imperfect verb ; حرف استقبال ; فعل مضارع`
+  - Sumber: [QAC 7:161:19](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A161%3A19%29)
 
 ## Pertanyaan terbuka
 

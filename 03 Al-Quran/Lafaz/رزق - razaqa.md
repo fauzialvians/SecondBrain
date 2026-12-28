@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/والله جعل لكم - 16-72#Teks ayat|An-Nahl 16:72]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/فكلوا مما رزقكم - 16-114#Teks ayat|An-Nahl 16:114]]"
   - "[[03 Al-Quran/Ayat/011 Hud/قال يا قوم أرأيتم - 11-88#Teks ayat|Hud 11:88]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/واذكروا إذ أنتم - 8-26#Teks ayat|Al-Anfal 8:26]]"
 cssclasses:
   - arabic-note
 ---
@@ -111,6 +112,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; PRON – 1st person singular object pronoun ; الواو عاطفة ; فعل ماض والياء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 11:88:10](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A88%3A10%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/واذكروا إذ أنتم - 8-26#Teks ayat|Al-Anfal 8:26]]
+  - Bentuk ayat: `وَرَزَقَكُم`
+  - Makna pada ayat: dan Dia memberi rezki kepadamu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; PRON – 2nd person masculine plural object pronoun ; الواو عاطفة ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `كُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; PRON – 2nd person masculine plural object pronoun ; الواو عاطفة ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 8:26:15](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A26%3A15%29)
 
 ## Pertanyaan terbuka
 

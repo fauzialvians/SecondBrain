@@ -9,6 +9,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/لمجموعون إلى ميقات - 56-50#Teks ayat|Al-Waqi'ah 56:50]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/إن يوم الفصل - 44-40#Teks ayat|Ad-Dukhan 44:40]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فجمع السحرة لميقات - 26-38#Teks ayat|Ash-Shu'ara 26:38]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وواعدنا موسى ثلاثين - 7-142#Teks ayat|Al-A'raf 7:142]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولما جاء موسى - 7-143#Teks ayat|Al-A'raf 7:143]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/واختار موسى قومه - 7-155#Teks ayat|Al-A'raf 7:155]]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +71,31 @@ cssclasses:
   - Imbuhan: `لِ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine noun ; جار ومجرور`
   - Sumber: [QAC 26:38:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A38%3A3%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وواعدنا موسى ثلاثين - 7-142#Teks ayat|Al-A'raf 7:142]]
+  - Bentuk ayat: `مِيقَاتُ`
+  - Makna pada ayat: waktu yang ditentukan
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 7:142:8](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A142%3A8%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولما جاء موسى - 7-143#Teks ayat|Al-A'raf 7:143]]
+  - Bentuk ayat: `لِمِيقَاتِنَا`
+  - Makna pada ayat: pada waktu yang Kami tentukan
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine noun ; PRON – 1st person plural possessive pronoun ; جار ومجرور و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `لِ` (huruf jar prefiks), `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine noun ; PRON – 1st person plural possessive pronoun ; جار ومجرور و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 7:143:4](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A143%3A4%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/واختار موسى قومه - 7-155#Teks ayat|Al-A'raf 7:155]]
+  - Bentuk ayat: `لِّمِيقَاتِنَا ۖ`
+  - Makna pada ayat: untuk waktu yang Kami tentukan
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine noun ; PRON – 1st person plural possessive pronoun ; جار ومجرور و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `لِّ` (huruf jar prefiks), `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine noun ; PRON – 1st person plural possessive pronoun ; جار ومجرور و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 7:155:6](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A155%3A6%29)
 
 ## Pertanyaan terbuka
 

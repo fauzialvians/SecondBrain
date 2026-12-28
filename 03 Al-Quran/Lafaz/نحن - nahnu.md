@@ -69,6 +69,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/وممن حولكم من - 9-101#Teks ayat|At-Tawbah 9:101]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/قالوا أجئتنا لتلفتنا - 10-78#Teks ayat|Yunus 10:78]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/قل هل تربصون - 9-52#Teks ayat|At-Tawbah 9:52]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وجاء السحرة فرعون - 7-113#Teks ayat|Al-A'raf 7:113]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قالوا يا موسى إما - 7-115#Teks ayat|Al-A'raf 7:115]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وقالوا مهما تأتنا - 7-132#Teks ayat|Al-A'raf 7:132]]"
 cssclasses:
   - arabic-note
 ---
@@ -590,6 +593,27 @@ cssclasses:
   - Imbuhan: `وَ` (segmen QAC CIRC)
   - Morfologi QAC: `CIRC – prefixed circumstantial particle ; PRON – 1st person plural personal pronoun ; الواو حالية ; ضمير منفصل`
   - Sumber: [QAC 9:52:8](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A52%3A8%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وجاء السحرة فرعون - 7-113#Teks ayat|Al-A'raf 7:113]]
+  - Bentuk ayat: `نَحْنُ`
+  - Makna pada ayat: kami
+  - Fungsi gramatikal: PRON – 1st person plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 1st person plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 7:113:10](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A113%3A10%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قالوا يا موسى إما - 7-115#Teks ayat|Al-A'raf 7:115]]
+  - Bentuk ayat: `نَحْنُ`
+  - Makna pada ayat: kami
+  - Fungsi gramatikal: PRON – 1st person plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 1st person plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 7:115:9](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A115%3A9%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وقالوا مهما تأتنا - 7-132#Teks ayat|Al-A'raf 7:132]]
+  - Bentuk ayat: `نَحْنُ`
+  - Makna pada ayat: kami
+  - Fungsi gramatikal: PRON – 1st person plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 1st person plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 7:132:10](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A132%3A10%29)
 
 ## Pertanyaan terbuka
 

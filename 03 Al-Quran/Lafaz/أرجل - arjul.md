@@ -12,6 +12,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/يوم تشهد عليهم - 24-24#Teks ayat|An-Nur 24:24]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/وقل للمؤمنات يغضضن - 24-31#Teks ayat|An-Nur 24:31]]"
   - "[[03 Al-Quran/Ayat/020 Taha/قال آمنتم له - 20-71#Teks ayat|Taha 20:71]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/لأقطعن أيديكم وأرجلكم - 7-124#Teks ayat|Al-A'raf 7:124]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ألهم أرجل يمشون - 7-195#Teks ayat|Al-A'raf 7:195]]"
 cssclasses:
   - arabic-note
 ---
@@ -102,6 +104,23 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative feminine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; الواو عاطفة ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 20:71:15](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A71%3A15%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/لأقطعن أيديكم وأرجلكم - 7-124#Teks ayat|Al-A'raf 7:124]]
+  - Bentuk ayat: `وَأَرْجُلَكُم`
+  - Makna pada ayat: dan kakimu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative feminine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; الواو عاطفة ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `كُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative feminine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; الواو عاطفة ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 7:124:3](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A124%3A3%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ألهم أرجل يمشون - 7-195#Teks ayat|Al-A'raf 7:195]]
+  - Bentuk ayat: `أَرْجُلٌ`
+  - Makna pada ayat: kaki-kaki
+  - Fungsi gramatikal: N – nominative feminine plural indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative feminine plural indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 7:195:2](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A195%3A2%29)
 
 ## Pertanyaan terbuka
 

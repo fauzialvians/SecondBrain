@@ -12,6 +12,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/تالله لقد أرسلنا - 16-63#Teks ayat|An-Nahl 16:63]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/كذلك أرسلناك في - 13-30#Teks ayat|Ar-Ra'd 13:30]]"
   - "[[03 Al-Quran/Ayat/011 Hud/قيل يا نوح اهبط - 11-48#Teks ayat|Hud 11:48]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وقطعناهم اثنتي عشرة - 7-160#Teks ayat|Al-A'raf 7:160]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وقطعناهم في الأرض - 7-168#Teks ayat|Al-A'raf 7:168]]"
 cssclasses:
   - arabic-note
 ---
@@ -103,6 +105,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative feminine plural indefinite noun ; الواو عاطفة ; اسم مرفوع`
   - Sumber: [QAC 11:48:12](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A48%3A12%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وقطعناهم اثنتي عشرة - 7-160#Teks ayat|Al-A'raf 7:160]]
+  - Bentuk ayat: `أُمَمًا ۚ`
+  - Makna pada ayat: umat-umat
+  - Fungsi gramatikal: N – accusative feminine plural indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine plural indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 7:160:5](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A160%3A5%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وقطعناهم في الأرض - 7-168#Teks ayat|Al-A'raf 7:168]]
+  - Bentuk ayat: `أُمَمًا ۖ`
+  - Makna pada ayat: beberapa golongan
+  - Fungsi gramatikal: N – accusative feminine plural indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine plural indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 7:168:4](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A168%3A4%29)
 
 ## Pertanyaan terbuka
 

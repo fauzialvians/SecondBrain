@@ -114,6 +114,14 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/وإذا أنزلت سورة - 9-86#Teks ayat|At-Tawbah 9:86]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/رضوا بأن يكونوا - 9-87#Teks ayat|At-Tawbah 9:87]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/لكن الرسول والذين - 9-88#Teks ayat|At-Tawbah 9:88]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال الملأ الذين - 7-88#Teks ayat|Al-A'raf 7:88]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/حقيق على أن - 7-105#Teks ayat|Al-A'raf 7:105]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فإذا جاءتهم الحسنة - 7-131#Teks ayat|Al-A'raf 7:131]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولما وقع عليهم - 7-134#Teks ayat|Al-A'raf 7:134]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولما رجع موسى - 7-150#Teks ayat|Al-A'raf 7:150]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/الذين يتبعون الرسول - 7-157#Teks ayat|Al-A'raf 7:157]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/إذ يوحي ربك - 8-12#Teks ayat|Al-Anfal 8:12]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/إن تستفتحوا فقد - 8-19#Teks ayat|Al-Anfal 8:19]]"
 cssclasses:
   - arabic-note
 ---
@@ -1078,6 +1086,74 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `LOC – accusative location adverb ; PRON – 3rd person masculine singular possessive pronoun ; ظرف مكان منصوب والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 9:88:5](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A88%3A5%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قال الملأ الذين - 7-88#Teks ayat|Al-A'raf 7:88]]
+  - Bentuk ayat: `مَعَكَ`
+  - Makna pada ayat: bersamamu
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 2nd person masculine singular possessive pronoun ; ظرف مكان منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 2nd person masculine singular possessive pronoun ; ظرف مكان منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 7:88:11](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A88%3A11%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/حقيق على أن - 7-105#Teks ayat|Al-A'raf 7:105]]
+  - Bentuk ayat: `مَعِيَ`
+  - Makna pada ayat: bersama aku
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 1st person singular possessive pronoun ; ظرف مكان منصوب والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `يَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 1st person singular possessive pronoun ; ظرف مكان منصوب والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 7:105:16](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A105%3A16%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فإذا جاءتهم الحسنة - 7-131#Teks ayat|Al-A'raf 7:131]]
+  - Bentuk ayat: `مَّعَهُ ۗ`
+  - Makna pada ayat: besertanya
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 3rd person masculine singular possessive pronoun ; ظرف مكان منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 3rd person masculine singular possessive pronoun ; ظرف مكان منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 7:131:13](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A131%3A13%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولما وقع عليهم - 7-134#Teks ayat|Al-A'raf 7:134]]
+  - Bentuk ayat: `مَعَكَ`
+  - Makna pada ayat: bersamamu
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 2nd person masculine singular possessive pronoun ; ظرف مكان منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 2nd person masculine singular possessive pronoun ; ظرف مكان منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 7:134:20](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A134%3A20%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولما رجع موسى - 7-150#Teks ayat|Al-A'raf 7:150]]
+  - Bentuk ayat: `مَعَ`
+  - Makna pada ayat: beserta
+  - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 7:150:37](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A150%3A37%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/الذين يتبعون الرسول - 7-157#Teks ayat|Al-A'raf 7:157]]
+  - Bentuk ayat: `مَعَهُ ۙ`
+  - Makna pada ayat: kepadanya
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 3rd person masculine singular possessive pronoun ; ظرف مكان منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 3rd person masculine singular possessive pronoun ; ظرف مكان منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 7:157:40](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A157%3A40%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/إذ يوحي ربك - 8-12#Teks ayat|Al-Anfal 8:12]]
+  - Bentuk ayat: `مَعَكُمْ`
+  - Makna pada ayat: bersama kamu
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 2nd person masculine plural possessive pronoun ; ظرف مكان منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 2nd person masculine plural possessive pronoun ; ظرف مكان منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 8:12:7](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A12%3A7%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/إن تستفتحوا فقد - 8-19#Teks ayat|Al-Anfal 8:19]]
+  - Bentuk ayat: `مَعَ`
+  - Makna pada ayat: beserta
+  - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 8:19:23](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A19%3A23%29)
 
 ## Pertanyaan terbuka
 

@@ -3,11 +3,13 @@ type: quran-lexeme
 lemma: "وَقَعَ"
 root: "[[03 Al-Quran/Akar Kata/Referensi/وقع|وقع]]"
 part_of_speech: "fiil (QAC POS V)"
-meaning: "jatuh"
+meaning: "jatuh; terbukti/nyata; menimpa"
 occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/وإذا وقع القول - 27-82#Teks ayat|An-Naml 27:82]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/ووقع القول عليهم - 27-85#Teks ayat|An-Naml 27:85]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/أثم إذا ما - 10-51#Teks ayat|Yunus 10:51]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فوقع الحق وبطل - 7-118#Teks ayat|Al-A'raf 7:118]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولما وقع عليهم - 7-134#Teks ayat|Al-A'raf 7:134]]"
 cssclasses:
   - arabic-note
 ---
@@ -18,7 +20,7 @@ cssclasses:
 > **Lafaz:** وَقَعَ
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/وقع|وقع]]
 > **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
-> **Arti ringkas:** jatuh
+> **Arti ringkas:** jatuh; terbukti/nyata; menimpa
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -56,6 +58,21 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 10:51:4](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A51%3A4%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فوقع الحق وبطل - 7-118#Teks ayat|Al-A'raf 7:118]]
+  - Bentuk ayat: `فَوَقَعَ`
+  - Makna pada ayat: maka nyatalah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الفاء استئنافية ; فعل ماض
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الفاء استئنافية ; فعل ماض`
+  - Sumber: [QAC 7:118:1](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A118%3A1%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولما وقع عليهم - 7-134#Teks ayat|Al-A'raf 7:134]]
+  - Bentuk ayat: `وَقَعَ`
+  - Makna pada ayat: menimpa
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 7:134:2](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A134%3A2%29)
 
 ## Pertanyaan terbuka
 

@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/والذين صبروا ابتغاء - 13-22#Teks ayat|Ar-Ra'd 13:22]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/فإذا انسلخ الأشهر - 9-5#Teks ayat|At-Tawbah 9:5]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/فإن تابوا وأقاموا - 9-11#Teks ayat|At-Tawbah 9:11]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/والذين يمسكون بالكتاب - 7-170#Teks ayat|Al-A'raf 7:170]]"
 cssclasses:
   - arabic-note
 ---
@@ -94,6 +95,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 9:11:3](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A11%3A3%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/والذين يمسكون بالكتاب - 7-170#Teks ayat|Al-A'raf 7:170]]
+  - Bentuk ayat: `وَأَقَامُوا`
+  - Makna pada ayat: dan mereka mendirikan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 7:170:4](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A170%3A4%29)
 
 ## Pertanyaan terbuka
 

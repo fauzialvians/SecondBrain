@@ -20,6 +20,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/وكذلك يجتبيك ربك - 12-6#Teks ayat|Yusuf 12:6]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/كدأب آل فرعون - 8-52#Teks ayat|Al-Anfal 8:52]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/كدأب آل فرعون - 8-54#Teks ayat|Al-Anfal 8:54]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولقد أخذنا آل - 7-130#Teks ayat|Al-A'raf 7:130]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإذ أنجيناكم من - 7-141#Teks ayat|Al-A'raf 7:141]]"
 cssclasses:
   - arabic-note
 ---
@@ -160,6 +162,20 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 8:54:13](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A54%3A13%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولقد أخذنا آل - 7-130#Teks ayat|Al-A'raf 7:130]]
+  - Bentuk ayat: `آلَ`
+  - Makna pada ayat: keluarga/kaum
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 7:130:3](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A130%3A3%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإذ أنجيناكم من - 7-141#Teks ayat|Al-A'raf 7:141]]
+  - Bentuk ayat: `آلِ`
+  - Makna pada ayat: kaum
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 7:141:4](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A141%3A4%29)
 
 ## Pertanyaan terbuka
 

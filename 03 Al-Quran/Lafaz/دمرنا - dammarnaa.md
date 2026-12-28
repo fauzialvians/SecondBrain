@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ثم دمرنا الآخرين - 26-172#Teks ayat|Ash-Shu'ara 26:172]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/فانظر كيف كان - 27-51#Teks ayat|An-Naml 27:51]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وإذا أردنا أن - 17-16#Teks ayat|Al-Isra 17:16]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وأورثنا القوم الذين - 7-137#Teks ayat|Al-A'raf 7:137]]"
 cssclasses:
   - arabic-note
 ---
@@ -79,6 +80,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 1st person plural (form II) perfect verb ; PRON – subject pronoun ; PRON – 3rd person feminine singular object pronoun ; الفاء عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل و«ها» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 17:16:13](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A16%3A13%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وأورثنا القوم الذين - 7-137#Teks ayat|Al-A'raf 7:137]]
+  - Bentuk ayat: `وَدَمَّرْنَا`
+  - Makna pada ayat: dan Kami hancurkan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person plural (form II) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural (form II) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 7:137:21](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A137%3A21%29)
 
 ## Pertanyaan terbuka
 

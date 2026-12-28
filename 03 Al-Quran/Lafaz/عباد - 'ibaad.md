@@ -85,6 +85,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/ولقد همت به - 12-24#Teks ayat|Yusuf 12:24]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/ألم يعلموا أن - 9-104#Teks ayat|At-Tawbah 9:104]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/وإن يمسسك الله - 10-107#Teks ayat|Yunus 10:107]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال موسى لقومه - 7-128#Teks ayat|Al-A'raf 7:128]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/إن الذين تدعون - 7-194#Teks ayat|Al-A'raf 7:194]]"
 cssclasses:
   - arabic-note
 ---
@@ -826,6 +828,23 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 10:107:21](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A107%3A21%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قال موسى لقومه - 7-128#Teks ayat|Al-A'raf 7:128]]
+  - Bentuk ayat: `عِبَادِهِ ۖ`
+  - Makna pada ayat: hamba-hambaNya
+  - Fungsi gramatikal: N – genitive masculine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 7:128:14](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A128%3A14%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/إن الذين تدعون - 7-194#Teks ayat|Al-A'raf 7:194]]
+  - Bentuk ayat: `عِبَادٌ`
+  - Makna pada ayat: hamba/makhluk
+  - Fungsi gramatikal: N – nominative masculine plural indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine plural indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 7:194:7](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A194%3A7%29)
 
 ## Pertanyaan terbuka
 

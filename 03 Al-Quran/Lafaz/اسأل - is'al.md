@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/واسأل القرية التي - 12-82#Teks ayat|Yusuf 12:82]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/وقال الملك ائتوني - 12-50#Teks ayat|Yusuf 12:50]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/فإن كنت في - 10-94#Teks ayat|Yunus 10:94]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/واسألهم عن القرية - 7-163#Teks ayat|Al-A'raf 7:163]]"
 cssclasses:
   - arabic-note
 ---
@@ -96,6 +97,15 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular imperative verb ; الفاء استئنافية ; فعل أمر`
   - Sumber: [QAC 10:94:8](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A94%3A8%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/واسألهم عن القرية - 7-163#Teks ayat|Al-A'raf 7:163]]
+  - Bentuk ayat: `وَاسْأَلْهُمْ`
+  - Makna pada ayat: dan tanyakan kepada mereka
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine singular imperative verb ; PRON – 3rd person masculine plural object pronoun ; الواو استئنافية ; فعل أمر و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (segmen QAC REM), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular imperative verb ; PRON – 3rd person masculine plural object pronoun ; الواو استئنافية ; فعل أمر و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 7:163:1](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A163%3A1%29)
 
 ## Pertanyaan terbuka
 

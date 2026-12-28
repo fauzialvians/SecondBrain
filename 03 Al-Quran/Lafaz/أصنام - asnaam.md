@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قالوا نعبد أصناما - 26-71#Teks ayat|Ash-Shu'ara 26:71]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وتالله لأكيدن أصنامكم - 21-57#Teks ayat|Al-Anbiya 21:57]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وإذ قال إبراهيم - 14-35#Teks ayat|Ibrahim 14:35]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وجاوزنا ببني إسرائيل - 7-138#Teks ayat|Al-A'raf 7:138]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine plural noun → Idol ; اسم منصوب`
   - Sumber: [QAC 14:35:13](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A35%3A13%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وجاوزنا ببني إسرائيل - 7-138#Teks ayat|Al-A'raf 7:138]]
+  - Bentuk ayat: `أَصْنَامٍ`
+  - Makna pada ayat: berhala-berhala
+  - Fungsi gramatikal: N – genitive masculine plural indefinite noun → Idol ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine plural indefinite noun → Idol ; اسم مجرور`
+  - Sumber: [QAC 7:138:10](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A138%3A10%29)
 
 ## Pertanyaan terbuka
 

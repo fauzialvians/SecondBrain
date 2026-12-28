@@ -22,6 +22,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/وهل أتاك حديث - 20-9#Teks ayat|Taha 20:9]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/فلعلك باخع نفسك - 18-6#Teks ayat|Al-Kahf 18:6]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/لقد كان في - 12-111#Teks ayat|Yusuf 12:111]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/أولم ينظروا في - 7-185#Teks ayat|Al-A'raf 7:185]]"
 cssclasses:
   - arabic-note
 ---
@@ -182,6 +183,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 12:111:10](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A111%3A10%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/أولم ينظروا في - 7-185#Teks ayat|Al-A'raf 7:185]]
+  - Bentuk ayat: `حَدِيثٍ`
+  - Makna pada ayat: berita
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 7:185:20](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A185%3A20%29)
 
 ## Pertanyaan terbuka
 

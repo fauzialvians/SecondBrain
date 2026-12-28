@@ -55,6 +55,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/مثل الجنة التي - 13-35#Teks ayat|Ar-Ra'd 13:35]]"
   - "[[03 Al-Quran/Ayat/011 Hud/وما ظلمناهم ولكن - 11-101#Teks ayat|Hud 11:101]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/وراودته التي هو - 12-23#Teks ayat|Yusuf 12:23]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وأورثنا القوم الذين - 7-137#Teks ayat|Al-A'raf 7:137]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/الذين يتبعون الرسول - 7-157#Teks ayat|Al-A'raf 7:157]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/واسألهم عن القرية - 7-163#Teks ayat|Al-A'raf 7:163]]"
 cssclasses:
   - arabic-note
 ---
@@ -456,6 +459,27 @@ cssclasses:
   - Fungsi gramatikal: REL – feminine singular relative pronoun ; اسم موصول
   - Morfologi QAC: `REL – feminine singular relative pronoun ; اسم موصول`
   - Sumber: [QAC 12:23:2](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A23%3A2%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وأورثنا القوم الذين - 7-137#Teks ayat|Al-A'raf 7:137]]
+  - Bentuk ayat: `الَّتِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – feminine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – feminine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 7:137:9](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A137%3A9%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/الذين يتبعون الرسول - 7-157#Teks ayat|Al-A'raf 7:157]]
+  - Bentuk ayat: `الَّتِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – feminine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – feminine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 7:157:28](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A157%3A28%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/واسألهم عن القرية - 7-163#Teks ayat|Al-A'raf 7:163]]
+  - Bentuk ayat: `الَّتِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – feminine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – feminine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 7:163:4](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A163%3A4%29)
 
 ## Pertanyaan terbuka
 

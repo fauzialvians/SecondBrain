@@ -269,6 +269,20 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/إن تصبك حسنة - 9-50#Teks ayat|At-Tawbah 9:50]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/لا تعتذروا قد - 9-66#Teks ayat|At-Tawbah 9:66]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/يحلفون بالله ما - 9-74#Teks ayat|At-Tawbah 9:74]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قد افترينا على - 7-89#Teks ayat|Al-A'raf 7:89]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فتولى عنهم وقال - 7-93#Teks ayat|Al-A'raf 7:93]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ثم بدلنا مكان - 7-95#Teks ayat|Al-A'raf 7:95]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/تلك القرى نقص - 7-101#Teks ayat|Al-A'raf 7:101]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/حقيق على أن - 7-105#Teks ayat|Al-A'raf 7:105]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولقد أخذنا آل - 7-130#Teks ayat|Al-A'raf 7:130]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولما سقط في - 7-149#Teks ayat|Al-A'raf 7:149]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وقطعناهم اثنتي عشرة - 7-160#Teks ayat|Al-A'raf 7:160]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولقد ذرأنا لجهنم - 7-179#Teks ayat|Al-A'raf 7:179]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/أولم ينظروا في - 7-185#Teks ayat|Al-A'raf 7:185]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/ومن يولهم يومئذ - 8-16#Teks ayat|Al-Anfal 8:16]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/إن تستفتحوا فقد - 8-19#Teks ayat|Al-Anfal 8:19]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/وإذا تتلى عليهم - 8-31#Teks ayat|Al-Anfal 8:31]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/قل للذين كفروا - 8-38#Teks ayat|Al-Anfal 8:38]]"
 cssclasses:
   - arabic-note
 ---
@@ -2522,6 +2536,122 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `CIRC – prefixed circumstantial particle ; EMPH – emphatic prefix lām ; CERT – particle of certainty ; الواو حالية ; اللام لام التوكيد ; حرف تحقيق`
   - Sumber: [QAC 9:74:5](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A74%3A5%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قد افترينا على - 7-89#Teks ayat|Al-A'raf 7:89]]
+  - Bentuk ayat: `قَدِ`
+  - Makna pada ayat: sesungguhnya
+  - Fungsi gramatikal: CERT – particle of certainty ; حرف تحقيق
+  - Morfologi QAC: `CERT – particle of certainty ; حرف تحقيق`
+  - Sumber: [QAC 7:89:1](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A89%3A1%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فتولى عنهم وقال - 7-93#Teks ayat|Al-A'raf 7:93]]
+  - Bentuk ayat: `لَقَدْ`
+  - Makna pada ayat: sesungguhnya
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; CERT – particle of certainty ; اللام لام التوكيد ; حرف تحقيق
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; CERT – particle of certainty ; اللام لام التوكيد ; حرف تحقيق`
+  - Sumber: [QAC 7:93:5](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A93%3A5%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ثم بدلنا مكان - 7-95#Teks ayat|Al-A'raf 7:95]]
+  - Bentuk ayat: `قَدْ`
+  - Makna pada ayat: sungguh
+  - Fungsi gramatikal: CERT – particle of certainty ; حرف تحقيق
+  - Morfologi QAC: `CERT – particle of certainty ; حرف تحقيق`
+  - Sumber: [QAC 7:95:9](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A95%3A9%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/تلك القرى نقص - 7-101#Teks ayat|Al-A'raf 7:101]]
+  - Bentuk ayat: `وَلَقَدْ`
+  - Makna pada ayat: dan sesungguhnya
+  - Fungsi gramatikal: REM – prefixed resumption particle ; EMPH – emphatic prefix lām ; CERT – particle of certainty ; الواو استئنافية ; اللام لام التوكيد ; حرف تحقيق
+  - Imbuhan: `وَ` (segmen QAC REM), `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; EMPH – emphatic prefix lām ; CERT – particle of certainty ; الواو استئنافية ; اللام لام التوكيد ; حرف تحقيق`
+  - Sumber: [QAC 7:101:7](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A101%3A7%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/حقيق على أن - 7-105#Teks ayat|Al-A'raf 7:105]]
+  - Bentuk ayat: `قَدْ`
+  - Makna pada ayat: sesungguhnya
+  - Fungsi gramatikal: CERT – particle of certainty ; حرف تحقيق
+  - Morfologi QAC: `CERT – particle of certainty ; حرف تحقيق`
+  - Sumber: [QAC 7:105:10](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A105%3A10%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولقد أخذنا آل - 7-130#Teks ayat|Al-A'raf 7:130]]
+  - Bentuk ayat: `وَلَقَدْ`
+  - Makna pada ayat: dan sesungguhnya
+  - Fungsi gramatikal: REM – prefixed resumption particle ; EMPH – emphatic prefix lām ; CERT – particle of certainty ; الواو استئنافية ; اللام لام التوكيد ; حرف تحقيق
+  - Imbuhan: `وَ` (segmen QAC REM), `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; EMPH – emphatic prefix lām ; CERT – particle of certainty ; الواو استئنافية ; اللام لام التوكيد ; حرف تحقيق`
+  - Sumber: [QAC 7:130:1](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A130%3A1%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولما سقط في - 7-149#Teks ayat|Al-A'raf 7:149]]
+  - Bentuk ayat: `قَدْ`
+  - Makna pada ayat: sungguh
+  - Fungsi gramatikal: CERT – particle of certainty ; حرف تحقيق
+  - Morfologi QAC: `CERT – particle of certainty ; حرف تحقيق`
+  - Sumber: [QAC 7:149:7](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A149%3A7%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وقطعناهم اثنتي عشرة - 7-160#Teks ayat|Al-A'raf 7:160]]
+  - Bentuk ayat: `قَدْ`
+  - Makna pada ayat: sungguh
+  - Fungsi gramatikal: CERT – particle of certainty ; حرف تحقيق
+  - Morfologi QAC: `CERT – particle of certainty ; حرف تحقيق`
+  - Sumber: [QAC 7:160:21](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A160%3A21%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولقد ذرأنا لجهنم - 7-179#Teks ayat|Al-A'raf 7:179]]
+  - Bentuk ayat: `وَلَقَدْ`
+  - Makna pada ayat: dan sesungguhnya
+  - Fungsi gramatikal: REM – prefixed resumption particle ; EMPH – emphatic prefix lām ; CERT – particle of certainty ; الواو استئنافية ; اللام لام التوكيد ; حرف تحقيق
+  - Imbuhan: `وَ` (segmen QAC REM), `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; EMPH – emphatic prefix lām ; CERT – particle of certainty ; الواو استئنافية ; اللام لام التوكيد ; حرف تحقيق`
+  - Sumber: [QAC 7:179:1](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A179%3A1%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/أولم ينظروا في - 7-185#Teks ayat|Al-A'raf 7:185]]
+  - Bentuk ayat: `قَدِ`
+  - Makna pada ayat: sungguh
+  - Fungsi gramatikal: CERT – particle of certainty ; حرف تحقيق
+  - Morfologi QAC: `CERT – particle of certainty ; حرف تحقيق`
+  - Sumber: [QAC 7:185:16](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A185%3A16%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/ومن يولهم يومئذ - 8-16#Teks ayat|Al-Anfal 8:16]]
+  - Bentuk ayat: `فَقَدْ`
+  - Makna pada ayat: maka sesungguhnya
+  - Fungsi gramatikal: RSLT – prefixed result particle ; CERT – particle of certainty ; الفاء واقعة في جواب الشرط ; حرف تحقيق
+  - Imbuhan: `فَ` (segmen QAC RSLT)
+  - Morfologi QAC: `RSLT – prefixed result particle ; CERT – particle of certainty ; الفاء واقعة في جواب الشرط ; حرف تحقيق`
+  - Sumber: [QAC 8:16:12](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A16%3A12%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/إن تستفتحوا فقد - 8-19#Teks ayat|Al-Anfal 8:19]]
+  - Bentuk ayat: `فَقَدْ`
+  - Makna pada ayat: maka sesungguhnya
+  - Fungsi gramatikal: RSLT – prefixed result particle ; CERT – particle of certainty ; الفاء واقعة في جواب الشرط ; حرف تحقيق
+  - Imbuhan: `فَ` (segmen QAC RSLT)
+  - Morfologi QAC: `RSLT – prefixed result particle ; CERT – particle of certainty ; الفاء واقعة في جواب الشرط ; حرف تحقيق`
+  - Sumber: [QAC 8:19:3](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A19%3A3%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/وإذا تتلى عليهم - 8-31#Teks ayat|Al-Anfal 8:31]]
+  - Bentuk ayat: `قَدْ`
+  - Makna pada ayat: sesungguhnya
+  - Fungsi gramatikal: CERT – particle of certainty ; حرف تحقيق
+  - Morfologi QAC: `CERT – particle of certainty ; حرف تحقيق`
+  - Sumber: [QAC 8:31:6](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A31%3A6%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/قل للذين كفروا - 8-38#Teks ayat|Al-Anfal 8:38]]
+  - Bentuk ayat: `قَدْ`
+  - Makna pada ayat: sesungguhnya
+  - Fungsi gramatikal: CERT – particle of certainty ; حرف تحقيق
+  - Morfologi QAC: `CERT – particle of certainty ; حرف تحقيق`
+  - Sumber: [QAC 8:38:9](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A38%3A9%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/قل للذين كفروا - 8-38#Teks ayat|Al-Anfal 8:38]]
+  - Bentuk ayat: `فَقَدْ`
+  - Makna pada ayat: maka sesungguhnya
+  - Fungsi gramatikal: RSLT – prefixed result particle ; CERT – particle of certainty ; الفاء واقعة في جواب الشرط ; حرف تحقيق
+  - Imbuhan: `فَ` (segmen QAC RSLT)
+  - Morfologi QAC: `RSLT – prefixed result particle ; CERT – particle of certainty ; الفاء واقعة في جواب الشرط ; حرف تحقيق`
+  - Sumber: [QAC 8:38:13](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A38%3A13%29)
 
 ## Pertanyaan terbuka
 

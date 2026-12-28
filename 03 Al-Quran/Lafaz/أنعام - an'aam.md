@@ -27,6 +27,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وإن لكم في - 16-66#Teks ayat|An-Nahl 16:66]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/والله جعل لكم - 16-80#Teks ayat|An-Nahl 16:80]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/إنما مثل الحياة - 10-24#Teks ayat|Yunus 10:24]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولقد ذرأنا لجهنم - 7-179#Teks ayat|Al-A'raf 7:179]]"
 cssclasses:
   - arabic-note
 ---
@@ -234,6 +235,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural noun ; الواو عاطفة ; اسم مرفوع`
   - Sumber: [QAC 10:24:16](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A24%3A16%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولقد ذرأنا لجهنم - 7-179#Teks ayat|Al-A'raf 7:179]]
+  - Bentuk ayat: `كَالْأَنْعَامِ`
+  - Makna pada ayat: seperti binatang ternak
+  - Fungsi gramatikal: P – prefixed preposition ka ; N – genitive masculine plural noun ; جار ومجرور
+  - Imbuhan: `كَ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition ka ; N – genitive masculine plural noun ; جار ومجرور`
+  - Sumber: [QAC 7:179:24](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A179%3A24%29)
 
 ## Pertanyaan terbuka
 

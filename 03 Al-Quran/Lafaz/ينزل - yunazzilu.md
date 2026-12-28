@@ -15,6 +15,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ويعبدون من دون - 22-71#Teks ayat|Al-Hajj 22:71]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ينزل الملائكة بالروح - 16-2#Teks ayat|An-Nahl 16:2]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وإذا بدلنا آية - 16-101#Teks ayat|An-Nahl 16:101]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/إذ يغشيكم النعاس - 8-11#Teks ayat|Al-Anfal 8:11]]"
 cssclasses:
   - arabic-note
 ---
@@ -116,6 +117,14 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form II) imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular (form II) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 16:101:9](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A101%3A9%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/إذ يغشيكم النعاس - 8-11#Teks ayat|Al-Anfal 8:11]]
+  - Bentuk ayat: `وَيُنَزِّلُ`
+  - Makna pada ayat: dan (Allah) menurunkan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form II) imperfect verb ; الواو عاطفة ; فعل مضارع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form II) imperfect verb ; الواو عاطفة ; فعل مضارع`
+  - Sumber: [QAC 8:11:6](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A11%3A6%29)
 
 ## Pertanyaan terbuka
 

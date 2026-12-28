@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/من كان يظن - 22-15#Teks ayat|Al-Hajj 22:15]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/ألم تر أن - 14-19#Teks ayat|Ibrahim 14:19]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/ويذهب غيظ قلوبهم - 9-15#Teks ayat|At-Tawbah 9:15]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/إذ يغشيكم النعاس - 8-11#Teks ayat|Al-Anfal 8:11]]"
 cssclasses:
   - arabic-note
 ---
@@ -79,6 +80,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form IV) imperfect verb, jussive mood ; الواو عاطفة ; فعل مضارع مجزوم`
   - Sumber: [QAC 9:15:1](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A15%3A1%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/إذ يغشيكم النعاس - 8-11#Teks ayat|Al-Anfal 8:11]]
+  - Bentuk ayat: `وَيُذْهِبَ`
+  - Makna pada ayat: dan menghilangkan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form IV) imperfect verb, subjunctive mood ; الواو عاطفة ; فعل مضارع منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form IV) imperfect verb, subjunctive mood ; الواو عاطفة ; فعل مضارع منصوب`
+  - Sumber: [QAC 8:11:13](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A11%3A13%29)
 
 ## Pertanyaan terbuka
 

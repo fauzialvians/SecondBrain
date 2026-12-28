@@ -18,6 +18,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/كلوا من طيبات - 20-81#Teks ayat|Taha 20:81]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/فكلوا مما رزقكم - 16-114#Teks ayat|An-Nahl 16:114]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/فكلوا مما غنمتم - 8-69#Teks ayat|Al-Anfal 8:69]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وقطعناهم اثنتي عشرة - 7-160#Teks ayat|Al-A'raf 7:160]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإذ قيل لهم - 7-161#Teks ayat|Al-A'raf 7:161]]"
 cssclasses:
   - arabic-note
 ---
@@ -149,6 +151,22 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC CAUS), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CAUS – prefixed particle of cause ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; الفاء سببية ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 8:69:1](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A69%3A1%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وقطعناهم اثنتي عشرة - 7-160#Teks ayat|Al-A'raf 7:160]]
+  - Bentuk ayat: `كُلُوا`
+  - Makna pada ayat: makanlah
+  - Fungsi gramatikal: V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 7:160:33](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A160%3A33%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإذ قيل لهم - 7-161#Teks ayat|Al-A'raf 7:161]]
+  - Bentuk ayat: `وَكُلُوا`
+  - Makna pada ayat: dan makanlah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 7:161:7](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A161%3A7%29)
 
 ## Pertanyaan terbuka
 

@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/031 Luqman/وإذا قيل لهم - 31-21#Teks ayat|Luqman 31:21]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وقال الذين كفروا - 29-12#Teks ayat|Al-Ankabut 29:12]]"
   - "[[03 Al-Quran/Ayat/020 Taha/ولقد قال لهم - 20-90#Teks ayat|Taha 20:90]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قل يا أيها الناس - 7-158#Teks ayat|Al-A'raf 7:158]]"
 cssclasses:
   - arabic-note
 ---
@@ -107,6 +108,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; PRON – 1st person singular object pronoun ; الفاء استئنافية ; فعل أمر والواو ضمير متصل في محل رفع فاعل والياء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 20:90:14](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A90%3A14%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قل يا أيها الناس - 7-158#Teks ayat|Al-A'raf 7:158]]
+  - Bentuk ayat: `وَاتَّبِعُوهُ`
+  - Makna pada ayat: dan ikutilah dia
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `و` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 7:158:29](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A158%3A29%29)
 
 ## Pertanyaan terbuka
 

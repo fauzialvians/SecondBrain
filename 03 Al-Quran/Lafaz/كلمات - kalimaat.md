@@ -12,6 +12,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/واتل ما أوحي - 18-27#Teks ayat|Al-Kahf 18:27]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/لهم البشرى في - 10-64#Teks ayat|Yunus 10:64]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/ويحق الله الحق - 10-82#Teks ayat|Yunus 10:82]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قل يا أيها الناس - 7-158#Teks ayat|Al-A'raf 7:158]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/وإذ يعدكم الله - 8-7#Teks ayat|Al-Anfal 8:7]]"
 cssclasses:
   - arabic-note
 ---
@@ -104,6 +106,24 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 10:82:4](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A82%3A4%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قل يا أيها الناس - 7-158#Teks ayat|Al-A'raf 7:158]]
+  - Bentuk ayat: `وَكَلِمَاتِهِ`
+  - Makna pada ayat: dan kalimat-kalimatNya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive feminine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; الواو عاطفة ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive feminine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; الواو عاطفة ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 7:158:28](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A158%3A28%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/وإذ يعدكم الله - 8-7#Teks ayat|Al-Anfal 8:7]]
+  - Bentuk ayat: `بِكَلِمَاتِهِ`
+  - Makna pada ayat: dengan kalimat/ayat-ayatNya
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِ` (huruf jar prefiks), `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 8:7:20](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A7%3A20%29)
 
 ## Pertanyaan terbuka
 

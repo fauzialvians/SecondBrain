@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "memutus"
 occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/من كان يظن - 22-15#Teks ayat|Al-Hajj 22:15]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/وإذ يعدكم الله - 8-7#Teks ayat|Al-Anfal 8:7]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `لْ` (segmen QAC IMPV)
   - Morfologi QAC: `IMPV – prefixed imperative particle lām ; V – 3rd person masculine singular imperfect verb, jussive mood ; اللام لام الامر ; فعل مضارع مجزوم`
   - Sumber: [QAC 22:15:16](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A15%3A16%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/وإذ يعدكم الله - 8-7#Teks ayat|Al-Anfal 8:7]]
+  - Bentuk ayat: `وَيَقْطَعَ`
+  - Makna pada ayat: dan Dia memusnahkan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb, subjunctive mood ; الواو عاطفة ; فعل مضارع منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb, subjunctive mood ; الواو عاطفة ; فعل مضارع منصوب`
+  - Sumber: [QAC 8:7:21](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A7%3A21%29)
 
 ## Pertanyaan terbuka
 

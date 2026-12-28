@@ -28,6 +28,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/والذين آمنوا وهاجروا - 8-74#Teks ayat|Al-Anfal 8:74]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/قل لن يصيبنا - 9-51#Teks ayat|At-Tawbah 9:51]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/والمؤمنون والمؤمنات بعضهم - 9-71#Teks ayat|At-Tawbah 9:71]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/إنما المؤمنون الذين - 8-2#Teks ayat|Al-Anfal 8:2]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/أولئك هم المؤمنون - 8-4#Teks ayat|Al-Anfal 8:4]]"
 cssclasses:
   - arabic-note
 ---
@@ -235,6 +237,22 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural (form IV) active participle ; الواو عاطفة ; اسم مرفوع`
   - Sumber: [QAC 9:71:1](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A71%3A1%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/إنما المؤمنون الذين - 8-2#Teks ayat|Al-Anfal 8:2]]
+  - Bentuk ayat: `الْمُؤْمِنُونَ`
+  - Makna pada ayat: orang-orang yang beriman
+  - Fungsi gramatikal: N – nominative masculine plural (form IV) active participle ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural (form IV) active participle ; اسم مرفوع`
+  - Sumber: [QAC 8:2:2](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A2%3A2%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/أولئك هم المؤمنون - 8-4#Teks ayat|Al-Anfal 8:4]]
+  - Bentuk ayat: `الْمُؤْمِنُونَ`
+  - Makna pada ayat: orang-orang yang beriman
+  - Fungsi gramatikal: N – nominative masculine plural (form IV) active participle ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural (form IV) active participle ; اسم مرفوع`
+  - Sumber: [QAC 8:4:3](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A4%3A3%29)
 
 ## Pertanyaan terbuka
 

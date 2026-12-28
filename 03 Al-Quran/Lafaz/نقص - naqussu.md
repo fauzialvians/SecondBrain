@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/ذلك من أنباء - 11-100#Teks ayat|Hud 11:100]]"
   - "[[03 Al-Quran/Ayat/011 Hud/وكلا نقص عليك - 11-120#Teks ayat|Hud 11:120]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/نحن نقص عليك - 12-3#Teks ayat|Yusuf 12:3]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/تلك القرى نقص - 7-101#Teks ayat|Al-A'raf 7:101]]"
 cssclasses:
   - arabic-note
 ---
@@ -73,6 +74,13 @@ cssclasses:
   - Fungsi gramatikal: V – 1st person plural imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 1st person plural imperfect verb ; فعل مضارع`
   - Sumber: [QAC 12:3:2](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A3%3A2%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/تلك القرى نقص - 7-101#Teks ayat|Al-A'raf 7:101]]
+  - Bentuk ayat: `نَقُصُّ`
+  - Makna pada ayat: Kami kisahkan
+  - Fungsi gramatikal: V – 1st person plural imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 1st person plural imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 7:101:3](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A101%3A3%29)
 
 ## Pertanyaan terbuka
 

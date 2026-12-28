@@ -31,6 +31,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/هو الذي يسيركم - 10-22#Teks ayat|Yunus 10:22]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/يا أيها الناس قد - 10-57#Teks ayat|Yunus 10:57]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/ولو جاءتهم كل - 10-97#Teks ayat|Yunus 10:97]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/تلك القرى نقص - 7-101#Teks ayat|Al-A'raf 7:101]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وما تنقم منا - 7-126#Teks ayat|Al-A'raf 7:126]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فإذا جاءتهم الحسنة - 7-131#Teks ayat|Al-A'raf 7:131]]"
 cssclasses:
   - arabic-note
 ---
@@ -273,6 +276,33 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 10:97:2](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A97%3A2%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/تلك القرى نقص - 7-101#Teks ayat|Al-A'raf 7:101]]
+  - Bentuk ayat: `جَاءَتْهُمْ`
+  - Makna pada ayat: telah datang kepada mereka
+  - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 7:101:8](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A101%3A8%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وما تنقم منا - 7-126#Teks ayat|Al-A'raf 7:126]]
+  - Bentuk ayat: `جَاءَتْنَا ۚ`
+  - Makna pada ayat: datang kepada kami
+  - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; PRON – 1st person plural object pronoun ; فعل ماض و«نا» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; PRON – 1st person plural object pronoun ; فعل ماض و«نا» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 7:126:10](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A126%3A10%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فإذا جاءتهم الحسنة - 7-131#Teks ayat|Al-A'raf 7:131]]
+  - Bentuk ayat: `جَاءَتْهُمُ`
+  - Makna pada ayat: datang kepada mereka
+  - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُمُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 7:131:2](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A131%3A2%29)
 
 ## Pertanyaan terbuka
 

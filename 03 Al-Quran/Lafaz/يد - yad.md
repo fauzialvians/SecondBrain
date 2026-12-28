@@ -39,6 +39,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/له معقبات من - 13-11#Teks ayat|Ar-Ra'd 13:11]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/وما كان هذا - 10-37#Teks ayat|Yunus 10:37]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/قاتلوا الذين لا - 9-29#Teks ayat|At-Tawbah 9:29]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ونزع يده فإذا - 7-108#Teks ayat|Al-A'raf 7:108]]"
 cssclasses:
   - arabic-note
 ---
@@ -355,6 +356,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive feminine singular indefinite noun ; اسم مجرور`
   - Sumber: [QAC 9:29:27](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A29%3A27%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ونزع يده فإذا - 7-108#Teks ayat|Al-A'raf 7:108]]
+  - Bentuk ayat: `يَدَهُ`
+  - Makna pada ayat: tangannya
+  - Fungsi gramatikal: N – accusative feminine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative feminine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 7:108:2](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A108%3A2%29)
 
 ## Pertanyaan terbuka
 

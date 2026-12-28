@@ -38,6 +38,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/هو الذي يسيركم - 10-22#Teks ayat|Yunus 10:22]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/ولئن سألتهم ليقولن - 9-65#Teks ayat|At-Tawbah 9:65]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/ومنهم من عاهد - 9-75#Teks ayat|At-Tawbah 9:75]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/هو الذي خلقكم - 7-189#Teks ayat|Al-A'raf 7:189]]"
 cssclasses:
   - arabic-note
 ---
@@ -388,6 +389,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; COND – conditional particle ; اللام لام التوكيد ; حرف شرط`
   - Sumber: [QAC 9:75:5](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A75%3A5%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/هو الذي خلقكم - 7-189#Teks ayat|Al-A'raf 7:189]]
+  - Bentuk ayat: `لَئِنْ`
+  - Makna pada ayat: sesungguhnya jika
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; COND – conditional particle ; اللام لام التوكيد ; حرف شرط
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; COND – conditional particle ; اللام لام التوكيد ; حرف شرط`
+  - Sumber: [QAC 7:189:24](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A189%3A24%29)
 
 ## Pertanyaan terbuka
 

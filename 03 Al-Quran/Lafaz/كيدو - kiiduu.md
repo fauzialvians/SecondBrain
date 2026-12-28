@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "lakukanlah tipu daya"
 occurrences:
   - "[[03 Al-Quran/Ayat/077 Al-Mursalat/فإن كان لكم - 77-39#Teks ayat|Al-Mursalat 77:39]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ألهم أرجل يمشون - 7-195#Teks ayat|Al-A'raf 7:195]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `RSLT – prefixed result particle ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; PRON – 1st person singular object pronoun ; الفاء واقعة في جواب الشرط ; فعل أمر والواو ضمير متصل في محل رفع فاعل والياء المحذوفة ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 77:39:5](https://corpus.quran.com/wordmorphology.jsp?location=%2877%3A39%3A5%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ألهم أرجل يمشون - 7-195#Teks ayat|Al-A'raf 7:195]]
+  - Bentuk ayat: `كِيدُونِ`
+  - Makna pada ayat: lakukan tipu daya untukku
+  - Fungsi gramatikal: V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; PRON – 1st person singular object pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل والياء المحذوفة ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `و` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `نِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; PRON – 1st person singular object pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل والياء المحذوفة ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 7:195:24](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A195%3A24%29)
 
 ## Pertanyaan terbuka
 

@@ -62,6 +62,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/قاتلوا الذين لا - 9-29#Teks ayat|At-Tawbah 9:29]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/هو الذي أرسل - 9-33#Teks ayat|At-Tawbah 9:33]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/إن عدة الشهور - 9-36#Teks ayat|At-Tawbah 9:36]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/وقاتلوهم حتى لا - 8-39#Teks ayat|Al-Anfal 8:39]]"
 cssclasses:
   - arabic-note
 ---
@@ -602,6 +603,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 9:36:20](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A36%3A20%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/وقاتلوهم حتى لا - 8-39#Teks ayat|Al-Anfal 8:39]]
+  - Bentuk ayat: `الدِّينُ`
+  - Makna pada ayat: agama
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 8:39:7](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A39%3A7%29)
 
 ## Pertanyaan terbuka
 

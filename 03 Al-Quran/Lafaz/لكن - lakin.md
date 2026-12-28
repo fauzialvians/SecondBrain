@@ -44,6 +44,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/ولو أرادوا الخروج - 9-46#Teks ayat|At-Tawbah 9:46]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/ألم يأتهم نبأ - 9-70#Teks ayat|At-Tawbah 9:70]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/لكن الرسول والذين - 9-88#Teks ayat|At-Tawbah 9:88]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولو أن أهل - 7-96#Teks ayat|Al-A'raf 7:96]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولما جاء موسى - 7-143#Teks ayat|Al-A'raf 7:143]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وقطعناهم اثنتي عشرة - 7-160#Teks ayat|Al-A'raf 7:160]]"
 cssclasses:
   - arabic-note
 ---
@@ -380,6 +383,30 @@ cssclasses:
   - Fungsi gramatikal: AMD – amendment particle ; حرف استدراك
   - Morfologi QAC: `AMD – amendment particle ; حرف استدراك`
   - Sumber: [QAC 9:88:1](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A88%3A1%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولو أن أهل - 7-96#Teks ayat|Al-A'raf 7:96]]
+  - Bentuk ayat: `وَلَٰكِن`
+  - Makna pada ayat: akan tetapi
+  - Fungsi gramatikal: REM – prefixed resumption particle ; AMD – amendment particle ; الواو استئنافية ; حرف استدراك
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; AMD – amendment particle ; الواو استئنافية ; حرف استدراك`
+  - Sumber: [QAC 7:96:13](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A96%3A13%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولما جاء موسى - 7-143#Teks ayat|Al-A'raf 7:143]]
+  - Bentuk ayat: `وَلَٰكِنِ`
+  - Makna pada ayat: tetapi
+  - Fungsi gramatikal: REM – prefixed resumption particle ; AMD – amendment particle ; الواو استئنافية ; حرف استدراك
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; AMD – amendment particle ; الواو استئنافية ; حرف استدراك`
+  - Sumber: [QAC 7:143:15](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A143%3A15%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وقطعناهم اثنتي عشرة - 7-160#Teks ayat|Al-A'raf 7:160]]
+  - Bentuk ayat: `وَلَٰكِن`
+  - Makna pada ayat: tetapi
+  - Fungsi gramatikal: REM – prefixed resumption particle ; AMD – amendment particle ; الواو استئنافية ; حرف استدراك
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; AMD – amendment particle ; الواو استئنافية ; حرف استدراك`
+  - Sumber: [QAC 7:160:40](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A160%3A40%29)
 
 ## Pertanyaan terbuka
 

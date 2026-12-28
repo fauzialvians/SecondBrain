@@ -130,6 +130,13 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/قل أنفقوا طوعا - 9-53#Teks ayat|At-Tawbah 9:53]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/لو يجدون ملجأ - 9-57#Teks ayat|At-Tawbah 9:57]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/استغفر لهم أو - 9-80#Teks ayat|At-Tawbah 9:80]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال الملأ الذين - 7-88#Teks ayat|Al-A'raf 7:88]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإذ قالت أمة - 7-164#Teks ayat|Al-A'raf 7:164]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/أو تقولوا إنما - 7-173#Teks ayat|Al-A'raf 7:173]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولو شئنا لرفعناه - 7-176#Teks ayat|Al-A'raf 7:176]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/ومن يولهم يومئذ - 8-16#Teks ayat|Al-Anfal 8:16]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/وإذ يمكر بك - 8-30#Teks ayat|Al-Anfal 8:30]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/وإذ قالوا اللهم - 8-32#Teks ayat|Al-Anfal 8:32]]"
 cssclasses:
   - arabic-note
 ---
@@ -1283,6 +1290,62 @@ cssclasses:
   - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
   - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
   - Sumber: [QAC 9:80:3](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A80%3A3%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قال الملأ الذين - 7-88#Teks ayat|Al-A'raf 7:88]]
+  - Bentuk ayat: `أَوْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 7:88:14](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A88%3A14%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإذ قالت أمة - 7-164#Teks ayat|Al-A'raf 7:164]]
+  - Bentuk ayat: `أَوْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 7:164:10](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A164%3A10%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/أو تقولوا إنما - 7-173#Teks ayat|Al-A'raf 7:173]]
+  - Bentuk ayat: `أَوْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 7:173:1](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A173%3A1%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولو شئنا لرفعناه - 7-176#Teks ayat|Al-A'raf 7:176]]
+  - Bentuk ayat: `أَوْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 7:176:18](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A176%3A18%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/ومن يولهم يومئذ - 8-16#Teks ayat|Al-Anfal 8:16]]
+  - Bentuk ayat: `أَوْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 8:16:8](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A16%3A8%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/وإذ يمكر بك - 8-30#Teks ayat|Al-Anfal 8:30]]
+  - Bentuk ayat: `أَوْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 8:30:7](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A30%3A7%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/وإذ يمكر بك - 8-30#Teks ayat|Al-Anfal 8:30]]
+  - Bentuk ayat: `أَوْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 8:30:9](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A30%3A9%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/وإذ قالوا اللهم - 8-32#Teks ayat|Al-Anfal 8:32]]
+  - Bentuk ayat: `أَوِ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 8:32:16](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A32%3A16%29)
 
 ## Pertanyaan terbuka
 

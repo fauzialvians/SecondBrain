@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/وقال للذي ظن - 12-42#Teks ayat|Yusuf 12:42]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/قال تزرعون سبع - 12-47#Teks ayat|Yusuf 12:47]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/هو الذي جعل - 10-5#Teks ayat|Yunus 10:5]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولقد أخذنا آل - 7-130#Teks ayat|Al-A'raf 7:130]]"
 cssclasses:
   - arabic-note
 ---
@@ -121,6 +122,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
   - Sumber: [QAC 10:5:12](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A5%3A12%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولقد أخذنا آل - 7-130#Teks ayat|Al-A'raf 7:130]]
+  - Bentuk ayat: `بِالسِّنِينَ`
+  - Makna pada ayat: dengan beberapa tahun
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine plural noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine plural noun ; جار ومجرور`
+  - Sumber: [QAC 7:130:5](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A130%3A5%29)
 
 ## Pertanyaan terbuka
 

@@ -62,6 +62,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/ومنهم من يستمعون - 10-42#Teks ayat|Yunus 10:42]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/ومنهم من ينظر - 10-43#Teks ayat|Yunus 10:43]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/ولو شاء ربك - 10-99#Teks ayat|Yunus 10:99]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قد افترينا على - 7-89#Teks ayat|Al-A'raf 7:89]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال رب اغفر - 7-151#Teks ayat|Al-A'raf 7:151]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/واختار موسى قومه - 7-155#Teks ayat|Al-A'raf 7:155]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/وما كان الله - 8-33#Teks ayat|Al-Anfal 8:33]]"
 cssclasses:
   - arabic-note
 ---
@@ -509,6 +513,45 @@ cssclasses:
   - Imbuhan: `أَ` (segmen QAC INTG), `فَ` (segmen QAC SUP)
   - Morfologi QAC: `INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; PRON – 2nd person masculine singular personal pronoun ; الهمزة همزة استفهام ; الفاء زائدة ; ضمير منفصل`
   - Sumber: [QAC 10:99:10](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A99%3A10%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قد افترينا على - 7-89#Teks ayat|Al-A'raf 7:89]]
+  - Bentuk ayat: `وَأَنتَ`
+  - Makna pada ayat: dan Engkau
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRON – 2nd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 2nd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 7:89:40](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A89%3A40%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قال رب اغفر - 7-151#Teks ayat|Al-A'raf 7:151]]
+  - Bentuk ayat: `وَأَنتَ`
+  - Makna pada ayat: dan Engkau
+  - Fungsi gramatikal: REM – prefixed resumption particle ; PRON – 2nd person masculine singular personal pronoun ; الواو استئنافية ; ضمير منفصل
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; PRON – 2nd person masculine singular personal pronoun ; الواو استئنافية ; ضمير منفصل`
+  - Sumber: [QAC 7:151:9](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A151%3A9%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/واختار موسى قومه - 7-155#Teks ayat|Al-A'raf 7:155]]
+  - Bentuk ayat: `أَنتَ`
+  - Makna pada ayat: Engkau
+  - Fungsi gramatikal: PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 7:155:34](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A155%3A34%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/واختار موسى قومه - 7-155#Teks ayat|Al-A'raf 7:155]]
+  - Bentuk ayat: `وَأَنتَ`
+  - Makna pada ayat: dan Engkau
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRON – 2nd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 2nd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل`
+  - Sumber: [QAC 7:155:39](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A155%3A39%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/وما كان الله - 8-33#Teks ayat|Al-Anfal 8:33]]
+  - Bentuk ayat: `وَأَنتَ`
+  - Makna pada ayat: dan/sedang kamu
+  - Fungsi gramatikal: CIRC – prefixed circumstantial particle ; PRON – 2nd person masculine singular personal pronoun ; الواو حالية ; ضمير منفصل
+  - Imbuhan: `وَ` (segmen QAC CIRC)
+  - Morfologi QAC: `CIRC – prefixed circumstantial particle ; PRON – 2nd person masculine singular personal pronoun ; الواو حالية ; ضمير منفصل`
+  - Sumber: [QAC 8:33:5](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A33%3A5%29)
 
 ## Pertanyaan terbuka
 

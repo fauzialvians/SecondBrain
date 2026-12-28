@@ -20,6 +20,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/وآخرون اعترفوا بذنوبهم - 9-102#Teks ayat|At-Tawbah 9:102]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/كدأب آل فرعون - 8-52#Teks ayat|Al-Anfal 8:52]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/كدأب آل فرعون - 8-54#Teks ayat|Al-Anfal 8:54]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/أولم يهد للذين - 7-100#Teks ayat|Al-A'raf 7:100]]"
 cssclasses:
   - arabic-note
 ---
@@ -179,6 +180,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; جار ومجرور و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 8:54:11](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A54%3A11%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/أولم يهد للذين - 7-100#Teks ayat|Al-A'raf 7:100]]
+  - Bentuk ayat: `بِذُنُوبِهِمْ ۚ`
+  - Makna pada ayat: dengan dosa-dosa mereka
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; جار ومجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِ` (huruf jar prefiks), `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; جار ومجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 7:100:13](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A100%3A13%29)
 
 ## Pertanyaan terbuka
 

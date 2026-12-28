@@ -23,6 +23,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ثم إذا كشف - 16-54#Teks ayat|An-Nahl 16:54]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/ويعبدون من دون - 10-18#Teks ayat|Yunus 10:18]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/اتخذوا أحبارهم ورهبانهم - 9-31#Teks ayat|At-Tawbah 9:31]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فلما آتاهما صالحا - 7-190#Teks ayat|Al-A'raf 7:190]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/أيشركون ما لا - 7-191#Teks ayat|Al-A'raf 7:191]]"
 cssclasses:
   - arabic-note
 ---
@@ -194,6 +196,22 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 9:31:23](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A31%3A23%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فلما آتاهما صالحا - 7-190#Teks ayat|Al-A'raf 7:190]]
+  - Bentuk ayat: `يُشْرِكُونَ`
+  - Makna pada ayat: mereka sekutukan
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 7:190:12](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A190%3A12%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/أيشركون ما لا - 7-191#Teks ayat|Al-A'raf 7:191]]
+  - Bentuk ayat: `أَيُشْرِكُونَ`
+  - Makna pada ayat: apakah mereka mempersekutukan
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; الهمزة همزة استفهام ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `أَ` (segmen QAC INTG), `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; الهمزة همزة استفهام ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 7:191:1](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A191%3A1%29)
 
 ## Pertanyaan terbuka
 

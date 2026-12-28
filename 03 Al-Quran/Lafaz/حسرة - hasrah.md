@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/069 Al-Haqqah/وإنه لحسرة على - 69-50#Teks ayat|Al-Haqqah 69:50]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/يا حسرة على العباد - 36-30#Teks ayat|Ya-Sin 36:30]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/وأنذرهم يوم الحسرة - 19-39#Teks ayat|Maryam 19:39]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/إن الذين كفروا - 8-36#Teks ayat|Al-Anfal 8:36]]"
 cssclasses:
   - arabic-note
 ---
@@ -61,6 +62,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
   - Sumber: [QAC 19:39:3](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A39%3A3%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/إن الذين كفروا - 8-36#Teks ayat|Al-Anfal 8:36]]
+  - Bentuk ayat: `حَسْرَةً`
+  - Makna pada ayat: sesalan
+  - Fungsi gramatikal: N – accusative feminine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 8:36:14](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A36%3A14%29)
 
 ## Pertanyaan terbuka
 

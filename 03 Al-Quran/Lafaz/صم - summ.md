@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قل إنما أنذركم - 21-45#Teks ayat|Al-Anbiya 21:45]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/ومن يهد الله - 17-97#Teks ayat|Al-Isra 17:97]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/ومنهم من يستمعون - 10-42#Teks ayat|Yunus 10:42]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/إن شر الدواب - 8-22#Teks ayat|Al-Anfal 8:22]]"
 cssclasses:
   - arabic-note
 ---
@@ -95,6 +96,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – accusative plural noun ; اسم منصوب`
   - Sumber: [QAC 10:42:7](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A42%3A7%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/إن شر الدواب - 8-22#Teks ayat|Al-Anfal 8:22]]
+  - Bentuk ayat: `الصُّمُّ`
+  - Makna pada ayat: tuli
+  - Fungsi gramatikal: N – nominative plural noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative plural noun ; اسم مرفوع`
+  - Sumber: [QAC 8:22:6](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A22%3A6%29)
 
 ## Pertanyaan terbuka
 

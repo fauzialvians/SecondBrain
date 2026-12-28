@@ -3,7 +3,7 @@ type: quran-lexeme
 lemma: "سُجَّد"
 root: "[[03 Al-Quran/Akar Kata/Referensi/سجد|سجد]]"
 part_of_speech: "sifat (QAC POS ADJ)"
-meaning: "orang-orang yang sujud"
+meaning: "orang-orang yang sujud; membungkuk"
 occurrences:
   - "[[03 Al-Quran/Ayat/048 Al-Fath/محمد رسول الله - 48-29#Teks ayat|Al-Fath 48:29]]"
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/إنما يؤمن بآياتنا - 32-15#Teks ayat|As-Sajdah 32:15]]"
@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/قل آمنوا به - 17-107#Teks ayat|Al-Isra 17:107]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/أولم يروا إلى - 16-48#Teks ayat|An-Nahl 16:48]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/ورفع أبويه على - 12-100#Teks ayat|Yusuf 12:100]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإذ قيل لهم - 7-161#Teks ayat|Al-A'raf 7:161]]"
 cssclasses:
   - arabic-note
 ---
@@ -23,7 +24,7 @@ cssclasses:
 > **Lafaz:** سُجَّد
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/سجد|سجد]]
 > **Kedudukan:** <span class="pos-isim">sifat (QAC POS ADJ)</span>
-> **Arti ringkas:** orang-orang yang sujud
+> **Arti ringkas:** orang-orang yang sujud; membungkuk
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -103,6 +104,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine plural indefinite active participle ; اسم منصوب`
   - Sumber: [QAC 12:100:7](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A100%3A7%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإذ قيل لهم - 7-161#Teks ayat|Al-A'raf 7:161]]
+  - Bentuk ayat: `سُجَّدًا`
+  - Makna pada ayat: membungkuk
+  - Fungsi gramatikal: N – accusative masculine plural indefinite active participle ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine plural indefinite active participle ; اسم منصوب`
+  - Sumber: [QAC 7:161:15](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A161%3A15%29)
 
 ## Pertanyaan terbuka
 

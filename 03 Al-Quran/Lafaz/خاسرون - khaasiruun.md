@@ -21,6 +21,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/قالوا لئن أكله - 12-14#Teks ayat|Yusuf 12:14]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/ولا تكونن من - 10-95#Teks ayat|Yunus 10:95]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/كالذين من قبلكم - 9-69#Teks ayat|At-Tawbah 9:69]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وقال الملأ الذين - 7-90#Teks ayat|Al-A'raf 7:90]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/الذين كذبوا شعيبا - 7-92#Teks ayat|Al-A'raf 7:92]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/أفأمنوا مكر الله - 7-99#Teks ayat|Al-A'raf 7:99]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولما سقط في - 7-149#Teks ayat|Al-A'raf 7:149]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/من يهد الله - 7-178#Teks ayat|Al-A'raf 7:178]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/ليميز الله الخبيث - 8-37#Teks ayat|Al-Anfal 8:37]]"
 cssclasses:
   - arabic-note
 ---
@@ -176,6 +182,55 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
   - Sumber: [QAC 9:69:32](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A69%3A32%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وقال الملأ الذين - 7-90#Teks ayat|Al-A'raf 7:90]]
+  - Bentuk ayat: `لَّخَاسِرُونَ`
+  - Makna pada ayat: tentu orang-orang yang merugi
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – nominative masculine plural active participle ; اللام لام التوكيد ; اسم مرفوع
+  - Imbuhan: `لَّ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine plural active participle ; اللام لام التوكيد ; اسم مرفوع`
+  - Sumber: [QAC 7:90:12](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A90%3A12%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/الذين كذبوا شعيبا - 7-92#Teks ayat|Al-A'raf 7:92]]
+  - Bentuk ayat: `الْخَاسِرِينَ`
+  - Makna pada ayat: orang-orang yang merugi
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 7:92:13](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A92%3A13%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/أفأمنوا مكر الله - 7-99#Teks ayat|Al-A'raf 7:99]]
+  - Bentuk ayat: `الْخَاسِرُونَ`
+  - Makna pada ayat: orang-orang yang merugi
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 7:99:10](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A99%3A10%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولما سقط في - 7-149#Teks ayat|Al-A'raf 7:149]]
+  - Bentuk ayat: `الْخَاسِرِينَ`
+  - Makna pada ayat: orang-orang yang merugi
+  - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 7:149:18](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A149%3A18%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/من يهد الله - 7-178#Teks ayat|Al-A'raf 7:178]]
+  - Bentuk ayat: `الْخَاسِرُونَ`
+  - Makna pada ayat: orang-orang yang merugi
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 7:178:10](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A178%3A10%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/ليميز الله الخبيث - 8-37#Teks ayat|Al-Anfal 8:37]]
+  - Bentuk ayat: `الْخَاسِرُونَ`
+  - Makna pada ayat: orang-orang yang merugi
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 8:37:18](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A37%3A18%29)
 
 ## Pertanyaan terbuka
 

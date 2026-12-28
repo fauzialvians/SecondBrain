@@ -3,7 +3,7 @@ type: quran-lexeme
 lemma: "دَعَا"
 root: "[[03 Al-Quran/Akar Kata/Referensi/دعو|دعو]]"
 part_of_speech: "fiil (QAC POS V)"
-meaning: "dia mengadu"
+meaning: "dia mengadu; memanggil/menyeru"
 occurrences:
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/فدعا ربه أني - 54-10#Teks ayat|Al-Qamar 54:10]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/فدعا ربه أن - 44-22#Teks ayat|Ad-Dukhan 44:22]]"
@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/ومن آياته أن - 30-25#Teks ayat|Ar-Rum 30:25]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/أمن يجيب المضطر - 27-62#Teks ayat|An-Naml 27:62]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/وإذا مس الإنسان - 10-12#Teks ayat|Yunus 10:12]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/يا أيها الذين آمنوا - 8-24#Teks ayat|Al-Anfal 8:24]]"
 cssclasses:
   - arabic-note
 ---
@@ -23,7 +24,7 @@ cssclasses:
 > **Lafaz:** دَعَا
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/دعو|دعو]]
 > **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
-> **Arti ringkas:** dia mengadu
+> **Arti ringkas:** dia mengadu; memanggil/menyeru
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -106,6 +107,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 1st person plural object pronoun ; فعل ماض و«نا» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 10:12:5](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A12%3A5%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/يا أيها الذين آمنوا - 8-24#Teks ayat|Al-Anfal 8:24]]
+  - Bentuk ayat: `دَعَاكُمْ`
+  - Makna pada ayat: memanggil kamu
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 8:24:8](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A24%3A8%29)
 
 ## Pertanyaan terbuka
 

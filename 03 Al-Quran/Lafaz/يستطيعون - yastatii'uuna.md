@@ -16,6 +16,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/انظر كيف ضربوا - 17-48#Teks ayat|Al-Isra 17:48]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ويعبدون من دون - 16-73#Teks ayat|An-Nahl 16:73]]"
   - "[[03 Al-Quran/Ayat/011 Hud/أولئك لم يكونوا - 11-20#Teks ayat|Hud 11:20]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولا يستطيعون لهم - 7-192#Teks ayat|Al-A'raf 7:192]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/والذين تدعون من - 7-197#Teks ayat|Al-A'raf 7:197]]"
 cssclasses:
   - arabic-note
 ---
@@ -131,6 +133,22 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form X) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 11:20:20](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A20%3A20%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولا يستطيعون لهم - 7-192#Teks ayat|Al-A'raf 7:192]]
+  - Bentuk ayat: `يَسْتَطِيعُونَ`
+  - Makna pada ayat: mereka dapat
+  - Fungsi gramatikal: V – 3rd person masculine plural (form X) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form X) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 7:192:2](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A192%3A2%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/والذين تدعون من - 7-197#Teks ayat|Al-A'raf 7:197]]
+  - Bentuk ayat: `يَسْتَطِيعُونَ`
+  - Makna pada ayat: mereka dapat
+  - Fungsi gramatikal: V – 3rd person masculine plural (form X) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form X) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 7:197:6](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A197%3A6%29)
 
 ## Pertanyaan terbuka
 

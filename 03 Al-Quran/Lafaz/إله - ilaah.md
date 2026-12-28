@@ -76,6 +76,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/فإن تولوا فقل - 9-129#Teks ayat|At-Tawbah 9:129]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/وجاوزنا ببني إسرائيل - 10-90#Teks ayat|Yunus 10:90]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/اتخذوا أحبارهم ورهبانهم - 9-31#Teks ayat|At-Tawbah 9:31]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وجاوزنا ببني إسرائيل - 7-138#Teks ayat|Al-A'raf 7:138]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال أغير الله - 7-140#Teks ayat|Al-A'raf 7:140]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قل يا أيها الناس - 7-158#Teks ayat|Al-A'raf 7:158]]"
 cssclasses:
   - arabic-note
 ---
@@ -762,6 +765,29 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine singular noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine singular noun ; اسم منصوب`
   - Sumber: [QAC 9:31:18](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A31%3A18%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وجاوزنا ببني إسرائيل - 7-138#Teks ayat|Al-A'raf 7:138]]
+  - Bentuk ayat: `إِلَٰهًا`
+  - Makna pada ayat: sebuah tuhan
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 7:138:16](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A138%3A16%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قال أغير الله - 7-140#Teks ayat|Al-A'raf 7:140]]
+  - Bentuk ayat: `إِلَٰهًا`
+  - Makna pada ayat: tuhan
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 7:140:5](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A140%3A5%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قل يا أيها الناس - 7-158#Teks ayat|Al-A'raf 7:158]]
+  - Bentuk ayat: `إِلَٰهَ`
+  - Makna pada ayat: Tuhan
+  - Fungsi gramatikal: N – accusative masculine singular noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine singular noun ; اسم منصوب`
+  - Sumber: [QAC 7:158:15](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A158%3A15%29)
 
 ## Pertanyaan terbuka
 

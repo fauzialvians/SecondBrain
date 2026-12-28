@@ -6,6 +6,8 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "goncangan/gempa"
 occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/فكذبوه فأخذتهم الرجفة - 29-37#Teks ayat|Al-Ankabut 29:37]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فأخذتهم الرجفة فأصبحوا - 7-91#Teks ayat|Al-A'raf 7:91]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/واختار موسى قومه - 7-155#Teks ayat|Al-A'raf 7:155]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +42,22 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
   - Sumber: [QAC 29:37:3](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A37%3A3%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فأخذتهم الرجفة فأصبحوا - 7-91#Teks ayat|Al-A'raf 7:91]]
+  - Bentuk ayat: `الرَّجْفَةُ`
+  - Makna pada ayat: gempa
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 7:91:2](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A91%3A2%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/واختار موسى قومه - 7-155#Teks ayat|Al-A'raf 7:155]]
+  - Bentuk ayat: `الرَّجْفَةُ`
+  - Makna pada ayat: gempa bumi
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 7:155:9](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A155%3A9%29)
 
 ## Pertanyaan terbuka
 

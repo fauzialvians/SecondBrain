@@ -23,6 +23,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/ويستعجلونك بالسيئة قبل - 13-6#Teks ayat|Ar-Ra'd 13:6]]"
   - "[[03 Al-Quran/Ayat/011 Hud/إلا الذين صبروا - 11-11#Teks ayat|Hud 11:11]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/والذين آمنوا وهاجروا - 8-74#Teks ayat|Al-Anfal 8:74]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/أولئك هم المؤمنون - 8-4#Teks ayat|Al-Anfal 8:4]]"
 cssclasses:
   - arabic-note
 ---
@@ -197,6 +198,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative feminine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 8:74:16](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A74%3A16%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/أولئك هم المؤمنون - 8-4#Teks ayat|Al-Anfal 8:4]]
+  - Bentuk ayat: `وَمَغْفِرَةٌ`
+  - Makna pada ayat: dan ampunan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative feminine indefinite noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative feminine indefinite noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 8:4:9](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A4%3A9%29)
 
 ## Pertanyaan terbuka
 

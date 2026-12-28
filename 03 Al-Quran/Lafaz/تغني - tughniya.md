@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/058 Al-Mujadila/لن تغني عنهم - 58-17#Teks ayat|Al-Mujadila 58:17]]"
   - "[[03 Al-Quran/Ayat/053 An-Najm/۞ وكم من ملك - 53-26#Teks ayat|An-Najm 53:26]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/قل انظروا ماذا - 10-101#Teks ayat|Yunus 10:101]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/إن تستفتحوا فقد - 8-19#Teks ayat|Al-Anfal 8:19]]"
 cssclasses:
   - arabic-note
 ---
@@ -56,6 +57,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person feminine singular (form IV) imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person feminine singular (form IV) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 10:101:8](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A101%3A8%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/إن تستفتحوا فقد - 8-19#Teks ayat|Al-Anfal 8:19]]
+  - Bentuk ayat: `تُغْنِيَ`
+  - Makna pada ayat: mencukupi/mampu
+  - Fungsi gramatikal: V – 3rd person feminine singular (form IV) imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 3rd person feminine singular (form IV) imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 8:19:15](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A19%3A15%29)
 
 ## Pertanyaan terbuka
 

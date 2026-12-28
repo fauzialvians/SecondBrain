@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/072 Al-Jinn/يهدي إلى الرشد - 72-2#Teks ayat|Al-Jinn 72:2]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ولقد آتينا إبراهيم - 21-51#Teks ayat|Al-Anbiya 21:51]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال له موسى - 18-66#Teks ayat|Al-Kahf 18:66]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/سأصرف عن آياتي - 7-146#Teks ayat|Al-A'raf 7:146]]"
 cssclasses:
   - arabic-note
 ---
@@ -60,6 +61,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 18:66:11](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A66%3A11%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/سأصرف عن آياتي - 7-146#Teks ayat|Al-A'raf 7:146]]
+  - Bentuk ayat: `الرُّشْدِ`
+  - Makna pada ayat: petunjuk
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 7:146:20](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A146%3A20%29)
 
 ## Pertanyaan terbuka
 

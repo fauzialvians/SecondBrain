@@ -32,6 +32,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/وتلك عاد جحدوا - 11-59#Teks ayat|Hud 11:59]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/الر تلك آيات - 12-1#Teks ayat|Yusuf 12:1]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/الر تلك آيات - 10-1#Teks ayat|Yunus 10:1]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/تلك القرى نقص - 7-101#Teks ayat|Al-A'raf 7:101]]"
 cssclasses:
   - arabic-note
 ---
@@ -258,6 +259,13 @@ cssclasses:
   - Fungsi gramatikal: DEM – feminine singular demonstrative pronoun ; اسم اشارة
   - Morfologi QAC: `DEM – feminine singular demonstrative pronoun ; اسم اشارة`
   - Sumber: [QAC 10:1:2](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A1%3A2%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/تلك القرى نقص - 7-101#Teks ayat|Al-A'raf 7:101]]
+  - Bentuk ayat: `تِلْكَ`
+  - Makna pada ayat: itulah
+  - Fungsi gramatikal: DEM – feminine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – feminine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 7:101:1](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A101%3A1%29)
 
 ## Pertanyaan terbuka
 

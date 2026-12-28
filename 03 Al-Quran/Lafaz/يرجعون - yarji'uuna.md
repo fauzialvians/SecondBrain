@@ -17,6 +17,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/فجعلهم جذاذا إلا - 21-58#Teks ayat|Al-Anbiya 21:58]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وحرام على قرية - 21-95#Teks ayat|Al-Anbiya 21:95]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/وقال لفتيانه اجعلوا - 12-62#Teks ayat|Yusuf 12:62]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وقطعناهم في الأرض - 7-168#Teks ayat|Al-A'raf 7:168]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وكذلك نفصل الآيات - 7-174#Teks ayat|Al-A'raf 7:174]]"
 cssclasses:
   - arabic-note
 ---
@@ -139,6 +141,22 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 12:62:14](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A62%3A14%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وقطعناهم في الأرض - 7-168#Teks ayat|Al-A'raf 7:168]]
+  - Bentuk ayat: `يَرْجِعُونَ`
+  - Makna pada ayat: mereka kembali
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 7:168:14](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A168%3A14%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وكذلك نفصل الآيات - 7-174#Teks ayat|Al-A'raf 7:174]]
+  - Bentuk ayat: `يَرْجِعُونَ`
+  - Makna pada ayat: mereka kembali
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 7:174:5](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A174%3A5%29)
 
 ## Pertanyaan terbuka
 

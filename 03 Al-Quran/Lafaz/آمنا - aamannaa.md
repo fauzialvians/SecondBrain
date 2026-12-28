@@ -20,6 +20,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/ويقولون آمنا بالله - 24-47#Teks ayat|An-Nur 24:47]]"
   - "[[03 Al-Quran/Ayat/020 Taha/فألقي السحرة سجدا - 20-70#Teks ayat|Taha 20:70]]"
   - "[[03 Al-Quran/Ayat/020 Taha/إنا آمنا بربنا - 20-73#Teks ayat|Taha 20:73]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قالوا آمنا برب - 7-121#Teks ayat|Al-A'raf 7:121]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وما تنقم منا - 7-126#Teks ayat|Al-A'raf 7:126]]"
 cssclasses:
   - arabic-note
 ---
@@ -167,6 +169,22 @@ cssclasses:
   - Imbuhan: `نَّا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 20:73:2](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A73%3A2%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قالوا آمنا برب - 7-121#Teks ayat|Al-A'raf 7:121]]
+  - Bentuk ayat: `آمَنَّا`
+  - Makna pada ayat: kami beriman
+  - Fungsi gramatikal: V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَّا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 7:121:2](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A121%3A2%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وما تنقم منا - 7-126#Teks ayat|Al-A'raf 7:126]]
+  - Bentuk ayat: `آمَنَّا`
+  - Makna pada ayat: kami beriman
+  - Fungsi gramatikal: V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَّا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 7:126:6](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A126%3A6%29)
 
 ## Pertanyaan terbuka
 

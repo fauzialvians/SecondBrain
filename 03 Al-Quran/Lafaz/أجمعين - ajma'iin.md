@@ -26,6 +26,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وعلى الله قصد - 16-9#Teks ayat|An-Nahl 16:9]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/اذهبوا بقميصي هذا - 12-93#Teks ayat|Yusuf 12:93]]"
   - "[[03 Al-Quran/Ayat/011 Hud/إلا من رحم - 11-119#Teks ayat|Hud 11:119]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/لأقطعن أيديكم وأرجلكم - 7-124#Teks ayat|Al-A'raf 7:124]]"
 cssclasses:
   - arabic-note
 ---
@@ -199,6 +200,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
   - Sumber: [QAC 11:119:15](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A119%3A15%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/لأقطعن أيديكم وأرجلكم - 7-124#Teks ayat|Al-A'raf 7:124]]
+  - Bentuk ayat: `أَجْمَعِينَ`
+  - Makna pada ayat: semuanya
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 7:124:8](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A124%3A8%29)
 
 ## Pertanyaan terbuka
 

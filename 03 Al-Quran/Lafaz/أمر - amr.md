@@ -127,6 +127,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/قل إن كان - 9-24#Teks ayat|At-Tawbah 9:24]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/لقد ابتغوا الفتنة - 9-48#Teks ayat|At-Tawbah 9:48]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/إن تصبك حسنة - 9-50#Teks ayat|At-Tawbah 9:50]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولما رجع موسى - 7-150#Teks ayat|Al-A'raf 7:150]]"
 cssclasses:
   - arabic-note
 ---
@@ -1212,7 +1213,16 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine noun ; PRON – 1st person plural possessive pronoun ; اسم منصوب و«نا» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 9:50:11](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A50%3A11%29)
 
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولما رجع موسى - 7-150#Teks ayat|Al-A'raf 7:150]]
+  - Bentuk ayat: `أَمْرَ`
+  - Makna pada ayat: perintah
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 7:150:14](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A150%3A14%29)
+
 ## Pertanyaan terbuka
+
+- Gloss Quran.com untuk `أَمْرَ` (7:150:14) adalah “perintah”, sedangkan terjemahan Kemenag memakai “janji”. Perlu dibandingkan dengan rujukan leksikal.
 
 ## Tautan
 

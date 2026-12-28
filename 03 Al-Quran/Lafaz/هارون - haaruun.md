@@ -20,6 +20,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/ولقد قال لهم - 20-90#Teks ayat|Taha 20:90]]"
   - "[[03 Al-Quran/Ayat/020 Taha/قال يا هارون ما - 20-92#Teks ayat|Taha 20:92]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/ثم بعثنا من - 10-75#Teks ayat|Yunus 10:75]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/رب موسى وهارون - 7-122#Teks ayat|Al-A'raf 7:122]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وواعدنا موسى ثلاثين - 7-142#Teks ayat|Al-A'raf 7:142]]"
 cssclasses:
   - arabic-note
 ---
@@ -157,6 +159,21 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – accusative masculine proper noun → Harun ; الواو عاطفة ; اسم علم منصوب`
   - Sumber: [QAC 10:75:6](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A75%3A6%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/رب موسى وهارون - 7-122#Teks ayat|Al-A'raf 7:122]]
+  - Bentuk ayat: `وَهَارُونَ`
+  - Makna pada ayat: dan Harun
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – genitive masculine proper noun → Harun ; الواو عاطفة ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – genitive masculine proper noun → Harun ; الواو عاطفة ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 7:122:3](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A122%3A3%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وواعدنا موسى ثلاثين - 7-142#Teks ayat|Al-A'raf 7:142]]
+  - Bentuk ayat: `هَارُونَ`
+  - Makna pada ayat: Harun
+  - Fungsi gramatikal: PN – genitive masculine proper noun → Harun ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive masculine proper noun → Harun ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 7:142:15](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A142%3A15%29)
 
 ## Pertanyaan terbuka
 

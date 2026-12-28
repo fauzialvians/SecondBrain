@@ -3,9 +3,10 @@ type: quran-lexeme
 lemma: "دَكّ"
 root: "[[03 Al-Quran/Akar Kata/Referensi/دكك|دكك]]"
 part_of_speech: "isim (QAC POS N)"
-meaning: "goncangan"
+meaning: "goncangan; hancur luluh"
 occurrences:
   - "[[03 Al-Quran/Ayat/089 Al-Fajr/كلا إذا دكت - 89-21#Teks ayat|Al-Fajr 89:21]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولما جاء موسى - 7-143#Teks ayat|Al-A'raf 7:143]]"
 cssclasses:
   - arabic-note
 ---
@@ -16,7 +17,7 @@ cssclasses:
 > **Lafaz:** دَكّ
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/دكك|دكك]]
 > **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
-> **Arti ringkas:** goncangan
+> **Arti ringkas:** goncangan; hancur luluh
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -48,6 +49,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite verbal noun ; اسم منصوب`
   - Sumber: [QAC 89:21:6](https://corpus.quran.com/wordmorphology.jsp?location=%2889%3A21%3A6%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولما جاء موسى - 7-143#Teks ayat|Al-A'raf 7:143]]
+  - Bentuk ayat: `دَكًّا`
+  - Makna pada ayat: hancur luluh
+  - Fungsi gramatikal: N – accusative masculine indefinite verbal noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite verbal noun ; اسم منصوب`
+  - Sumber: [QAC 7:143:29](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A143%3A29%29)
 
 ## Pertanyaan terbuka
 

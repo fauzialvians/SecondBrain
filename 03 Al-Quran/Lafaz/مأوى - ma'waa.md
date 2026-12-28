@@ -20,6 +20,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/سيحلفون بالله لكم - 9-95#Teks ayat|At-Tawbah 9:95]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/أولئك مأواهم النار - 10-8#Teks ayat|Yunus 10:8]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها النبي جاهد - 9-73#Teks ayat|At-Tawbah 9:73]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/ومن يولهم يومئذ - 8-16#Teks ayat|Al-Anfal 8:16]]"
 cssclasses:
   - arabic-note
 ---
@@ -178,6 +179,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 9:73:8](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A73%3A8%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/ومن يولهم يومئذ - 8-16#Teks ayat|Al-Anfal 8:16]]
+  - Bentuk ayat: `وَمَأْوَاهُ`
+  - Makna pada ayat: dan tempatnya
+  - Fungsi gramatikal: REM – prefixed resumption particle ; N – nominative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; الواو استئنافية ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (segmen QAC REM), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; N – nominative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; الواو استئنافية ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 8:16:17](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A16%3A17%29)
 
 ## Pertanyaan terbuka
 

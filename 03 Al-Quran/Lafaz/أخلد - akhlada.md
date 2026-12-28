@@ -3,9 +3,10 @@ type: quran-lexeme
 lemma: "أَخْلَدَ"
 root: "[[03 Al-Quran/Akar Kata/Referensi/خلد|خلد]]"
 part_of_speech: "fiil (QAC POS V)"
-meaning: "mengekalkan"
+meaning: "mengekalkan; cenderung"
 occurrences:
   - "[[03 Al-Quran/Ayat/104 Al-Humazah/يحسب أن ماله - 104-3#Teks ayat|Al-Humazah 104:3]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولو شئنا لرفعناه - 7-176#Teks ayat|Al-A'raf 7:176]]"
 cssclasses:
   - arabic-note
 ---
@@ -16,7 +17,7 @@ cssclasses:
 > **Lafaz:** أَخْلَدَ
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/خلد|خلد]]
 > **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
-> **Arti ringkas:** mengekalkan
+> **Arti ringkas:** mengekalkan; cenderung
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -42,6 +43,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 104:3:4](https://corpus.quran.com/wordmorphology.jsp?location=%28104%3A3%3A4%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولو شئنا لرفعناه - 7-176#Teks ayat|Al-A'raf 7:176]]
+  - Bentuk ayat: `أَخْلَدَ`
+  - Makna pada ayat: dia cenderung
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض`
+  - Sumber: [QAC 7:176:6](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A176%3A6%29)
 
 ## Pertanyaan terbuka
 

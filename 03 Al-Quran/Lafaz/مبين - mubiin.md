@@ -100,6 +100,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/أكان للناس عجبا - 10-2#Teks ayat|Yunus 10:2]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/وما تكون في - 10-61#Teks ayat|Yunus 10:61]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/فلما جاءهم الحق - 10-76#Teks ayat|Yunus 10:76]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فألقى عصاه فإذا - 7-107#Teks ayat|Al-A'raf 7:107]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/أولم يتفكروا ما - 7-184#Teks ayat|Al-A'raf 7:184]]"
 cssclasses:
   - arabic-note
 ---
@@ -887,6 +889,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – nominative masculine indefinite (form IV) active participle ; صفة مرفوعة`
   - Sumber: [QAC 10:76:10](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A76%3A10%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فألقى عصاه فإذا - 7-107#Teks ayat|Al-A'raf 7:107]]
+  - Bentuk ayat: `مُّبِينٌ`
+  - Makna pada ayat: nyata
+  - Fungsi gramatikal: ADJ – nominative masculine indefinite (form IV) active participle ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine indefinite (form IV) active participle ; صفة مرفوعة`
+  - Sumber: [QAC 7:107:6](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A107%3A6%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/أولم يتفكروا ما - 7-184#Teks ayat|Al-A'raf 7:184]]
+  - Bentuk ayat: `مُّبِينٌ`
+  - Makna pada ayat: yang nyata
+  - Fungsi gramatikal: ADJ – nominative masculine indefinite (form IV) active participle ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine indefinite (form IV) active participle ; صفة مرفوعة`
+  - Sumber: [QAC 7:184:11](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A184%3A11%29)
 
 ## Pertanyaan terbuka
 

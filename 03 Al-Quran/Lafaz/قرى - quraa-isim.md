@@ -15,6 +15,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/ذلك من أنباء - 11-100#Teks ayat|Hud 11:100]]"
   - "[[03 Al-Quran/Ayat/011 Hud/وكذلك أخذ ربك - 11-102#Teks ayat|Hud 11:102]]"
   - "[[03 Al-Quran/Ayat/011 Hud/وما كان ربك - 11-117#Teks ayat|Hud 11:117]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولو أن أهل - 7-96#Teks ayat|Al-A'raf 7:96]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/أفأمن أهل القرى - 7-97#Teks ayat|Al-A'raf 7:97]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/أوأمن أهل القرى - 7-98#Teks ayat|Al-A'raf 7:98]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/تلك القرى نقص - 7-101#Teks ayat|Al-A'raf 7:101]]"
 cssclasses:
   - arabic-note
 ---
@@ -130,6 +134,38 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive plural noun ; اسم مجرور`
   - Sumber: [QAC 11:117:5](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A117%3A5%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولو أن أهل - 7-96#Teks ayat|Al-A'raf 7:96]]
+  - Bentuk ayat: `الْقُرَىٰ`
+  - Makna pada ayat: negeri
+  - Fungsi gramatikal: N – genitive plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive plural noun ; اسم مجرور`
+  - Sumber: [QAC 7:96:4](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A96%3A4%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/أفأمن أهل القرى - 7-97#Teks ayat|Al-A'raf 7:97]]
+  - Bentuk ayat: `الْقُرَىٰ`
+  - Makna pada ayat: negeri
+  - Fungsi gramatikal: N – genitive plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive plural noun ; اسم مجرور`
+  - Sumber: [QAC 7:97:3](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A97%3A3%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/أوأمن أهل القرى - 7-98#Teks ayat|Al-A'raf 7:98]]
+  - Bentuk ayat: `الْقُرَىٰ`
+  - Makna pada ayat: negeri
+  - Fungsi gramatikal: N – genitive plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive plural noun ; اسم مجرور`
+  - Sumber: [QAC 7:98:3](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A98%3A3%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/تلك القرى نقص - 7-101#Teks ayat|Al-A'raf 7:101]]
+  - Bentuk ayat: `الْقُرَىٰ`
+  - Makna pada ayat: negeri-negeri
+  - Fungsi gramatikal: N – nominative plural noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative plural noun ; اسم مرفوع`
+  - Sumber: [QAC 7:101:2](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A101%3A2%29)
 
 ## Pertanyaan terbuka
 

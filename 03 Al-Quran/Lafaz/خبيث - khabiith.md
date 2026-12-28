@@ -1,0 +1,57 @@
+---
+type: quran-lexeme
+lemma: "خَبِيث"
+root: "[[03 Al-Quran/Akar Kata/Referensi/خبث|خبث]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "yang buruk"
+occurrences:
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/ليميز الله الخبيث - 8-37#Teks ayat|Al-Anfal 8:37]]"
+cssclasses:
+  - arabic-note
+---
+
+# خَبِيث — khabiith
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** خَبِيث
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/خبث|خبث]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** yang buruk
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** خَبِيث  
+**Transliterasi:** khabiith  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/خبث|خبث]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/ليميز الله الخبيث - 8-37#Teks ayat|Al-Anfal 8:37]]
+  - Bentuk ayat: `الْخَبِيثَ`
+  - Makna pada ayat: yang buruk
+  - Fungsi gramatikal: N – accusative masculine singular noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine singular noun ; اسم منصوب`
+  - Sumber: [QAC 8:37:3](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A37%3A3%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/ليميز الله الخبيث - 8-37#Teks ayat|Al-Anfal 8:37]]
+  - Bentuk ayat: `الْخَبِيثَ`
+  - Makna pada ayat: yang buruk
+  - Fungsi gramatikal: N – accusative masculine singular noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine singular noun ; اسم منصوب`
+  - Sumber: [QAC 8:37:7](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A37%3A7%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/خبث|خبث]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

@@ -34,6 +34,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/وهو الذي خلق - 11-7#Teks ayat|Hud 11:7]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/نحن نقص عليك - 12-3#Teks ayat|Yusuf 12:3]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/ولا ينفقون نفقة - 9-121#Teks ayat|At-Tawbah 9:121]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وكتبنا له في - 7-145#Teks ayat|Al-A'raf 7:145]]"
 cssclasses:
   - arabic-note
 ---
@@ -273,6 +274,15 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine singular noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine singular noun ; اسم منصوب`
   - Sumber: [QAC 9:121:15](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A121%3A15%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وكتبنا له في - 7-145#Teks ayat|Al-A'raf 7:145]]
+  - Bentuk ayat: `بِأَحْسَنِهَا ۚ`
+  - Makna pada ayat: dengan sebaik-baiknya
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine singular noun ; PRON – 3rd person feminine singular possessive pronoun ; جار ومجرور و«ها» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِ` (huruf jar prefiks), `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine singular noun ; PRON – 3rd person feminine singular possessive pronoun ; جار ومجرور و«ها» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 7:145:17](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A145%3A17%29)
 
 ## Pertanyaan terbuka
 

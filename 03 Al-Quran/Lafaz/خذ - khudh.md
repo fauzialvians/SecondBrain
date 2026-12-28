@@ -10,6 +10,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/قال خذها ولا - 20-21#Teks ayat|Taha 20:21]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/قالوا يا أيها العزيز - 12-78#Teks ayat|Yusuf 12:78]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/خذ من أموالهم - 9-103#Teks ayat|At-Tawbah 9:103]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال يا موسى إني - 7-144#Teks ayat|Al-A'raf 7:144]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وكتبنا له في - 7-145#Teks ayat|Al-A'raf 7:145]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/خذ العفو وأمر - 7-199#Teks ayat|Al-A'raf 7:199]]"
 cssclasses:
   - arabic-note
 ---
@@ -75,6 +78,30 @@ cssclasses:
   - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
   - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
   - Sumber: [QAC 9:103:1](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A103%3A1%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قال يا موسى إني - 7-144#Teks ayat|Al-A'raf 7:144]]
+  - Bentuk ayat: `فَخُذْ`
+  - Makna pada ayat: maka ambillah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine singular imperative verb ; الفاء استئنافية ; فعل أمر
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular imperative verb ; الفاء استئنافية ; فعل أمر`
+  - Sumber: [QAC 7:144:9](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A144%3A9%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وكتبنا له في - 7-145#Teks ayat|Al-A'raf 7:145]]
+  - Bentuk ayat: `فَخُذْهَا`
+  - Makna pada ayat: maka berpeganglah kepadanya
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 2nd person masculine singular imperative verb ; PRON – 3rd person feminine singular object pronoun ; الفاء عاطفة ; فعل أمر و«ها» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (partikel penghubung prefiks), `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 2nd person masculine singular imperative verb ; PRON – 3rd person feminine singular object pronoun ; الفاء عاطفة ; فعل أمر و«ها» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 7:145:12](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A145%3A12%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/خذ العفو وأمر - 7-199#Teks ayat|Al-A'raf 7:199]]
+  - Bentuk ayat: `خُذِ`
+  - Makna pada ayat: ambillah/berilah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 7:199:1](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A199%3A1%29)
 
 ## Pertanyaan terbuka
 

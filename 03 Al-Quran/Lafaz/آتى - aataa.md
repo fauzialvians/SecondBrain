@@ -22,6 +22,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/ولو أنهم رضوا - 9-59#Teks ayat|At-Tawbah 9:59]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/ومنهم من عاهد - 9-75#Teks ayat|At-Tawbah 9:75]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/فلما آتاهم من - 9-76#Teks ayat|At-Tawbah 9:76]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فلما آتاهما صالحا - 7-190#Teks ayat|Al-A'raf 7:190]]"
 cssclasses:
   - arabic-note
 ---
@@ -219,6 +220,24 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 9:76:2](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A76%3A2%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فلما آتاهما صالحا - 7-190#Teks ayat|Al-A'raf 7:190]]
+  - Bentuk ayat: `آتَاهُمَا`
+  - Makna pada ayat: (Allah) memberikan kepada keduanya
+  - Fungsi gramatikal: V – 1st person singular (form IV) imperfect verb ; PRON – 3rd person dual object pronoun ; فعل مضارع والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُمَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 1st person singular (form IV) imperfect verb ; PRON – 3rd person dual object pronoun ; فعل مضارع والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 7:190:2](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A190%3A2%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فلما آتاهما صالحا - 7-190#Teks ayat|Al-A'raf 7:190]]
+  - Bentuk ayat: `آتَاهُمَا ۚ`
+  - Makna pada ayat: Dia berikan kepada keduanya
+  - Fungsi gramatikal: V – 1st person singular (form IV) imperfect verb ; PRON – 3rd person dual object pronoun ; فعل مضارع والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُمَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 1st person singular (form IV) imperfect verb ; PRON – 3rd person dual object pronoun ; فعل مضارع والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 7:190:8](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A190%3A8%29)
 
 ## Pertanyaan terbuka
 

@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/وإن يكن لهم - 24-49#Teks ayat|An-Nur 24:49]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وأذن في الناس - 22-27#Teks ayat|Al-Hajj 22:27]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/قل لئن اجتمعت - 17-88#Teks ayat|Al-Isra 17:88]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/يأتوك بكل ساحر - 7-112#Teks ayat|Al-A'raf 7:112]]"
 cssclasses:
   - arabic-note
 ---
@@ -116,6 +117,15 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 17:88:8](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A88%3A8%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/يأتوك بكل ساحر - 7-112#Teks ayat|Al-A'raf 7:112]]
+  - Bentuk ayat: `يَأْتُوكَ`
+  - Makna pada ayat: mereka akan datang kepadamu
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; PRON – 2nd person masculine singular object pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `و` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; PRON – 2nd person masculine singular object pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 7:112:1](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A112%3A1%29)
 
 ## Pertanyaan terbuka
 

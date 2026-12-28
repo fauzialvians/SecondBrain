@@ -11,6 +11,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/قالوا يا شعيب أصلاتك - 11-87#Teks ayat|Hud 11:87]]"
   - "[[03 Al-Quran/Ayat/011 Hud/قالوا يا شعيب ما - 11-91#Teks ayat|Hud 11:91]]"
   - "[[03 Al-Quran/Ayat/011 Hud/ولما جاء أمرنا - 11-94#Teks ayat|Hud 11:94]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال الملأ الذين - 7-88#Teks ayat|Al-A'raf 7:88]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وقال الملأ الذين - 7-90#Teks ayat|Al-A'raf 7:90]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/الذين كذبوا شعيبا - 7-92#Teks ayat|Al-A'raf 7:92]]"
 cssclasses:
   - arabic-note
 ---
@@ -85,6 +88,38 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `PN – accusative proper noun → Shuayb ; اسم علم منصوب`
   - Sumber: [QAC 11:94:5](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A94%3A5%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قال الملأ الذين - 7-88#Teks ayat|Al-A'raf 7:88]]
+  - Bentuk ayat: `يَا شُعَيْبُ`
+  - Makna pada ayat: wahai Syu'aib
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; PN – accusative proper noun → Shuayb ; أداة نداء ; اسم علم منصوب
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; PN – accusative proper noun → Shuayb ; أداة نداء ; اسم علم منصوب`
+  - Sumber: [QAC 7:88:8](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A88%3A8%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وقال الملأ الذين - 7-90#Teks ayat|Al-A'raf 7:90]]
+  - Bentuk ayat: `شُعَيْبًا`
+  - Makna pada ayat: Syu'aib
+  - Fungsi gramatikal: PN – accusative proper noun → Shuayb ; اسم علم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `PN – accusative proper noun → Shuayb ; اسم علم منصوب`
+  - Sumber: [QAC 7:90:9](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A90%3A9%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/الذين كذبوا شعيبا - 7-92#Teks ayat|Al-A'raf 7:92]]
+  - Bentuk ayat: `شُعَيْبًا`
+  - Makna pada ayat: Syu'aib
+  - Fungsi gramatikal: PN – accusative proper noun → Shuayb ; اسم علم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `PN – accusative proper noun → Shuayb ; اسم علم منصوب`
+  - Sumber: [QAC 7:92:3](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A92%3A3%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/الذين كذبوا شعيبا - 7-92#Teks ayat|Al-A'raf 7:92]]
+  - Bentuk ayat: `شُعَيْبًا`
+  - Makna pada ayat: Syu'aib
+  - Fungsi gramatikal: PN – accusative proper noun → Shuayb ; اسم علم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `PN – accusative proper noun → Shuayb ; اسم علم منصوب`
+  - Sumber: [QAC 7:92:10](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A92%3A10%29)
 
 ## Pertanyaan terbuka
 

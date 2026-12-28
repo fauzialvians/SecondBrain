@@ -10,6 +10,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/قالوا يا موسى إما - 20-65#Teks ayat|Taha 20:65]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/هو الذي يسيركم - 10-22#Teks ayat|Yunus 10:22]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/ومنهم من عاهد - 9-75#Teks ayat|At-Tawbah 9:75]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قالوا يا موسى إما - 7-115#Teks ayat|Al-A'raf 7:115]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولما سقط في - 7-149#Teks ayat|Al-A'raf 7:149]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/هو الذي خلقكم - 7-189#Teks ayat|Al-A'raf 7:189]]"
 cssclasses:
   - arabic-note
 ---
@@ -77,6 +80,31 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; V – 1st person plural imperfect verb ; EMPH – emphatic suffix nūn ; الواو عاطفة ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد`
   - Sumber: [QAC 9:75:10](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A75%3A10%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قالوا يا موسى إما - 7-115#Teks ayat|Al-A'raf 7:115]]
+  - Bentuk ayat: `نَّكُونَ`
+  - Makna pada ayat: kami adalah
+  - Fungsi gramatikal: V – 1st person plural imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 1st person plural imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 7:115:8](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A115%3A8%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولما سقط في - 7-149#Teks ayat|Al-A'raf 7:149]]
+  - Bentuk ayat: `لَنَكُونَنَّ`
+  - Makna pada ayat: niscaya kami menjadi
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; V – 1st person plural imperfect verb ; EMPH – emphatic suffix nūn ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد
+  - Imbuhan: `لَ` (penanda taukid), `نَّ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 1st person plural imperfect verb ; EMPH – emphatic suffix nūn ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد`
+  - Sumber: [QAC 7:149:16](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A149%3A16%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/هو الذي خلقكم - 7-189#Teks ayat|Al-A'raf 7:189]]
+  - Bentuk ayat: `لَّنَكُونَنَّ`
+  - Makna pada ayat: tentu kami termasuk
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; V – 1st person plural imperfect verb ; EMPH – emphatic suffix nūn ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد
+  - Imbuhan: `لَّ` (penanda taukid), `نَّ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 1st person plural imperfect verb ; EMPH – emphatic suffix nūn ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد`
+  - Sumber: [QAC 7:189:27](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A189%3A27%29)
 
 ## Pertanyaan terbuka
 

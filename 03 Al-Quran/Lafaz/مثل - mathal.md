@@ -45,6 +45,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/014 Ibrahim/ومثل كلمة خبيثة - 14-26#Teks ayat|Ibrahim 14:26]]"
   - "[[03 Al-Quran/Ayat/011 Hud/مثل الفريقين كالأعمى - 11-24#Teks ayat|Hud 11:24]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/إنما مثل الحياة - 10-24#Teks ayat|Yunus 10:24]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولو شئنا لرفعناه - 7-176#Teks ayat|Al-A'raf 7:176]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ساء مثلا القوم - 7-177#Teks ayat|Al-A'raf 7:177]]"
 cssclasses:
   - arabic-note
 ---
@@ -441,6 +443,38 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 10:24:2](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A24%3A2%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولو شئنا لرفعناه - 7-176#Teks ayat|Al-A'raf 7:176]]
+  - Bentuk ayat: `فَمَثَلُهُ`
+  - Makna pada ayat: maka perumpamaannya
+  - Fungsi gramatikal: REM – prefixed resumption particle ; N – nominative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; الفاء استئنافية ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `فَ` (segmen QAC REM), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; N – nominative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; الفاء استئنافية ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 7:176:11](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A176%3A11%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولو شئنا لرفعناه - 7-176#Teks ayat|Al-A'raf 7:176]]
+  - Bentuk ayat: `كَمَثَلِ`
+  - Makna pada ayat: seperti
+  - Fungsi gramatikal: P – prefixed preposition ka ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `كَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition ka ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 7:176:12](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A176%3A12%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولو شئنا لرفعناه - 7-176#Teks ayat|Al-A'raf 7:176]]
+  - Bentuk ayat: `مَثَلُ`
+  - Makna pada ayat: perumpamaan
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 7:176:22](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A176%3A22%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ساء مثلا القوم - 7-177#Teks ayat|Al-A'raf 7:177]]
+  - Bentuk ayat: `مَثَلًا`
+  - Makna pada ayat: perumpamaan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 7:177:2](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A177%3A2%29)
 
 ## Pertanyaan terbuka
 

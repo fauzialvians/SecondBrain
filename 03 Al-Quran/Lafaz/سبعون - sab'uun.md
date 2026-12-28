@@ -7,6 +7,7 @@ meaning: "tujuh puluh"
 occurrences:
   - "[[03 Al-Quran/Ayat/069 Al-Haqqah/ثم في سلسلة - 69-32#Teks ayat|Al-Haqqah 69:32]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/استغفر لهم أو - 9-80#Teks ayat|At-Tawbah 9:80]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/واختار موسى قومه - 7-155#Teks ayat|Al-A'raf 7:155]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
   - Sumber: [QAC 9:80:10](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A80%3A10%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/واختار موسى قومه - 7-155#Teks ayat|Al-A'raf 7:155]]
+  - Bentuk ayat: `سَبْعِينَ`
+  - Makna pada ayat: tujuh puluh
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 7:155:4](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A155%3A4%29)
 
 ## Pertanyaan terbuka
 

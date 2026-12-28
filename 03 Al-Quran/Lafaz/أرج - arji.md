@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "tangguhkanlah"
 occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قالوا أرجه وأخاه - 26-36#Teks ayat|Ash-Shu'ara 26:36]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قالوا أرجه وأخاه - 7-111#Teks ayat|Al-A'raf 7:111]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 2nd person masculine singular (form IV) imperative verb ; PRON – 3rd person masculine singular object pronoun ; فعل أمر والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 26:36:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A36%3A2%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قالوا أرجه وأخاه - 7-111#Teks ayat|Al-A'raf 7:111]]
+  - Bentuk ayat: `أَرْجِهْ`
+  - Makna pada ayat: tahanlah ia
+  - Fungsi gramatikal: V – 2nd person masculine singular (form IV) imperative verb ; PRON – 3rd person masculine singular object pronoun ; فعل أمر والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 2nd person masculine singular (form IV) imperative verb ; PRON – 3rd person masculine singular object pronoun ; فعل أمر والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 7:111:2](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A111%3A2%29)
 
 ## Pertanyaan terbuka
 

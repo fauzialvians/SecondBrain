@@ -6,6 +6,8 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "membiarkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/فيذرها قاعا صفصفا - 20-106#Teks ayat|Taha 20:106]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وقال الملأ من - 7-127#Teks ayat|Al-A'raf 7:127]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/من يضلل الله - 7-186#Teks ayat|Al-A'raf 7:186]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +43,24 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular imperfect verb ; PRON – 3rd person feminine singular object pronoun ; الفاء استئنافية ; فعل مضارع و«ها» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 20:106:1](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A106%3A1%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وقال الملأ من - 7-127#Teks ayat|Al-A'raf 7:127]]
+  - Bentuk ayat: `وَيَذَرَكَ`
+  - Makna pada ayat: dan meninggalkan kamu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb, subjunctive mood ; PRON – 2nd person masculine singular object pronoun ; الواو عاطفة ; فعل مضارع منصوب والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb, subjunctive mood ; PRON – 2nd person masculine singular object pronoun ; الواو عاطفة ; فعل مضارع منصوب والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 7:127:12](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A127%3A12%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/من يضلل الله - 7-186#Teks ayat|Al-A'raf 7:186]]
+  - Bentuk ayat: `وَيَذَرُهُمْ`
+  - Makna pada ayat: dan (Allah) membiarkan mereka
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular imperfect verb ; PRON – 3rd person masculine plural object pronoun ; الواو استئنافية ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (segmen QAC REM), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular imperfect verb ; PRON – 3rd person masculine plural object pronoun ; الواو استئنافية ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 7:186:7](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A186%3A7%29)
 
 ## Pertanyaan terbuka
 

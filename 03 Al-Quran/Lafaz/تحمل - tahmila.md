@@ -3,9 +3,10 @@ type: quran-lexeme
 lemma: "تَحْمِلَ"
 root: "[[03 Al-Quran/Akar Kata/Referensi/حمل|حمل]]"
 part_of_speech: "fiil (QAC POS V)"
-meaning: "kamu membawa"
+meaning: "kamu membawa; menghalau"
 occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/ولا على الذين - 9-92#Teks ayat|At-Tawbah 9:92]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولو شئنا لرفعناه - 7-176#Teks ayat|Al-A'raf 7:176]]"
 cssclasses:
   - arabic-note
 ---
@@ -16,7 +17,7 @@ cssclasses:
 > **Lafaz:** تَحْمِلَ
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/حمل|حمل]]
 > **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
-> **Arti ringkas:** kamu membawa
+> **Arti ringkas:** kamu membawa; menghalau
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -42,6 +43,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 2nd person masculine singular imperfect verb, subjunctive mood ; PRON – 3rd person masculine plural object pronoun ; اللام لام التعليل ; فعل مضارع منصوب و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 9:92:7](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A92%3A7%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولو شئنا لرفعناه - 7-176#Teks ayat|Al-A'raf 7:176]]
+  - Bentuk ayat: `تَحْمِلْ`
+  - Makna pada ayat: kamu menghalau
+  - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 2nd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 7:176:15](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A176%3A15%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "Kami menuntun berangsur-angsur menuju kebinasaan"
 occurrences:
   - "[[03 Al-Quran/Ayat/068 Al-Qalam/فذرني ومن يكذب - 68-44#Teks ayat|Al-Qalam 68:44]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/والذين كذبوا بآياتنا - 7-182#Teks ayat|Al-A'raf 7:182]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `FUT – prefixed future particle sa ; V – 1st person plural (form X) imperfect verb ; PRON – 3rd person masculine plural object pronoun ; حرف استقبال ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 68:44:6](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A44%3A6%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/والذين كذبوا بآياتنا - 7-182#Teks ayat|Al-A'raf 7:182]]
+  - Bentuk ayat: `سَنَسْتَدْرِجُهُم`
+  - Makna pada ayat: menarik secara berangsur-angsur
+  - Fungsi gramatikal: FUT – prefixed future particle sa ; V – 1st person plural (form X) imperfect verb ; PRON – 3rd person masculine plural object pronoun ; حرف استقبال ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `سَ` (segmen QAC FUT), `هُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `FUT – prefixed future particle sa ; V – 1st person plural (form X) imperfect verb ; PRON – 3rd person masculine plural object pronoun ; حرف استقبال ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 7:182:4](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A182%3A4%29)
 
 ## Pertanyaan terbuka
 

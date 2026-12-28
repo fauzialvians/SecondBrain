@@ -26,6 +26,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/إن الذين حقت - 10-96#Teks ayat|Yunus 10:96]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/إلا تنصروه فقد - 9-40#Teks ayat|At-Tawbah 9:40]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/يحلفون بالله ما - 9-74#Teks ayat|At-Tawbah 9:74]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وأورثنا القوم الذين - 7-137#Teks ayat|Al-A'raf 7:137]]"
 cssclasses:
   - arabic-note
 ---
@@ -219,6 +220,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
   - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
   - Sumber: [QAC 9:74:7](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A74%3A7%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وأورثنا القوم الذين - 7-137#Teks ayat|Al-A'raf 7:137]]
+  - Bentuk ayat: `كَلِمَتُ`
+  - Makna pada ayat: beberapa kalimat
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 7:137:13](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A137%3A13%29)
 
 ## Pertanyaan terbuka
 

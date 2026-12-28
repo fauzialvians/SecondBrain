@@ -21,6 +21,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/قال عفريت من - 27-39#Teks ayat|An-Naml 27:39]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/قل لئن اجتمعت - 17-88#Teks ayat|Al-Isra 17:88]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وإذ قلنا للملائكة - 18-50#Teks ayat|Al-Kahf 18:50]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولقد ذرأنا لجهنم - 7-179#Teks ayat|Al-A'raf 7:179]]"
 cssclasses:
   - arabic-note
 ---
@@ -176,6 +177,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun → Jinn ; اسم مجرور`
   - Sumber: [QAC 18:50:11](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A50%3A11%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولقد ذرأنا لجهنم - 7-179#Teks ayat|Al-A'raf 7:179]]
+  - Bentuk ayat: `الْجِنِّ`
+  - Makna pada ayat: Jin
+  - Fungsi gramatikal: N – genitive masculine noun → Jinn ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun → Jinn ; اسم مجرور`
+  - Sumber: [QAC 7:179:6](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A179%3A6%29)
 
 ## Pertanyaan terbuka
 

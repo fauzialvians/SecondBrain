@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "yang paling akhir/akar"
 occurrences:
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/وقضينا إليه ذلك - 15-66#Teks ayat|Al-Hijr 15:66]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/وإذ يعدكم الله - 8-7#Teks ayat|Al-Anfal 8:7]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 15:66:6](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A66%3A6%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/وإذ يعدكم الله - 8-7#Teks ayat|Al-Anfal 8:7]]
+  - Bentuk ayat: `دَابِرَ`
+  - Makna pada ayat: seluruh
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 8:7:22](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A7%3A22%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "awan/kabut"
 occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/ويوم تشقق السماء - 25-25#Teks ayat|Al-Furqan 25:25]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وقطعناهم اثنتي عشرة - 7-160#Teks ayat|Al-A'raf 7:160]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun → Cloud ; جار ومجرور`
   - Sumber: [QAC 25:25:4](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A25%3A4%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وقطعناهم اثنتي عشرة - 7-160#Teks ayat|Al-A'raf 7:160]]
+  - Bentuk ayat: `الْغَمَامَ`
+  - Makna pada ayat: awan
+  - Fungsi gramatikal: N – accusative masculine noun → Cloud ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun → Cloud ; اسم منصوب`
+  - Sumber: [QAC 7:160:28](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A160%3A28%29)
 
 ## Pertanyaan terbuka
 

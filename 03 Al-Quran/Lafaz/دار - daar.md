@@ -28,6 +28,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/014 Ibrahim/ألم تر إلى - 14-28#Teks ayat|Ibrahim 14:28]]"
   - "[[03 Al-Quran/Ayat/011 Hud/فعقروها فقال تمتعوا - 11-65#Teks ayat|Hud 11:65]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/والله يدعو إلى - 10-25#Teks ayat|Yunus 10:25]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فأخذتهم الرجفة فأصبحوا - 7-91#Teks ayat|Al-A'raf 7:91]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وكتبنا له في - 7-145#Teks ayat|Al-A'raf 7:145]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فخلف من بعدهم - 7-169#Teks ayat|Al-A'raf 7:169]]"
 cssclasses:
   - arabic-note
 ---
@@ -247,6 +250,30 @@ cssclasses:
   - Fungsi gramatikal: N – genitive feminine singular noun ; اسم مجرور
   - Morfologi QAC: `N – genitive feminine singular noun ; اسم مجرور`
   - Sumber: [QAC 10:25:4](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A25%3A4%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فأخذتهم الرجفة فأصبحوا - 7-91#Teks ayat|Al-A'raf 7:91]]
+  - Bentuk ayat: `دَارِهِمْ`
+  - Makna pada ayat: rumah mereka
+  - Fungsi gramatikal: N – genitive feminine singular noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine singular noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 7:91:5](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A91%3A5%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وكتبنا له في - 7-145#Teks ayat|Al-A'raf 7:145]]
+  - Bentuk ayat: `دَارَ`
+  - Makna pada ayat: kampung/negeri
+  - Fungsi gramatikal: N – accusative feminine singular noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine singular noun ; اسم منصوب`
+  - Sumber: [QAC 7:145:19](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A145%3A19%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فخلف من بعدهم - 7-169#Teks ayat|Al-A'raf 7:169]]
+  - Bentuk ayat: `وَالدَّارُ`
+  - Makna pada ayat: dan kampung
+  - Fungsi gramatikal: REM – prefixed resumption particle ; N – nominative feminine singular noun ; الواو استئنافية ; اسم مرفوع
+  - Imbuhan: `وَ` (segmen QAC REM), `ال` (artikel penentu isim)
+  - Morfologi QAC: `REM – prefixed resumption particle ; N – nominative feminine singular noun ; الواو استئنافية ; اسم مرفوع`
+  - Sumber: [QAC 7:169:34](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A169%3A34%29)
 
 ## Pertanyaan terbuka
 

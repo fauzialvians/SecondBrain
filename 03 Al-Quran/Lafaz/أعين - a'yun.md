@@ -22,6 +22,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/واصنع الفلك بأعيننا - 11-37#Teks ayat|Hud 11:37]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/وإذ يريكموهم إذ - 8-44#Teks ayat|Al-Anfal 8:44]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/ولا على الذين - 9-92#Teks ayat|At-Tawbah 9:92]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال ألقوا فلما - 7-116#Teks ayat|Al-A'raf 7:116]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولقد ذرأنا لجهنم - 7-179#Teks ayat|Al-A'raf 7:179]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ألهم أرجل يمشون - 7-195#Teks ayat|Al-A'raf 7:195]]"
 cssclasses:
   - arabic-note
 ---
@@ -205,6 +208,29 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative feminine plural noun → Eye ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 9:92:15](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A92%3A15%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قال ألقوا فلما - 7-116#Teks ayat|Al-A'raf 7:116]]
+  - Bentuk ayat: `أَعْيُنَ`
+  - Makna pada ayat: mata
+  - Fungsi gramatikal: N – accusative feminine plural noun → Eye ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine plural noun → Eye ; اسم منصوب`
+  - Sumber: [QAC 7:116:6](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A116%3A6%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولقد ذرأنا لجهنم - 7-179#Teks ayat|Al-A'raf 7:179]]
+  - Bentuk ayat: `أَعْيُنٌ`
+  - Makna pada ayat: mata
+  - Fungsi gramatikal: N – nominative feminine plural indefinite noun → Eye ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative feminine plural indefinite noun → Eye ; اسم مرفوع`
+  - Sumber: [QAC 7:179:14](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A179%3A14%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ألهم أرجل يمشون - 7-195#Teks ayat|Al-A'raf 7:195]]
+  - Bentuk ayat: `أَعْيُنٌ`
+  - Makna pada ayat: mata
+  - Fungsi gramatikal: N – nominative feminine plural indefinite noun → Eye ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative feminine plural indefinite noun → Eye ; اسم مرفوع`
+  - Sumber: [QAC 7:195:12](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A195%3A12%29)
 
 ## Pertanyaan terbuka
 

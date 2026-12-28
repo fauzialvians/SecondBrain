@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "menentang"
 occurrences:
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/ذلك بأنهم شاقوا - 59-4#Teks ayat|Al-Hashr 59:4]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/ذلك بأنهم شاقوا - 8-13#Teks ayat|Al-Anfal 8:13]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form III) imperfect verb, jussive mood ; فعل مضارع مجزوم
   - Morfologi QAC: `V – 3rd person masculine singular (form III) imperfect verb, jussive mood ; فعل مضارع مجزوم`
   - Sumber: [QAC 59:4:7](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A4%3A7%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/ذلك بأنهم شاقوا - 8-13#Teks ayat|Al-Anfal 8:13]]
+  - Bentuk ayat: `يُشَاقِقِ`
+  - Makna pada ayat: menentang
+  - Fungsi gramatikal: V – 3rd person masculine singular (form III) imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 3rd person masculine singular (form III) imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 8:13:7](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A13%3A7%29)
 
 ## Pertanyaan terbuka
 

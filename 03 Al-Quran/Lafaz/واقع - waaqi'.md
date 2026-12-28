@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/052 At-Tur/إن عذاب ربك - 52-7#Teks ayat|At-Tur 52:7]]"
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/وإن الدين لواقع - 51-6#Teks ayat|Adh-Dhariyat 51:6]]"
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/ترى الظالمين مشفقين - 42-22#Teks ayat|Ash-Shuraa 42:22]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإذ نتقنا الجبل - 7-171#Teks ayat|Al-A'raf 7:171]]"
 cssclasses:
   - arabic-note
 ---
@@ -80,6 +81,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite active participle ; اسم مرفوع`
   - Sumber: [QAC 42:22:7](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A22%3A7%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإذ نتقنا الجبل - 7-171#Teks ayat|Al-A'raf 7:171]]
+  - Bentuk ayat: `وَاقِعٌ`
+  - Makna pada ayat: jatuh/menimpa
+  - Fungsi gramatikal: N – nominative masculine indefinite active participle ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite active participle ; اسم مرفوع`
+  - Sumber: [QAC 7:171:9](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A171%3A9%29)
 
 ## Pertanyaan terbuka
 

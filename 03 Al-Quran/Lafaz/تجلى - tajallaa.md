@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "terang benderang"
 occurrences:
   - "[[03 Al-Quran/Ayat/092 Al-Layl/والنهار إذا تجلى - 92-2#Teks ayat|Al-Layl 92:2]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولما جاء موسى - 7-143#Teks ayat|Al-A'raf 7:143]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 92:2:3](https://corpus.quran.com/wordmorphology.jsp?location=%2892%3A2%3A3%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولما جاء موسى - 7-143#Teks ayat|Al-A'raf 7:143]]
+  - Bentuk ayat: `تَجَلَّىٰ`
+  - Makna pada ayat: menampakkan
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 7:143:25](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A143%3A25%29)
 
 ## Pertanyaan terbuka
 

@@ -20,6 +20,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/إذ أوحينا إلى - 20-38#Teks ayat|Taha 20:38]]"
   - "[[03 Al-Quran/Ayat/020 Taha/إذ تمشي أختك - 20-40#Teks ayat|Taha 20:40]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/يمحو الله ما - 13-39#Teks ayat|Ar-Ra'd 13:39]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولما رجع موسى - 7-150#Teks ayat|Al-A'raf 7:150]]"
 cssclasses:
   - arabic-note
 ---
@@ -171,6 +172,15 @@ cssclasses:
   - Fungsi gramatikal: N – nominative feminine singular noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative feminine singular noun ; اسم مرفوع`
   - Sumber: [QAC 13:39:7](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A39%3A7%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولما رجع موسى - 7-150#Teks ayat|Al-A'raf 7:150]]
+  - Bentuk ayat: `أُمَّ`
+  - Makna pada ayat: ibu
+  - Fungsi gramatikal: N – genitive feminine singular noun ; PRON – 1st person singular possessive pronoun ; اسم مجرور والياء المحذوفة ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (pronomina terikat; ya’ tidak tertulis pada token)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine singular noun ; PRON – 1st person singular possessive pronoun ; اسم مجرور والياء المحذوفة ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 7:150:25](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A150%3A25%29)
 
 ## Pertanyaan terbuka
 

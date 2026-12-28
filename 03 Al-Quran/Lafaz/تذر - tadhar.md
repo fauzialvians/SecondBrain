@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/071 Nuh/وقال نوح رب - 71-26#Teks ayat|Nuh 71:26]]"
   - "[[03 Al-Quran/Ayat/071 Nuh/إنك إن تذرهم - 71-27#Teks ayat|Nuh 71:27]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وزكريا إذ نادى - 21-89#Teks ayat|Al-Anbiya 21:89]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وقال الملأ من - 7-127#Teks ayat|Al-A'raf 7:127]]"
 cssclasses:
   - arabic-note
 ---
@@ -60,6 +61,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person feminine singular imperfect verb, jussive mood ; PRON – 1st person singular object pronoun ; فعل مضارع مجزوم والياء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 21:89:7](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A89%3A7%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وقال الملأ من - 7-127#Teks ayat|Al-A'raf 7:127]]
+  - Bentuk ayat: `أَتَذَرُ`
+  - Makna pada ayat: apakah kamu membiarkan
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; V – 2nd person masculine singular imperfect verb ; الهمزة همزة استفهام ; فعل مضارع
+  - Imbuhan: `أَ` (segmen QAC INTG)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; V – 2nd person masculine singular imperfect verb ; الهمزة همزة استفهام ; فعل مضارع`
+  - Sumber: [QAC 7:127:6](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A127%3A6%29)
 
 ## Pertanyaan terbuka
 

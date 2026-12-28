@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "kebaikan"
 occurrences:
   - "[[03 Al-Quran/Ayat/077 Al-Mursalat/والمرسلات عرفا - 77-1#Teks ayat|Al-Mursalat 77:1]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/خذ العفو وأمر - 7-199#Teks ayat|Al-A'raf 7:199]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 77:1:2](https://corpus.quran.com/wordmorphology.jsp?location=%2877%3A1%3A2%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/خذ العفو وأمر - 7-199#Teks ayat|Al-A'raf 7:199]]
+  - Bentuk ayat: `بِالْعُرْفِ`
+  - Makna pada ayat: dengan mengerjakan kebaikan
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 7:199:4](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A199%3A4%29)
 
 ## Pertanyaan terbuka
 

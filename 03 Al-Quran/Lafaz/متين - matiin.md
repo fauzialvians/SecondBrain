@@ -7,6 +7,7 @@ meaning: "teguh"
 occurrences:
   - "[[03 Al-Quran/Ayat/068 Al-Qalam/وأملي لهم إن - 68-45#Teks ayat|Al-Qalam 68:45]]"
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/إن الله هو - 51-58#Teks ayat|Adh-Dhariyat 51:58]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وأملي لهم إن - 7-183#Teks ayat|Al-A'raf 7:183]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
   - Sumber: [QAC 51:58:7](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A58%3A7%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وأملي لهم إن - 7-183#Teks ayat|Al-A'raf 7:183]]
+  - Bentuk ayat: `مَتِينٌ`
+  - Makna pada ayat: amat teguh
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 7:183:5](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A183%3A5%29)
 
 ## Pertanyaan terbuka
 
