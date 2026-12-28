@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/ولو ألقى معاذيره - 75-15#Teks ayat|Al-Qiyamah 75:15]]"
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/والذين تبوءوا الدار - 59-9#Teks ayat|Al-Hashr 59:9]]"
   - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/إن يثقفوكم يكونوا - 60-2#Teks ayat|Al-Mumtahanah 60:2]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قل لا يستوي - 5-100#Teks ayat|Al-Ma'idah 5:100]]"
 cssclasses:
   - arabic-note
 ---
@@ -74,6 +75,14 @@ cssclasses:
   - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
   - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
   - Sumber: [QAC 60:2:12](https://corpus.quran.com/wordmorphology.jsp?location=%2860%3A2%3A12%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/قل لا يستوي - 5-100#Teks ayat|Al-Ma'idah 5:100]]
+  - Bentuk ayat: `وَلَوْ`
+  - Makna pada ayat: meskipun
+  - Fungsi gramatikal: CIRC – prefixed circumstantial particle ; SUB – subordinating conjunction ; الواو حالية ; حرف مصدري
+  - Imbuhan: `وَ` (segmen QAC CIRC)
+  - Morfologi QAC: `CIRC – prefixed circumstantial particle ; SUB – subordinating conjunction ; الواو حالية ; حرف مصدري`
+  - Sumber: [QAC 5:100:6](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A100%3A6%29)
 
 ## Pertanyaan terbuka
 

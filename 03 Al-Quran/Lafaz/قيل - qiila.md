@@ -42,6 +42,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/ولو أرادوا الخروج - 9-46#Teks ayat|At-Tawbah 9:46]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإذ قيل لهم - 7-161#Teks ayat|Al-A'raf 7:161]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فبدل الذين ظلموا - 7-162#Teks ayat|Al-A'raf 7:162]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذا قيل لهم - 5-104#Teks ayat|Al-Ma'idah 5:104]]"
 cssclasses:
   - arabic-note
 ---
@@ -356,6 +357,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular passive perfect verb ; فعل ماض مبني للمجهول
   - Morfologi QAC: `V – 3rd person masculine singular passive perfect verb ; فعل ماض مبني للمجهول`
   - Sumber: [QAC 7:162:8](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A162%3A8%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذا قيل لهم - 5-104#Teks ayat|Al-Ma'idah 5:104]]
+  - Bentuk ayat: `قِيلَ`
+  - Makna pada ayat: dikatakan
+  - Fungsi gramatikal: V – 3rd person masculine singular passive perfect verb ; فعل ماض مبني للمجهول
+  - Morfologi QAC: `V – 3rd person masculine singular passive perfect verb ; فعل ماض مبني للمجهول`
+  - Sumber: [QAC 5:104:2](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A104%3A2%29)
 
 ## Pertanyaan terbuka
 

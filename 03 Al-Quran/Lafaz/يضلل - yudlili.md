@@ -15,6 +15,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/أفمن هو قائم - 13-33#Teks ayat|Ar-Ra'd 13:33]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/من يهد الله - 7-178#Teks ayat|Al-A'raf 7:178]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/من يضلل الله - 7-186#Teks ayat|Al-A'raf 7:186]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/والذين كذبوا بآياتنا - 6-39#Teks ayat|Al-An'am 6:39]]"
 cssclasses:
   - arabic-note
 ---
@@ -111,6 +112,15 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb, jussive mood ; فعل مضارع مجزوم
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb, jussive mood ; فعل مضارع مجزوم`
   - Sumber: [QAC 7:186:2](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A186%3A2%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/والذين كذبوا بآياتنا - 6-39#Teks ayat|Al-An'am 6:39]]
+  - Bentuk ayat: `يُضْلِلْهُ`
+  - Makna pada ayat: Dia akan menyesatkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb, jussive mood ; PRON – 3rd person masculine singular object pronoun ; فعل مضارع مجزوم والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb, jussive mood ; PRON – 3rd person masculine singular object pronoun ; فعل مضارع مجزوم والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 6:39:11](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A39%3A11%29)
 
 ## Pertanyaan terbuka
 

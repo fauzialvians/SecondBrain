@@ -44,6 +44,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/يسألونك عن الأنفال - 8-1#Teks ayat|Al-Anfal 8:1]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/واتقوا فتنة لا - 8-25#Teks ayat|Al-Anfal 8:25]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وهذا كتاب أنزلناه - 6-155#Teks ayat|Al-An'am 6:155]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وكلوا مما رزقكم - 5-88#Teks ayat|Al-Ma'idah 5:88]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/أحل لكم صيد - 5-96#Teks ayat|Al-Ma'idah 5:96]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قل لا يستوي - 5-100#Teks ayat|Al-Ma'idah 5:100]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ذلك أدنى أن - 5-108#Teks ayat|Al-Ma'idah 5:108]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إذ قال الحواريون - 5-112#Teks ayat|Al-Ma'idah 5:112]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وأن أقيموا الصلاة - 6-72#Teks ayat|Al-An'am 6:72]]"
 cssclasses:
   - arabic-note
 ---
@@ -396,6 +402,55 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 6:155:6](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A155%3A6%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وكلوا مما رزقكم - 5-88#Teks ayat|Al-Ma'idah 5:88]]
+  - Bentuk ayat: `وَاتَّقُوا`
+  - Makna pada ayat: dan bertakwalah kamu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 5:88:7](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A88%3A7%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/أحل لكم صيد - 5-96#Teks ayat|Al-Ma'idah 5:96]]
+  - Bentuk ayat: `وَاتَّقُوا`
+  - Makna pada ayat: dan bertakwalah kamu
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; الواو استئنافية ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (segmen QAC REM), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; الواو استئنافية ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 5:96:16](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A96%3A16%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/قل لا يستوي - 5-100#Teks ayat|Al-Ma'idah 5:100]]
+  - Bentuk ayat: `فَاتَّقُوا`
+  - Makna pada ayat: maka bertakwalah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `فَ` (segmen QAC REM), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 5:100:10](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A100%3A10%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/ذلك أدنى أن - 5-108#Teks ayat|Al-Ma'idah 5:108]]
+  - Bentuk ayat: `وَاتَّقُوا`
+  - Makna pada ayat: dan bertakwalah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; الواو استئنافية ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (segmen QAC REM), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; الواو استئنافية ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 5:108:15](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A108%3A15%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/إذ قال الحواريون - 5-112#Teks ayat|Al-Ma'idah 5:112]]
+  - Bentuk ayat: `اتَّقُوا`
+  - Makna pada ayat: bertakwalah kamu
+  - Fungsi gramatikal: V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 5:112:17](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A112%3A17%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وأن أقيموا الصلاة - 6-72#Teks ayat|Al-An'am 6:72]]
+  - Bentuk ayat: `وَاتَّقُوهُ ۚ`
+  - Makna pada ayat: dan bertakwalah kepadaNya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `و` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 6:72:4](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A72%3A4%29)
 
 ## Pertanyaan terbuka
 

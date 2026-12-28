@@ -25,6 +25,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قل إنني هداني - 6-161#Teks ayat|Al-An'am 6:161]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فريقا هدى وفريقا - 7-30#Teks ayat|Al-A'raf 7:30]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ونزعنا ما في - 7-43#Teks ayat|Al-A'raf 7:43]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل أندعو من - 6-71#Teks ayat|Al-An'am 6:71]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وحاجه قومه قال - 6-80#Teks ayat|Al-An'am 6:80]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/أولئك الذين هدى - 6-90#Teks ayat|Al-An'am 6:90]]"
 cssclasses:
   - arabic-note
 ---
@@ -229,6 +232,31 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 1st person plural object pronoun ; فعل ماض و«نا» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 7:43:22](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A43%3A22%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل أندعو من - 6-71#Teks ayat|Al-An'am 6:71]]
+  - Bentuk ayat: `هَدَانَا`
+  - Makna pada ayat: memberi petunjuk kepada kita
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; PRON – 1st person plural object pronoun ; فعل ماض و«نا» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 1st person plural object pronoun ; فعل ماض و«نا» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 6:71:16](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A71%3A16%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وحاجه قومه قال - 6-80#Teks ayat|Al-An'am 6:80]]
+  - Bentuk ayat: `هَدَانِ ۚ`
+  - Makna pada ayat: Dia telah memberi petunjuk padaku
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; PRON – 1st person singular object pronoun ; فعل ماض والياء المحذوفة ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 1st person singular object pronoun ; فعل ماض والياء المحذوفة ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 6:80:8](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A80%3A8%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/أولئك الذين هدى - 6-90#Teks ayat|Al-An'am 6:90]]
+  - Bentuk ayat: `هَدَى`
+  - Makna pada ayat: memberi petunjuk
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 6:90:3](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A90%3A3%29)
 
 ## Pertanyaan terbuka
 

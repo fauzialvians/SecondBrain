@@ -288,6 +288,20 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فعقروا الناقة وعتوا - 7-77#Teks ayat|Al-A'raf 7:77]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فتولى عنهم وقال - 7-79#Teks ayat|Al-A'raf 7:79]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولا تقعدوا بكل - 7-86#Teks ayat|Al-A'raf 7:86]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إنما يريد الشيطان - 5-91#Teks ayat|Al-Ma'idah 5:91]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-101#Teks ayat|Al-Ma'idah 5:101]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إذ قال الله - 5-110#Teks ayat|Al-Ma'idah 5:110]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قال الله هذا - 5-119#Teks ayat|Al-Ma'idah 5:119]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وما تأتيهم من - 6-4#Teks ayat|Al-An'am 6:4]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/من يصرف عنه - 6-16#Teks ayat|Al-An'am 6:16]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/انظر كيف كذبوا - 6-24#Teks ayat|Al-An'am 6:24]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وهم ينهون عنه - 6-26#Teks ayat|Al-An'am 6:26]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/بل بدا لهم - 6-28#Teks ayat|Al-An'am 6:28]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وإذا رأيت الذين - 6-68#Teks ayat|Al-An'am 6:68]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ذلك هدى الله - 6-88#Teks ayat|Al-An'am 6:88]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ومن أظلم ممن - 6-93#Teks ayat|Al-An'am 6:93]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ولقد جئتمونا فرادى - 6-94#Teks ayat|Al-An'am 6:94]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/اتبع ما أوحي - 6-106#Teks ayat|Al-An'am 6:106]]"
 cssclasses:
   - arabic-note
 ---
@@ -2758,6 +2772,168 @@ cssclasses:
   - Fungsi gramatikal: P – preposition ; حرف جر
   - Morfologi QAC: `P – preposition ; حرف جر`
   - Sumber: [QAC 7:86:7](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A86%3A7%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/إنما يريد الشيطان - 5-91#Teks ayat|Al-Ma'idah 5:91]]
+  - Bentuk ayat: `عَن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 5:91:13](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A91%3A13%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/إنما يريد الشيطان - 5-91#Teks ayat|Al-Ma'idah 5:91]]
+  - Bentuk ayat: `وَعَنِ`
+  - Makna pada ayat: dan dari
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; P – preposition ; الواو عاطفة ; حرف جر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – preposition ; الواو عاطفة ; حرف جر`
+  - Sumber: [QAC 5:91:16](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A91%3A16%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-101#Teks ayat|Al-Ma'idah 5:101]]
+  - Bentuk ayat: `عَنْ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 5:101:6](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A101%3A6%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-101#Teks ayat|Al-Ma'idah 5:101]]
+  - Bentuk ayat: `عَنْهَا`
+  - Makna pada ayat: daripadanya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 5:101:14](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A101%3A14%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-101#Teks ayat|Al-Ma'idah 5:101]]
+  - Bentuk ayat: `عَنْهَا ۗ`
+  - Makna pada ayat: daripadanya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 5:101:22](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A101%3A22%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/إذ قال الله - 5-110#Teks ayat|Al-Ma'idah 5:110]]
+  - Bentuk ayat: `عَنكَ`
+  - Makna pada ayat: dari kamu
+  - Fungsi gramatikal: P – preposition ; PRON – 2nd person masculine singular object pronoun ; جار ومجرور
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 2nd person masculine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 5:110:51](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A110%3A51%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/قال الله هذا - 5-119#Teks ayat|Al-Ma'idah 5:119]]
+  - Bentuk ayat: `عَنْهُمْ`
+  - Makna pada ayat: terhadap mereka
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 5:119:19](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A119%3A19%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/قال الله هذا - 5-119#Teks ayat|Al-Ma'idah 5:119]]
+  - Bentuk ayat: `عَنْهُ ۚ`
+  - Makna pada ayat: terhadapNya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 5:119:21](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A119%3A21%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وما تأتيهم من - 6-4#Teks ayat|Al-An'am 6:4]]
+  - Bentuk ayat: `عَنْهَا`
+  - Makna pada ayat: daripadanya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 6:4:10](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A4%3A10%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/من يصرف عنه - 6-16#Teks ayat|Al-An'am 6:16]]
+  - Bentuk ayat: `عَنْهُ`
+  - Makna pada ayat: dari padanya/azab
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 6:16:3](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A16%3A3%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/انظر كيف كذبوا - 6-24#Teks ayat|Al-An'am 6:24]]
+  - Bentuk ayat: `عَنْهُم`
+  - Makna pada ayat: dari mereka
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `هُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 6:24:7](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A24%3A7%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وهم ينهون عنه - 6-26#Teks ayat|Al-An'am 6:26]]
+  - Bentuk ayat: `عَنْهُ`
+  - Makna pada ayat: daripadaNya(Al Quran)
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 6:26:3](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A26%3A3%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وهم ينهون عنه - 6-26#Teks ayat|Al-An'am 6:26]]
+  - Bentuk ayat: `عَنْهُ ۖ`
+  - Makna pada ayat: daripadaNya(Al Quran)
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 6:26:5](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A26%3A5%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/بل بدا لهم - 6-28#Teks ayat|Al-An'am 6:28]]
+  - Bentuk ayat: `عَنْهُ`
+  - Makna pada ayat: daripadanya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 6:28:14](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A28%3A14%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وإذا رأيت الذين - 6-68#Teks ayat|Al-An'am 6:68]]
+  - Bentuk ayat: `عَنْهُمْ`
+  - Makna pada ayat: dari mereka
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 6:68:8](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A68%3A8%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ذلك هدى الله - 6-88#Teks ayat|Al-An'am 6:88]]
+  - Bentuk ayat: `عَنْهُم`
+  - Makna pada ayat: dari mereka
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `هُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 6:88:13](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A88%3A13%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ومن أظلم ممن - 6-93#Teks ayat|Al-An'am 6:93]]
+  - Bentuk ayat: `عَنْ`
+  - Makna pada ayat: dari/terhadap
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 6:93:47](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A93%3A47%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ولقد جئتمونا فرادى - 6-94#Teks ayat|Al-An'am 6:94]]
+  - Bentuk ayat: `عَنكُم`
+  - Makna pada ayat: dari kalian
+  - Fungsi gramatikal: P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `كُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 6:94:26](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A94%3A26%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/اتبع ما أوحي - 6-106#Teks ayat|Al-An'am 6:106]]
+  - Bentuk ayat: `عَنِ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 6:106:12](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A106%3A12%29)
 
 ## Pertanyaan terbuka
 

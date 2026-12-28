@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/واضرب لهم مثل - 18-45#Teks ayat|Al-Kahf 18:45]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/إنما مثل الحياة - 10-24#Teks ayat|Yunus 10:24]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/والبلد الطيب يخرج - 7-58#Teks ayat|Al-A'raf 7:58]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي أنزل - 6-99#Teks ayat|Al-An'am 6:99]]"
 cssclasses:
   - arabic-note
 ---
@@ -96,6 +97,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative feminine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 7:58:4](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A58%3A4%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي أنزل - 6-99#Teks ayat|Al-An'am 6:99]]
+  - Bentuk ayat: `نَبَاتَ`
+  - Makna pada ayat: tumbuh-tumbuhan
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 6:99:9](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A99%3A9%29)
 
 ## Pertanyaan terbuka
 

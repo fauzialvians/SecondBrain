@@ -67,6 +67,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قالوا أوذينا من - 7-129#Teks ayat|Al-A'raf 7:129]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وأمطرنا عليهم مطرا - 7-84#Teks ayat|Al-A'raf 7:84]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولا تقعدوا بكل - 7-86#Teks ayat|Al-A'raf 7:86]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل سيروا في - 6-11#Teks ayat|Al-An'am 6:11]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/انظر كيف كذبوا - 6-24#Teks ayat|Al-An'am 6:24]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل أرأيتم إن - 6-46#Teks ayat|Al-An'am 6:46]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل هو القادر - 6-65#Teks ayat|Al-An'am 6:65]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وكيف أخاف ما - 6-81#Teks ayat|Al-An'am 6:81]]"
 cssclasses:
   - arabic-note
 ---
@@ -541,6 +546,42 @@ cssclasses:
   - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
   - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
   - Sumber: [QAC 7:86:21](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A86%3A21%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل سيروا في - 6-11#Teks ayat|Al-An'am 6:11]]
+  - Bentuk ayat: `كَيْفَ`
+  - Makna pada ayat: bagaimana
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 6:11:7](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A11%3A7%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/انظر كيف كذبوا - 6-24#Teks ayat|Al-An'am 6:24]]
+  - Bentuk ayat: `كَيْفَ`
+  - Makna pada ayat: bagaimana
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 6:24:2](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A24%3A2%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل أرأيتم إن - 6-46#Teks ayat|Al-An'am 6:46]]
+  - Bentuk ayat: `كَيْفَ`
+  - Makna pada ayat: bagaimana
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 6:46:18](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A46%3A18%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل هو القادر - 6-65#Teks ayat|Al-An'am 6:65]]
+  - Bentuk ayat: `كَيْفَ`
+  - Makna pada ayat: bagaimana
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 6:65:23](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A65%3A23%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وكيف أخاف ما - 6-81#Teks ayat|Al-An'am 6:81]]
+  - Bentuk ayat: `وَكَيْفَ`
+  - Makna pada ayat: dan bagaimana
+  - Fungsi gramatikal: REM – prefixed resumption particle ; INTG – interrogative noun ; الواو استئنافية ; اسم استفهام
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; INTG – interrogative noun ; الواو استئنافية ; اسم استفهام`
+  - Sumber: [QAC 6:81:1](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A81%3A1%29)
 
 ## Pertanyaan terbuka
 

@@ -111,6 +111,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وتمت كلمت ربك - 6-115#Teks ayat|Al-An'am 6:115]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ويوم يحشرهم جميعا - 6-128#Teks ayat|Al-An'am 6:128]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وقالوا ما في - 6-139#Teks ayat|Al-An'am 6:139]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/جعل الله الكعبة - 5-97#Teks ayat|Al-Ma'idah 5:97]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وله ما سكن - 6-13#Teks ayat|Al-An'am 6:13]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وتلك حجتنا آتيناها - 6-83#Teks ayat|Al-An'am 6:83]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/فالق الإصباح وجعل - 6-96#Teks ayat|Al-An'am 6:96]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/بديع السماوات والأرض - 6-101#Teks ayat|Al-An'am 6:101]]"
 cssclasses:
   - arabic-note
 ---
@@ -987,6 +992,46 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
   - Sumber: [QAC 6:139:22](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A139%3A22%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/جعل الله الكعبة - 5-97#Teks ayat|Al-Ma'idah 5:97]]
+  - Bentuk ayat: `عَلِيمٌ`
+  - Makna pada ayat: Maha Mengetahui
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 5:97:27](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A97%3A27%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وله ما سكن - 6-13#Teks ayat|Al-An'am 6:13]]
+  - Bentuk ayat: `الْعَلِيمُ`
+  - Makna pada ayat: Maha Mengetahui
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 6:13:9](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A13%3A9%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وتلك حجتنا آتيناها - 6-83#Teks ayat|Al-An'am 6:83]]
+  - Bentuk ayat: `عَلِيمٌ`
+  - Makna pada ayat: Maha Mengetahui
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 6:83:14](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A83%3A14%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/فالق الإصباح وجعل - 6-96#Teks ayat|Al-An'am 6:96]]
+  - Bentuk ayat: `الْعَلِيمِ`
+  - Makna pada ayat: Maha Mengetahui
+  - Fungsi gramatikal: ADJ – genitive masculine singular adjective ; صفة مجرورة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine singular adjective ; صفة مجرورة`
+  - Sumber: [QAC 6:96:12](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A96%3A12%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/بديع السماوات والأرض - 6-101#Teks ayat|Al-An'am 6:101]]
+  - Bentuk ayat: `عَلِيمٌ`
+  - Makna pada ayat: Maha Mengetahui
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 6:101:18](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A101%3A18%29)
 
 ## Pertanyaan terbuka
 

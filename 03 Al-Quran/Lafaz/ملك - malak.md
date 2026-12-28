@@ -14,6 +14,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/فلعلك تارك بعض - 11-12#Teks ayat|Hud 11:12]]"
   - "[[03 Al-Quran/Ayat/011 Hud/ولا أقول لكم - 11-31#Teks ayat|Hud 11:31]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/فلما سمعت بمكرهن - 12-31#Teks ayat|Yusuf 12:31]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وقالوا لولا أنزل - 6-8#Teks ayat|Al-An'am 6:8]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ولو جعلناه ملكا - 6-9#Teks ayat|Al-An'am 6:9]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل لا أقول - 6-50#Teks ayat|Al-An'am 6:50]]"
 cssclasses:
   - arabic-note
 ---
@@ -112,6 +115,38 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 12:31:31](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A31%3A31%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وقالوا لولا أنزل - 6-8#Teks ayat|Al-An'am 6:8]]
+  - Bentuk ayat: `مَلَكٌ ۖ`
+  - Makna pada ayat: seorang Malaikat
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 6:8:5](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A8%3A5%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وقالوا لولا أنزل - 6-8#Teks ayat|Al-An'am 6:8]]
+  - Bentuk ayat: `مَلَكًا`
+  - Makna pada ayat: seorang Malaikat
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 6:8:8](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A8%3A8%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ولو جعلناه ملكا - 6-9#Teks ayat|Al-An'am 6:9]]
+  - Bentuk ayat: `مَلَكًا`
+  - Makna pada ayat: seorang Malaikat
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 6:9:3](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A9%3A3%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل لا أقول - 6-50#Teks ayat|Al-An'am 6:50]]
+  - Bentuk ayat: `مَلَكٌ ۖ`
+  - Makna pada ayat: malaikat
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 6:50:15](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A50%3A15%29)
 
 ## Pertanyaan terbuka
 

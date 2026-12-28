@@ -17,6 +17,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/فلعلك تارك بعض - 11-12#Teks ayat|Hud 11:12]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/إن تصبك حسنة - 9-50#Teks ayat|At-Tawbah 9:50]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فخلف من بعدهم - 7-169#Teks ayat|Al-A'raf 7:169]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وكذلك فتنا بعضهم - 6-53#Teks ayat|Al-An'am 6:53]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وكذلك نصرف الآيات - 6-105#Teks ayat|Al-An'am 6:105]]"
 cssclasses:
   - arabic-note
 ---
@@ -140,6 +142,22 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 7:169:26](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A169%3A26%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وكذلك فتنا بعضهم - 6-53#Teks ayat|Al-An'am 6:53]]
+  - Bentuk ayat: `لِّيَقُولُوا`
+  - Makna pada ayat: supaya mereka mengatakan
+  - Fungsi gramatikal: PRP – prefixed particle of purpose lām ; V – 3rd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; اللام لام التعليل ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `لِّ` (segmen QAC PRP), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 3rd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; اللام لام التعليل ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 6:53:5](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A53%3A5%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وكذلك نصرف الآيات - 6-105#Teks ayat|Al-An'am 6:105]]
+  - Bentuk ayat: `وَلِيَقُولُوا`
+  - Makna pada ayat: dan supaya mereka berkata
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRP – prefixed particle of purpose lām ; V – 3rd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; الواو عاطفة ; اللام لام التعليل ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `لِ` (segmen QAC PRP), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRP – prefixed particle of purpose lām ; V – 3rd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; الواو عاطفة ; اللام لام التعليل ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 6:105:4](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A105%3A4%29)
 
 ## Pertanyaan terbuka
 

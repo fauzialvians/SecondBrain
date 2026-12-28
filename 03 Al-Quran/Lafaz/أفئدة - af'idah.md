@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/014 Ibrahim/ربنا إني أسكنت - 14-37#Teks ayat|Ibrahim 14:37]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/مهطعين مقنعي رءوسهم - 14-43#Teks ayat|Ibrahim 14:43]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ولتصغى إليه أفئدة - 6-113#Teks ayat|Al-An'am 6:113]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ونقلب أفئدتهم وأبصارهم - 6-110#Teks ayat|Al-An'am 6:110]]"
 cssclasses:
   - arabic-note
 ---
@@ -123,6 +124,15 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
   - Sumber: [QAC 6:113:3](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A113%3A3%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ونقلب أفئدتهم وأبصارهم - 6-110#Teks ayat|Al-An'am 6:110]]
+  - Bentuk ayat: `أَفْئِدَتَهُمْ`
+  - Makna pada ayat: hati mereka
+  - Fungsi gramatikal: N – accusative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 6:110:2](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A110%3A2%29)
 
 ## Pertanyaan terbuka
 

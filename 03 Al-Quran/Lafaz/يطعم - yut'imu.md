@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "memberi makan"
 occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/والذي هو يطعمني - 26-79#Teks ayat|Ash-Shu'ara 26:79]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل أغير الله - 6-14#Teks ayat|Al-An'am 6:14]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; PRON – 1st person singular object pronoun ; فعل مضارع والياء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 26:79:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A79%3A3%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل أغير الله - 6-14#Teks ayat|Al-An'am 6:14]]
+  - Bentuk ayat: `يُطْعِمُ`
+  - Makna pada ayat: memberi makan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 6:14:10](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A14%3A10%29)
 
 ## Pertanyaan terbuka
 

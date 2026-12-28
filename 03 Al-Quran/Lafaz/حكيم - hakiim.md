@@ -73,6 +73,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/وما جعله الله - 8-10#Teks ayat|Al-Anfal 8:10]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ويوم يحشرهم جميعا - 6-128#Teks ayat|Al-An'am 6:128]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وقالوا ما في - 6-139#Teks ayat|Al-An'am 6:139]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إن تعذبهم فإنهم - 5-118#Teks ayat|Al-Ma'idah 5:118]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو القاهر فوق - 6-18#Teks ayat|Al-An'am 6:18]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي خلق - 6-73#Teks ayat|Al-An'am 6:73]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وتلك حجتنا آتيناها - 6-83#Teks ayat|Al-An'am 6:83]]"
 cssclasses:
   - arabic-note
 ---
@@ -644,6 +648,38 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 6:139:21](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A139%3A21%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/إن تعذبهم فإنهم - 5-118#Teks ayat|Al-Ma'idah 5:118]]
+  - Bentuk ayat: `الْحَكِيمُ`
+  - Makna pada ayat: Maha Bijaksana
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 5:118:11](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A118%3A11%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وهو القاهر فوق - 6-18#Teks ayat|Al-An'am 6:18]]
+  - Bentuk ayat: `الْحَكِيمُ`
+  - Makna pada ayat: Maha Bijaksana
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 6:18:6](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A18%3A6%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي خلق - 6-73#Teks ayat|Al-An'am 6:73]]
+  - Bentuk ayat: `الْحَكِيمُ`
+  - Makna pada ayat: Maha Bijaksana
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 6:73:23](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A73%3A23%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وتلك حجتنا آتيناها - 6-83#Teks ayat|Al-An'am 6:83]]
+  - Bentuk ayat: `حَكِيمٌ`
+  - Makna pada ayat: Maha Bijaksana
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 6:83:13](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A83%3A13%29)
 
 ## Pertanyaan terbuka
 

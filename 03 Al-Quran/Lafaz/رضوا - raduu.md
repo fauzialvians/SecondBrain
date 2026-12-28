@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/ومنهم من يلمزك - 9-58#Teks ayat|At-Tawbah 9:58]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/ولو أنهم رضوا - 9-59#Teks ayat|At-Tawbah 9:59]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/رضوا بأن يكونوا - 9-87#Teks ayat|At-Tawbah 9:87]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قال الله هذا - 5-119#Teks ayat|Al-Ma'idah 5:119]]"
 cssclasses:
   - arabic-note
 ---
@@ -104,6 +105,14 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 9:87:1](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A87%3A1%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/قال الله هذا - 5-119#Teks ayat|Al-Ma'idah 5:119]]
+  - Bentuk ayat: `وَرَضُوا`
+  - Makna pada ayat: dan ridha
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 5:119:20](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A119%3A20%29)
 
 ## Pertanyaan terbuka
 

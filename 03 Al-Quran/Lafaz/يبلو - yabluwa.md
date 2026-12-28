@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ولا تكونوا كالتي - 16-92#Teks ayat|An-Nahl 16:92]]"
   - "[[03 Al-Quran/Ayat/011 Hud/وهو الذي خلق - 11-7#Teks ayat|Hud 11:7]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي جعلكم - 6-165#Teks ayat|Al-An'am 6:165]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-94#Teks ayat|Al-Ma'idah 5:94]]"
 cssclasses:
   - arabic-note
 ---
@@ -91,6 +92,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 3rd person masculine singular imperfect verb, subjunctive mood ; PRON – 2nd person masculine plural object pronoun ; اللام لام التعليل ; فعل مضارع منصوب والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 6:165:11](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A165%3A11%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-94#Teks ayat|Al-Ma'idah 5:94]]
+  - Bentuk ayat: `لَيَبْلُوَنَّكُمُ`
+  - Makna pada ayat: sungguh akan menguji kamu
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; V – 3rd person masculine singular imperfect verb ; EMPH – emphatic suffix nūn ; PRON – 2nd person masculine plural object pronoun ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `لَ` (penanda taukid), `نَّ` (penanda taukid), `كُمُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 3rd person masculine singular imperfect verb ; EMPH – emphatic suffix nūn ; PRON – 2nd person masculine plural object pronoun ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 5:94:4](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A94%3A4%29)
 
 ## Pertanyaan terbuka
 

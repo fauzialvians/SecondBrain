@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kamu bercakap-cakap"
 occurrences:
   - "[[03 Al-Quran/Ayat/019 Maryam/قال رب اجعل - 19-10#Teks ayat|Maryam 19:10]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إذ قال الله - 5-110#Teks ayat|Al-Ma'idah 5:110]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,13 @@ cssclasses:
   - Fungsi gramatikal: V – 2nd person masculine singular (form II) imperfect verb, subjunctive mood ; فعل مضارع منصوب
   - Morfologi QAC: `V – 2nd person masculine singular (form II) imperfect verb, subjunctive mood ; فعل مضارع منصوب`
   - Sumber: [QAC 19:10:9](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A10%3A9%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/إذ قال الله - 5-110#Teks ayat|Al-Ma'idah 5:110]]
+  - Bentuk ayat: `تُكَلِّمُ`
+  - Makna pada ayat: kamu berbicara
+  - Fungsi gramatikal: V – 2nd person masculine singular (form II) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 2nd person masculine singular (form II) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 5:110:16](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A110%3A16%29)
 
 ## Pertanyaan terbuka
 

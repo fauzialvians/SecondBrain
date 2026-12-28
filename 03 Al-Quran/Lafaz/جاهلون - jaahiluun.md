@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/قال يا نوح إنه - 11-46#Teks ayat|Hud 11:46]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/قال رب السجن - 12-33#Teks ayat|Yusuf 12:33]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/خذ العفو وأمر - 7-199#Teks ayat|Al-A'raf 7:199]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وإن كان كبر - 6-35#Teks ayat|Al-An'am 6:35]]"
 cssclasses:
   - arabic-note
 ---
@@ -93,6 +94,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
   - Sumber: [QAC 7:199:7](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A199%3A7%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وإن كان كبر - 6-35#Teks ayat|Al-An'am 6:35]]
+  - Bentuk ayat: `الْجَاهِلِينَ`
+  - Makna pada ayat: orang-orang yang jahil
+  - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 6:35:28](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A35%3A28%29)
 
 ## Pertanyaan terbuka
 

@@ -26,6 +26,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إلا الذين آمنوا - 26-227#Teks ayat|Ash-Shu'ara 26:227]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/وإذا تتلى عليهم - 19-73#Teks ayat|Maryam 19:73]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/ثم بعثناهم لنعلم - 18-12#Teks ayat|Al-Kahf 18:12]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل أي شيء - 6-19#Teks ayat|Al-An'am 6:19]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وكيف أخاف ما - 6-81#Teks ayat|Al-An'am 6:81]]"
 cssclasses:
   - arabic-note
 ---
@@ -218,6 +220,21 @@ cssclasses:
   - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
   - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
   - Sumber: [QAC 18:12:4](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A12%3A4%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل أي شيء - 6-19#Teks ayat|Al-An'am 6:19]]
+  - Bentuk ayat: `أَيُّ`
+  - Makna pada ayat: manakah/siapakah
+  - Fungsi gramatikal: INTG – nominative interrogative noun ; اسم استفهام مرفوع
+  - Morfologi QAC: `INTG – nominative interrogative noun ; اسم استفهام مرفوع`
+  - Sumber: [QAC 6:19:2](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A19%3A2%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وكيف أخاف ما - 6-81#Teks ayat|Al-An'am 6:81]]
+  - Bentuk ayat: `فَأَيُّ`
+  - Makna pada ayat: maka manakah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; INTG – nominative interrogative noun ; الفاء استئنافية ; اسم استفهام مرفوع
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; INTG – nominative interrogative noun ; الفاء استئنافية ; اسم استفهام مرفوع`
+  - Sumber: [QAC 6:81:16](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A81%3A16%29)
 
 ## Pertanyaan terbuka
 

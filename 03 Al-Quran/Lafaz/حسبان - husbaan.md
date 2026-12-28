@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "perhitungan"
 occurrences:
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/الشمس والقمر بحسبان - 55-5#Teks ayat|Ar-Rahman 55:5]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/فالق الإصباح وجعل - 6-96#Teks ayat|Al-An'am 6:96]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور`
   - Sumber: [QAC 55:5:3](https://corpus.quran.com/wordmorphology.jsp?location=%2855%3A5%3A3%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/فالق الإصباح وجعل - 6-96#Teks ayat|Al-An'am 6:96]]
+  - Bentuk ayat: `حُسْبَانًا ۚ`
+  - Makna pada ayat: perhitungan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 6:96:8](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A96%3A8%29)
 
 ## Pertanyaan terbuka
 

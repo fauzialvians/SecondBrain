@@ -16,6 +16,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/وإذا أنزلت سورة - 9-86#Teks ayat|At-Tawbah 9:86]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وكذلك جعلنا لكل - 6-112#Teks ayat|Al-An'am 6:112]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وكذلك زين لكثير - 6-137#Teks ayat|Al-An'am 6:137]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وذر الذين اتخذوا - 6-70#Teks ayat|Al-An'am 6:70]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وما قدروا الله - 6-91#Teks ayat|Al-An'am 6:91]]"
 cssclasses:
   - arabic-note
 ---
@@ -142,6 +144,23 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular imperative verb ; PRON – 3rd person masculine plural object pronoun ; الفاء استئنافية ; فعل أمر و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 6:137:18](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A137%3A18%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وذر الذين اتخذوا - 6-70#Teks ayat|Al-An'am 6:70]]
+  - Bentuk ayat: `وَذَرِ`
+  - Makna pada ayat: dan tinggalkanlah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine singular imperative verb ; الواو استئنافية ; فعل أمر
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular imperative verb ; الواو استئنافية ; فعل أمر`
+  - Sumber: [QAC 6:70:1](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A70%3A1%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وما قدروا الله - 6-91#Teks ayat|Al-An'am 6:91]]
+  - Bentuk ayat: `ذَرْهُمْ`
+  - Makna pada ayat: biarkanlah mereka
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; PRON – 3rd person masculine plural object pronoun ; فعل أمر و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; PRON – 3rd person masculine plural object pronoun ; فعل أمر و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 6:91:41](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A91%3A41%29)
 
 ## Pertanyaan terbuka
 

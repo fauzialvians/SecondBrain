@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/قل سيروا في - 27-69#Teks ayat|An-Naml 27:69]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/قل سيروا في - 29-20#Teks ayat|Al-Ankabut 29:20]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ولقد بعثنا في - 16-36#Teks ayat|An-Nahl 16:36]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل سيروا في - 6-11#Teks ayat|Al-An'am 6:11]]"
 cssclasses:
   - arabic-note
 ---
@@ -76,6 +77,14 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 16:36:21](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A36%3A21%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل سيروا في - 6-11#Teks ayat|Al-An'am 6:11]]
+  - Bentuk ayat: `سِيرُوا`
+  - Makna pada ayat: berjalanlah kamu
+  - Fungsi gramatikal: V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 6:11:2](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A11%3A2%29)
 
 ## Pertanyaan terbuka
 

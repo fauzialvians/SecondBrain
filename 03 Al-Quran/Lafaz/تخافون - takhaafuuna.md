@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/048 Al-Fath/لقد صدق الله - 48-27#Teks ayat|Al-Fath 48:27]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/ضرب لكم مثلا - 30-28#Teks ayat|Ar-Rum 30:28]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/واذكروا إذ أنتم - 8-26#Teks ayat|Al-Anfal 8:26]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وكيف أخاف ما - 6-81#Teks ayat|Al-An'am 6:81]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 8:26:8](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A26%3A8%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وكيف أخاف ما - 6-81#Teks ayat|Al-An'am 6:81]]
+  - Bentuk ayat: `تَخَافُونَ`
+  - Makna pada ayat: kamu takut
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 6:81:6](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A81%3A6%29)
 
 ## Pertanyaan terbuka
 

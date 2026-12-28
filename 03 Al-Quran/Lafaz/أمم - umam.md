@@ -15,6 +15,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وقطعناهم اثنتي عشرة - 7-160#Teks ayat|Al-A'raf 7:160]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وقطعناهم في الأرض - 7-168#Teks ayat|Al-A'raf 7:168]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال ادخلوا في - 7-38#Teks ayat|Al-A'raf 7:38]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وما من دابة - 6-38#Teks ayat|Al-An'am 6:38]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ولقد أرسلنا إلى - 6-42#Teks ayat|Al-An'am 6:42]]"
 cssclasses:
   - arabic-note
 ---
@@ -130,6 +132,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive feminine plural indefinite noun ; اسم مجرور`
   - Sumber: [QAC 7:38:4](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A38%3A4%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وما من دابة - 6-38#Teks ayat|Al-An'am 6:38]]
+  - Bentuk ayat: `أُمَمٌ`
+  - Makna pada ayat: umat-umat
+  - Fungsi gramatikal: N – nominative feminine plural indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative feminine plural indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 6:38:11](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A38%3A11%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ولقد أرسلنا إلى - 6-42#Teks ayat|Al-An'am 6:42]]
+  - Bentuk ayat: `أُمَمٍ`
+  - Makna pada ayat: umat-umat
+  - Fungsi gramatikal: N – genitive feminine plural indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine plural indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 6:42:4](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A42%3A4%29)
 
 ## Pertanyaan terbuka
 

@@ -73,6 +73,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ولا تقربوا مال - 6-152#Teks ayat|Al-An'am 6:152]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/إن الذين كذبوا - 7-40#Teks ayat|Al-A'raf 7:40]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإن كان طائفة - 7-87#Teks ayat|Al-A'raf 7:87]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وإذا رأيت الذين - 6-68#Teks ayat|Al-An'am 6:68]]"
 cssclasses:
   - arabic-note
 ---
@@ -575,6 +576,13 @@ cssclasses:
   - Fungsi gramatikal: P – preposition ; حرف جر
   - Morfologi QAC: `P – preposition ; حرف جر`
   - Sumber: [QAC 7:87:13](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A87%3A13%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وإذا رأيت الذين - 6-68#Teks ayat|Al-An'am 6:68]]
+  - Bentuk ayat: `حَتَّىٰ`
+  - Makna pada ayat: sehingga
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 6:68:9](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A68%3A9%29)
 
 ## Pertanyaan terbuka
 

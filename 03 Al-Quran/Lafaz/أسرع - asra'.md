@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "lebih cepat"
 occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/وإذا أذقنا الناس - 10-21#Teks ayat|Yunus 10:21]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ثم ردوا إلى - 6-62#Teks ayat|Al-An'am 6:62]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
   - Sumber: [QAC 10:21:16](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A21%3A16%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ثم ردوا إلى - 6-62#Teks ayat|Al-An'am 6:62]]
+  - Bentuk ayat: `أَسْرَعُ`
+  - Makna pada ayat: paling cepat
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 6:62:11](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A62%3A11%29)
 
 ## Pertanyaan terbuka
 

@@ -33,6 +33,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/014 Ibrahim/ربنا اغفر لي - 14-41#Teks ayat|Ibrahim 14:41]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/ليجزي الله كل - 14-51#Teks ayat|Ibrahim 14:51]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/هو الذي جعل - 10-5#Teks ayat|Yunus 10:5]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ولا تطرد الذين - 6-52#Teks ayat|Al-An'am 6:52]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وما على الذين - 6-69#Teks ayat|Al-An'am 6:69]]"
 cssclasses:
   - arabic-note
 ---
@@ -299,6 +301,33 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine (form III) verbal noun ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 10:5:13](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A5%3A13%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ولا تطرد الذين - 6-52#Teks ayat|Al-An'am 6:52]]
+  - Bentuk ayat: `حِسَابِهِم`
+  - Makna pada ayat: perhitungan mereka
+  - Fungsi gramatikal: N – genitive masculine (form III) verbal noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine (form III) verbal noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 6:52:13](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A52%3A13%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ولا تطرد الذين - 6-52#Teks ayat|Al-An'am 6:52]]
+  - Bentuk ayat: `حِسَابِكَ`
+  - Makna pada ayat: perhitunganmu
+  - Fungsi gramatikal: N – genitive masculine (form III) verbal noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine (form III) verbal noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 6:52:18](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A52%3A18%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وما على الذين - 6-69#Teks ayat|Al-An'am 6:69]]
+  - Bentuk ayat: `حِسَابِهِم`
+  - Makna pada ayat: perhitungan mereka
+  - Fungsi gramatikal: N – genitive masculine (form III) verbal noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine (form III) verbal noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 6:69:6](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A69%3A6%29)
 
 ## Pertanyaan terbuka
 

@@ -12,6 +12,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/019 Maryam/وأعتزلكم وما تدعون - 19-48#Teks ayat|Maryam 19:48]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/فإن توليتم فما - 10-72#Teks ayat|Yunus 10:72]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/قل يا أيها الناس - 10-104#Teks ayat|Yunus 10:104]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل أغير الله - 6-14#Teks ayat|Al-An'am 6:14]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/فلما رأى القمر - 6-77#Teks ayat|Al-An'am 6:77]]"
 cssclasses:
   - arabic-note
 ---
@@ -88,6 +90,22 @@ cssclasses:
   - Fungsi gramatikal: V – 1st person singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
   - Morfologi QAC: `V – 1st person singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
   - Sumber: [QAC 10:104:24](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A104%3A24%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل أغير الله - 6-14#Teks ayat|Al-An'am 6:14]]
+  - Bentuk ayat: `أَكُونَ`
+  - Makna pada ayat: aku ada/menjadi
+  - Fungsi gramatikal: V – 1st person singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 1st person singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 6:14:17](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A14%3A17%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/فلما رأى القمر - 6-77#Teks ayat|Al-An'am 6:77]]
+  - Bentuk ayat: `لَأَكُونَنَّ`
+  - Makna pada ayat: tentu aku menjadi/termasuk
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; V – 1st person singular imperfect verb ; EMPH – emphatic suffix nūn ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد
+  - Imbuhan: `لَ` (penanda taukid), `نَّ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 1st person singular imperfect verb ; EMPH – emphatic suffix nūn ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد`
+  - Sumber: [QAC 6:77:15](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A77%3A15%29)
 
 ## Pertanyaan terbuka
 

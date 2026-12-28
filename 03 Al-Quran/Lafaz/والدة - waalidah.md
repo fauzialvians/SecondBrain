@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "ibu"
 occurrences:
   - "[[03 Al-Quran/Ayat/019 Maryam/وبرا بوالدتي ولم - 19-32#Teks ayat|Maryam 19:32]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إذ قال الله - 5-110#Teks ayat|Al-Ma'idah 5:110]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine noun ; PRON – 1st person singular possessive pronoun ; جار ومجرور والياء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 19:32:2](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A32%3A2%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/إذ قال الله - 5-110#Teks ayat|Al-Ma'idah 5:110]]
+  - Bentuk ayat: `وَالِدَتِكَ`
+  - Makna pada ayat: ibumu
+  - Fungsi gramatikal: N – genitive feminine active participle ; PRON – 2nd person masculine singular possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine active participle ; PRON – 2nd person masculine singular possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 5:110:11](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A110%3A11%29)
 
 ## Pertanyaan terbuka
 

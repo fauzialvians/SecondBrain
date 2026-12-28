@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/وأما ثمود فهديناهم - 41-17#Teks ayat|Fussilat 41:17]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/وهديناهما الصراط المستقيم - 37-118#Teks ayat|As-Saffat 37:118]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وبرزوا لله جميعا - 14-21#Teks ayat|Ibrahim 14:21]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ومن آبائهم وذرياتهم - 6-87#Teks ayat|Al-An'am 6:87]]"
 cssclasses:
   - arabic-note
 ---
@@ -73,6 +74,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 1st person plural perfect verb ; PRON – subject pronoun ; PRON – 2nd person masculine plural object pronoun ; اللام لام التوكيد ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 14:21:25](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A21%3A25%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ومن آبائهم وذرياتهم - 6-87#Teks ayat|Al-An'am 6:87]]
+  - Bentuk ayat: `وَهَدَيْنَاهُمْ`
+  - Makna pada ayat: dan Kami beri petunjuk mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person plural perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 6:87:6](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A87%3A6%29)
 
 ## Pertanyaan terbuka
 

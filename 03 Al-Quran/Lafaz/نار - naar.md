@@ -107,6 +107,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ونادى أصحاب الجنة - 7-44#Teks ayat|Al-A'raf 7:44]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإذا صرفت أبصارهم - 7-47#Teks ayat|Al-A'raf 7:47]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ونادى أصحاب النار - 7-50#Teks ayat|Al-A'raf 7:50]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ولو ترى إذ - 6-27#Teks ayat|Al-An'am 6:27]]"
 cssclasses:
   - arabic-note
 ---
@@ -996,6 +997,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
   - Sumber: [QAC 7:50:3](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A50%3A3%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ولو ترى إذ - 6-27#Teks ayat|Al-An'am 6:27]]
+  - Bentuk ayat: `النَّارِ`
+  - Makna pada ayat: neraka
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 6:27:6](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A27%3A6%29)
 
 ## Pertanyaan terbuka
 

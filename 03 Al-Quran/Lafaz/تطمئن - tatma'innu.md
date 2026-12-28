@@ -7,6 +7,7 @@ meaning: "menjadi tenteram"
 occurrences:
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/الذين آمنوا وتطمئن - 13-28#Teks ayat|Ar-Ra'd 13:28]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/وما جعله الله - 8-10#Teks ayat|Al-Anfal 8:10]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قالوا نريد أن - 5-113#Teks ayat|Al-Ma'idah 5:113]]"
 cssclasses:
   - arabic-note
 ---
@@ -56,6 +57,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `لِ` (segmen QAC PRP)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRP – prefixed particle of purpose lām ; V – 3rd person feminine singular (form XII) imperfect verb, subjunctive mood ; الواو عاطفة ; اللام لام التعليل ; فعل مضارع منصوب`
   - Sumber: [QAC 8:10:6](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A10%3A6%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/قالوا نريد أن - 5-113#Teks ayat|Al-Ma'idah 5:113]]
+  - Bentuk ayat: `وَتَطْمَئِنَّ`
+  - Makna pada ayat: dan menentramkan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person feminine singular (form XII) imperfect verb, subjunctive mood ; الواو عاطفة ; فعل مضارع منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person feminine singular (form XII) imperfect verb, subjunctive mood ; الواو عاطفة ; فعل مضارع منصوب`
+  - Sumber: [QAC 5:113:6](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A113%3A6%29)
 
 ## Pertanyaan terbuka
 

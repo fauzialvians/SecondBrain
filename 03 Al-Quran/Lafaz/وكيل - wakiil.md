@@ -3,7 +3,7 @@ type: quran-lexeme
 lemma: "وَكِيل"
 root: "[[03 Al-Quran/Akar Kata/Referensi/وكل|وكل]]"
 part_of_speech: "isim (QAC POS N)"
-meaning: "pelindung"
+meaning: "pelindung; penanggung jawab/pemelihara"
 occurrences:
   - "[[03 Al-Quran/Ayat/073 Al-Muzzammil/رب المشرق والمغرب - 73-9#Teks ayat|Al-Muzzammil 73:9]]"
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/والذين اتخذوا من - 42-6#Teks ayat|Ash-Shuraa 42:6]]"
@@ -21,6 +21,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/قال لن أرسله - 12-66#Teks ayat|Yusuf 12:66]]"
   - "[[03 Al-Quran/Ayat/011 Hud/فلعلك تارك بعض - 11-12#Teks ayat|Hud 11:12]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/قل يا أيها الناس - 10-108#Teks ayat|Yunus 10:108]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وكذب به قومك - 6-66#Teks ayat|Al-An'am 6:66]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ذلكم الله ربكم - 6-102#Teks ayat|Al-An'am 6:102]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ولو شاء الله - 6-107#Teks ayat|Al-An'am 6:107]]"
 cssclasses:
   - arabic-note
 ---
@@ -31,7 +34,7 @@ cssclasses:
 > **Lafaz:** وَكِيل
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/وكل|وكل]]
 > **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
-> **Arti ringkas:** pelindung
+> **Arti ringkas:** pelindung; penanggung jawab/pemelihara
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -179,6 +182,32 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور`
   - Sumber: [QAC 10:108:22](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A108%3A22%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وكذب به قومك - 6-66#Teks ayat|Al-An'am 6:66]]
+  - Bentuk ayat: `بِوَكِيلٍ`
+  - Makna pada ayat: yang berkuasa
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 6:66:9](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A66%3A9%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ذلكم الله ربكم - 6-102#Teks ayat|Al-An'am 6:102]]
+  - Bentuk ayat: `وَكِيلٌ`
+  - Makna pada ayat: Pengurus
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 6:102:16](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A102%3A16%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ولو شاء الله - 6-107#Teks ayat|Al-An'am 6:107]]
+  - Bentuk ayat: `بِوَكِيلٍ`
+  - Makna pada ayat: dengan pengurus
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 6:107:13](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A107%3A13%29)
 
 ## Pertanyaan terbuka
 

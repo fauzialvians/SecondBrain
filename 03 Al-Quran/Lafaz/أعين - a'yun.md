@@ -25,6 +25,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال ألقوا فلما - 7-116#Teks ayat|Al-A'raf 7:116]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولقد ذرأنا لجهنم - 7-179#Teks ayat|Al-A'raf 7:179]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ألهم أرجل يمشون - 7-195#Teks ayat|Al-A'raf 7:195]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذا سمعوا ما - 5-83#Teks ayat|Al-Ma'idah 5:83]]"
 cssclasses:
   - arabic-note
 ---
@@ -231,6 +232,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative feminine plural indefinite noun → Eye ; اسم مرفوع`
   - Sumber: [QAC 7:195:12](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A195%3A12%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذا سمعوا ما - 5-83#Teks ayat|Al-Ma'idah 5:83]]
+  - Bentuk ayat: `أَعْيُنَهُمْ`
+  - Makna pada ayat: mata mereka
+  - Fungsi gramatikal: N – accusative feminine plural noun → Eye ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative feminine plural noun → Eye ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 5:83:8](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A83%3A8%29)
 
 ## Pertanyaan terbuka
 

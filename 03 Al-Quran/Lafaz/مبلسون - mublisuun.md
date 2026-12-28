@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/لا يفتر عنهم - 43-75#Teks ayat|Az-Zukhruf 43:75]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/وإن كانوا من - 30-49#Teks ayat|Ar-Rum 30:49]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/حتى إذا فتحنا - 23-77#Teks ayat|Al-Mu'minun 23:77]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/فلما نسوا ما - 6-44#Teks ayat|Al-An'am 6:44]]"
 cssclasses:
   - arabic-note
 ---
@@ -57,6 +58,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural (form IV) active participle ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural (form IV) active participle ; اسم مرفوع`
   - Sumber: [QAC 23:77:12](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A77%3A12%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/فلما نسوا ما - 6-44#Teks ayat|Al-An'am 6:44]]
+  - Bentuk ayat: `مُّبْلِسُونَ`
+  - Makna pada ayat: orang-orang yang putus asa
+  - Fungsi gramatikal: N – nominative masculine plural (form IV) active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural (form IV) active participle ; اسم مرفوع`
+  - Sumber: [QAC 6:44:20](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A44%3A20%29)
 
 ## Pertanyaan terbuka
 

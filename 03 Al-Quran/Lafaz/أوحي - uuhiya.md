@@ -13,6 +13,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/واتل ما أوحي - 18-27#Teks ayat|Al-Kahf 18:27]]"
   - "[[03 Al-Quran/Ayat/011 Hud/وأوحي إلى نوح - 11-36#Teks ayat|Hud 11:36]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قل لا أجد - 6-145#Teks ayat|Al-An'am 6:145]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل أي شيء - 6-19#Teks ayat|Al-An'am 6:19]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ومن أظلم ممن - 6-93#Teks ayat|Al-An'am 6:93]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/اتبع ما أوحي - 6-106#Teks ayat|Al-An'am 6:106]]"
 cssclasses:
   - arabic-note
 ---
@@ -97,6 +100,28 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form IV) passive perfect verb ; فعل ماض مبني للمجهول
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) passive perfect verb ; فعل ماض مبني للمجهول`
   - Sumber: [QAC 6:145:6](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A145%3A6%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل أي شيء - 6-19#Teks ayat|Al-An'am 6:19]]
+  - Bentuk ayat: `وَأُوحِيَ`
+  - Makna pada ayat: dan diwahyukan
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular (form IV) passive perfect verb ; الواو استئنافية ; فعل ماض مبني للمجهول
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular (form IV) passive perfect verb ; الواو استئنافية ; فعل ماض مبني للمجهول`
+  - Sumber: [QAC 6:19:11](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A19%3A11%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ومن أظلم ممن - 6-93#Teks ayat|Al-An'am 6:93]]
+  - Bentuk ayat: `أُوحِيَ`
+  - Makna pada ayat: telah diwahyukan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) passive perfect verb ; فعل ماض مبني للمجهول
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) passive perfect verb ; فعل ماض مبني للمجهول`
+  - Sumber: [QAC 6:93:10](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A93%3A10%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/اتبع ما أوحي - 6-106#Teks ayat|Al-An'am 6:106]]
+  - Bentuk ayat: `أُوحِيَ`
+  - Makna pada ayat: diwahyukan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) passive perfect verb ; فعل ماض مبني للمجهول
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) passive perfect verb ; فعل ماض مبني للمجهول`
+  - Sumber: [QAC 6:106:3](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A106%3A3%29)
 
 ## Pertanyaan terbuka
 

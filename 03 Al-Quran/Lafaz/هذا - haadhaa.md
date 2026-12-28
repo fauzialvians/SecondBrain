@@ -188,6 +188,16 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وهذا كتاب أنزلناه - 6-155#Teks ayat|Al-An'am 6:155]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ونزعنا ما في - 7-43#Teks ayat|Al-A'raf 7:43]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/الذين اتخذوا دينهم - 7-51#Teks ayat|Al-A'raf 7:51]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إذ قال الله - 5-110#Teks ayat|Al-Ma'idah 5:110]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قال الله هذا - 5-119#Teks ayat|Al-Ma'idah 5:119]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ولو نزلنا عليك - 6-7#Teks ayat|Al-An'am 6:7]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل أي شيء - 6-19#Teks ayat|Al-An'am 6:19]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ومنهم من يستمع - 6-25#Teks ayat|Al-An'am 6:25]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ولو ترى إذ - 6-30#Teks ayat|Al-An'am 6:30]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/فلما جن عليه - 6-76#Teks ayat|Al-An'am 6:76]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/فلما رأى القمر - 6-77#Teks ayat|Al-An'am 6:77]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/فلما رأى الشمس - 6-78#Teks ayat|Al-An'am 6:78]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وهذا كتاب أنزلناه - 6-92#Teks ayat|Al-An'am 6:92]]"
 cssclasses:
   - arabic-note
 ---
@@ -1646,6 +1656,84 @@ cssclasses:
   - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
   - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
   - Sumber: [QAC 7:51:15](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A51%3A15%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/إذ قال الله - 5-110#Teks ayat|Al-Ma'idah 5:110]]
+  - Bentuk ayat: `هَٰذَا`
+  - Makna pada ayat: ini
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 5:110:60](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A110%3A60%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/قال الله هذا - 5-119#Teks ayat|Al-Ma'idah 5:119]]
+  - Bentuk ayat: `هَٰذَا`
+  - Makna pada ayat: inilah
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 5:119:3](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A119%3A3%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ولو نزلنا عليك - 6-7#Teks ayat|Al-An'am 6:7]]
+  - Bentuk ayat: `هَٰذَا`
+  - Makna pada ayat: ini
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 6:7:13](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A7%3A13%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل أي شيء - 6-19#Teks ayat|Al-An'am 6:19]]
+  - Bentuk ayat: `هَٰذَا`
+  - Makna pada ayat: ini
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 6:19:13](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A19%3A13%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ومنهم من يستمع - 6-25#Teks ayat|Al-An'am 6:25]]
+  - Bentuk ayat: `هَٰذَا`
+  - Makna pada ayat: ini
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 6:25:29](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A25%3A29%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ولو ترى إذ - 6-30#Teks ayat|Al-An'am 6:30]]
+  - Bentuk ayat: `هَٰذَا`
+  - Makna pada ayat: ini
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 6:30:9](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A30%3A9%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/فلما جن عليه - 6-76#Teks ayat|Al-An'am 6:76]]
+  - Bentuk ayat: `هَٰذَا`
+  - Makna pada ayat: ini
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 6:76:8](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A76%3A8%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/فلما رأى القمر - 6-77#Teks ayat|Al-An'am 6:77]]
+  - Bentuk ayat: `هَٰذَا`
+  - Makna pada ayat: ini
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 6:77:6](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A77%3A6%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/فلما رأى الشمس - 6-78#Teks ayat|Al-An'am 6:78]]
+  - Bentuk ayat: `هَٰذَا`
+  - Makna pada ayat: ini
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 6:78:6](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A78%3A6%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/فلما رأى الشمس - 6-78#Teks ayat|Al-An'am 6:78]]
+  - Bentuk ayat: `هَٰذَا`
+  - Makna pada ayat: inilah
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 6:78:8](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A78%3A8%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وهذا كتاب أنزلناه - 6-92#Teks ayat|Al-An'am 6:92]]
+  - Bentuk ayat: `وَهَٰذَا`
+  - Makna pada ayat: dan ini
+  - Fungsi gramatikal: REM – prefixed resumption particle ; DEM – masculine singular demonstrative pronoun ; الواو استئنافية ; اسم اشارة
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; DEM – masculine singular demonstrative pronoun ; الواو استئنافية ; اسم اشارة`
+  - Sumber: [QAC 6:92:1](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A92%3A1%29)
 
 ## Pertanyaan terbuka
 

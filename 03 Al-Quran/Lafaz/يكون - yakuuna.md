@@ -23,6 +23,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/أولم ينظروا في - 7-185#Teks ayat|Al-A'raf 7:185]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/وقاتلوهم حتى لا - 8-39#Teks ayat|Al-Anfal 8:39]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قل لا أجد - 6-145#Teks ayat|Al-An'am 6:145]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وكذلك نري إبراهيم - 6-75#Teks ayat|Al-An'am 6:75]]"
 cssclasses:
   - arabic-note
 ---
@@ -181,6 +182,14 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
   - Sumber: [QAC 6:145:14](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A145%3A14%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وكذلك نري إبراهيم - 6-75#Teks ayat|Al-An'am 6:75]]
+  - Bentuk ayat: `وَلِيَكُونَ`
+  - Makna pada ayat: dan agar dia menjadi
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRP – prefixed particle of purpose lām ; V – 3rd person masculine singular imperfect verb, subjunctive mood ; الواو عاطفة ; اللام لام التعليل ; فعل مضارع منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `لِ` (segmen QAC PRP)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRP – prefixed particle of purpose lām ; V – 3rd person masculine singular imperfect verb, subjunctive mood ; الواو عاطفة ; اللام لام التعليل ; فعل مضارع منصوب`
+  - Sumber: [QAC 6:75:7](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A75%3A7%29)
 
 ## Pertanyaan terbuka
 

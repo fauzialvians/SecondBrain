@@ -43,6 +43,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/فاستقم كما أمرت - 11-112#Teks ayat|Hud 11:112]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/إن الذين آمنوا - 8-72#Teks ayat|Al-Anfal 8:72]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/وقاتلوهم حتى لا - 8-39#Teks ayat|Al-Anfal 8:39]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل لا أقول - 6-50#Teks ayat|Al-An'am 6:50]]"
 cssclasses:
   - arabic-note
 ---
@@ -374,6 +375,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 8:39:16](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A39%3A16%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل لا أقول - 6-50#Teks ayat|Al-An'am 6:50]]
+  - Bentuk ayat: `وَالْبَصِيرُ ۚ`
+  - Makna pada ayat: dan orang yang melihat
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine singular noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine singular noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 6:50:26](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A50%3A26%29)
 
 ## Pertanyaan terbuka
 

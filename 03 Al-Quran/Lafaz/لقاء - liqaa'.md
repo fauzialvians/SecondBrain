@@ -28,6 +28,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/يا معشر الجن والإنس - 6-130#Teks ayat|Al-An'am 6:130]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ثم آتينا موسى - 6-154#Teks ayat|Al-An'am 6:154]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/الذين اتخذوا دينهم - 7-51#Teks ayat|Al-A'raf 7:51]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قد خسر الذين - 6-31#Teks ayat|Al-An'am 6:31]]"
 cssclasses:
   - arabic-note
 ---
@@ -237,6 +238,14 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine (form III) verbal noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine (form III) verbal noun ; اسم منصوب`
   - Sumber: [QAC 7:51:13](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A51%3A13%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قد خسر الذين - 6-31#Teks ayat|Al-An'am 6:31]]
+  - Bentuk ayat: `بِلِقَاءِ`
+  - Makna pada ayat: dengan pertemuan (Kemenag; gloss Quran.com pada token ini tidak sesuai)
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine (form III) verbal noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine (form III) verbal noun ; جار ومجرور`
+  - Sumber: [QAC 6:31:5](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A31%3A5%29)
 
 ## Pertanyaan terbuka
 

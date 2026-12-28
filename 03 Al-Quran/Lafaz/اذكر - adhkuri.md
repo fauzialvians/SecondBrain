@@ -20,6 +20,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/إلا أن يشاء - 18-24#Teks ayat|Al-Kahf 18:24]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/وقال للذي ظن - 12-42#Teks ayat|Yusuf 12:42]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/واذكر ربك في - 7-205#Teks ayat|Al-A'raf 7:205]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إذ قال الله - 5-110#Teks ayat|Al-Ma'idah 5:110]]"
 cssclasses:
   - arabic-note
 ---
@@ -168,6 +169,13 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; الواو عاطفة ; فعل أمر`
   - Sumber: [QAC 7:205:1](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A205%3A1%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/إذ قال الله - 5-110#Teks ayat|Al-Ma'idah 5:110]]
+  - Bentuk ayat: `اذْكُرْ`
+  - Makna pada ayat: ingatlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 5:110:7](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A110%3A7%29)
 
 ## Pertanyaan terbuka
 

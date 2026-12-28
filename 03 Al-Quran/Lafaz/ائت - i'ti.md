@@ -3,7 +3,7 @@ type: quran-lexeme
 lemma: "ائْتِ"
 root: "[[03 Al-Quran/Akar Kata/Referensi/أتي|أتي]]"
 part_of_speech: "fiil (QAC POS V)"
-meaning: "datangkanlah"
+meaning: "datangkanlah; ikutilah"
 occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/قالوا أجئتنا لتأفكنا - 46-22#Teks ayat|Al-Ahqaf 46:22]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/أئنكم لتأتون الرجال - 29-29#Teks ayat|Al-Ankabut 29:29]]"
@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/وإذ قالوا اللهم - 8-32#Teks ayat|Al-Anfal 8:32]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قالوا أجئتنا لنعبد - 7-70#Teks ayat|Al-A'raf 7:70]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فعقروا الناقة وعتوا - 7-77#Teks ayat|Al-A'raf 7:77]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل أندعو من - 6-71#Teks ayat|Al-An'am 6:71]]"
 cssclasses:
   - arabic-note
 ---
@@ -26,7 +27,7 @@ cssclasses:
 > **Lafaz:** ائْتِ
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/أتي|أتي]]
 > **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
-> **Arti ringkas:** datangkanlah
+> **Arti ringkas:** datangkanlah; ikutilah
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -135,6 +136,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; PRON – 1st person plural object pronoun ; فعل أمر و«نا» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 7:77:9](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A77%3A9%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل أندعو من - 6-71#Teks ayat|Al-An'am 6:71]]
+  - Bentuk ayat: `ائْتِنَا ۗ`
+  - Makna pada ayat: marilah ikuti kami
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; PRON – 1st person plural object pronoun ; فعل أمر و«نا» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; PRON – 1st person plural object pronoun ; فعل أمر و«نا» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 6:71:29](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A71%3A29%29)
 
 ## Pertanyaan terbuka
 

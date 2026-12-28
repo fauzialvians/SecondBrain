@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "yang buruk"
 occurrences:
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/ليميز الله الخبيث - 8-37#Teks ayat|Al-Anfal 8:37]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قل لا يستوي - 5-100#Teks ayat|Al-Ma'idah 5:100]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine singular noun ; اسم منصوب`
   - Sumber: [QAC 8:37:7](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A37%3A7%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/قل لا يستوي - 5-100#Teks ayat|Al-Ma'idah 5:100]]
+  - Bentuk ayat: `الْخَبِيثُ`
+  - Makna pada ayat: yang buruk
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 5:100:4](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A100%3A4%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/قل لا يستوي - 5-100#Teks ayat|Al-Ma'idah 5:100]]
+  - Bentuk ayat: `الْخَبِيثِ ۚ`
+  - Makna pada ayat: yang buruk
+  - Fungsi gramatikal: N – genitive masculine singular noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine singular noun ; اسم مجرور`
+  - Sumber: [QAC 5:100:9](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A100%3A9%29)
 
 ## Pertanyaan terbuka
 

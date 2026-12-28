@@ -49,6 +49,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وكذلك زين لكثير - 6-137#Teks ayat|Al-An'am 6:137]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/سيقول الذين أشركوا - 6-148#Teks ayat|Al-An'am 6:148]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قل فلله الحجة - 6-149#Teks ayat|Al-An'am 6:149]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وإن كان كبر - 6-35#Teks ayat|Al-An'am 6:35]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/بل إياه تدعون - 6-41#Teks ayat|Al-An'am 6:41]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ولو شاء الله - 6-107#Teks ayat|Al-An'am 6:107]]"
 cssclasses:
   - arabic-note
 ---
@@ -391,6 +394,27 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 6:149:6](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A149%3A6%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وإن كان كبر - 6-35#Teks ayat|Al-An'am 6:35]]
+  - Bentuk ayat: `شَاءَ`
+  - Makna pada ayat: menghendaki
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 6:35:20](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A35%3A20%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/بل إياه تدعون - 6-41#Teks ayat|Al-An'am 6:41]]
+  - Bentuk ayat: `شَاءَ`
+  - Makna pada ayat: Dia menghendaki
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 6:41:9](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A41%3A9%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ولو شاء الله - 6-107#Teks ayat|Al-An'am 6:107]]
+  - Bentuk ayat: `شَاءَ`
+  - Makna pada ayat: menghendaki
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 6:107:2](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A107%3A2%29)
 
 ## Pertanyaan terbuka
 

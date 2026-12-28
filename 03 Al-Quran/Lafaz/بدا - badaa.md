@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/ولو أن للذين - 39-47#Teks ayat|Az-Zumar 39:47]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/وبدا لهم سيئات - 39-48#Teks ayat|Az-Zumar 39:48]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/ثم بدا لهم - 12-35#Teks ayat|Yusuf 12:35]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/بل بدا لهم - 6-28#Teks ayat|Al-An'am 6:28]]"
 cssclasses:
   - arabic-note
 ---
@@ -76,6 +77,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 12:35:2](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A35%3A2%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/بل بدا لهم - 6-28#Teks ayat|Al-An'am 6:28]]
+  - Bentuk ayat: `بَدَا`
+  - Makna pada ayat: telah nyata
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 6:28:2](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A28%3A2%29)
 
 ## Pertanyaan terbuka
 

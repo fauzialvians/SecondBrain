@@ -49,6 +49,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وقطعناهم اثنتي عشرة - 7-160#Teks ayat|Al-A'raf 7:160]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال ادخلوا في - 7-38#Teks ayat|Al-A'raf 7:38]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فتولى عنهم وقال - 7-79#Teks ayat|Al-A'raf 7:79]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لا يؤاخذكم الله - 5-89#Teks ayat|Al-Ma'idah 5:89]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/فلولا إذ جاءهم - 6-43#Teks ayat|Al-An'am 6:43]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وما على الذين - 6-69#Teks ayat|Al-An'am 6:69]]"
 cssclasses:
   - arabic-note
 ---
@@ -425,6 +428,30 @@ cssclasses:
   - Imbuhan: `وَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; AMD – amendment particle ; الواو استئنافية ; حرف استدراك`
   - Sumber: [QAC 7:79:11](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A79%3A11%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/لا يؤاخذكم الله - 5-89#Teks ayat|Al-Ma'idah 5:89]]
+  - Bentuk ayat: `وَلَٰكِن`
+  - Makna pada ayat: tetapi
+  - Fungsi gramatikal: REM – prefixed resumption particle ; AMD – amendment particle ; الواو استئنافية ; حرف استدراك
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; AMD – amendment particle ; الواو استئنافية ; حرف استدراك`
+  - Sumber: [QAC 5:89:7](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A89%3A7%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/فلولا إذ جاءهم - 6-43#Teks ayat|Al-An'am 6:43]]
+  - Bentuk ayat: `وَلَٰكِن`
+  - Makna pada ayat: akan tetapi
+  - Fungsi gramatikal: REM – prefixed resumption particle ; AMD – amendment particle ; الواو استئنافية ; حرف استدراك
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; AMD – amendment particle ; الواو استئنافية ; حرف استدراك`
+  - Sumber: [QAC 6:43:6](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A43%3A6%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وما على الذين - 6-69#Teks ayat|Al-An'am 6:69]]
+  - Bentuk ayat: `وَلَٰكِن`
+  - Makna pada ayat: akan tetapi
+  - Fungsi gramatikal: REM – prefixed resumption particle ; AMD – amendment particle ; الواو استئنافية ; حرف استدراك
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; AMD – amendment particle ; الواو استئنافية ; حرف استدراك`
+  - Sumber: [QAC 6:69:9](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A69%3A9%29)
 
 ## Pertanyaan terbuka
 

@@ -164,6 +164,13 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وبينهما حجاب وعلى - 7-46#Teks ayat|Al-A'raf 7:46]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وهو الذي يرسل - 7-57#Teks ayat|Al-A'raf 7:57]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإن كان طائفة - 7-87#Teks ayat|Al-A'raf 7:87]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إنما يريد الشيطان - 5-91#Teks ayat|Al-Ma'idah 5:91]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-106#Teks ayat|Al-Ma'idah 5:106]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل أي شيء - 6-19#Teks ayat|Al-An'am 6:19]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وكذلك فتنا بعضهم - 6-53#Teks ayat|Al-An'am 6:53]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل لو أن - 6-58#Teks ayat|Al-An'am 6:58]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وهذا كتاب أنزلناه - 6-92#Teks ayat|Al-An'am 6:92]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ولقد جئتمونا فرادى - 6-94#Teks ayat|Al-An'am 6:94]]"
 cssclasses:
   - arabic-note
 ---
@@ -1818,6 +1825,85 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `LOC – accusative location adverb ; PRON – 1st person plural possessive pronoun ; ظرف مكان منصوب و«نا» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 7:87:16](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A87%3A16%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/إنما يريد الشيطان - 5-91#Teks ayat|Al-Ma'idah 5:91]]
+  - Bentuk ayat: `بَيْنَكُمُ`
+  - Makna pada ayat: diantara kamu
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 2nd person masculine plural possessive pronoun ; ظرف مكان منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 2nd person masculine plural possessive pronoun ; ظرف مكان منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 5:91:6](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A91%3A6%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-106#Teks ayat|Al-Ma'idah 5:106]]
+  - Bentuk ayat: `بَيْنِكُمْ`
+  - Makna pada ayat: diantara kamu
+  - Fungsi gramatikal: N – genitive noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 5:106:5](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A106%3A5%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل أي شيء - 6-19#Teks ayat|Al-An'am 6:19]]
+  - Bentuk ayat: `بَيْنِي`
+  - Makna pada ayat: antara aku
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 1st person singular possessive pronoun ; ظرف مكان منصوب والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 1st person singular possessive pronoun ; ظرف مكان منصوب والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 6:19:9](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A19%3A9%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل أي شيء - 6-19#Teks ayat|Al-An'am 6:19]]
+  - Bentuk ayat: `وَبَيْنَكُمْ ۚ`
+  - Makna pada ayat: dan antara kamu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; LOC – accusative location adverb ; PRON – 2nd person masculine plural possessive pronoun ; الواو عاطفة ; ظرف مكان منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; LOC – accusative location adverb ; PRON – 2nd person masculine plural possessive pronoun ; الواو عاطفة ; ظرف مكان منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 6:19:10](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A19%3A10%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وكذلك فتنا بعضهم - 6-53#Teks ayat|Al-An'am 6:53]]
+  - Bentuk ayat: `بَيْنِنَا ۗ`
+  - Makna pada ayat: antara kita
+  - Fungsi gramatikal: N – genitive noun ; PRON – 1st person plural possessive pronoun ; اسم مجرور و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 1st person plural possessive pronoun ; اسم مجرور و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 6:53:11](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A53%3A11%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل لو أن - 6-58#Teks ayat|Al-An'am 6:58]]
+  - Bentuk ayat: `بَيْنِي`
+  - Makna pada ayat: di antaraku
+  - Fungsi gramatikal: LOC – location adverb ; PRON – 1st person singular possessive pronoun ; ظرف مكان والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – location adverb ; PRON – 1st person singular possessive pronoun ; ظرف مكان والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 6:58:10](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A58%3A10%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل لو أن - 6-58#Teks ayat|Al-An'am 6:58]]
+  - Bentuk ayat: `وَبَيْنَكُمْ ۗ`
+  - Makna pada ayat: dan antara kamu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; LOC – accusative location adverb ; PRON – 2nd person masculine plural possessive pronoun ; الواو عاطفة ; ظرف مكان منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; LOC – accusative location adverb ; PRON – 2nd person masculine plural possessive pronoun ; الواو عاطفة ; ظرف مكان منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 6:58:11](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A58%3A11%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وهذا كتاب أنزلناه - 6-92#Teks ayat|Al-An'am 6:92]]
+  - Bentuk ayat: `بَيْنَ`
+  - Makna pada ayat: antara
+  - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 6:92:7](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A92%3A7%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ولقد جئتمونا فرادى - 6-94#Teks ayat|Al-An'am 6:94]]
+  - Bentuk ayat: `بَيْنَكُمْ`
+  - Makna pada ayat: antara kamu
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 2nd person masculine plural possessive pronoun ; ظرف مكان منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 2nd person masculine plural possessive pronoun ; ظرف مكان منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 6:94:24](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A94%3A24%29)
 
 ## Pertanyaan terbuka
 

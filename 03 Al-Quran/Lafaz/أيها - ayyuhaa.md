@@ -102,6 +102,13 @@ occurrences:
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/يا أيها الذين آمنوا - 8-24#Teks ayat|Al-Anfal 8:24]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/يا أيها الذين آمنوا - 8-27#Teks ayat|Al-Anfal 8:27]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/يا أيها الذين آمنوا - 8-29#Teks ayat|Al-Anfal 8:29]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-87#Teks ayat|Al-Ma'idah 5:87]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-90#Teks ayat|Al-Ma'idah 5:90]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-94#Teks ayat|Al-Ma'idah 5:94]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-95#Teks ayat|Al-Ma'idah 5:95]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-101#Teks ayat|Al-Ma'idah 5:101]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-105#Teks ayat|Al-Ma'idah 5:105]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-106#Teks ayat|Al-Ma'idah 5:106]]"
 cssclasses:
   - arabic-note
 ---
@@ -899,6 +906,62 @@ cssclasses:
   - Imbuhan: `يَا` (segmen QAC VOC)
   - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – nominative noun ; أداة نداء ; اسم مرفوع`
   - Sumber: [QAC 8:29:1](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A29%3A1%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-87#Teks ayat|Al-Ma'idah 5:87]]
+  - Bentuk ayat: `يَا أَيُّهَا`
+  - Makna pada ayat: wahai
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – nominative noun ; أداة نداء ; اسم مرفوع
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – nominative noun ; أداة نداء ; اسم مرفوع`
+  - Sumber: [QAC 5:87:1](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A87%3A1%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-90#Teks ayat|Al-Ma'idah 5:90]]
+  - Bentuk ayat: `يَا أَيُّهَا`
+  - Makna pada ayat: wahai
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – nominative noun ; أداة نداء ; اسم مرفوع
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – nominative noun ; أداة نداء ; اسم مرفوع`
+  - Sumber: [QAC 5:90:1](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A90%3A1%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-94#Teks ayat|Al-Ma'idah 5:94]]
+  - Bentuk ayat: `يَا أَيُّهَا`
+  - Makna pada ayat: wahai
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – nominative noun ; أداة نداء ; اسم مرفوع
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – nominative noun ; أداة نداء ; اسم مرفوع`
+  - Sumber: [QAC 5:94:1](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A94%3A1%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-95#Teks ayat|Al-Ma'idah 5:95]]
+  - Bentuk ayat: `يَا أَيُّهَا`
+  - Makna pada ayat: wahai
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – nominative noun ; أداة نداء ; اسم مرفوع
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – nominative noun ; أداة نداء ; اسم مرفوع`
+  - Sumber: [QAC 5:95:1](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A95%3A1%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-101#Teks ayat|Al-Ma'idah 5:101]]
+  - Bentuk ayat: `يَا أَيُّهَا`
+  - Makna pada ayat: wahai
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – nominative noun ; أداة نداء ; اسم مرفوع
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – nominative noun ; أداة نداء ; اسم مرفوع`
+  - Sumber: [QAC 5:101:1](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A101%3A1%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-105#Teks ayat|Al-Ma'idah 5:105]]
+  - Bentuk ayat: `يَا أَيُّهَا`
+  - Makna pada ayat: wahai
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – nominative noun ; أداة نداء ; اسم مرفوع
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – nominative noun ; أداة نداء ; اسم مرفوع`
+  - Sumber: [QAC 5:105:1](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A105%3A1%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-106#Teks ayat|Al-Ma'idah 5:106]]
+  - Bentuk ayat: `يَا أَيُّهَا`
+  - Makna pada ayat: wahai
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – nominative noun ; أداة نداء ; اسم مرفوع
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – nominative noun ; أداة نداء ; اسم مرفوع`
+  - Sumber: [QAC 5:106:1](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A106%3A1%29)
 
 ## Pertanyaan terbuka
 

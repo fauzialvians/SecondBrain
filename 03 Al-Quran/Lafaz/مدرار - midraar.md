@@ -7,6 +7,7 @@ meaning: "lebat"
 occurrences:
   - "[[03 Al-Quran/Ayat/071 Nuh/يرسل السماء عليكم - 71-11#Teks ayat|Nuh 71:11]]"
   - "[[03 Al-Quran/Ayat/011 Hud/ويا قوم استغفروا ربكم - 11-52#Teks ayat|Hud 11:52]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ألم يروا كم - 6-6#Teks ayat|Al-An'am 6:6]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 11:52:10](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A52%3A10%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ألم يروا كم - 6-6#Teks ayat|Al-An'am 6:6]]
+  - Bentuk ayat: `مِّدْرَارًا`
+  - Makna pada ayat: lebat
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 6:6:19](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A6%3A19%29)
 
 ## Pertanyaan terbuka
 

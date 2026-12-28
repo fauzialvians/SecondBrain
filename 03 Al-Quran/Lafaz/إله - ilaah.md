@@ -83,6 +83,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإلى عاد أخاهم - 7-65#Teks ayat|Al-A'raf 7:65]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإلى ثمود أخاهم - 7-73#Teks ayat|Al-A'raf 7:73]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإلى مدين أخاهم - 7-85#Teks ayat|Al-A'raf 7:85]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل أي شيء - 6-19#Teks ayat|Al-An'am 6:19]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل أرأيتم إن - 6-46#Teks ayat|Al-An'am 6:46]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ذلكم الله ربكم - 6-102#Teks ayat|Al-An'am 6:102]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/اتبع ما أوحي - 6-106#Teks ayat|Al-An'am 6:106]]"
 cssclasses:
   - arabic-note
 ---
@@ -824,6 +828,36 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine singular indefinite noun ; اسم مجرور`
   - Sumber: [QAC 7:85:12](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A85%3A12%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل أي شيء - 6-19#Teks ayat|Al-An'am 6:19]]
+  - Bentuk ayat: `إِلَٰهٌ`
+  - Makna pada ayat: Tuhan
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 6:19:32](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A19%3A32%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل أرأيتم إن - 6-46#Teks ayat|Al-An'am 6:46]]
+  - Bentuk ayat: `إِلَٰهٌ`
+  - Makna pada ayat: tuhan
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 6:46:12](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A46%3A12%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ذلكم الله ربكم - 6-102#Teks ayat|Al-An'am 6:102]]
+  - Bentuk ayat: `إِلَٰهَ`
+  - Makna pada ayat: tuhan
+  - Fungsi gramatikal: N – accusative masculine singular noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine singular noun ; اسم منصوب`
+  - Sumber: [QAC 6:102:5](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A102%3A5%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/اتبع ما أوحي - 6-106#Teks ayat|Al-An'am 6:106]]
+  - Bentuk ayat: `إِلَٰهَ`
+  - Makna pada ayat: Tuhan
+  - Fungsi gramatikal: N – accusative masculine singular noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine singular noun ; اسم منصوب`
+  - Sumber: [QAC 6:106:8](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A106%3A8%29)
 
 ## Pertanyaan terbuka
 

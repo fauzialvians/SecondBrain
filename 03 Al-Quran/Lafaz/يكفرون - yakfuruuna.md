@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/كذلك أرسلناك في - 13-30#Teks ayat|Ar-Ra'd 13:30]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/إليه مرجعكم جميعا - 10-4#Teks ayat|Yunus 10:4]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/متاع في الدنيا - 10-70#Teks ayat|Yunus 10:70]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وذر الذين اتخذوا - 6-70#Teks ayat|Al-An'am 6:70]]"
 cssclasses:
   - arabic-note
 ---
@@ -103,6 +104,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 10:70:13](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A70%3A13%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وذر الذين اتخذوا - 6-70#Teks ayat|Al-An'am 6:70]]
+  - Bentuk ayat: `يَكْفُرُونَ`
+  - Makna pada ayat: mereka kafir/ingkar
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 6:70:45](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A70%3A45%29)
 
 ## Pertanyaan terbuka
 

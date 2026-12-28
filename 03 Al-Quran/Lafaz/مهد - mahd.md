@@ -3,11 +3,12 @@ type: quran-lexeme
 lemma: "مَهْد"
 root: "[[03 Al-Quran/Akar Kata/Referensi/مهد|مهد]]"
 part_of_speech: "isim (QAC POS N)"
-meaning: "tempat menetap"
+meaning: "tempat menetap; buaian"
 occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/الذي جعل لكم - 43-10#Teks ayat|Az-Zukhruf 43:10]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/فأشارت إليه قالوا - 19-29#Teks ayat|Maryam 19:29]]"
   - "[[03 Al-Quran/Ayat/020 Taha/الذي جعل لكم - 20-53#Teks ayat|Taha 20:53]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إذ قال الله - 5-110#Teks ayat|Al-Ma'idah 5:110]]"
 cssclasses:
   - arabic-note
 ---
@@ -18,7 +19,7 @@ cssclasses:
 > **Lafaz:** مَهْد
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/مهد|مهد]]
 > **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
-> **Arti ringkas:** tempat menetap
+> **Arti ringkas:** tempat menetap; buaian
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -58,6 +59,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 20:53:5](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A53%3A5%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/إذ قال الله - 5-110#Teks ayat|Al-Ma'idah 5:110]]
+  - Bentuk ayat: `الْمَهْدِ`
+  - Makna pada ayat: buaian
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 5:110:19](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A110%3A19%29)
 
 ## Pertanyaan terbuka
 

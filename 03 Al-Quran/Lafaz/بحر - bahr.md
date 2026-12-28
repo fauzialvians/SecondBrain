@@ -31,6 +31,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/وجاوزنا ببني إسرائيل - 10-90#Teks ayat|Yunus 10:90]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وجاوزنا ببني إسرائيل - 7-138#Teks ayat|Al-A'raf 7:138]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/واسألهم عن القرية - 7-163#Teks ayat|Al-A'raf 7:163]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/أحل لكم صيد - 5-96#Teks ayat|Al-Ma'idah 5:96]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وعنده مفاتح الغيب - 6-59#Teks ayat|Al-An'am 6:59]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل من ينجيكم - 6-63#Teks ayat|Al-An'am 6:63]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي جعل - 6-97#Teks ayat|Al-An'am 6:97]]"
 cssclasses:
   - arabic-note
 ---
@@ -274,6 +278,38 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 7:163:7](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A163%3A7%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/أحل لكم صيد - 5-96#Teks ayat|Al-Ma'idah 5:96]]
+  - Bentuk ayat: `الْبَحْرِ`
+  - Makna pada ayat: laut
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 5:96:4](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A96%3A4%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وعنده مفاتح الغيب - 6-59#Teks ayat|Al-An'am 6:59]]
+  - Bentuk ayat: `وَالْبَحْرِ ۚ`
+  - Makna pada ayat: dan lautan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 6:59:12](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A59%3A12%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل من ينجيكم - 6-63#Teks ayat|Al-An'am 6:63]]
+  - Bentuk ayat: `وَالْبَحْرِ`
+  - Makna pada ayat: dan laut
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 6:63:7](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A63%3A7%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي جعل - 6-97#Teks ayat|Al-An'am 6:97]]
+  - Bentuk ayat: `وَالْبَحْرِ ۗ`
+  - Makna pada ayat: dan lautan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 6:97:11](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A97%3A11%29)
 
 ## Pertanyaan terbuka
 

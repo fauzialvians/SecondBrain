@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/ذلكم بأنكم اتخذتم - 45-35#Teks ayat|Al-Jathiyah 45:35]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/يا معشر الجن والإنس - 6-130#Teks ayat|Al-An'am 6:130]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/الذين اتخذوا دينهم - 7-51#Teks ayat|Al-A'raf 7:51]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وذر الذين اتخذوا - 6-70#Teks ayat|Al-An'am 6:70]]"
 cssclasses:
   - arabic-note
 ---
@@ -72,6 +73,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person feminine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; الواو عاطفة ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 7:51:6](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A51%3A6%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وذر الذين اتخذوا - 6-70#Teks ayat|Al-An'am 6:70]]
+  - Bentuk ayat: `وَغَرَّتْهُمُ`
+  - Makna pada ayat: dan menipu mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person feminine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; الواو عاطفة ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هُمُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person feminine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; الواو عاطفة ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 6:70:7](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A70%3A7%29)
 
 ## Pertanyaan terbuka
 

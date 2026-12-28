@@ -26,6 +26,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/ويقول الذين كفروا - 13-43#Teks ayat|Ar-Ra'd 13:43]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/فكفى بالله شهيدا - 10-29#Teks ayat|Yunus 10:29]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/وإما نرينك بعض - 10-46#Teks ayat|Yunus 10:46]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ما قلت لهم - 5-117#Teks ayat|Al-Ma'idah 5:117]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل أي شيء - 6-19#Teks ayat|Al-An'am 6:19]]"
 cssclasses:
   - arabic-note
 ---
@@ -231,6 +233,30 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
   - Sumber: [QAC 10:46:12](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A46%3A12%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/ما قلت لهم - 5-117#Teks ayat|Al-Ma'idah 5:117]]
+  - Bentuk ayat: `شَهِيدًا`
+  - Makna pada ayat: menjadi saksi
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 5:117:15](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A117%3A15%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/ما قلت لهم - 5-117#Teks ayat|Al-Ma'idah 5:117]]
+  - Bentuk ayat: `شَهِيدٌ`
+  - Makna pada ayat: menjadi saksi
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 5:117:29](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A117%3A29%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل أي شيء - 6-19#Teks ayat|Al-An'am 6:19]]
+  - Bentuk ayat: `شَهِيدٌ`
+  - Makna pada ayat: menjadi saksi
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 6:19:8](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A19%3A8%29)
 
 ## Pertanyaan terbuka
 

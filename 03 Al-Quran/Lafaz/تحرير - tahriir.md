@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "pemerdekaan"
 occurrences:
   - "[[03 Al-Quran/Ayat/058 Al-Mujadila/والذين يظاهرون من - 58-3#Teks ayat|Al-Mujadila 58:3]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لا يؤاخذكم الله - 5-89#Teks ayat|Al-Ma'idah 5:89]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,13 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; N – nominative masculine (form II) verbal noun ; الفاء استئنافية ; اسم مرفوع`
   - Sumber: [QAC 58:3:9](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A3%3A9%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/لا يؤاخذكم الله - 5-89#Teks ayat|Al-Ma'idah 5:89]]
+  - Bentuk ayat: `تَحْرِيرُ`
+  - Makna pada ayat: memerdekakan
+  - Fungsi gramatikal: N – nominative masculine (form II) verbal noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine (form II) verbal noun ; اسم مرفوع`
+  - Sumber: [QAC 5:89:24](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A89%3A24%29)
 
 ## Pertanyaan terbuka
 

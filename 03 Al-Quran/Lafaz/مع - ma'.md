@@ -127,6 +127,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فكذبوه فأنجيناه والذين - 7-64#Teks ayat|Al-A'raf 7:64]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال قد وقع - 7-71#Teks ayat|Al-A'raf 7:71]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فأنجيناه والذين معه - 7-72#Teks ayat|Al-A'raf 7:72]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذا سمعوا ما - 5-83#Teks ayat|Al-Ma'idah 5:83]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وما لنا لا - 5-84#Teks ayat|Al-Ma'idah 5:84]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل أي شيء - 6-19#Teks ayat|Al-An'am 6:19]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وإذا رأيت الذين - 6-68#Teks ayat|Al-An'am 6:68]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ولقد جئتمونا فرادى - 6-94#Teks ayat|Al-An'am 6:94]]"
 cssclasses:
   - arabic-note
 ---
@@ -1202,6 +1207,43 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `LOC – accusative location adverb ; PRON – 3rd person masculine singular possessive pronoun ; ظرف مكان منصوب والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 7:72:3](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A72%3A3%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذا سمعوا ما - 5-83#Teks ayat|Al-Ma'idah 5:83]]
+  - Bentuk ayat: `مَعَ`
+  - Makna pada ayat: bersama
+  - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 5:83:20](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A83%3A20%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وما لنا لا - 5-84#Teks ayat|Al-Ma'idah 5:84]]
+  - Bentuk ayat: `مَعَ`
+  - Makna pada ayat: beserta
+  - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 5:84:14](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A84%3A14%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل أي شيء - 6-19#Teks ayat|Al-An'am 6:19]]
+  - Bentuk ayat: `مَعَ`
+  - Makna pada ayat: bersama/disamping
+  - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 6:19:22](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A19%3A22%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وإذا رأيت الذين - 6-68#Teks ayat|Al-An'am 6:68]]
+  - Bentuk ayat: `مَعَ`
+  - Makna pada ayat: bersama
+  - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 6:68:21](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A68%3A21%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ولقد جئتمونا فرادى - 6-94#Teks ayat|Al-An'am 6:94]]
+  - Bentuk ayat: `مَعَكُمْ`
+  - Makna pada ayat: besertamu
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 2nd person masculine plural possessive pronoun ; ظرف مكان منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 2nd person masculine plural possessive pronoun ; ظرف مكان منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 6:94:15](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A94%3A15%29)
 
 ## Pertanyaan terbuka
 

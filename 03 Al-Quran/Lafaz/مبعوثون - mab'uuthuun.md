@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وقالوا أإذا كنا - 17-49#Teks ayat|Al-Isra 17:49]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/ذلك جزاؤهم بأنهم - 17-98#Teks ayat|Al-Isra 17:98]]"
   - "[[03 Al-Quran/Ayat/011 Hud/وهو الذي خلق - 11-7#Teks ayat|Hud 11:7]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وقالوا إن هي - 6-29#Teks ayat|Al-An'am 6:29]]"
 cssclasses:
   - arabic-note
 ---
@@ -107,6 +108,14 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural passive participle ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural passive participle ; اسم مرفوع`
   - Sumber: [QAC 11:7:20](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A7%3A20%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وقالوا إن هي - 6-29#Teks ayat|Al-An'am 6:29]]
+  - Bentuk ayat: `بِمَبْعُوثِينَ`
+  - Makna pada ayat: orang-orang yang dibangkitkan
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine plural passive participle ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine plural passive participle ; جار ومجرور`
+  - Sumber: [QAC 6:29:9](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A29%3A9%29)
 
 ## Pertanyaan terbuka
 

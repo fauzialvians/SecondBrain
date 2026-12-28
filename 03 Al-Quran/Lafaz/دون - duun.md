@@ -124,6 +124,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فريقا هدى وفريقا - 7-30#Teks ayat|Al-A'raf 7:30]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فمن أظلم ممن - 7-37#Teks ayat|Al-A'raf 7:37]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/إنكم لتأتون الرجال - 7-81#Teks ayat|Al-A'raf 7:81]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذ قال الله - 5-116#Teks ayat|Al-Ma'idah 5:116]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وأنذر به الذين - 6-51#Teks ayat|Al-An'am 6:51]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل إني نهيت - 6-56#Teks ayat|Al-An'am 6:56]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وذر الذين اتخذوا - 6-70#Teks ayat|Al-An'am 6:70]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل أندعو من - 6-71#Teks ayat|Al-An'am 6:71]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ولا تسبوا الذين - 6-108#Teks ayat|Al-An'am 6:108]]"
 cssclasses:
   - arabic-note
 ---
@@ -1097,6 +1103,50 @@ cssclasses:
   - Fungsi gramatikal: N – genitive noun ; اسم مجرور
   - Morfologi QAC: `N – genitive noun ; اسم مجرور`
   - Sumber: [QAC 7:81:6](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A81%3A6%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذ قال الله - 5-116#Teks ayat|Al-Ma'idah 5:116]]
+  - Bentuk ayat: `دُونِ`
+  - Makna pada ayat: selain
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 5:116:14](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A116%3A14%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وأنذر به الذين - 6-51#Teks ayat|Al-An'am 6:51]]
+  - Bentuk ayat: `دُونِهِ`
+  - Makna pada ayat: selain Dia/Allah
+  - Fungsi gramatikal: N – genitive noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 6:51:12](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A51%3A12%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل إني نهيت - 6-56#Teks ayat|Al-An'am 6:56]]
+  - Bentuk ayat: `دُونِ`
+  - Makna pada ayat: selain
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 6:56:9](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A56%3A9%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وذر الذين اتخذوا - 6-70#Teks ayat|Al-An'am 6:70]]
+  - Bentuk ayat: `دُونِ`
+  - Makna pada ayat: selain
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 6:70:20](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A70%3A20%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل أندعو من - 6-71#Teks ayat|Al-An'am 6:71]]
+  - Bentuk ayat: `دُونِ`
+  - Makna pada ayat: selain
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 6:71:4](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A71%3A4%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ولا تسبوا الذين - 6-108#Teks ayat|Al-An'am 6:108]]
+  - Bentuk ayat: `دُونِ`
+  - Makna pada ayat: selain
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 6:108:6](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A108%3A6%29)
 
 ## Pertanyaan terbuka
 

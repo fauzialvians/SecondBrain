@@ -18,6 +18,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/واتقوا فتنة لا - 8-25#Teks ayat|Al-Anfal 8:25]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/واعلموا أنما أموالكم - 8-28#Teks ayat|Al-Anfal 8:28]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/وإن تولوا فاعلموا - 8-40#Teks ayat|Al-Anfal 8:40]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وأطيعوا الله وأطيعوا - 5-92#Teks ayat|Al-Ma'idah 5:92]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/اعلموا أن الله - 5-98#Teks ayat|Al-Ma'idah 5:98]]"
 cssclasses:
   - arabic-note
 ---
@@ -149,6 +151,22 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC RSLT), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `RSLT – prefixed result particle ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; الفاء واقعة في جواب الشرط ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 8:40:3](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A40%3A3%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وأطيعوا الله وأطيعوا - 5-92#Teks ayat|Al-Ma'idah 5:92]]
+  - Bentuk ayat: `فَاعْلَمُوا`
+  - Makna pada ayat: maka ketahuilah
+  - Fungsi gramatikal: RSLT – prefixed result particle ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; الفاء واقعة في جواب الشرط ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `فَ` (segmen QAC RSLT), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `RSLT – prefixed result particle ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; الفاء واقعة في جواب الشرط ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 5:92:8](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A92%3A8%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/اعلموا أن الله - 5-98#Teks ayat|Al-Ma'idah 5:98]]
+  - Bentuk ayat: `اعْلَمُوا`
+  - Makna pada ayat: ketahuilah
+  - Fungsi gramatikal: V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 5:98:1](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A98%3A1%29)
 
 ## Pertanyaan terbuka
 

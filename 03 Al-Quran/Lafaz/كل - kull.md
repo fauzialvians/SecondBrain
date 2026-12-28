@@ -279,6 +279,23 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وبينهما حجاب وعلى - 7-46#Teks ayat|Al-A'raf 7:46]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وهو الذي يرسل - 7-57#Teks ayat|Al-A'raf 7:57]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولا تقعدوا بكل - 7-86#Teks ayat|Al-A'raf 7:86]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/جعل الله الكعبة - 5-97#Teks ayat|Al-Ma'idah 5:97]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ما قلت لهم - 5-117#Teks ayat|Al-Ma'idah 5:117]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لله ملك السماوات - 5-120#Teks ayat|Al-Ma'idah 5:120]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وإن يمسسك الله - 6-17#Teks ayat|Al-An'am 6:17]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ومنهم من يستمع - 6-25#Teks ayat|Al-An'am 6:25]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/فلما نسوا ما - 6-44#Teks ayat|Al-An'am 6:44]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل الله ينجيكم - 6-64#Teks ayat|Al-An'am 6:64]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/لكل نبإ مستقر - 6-67#Teks ayat|Al-An'am 6:67]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وذر الذين اتخذوا - 6-70#Teks ayat|Al-An'am 6:70]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وحاجه قومه قال - 6-80#Teks ayat|Al-An'am 6:80]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ووهبنا له إسحاق - 6-84#Teks ayat|Al-An'am 6:84]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وزكريا ويحيى وعيسى - 6-85#Teks ayat|Al-An'am 6:85]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وإسماعيل واليسع ويونس - 6-86#Teks ayat|Al-An'am 6:86]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي أنزل - 6-99#Teks ayat|Al-An'am 6:99]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/بديع السماوات والأرض - 6-101#Teks ayat|Al-An'am 6:101]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ذلكم الله ربكم - 6-102#Teks ayat|Al-An'am 6:102]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ولا تسبوا الذين - 6-108#Teks ayat|Al-An'am 6:108]]"
 cssclasses:
   - arabic-note
 ---
@@ -2464,6 +2481,147 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
   - Sumber: [QAC 7:86:3](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A86%3A3%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/جعل الله الكعبة - 5-97#Teks ayat|Al-Ma'idah 5:97]]
+  - Bentuk ayat: `بِكُلِّ`
+  - Makna pada ayat: dengan segala
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 5:97:25](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A97%3A25%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/ما قلت لهم - 5-117#Teks ayat|Al-Ma'idah 5:117]]
+  - Bentuk ayat: `كُلِّ`
+  - Makna pada ayat: segala
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 5:117:27](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A117%3A27%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/لله ملك السماوات - 5-120#Teks ayat|Al-Ma'idah 5:120]]
+  - Bentuk ayat: `كُلِّ`
+  - Makna pada ayat: segala
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 5:120:9](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A120%3A9%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وإن يمسسك الله - 6-17#Teks ayat|Al-An'am 6:17]]
+  - Bentuk ayat: `كُلِّ`
+  - Makna pada ayat: segala
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 6:17:15](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A17%3A15%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ومنهم من يستمع - 6-25#Teks ayat|Al-An'am 6:25]]
+  - Bentuk ayat: `كُلَّ`
+  - Makna pada ayat: segala
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 6:25:16](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A25%3A16%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/فلما نسوا ما - 6-44#Teks ayat|Al-An'am 6:44]]
+  - Bentuk ayat: `كُلِّ`
+  - Makna pada ayat: segala
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 6:44:9](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A44%3A9%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل الله ينجيكم - 6-64#Teks ayat|Al-An'am 6:64]]
+  - Bentuk ayat: `كُلِّ`
+  - Makna pada ayat: segala
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 6:64:6](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A64%3A6%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/لكل نبإ مستقر - 6-67#Teks ayat|Al-An'am 6:67]]
+  - Bentuk ayat: `لِّكُلِّ`
+  - Makna pada ayat: untuk tiap-tiap
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `لِّ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 6:67:1](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A67%3A1%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وذر الذين اتخذوا - 6-70#Teks ayat|Al-An'am 6:70]]
+  - Bentuk ayat: `كُلَّ`
+  - Makna pada ayat: segala
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 6:70:27](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A70%3A27%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وحاجه قومه قال - 6-80#Teks ayat|Al-An'am 6:80]]
+  - Bentuk ayat: `كُلَّ`
+  - Makna pada ayat: segala
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 6:80:21](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A80%3A21%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ووهبنا له إسحاق - 6-84#Teks ayat|Al-An'am 6:84]]
+  - Bentuk ayat: `كُلًّا`
+  - Makna pada ayat: masing-masing
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 6:84:5](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A84%3A5%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وزكريا ويحيى وعيسى - 6-85#Teks ayat|Al-An'am 6:85]]
+  - Bentuk ayat: `كُلٌّ`
+  - Makna pada ayat: semuanya
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 6:85:5](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A85%3A5%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وإسماعيل واليسع ويونس - 6-86#Teks ayat|Al-An'am 6:86]]
+  - Bentuk ayat: `وَكُلًّا`
+  - Makna pada ayat: dan tiap-tiap mereka (Kemenag; gloss Quran.com pada token ini tidak sesuai)
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 6:86:5](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A86%3A5%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي أنزل - 6-99#Teks ayat|Al-An'am 6:99]]
+  - Bentuk ayat: `كُلِّ`
+  - Makna pada ayat: segala
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 6:99:10](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A99%3A10%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/بديع السماوات والأرض - 6-101#Teks ayat|Al-An'am 6:101]]
+  - Bentuk ayat: `كُلَّ`
+  - Makna pada ayat: segala
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 6:101:13](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A101%3A13%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/بديع السماوات والأرض - 6-101#Teks ayat|Al-An'am 6:101]]
+  - Bentuk ayat: `بِكُلِّ`
+  - Makna pada ayat: dengan segala
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 6:101:16](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A101%3A16%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ذلكم الله ربكم - 6-102#Teks ayat|Al-An'am 6:102]]
+  - Bentuk ayat: `كُلِّ`
+  - Makna pada ayat: segala
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 6:102:9](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A102%3A9%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ذلكم الله ربكم - 6-102#Teks ayat|Al-An'am 6:102]]
+  - Bentuk ayat: `كُلِّ`
+  - Makna pada ayat: segala
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 6:102:14](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A102%3A14%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ولا تسبوا الذين - 6-108#Teks ayat|Al-An'am 6:108]]
+  - Bentuk ayat: `لِكُلِّ`
+  - Makna pada ayat: bagi setiap
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 6:108:15](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A108%3A15%29)
 
 ## Pertanyaan terbuka
 

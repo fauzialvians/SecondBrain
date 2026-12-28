@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "menghilangkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/أمن يجيب المضطر - 27-62#Teks ayat|An-Naml 27:62]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/بل إياه تدعون - 6-41#Teks ayat|Al-An'am 6:41]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb ; الواو عاطفة ; فعل مضارع`
   - Sumber: [QAC 27:62:6](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A62%3A6%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/بل إياه تدعون - 6-41#Teks ayat|Al-An'am 6:41]]
+  - Bentuk ayat: `فَيَكْشِفُ`
+  - Makna pada ayat: maka Dia menghilangkan
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular imperfect verb ; الفاء عاطفة ; فعل مضارع
+  - Imbuhan: `فَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular imperfect verb ; الفاء عاطفة ; فعل مضارع`
+  - Sumber: [QAC 6:41:4](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A41%3A4%29)
 
 ## Pertanyaan terbuka
 

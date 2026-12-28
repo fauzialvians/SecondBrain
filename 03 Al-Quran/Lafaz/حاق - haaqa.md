@@ -3,7 +3,7 @@ type: quran-lexeme
 lemma: "حَاقَ"
 root: "[[03 Al-Quran/Akar Kata/Referensi/حيق|حيق]]"
 part_of_speech: "fiil (QAC POS V)"
-meaning: "meliputi"
+meaning: "meliputi; turun menimpa"
 occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ولقد مكناهم فيما - 46-26#Teks ayat|Al-Ahqaf 46:26]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وبدا لهم سيئات - 45-33#Teks ayat|Al-Jathiyah 45:33]]"
@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ولقد استهزئ برسل - 21-41#Teks ayat|Al-Anbiya 21:41]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/فأصابهم سيئات ما - 16-34#Teks ayat|An-Nahl 16:34]]"
   - "[[03 Al-Quran/Ayat/011 Hud/ولئن أخرنا عنهم - 11-8#Teks ayat|Hud 11:8]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ولقد استهزئ برسل - 6-10#Teks ayat|Al-An'am 6:10]]"
 cssclasses:
   - arabic-note
 ---
@@ -23,7 +24,7 @@ cssclasses:
 > **Lafaz:** حَاقَ
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/حيق|حيق]]
 > **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
-> **Arti ringkas:** meliputi
+> **Arti ringkas:** meliputi; turun menimpa
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -103,6 +104,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
   - Sumber: [QAC 11:8:17](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A8%3A17%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ولقد استهزئ برسل - 6-10#Teks ayat|Al-An'am 6:10]]
+  - Bentuk ayat: `فَحَاقَ`
+  - Makna pada ayat: maka turunlah
+  - Fungsi gramatikal: CAUS – prefixed particle of cause ; V – 3rd person masculine singular perfect verb ; الفاء سببية ; فعل ماض
+  - Imbuhan: `فَ` (segmen QAC CAUS)
+  - Morfologi QAC: `CAUS – prefixed particle of cause ; V – 3rd person masculine singular perfect verb ; الفاء سببية ; فعل ماض`
+  - Sumber: [QAC 6:10:6](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A10%3A6%29)
 
 ## Pertanyaan terbuka
 

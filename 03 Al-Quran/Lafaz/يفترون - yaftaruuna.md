@@ -18,6 +18,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وكذلك زين لكثير - 6-137#Teks ayat|Al-An'am 6:137]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وقالوا هذه أنعام - 6-138#Teks ayat|Al-An'am 6:138]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/هل ينظرون إلا - 7-53#Teks ayat|Al-A'raf 7:53]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ما جعل الله - 5-103#Teks ayat|Al-Ma'idah 5:103]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/انظر كيف كذبوا - 6-24#Teks ayat|Al-An'am 6:24]]"
 cssclasses:
   - arabic-note
 ---
@@ -148,6 +150,22 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 7:53:38](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A53%3A38%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/ما جعل الله - 5-103#Teks ayat|Al-Ma'idah 5:103]]
+  - Bentuk ayat: `يَفْتَرُونَ`
+  - Makna pada ayat: mereka membuat-buat
+  - Fungsi gramatikal: V – 3rd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 5:103:15](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A103%3A15%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/انظر كيف كذبوا - 6-24#Teks ayat|Al-An'am 6:24]]
+  - Bentuk ayat: `يَفْتَرُونَ`
+  - Makna pada ayat: mereka ada-adakan
+  - Fungsi gramatikal: V – 3rd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 6:24:10](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A24%3A10%29)
 
 ## Pertanyaan terbuka
 

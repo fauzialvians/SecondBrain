@@ -21,6 +21,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولو أن أهل - 7-96#Teks ayat|Al-A'raf 7:96]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولقد أخذنا آل - 7-130#Teks ayat|Al-A'raf 7:130]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فلما نسوا ما - 7-165#Teks ayat|Al-A'raf 7:165]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ولقد أرسلنا إلى - 6-42#Teks ayat|Al-An'am 6:42]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/فلما نسوا ما - 6-44#Teks ayat|Al-An'am 6:44]]"
 cssclasses:
   - arabic-note
 ---
@@ -193,6 +195,24 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 7:165:11](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A165%3A11%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ولقد أرسلنا إلى - 6-42#Teks ayat|Al-An'am 6:42]]
+  - Bentuk ayat: `فَأَخَذْنَاهُم`
+  - Makna pada ayat: maka Kami siksa mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 1st person plural perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; الفاء عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (partikel penghubung prefiks), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 1st person plural perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; الفاء عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 6:42:7](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A42%3A7%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/فلما نسوا ما - 6-44#Teks ayat|Al-An'am 6:44]]
+  - Bentuk ayat: `أَخَذْنَاهُم`
+  - Makna pada ayat: Kami siksa mereka
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 6:44:16](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A44%3A16%29)
 
 ## Pertanyaan terbuka
 

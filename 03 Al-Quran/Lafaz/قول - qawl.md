@@ -76,6 +76,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فبدل الذين ظلموا - 7-162#Teks ayat|Al-A'raf 7:162]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/واذكر ربك في - 7-205#Teks ayat|Al-A'raf 7:205]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وكذلك جعلنا لكل - 6-112#Teks ayat|Al-An'am 6:112]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي خلق - 6-73#Teks ayat|Al-An'am 6:73]]"
 cssclasses:
   - arabic-note
 ---
@@ -695,6 +696,15 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine verbal noun ; اسم مجرور`
   - Sumber: [QAC 6:112:14](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A112%3A14%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي خلق - 6-73#Teks ayat|Al-An'am 6:73]]
+  - Bentuk ayat: `قَوْلُهُ`
+  - Makna pada ayat: firmanNya
+  - Fungsi gramatikal: N – nominative masculine verbal noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine verbal noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 6:73:11](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A73%3A11%29)
 
 ## Pertanyaan terbuka
 

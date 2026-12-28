@@ -434,6 +434,15 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وقالوا هذه أنعام - 6-138#Teks ayat|Al-An'am 6:138]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال الملأ الذين - 7-75#Teks ayat|Al-A'raf 7:75]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولا تقعدوا بكل - 7-86#Teks ayat|Al-A'raf 7:86]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-94#Teks ayat|Al-Ma'idah 5:94]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-105#Teks ayat|Al-Ma'idah 5:105]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل أغير الله - 6-14#Teks ayat|Al-An'am 6:14]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل أي شيء - 6-19#Teks ayat|Al-An'am 6:19]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ومنهم من يستمع - 6-25#Teks ayat|Al-An'am 6:25]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وتلك حجتنا آتيناها - 6-83#Teks ayat|Al-An'am 6:83]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ذلك هدى الله - 6-88#Teks ayat|Al-An'am 6:88]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وهذا كتاب أنزلناه - 6-92#Teks ayat|Al-An'am 6:92]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ومن أظلم ممن - 6-93#Teks ayat|Al-An'am 6:93]]"
 cssclasses:
   - arabic-note
 ---
@@ -4330,11 +4339,78 @@ cssclasses:
   - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
   - Sumber: [QAC 7:86:10](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A86%3A10%29)
 
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-94#Teks ayat|Al-Ma'idah 5:94]]
+  - Bentuk ayat: `مَن`
+  - Makna pada ayat: siapa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 5:94:14](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A94%3A14%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-105#Teks ayat|Al-Ma'idah 5:105]]
+  - Bentuk ayat: `مَّن`
+  - Makna pada ayat: orang
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 5:105:8](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A105%3A8%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل أغير الله - 6-14#Teks ayat|Al-An'am 6:14]]
+  - Bentuk ayat: `مَنْ`
+  - Makna pada ayat: orang
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 6:14:19](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A14%3A19%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل أي شيء - 6-19#Teks ayat|Al-An'am 6:19]]
+  - Bentuk ayat: `وَمَن`
+  - Makna pada ayat: dan siapa/orang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 6:19:17](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A19%3A17%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ومنهم من يستمع - 6-25#Teks ayat|Al-An'am 6:25]]
+  - Bentuk ayat: `مَّن`
+  - Makna pada ayat: orang
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 6:25:2](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A25%3A2%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وتلك حجتنا آتيناها - 6-83#Teks ayat|Al-An'am 6:83]]
+  - Bentuk ayat: `مَّن`
+  - Makna pada ayat: siapa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 6:83:9](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A83%3A9%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ذلك هدى الله - 6-88#Teks ayat|Al-An'am 6:88]]
+  - Bentuk ayat: `مَن`
+  - Makna pada ayat: siapa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 6:88:6](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A88%3A6%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وهذا كتاب أنزلناه - 6-92#Teks ayat|Al-An'am 6:92]]
+  - Bentuk ayat: `وَمَنْ`
+  - Makna pada ayat: dan orang-orang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 6:92:12](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A92%3A12%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ومن أظلم ممن - 6-93#Teks ayat|Al-An'am 6:93]]
+  - Bentuk ayat: `وَمَن`
+  - Makna pada ayat: dan orang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; INTG – interrogative noun ; الواو عاطفة ; اسم استفهام
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; INTG – interrogative noun ; الواو عاطفة ; اسم استفهام`
+  - Sumber: [QAC 6:93:16](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A93%3A16%29)
+
 ## Pertanyaan terbuka
 
 - QAC menandai `لِّمَنِ` (23:84:2) sebagai REL (mawshul), sedangkan gloss Quran.com dan terjemahan Kemenag memaknainya pertanyaan “siapakah”. Perlu dibandingkan dengan rujukan i‘rab.
 - QAC menandai `مَن` (23:88:2) sebagai REL (mawshul), sedangkan gloss Quran.com dan terjemahan Kemenag memaknainya pertanyaan “siapakah”. Perlu dibandingkan dengan rujukan i‘rab.
 - QAC menandai `مَن` (21:42:2) sebagai REL (mawshul), sedangkan gloss Quran.com dan terjemahan Kemenag memaknainya pertanyaan “siapakah”. Perlu dibandingkan dengan rujukan i‘rab.
+- QAC menandai `وَمَن` (6:93:16) sebagai kata tanya, sedangkan gloss dan terjemahan Kemenag memaknainya “dan orang (yang)”. Perlu dibandingkan dengan rujukan i‘rab.
 
 ## Tautan
 - Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

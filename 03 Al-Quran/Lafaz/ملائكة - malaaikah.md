@@ -56,6 +56,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ولو أننا نزلنا - 6-111#Teks ayat|Al-An'am 6:111]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/هل ينظرون إلا - 6-158#Teks ayat|Al-An'am 6:158]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولقد خلقناكم ثم - 7-11#Teks ayat|Al-A'raf 7:11]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ومن أظلم ممن - 6-93#Teks ayat|Al-An'am 6:93]]"
 cssclasses:
   - arabic-note
 ---
@@ -494,6 +495,14 @@ cssclasses:
   - Imbuhan: `لِ` (huruf jar prefiks), `لْ` (artikel penentu isim)
   - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور`
   - Sumber: [QAC 7:11:7](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A11%3A7%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ومن أظلم ممن - 6-93#Teks ayat|Al-An'am 6:93]]
+  - Bentuk ayat: `وَالْمَلَائِكَةُ`
+  - Makna pada ayat: dan Malaikat
+  - Fungsi gramatikal: CIRC – prefixed circumstantial particle ; N – nominative masculine plural noun ; الواو حالية ; اسم مرفوع
+  - Imbuhan: `وَ` (segmen QAC CIRC), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CIRC – prefixed circumstantial particle ; N – nominative masculine plural noun ; الواو حالية ; اسم مرفوع`
+  - Sumber: [QAC 6:93:30](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A93%3A30%29)
 
 ## Pertanyaan terbuka
 

@@ -21,6 +21,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/فإذا سويته ونفخت - 15-29#Teks ayat|Al-Hijr 15:29]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ينزل الملائكة بالروح - 16-2#Teks ayat|An-Nahl 16:2]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/قل نزله روح - 16-102#Teks ayat|An-Nahl 16:102]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إذ قال الله - 5-110#Teks ayat|Al-Ma'idah 5:110]]"
 cssclasses:
   - arabic-note
 ---
@@ -189,6 +190,14 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 16:102:3](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A102%3A3%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/إذ قال الله - 5-110#Teks ayat|Al-Ma'idah 5:110]]
+  - Bentuk ayat: `بِرُوحِ`
+  - Makna pada ayat: dengan ruhul
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 5:110:14](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A110%3A14%29)
 
 ## Pertanyaan terbuka
 

@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/إنا منزلون على - 29-34#Teks ayat|Al-Ankabut 29:34]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/واسألهم عن القرية - 7-163#Teks ayat|Al-A'raf 7:163]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فلما نسوا ما - 7-165#Teks ayat|Al-A'raf 7:165]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/والذين كذبوا بآياتنا - 6-49#Teks ayat|Al-An'am 6:49]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 7:165:18](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A165%3A18%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/والذين كذبوا بآياتنا - 6-49#Teks ayat|Al-An'am 6:49]]
+  - Bentuk ayat: `يَفْسُقُونَ`
+  - Makna pada ayat: mereka berbuat fasik
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 6:49:8](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A49%3A8%29)
 
 ## Pertanyaan terbuka
 

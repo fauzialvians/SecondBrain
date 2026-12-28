@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قد خسر الذين - 6-140#Teks ayat|Al-An'am 6:140]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ومن الأنعام حمولة - 6-142#Teks ayat|Al-An'am 6:142]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ونادى أصحاب النار - 7-50#Teks ayat|Al-A'raf 7:50]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وكلوا مما رزقكم - 5-88#Teks ayat|Al-Ma'idah 5:88]]"
 cssclasses:
   - arabic-note
 ---
@@ -151,6 +152,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 7:50:13](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A50%3A13%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وكلوا مما رزقكم - 5-88#Teks ayat|Al-Ma'idah 5:88]]
+  - Bentuk ayat: `رَزَقَكُمُ`
+  - Makna pada ayat: telah memberi rezki kepadamu
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كُمُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 5:88:3](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A88%3A3%29)
 
 ## Pertanyaan terbuka
 

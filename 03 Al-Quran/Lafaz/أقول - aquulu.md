@@ -9,6 +9,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/قال فالحق والحق - 38-84#Teks ayat|Sad 38:84]]"
   - "[[03 Al-Quran/Ayat/011 Hud/ولا أقول لكم - 11-31#Teks ayat|Hud 11:31]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/حقيق على أن - 7-105#Teks ayat|Al-A'raf 7:105]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذ قال الله - 5-116#Teks ayat|Al-Ma'idah 5:116]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل لا أقول - 6-50#Teks ayat|Al-An'am 6:50]]"
 cssclasses:
   - arabic-note
 ---
@@ -77,6 +79,27 @@ cssclasses:
   - Fungsi gramatikal: V – 1st person singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
   - Morfologi QAC: `V – 1st person singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
   - Sumber: [QAC 7:105:5](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A105%3A5%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذ قال الله - 5-116#Teks ayat|Al-Ma'idah 5:116]]
+  - Bentuk ayat: `أَقُولَ`
+  - Makna pada ayat: aku mengatakan
+  - Fungsi gramatikal: V – 1st person singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 1st person singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 5:116:22](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A116%3A22%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل لا أقول - 6-50#Teks ayat|Al-An'am 6:50]]
+  - Bentuk ayat: `أَقُولُ`
+  - Makna pada ayat: aku mengatakan
+  - Fungsi gramatikal: V – 1st person singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 1st person singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 6:50:3](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A50%3A3%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل لا أقول - 6-50#Teks ayat|Al-An'am 6:50]]
+  - Bentuk ayat: `أَقُولُ`
+  - Makna pada ayat: aku mengatakan
+  - Fungsi gramatikal: V – 1st person singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 1st person singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 6:50:12](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A50%3A12%29)
 
 ## Pertanyaan terbuka
 

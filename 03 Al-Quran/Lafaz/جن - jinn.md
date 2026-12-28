@@ -26,6 +26,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ويوم يحشرهم جميعا - 6-128#Teks ayat|Al-An'am 6:128]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/يا معشر الجن والإنس - 6-130#Teks ayat|Al-An'am 6:130]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال ادخلوا في - 7-38#Teks ayat|Al-A'raf 7:38]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وجعلوا لله شركاء - 6-100#Teks ayat|Al-An'am 6:100]]"
 cssclasses:
   - arabic-note
 ---
@@ -221,6 +222,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun → Jinn ; اسم مجرور`
   - Sumber: [QAC 7:38:10](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A38%3A10%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وجعلوا لله شركاء - 6-100#Teks ayat|Al-An'am 6:100]]
+  - Bentuk ayat: `الْجِنَّ`
+  - Makna pada ayat: jin
+  - Fungsi gramatikal: N – accusative masculine noun → Jinn ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun → Jinn ; اسم منصوب`
+  - Sumber: [QAC 6:100:4](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A100%3A4%29)
 
 ## Pertanyaan terbuka
 

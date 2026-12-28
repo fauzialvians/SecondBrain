@@ -9,6 +9,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/058 Al-Mujadila/لا تجد قوما - 58-22#Teks ayat|Al-Mujadila 58:22]]"
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/ولولا أن كتب - 59-3#Teks ayat|Al-Hashr 59:3]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/قل لن يصيبنا - 9-51#Teks ayat|At-Tawbah 9:51]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل لمن ما - 6-12#Teks ayat|Al-An'am 6:12]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وإذا جاءك الذين - 6-54#Teks ayat|Al-An'am 6:54]]"
 cssclasses:
   - arabic-note
 ---
@@ -64,6 +66,20 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 9:51:6](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A51%3A6%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل لمن ما - 6-12#Teks ayat|Al-An'am 6:12]]
+  - Bentuk ayat: `كَتَبَ`
+  - Makna pada ayat: Dia telah menetapkan
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 6:12:9](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A12%3A9%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وإذا جاءك الذين - 6-54#Teks ayat|Al-An'am 6:54]]
+  - Bentuk ayat: `كَتَبَ`
+  - Makna pada ayat: telah menetapkan
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 6:54:9](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A54%3A9%29)
 
 ## Pertanyaan terbuka
 

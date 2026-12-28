@@ -10,6 +10,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/والحب ذو العصف - 55-12#Teks ayat|Ar-Rahman 55:12]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/ونزلنا من السماء - 50-9#Teks ayat|Qaf 50:9]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/وآية لهم الأرض - 36-33#Teks ayat|Ya-Sin 36:33]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/إن الله فالق - 6-95#Teks ayat|Al-An'am 6:95]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي أنزل - 6-99#Teks ayat|Al-An'am 6:99]]"
 cssclasses:
   - arabic-note
 ---
@@ -77,6 +79,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun → Grain ; اسم منصوب`
   - Sumber: [QAC 36:33:8](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A33%3A8%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/إن الله فالق - 6-95#Teks ayat|Al-An'am 6:95]]
+  - Bentuk ayat: `الْحَبِّ`
+  - Makna pada ayat: butir tumbuh-tumbuhan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 6:95:4](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A95%3A4%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي أنزل - 6-99#Teks ayat|Al-An'am 6:99]]
+  - Bentuk ayat: `حَبًّا`
+  - Makna pada ayat: butir buah
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 6:99:17](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A99%3A17%29)
 
 ## Pertanyaan terbuka
 

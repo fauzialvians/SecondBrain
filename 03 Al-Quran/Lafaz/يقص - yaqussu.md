@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "menceriterakan"
 occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/إن هذا القرآن - 27-76#Teks ayat|An-Naml 27:76]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل إني على - 6-57#Teks ayat|Al-An'am 6:57]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 27:76:4](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A76%3A4%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل إني على - 6-57#Teks ayat|Al-An'am 6:57]]
+  - Bentuk ayat: `يَقُصُّ`
+  - Makna pada ayat: Dia menerangkan
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 6:57:18](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A57%3A18%29)
 
 ## Pertanyaan terbuka
 

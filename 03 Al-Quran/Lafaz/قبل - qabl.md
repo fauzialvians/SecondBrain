@@ -195,6 +195,13 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/هل ينظرون إلا - 6-158#Teks ayat|Al-An'am 6:158]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال ادخلوا في - 7-38#Teks ayat|Al-A'raf 7:38]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/هل ينظرون إلا - 7-53#Teks ayat|Al-A'raf 7:53]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قد سألها قوم - 5-102#Teks ayat|Al-Ma'idah 5:102]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ألم يروا كم - 6-6#Teks ayat|Al-An'am 6:6]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ولقد استهزئ برسل - 6-10#Teks ayat|Al-An'am 6:10]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/بل بدا لهم - 6-28#Teks ayat|Al-An'am 6:28]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ولقد كذبت رسل - 6-34#Teks ayat|Al-An'am 6:34]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ولقد أرسلنا إلى - 6-42#Teks ayat|Al-An'am 6:42]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ووهبنا له إسحاق - 6-84#Teks ayat|Al-An'am 6:84]]"
 cssclasses:
   - arabic-note
 ---
@@ -1803,6 +1810,65 @@ cssclasses:
   - Fungsi gramatikal: N – genitive noun ; اسم مجرور
   - Morfologi QAC: `N – genitive noun ; اسم مجرور`
   - Sumber: [QAC 7:53:12](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A53%3A12%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/قد سألها قوم - 5-102#Teks ayat|Al-Ma'idah 5:102]]
+  - Bentuk ayat: `قَبْلِكُمْ`
+  - Makna pada ayat: sebelum kalian
+  - Fungsi gramatikal: N – genitive noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 5:102:5](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A102%3A5%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ألم يروا كم - 6-6#Teks ayat|Al-An'am 6:6]]
+  - Bentuk ayat: `قَبْلِهِم`
+  - Makna pada ayat: sebelum mereka
+  - Fungsi gramatikal: N – genitive noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 6:6:6](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A6%3A6%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ولقد استهزئ برسل - 6-10#Teks ayat|Al-An'am 6:10]]
+  - Bentuk ayat: `قَبْلِكَ`
+  - Makna pada ayat: sebelum kamu
+  - Fungsi gramatikal: N – genitive noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 6:10:5](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A10%3A5%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/بل بدا لهم - 6-28#Teks ayat|Al-An'am 6:28]]
+  - Bentuk ayat: `قَبْلُ ۖ`
+  - Makna pada ayat: sebelumnya/dahulu
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 6:28:8](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A28%3A8%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ولقد كذبت رسل - 6-34#Teks ayat|Al-An'am 6:34]]
+  - Bentuk ayat: `قَبْلِكَ`
+  - Makna pada ayat: sebelum kamu
+  - Fungsi gramatikal: N – genitive noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 6:34:5](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A34%3A5%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ولقد أرسلنا إلى - 6-42#Teks ayat|Al-An'am 6:42]]
+  - Bentuk ayat: `قَبْلِكَ`
+  - Makna pada ayat: sebelum kamu
+  - Fungsi gramatikal: N – genitive noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 6:42:6](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A42%3A6%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ووهبنا له إسحاق - 6-84#Teks ayat|Al-An'am 6:84]]
+  - Bentuk ayat: `قَبْلُ ۖ`
+  - Makna pada ayat: sebelum itu
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 6:84:10](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A84%3A10%29)
 
 ## Pertanyaan terbuka
 

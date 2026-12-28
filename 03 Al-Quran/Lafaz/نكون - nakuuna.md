@@ -14,6 +14,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولما سقط في - 7-149#Teks ayat|Al-A'raf 7:149]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/هو الذي خلقكم - 7-189#Teks ayat|Al-A'raf 7:189]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قالا ربنا ظلمنا - 7-23#Teks ayat|Al-A'raf 7:23]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قالوا نريد أن - 5-113#Teks ayat|Al-Ma'idah 5:113]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ولو ترى إذ - 6-27#Teks ayat|Al-An'am 6:27]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل من ينجيكم - 6-63#Teks ayat|Al-An'am 6:63]]"
 cssclasses:
   - arabic-note
 ---
@@ -115,6 +118,31 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 1st person plural imperfect verb ; EMPH – emphatic suffix nūn ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد`
   - Sumber: [QAC 7:23:10](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A23%3A10%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/قالوا نريد أن - 5-113#Teks ayat|Al-Ma'idah 5:113]]
+  - Bentuk ayat: `وَنَكُونَ`
+  - Makna pada ayat: dan kami adalah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person plural imperfect verb, subjunctive mood ; الواو عاطفة ; فعل مضارع منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural imperfect verb, subjunctive mood ; الواو عاطفة ; فعل مضارع منصوب`
+  - Sumber: [QAC 5:113:12](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A113%3A12%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ولو ترى إذ - 6-27#Teks ayat|Al-An'am 6:27]]
+  - Bentuk ayat: `وَنَكُونَ`
+  - Makna pada ayat: dan kami menjadi
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person plural imperfect verb, subjunctive mood ; الواو عاطفة ; فعل مضارع منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural imperfect verb, subjunctive mood ; الواو عاطفة ; فعل مضارع منصوب`
+  - Sumber: [QAC 6:27:14](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A27%3A14%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل من ينجيكم - 6-63#Teks ayat|Al-An'am 6:63]]
+  - Bentuk ayat: `لَنَكُونَنَّ`
+  - Makna pada ayat: tentu kami menjadi
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; V – 1st person plural imperfect verb ; EMPH – emphatic suffix nūn ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد
+  - Imbuhan: `لَ` (penanda taukid), `نَّ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 1st person plural imperfect verb ; EMPH – emphatic suffix nūn ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد`
+  - Sumber: [QAC 6:63:15](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A63%3A15%29)
 
 ## Pertanyaan terbuka
 

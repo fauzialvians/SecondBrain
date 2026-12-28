@@ -90,6 +90,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/سيقول الذين أشركوا - 6-148#Teks ayat|Al-An'am 6:148]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فلنقصن عليهم بعلم - 7-7#Teks ayat|Al-A'raf 7:7]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولقد جئناهم بكتاب - 7-52#Teks ayat|Al-A'raf 7:52]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يوم يجمع الله - 5-109#Teks ayat|Al-Ma'idah 5:109]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وحاجه قومه قال - 6-80#Teks ayat|Al-An'am 6:80]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وجعلوا لله شركاء - 6-100#Teks ayat|Al-An'am 6:100]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ولا تسبوا الذين - 6-108#Teks ayat|Al-An'am 6:108]]"
 cssclasses:
   - arabic-note
 ---
@@ -826,6 +830,37 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 7:52:6](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A52%3A6%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يوم يجمع الله - 5-109#Teks ayat|Al-Ma'idah 5:109]]
+  - Bentuk ayat: `عِلْمَ`
+  - Makna pada ayat: pengetahuan
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 5:109:10](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A109%3A10%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وحاجه قومه قال - 6-80#Teks ayat|Al-An'am 6:80]]
+  - Bentuk ayat: `عِلْمًا ۗ`
+  - Makna pada ayat: ilmu
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 6:80:23](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A80%3A23%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وجعلوا لله شركاء - 6-100#Teks ayat|Al-An'am 6:100]]
+  - Bentuk ayat: `عِلْمٍ ۚ`
+  - Makna pada ayat: ilmu pengetahuan
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 6:100:11](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A100%3A11%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ولا تسبوا الذين - 6-108#Teks ayat|Al-An'am 6:108]]
+  - Bentuk ayat: `عِلْمٍ ۗ`
+  - Makna pada ayat: pengetahuan
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 6:108:12](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A108%3A12%29)
 
 ## Pertanyaan terbuka
 

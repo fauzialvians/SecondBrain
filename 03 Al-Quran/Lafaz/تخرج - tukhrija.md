@@ -7,6 +7,7 @@ meaning: "kamu mengeluarkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/قال أجئتنا لتخرجنا - 20-57#Teks ayat|Taha 20:57]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/الر كتاب أنزلناه - 14-1#Teks ayat|Ibrahim 14:1]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إذ قال الله - 5-110#Teks ayat|Al-Ma'idah 5:110]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,13 @@ cssclasses:
   - Imbuhan: `لِ` (segmen QAC PRP)
   - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 2nd person masculine singular (form IV) imperfect verb, subjunctive mood ; اللام لام التعليل ; فعل مضارع منصوب`
   - Sumber: [QAC 14:1:5](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A1%3A5%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/إذ قال الله - 5-110#Teks ayat|Al-Ma'idah 5:110]]
+  - Bentuk ayat: `تُخْرِجُ`
+  - Makna pada ayat: kamu mengeluarkan
+  - Fungsi gramatikal: V – 2nd person masculine singular (form IV) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 2nd person masculine singular (form IV) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 5:110:44](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A110%3A44%29)
 
 ## Pertanyaan terbuka
 

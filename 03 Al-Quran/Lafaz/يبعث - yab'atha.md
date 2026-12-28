@@ -3,12 +3,13 @@ type: quran-lexeme
 lemma: "يَبْعَثَ"
 root: "[[03 Al-Quran/Akar Kata/Referensi/بعث|بعث]]"
 part_of_speech: "fiil (QAC POS V)"
-meaning: "membangkitkan"
+meaning: "membangkitkan; mengirimkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/072 Al-Jinn/وأنهم ظنوا كما - 72-7#Teks ayat|Al-Jinn 72:7]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/ولقد جاءكم يوسف - 40-34#Teks ayat|Ghafir 40:34]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وما كان ربك - 28-59#Teks ayat|Al-Qasas 28:59]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/ومن الليل فتهجد - 17-79#Teks ayat|Al-Isra 17:79]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل هو القادر - 6-65#Teks ayat|Al-An'am 6:65]]"
 cssclasses:
   - arabic-note
 ---
@@ -19,7 +20,7 @@ cssclasses:
 > **Lafaz:** يَبْعَثَ
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/بعث|بعث]]
 > **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
-> **Arti ringkas:** membangkitkan
+> **Arti ringkas:** membangkitkan; mengirimkan
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -66,6 +67,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, subjunctive mood ; PRON – 2nd person masculine singular object pronoun ; فعل مضارع منصوب والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 17:79:9](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A79%3A9%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل هو القادر - 6-65#Teks ayat|Al-An'am 6:65]]
+  - Bentuk ayat: `يَبْعَثَ`
+  - Makna pada ayat: mengirimkan
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 6:65:6](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A65%3A6%29)
 
 ## Pertanyaan terbuka
 

@@ -11,6 +11,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/قالوا لئن أكله - 12-14#Teks ayat|Yusuf 12:14]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/ولا تدع من - 10-106#Teks ayat|Yunus 10:106]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وقال الملأ الذين - 7-90#Teks ayat|Al-A'raf 7:90]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-106#Teks ayat|Al-Ma'idah 5:106]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/فإن عثر على - 5-107#Teks ayat|Al-Ma'idah 5:107]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل إني نهيت - 6-56#Teks ayat|Al-An'am 6:56]]"
 cssclasses:
   - arabic-note
 ---
@@ -86,6 +89,30 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ANS – answer particle ; حرف جواب`
   - Sumber: [QAC 7:90:11](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A90%3A11%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-106#Teks ayat|Al-Ma'idah 5:106]]
+  - Bentuk ayat: `إِذًا`
+  - Makna pada ayat: jika demikian
+  - Fungsi gramatikal: ANS – answer particle ; حرف جواب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ANS – answer particle ; حرف جواب`
+  - Sumber: [QAC 5:106:49](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A106%3A49%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/فإن عثر على - 5-107#Teks ayat|Al-Ma'idah 5:107]]
+  - Bentuk ayat: `إِذًا`
+  - Makna pada ayat: jika demikian
+  - Fungsi gramatikal: ANS – answer particle ; حرف جواب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ANS – answer particle ; حرف جواب`
+  - Sumber: [QAC 5:107:24](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A107%3A24%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل إني نهيت - 6-56#Teks ayat|Al-An'am 6:56]]
+  - Bentuk ayat: `إِذًا`
+  - Makna pada ayat: jika demikian
+  - Fungsi gramatikal: ANS – answer particle ; حرف جواب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ANS – answer particle ; حرف جواب`
+  - Sumber: [QAC 6:56:17](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A56%3A17%29)
 
 ## Pertanyaan terbuka
 

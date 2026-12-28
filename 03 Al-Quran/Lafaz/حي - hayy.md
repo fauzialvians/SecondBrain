@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/019 Maryam/ويقول الإنسان أإذا - 19-66#Teks ayat|Maryam 19:66]]"
   - "[[03 Al-Quran/Ayat/020 Taha/وعنت الوجوه للحي - 20-111#Teks ayat|Taha 20:111]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/قل من يرزقكم - 10-31#Teks ayat|Yunus 10:31]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/إن الله فالق - 6-95#Teks ayat|Al-An'am 6:95]]"
 cssclasses:
   - arabic-note
 ---
@@ -146,6 +147,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine singular noun ; اسم مجرور`
   - Sumber: [QAC 10:31:19](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A31%3A19%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/إن الله فالق - 6-95#Teks ayat|Al-An'am 6:95]]
+  - Bentuk ayat: `الْحَيَّ`
+  - Makna pada ayat: yang hidup
+  - Fungsi gramatikal: N – accusative masculine singular noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine singular noun ; اسم منصوب`
+  - Sumber: [QAC 6:95:7](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A95%3A7%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/إن الله فالق - 6-95#Teks ayat|Al-An'am 6:95]]
+  - Bentuk ayat: `الْحَيِّ ۚ`
+  - Makna pada ayat: yang hidup
+  - Fungsi gramatikal: N – genitive masculine singular noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine singular noun ; اسم مجرور`
+  - Sumber: [QAC 6:95:13](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A95%3A13%29)
 
 ## Pertanyaan terbuka
 

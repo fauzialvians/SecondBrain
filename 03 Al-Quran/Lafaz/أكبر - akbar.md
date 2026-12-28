@@ -20,6 +20,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/وما تكون في - 10-61#Teks ayat|Yunus 10:61]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/وأذان من الله - 9-3#Teks ayat|At-Tawbah 9:3]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/وعد الله المؤمنين - 9-72#Teks ayat|At-Tawbah 9:72]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل أي شيء - 6-19#Teks ayat|Al-An'am 6:19]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/فلما رأى الشمس - 6-78#Teks ayat|Al-An'am 6:78]]"
 cssclasses:
   - arabic-note
 ---
@@ -164,6 +166,20 @@ cssclasses:
   - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
   - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
   - Sumber: [QAC 9:72:20](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A72%3A20%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل أي شيء - 6-19#Teks ayat|Al-An'am 6:19]]
+  - Bentuk ayat: `أَكْبَرُ`
+  - Makna pada ayat: lebih besar/kuat
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 6:19:4](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A19%3A4%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/فلما رأى الشمس - 6-78#Teks ayat|Al-An'am 6:78]]
+  - Bentuk ayat: `أَكْبَرُ ۖ`
+  - Makna pada ayat: lebih besar
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 6:78:9](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A78%3A9%29)
 
 ## Pertanyaan terbuka
 

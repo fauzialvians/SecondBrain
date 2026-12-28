@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/035 Fatir/ولو يؤاخذ الله - 35-45#Teks ayat|Fatir 35:45]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وربك الغفور ذو - 18-58#Teks ayat|Al-Kahf 18:58]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ولو يؤاخذ الله - 16-61#Teks ayat|An-Nahl 16:61]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لا يؤاخذكم الله - 5-89#Teks ayat|Al-Ma'idah 5:89]]"
 cssclasses:
   - arabic-note
 ---
@@ -57,6 +58,24 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form III) imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular (form III) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 16:61:2](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A61%3A2%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/لا يؤاخذكم الله - 5-89#Teks ayat|Al-Ma'idah 5:89]]
+  - Bentuk ayat: `يُؤَاخِذُكُمُ`
+  - Makna pada ayat: menghukum kamu
+  - Fungsi gramatikal: V – 3rd person masculine singular (form III) imperfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كُمُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular (form III) imperfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 5:89:2](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A89%3A2%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/لا يؤاخذكم الله - 5-89#Teks ayat|Al-Ma'idah 5:89]]
+  - Bentuk ayat: `يُؤَاخِذُكُم`
+  - Makna pada ayat: Dia menghukum kamu
+  - Fungsi gramatikal: V – 3rd person masculine singular (form III) imperfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular (form III) imperfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 5:89:8](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A89%3A8%29)
 
 ## Pertanyaan terbuka
 

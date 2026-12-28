@@ -10,6 +10,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/ولم تكن له - 18-43#Teks ayat|Al-Kahf 18:43]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/والذين كفروا بعضهم - 8-73#Teks ayat|Al-Anfal 8:73]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/هل ينظرون إلا - 6-158#Teks ayat|Al-An'am 6:158]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ثم لم تكن - 6-23#Teks ayat|Al-An'am 6:23]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/بديع السماوات والأرض - 6-101#Teks ayat|Al-An'am 6:101]]"
 cssclasses:
   - arabic-note
 ---
@@ -72,6 +74,20 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person feminine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
   - Morfologi QAC: `V – 3rd person feminine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
   - Sumber: [QAC 6:158:25](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A158%3A25%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ثم لم تكن - 6-23#Teks ayat|Al-An'am 6:23]]
+  - Bentuk ayat: `تَكُن`
+  - Makna pada ayat: ada
+  - Fungsi gramatikal: V – 3rd person feminine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 3rd person feminine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 6:23:3](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A23%3A3%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/بديع السماوات والأرض - 6-101#Teks ayat|Al-An'am 6:101]]
+  - Bentuk ayat: `تَكُن`
+  - Makna pada ayat: ada
+  - Fungsi gramatikal: V – 3rd person feminine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 3rd person feminine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 6:101:9](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A101%3A9%29)
 
 ## Pertanyaan terbuka
 

@@ -56,6 +56,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ولو أننا نزلنا - 6-111#Teks ayat|Al-An'am 6:111]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال يا قوم ليس - 7-61#Teks ayat|Al-A'raf 7:61]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال يا قوم ليس - 7-67#Teks ayat|Al-A'raf 7:67]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ما جعل الله - 5-103#Teks ayat|Al-Ma'idah 5:103]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قد نعلم إنه - 6-33#Teks ayat|Al-An'am 6:33]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وقالوا لولا نزل - 6-37#Teks ayat|Al-An'am 6:37]]"
 cssclasses:
   - arabic-note
 ---
@@ -519,6 +522,30 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `REM – prefixed resumption particle ; ACC – accusative particle ; PRON – 1st person singular object pronoun ; الواو استئنافية ; حرف نصب من اخوات «ان» والياء ضمير متصل في محل نصب اسم «لاكن»`
   - Sumber: [QAC 7:67:6](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A67%3A6%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/ما جعل الله - 5-103#Teks ayat|Al-Ma'idah 5:103]]
+  - Bentuk ayat: `وَلَٰكِنَّ`
+  - Makna pada ayat: akan tetapi
+  - Fungsi gramatikal: REM – prefixed resumption particle ; ACC – accusative particle ; الواو استئنافية ; حرف نصب من اخوات «ان»
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; ACC – accusative particle ; الواو استئنافية ; حرف نصب من اخوات «ان»`
+  - Sumber: [QAC 5:103:12](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A103%3A12%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قد نعلم إنه - 6-33#Teks ayat|Al-An'am 6:33]]
+  - Bentuk ayat: `وَلَٰكِنَّ`
+  - Makna pada ayat: akan tetapi
+  - Fungsi gramatikal: REM – prefixed resumption particle ; ACC – accusative particle ; الواو استئنافية ; حرف نصب من اخوات «ان»
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; ACC – accusative particle ; الواو استئنافية ; حرف نصب من اخوات «ان»`
+  - Sumber: [QAC 6:33:10](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A33%3A10%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وقالوا لولا نزل - 6-37#Teks ayat|Al-An'am 6:37]]
+  - Bentuk ayat: `وَلَٰكِنَّ`
+  - Makna pada ayat: akan tetapi
+  - Fungsi gramatikal: REM – prefixed resumption particle ; ACC – accusative particle ; الواو استئنافية ; حرف نصب من اخوات «ان»
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; ACC – accusative particle ; الواو استئنافية ; حرف نصب من اخوات «ان»`
+  - Sumber: [QAC 6:37:16](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A37%3A16%29)
 
 ## Pertanyaan terbuka
 

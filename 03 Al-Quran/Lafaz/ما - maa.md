@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/وإن ما نرينك - 13-40#Teks ayat|Ar-Ra'd 13:40]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/اتبعوا ما أنزل - 7-3#Teks ayat|Al-A'raf 7:3]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولقد مكناكم في - 7-10#Teks ayat|Al-A'raf 7:10]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ليس على الذين - 5-93#Teks ayat|Al-Ma'idah 5:93]]"
 cssclasses:
   - arabic-note
 ---
@@ -72,6 +73,13 @@ cssclasses:
   - Fungsi gramatikal: SUP – supplemental particle ; حرف زائد
   - Morfologi QAC: `SUP – supplemental particle ; حرف زائد`
   - Sumber: [QAC 7:10:10](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A10%3A10%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/ليس على الذين - 5-93#Teks ayat|Al-Ma'idah 5:93]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: SUP – supplemental particle ; حرف زائد
+  - Morfologi QAC: `SUP – supplemental particle ; حرف زائد`
+  - Sumber: [QAC 5:93:11](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A93%3A11%29)
 
 ## Pertanyaan terbuka
 

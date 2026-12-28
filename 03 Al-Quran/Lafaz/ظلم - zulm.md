@@ -18,6 +18,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/ويستعجلونك بالسيئة قبل - 13-6#Teks ayat|Ar-Ra'd 13:6]]"
   - "[[03 Al-Quran/Ayat/011 Hud/وما كان ربك - 11-117#Teks ayat|Hud 11:117]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ذلك أن لم - 6-131#Teks ayat|Al-An'am 6:131]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/الذين آمنوا ولم - 6-82#Teks ayat|Al-An'am 6:82]]"
 cssclasses:
   - arabic-note
 ---
@@ -154,6 +155,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور`
   - Sumber: [QAC 6:131:8](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A131%3A8%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/الذين آمنوا ولم - 6-82#Teks ayat|Al-An'am 6:82]]
+  - Bentuk ayat: `بِظُلْمٍ`
+  - Makna pada ayat: dengan kezaliman
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 6:82:6](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A82%3A6%29)
 
 ## Pertanyaan terbuka
 

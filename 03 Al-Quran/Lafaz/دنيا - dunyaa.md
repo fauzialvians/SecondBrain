@@ -87,6 +87,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/يا معشر الجن والإنس - 6-130#Teks ayat|Al-An'am 6:130]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قل من حرم - 7-32#Teks ayat|Al-A'raf 7:32]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/الذين اتخذوا دينهم - 7-51#Teks ayat|Al-A'raf 7:51]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وقالوا إن هي - 6-29#Teks ayat|Al-An'am 6:29]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وما الحياة الدنيا - 6-32#Teks ayat|Al-An'am 6:32]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وذر الذين اتخذوا - 6-70#Teks ayat|Al-An'am 6:70]]"
 cssclasses:
   - arabic-note
 ---
@@ -794,6 +797,30 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `ADJ – nominative feminine singular adjective ; صفة مرفوعة`
   - Sumber: [QAC 7:51:8](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A51%3A8%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وقالوا إن هي - 6-29#Teks ayat|Al-An'am 6:29]]
+  - Bentuk ayat: `الدُّنْيَا`
+  - Makna pada ayat: dunia
+  - Fungsi gramatikal: ADJ – nominative feminine singular adjective ; صفة مرفوعة
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – nominative feminine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 6:29:6](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A29%3A6%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وما الحياة الدنيا - 6-32#Teks ayat|Al-An'am 6:32]]
+  - Bentuk ayat: `الدُّنْيَا`
+  - Makna pada ayat: dunia
+  - Fungsi gramatikal: ADJ – nominative feminine singular adjective ; صفة مرفوعة
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – nominative feminine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 6:32:3](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A32%3A3%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وذر الذين اتخذوا - 6-70#Teks ayat|Al-An'am 6:70]]
+  - Bentuk ayat: `الدُّنْيَا ۚ`
+  - Makna pada ayat: dunia
+  - Fungsi gramatikal: ADJ – nominative feminine singular adjective ; صفة مرفوعة
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – nominative feminine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 6:70:9](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A70%3A9%29)
 
 ## Pertanyaan terbuka
 

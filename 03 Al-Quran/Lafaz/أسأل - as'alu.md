@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/ويا قوم لا أسألكم - 11-29#Teks ayat|Hud 11:29]]"
   - "[[03 Al-Quran/Ayat/011 Hud/قال رب إني - 11-47#Teks ayat|Hud 11:47]]"
   - "[[03 Al-Quran/Ayat/011 Hud/يا قوم لا أسألكم - 11-51#Teks ayat|Hud 11:51]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/أولئك الذين هدى - 6-90#Teks ayat|Al-An'am 6:90]]"
 cssclasses:
   - arabic-note
 ---
@@ -141,6 +142,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 1st person singular imperfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 11:51:3](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A51%3A3%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/أولئك الذين هدى - 6-90#Teks ayat|Al-An'am 6:90]]
+  - Bentuk ayat: `أَسْأَلُكُمْ`
+  - Makna pada ayat: aku minta kepadamu
+  - Fungsi gramatikal: V – 1st person singular imperfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 1st person singular imperfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 6:90:9](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A90%3A9%29)
 
 ## Pertanyaan terbuka
 

@@ -69,6 +69,15 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ومن خفت موازينه - 7-9#Teks ayat|Al-A'raf 7:9]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال اخرج منها - 7-18#Teks ayat|Al-A'raf 7:18]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/يا بني آدم إما - 7-35#Teks ayat|Al-A'raf 7:35]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لا يؤاخذكم الله - 5-89#Teks ayat|Al-Ma'idah 5:89]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-94#Teks ayat|Al-Ma'idah 5:94]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-95#Teks ayat|Al-Ma'idah 5:95]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قال الله إني - 5-115#Teks ayat|Al-Ma'idah 5:115]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/من يصرف عنه - 6-16#Teks ayat|Al-An'am 6:16]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/والذين كذبوا بآياتنا - 6-39#Teks ayat|Al-An'am 6:39]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وما نرسل المرسلين - 6-48#Teks ayat|Al-An'am 6:48]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وإذا جاءك الذين - 6-54#Teks ayat|Al-An'am 6:54]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قد جاءكم بصائر - 6-104#Teks ayat|Al-An'am 6:104]]"
 cssclasses:
   - arabic-note
 ---
@@ -614,6 +623,99 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC RSLT)
   - Morfologi QAC: `RSLT – prefixed result particle ; COND – conditional noun ; الفاء واقعة في جواب الشرط ; اسم شرط`
   - Sumber: [QAC 7:35:10](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A35%3A10%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/لا يؤاخذكم الله - 5-89#Teks ayat|Al-Ma'idah 5:89]]
+  - Bentuk ayat: `فَمَن`
+  - Makna pada ayat: maka barang siapa
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional noun ; الفاء استئنافية ; اسم شرط
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional noun ; الفاء استئنافية ; اسم شرط`
+  - Sumber: [QAC 5:89:26](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A89%3A26%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-94#Teks ayat|Al-Ma'idah 5:94]]
+  - Bentuk ayat: `فَمَنِ`
+  - Makna pada ayat: maka barang siapa
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional noun ; الفاء استئنافية ; اسم شرط
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional noun ; الفاء استئنافية ; اسم شرط`
+  - Sumber: [QAC 5:94:17](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A94%3A17%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-95#Teks ayat|Al-Ma'idah 5:95]]
+  - Bentuk ayat: `وَمَن`
+  - Makna pada ayat: dan barang siapa
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional noun ; الواو استئنافية ; اسم شرط
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional noun ; الواو استئنافية ; اسم شرط`
+  - Sumber: [QAC 5:95:9](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A95%3A9%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-95#Teks ayat|Al-Ma'idah 5:95]]
+  - Bentuk ayat: `وَمَنْ`
+  - Makna pada ayat: dan barang siapa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; COND – conditional noun ; الواو عاطفة ; اسم شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional noun ; الواو عاطفة ; اسم شرط`
+  - Sumber: [QAC 5:95:42](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A95%3A42%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/قال الله إني - 5-115#Teks ayat|Al-Ma'idah 5:115]]
+  - Bentuk ayat: `فَمَن`
+  - Makna pada ayat: maka barang siapa
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional noun ; الفاء استئنافية ; اسم شرط
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional noun ; الفاء استئنافية ; اسم شرط`
+  - Sumber: [QAC 5:115:6](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A115%3A6%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/من يصرف عنه - 6-16#Teks ayat|Al-An'am 6:16]]
+  - Bentuk ayat: `مَّن`
+  - Makna pada ayat: barang siapa
+  - Fungsi gramatikal: COND – conditional noun ; اسم شرط
+  - Morfologi QAC: `COND – conditional noun ; اسم شرط`
+  - Sumber: [QAC 6:16:1](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A16%3A1%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/والذين كذبوا بآياتنا - 6-39#Teks ayat|Al-An'am 6:39]]
+  - Bentuk ayat: `مَن`
+  - Makna pada ayat: barang siapa
+  - Fungsi gramatikal: COND – conditional noun ; اسم شرط
+  - Morfologi QAC: `COND – conditional noun ; اسم شرط`
+  - Sumber: [QAC 6:39:8](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A39%3A8%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/والذين كذبوا بآياتنا - 6-39#Teks ayat|Al-An'am 6:39]]
+  - Bentuk ayat: `وَمَن`
+  - Makna pada ayat: dan barang siapa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; COND – conditional noun ; الواو عاطفة ; اسم شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional noun ; الواو عاطفة ; اسم شرط`
+  - Sumber: [QAC 6:39:12](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A39%3A12%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وما نرسل المرسلين - 6-48#Teks ayat|Al-An'am 6:48]]
+  - Bentuk ayat: `فَمَنْ`
+  - Makna pada ayat: maka barang siapa
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional noun ; الفاء استئنافية ; اسم شرط
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional noun ; الفاء استئنافية ; اسم شرط`
+  - Sumber: [QAC 6:48:7](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A48%3A7%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وإذا جاءك الذين - 6-54#Teks ayat|Al-An'am 6:54]]
+  - Bentuk ayat: `مَنْ`
+  - Makna pada ayat: barang siapa
+  - Fungsi gramatikal: COND – conditional noun ; اسم شرط
+  - Morfologi QAC: `COND – conditional noun ; اسم شرط`
+  - Sumber: [QAC 6:54:15](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A54%3A15%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قد جاءكم بصائر - 6-104#Teks ayat|Al-An'am 6:104]]
+  - Bentuk ayat: `فَمَنْ`
+  - Makna pada ayat: maka barang siapa
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional noun ; الفاء استئنافية ; اسم شرط
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional noun ; الفاء استئنافية ; اسم شرط`
+  - Sumber: [QAC 6:104:6](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A104%3A6%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قد جاءكم بصائر - 6-104#Teks ayat|Al-An'am 6:104]]
+  - Bentuk ayat: `وَمَنْ`
+  - Makna pada ayat: dan barang siapa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; COND – conditional noun ; الواو عاطفة ; اسم شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional noun ; الواو عاطفة ; اسم شرط`
+  - Sumber: [QAC 6:104:9](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A104%3A9%29)
 
 ## Pertanyaan terbuka
 

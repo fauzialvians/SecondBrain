@@ -22,6 +22,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/إنا آمنا بربنا - 20-73#Teks ayat|Taha 20:73]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قالوا آمنا برب - 7-121#Teks ayat|Al-A'raf 7:121]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وما تنقم منا - 7-126#Teks ayat|Al-A'raf 7:126]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذا سمعوا ما - 5-83#Teks ayat|Al-Ma'idah 5:83]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذ أوحيت إلى - 5-111#Teks ayat|Al-Ma'idah 5:111]]"
 cssclasses:
   - arabic-note
 ---
@@ -185,6 +187,22 @@ cssclasses:
   - Imbuhan: `نَّا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 7:126:6](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A126%3A6%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذا سمعوا ما - 5-83#Teks ayat|Al-Ma'idah 5:83]]
+  - Bentuk ayat: `آمَنَّا`
+  - Makna pada ayat: kami telah beriman
+  - Fungsi gramatikal: V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَّا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 5:83:18](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A83%3A18%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذ أوحيت إلى - 5-111#Teks ayat|Al-Ma'idah 5:111]]
+  - Bentuk ayat: `آمَنَّا`
+  - Makna pada ayat: kami telah beriman
+  - Fungsi gramatikal: V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَّا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 5:111:10](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A111%3A10%29)
 
 ## Pertanyaan terbuka
 

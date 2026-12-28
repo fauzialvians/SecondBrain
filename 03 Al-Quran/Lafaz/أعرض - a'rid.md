@@ -11,6 +11,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/يا إبراهيم أعرض عن - 11-76#Teks ayat|Hud 11:76]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/يوسف أعرض عن - 12-29#Teks ayat|Yusuf 12:29]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/خذ العفو وأمر - 7-199#Teks ayat|Al-A'raf 7:199]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وإذا رأيت الذين - 6-68#Teks ayat|Al-An'am 6:68]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/اتبع ما أوحي - 6-106#Teks ayat|Al-An'am 6:106]]"
 cssclasses:
   - arabic-note
 ---
@@ -84,6 +86,22 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form IV) imperative verb ; الواو عاطفة ; فعل أمر`
   - Sumber: [QAC 7:199:5](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A199%3A5%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وإذا رأيت الذين - 6-68#Teks ayat|Al-An'am 6:68]]
+  - Bentuk ayat: `فَأَعْرِضْ`
+  - Makna pada ayat: maka berpalinglah/tinggalkanlah
+  - Fungsi gramatikal: RSLT – prefixed result particle ; V – 2nd person masculine singular (form IV) imperative verb ; الفاء واقعة في جواب الشرط ; فعل أمر
+  - Imbuhan: `فَ` (segmen QAC RSLT)
+  - Morfologi QAC: `RSLT – prefixed result particle ; V – 2nd person masculine singular (form IV) imperative verb ; الفاء واقعة في جواب الشرط ; فعل أمر`
+  - Sumber: [QAC 6:68:7](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A68%3A7%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/اتبع ما أوحي - 6-106#Teks ayat|Al-An'am 6:106]]
+  - Bentuk ayat: `وَأَعْرِضْ`
+  - Makna pada ayat: dan berpalinglah kamu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form IV) imperative verb ; الواو عاطفة ; فعل أمر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form IV) imperative verb ; الواو عاطفة ; فعل أمر`
+  - Sumber: [QAC 6:106:11](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A106%3A11%29)
 
 ## Pertanyaan terbuka
 

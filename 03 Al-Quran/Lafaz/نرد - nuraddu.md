@@ -6,6 +6,8 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kami dikembalikan"
 occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/هل ينظرون إلا - 7-53#Teks ayat|Al-A'raf 7:53]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ولو ترى إذ - 6-27#Teks ayat|Al-An'am 6:27]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل أندعو من - 6-71#Teks ayat|Al-An'am 6:71]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +41,21 @@ cssclasses:
   - Fungsi gramatikal: V – 1st person plural passive imperfect verb ; فعل مضارع مبني للمجهول
   - Morfologi QAC: `V – 1st person plural passive imperfect verb ; فعل مضارع مبني للمجهول`
   - Sumber: [QAC 7:53:25](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A53%3A25%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ولو ترى إذ - 6-27#Teks ayat|Al-An'am 6:27]]
+  - Bentuk ayat: `نُرَدُّ`
+  - Makna pada ayat: kami dikembalikan
+  - Fungsi gramatikal: V – 1st person plural passive imperfect verb ; فعل مضارع مبني للمجهول
+  - Morfologi QAC: `V – 1st person plural passive imperfect verb ; فعل مضارع مبني للمجهول`
+  - Sumber: [QAC 6:27:9](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A27%3A9%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل أندعو من - 6-71#Teks ayat|Al-An'am 6:71]]
+  - Bentuk ayat: `وَنُرَدُّ`
+  - Makna pada ayat: dan kita dikembalikan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person plural passive imperfect verb ; الواو عاطفة ; فعل مضارع مبني للمجهول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural passive imperfect verb ; الواو عاطفة ; فعل مضارع مبني للمجهول`
+  - Sumber: [QAC 6:71:11](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A71%3A11%29)
 
 ## Pertanyaan terbuka
 

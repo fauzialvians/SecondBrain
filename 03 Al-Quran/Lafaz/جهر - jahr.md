@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/إنه يعلم الجهر - 21-110#Teks ayat|Al-Anbiya 21:110]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ضرب الله مثلا - 16-75#Teks ayat|An-Nahl 16:75]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/واذكر ربك في - 7-205#Teks ayat|Al-A'raf 7:205]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو الله في - 6-3#Teks ayat|Al-An'am 6:3]]"
 cssclasses:
   - arabic-note
 ---
@@ -78,6 +79,15 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 7:205:8](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A205%3A8%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وهو الله في - 6-3#Teks ayat|Al-An'am 6:3]]
+  - Bentuk ayat: `وَجَهْرَكُمْ`
+  - Makna pada ayat: dan yang kamu lahirkan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; الواو عاطفة ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; الواو عاطفة ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 6:3:9](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A3%3A9%29)
 
 ## Pertanyaan terbuka
 

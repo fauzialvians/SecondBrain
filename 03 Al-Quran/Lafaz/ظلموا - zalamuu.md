@@ -40,6 +40,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فبدل الذين ظلموا - 7-162#Teks ayat|Al-A'raf 7:162]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فلما نسوا ما - 7-165#Teks ayat|Al-A'raf 7:165]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/واتقوا فتنة لا - 8-25#Teks ayat|Al-Anfal 8:25]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/فقطع دابر القوم - 6-45#Teks ayat|Al-An'am 6:45]]"
 cssclasses:
   - arabic-note
 ---
@@ -348,6 +349,14 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 8:25:6](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A25%3A6%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/فقطع دابر القوم - 6-45#Teks ayat|Al-An'am 6:45]]
+  - Bentuk ayat: `ظَلَمُوا ۚ`
+  - Makna pada ayat: (mereka)zalim
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 6:45:5](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A45%3A5%29)
 
 ## Pertanyaan terbuka
 

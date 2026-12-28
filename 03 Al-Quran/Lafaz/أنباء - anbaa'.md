@@ -15,6 +15,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/ذلك من أنباء - 11-100#Teks ayat|Hud 11:100]]"
   - "[[03 Al-Quran/Ayat/011 Hud/وكلا نقص عليك - 11-120#Teks ayat|Hud 11:120]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/تلك القرى نقص - 7-101#Teks ayat|Al-A'raf 7:101]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/فقد كذبوا بالحق - 6-5#Teks ayat|Al-An'am 6:5]]"
 cssclasses:
   - arabic-note
 ---
@@ -118,6 +119,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مجرور و«ها» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 7:101:6](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A101%3A6%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/فقد كذبوا بالحق - 6-5#Teks ayat|Al-An'am 6:5]]
+  - Bentuk ayat: `أَنبَاءُ`
+  - Makna pada ayat: berita
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 6:5:8](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A5%3A8%29)
 
 ## Pertanyaan terbuka
 

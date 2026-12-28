@@ -24,6 +24,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/ذلكم فذوقوه وأن - 8-14#Teks ayat|Al-Anfal 8:14]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/وما كان صلاتهم - 8-35#Teks ayat|Al-Anfal 8:35]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وقالت أولاهم لأخراهم - 7-39#Teks ayat|Al-A'raf 7:39]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ولو ترى إذ - 6-30#Teks ayat|Al-An'am 6:30]]"
 cssclasses:
   - arabic-note
 ---
@@ -212,6 +213,14 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 7:39:10](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A39%3A10%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ولو ترى إذ - 6-30#Teks ayat|Al-An'am 6:30]]
+  - Bentuk ayat: `فَذُوقُوا`
+  - Makna pada ayat: maka rasakanlah
+  - Fungsi gramatikal: SUP – prefixed supplemental particle ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; الفاء زائدة ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `فَ` (segmen QAC SUP), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `SUP – prefixed supplemental particle ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; الفاء زائدة ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 6:30:15](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A30%3A15%29)
 
 ## Pertanyaan terbuka
 

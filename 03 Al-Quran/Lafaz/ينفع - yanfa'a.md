@@ -22,6 +22,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/ويعبدون من دون - 10-18#Teks ayat|Yunus 10:18]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/ولا تدع من - 10-106#Teks ayat|Yunus 10:106]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/هل ينظرون إلا - 6-158#Teks ayat|Al-An'am 6:158]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قال الله هذا - 5-119#Teks ayat|Al-Ma'idah 5:119]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل أندعو من - 6-71#Teks ayat|Al-An'am 6:71]]"
 cssclasses:
   - arabic-note
 ---
@@ -189,6 +191,22 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 6:158:21](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A158%3A21%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/قال الله هذا - 5-119#Teks ayat|Al-Ma'idah 5:119]]
+  - Bentuk ayat: `يَنفَعُ`
+  - Makna pada ayat: bermanfaat
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 5:119:5](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A119%3A5%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل أندعو من - 6-71#Teks ayat|Al-An'am 6:71]]
+  - Bentuk ayat: `يَنفَعُنَا`
+  - Makna pada ayat: memberi manfaat kepada kita
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; PRON – 1st person plural object pronoun ; فعل مضارع و«نا» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; PRON – 1st person plural object pronoun ; فعل مضارع و«نا» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 6:71:8](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A71%3A8%29)
 
 ## Pertanyaan terbuka
 

@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/ذلك جزاء أعداء - 41-28#Teks ayat|Fussilat 41:28]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/والله فضل بعضكم - 16-71#Teks ayat|An-Nahl 16:71]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/الذين اتخذوا دينهم - 7-51#Teks ayat|Al-A'raf 7:51]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قد نعلم إنه - 6-33#Teks ayat|Al-An'am 6:33]]"
 cssclasses:
   - arabic-note
 ---
@@ -85,6 +86,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 7:51:19](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A51%3A19%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قد نعلم إنه - 6-33#Teks ayat|Al-An'am 6:33]]
+  - Bentuk ayat: `يَجْحَدُونَ`
+  - Makna pada ayat: mereka menyangkal
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 6:33:14](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A33%3A14%29)
 
 ## Pertanyaan terbuka
 

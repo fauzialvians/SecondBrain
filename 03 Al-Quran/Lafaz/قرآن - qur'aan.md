@@ -70,6 +70,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/وما كان هذا - 10-37#Teks ayat|Yunus 10:37]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/وما تكون في - 10-61#Teks ayat|Yunus 10:61]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإذا قرئ القرآن - 7-204#Teks ayat|Al-A'raf 7:204]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-101#Teks ayat|Al-Ma'idah 5:101]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل أي شيء - 6-19#Teks ayat|Al-An'am 6:19]]"
 cssclasses:
   - arabic-note
 ---
@@ -631,6 +633,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `PN – nominative masculine proper noun → Quran ; اسم علم مرفوع`
   - Sumber: [QAC 7:204:3](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A204%3A3%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-101#Teks ayat|Al-Ma'idah 5:101]]
+  - Bentuk ayat: `الْقُرْآنُ`
+  - Makna pada ayat: Al Qur'an
+  - Fungsi gramatikal: PN – nominative masculine proper noun → Quran ; اسم علم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `PN – nominative masculine proper noun → Quran ; اسم علم مرفوع`
+  - Sumber: [QAC 5:101:17](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A101%3A17%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل أي شيء - 6-19#Teks ayat|Al-An'am 6:19]]
+  - Bentuk ayat: `الْقُرْآنُ`
+  - Makna pada ayat: Al Qur'an
+  - Fungsi gramatikal: PN – nominative masculine proper noun → Quran ; اسم علم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `PN – nominative masculine proper noun → Quran ; اسم علم مرفوع`
+  - Sumber: [QAC 6:19:14](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A19%3A14%29)
 
 ## Pertanyaan terbuka
 

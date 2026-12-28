@@ -3,7 +3,7 @@ type: quran-lexeme
 lemma: "قُضِيَ"
 root: "[[03 Al-Quran/Akar Kata/Referensi/قضي|قضي]]"
 part_of_speech: "fiil (QAC POS V)"
-meaning: "telah selesai"
+meaning: "telah selesai; diputuskan"
 occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/وإذ صرفنا إليك - 46-29#Teks ayat|Al-Ahqaf 46:29]]"
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وما تفرقوا إلا - 42-14#Teks ayat|Ash-Shuraa 42:14]]"
@@ -21,6 +21,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/وما كان الناس - 10-19#Teks ayat|Yunus 10:19]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/ولكل أمة رسول - 10-47#Teks ayat|Yunus 10:47]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/ولو أن لكل - 10-54#Teks ayat|Yunus 10:54]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وقالوا لولا أنزل - 6-8#Teks ayat|Al-An'am 6:8]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل لو أن - 6-58#Teks ayat|Al-An'am 6:58]]"
 cssclasses:
   - arabic-note
 ---
@@ -31,7 +33,7 @@ cssclasses:
 > **Lafaz:** قُضِيَ
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/قضي|قضي]]
 > **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
-> **Arti ringkas:** telah selesai
+> **Arti ringkas:** telah selesai; diputuskan
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -175,6 +177,24 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular passive perfect verb ; الواو عاطفة ; فعل ماض مبني للمجهول`
   - Sumber: [QAC 10:54:16](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A54%3A16%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وقالوا لولا أنزل - 6-8#Teks ayat|Al-An'am 6:8]]
+  - Bentuk ayat: `لَّقُضِيَ`
+  - Makna pada ayat: tentu diputuskan
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; V – 3rd person masculine singular passive perfect verb ; اللام لام التوكيد ; فعل ماض مبني للمجهول
+  - Imbuhan: `لَّ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 3rd person masculine singular passive perfect verb ; اللام لام التوكيد ; فعل ماض مبني للمجهول`
+  - Sumber: [QAC 6:8:9](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A8%3A9%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل لو أن - 6-58#Teks ayat|Al-An'am 6:58]]
+  - Bentuk ayat: `لَقُضِيَ`
+  - Makna pada ayat: tentu telah diputuskan
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; V – 3rd person masculine singular passive perfect verb ; اللام لام التوكيد ; فعل ماض مبني للمجهول
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 3rd person masculine singular passive perfect verb ; اللام لام التوكيد ; فعل ماض مبني للمجهول`
+  - Sumber: [QAC 6:58:8](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A58%3A8%29)
 
 ## Pertanyaan terbuka
 

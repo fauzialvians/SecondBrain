@@ -3,7 +3,7 @@ type: quran-lexeme
 lemma: "مَوْلَىٰ"
 root: "[[03 Al-Quran/Akar Kata/Referensi/ولي|ولي]]"
 part_of_speech: "isim (QAC POS N)"
-meaning: "pelindung"
+meaning: "pelindung; penguasa/pemimpin"
 occurrences:
   - "[[03 Al-Quran/Ayat/066 At-Tahrim/قد فرض الله - 66-2#Teks ayat|At-Tahrim 66:2]]"
   - "[[03 Al-Quran/Ayat/066 At-Tahrim/إن تتوبا إلى - 66-4#Teks ayat|At-Tahrim 66:4]]"
@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/هنالك تبلو كل - 10-30#Teks ayat|Yunus 10:30]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/قل لن يصيبنا - 9-51#Teks ayat|At-Tawbah 9:51]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/وإن تولوا فاعلموا - 8-40#Teks ayat|Al-Anfal 8:40]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ثم ردوا إلى - 6-62#Teks ayat|Al-An'am 6:62]]"
 cssclasses:
   - arabic-note
 ---
@@ -26,7 +27,7 @@ cssclasses:
 > **Lafaz:** مَوْلَىٰ
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/ولي|ولي]]
 > **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
-> **Arti ringkas:** pelindung
+> **Arti ringkas:** pelindung; penguasa/pemimpin
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -169,6 +170,15 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 8:40:8](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A40%3A8%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ثم ردوا إلى - 6-62#Teks ayat|Al-An'am 6:62]]
+  - Bentuk ayat: `مَوْلَاهُمُ`
+  - Makna pada ayat: Penguasa/Pemimpin mereka
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 6:62:5](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A62%3A5%29)
 
 ## Pertanyaan terbuka
 

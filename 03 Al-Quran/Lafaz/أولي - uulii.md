@@ -34,6 +34,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/ما كان للنبي - 9-113#Teks ayat|At-Tawbah 9:113]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/والذين آمنوا من - 8-75#Teks ayat|Al-Anfal 8:75]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/وإذا أنزلت سورة - 9-86#Teks ayat|At-Tawbah 9:86]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قل لا يستوي - 5-100#Teks ayat|Al-Ma'idah 5:100]]"
 cssclasses:
   - arabic-note
 ---
@@ -290,6 +291,14 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
   - Sumber: [QAC 9:86:11](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A86%3A11%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/قل لا يستوي - 5-100#Teks ayat|Al-Ma'idah 5:100]]
+  - Bentuk ayat: `يَا أُولِي`
+  - Makna pada ayat: wahai orang-orang
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – accusative masculine plural noun ; أداة نداء ; اسم منصوب
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – accusative masculine plural noun ; أداة نداء ; اسم منصوب`
+  - Sumber: [QAC 5:100:12](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A100%3A12%29)
 
 ## Pertanyaan terbuka
 

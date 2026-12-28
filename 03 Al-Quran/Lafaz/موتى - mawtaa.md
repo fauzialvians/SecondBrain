@@ -17,6 +17,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/ولو أن قرآنا - 13-31#Teks ayat|Ar-Ra'd 13:31]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ولو أننا نزلنا - 6-111#Teks ayat|Al-An'am 6:111]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وهو الذي يرسل - 7-57#Teks ayat|Al-A'raf 7:57]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إذ قال الله - 5-110#Teks ayat|Al-Ma'idah 5:110]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/إنما يستجيب الذين - 6-36#Teks ayat|Al-An'am 6:36]]"
 cssclasses:
   - arabic-note
 ---
@@ -140,6 +142,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative plural noun ; اسم منصوب`
   - Sumber: [QAC 7:57:27](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A57%3A27%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/إذ قال الله - 5-110#Teks ayat|Al-Ma'idah 5:110]]
+  - Bentuk ayat: `الْمَوْتَىٰ`
+  - Makna pada ayat: orang mati
+  - Fungsi gramatikal: N – accusative plural noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative plural noun ; اسم منصوب`
+  - Sumber: [QAC 5:110:45](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A110%3A45%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/إنما يستجيب الذين - 6-36#Teks ayat|Al-An'am 6:36]]
+  - Bentuk ayat: `وَالْمَوْتَىٰ`
+  - Makna pada ayat: dan orang-orang mati
+  - Fungsi gramatikal: REM – prefixed resumption particle ; N – nominative plural noun ; الواو استئنافية ; اسم مرفوع
+  - Imbuhan: `وَ` (segmen QAC REM), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `REM – prefixed resumption particle ; N – nominative plural noun ; الواو استئنافية ; اسم مرفوع`
+  - Sumber: [QAC 6:36:5](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A36%3A5%29)
 
 ## Pertanyaan terbuka
 

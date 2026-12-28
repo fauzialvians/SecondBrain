@@ -37,6 +37,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال فرعون آمنتم - 7-123#Teks ayat|Al-A'raf 7:123]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولما جاء موسى - 7-143#Teks ayat|Al-A'raf 7:143]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قل يا قوم اعملوا - 6-135#Teks ayat|Al-An'am 6:135]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/فقد كذبوا بالحق - 6-5#Teks ayat|Al-An'am 6:5]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/لكل نبإ مستقر - 6-67#Teks ayat|Al-An'am 6:67]]"
 cssclasses:
   - arabic-note
 ---
@@ -320,6 +322,22 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; FUT – future particle ; الفاء استئنافية ; حرف استقبال`
   - Sumber: [QAC 6:135:8](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A135%3A8%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/فقد كذبوا بالحق - 6-5#Teks ayat|Al-An'am 6:5]]
+  - Bentuk ayat: `فَسَوْفَ`
+  - Makna pada ayat: maka kelak
+  - Fungsi gramatikal: RSLT – prefixed result particle ; FUT – future particle ; الفاء واقعة في جواب الشرط ; حرف استقبال
+  - Imbuhan: `فَ` (segmen QAC RSLT)
+  - Morfologi QAC: `RSLT – prefixed result particle ; FUT – future particle ; الفاء واقعة في جواب الشرط ; حرف استقبال`
+  - Sumber: [QAC 6:5:6](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A5%3A6%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/لكل نبإ مستقر - 6-67#Teks ayat|Al-An'am 6:67]]
+  - Bentuk ayat: `وَسَوْفَ`
+  - Makna pada ayat: dan kelak
+  - Fungsi gramatikal: REM – prefixed resumption particle ; FUT – future particle ; الواو استئنافية ; حرف استقبال
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; FUT – future particle ; الواو استئنافية ; حرف استقبال`
+  - Sumber: [QAC 6:67:4](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A67%3A4%29)
 
 ## Pertanyaan terbuka
 

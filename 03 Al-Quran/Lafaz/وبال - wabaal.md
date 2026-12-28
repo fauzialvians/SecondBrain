@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/كمثل الذين من - 59-15#Teks ayat|Al-Hashr 59:15]]"
   - "[[03 Al-Quran/Ayat/064 At-Taghabun/ألم يأتكم نبأ - 64-5#Teks ayat|At-Taghabun 64:5]]"
   - "[[03 Al-Quran/Ayat/065 At-Talaq/فذاقت وبال أمرها - 65-9#Teks ayat|At-Talaq 65:9]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-95#Teks ayat|Al-Ma'idah 5:95]]"
 cssclasses:
   - arabic-note
 ---
@@ -56,6 +57,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 65:9:2](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A9%3A2%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-95#Teks ayat|Al-Ma'idah 5:95]]
+  - Bentuk ayat: `وَبَالَ`
+  - Makna pada ayat: akibat buruk
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 5:95:36](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A95%3A36%29)
 
 ## Pertanyaan terbuka
 

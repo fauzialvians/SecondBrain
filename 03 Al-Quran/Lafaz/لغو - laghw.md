@@ -3,7 +3,7 @@ type: quran-lexeme
 lemma: "لَغْو"
 root: "[[03 Al-Quran/Akar Kata/Referensi/لغو|لغو]]"
 part_of_speech: "isim (QAC POS N)"
-meaning: "sia-sia"
+meaning: "sia-sia; tidak disengaja/main-main"
 occurrences:
   - "[[03 Al-Quran/Ayat/078 An-Naba/لا يسمعون فيها - 78-35#Teks ayat|An-Naba 78:35]]"
   - "[[03 Al-Quran/Ayat/052 At-Tur/يتنازعون فيها كأسا - 52-23#Teks ayat|At-Tur 52:23]]"
@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/والذين لا يشهدون - 25-72#Teks ayat|Al-Furqan 25:72]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/والذين هم عن - 23-3#Teks ayat|Al-Mu'minun 23:3]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/لا يسمعون فيها - 19-62#Teks ayat|Maryam 19:62]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لا يؤاخذكم الله - 5-89#Teks ayat|Al-Ma'idah 5:89]]"
 cssclasses:
   - arabic-note
 ---
@@ -22,7 +23,7 @@ cssclasses:
 > **Lafaz:** لَغْو
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/لغو|لغو]]
 > **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
-> **Arti ringkas:** sia-sia
+> **Arti ringkas:** sia-sia; tidak disengaja/main-main
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -95,6 +96,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 19:62:4](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A62%3A4%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/لا يؤاخذكم الله - 5-89#Teks ayat|Al-Ma'idah 5:89]]
+  - Bentuk ayat: `بِاللَّغْوِ`
+  - Makna pada ayat: karena main-main
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 5:89:4](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A89%3A4%29)
 
 ## Pertanyaan terbuka
 

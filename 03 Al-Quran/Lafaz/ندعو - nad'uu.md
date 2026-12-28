@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/يوم ندعو كل - 17-71#Teks ayat|Al-Isra 17:71]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وربطنا على قلوبهم - 18-14#Teks ayat|Al-Kahf 18:14]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وإذا رأى الذين - 16-86#Teks ayat|An-Nahl 16:86]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل أندعو من - 6-71#Teks ayat|Al-An'am 6:71]]"
 cssclasses:
   - arabic-note
 ---
@@ -74,6 +75,14 @@ cssclasses:
   - Fungsi gramatikal: V – 1st person plural imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 1st person plural imperfect verb ; فعل مضارع`
   - Sumber: [QAC 16:86:12](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A86%3A12%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل أندعو من - 6-71#Teks ayat|Al-An'am 6:71]]
+  - Bentuk ayat: `أَنَدْعُو`
+  - Makna pada ayat: apakah kita akan menyeru
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; V – 1st person plural imperfect verb ; الهمزة همزة استفهام ; فعل مضارع
+  - Imbuhan: `أَ` (segmen QAC INTG)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; V – 1st person plural imperfect verb ; الهمزة همزة استفهام ; فعل مضارع`
+  - Sumber: [QAC 6:71:2](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A71%3A2%29)
 
 ## Pertanyaan terbuka
 

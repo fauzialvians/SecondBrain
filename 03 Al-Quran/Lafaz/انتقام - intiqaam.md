@@ -7,6 +7,7 @@ meaning: "hukuman"
 occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/ومن يهد الله - 39-37#Teks ayat|Az-Zumar 39:37]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/فلا تحسبن الله - 14-47#Teks ayat|Ibrahim 14:47]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-95#Teks ayat|Al-Ma'idah 5:95]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite (form VIII) verbal noun ; اسم مجرور`
   - Sumber: [QAC 14:47:11](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A47%3A11%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-95#Teks ayat|Al-Ma'idah 5:95]]
+  - Bentuk ayat: `انتِقَامٍ`
+  - Makna pada ayat: hak menyiksa
+  - Fungsi gramatikal: N – genitive masculine indefinite (form VIII) verbal noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite (form VIII) verbal noun ; اسم مجرور`
+  - Sumber: [QAC 5:95:50](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A95%3A50%29)
 
 ## Pertanyaan terbuka
 

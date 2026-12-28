@@ -17,6 +17,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وإذا بدلنا آية - 16-101#Teks ayat|An-Nahl 16:101]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/إذ يغشيكم النعاس - 8-11#Teks ayat|Al-Anfal 8:11]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قل إنما حرم - 7-33#Teks ayat|Al-A'raf 7:33]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إذ قال الحواريون - 5-112#Teks ayat|Al-Ma'idah 5:112]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وقالوا لولا نزل - 6-37#Teks ayat|Al-An'am 6:37]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وكيف أخاف ما - 6-81#Teks ayat|Al-An'am 6:81]]"
 cssclasses:
   - arabic-note
 ---
@@ -133,6 +136,27 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form II) imperfect verb, jussive mood ; فعل مضارع مجزوم
   - Morfologi QAC: `V – 3rd person masculine singular (form II) imperfect verb, jussive mood ; فعل مضارع مجزوم`
   - Sumber: [QAC 7:33:20](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A33%3A20%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/إذ قال الحواريون - 5-112#Teks ayat|Al-Ma'idah 5:112]]
+  - Bentuk ayat: `يُنَزِّلَ`
+  - Makna pada ayat: menurunkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 5:112:11](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A112%3A11%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وقالوا لولا نزل - 6-37#Teks ayat|Al-An'am 6:37]]
+  - Bentuk ayat: `يُنَزِّلَ`
+  - Makna pada ayat: menurunkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 6:37:14](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A37%3A14%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وكيف أخاف ما - 6-81#Teks ayat|Al-An'am 6:81]]
+  - Bentuk ayat: `يُنَزِّلْ`
+  - Makna pada ayat: (Allah) menurunkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 6:81:12](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A81%3A12%29)
 
 ## Pertanyaan terbuka
 

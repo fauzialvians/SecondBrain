@@ -23,6 +23,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/الله الذي رفع - 13-2#Teks ayat|Ar-Ra'd 13:2]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/قالت رسلهم أفي - 14-10#Teks ayat|Ibrahim 14:10]]"
   - "[[03 Al-Quran/Ayat/011 Hud/وأن استغفروا ربكم - 11-3#Teks ayat|Hud 11:3]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/هو الذي خلقكم - 6-2#Teks ayat|Al-An'am 6:2]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي يتوفاكم - 6-60#Teks ayat|Al-An'am 6:60]]"
 cssclasses:
   - arabic-note
 ---
@@ -194,6 +196,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite (form II) passive participle ; اسم مجرور`
   - Sumber: [QAC 11:3:12](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A3%3A12%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/هو الذي خلقكم - 6-2#Teks ayat|Al-An'am 6:2]]
+  - Bentuk ayat: `مُّسَمًّى`
+  - Makna pada ayat: ditentukan
+  - Fungsi gramatikal: ADJ – nominative masculine indefinite (form II) passive participle ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine indefinite (form II) passive participle ; صفة مرفوعة`
+  - Sumber: [QAC 6:2:10](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A2%3A10%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي يتوفاكم - 6-60#Teks ayat|Al-An'am 6:60]]
+  - Bentuk ayat: `مُّسَمًّى ۖ`
+  - Makna pada ayat: telah ditentukan
+  - Fungsi gramatikal: ADJ – nominative masculine indefinite (form II) passive participle ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine indefinite (form II) passive participle ; صفة مرفوعة`
+  - Sumber: [QAC 6:60:14](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A60%3A14%29)
 
 ## Pertanyaan terbuka
 

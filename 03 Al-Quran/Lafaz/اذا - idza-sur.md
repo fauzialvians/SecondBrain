@@ -20,6 +20,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وأوحينا إلى موسى - 7-117#Teks ayat|Al-A'raf 7:117]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فلما كشفنا عنهم - 7-135#Teks ayat|Al-A'raf 7:135]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/إن الذين اتقوا - 7-201#Teks ayat|Al-A'raf 7:201]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/فلما نسوا ما - 6-44#Teks ayat|Al-An'am 6:44]]"
 cssclasses:
   - arabic-note
 ---
@@ -161,6 +162,14 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; SUR – surprise particle ; الفاء استئنافية ; حرف فجاءة`
   - Sumber: [QAC 7:201:10](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A201%3A10%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/فلما نسوا ما - 6-44#Teks ayat|Al-An'am 6:44]]
+  - Bentuk ayat: `فَإِذَا`
+  - Makna pada ayat: maka ketika itu
+  - Fungsi gramatikal: REM – prefixed resumption particle ; SUR – surprise particle ; الفاء استئنافية ; حرف فجاءة
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; SUR – surprise particle ; الفاء استئنافية ; حرف فجاءة`
+  - Sumber: [QAC 6:44:18](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A44%3A18%29)
 
 ## Pertanyaan terbuka
 

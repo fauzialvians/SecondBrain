@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "aku bukan"
 occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإذ أخذ ربك - 7-172#Teks ayat|Al-A'raf 7:172]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وكذب به قومك - 6-66#Teks ayat|Al-An'am 6:66]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `أَ` (segmen QAC INTG), `تُ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `INTG – prefixed interrogative alif ; V – 1st person singular perfect verb ; PRON – subject pronoun ; الهمزة همزة استفهام ; فعل ماض من اخوات «كان» والتاء ضمير متصل في محل رفع اسم «لس»`
   - Sumber: [QAC 7:172:13](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A172%3A13%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وكذب به قومك - 6-66#Teks ayat|Al-An'am 6:66]]
+  - Bentuk ayat: `لَّسْتُ`
+  - Makna pada ayat: aku bukan
+  - Fungsi gramatikal: V – 1st person singular perfect verb ; PRON – subject pronoun ; فعل ماض من اخوات «كان» والتاء ضمير متصل في محل رفع اسم «لس»
+  - Imbuhan: `تُ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person singular perfect verb ; PRON – subject pronoun ; فعل ماض من اخوات «كان» والتاء ضمير متصل في محل رفع اسم «لس»`
+  - Sumber: [QAC 6:66:7](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A66%3A7%29)
 
 ## Pertanyaan terbuka
 

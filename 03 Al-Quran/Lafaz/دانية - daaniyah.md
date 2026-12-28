@@ -3,10 +3,11 @@ type: quran-lexeme
 lemma: "دَانِيَة"
 root: "[[03 Al-Quran/Akar Kata/Referensi/دنو|دنو]]"
 part_of_speech: "isim (QAC POS N)"
-meaning: "dekat"
+meaning: "dekat; menjuntai"
 occurrences:
   - "[[03 Al-Quran/Ayat/069 Al-Haqqah/قطوفها دانية - 69-23#Teks ayat|Al-Haqqah 69:23]]"
   - "[[03 Al-Quran/Ayat/076 Al-Insan/ودانية عليهم ظلالها - 76-14#Teks ayat|Al-Insan 76:14]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي أنزل - 6-99#Teks ayat|Al-An'am 6:99]]"
 cssclasses:
   - arabic-note
 ---
@@ -17,7 +18,7 @@ cssclasses:
 > **Lafaz:** دَانِيَة
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/دنو|دنو]]
 > **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
-> **Arti ringkas:** dekat
+> **Arti ringkas:** dekat; menjuntai
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -51,6 +52,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative feminine indefinite active participle ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 76:14:1](https://corpus.quran.com/wordmorphology.jsp?location=%2876%3A14%3A1%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي أنزل - 6-99#Teks ayat|Al-An'am 6:99]]
+  - Bentuk ayat: `دَانِيَةٌ`
+  - Makna pada ayat: menjulai
+  - Fungsi gramatikal: ADJ – nominative feminine indefinite active participle ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative feminine indefinite active participle ; صفة مرفوعة`
+  - Sumber: [QAC 6:99:24](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A99%3A24%29)
 
 ## Pertanyaan terbuka
 

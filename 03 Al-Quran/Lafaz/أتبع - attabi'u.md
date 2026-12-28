@@ -10,6 +10,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال له موسى - 18-66#Teks ayat|Al-Kahf 18:66]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/وإذا تتلى عليهم - 10-15#Teks ayat|Yunus 10:15]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإذا لم تأتهم - 7-203#Teks ayat|Al-A'raf 7:203]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل لا أقول - 6-50#Teks ayat|Al-An'am 6:50]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل إني نهيت - 6-56#Teks ayat|Al-An'am 6:56]]"
 cssclasses:
   - arabic-note
 ---
@@ -75,6 +77,20 @@ cssclasses:
   - Fungsi gramatikal: V – 1st person singular (form VIII) imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 1st person singular (form VIII) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 7:203:10](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A203%3A10%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل لا أقول - 6-50#Teks ayat|Al-An'am 6:50]]
+  - Bentuk ayat: `أَتَّبِعُ`
+  - Makna pada ayat: aku mengikuti
+  - Fungsi gramatikal: V – 1st person singular (form VIII) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 1st person singular (form VIII) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 6:50:17](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A50%3A17%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل إني نهيت - 6-56#Teks ayat|Al-An'am 6:56]]
+  - Bentuk ayat: `أَتَّبِعُ`
+  - Makna pada ayat: aku mengikuti
+  - Fungsi gramatikal: V – 1st person singular (form VIII) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 1st person singular (form VIII) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 6:56:13](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A56%3A13%29)
 
 ## Pertanyaan terbuka
 

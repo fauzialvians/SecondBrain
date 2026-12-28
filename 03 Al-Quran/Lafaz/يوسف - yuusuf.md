@@ -30,6 +30,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/يوسف أعرض عن - 12-29#Teks ayat|Yusuf 12:29]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/يوسف أيها الصديق - 12-46#Teks ayat|Yusuf 12:46]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/قال ما خطبكن - 12-51#Teks ayat|Yusuf 12:51]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ووهبنا له إسحاق - 6-84#Teks ayat|Al-An'am 6:84]]"
 cssclasses:
   - arabic-note
 ---
@@ -244,6 +245,14 @@ cssclasses:
   - Fungsi gramatikal: PN – accusative masculine proper noun → Yusuf ; اسم علم منصوب
   - Morfologi QAC: `PN – accusative masculine proper noun → Yusuf ; اسم علم منصوب`
   - Sumber: [QAC 12:51:6](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A51%3A6%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ووهبنا له إسحاق - 6-84#Teks ayat|Al-An'am 6:84]]
+  - Bentuk ayat: `وَيُوسُفَ`
+  - Makna pada ayat: dan Yusuf
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – accusative masculine proper noun → Yusuf ; الواو عاطفة ; اسم علم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – accusative masculine proper noun → Yusuf ; الواو عاطفة ; اسم علم منصوب`
+  - Sumber: [QAC 6:84:16](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A84%3A16%29)
 
 ## Pertanyaan terbuka
 

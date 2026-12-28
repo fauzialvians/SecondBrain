@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وإسماعيل وإدريس وذا - 21-85#Teks ayat|Al-Anbiya 21:85]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/واذكر في الكتاب - 19-54#Teks ayat|Maryam 19:54]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/الحمد لله الذي - 14-39#Teks ayat|Ibrahim 14:39]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وإسماعيل واليسع ويونس - 6-86#Teks ayat|Al-An'am 6:86]]"
 cssclasses:
   - arabic-note
 ---
@@ -64,6 +65,14 @@ cssclasses:
   - Fungsi gramatikal: PN – accusative masculine proper noun → Ishmael ; اسم علم منصوب
   - Morfologi QAC: `PN – accusative masculine proper noun → Ishmael ; اسم علم منصوب`
   - Sumber: [QAC 14:39:8](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A39%3A8%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وإسماعيل واليسع ويونس - 6-86#Teks ayat|Al-An'am 6:86]]
+  - Bentuk ayat: `وَإِسْمَاعِيلَ`
+  - Makna pada ayat: dan Ismail
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – accusative masculine proper noun → Ishmael ; الواو عاطفة ; اسم علم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – accusative masculine proper noun → Ishmael ; الواو عاطفة ; اسم علم منصوب`
+  - Sumber: [QAC 6:86:1](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A86%3A1%29)
 
 ## Pertanyaan terbuka
 

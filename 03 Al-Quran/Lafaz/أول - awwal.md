@@ -23,6 +23,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/فإن رجعك الله - 9-83#Teks ayat|At-Tawbah 9:83]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولما جاء موسى - 7-143#Teks ayat|Al-A'raf 7:143]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/لا شريك له - 6-163#Teks ayat|Al-An'am 6:163]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قال عيسى ابن - 5-114#Teks ayat|Al-Ma'idah 5:114]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل أغير الله - 6-14#Teks ayat|Al-An'am 6:14]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ولقد جئتمونا فرادى - 6-94#Teks ayat|Al-An'am 6:94]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ونقلب أفئدتهم وأبصارهم - 6-110#Teks ayat|Al-An'am 6:110]]"
 cssclasses:
   - arabic-note
 ---
@@ -179,6 +183,36 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
   - Sumber: [QAC 6:163:7](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A163%3A7%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/قال عيسى ابن - 5-114#Teks ayat|Al-Ma'idah 5:114]]
+  - Bentuk ayat: `لِّأَوَّلِنَا`
+  - Makna pada ayat: bagi yang pertama dari kami
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine singular noun ; PRON – 1st person plural possessive pronoun ; جار ومجرور و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `لِّ` (huruf jar prefiks), `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine singular noun ; PRON – 1st person plural possessive pronoun ; جار ومجرور و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 5:114:15](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A114%3A15%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل أغير الله - 6-14#Teks ayat|Al-An'am 6:14]]
+  - Bentuk ayat: `أَوَّلَ`
+  - Makna pada ayat: pertama
+  - Fungsi gramatikal: N – accusative masculine singular noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine singular noun ; اسم منصوب`
+  - Sumber: [QAC 6:14:18](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A14%3A18%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ولقد جئتمونا فرادى - 6-94#Teks ayat|Al-An'am 6:94]]
+  - Bentuk ayat: `أَوَّلَ`
+  - Makna pada ayat: pertama
+  - Fungsi gramatikal: T – accusative masculine singular time adverb ; ظرف زمان منصوب
+  - Morfologi QAC: `T – accusative masculine singular time adverb ; ظرف زمان منصوب`
+  - Sumber: [QAC 6:94:6](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A94%3A6%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ونقلب أفئدتهم وأبصارهم - 6-110#Teks ayat|Al-An'am 6:110]]
+  - Bentuk ayat: `أَوَّلَ`
+  - Makna pada ayat: pertama
+  - Fungsi gramatikal: T – accusative masculine singular time adverb ; ظرف زمان منصوب
+  - Morfologi QAC: `T – accusative masculine singular time adverb ; ظرف زمان منصوب`
+  - Sumber: [QAC 6:110:8](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A110%3A8%29)
 
 ## Pertanyaan terbuka
 

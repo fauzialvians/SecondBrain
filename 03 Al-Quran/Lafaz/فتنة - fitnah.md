@@ -30,6 +30,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/واتقوا فتنة لا - 8-25#Teks ayat|Al-Anfal 8:25]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/واعلموا أنما أموالكم - 8-28#Teks ayat|Al-Anfal 8:28]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/وقاتلوهم حتى لا - 8-39#Teks ayat|Al-Anfal 8:39]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ثم لم تكن - 6-23#Teks ayat|Al-An'am 6:23]]"
 cssclasses:
   - arabic-note
 ---
@@ -259,9 +260,18 @@ cssclasses:
   - Morfologi QAC: `N – nominative feminine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 8:39:5](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A39%3A5%29)
 
+- [[03 Al-Quran/Ayat/006 Al-An'am/ثم لم تكن - 6-23#Teks ayat|Al-An'am 6:23]]
+  - Bentuk ayat: `فِتْنَتُهُمْ`
+  - Makna pada ayat: fitnah mereka
+  - Fungsi gramatikal: N – nominative feminine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative feminine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 6:23:4](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A23%3A4%29)
+
 ## Pertanyaan terbuka
 
-
+- Gloss Quran.com untuk `فِتْنَتُهُمْ` (6:23:4) adalah “fitnah mereka”, sedangkan terjemahan Kemenag memakai “jawaban atas kebohongan mereka”. Perlu dibandingkan dengan rujukan leksikal.
 
 ## Tautan
 

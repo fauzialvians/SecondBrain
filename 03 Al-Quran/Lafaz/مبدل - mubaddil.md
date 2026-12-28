@@ -7,6 +7,7 @@ meaning: "yang mengubah"
 occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/واتل ما أوحي - 18-27#Teks ayat|Al-Kahf 18:27]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وتمت كلمت ربك - 6-115#Teks ayat|Al-An'am 6:115]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ولقد كذبت رسل - 6-34#Teks ayat|Al-An'am 6:34]]"
 cssclasses:
   - arabic-note
 ---
@@ -47,6 +48,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine (form II) active participle ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine (form II) active participle ; اسم منصوب`
   - Sumber: [QAC 6:115:7](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A115%3A7%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ولقد كذبت رسل - 6-34#Teks ayat|Al-An'am 6:34]]
+  - Bentuk ayat: `مُبَدِّلَ`
+  - Makna pada ayat: dapat merubah
+  - Fungsi gramatikal: N – accusative masculine (form II) active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine (form II) active participle ; اسم منصوب`
+  - Sumber: [QAC 6:34:15](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A34%3A15%29)
 
 ## Pertanyaan terbuka
 

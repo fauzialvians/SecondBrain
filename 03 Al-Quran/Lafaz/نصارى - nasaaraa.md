@@ -7,6 +7,7 @@ meaning: "orang-orang Nasrani"
 occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/إن الذين آمنوا - 22-17#Teks ayat|Al-Hajj 22:17]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/وقالت اليهود عزير - 9-30#Teks ayat|At-Tawbah 9:30]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لتجدن أشد الناس - 5-82#Teks ayat|Al-Ma'idah 5:82]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,13 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `PN – nominative plural proper noun → Christianity ; اسم علم مرفوع`
   - Sumber: [QAC 9:30:7](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A30%3A7%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/لتجدن أشد الناس - 5-82#Teks ayat|Al-Ma'idah 5:82]]
+  - Bentuk ayat: `نَصَارَىٰ ۚ`
+  - Makna pada ayat: orang-orang Nasrani
+  - Fungsi gramatikal: PN – nominative plural proper noun → Christianity ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative plural proper noun → Christianity ; اسم علم مرفوع`
+  - Sumber: [QAC 5:82:18](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A82%3A18%29)
 
 ## Pertanyaan terbuka
 

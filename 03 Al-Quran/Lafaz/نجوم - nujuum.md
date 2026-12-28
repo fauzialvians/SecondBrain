@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ألم تر أن - 22-18#Teks ayat|Al-Hajj 22:18]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وسخر لكم الليل - 16-12#Teks ayat|An-Nahl 16:12]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/إن ربكم الله - 7-54#Teks ayat|Al-A'raf 7:54]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي جعل - 6-97#Teks ayat|Al-An'am 6:97]]"
 cssclasses:
   - arabic-note
 ---
@@ -104,6 +105,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural noun → Star ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 7:54:22](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A54%3A22%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي جعل - 6-97#Teks ayat|Al-An'am 6:97]]
+  - Bentuk ayat: `النُّجُومَ`
+  - Makna pada ayat: bintang-bintang
+  - Fungsi gramatikal: N – accusative masculine plural noun → Star ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural noun → Star ; اسم منصوب`
+  - Sumber: [QAC 6:97:5](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A97%3A5%29)
 
 ## Pertanyaan terbuka
 

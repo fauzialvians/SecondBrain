@@ -15,6 +15,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قل يا أيها الناس - 7-158#Teks ayat|Al-A'raf 7:158]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/وإذ يعدكم الله - 8-7#Teks ayat|Al-Anfal 8:7]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وتمت كلمت ربك - 6-115#Teks ayat|Al-An'am 6:115]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ولقد كذبت رسل - 6-34#Teks ayat|Al-An'am 6:34]]"
 cssclasses:
   - arabic-note
 ---
@@ -134,6 +135,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `P – prefixed preposition lām ; N – genitive feminine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 6:115:8](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A115%3A8%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ولقد كذبت رسل - 6-34#Teks ayat|Al-An'am 6:34]]
+  - Bentuk ayat: `لِكَلِمَاتِ`
+  - Makna pada ayat: bagi kalimat-kalimat
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive feminine plural noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive feminine plural noun ; جار ومجرور`
+  - Sumber: [QAC 6:34:16](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A34%3A16%29)
 
 ## Pertanyaan terbuka
 

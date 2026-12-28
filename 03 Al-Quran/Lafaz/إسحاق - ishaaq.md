@@ -15,6 +15,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/وامرأته قائمة فضحكت - 11-71#Teks ayat|Hud 11:71]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/وكذلك يجتبيك ربك - 12-6#Teks ayat|Yusuf 12:6]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/واتبعت ملة آبائي - 12-38#Teks ayat|Yusuf 12:38]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ووهبنا له إسحاق - 6-84#Teks ayat|Al-An'am 6:84]]"
 cssclasses:
   - arabic-note
 ---
@@ -124,6 +125,13 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – genitive proper noun → Isaac ; الواو عاطفة ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
   - Sumber: [QAC 12:38:5](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A38%3A5%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ووهبنا له إسحاق - 6-84#Teks ayat|Al-An'am 6:84]]
+  - Bentuk ayat: `إِسْحَاقَ`
+  - Makna pada ayat: Ishak
+  - Fungsi gramatikal: PN – accusative proper noun → Isaac ; اسم علم منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Isaac ; اسم علم منصوب`
+  - Sumber: [QAC 6:84:3](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A84%3A3%29)
 
 ## Pertanyaan terbuka
 

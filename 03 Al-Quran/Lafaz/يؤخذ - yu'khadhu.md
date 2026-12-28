@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/يعرف المجرمون بسيماهم - 55-41#Teks ayat|Ar-Rahman 55:41]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/فاليوم لا يؤخذ - 57-15#Teks ayat|Al-Hadid 57:15]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فخلف من بعدهم - 7-169#Teks ayat|Al-A'raf 7:169]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وذر الذين اتخذوا - 6-70#Teks ayat|Al-An'am 6:70]]"
 cssclasses:
   - arabic-note
 ---
@@ -57,6 +58,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular passive imperfect verb, jussive mood ; فعل مضارع مبني للمجهول مجزوم
   - Morfologi QAC: `V – 3rd person masculine singular passive imperfect verb, jussive mood ; فعل مضارع مبني للمجهول مجزوم`
   - Sumber: [QAC 7:169:20](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A169%3A20%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وذر الذين اتخذوا - 6-70#Teks ayat|Al-An'am 6:70]]
+  - Bentuk ayat: `يُؤْخَذْ`
+  - Makna pada ayat: diambil/diterima
+  - Fungsi gramatikal: V – 3rd person masculine singular passive imperfect verb, jussive mood ; فعل مضارع مبني للمجهول مجزوم
+  - Morfologi QAC: `V – 3rd person masculine singular passive imperfect verb, jussive mood ; فعل مضارع مبني للمجهول مجزوم`
+  - Sumber: [QAC 6:70:30](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A70%3A30%29)
 
 ## Pertanyaan terbuka
 

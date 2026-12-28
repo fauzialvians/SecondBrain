@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kami sangat menginginkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/إنا نطمع أن - 26-51#Teks ayat|Ash-Shu'ara 26:51]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وما لنا لا - 5-84#Teks ayat|Al-Ma'idah 5:84]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,14 @@ cssclasses:
   - Fungsi gramatikal: V – 1st person plural imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 1st person plural imperfect verb ; فعل مضارع`
   - Sumber: [QAC 26:51:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A51%3A2%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وما لنا لا - 5-84#Teks ayat|Al-Ma'idah 5:84]]
+  - Bentuk ayat: `وَنَطْمَعُ`
+  - Makna pada ayat: dan kami menginginkan
+  - Fungsi gramatikal: CIRC – prefixed circumstantial particle ; V – 1st person plural imperfect verb ; الواو حالية ; فعل مضارع
+  - Imbuhan: `وَ` (segmen QAC CIRC)
+  - Morfologi QAC: `CIRC – prefixed circumstantial particle ; V – 1st person plural imperfect verb ; الواو حالية ; فعل مضارع`
+  - Sumber: [QAC 5:84:10](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A84%3A10%29)
 
 ## Pertanyaan terbuka
 

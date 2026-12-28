@@ -3,10 +3,12 @@ type: quran-lexeme
 lemma: "حُرُم"
 root: "[[03 Al-Quran/Akar Kata/Referensi/حرم|حرم]]"
 part_of_speech: "sifat (QAC POS ADJ)"
-meaning: "yang dihormati; haram (tentang bulan)"
+meaning: "yang dihormati; haram (tentang bulan); sedang berihram"
 occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/فإذا انسلخ الأشهر - 9-5#Teks ayat|At-Tawbah 9:5]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/إن عدة الشهور - 9-36#Teks ayat|At-Tawbah 9:36]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-95#Teks ayat|Al-Ma'idah 5:95]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/أحل لكم صيد - 5-96#Teks ayat|Al-Ma'idah 5:96]]"
 cssclasses:
   - arabic-note
 ---
@@ -17,7 +19,7 @@ cssclasses:
 > **Lafaz:** حُرُم
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/حرم|حرم]]
 > **Kedudukan:** <span class="pos-isim">sifat (QAC POS ADJ)</span>
-> **Arti ringkas:** yang dihormati; haram (tentang bulan)
+> **Arti ringkas:** yang dihormati; haram (tentang bulan); sedang berihram
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -50,6 +52,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – nominative masculine plural indefinite adjective ; صفة مرفوعة`
   - Sumber: [QAC 9:36:18](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A36%3A18%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-95#Teks ayat|Al-Ma'idah 5:95]]
+  - Bentuk ayat: `حُرُمٌ ۚ`
+  - Makna pada ayat: berihram
+  - Fungsi gramatikal: N – nominative masculine plural indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine plural indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 5:95:8](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A95%3A8%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/أحل لكم صيد - 5-96#Teks ayat|Al-Ma'idah 5:96]]
+  - Bentuk ayat: `حُرُمًا ۗ`
+  - Makna pada ayat: berihram
+  - Fungsi gramatikal: N – accusative masculine plural indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine plural indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 5:96:15](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A96%3A15%29)
 
 ## Pertanyaan terbuka
 

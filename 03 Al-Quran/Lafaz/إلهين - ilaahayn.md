@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "dua tuhan"
 occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وقال الله لا - 16-51#Teks ayat|An-Nahl 16:51]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذ قال الله - 5-116#Teks ayat|Al-Ma'idah 5:116]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine dual noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine dual noun ; اسم منصوب`
   - Sumber: [QAC 16:51:5](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A51%3A5%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذ قال الله - 5-116#Teks ayat|Al-Ma'idah 5:116]]
+  - Bentuk ayat: `إِلَٰهَيْنِ`
+  - Makna pada ayat: dua Tuhan
+  - Fungsi gramatikal: N – accusative masculine dual noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine dual noun ; اسم منصوب`
+  - Sumber: [QAC 5:116:12](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A116%3A12%29)
 
 ## Pertanyaan terbuka
 
