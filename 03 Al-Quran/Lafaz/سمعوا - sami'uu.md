@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/035 Fatir/إن تدعوهم لا - 35-14#Teks ayat|Fatir 35:14]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وإذا سمعوا اللغو - 28-55#Teks ayat|Al-Qasas 28:55]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/إذا رأتهم من - 25-12#Teks ayat|Al-Furqan 25:12]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذا سمعوا ما - 5-83#Teks ayat|Al-Ma'idah 5:83]]"
 cssclasses:
   - arabic-note
 ---
@@ -77,6 +78,14 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 25:12:6](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A12%3A6%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذا سمعوا ما - 5-83#Teks ayat|Al-Ma'idah 5:83]]
+  - Bentuk ayat: `سَمِعُوا`
+  - Makna pada ayat: mereka mendengarkan
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 5:83:2](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A83%3A2%29)
 
 ## Pertanyaan terbuka
 

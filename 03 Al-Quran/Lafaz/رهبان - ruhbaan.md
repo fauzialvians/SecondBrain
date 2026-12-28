@@ -7,6 +7,7 @@ meaning: "rahib-rahib"
 occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/اتخذوا أحبارهم ورهبانهم - 9-31#Teks ayat|At-Tawbah 9:31]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-34#Teks ayat|At-Tawbah 9:34]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لتجدن أشد الناس - 5-82#Teks ayat|Al-Ma'idah 5:82]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,15 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural noun ; الواو عاطفة ; اسم مجرور`
   - Sumber: [QAC 9:34:8](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A34%3A8%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/لتجدن أشد الناس - 5-82#Teks ayat|Al-Ma'idah 5:82]]
+  - Bentuk ayat: `وَرُهْبَانًا`
+  - Makna pada ayat: dan rahib-rahib
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural indefinite noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural indefinite noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 5:82:23](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A82%3A23%29)
 
 ## Pertanyaan terbuka
 

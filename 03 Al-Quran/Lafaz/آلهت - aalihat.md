@@ -37,6 +37,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/وما ظلمناهم ولكن - 11-101#Teks ayat|Hud 11:101]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وقال الملأ من - 7-127#Teks ayat|Al-A'raf 7:127]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وجاوزنا ببني إسرائيل - 7-138#Teks ayat|Al-A'raf 7:138]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل أي شيء - 6-19#Teks ayat|Al-An'am 6:19]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وإذ قال إبراهيم - 6-74#Teks ayat|Al-An'am 6:74]]"
 cssclasses:
   - arabic-note
 ---
@@ -336,6 +338,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine plural indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 7:138:19](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A138%3A19%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل أي شيء - 6-19#Teks ayat|Al-An'am 6:19]]
+  - Bentuk ayat: `آلِهَةً`
+  - Makna pada ayat: Tuhan-Tuhan
+  - Fungsi gramatikal: N – accusative masculine plural indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine plural indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 6:19:24](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A19%3A24%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وإذ قال إبراهيم - 6-74#Teks ayat|Al-An'am 6:74]]
+  - Bentuk ayat: `آلِهَةً ۖ`
+  - Makna pada ayat: Tuhan
+  - Fungsi gramatikal: N – accusative masculine plural indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine plural indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 6:74:8](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A74%3A8%29)
 
 ## Pertanyaan terbuka
 

@@ -33,6 +33,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/إذ يوحي ربك - 8-12#Teks ayat|Al-Anfal 8:12]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي جعلكم - 6-165#Teks ayat|Al-An'am 6:165]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/لهم من جهنم - 7-41#Teks ayat|Al-A'raf 7:41]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو القاهر فوق - 6-18#Teks ayat|Al-An'am 6:18]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو القاهر فوق - 6-61#Teks ayat|Al-An'am 6:61]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل هو القادر - 6-65#Teks ayat|Al-An'am 6:65]]"
 cssclasses:
   - arabic-note
 ---
@@ -307,6 +310,29 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 7:41:6](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A41%3A6%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وهو القاهر فوق - 6-18#Teks ayat|Al-An'am 6:18]]
+  - Bentuk ayat: `فَوْقَ`
+  - Makna pada ayat: di atas
+  - Fungsi gramatikal: LOC – accusative masculine location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative masculine location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 6:18:3](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A18%3A3%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وهو القاهر فوق - 6-61#Teks ayat|Al-An'am 6:61]]
+  - Bentuk ayat: `فَوْقَ`
+  - Makna pada ayat: diatas
+  - Fungsi gramatikal: LOC – accusative masculine location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative masculine location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 6:61:3](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A61%3A3%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل هو القادر - 6-65#Teks ayat|Al-An'am 6:65]]
+  - Bentuk ayat: `فَوْقِكُمْ`
+  - Makna pada ayat: atas kamu
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 6:65:10](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A65%3A10%29)
 
 ## Pertanyaan terbuka
 

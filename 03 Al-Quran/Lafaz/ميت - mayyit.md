@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/014 Ibrahim/يتجرعه ولا يكاد - 14-17#Teks ayat|Ibrahim 14:17]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/قل من يرزقكم - 10-31#Teks ayat|Yunus 10:31]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وهو الذي يرسل - 7-57#Teks ayat|Al-A'raf 7:57]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/إن الله فالق - 6-95#Teks ayat|Al-An'am 6:95]]"
 cssclasses:
   - arabic-note
 ---
@@ -102,6 +103,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
   - Sumber: [QAC 7:57:16](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A57%3A16%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/إن الله فالق - 6-95#Teks ayat|Al-An'am 6:95]]
+  - Bentuk ayat: `الْمَيِّتِ`
+  - Makna pada ayat: yang mati
+  - Fungsi gramatikal: N – genitive masculine singular noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine singular noun ; اسم مجرور`
+  - Sumber: [QAC 6:95:9](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A95%3A9%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/إن الله فالق - 6-95#Teks ayat|Al-An'am 6:95]]
+  - Bentuk ayat: `الْمَيِّتِ`
+  - Makna pada ayat: yang mati
+  - Fungsi gramatikal: N – genitive masculine singular noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine singular noun ; اسم مجرور`
+  - Sumber: [QAC 6:95:11](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A95%3A11%29)
 
 ## Pertanyaan terbuka
 

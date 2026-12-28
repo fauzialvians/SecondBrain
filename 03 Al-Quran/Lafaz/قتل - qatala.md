@@ -7,6 +7,7 @@ meaning: "membunuh"
 occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/فانطلقا حتى إذا - 18-74#Teks ayat|Al-Kahf 18:74]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/فلم تقتلوهم ولكن - 8-17#Teks ayat|Al-Anfal 8:17]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-95#Teks ayat|Al-Ma'idah 5:95]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 8:17:5](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A17%3A5%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-95#Teks ayat|Al-Ma'idah 5:95]]
+  - Bentuk ayat: `قَتَلَهُ`
+  - Makna pada ayat: membunuhnya
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 5:95:10](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A95%3A10%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-95#Teks ayat|Al-Ma'idah 5:95]]
+  - Bentuk ayat: `قَتَلَ`
+  - Makna pada ayat: ia membunuh
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 5:95:16](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A95%3A16%29)
 
 ## Pertanyaan terbuka
 

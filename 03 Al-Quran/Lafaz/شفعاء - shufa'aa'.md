@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/ولم يكن لهم - 30-13#Teks ayat|Ar-Rum 30:13]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/ويعبدون من دون - 10-18#Teks ayat|Yunus 10:18]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/هل ينظرون إلا - 7-53#Teks ayat|Al-A'raf 7:53]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ولقد جئتمونا فرادى - 6-94#Teks ayat|Al-An'am 6:94]]"
 cssclasses:
   - arabic-note
 ---
@@ -65,6 +66,15 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
   - Sumber: [QAC 7:53:21](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A53%3A21%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ولقد جئتمونا فرادى - 6-94#Teks ayat|Al-An'am 6:94]]
+  - Bentuk ayat: `شُفَعَاءَكُمُ`
+  - Makna pada ayat: pemberi syafa'atmu
+  - Fungsi gramatikal: N – accusative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 6:94:16](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A94%3A16%29)
 
 ## Pertanyaan terbuka
 

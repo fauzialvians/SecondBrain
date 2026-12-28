@@ -6,6 +6,8 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "aku berkata"
 occurrences:
   - "[[03 Al-Quran/Ayat/071 Nuh/فقلت استغفروا ربكم - 71-10#Teks ayat|Nuh 71:10]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذ قال الله - 5-116#Teks ayat|Al-Ma'idah 5:116]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ما قلت لهم - 5-117#Teks ayat|Al-Ma'idah 5:117]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +43,23 @@ cssclasses:
   - Imbuhan: `فَ` (partikel penghubung prefiks), `تُ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 1st person singular perfect verb ; PRON – subject pronoun ; الفاء عاطفة ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 71:10:1](https://corpus.quran.com/wordmorphology.jsp?location=%2871%3A10%3A1%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذ قال الله - 5-116#Teks ayat|Al-Ma'idah 5:116]]
+  - Bentuk ayat: `قُلْتُهُ`
+  - Makna pada ayat: aku mengatakannya
+  - Fungsi gramatikal: V – 1st person singular perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `تُ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 1st person singular perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 5:116:29](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A116%3A29%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/ما قلت لهم - 5-117#Teks ayat|Al-Ma'idah 5:117]]
+  - Bentuk ayat: `قُلْتُ`
+  - Makna pada ayat: aku mengatakan
+  - Fungsi gramatikal: V – 1st person singular perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل
+  - Imbuhan: `تُ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person singular perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 5:117:2](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A117%3A2%29)
 
 ## Pertanyaan terbuka
 

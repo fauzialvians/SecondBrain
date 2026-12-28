@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ومن قبله كتاب - 46-12#Teks ayat|Al-Ahqaf 46:12]]"
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/قالوا يا قومنا إنا - 46-30#Teks ayat|Al-Ahqaf 46:30]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/والذي أوحينا إليك - 35-31#Teks ayat|Fatir 35:31]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وهذا كتاب أنزلناه - 6-92#Teks ayat|Al-An'am 6:92]]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +69,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite (form II) active participle ; اسم منصوب`
   - Sumber: [QAC 35:31:8](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A31%3A8%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وهذا كتاب أنزلناه - 6-92#Teks ayat|Al-An'am 6:92]]
+  - Bentuk ayat: `مُّصَدِّقُ`
+  - Makna pada ayat: yang membenarkan
+  - Fungsi gramatikal: ADJ – nominative masculine (form II) active participle ; صفة مرفوعة
+  - Morfologi QAC: `ADJ – nominative masculine (form II) active participle ; صفة مرفوعة`
+  - Sumber: [QAC 6:92:5](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A92%3A5%29)
 
 ## Pertanyaan terbuka
 

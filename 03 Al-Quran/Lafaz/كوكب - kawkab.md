@@ -7,6 +7,7 @@ meaning: "bintang"
 occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/الله نور السماوات - 24-35#Teks ayat|An-Nur 24:35]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/إذ قال يوسف - 12-4#Teks ayat|Yusuf 12:4]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/فلما جن عليه - 6-76#Teks ayat|Al-An'am 6:76]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun → Star ; اسم منصوب`
   - Sumber: [QAC 12:4:10](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A4%3A10%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/فلما جن عليه - 6-76#Teks ayat|Al-An'am 6:76]]
+  - Bentuk ayat: `كَوْكَبًا ۖ`
+  - Makna pada ayat: bintang
+  - Fungsi gramatikal: N – accusative masculine indefinite noun → Star ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun → Star ; اسم منصوب`
+  - Sumber: [QAC 6:76:6](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A76%3A6%29)
 
 ## Pertanyaan terbuka
 

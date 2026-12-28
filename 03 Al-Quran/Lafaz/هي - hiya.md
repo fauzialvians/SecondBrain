@@ -66,6 +66,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ألهم أرجل يمشون - 7-195#Teks ayat|Al-A'raf 7:195]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ولا تقربوا مال - 6-152#Teks ayat|Al-An'am 6:152]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قل من حرم - 7-32#Teks ayat|Al-A'raf 7:32]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وقالوا إن هي - 6-29#Teks ayat|Al-An'am 6:29]]"
 cssclasses:
   - arabic-note
 ---
@@ -563,6 +564,13 @@ cssclasses:
   - Fungsi gramatikal: PRON – 3rd person feminine singular personal pronoun ; ضمير منفصل
   - Morfologi QAC: `PRON – 3rd person feminine singular personal pronoun ; ضمير منفصل`
   - Sumber: [QAC 7:32:13](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A32%3A13%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وقالوا إن هي - 6-29#Teks ayat|Al-An'am 6:29]]
+  - Bentuk ayat: `هِيَ`
+  - Makna pada ayat: ia/kehidupan
+  - Fungsi gramatikal: PRON – 3rd person feminine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person feminine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 6:29:3](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A29%3A3%29)
 
 ## Pertanyaan terbuka
 

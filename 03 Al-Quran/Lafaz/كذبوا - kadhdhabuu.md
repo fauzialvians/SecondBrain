@@ -59,6 +59,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/إن الذين كذبوا - 7-40#Teks ayat|Al-A'raf 7:40]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فكذبوه فأنجيناه والذين - 7-64#Teks ayat|Al-A'raf 7:64]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فأنجيناه والذين معه - 7-72#Teks ayat|Al-A'raf 7:72]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/والذين كفروا وكذبوا - 5-86#Teks ayat|Al-Ma'idah 5:86]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/فقد كذبوا بالحق - 6-5#Teks ayat|Al-An'am 6:5]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قد خسر الذين - 6-31#Teks ayat|Al-An'am 6:31]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/والذين كذبوا بآياتنا - 6-39#Teks ayat|Al-An'am 6:39]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/والذين كذبوا بآياتنا - 6-49#Teks ayat|Al-An'am 6:49]]"
 cssclasses:
   - arabic-note
 ---
@@ -559,6 +564,46 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form II) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 7:72:9](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A72%3A9%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/والذين كفروا وكذبوا - 5-86#Teks ayat|Al-Ma'idah 5:86]]
+  - Bentuk ayat: `وَكَذَّبُوا`
+  - Makna pada ayat: dan mereka mendustakan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural (form II) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural (form II) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 5:86:3](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A86%3A3%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/فقد كذبوا بالحق - 6-5#Teks ayat|Al-An'am 6:5]]
+  - Bentuk ayat: `كَذَّبُوا`
+  - Makna pada ayat: mereka telah mendustakan
+  - Fungsi gramatikal: V – 3rd person masculine plural (form II) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form II) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 6:5:2](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A5%3A2%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قد خسر الذين - 6-31#Teks ayat|Al-An'am 6:31]]
+  - Bentuk ayat: `كَذَّبُوا`
+  - Makna pada ayat: (mereka)mendustakan
+  - Fungsi gramatikal: V – 3rd person masculine plural (form II) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form II) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 6:31:4](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A31%3A4%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/والذين كذبوا بآياتنا - 6-39#Teks ayat|Al-An'am 6:39]]
+  - Bentuk ayat: `كَذَّبُوا`
+  - Makna pada ayat: (mereka)mendustakan
+  - Fungsi gramatikal: V – 3rd person masculine plural (form II) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form II) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 6:39:2](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A39%3A2%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/والذين كذبوا بآياتنا - 6-49#Teks ayat|Al-An'am 6:49]]
+  - Bentuk ayat: `كَذَّبُوا`
+  - Makna pada ayat: (mereka)mendustakan
+  - Fungsi gramatikal: V – 3rd person masculine plural (form II) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form II) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 6:49:2](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A49%3A2%29)
 
 ## Pertanyaan terbuka
 

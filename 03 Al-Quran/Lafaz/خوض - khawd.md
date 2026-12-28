@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "kesesatan"
 occurrences:
   - "[[03 Al-Quran/Ayat/052 At-Tur/الذين هم في - 52-12#Teks ayat|At-Tur 52:12]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وما قدروا الله - 6-91#Teks ayat|Al-An'am 6:91]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite verbal noun ; اسم مجرور`
   - Sumber: [QAC 52:12:4](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A12%3A4%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وما قدروا الله - 6-91#Teks ayat|Al-An'am 6:91]]
+  - Bentuk ayat: `خَوْضِهِمْ`
+  - Makna pada ayat: kesesatan mereka
+  - Fungsi gramatikal: N – genitive masculine verbal noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine verbal noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 6:91:43](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A91%3A43%29)
 
 ## Pertanyaan terbuka
 

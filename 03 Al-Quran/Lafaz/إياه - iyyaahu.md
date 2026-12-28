@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/فكلوا مما رزقكم - 16-114#Teks ayat|An-Nahl 16:114]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/ما تعبدون من - 12-40#Teks ayat|Yusuf 12:40]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/وما كان استغفار - 9-114#Teks ayat|At-Tawbah 9:114]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/بل إياه تدعون - 6-41#Teks ayat|Al-An'am 6:41]]"
 cssclasses:
   - arabic-note
 ---
@@ -79,6 +80,13 @@ cssclasses:
   - Fungsi gramatikal: PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل
   - Morfologi QAC: `PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل`
   - Sumber: [QAC 9:114:10](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A114%3A10%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/بل إياه تدعون - 6-41#Teks ayat|Al-An'am 6:41]]
+  - Bentuk ayat: `إِيَّاهُ`
+  - Makna pada ayat: hanya kepada Dia
+  - Fungsi gramatikal: PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 6:41:2](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A41%3A2%29)
 
 ## Pertanyaan terbuka
 

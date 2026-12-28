@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/وقال لفتيانه اجعلوا - 12-62#Teks ayat|Yusuf 12:62]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وبينهما حجاب وعلى - 7-46#Teks ayat|Al-A'raf 7:46]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ونادى أصحاب الأعراف - 7-48#Teks ayat|Al-A'raf 7:48]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/الذين آتيناهم الكتاب - 6-20#Teks ayat|Al-An'am 6:20]]"
 cssclasses:
   - arabic-note
 ---
@@ -69,6 +70,23 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 7:48:5](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A48%3A5%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/الذين آتيناهم الكتاب - 6-20#Teks ayat|Al-An'am 6:20]]
+  - Bentuk ayat: `يَعْرِفُونَهُ`
+  - Makna pada ayat: mereka mengetahuinya (kitab)
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 6:20:4](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A20%3A4%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/الذين آتيناهم الكتاب - 6-20#Teks ayat|Al-An'am 6:20]]
+  - Bentuk ayat: `يَعْرِفُونَ`
+  - Makna pada ayat: mereka mengetahui/mengenalnya (kitab)
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 6:20:6](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A20%3A6%29)
 
 ## Pertanyaan terbuka
 

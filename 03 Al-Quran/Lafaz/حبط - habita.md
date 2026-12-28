@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "lenyap/sia-sia"
 occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/أولئك الذين ليس - 11-16#Teks ayat|Hud 11:16]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ذلك هدى الله - 6-88#Teks ayat|Al-An'am 6:88]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,15 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
   - Sumber: [QAC 11:16:9](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A16%3A9%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ذلك هدى الله - 6-88#Teks ayat|Al-An'am 6:88]]
+  - Bentuk ayat: `لَحَبِطَ`
+  - Makna pada ayat: niscaya hilanglah
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; V – 3rd person masculine singular perfect verb ; اللام لام التوكيد ; فعل ماض
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 3rd person masculine singular perfect verb ; اللام لام التوكيد ; فعل ماض`
+  - Sumber: [QAC 6:88:12](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A88%3A12%29)
 
 ## Pertanyaan terbuka
 

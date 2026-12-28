@@ -19,6 +19,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ولا تأكلوا مما - 6-121#Teks ayat|Al-An'am 6:121]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/يا بني آدم لا - 7-27#Teks ayat|Al-A'raf 7:27]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فريقا هدى وفريقا - 7-30#Teks ayat|Al-A'raf 7:30]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل أندعو من - 6-71#Teks ayat|Al-An'am 6:71]]"
 cssclasses:
   - arabic-note
 ---
@@ -157,6 +158,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `PN – accusative masculine plural proper noun → Satan ; اسم علم منصوب`
   - Sumber: [QAC 7:30:9](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A30%3A9%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل أندعو من - 6-71#Teks ayat|Al-An'am 6:71]]
+  - Bentuk ayat: `الشَّيَاطِينُ`
+  - Makna pada ayat: syaitan-syaitan
+  - Fungsi gramatikal: PN – nominative masculine plural proper noun → Satan ; اسم علم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `PN – nominative masculine plural proper noun → Satan ; اسم علم مرفوع`
+  - Sumber: [QAC 6:71:20](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A71%3A20%29)
 
 ## Pertanyaan terbuka
 

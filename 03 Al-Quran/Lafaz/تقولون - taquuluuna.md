@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/قالوا اتخذ الله - 10-68#Teks ayat|Yunus 10:68]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/قال موسى أتقولون - 10-77#Teks ayat|Yunus 10:77]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإذا فعلوا فاحشة - 7-28#Teks ayat|Al-A'raf 7:28]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ومن أظلم ممن - 6-93#Teks ayat|Al-An'am 6:93]]"
 cssclasses:
   - arabic-note
 ---
@@ -96,6 +97,14 @@ cssclasses:
   - Imbuhan: `أَ` (segmen QAC INTG), `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `INTG – prefixed interrogative alif ; V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; الهمزة همزة استفهام ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 7:28:17](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A28%3A17%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ومن أظلم ممن - 6-93#Teks ayat|Al-An'am 6:93]]
+  - Bentuk ayat: `تَقُولُونَ`
+  - Makna pada ayat: kamu mengatakan
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 6:93:41](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A93%3A41%29)
 
 ## Pertanyaan terbuka
 

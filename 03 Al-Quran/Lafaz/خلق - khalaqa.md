@@ -86,6 +86,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/أولم ينظروا في - 7-185#Teks ayat|Al-A'raf 7:185]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/هو الذي خلقكم - 7-189#Teks ayat|Al-A'raf 7:189]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/إن ربكم الله - 7-54#Teks ayat|Al-A'raf 7:54]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/الحمد لله الذي - 6-1#Teks ayat|Al-An'am 6:1]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/هو الذي خلقكم - 6-2#Teks ayat|Al-An'am 6:2]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي خلق - 6-73#Teks ayat|Al-An'am 6:73]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وجعلوا لله شركاء - 6-100#Teks ayat|Al-An'am 6:100]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/بديع السماوات والأرض - 6-101#Teks ayat|Al-An'am 6:101]]"
 cssclasses:
   - arabic-note
 ---
@@ -741,6 +746,46 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 7:54:5](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A54%3A5%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/الحمد لله الذي - 6-1#Teks ayat|Al-An'am 6:1]]
+  - Bentuk ayat: `خَلَقَ`
+  - Makna pada ayat: telah menciptakan
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 6:1:4](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A1%3A4%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/هو الذي خلقكم - 6-2#Teks ayat|Al-An'am 6:2]]
+  - Bentuk ayat: `خَلَقَكُم`
+  - Makna pada ayat: menciptakan kalian
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 6:2:3](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A2%3A3%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي خلق - 6-73#Teks ayat|Al-An'am 6:73]]
+  - Bentuk ayat: `خَلَقَ`
+  - Makna pada ayat: menciptakan
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 6:73:3](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A73%3A3%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وجعلوا لله شركاء - 6-100#Teks ayat|Al-An'am 6:100]]
+  - Bentuk ayat: `وَخَلَقَهُمْ ۖ`
+  - Makna pada ayat: dan/padahal Dia menciptakan mereka
+  - Fungsi gramatikal: CIRC – prefixed circumstantial particle ; V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; الواو حالية ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (segmen QAC CIRC), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CIRC – prefixed circumstantial particle ; V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; الواو حالية ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 6:100:5](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A100%3A5%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/بديع السماوات والأرض - 6-101#Teks ayat|Al-An'am 6:101]]
+  - Bentuk ayat: `وَخَلَقَ`
+  - Makna pada ayat: dan Dia menciptakan
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الواو استئنافية ; فعل ماض
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الواو استئنافية ; فعل ماض`
+  - Sumber: [QAC 6:101:12](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A101%3A12%29)
 
 ## Pertanyaan terbuka
 

@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/على قلبك لتكون - 26-194#Teks ayat|Ash-Shu'ara 26:194]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وما أهلكنا من - 26-208#Teks ayat|Ash-Shu'ara 26:208]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وما نرسل المرسلين - 18-56#Teks ayat|Al-Kahf 18:56]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وما نرسل المرسلين - 6-48#Teks ayat|Al-An'am 6:48]]"
 cssclasses:
   - arabic-note
 ---
@@ -90,6 +91,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural (form IV) active participle ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 18:56:6](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A56%3A6%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وما نرسل المرسلين - 6-48#Teks ayat|Al-An'am 6:48]]
+  - Bentuk ayat: `وَمُنذِرِينَ ۖ`
+  - Makna pada ayat: dan memberi peringatan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural (form IV) active participle ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural (form IV) active participle ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 6:48:6](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A48%3A6%29)
 
 ## Pertanyaan terbuka
 

@@ -81,6 +81,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/واعلموا أنما أموالكم - 8-28#Teks ayat|Al-Anfal 8:28]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/يا أيها الذين آمنوا - 8-29#Teks ayat|Al-Anfal 8:29]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/لقد أرسلنا نوحا - 7-59#Teks ayat|Al-A'raf 7:59]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قال الله هذا - 5-119#Teks ayat|Al-Ma'idah 5:119]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل إني أخاف - 6-15#Teks ayat|Al-An'am 6:15]]"
 cssclasses:
   - arabic-note
 ---
@@ -716,6 +718,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
   - Sumber: [QAC 7:59:20](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A59%3A20%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/قال الله هذا - 5-119#Teks ayat|Al-Ma'idah 5:119]]
+  - Bentuk ayat: `الْعَظِيمُ`
+  - Makna pada ayat: paling besar
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 5:119:24](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A119%3A24%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل إني أخاف - 6-15#Teks ayat|Al-An'am 6:15]]
+  - Bentuk ayat: `عَظِيمٍ`
+  - Makna pada ayat: yang besar
+  - Fungsi gramatikal: ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
+  - Sumber: [QAC 6:15:9](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A15%3A9%29)
 
 ## Pertanyaan terbuka
 

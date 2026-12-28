@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/019 Maryam/وإني خفت الموالي - 19-5#Teks ayat|Maryam 19:5]]"
   - "[[03 Al-Quran/Ayat/011 Hud/وامرأته قائمة فضحكت - 11-71#Teks ayat|Hud 11:71]]"
   - "[[03 Al-Quran/Ayat/011 Hud/قال يا قوم أرهطي - 11-92#Teks ayat|Hud 11:92]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ولقد جئتمونا فرادى - 6-94#Teks ayat|Al-An'am 6:94]]"
 cssclasses:
   - arabic-note
 ---
@@ -138,6 +139,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `LOC – accusative location adverb ; PRON – 2nd person masculine plural possessive pronoun ; ظرف مكان منصوب والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 11:92:9](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A92%3A9%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ولقد جئتمونا فرادى - 6-94#Teks ayat|Al-An'am 6:94]]
+  - Bentuk ayat: `وَرَاءَ`
+  - Makna pada ayat: belakang
+  - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 6:94:11](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A94%3A11%29)
 
 ## Pertanyaan terbuka
 

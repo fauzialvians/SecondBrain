@@ -37,6 +37,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/قالوا اتخذ الله - 10-68#Teks ayat|Yunus 10:68]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قل إنما حرم - 7-33#Teks ayat|Al-A'raf 7:33]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال قد وقع - 7-71#Teks ayat|Al-A'raf 7:71]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وكيف أخاف ما - 6-81#Teks ayat|Al-An'am 6:81]]"
 cssclasses:
   - arabic-note
 ---
@@ -333,6 +334,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 7:71:20](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A71%3A20%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وكيف أخاف ما - 6-81#Teks ayat|Al-An'am 6:81]]
+  - Bentuk ayat: `سُلْطَانًا ۚ`
+  - Makna pada ayat: kekuasaan/keterangan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 6:81:15](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A81%3A15%29)
 
 ## Pertanyaan terbuka
 

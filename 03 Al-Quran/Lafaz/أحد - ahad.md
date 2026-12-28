@@ -58,6 +58,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/وإن أحد من - 9-6#Teks ayat|At-Tawbah 9:6]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/ولا تصل على - 9-84#Teks ayat|At-Tawbah 9:84]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولوطا إذ قال - 7-80#Teks ayat|Al-A'raf 7:80]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-106#Teks ayat|Al-Ma'idah 5:106]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قال الله إني - 5-115#Teks ayat|Al-Ma'idah 5:115]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو القاهر فوق - 6-61#Teks ayat|Al-An'am 6:61]]"
 cssclasses:
   - arabic-note
 ---
@@ -529,6 +532,32 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 7:80:11](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A80%3A11%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-106#Teks ayat|Al-Ma'idah 5:106]]
+  - Bentuk ayat: `أَحَدَكُمُ`
+  - Makna pada ayat: salah seorang kamu
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 5:106:8](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A106%3A8%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/قال الله إني - 5-115#Teks ayat|Al-Ma'idah 5:115]]
+  - Bentuk ayat: `أَحَدًا`
+  - Makna pada ayat: seorang
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 5:115:15](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A115%3A15%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وهو القاهر فوق - 6-61#Teks ayat|Al-An'am 6:61]]
+  - Bentuk ayat: `أَحَدَكُمُ`
+  - Makna pada ayat: salah seorang diantara kamu
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 6:61:11](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A61%3A11%29)
 
 ## Pertanyaan terbuka
 

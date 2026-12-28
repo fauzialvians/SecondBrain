@@ -22,6 +22,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/كيف يكون للمشركين - 9-7#Teks ayat|At-Tawbah 9:7]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قد افترينا على - 7-89#Teks ayat|Al-A'raf 7:89]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال فاهبط منها - 7-13#Teks ayat|Al-A'raf 7:13]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذ قال الله - 5-116#Teks ayat|Al-Ma'idah 5:116]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي خلق - 6-73#Teks ayat|Al-An'am 6:73]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/بديع السماوات والأرض - 6-101#Teks ayat|Al-An'am 6:101]]"
 cssclasses:
   - arabic-note
 ---
@@ -175,6 +178,28 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 7:13:5](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A13%3A5%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذ قال الله - 5-116#Teks ayat|Al-Ma'idah 5:116]]
+  - Bentuk ayat: `يَكُونُ`
+  - Makna pada ayat: ada
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 5:116:19](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A116%3A19%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي خلق - 6-73#Teks ayat|Al-An'am 6:73]]
+  - Bentuk ayat: `فَيَكُونُ ۚ`
+  - Makna pada ayat: lalu jadilah ia
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular imperfect verb ; الفاء استئنافية ; فعل مضارع
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular imperfect verb ; الفاء استئنافية ; فعل مضارع`
+  - Sumber: [QAC 6:73:10](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A73%3A10%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/بديع السماوات والأرض - 6-101#Teks ayat|Al-An'am 6:101]]
+  - Bentuk ayat: `يَكُونُ`
+  - Makna pada ayat: terjadi
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 6:101:5](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A101%3A5%29)
 
 ## Pertanyaan terbuka
 

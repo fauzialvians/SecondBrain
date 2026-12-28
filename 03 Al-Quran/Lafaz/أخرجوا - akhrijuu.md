@@ -7,6 +7,7 @@ meaning: "usirlah/keluarkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/فما كان جواب - 27-56#Teks ayat|An-Naml 27:56]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وما كان جواب - 7-82#Teks ayat|Al-A'raf 7:82]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ومن أظلم ممن - 6-93#Teks ayat|Al-An'am 6:93]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 7:82:8](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A82%3A8%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ومن أظلم ممن - 6-93#Teks ayat|Al-An'am 6:93]]
+  - Bentuk ayat: `أَخْرِجُوا`
+  - Makna pada ayat: keluarkanlah
+  - Fungsi gramatikal: V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 6:93:33](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A93%3A33%29)
 
 ## Pertanyaan terbuka
 

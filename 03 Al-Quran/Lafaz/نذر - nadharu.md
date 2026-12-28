@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/019 Maryam/ثم ننجي الذين - 19-72#Teks ayat|Maryam 19:72]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/ولو يعجل الله - 10-11#Teks ayat|Yunus 10:11]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قالوا أجئتنا لنعبد - 7-70#Teks ayat|Al-A'raf 7:70]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ونقلب أفئدتهم وأبصارهم - 6-110#Teks ayat|Al-An'am 6:110]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,15 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural imperfect verb, subjunctive mood ; الواو عاطفة ; فعل مضارع منصوب`
   - Sumber: [QAC 7:70:6](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A70%3A6%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ونقلب أفئدتهم وأبصارهم - 6-110#Teks ayat|Al-An'am 6:110]]
+  - Bentuk ayat: `وَنَذَرُهُمْ`
+  - Makna pada ayat: dan Kami biarkan mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person plural imperfect verb ; PRON – 3rd person masculine plural object pronoun ; الواو عاطفة ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural imperfect verb ; PRON – 3rd person masculine plural object pronoun ; الواو عاطفة ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 6:110:10](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A110%3A10%29)
 
 ## Pertanyaan terbuka
 

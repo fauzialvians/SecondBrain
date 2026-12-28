@@ -20,6 +20,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/لهم البشرى في - 10-64#Teks ayat|Yunus 10:64]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/وعد الله المؤمنين - 9-72#Teks ayat|At-Tawbah 9:72]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/أعد الله لهم - 9-89#Teks ayat|At-Tawbah 9:89]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قال الله هذا - 5-119#Teks ayat|Al-Ma'idah 5:119]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/من يصرف عنه - 6-16#Teks ayat|Al-An'am 6:16]]"
 cssclasses:
   - arabic-note
 ---
@@ -167,6 +169,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 9:89:12](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A89%3A12%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/قال الله هذا - 5-119#Teks ayat|Al-Ma'idah 5:119]]
+  - Bentuk ayat: `الْفَوْزُ`
+  - Makna pada ayat: keberuntungan
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 5:119:23](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A119%3A23%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/من يصرف عنه - 6-16#Teks ayat|Al-An'am 6:16]]
+  - Bentuk ayat: `الْفَوْزُ`
+  - Makna pada ayat: keuntungan
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 6:16:8](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A16%3A8%29)
 
 ## Pertanyaan terbuka
 

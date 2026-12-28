@@ -30,6 +30,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإلى عاد أخاهم - 7-65#Teks ayat|Al-A'raf 7:65]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإلى ثمود أخاهم - 7-73#Teks ayat|Al-A'raf 7:73]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإلى مدين أخاهم - 7-85#Teks ayat|Al-A'raf 7:85]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ما قلت لهم - 5-117#Teks ayat|Al-Ma'idah 5:117]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ذلكم الله ربكم - 6-102#Teks ayat|Al-An'am 6:102]]"
 cssclasses:
   - arabic-note
 ---
@@ -265,6 +267,23 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 7:85:7](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A85%3A7%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/ما قلت لهم - 5-117#Teks ayat|Al-Ma'idah 5:117]]
+  - Bentuk ayat: `اعْبُدُوا`
+  - Makna pada ayat: sembahlah
+  - Fungsi gramatikal: V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 5:117:9](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A117%3A9%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ذلكم الله ربكم - 6-102#Teks ayat|Al-An'am 6:102]]
+  - Bentuk ayat: `فَاعْبُدُوهُ ۚ`
+  - Makna pada ayat: maka sembahlah Dia
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; الفاء استئنافية ; فعل أمر والواو ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (segmen QAC REM), `و` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; الفاء استئنافية ; فعل أمر والواو ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 6:102:11](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A102%3A11%29)
 
 ## Pertanyaan terbuka
 

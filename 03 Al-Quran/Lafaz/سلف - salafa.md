@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "telah lalu"
 occurrences:
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/قل للذين كفروا - 8-38#Teks ayat|Al-Anfal 8:38]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-95#Teks ayat|Al-Ma'idah 5:95]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 8:38:10](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A38%3A10%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-95#Teks ayat|Al-Ma'idah 5:95]]
+  - Bentuk ayat: `سَلَفَ ۚ`
+  - Makna pada ayat: telah lalu
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 5:95:41](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A95%3A41%29)
 
 ## Pertanyaan terbuka
 

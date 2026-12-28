@@ -10,6 +10,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وأن الساعة آتية - 22-7#Teks ayat|Al-Hajj 22:7]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وأقسموا بالله جهد - 16-38#Teks ayat|An-Nahl 16:38]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإذ تأذن ربك - 7-167#Teks ayat|Al-A'raf 7:167]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/إنما يستجيب الذين - 6-36#Teks ayat|Al-An'am 6:36]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي يتوفاكم - 6-60#Teks ayat|Al-An'am 6:60]]"
 cssclasses:
   - arabic-note
 ---
@@ -78,6 +80,24 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 3rd person masculine singular imperfect verb ; EMPH – emphatic suffix nūn ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد`
   - Sumber: [QAC 7:167:4](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A167%3A4%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/إنما يستجيب الذين - 6-36#Teks ayat|Al-An'am 6:36]]
+  - Bentuk ayat: `يَبْعَثُهُمُ`
+  - Makna pada ayat: akan membangkitkan mereka
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُمُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 6:36:6](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A36%3A6%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي يتوفاكم - 6-60#Teks ayat|Al-An'am 6:60]]
+  - Bentuk ayat: `يَبْعَثُكُمْ`
+  - Makna pada ayat: Dia membangunkan kamu
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 6:60:10](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A60%3A10%29)
 
 ## Pertanyaan terbuka
 

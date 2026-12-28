@@ -22,6 +22,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/وراودته التي هو - 12-23#Teks ayat|Yusuf 12:23]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/كما أخرجك ربك - 8-5#Teks ayat|Al-Anfal 8:5]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/وما كان صلاتهم - 8-35#Teks ayat|Al-Anfal 8:35]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/جعل الله الكعبة - 5-97#Teks ayat|Al-Ma'idah 5:97]]"
 cssclasses:
   - arabic-note
 ---
@@ -206,6 +207,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 8:35:5](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A35%3A5%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/جعل الله الكعبة - 5-97#Teks ayat|Al-Ma'idah 5:97]]
+  - Bentuk ayat: `الْبَيْتَ`
+  - Makna pada ayat: rumah
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 5:97:4](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A97%3A4%29)
 
 ## Pertanyaan terbuka
 

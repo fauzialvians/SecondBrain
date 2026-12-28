@@ -32,6 +32,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/إن عدة الشهور - 9-36#Teks ayat|At-Tawbah 9:36]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وكذلك زين لكثير - 6-137#Teks ayat|Al-An'am 6:137]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قل إنني هداني - 6-161#Teks ayat|Al-An'am 6:161]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل أغير الله - 6-14#Teks ayat|Al-An'am 6:14]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ثم لم تكن - 6-23#Teks ayat|Al-An'am 6:23]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/إني وجهت وجهي - 6-79#Teks ayat|Al-An'am 6:79]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/اتبع ما أوحي - 6-106#Teks ayat|Al-An'am 6:106]]"
 cssclasses:
   - arabic-note
 ---
@@ -271,6 +275,37 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural (form IV) active participle ; اسم مجرور`
   - Sumber: [QAC 6:161:16](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A161%3A16%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل أغير الله - 6-14#Teks ayat|Al-An'am 6:14]]
+  - Bentuk ayat: `الْمُشْرِكِينَ`
+  - Makna pada ayat: orang-orang musyrik
+  - Fungsi gramatikal: N – genitive masculine plural (form IV) active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural (form IV) active participle ; اسم مجرور`
+  - Sumber: [QAC 6:14:24](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A14%3A24%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ثم لم تكن - 6-23#Teks ayat|Al-An'am 6:23]]
+  - Bentuk ayat: `مُشْرِكِينَ`
+  - Makna pada ayat: orang-orang musyrik
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
+  - Sumber: [QAC 6:23:12](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A23%3A12%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/إني وجهت وجهي - 6-79#Teks ayat|Al-An'am 6:79]]
+  - Bentuk ayat: `الْمُشْرِكِينَ`
+  - Makna pada ayat: orang-orang yang mempersekutukan
+  - Fungsi gramatikal: N – genitive masculine plural (form IV) active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural (form IV) active participle ; اسم مجرور`
+  - Sumber: [QAC 6:79:12](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A79%3A12%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/اتبع ما أوحي - 6-106#Teks ayat|Al-An'am 6:106]]
+  - Bentuk ayat: `الْمُشْرِكِينَ`
+  - Makna pada ayat: orang-orang musyrik
+  - Fungsi gramatikal: N – genitive masculine plural (form IV) active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural (form IV) active participle ; اسم مجرور`
+  - Sumber: [QAC 6:106:13](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A106%3A13%29)
 
 ## Pertanyaan terbuka
 

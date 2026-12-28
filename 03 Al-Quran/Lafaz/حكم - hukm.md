@@ -28,6 +28,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/أولم يروا أنا - 13-41#Teks ayat|Ar-Ra'd 13:41]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/ولما بلغ أشده - 12-22#Teks ayat|Yusuf 12:22]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/ما تعبدون من - 12-40#Teks ayat|Yusuf 12:40]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل إني على - 6-57#Teks ayat|Al-An'am 6:57]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ثم ردوا إلى - 6-62#Teks ayat|Al-An'am 6:62]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/أولئك الذين آتيناهم - 6-89#Teks ayat|Al-An'am 6:89]]"
 cssclasses:
   - arabic-note
 ---
@@ -243,6 +246,30 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 12:40:17](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A40%3A17%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل إني على - 6-57#Teks ayat|Al-An'am 6:57]]
+  - Bentuk ayat: `الْحُكْمُ`
+  - Makna pada ayat: keputusan itu
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 6:57:15](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A57%3A15%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ثم ردوا إلى - 6-62#Teks ayat|Al-An'am 6:62]]
+  - Bentuk ayat: `الْحُكْمُ`
+  - Makna pada ayat: segala hukum
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 6:62:9](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A62%3A9%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/أولئك الذين آتيناهم - 6-89#Teks ayat|Al-An'am 6:89]]
+  - Bentuk ayat: `وَالْحُكْمَ`
+  - Makna pada ayat: dan hikmat
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 6:89:5](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A89%3A5%29)
 
 ## Pertanyaan terbuka
 

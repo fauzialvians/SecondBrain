@@ -14,6 +14,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/035 Fatir/وما يستوي الأحياء - 35-22#Teks ayat|Fatir 35:22]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وضرب الله مثلا - 16-76#Teks ayat|An-Nahl 16:76]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/قل من رب - 13-16#Teks ayat|Ar-Ra'd 13:16]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قل لا يستوي - 5-100#Teks ayat|Al-Ma'idah 5:100]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل لا أقول - 6-50#Teks ayat|Al-An'am 6:50]]"
 cssclasses:
   - arabic-note
 ---
@@ -104,6 +106,20 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form VIII) imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular (form VIII) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 13:16:21](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A16%3A21%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/قل لا يستوي - 5-100#Teks ayat|Al-Ma'idah 5:100]]
+  - Bentuk ayat: `يَسْتَوِي`
+  - Makna pada ayat: sama
+  - Fungsi gramatikal: V – 3rd person masculine singular (form VIII) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form VIII) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 5:100:3](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A100%3A3%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل لا أقول - 6-50#Teks ayat|Al-An'am 6:50]]
+  - Bentuk ayat: `يَسْتَوِي`
+  - Makna pada ayat: sama
+  - Fungsi gramatikal: V – 3rd person masculine singular (form VIII) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form VIII) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 6:50:24](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A50%3A24%29)
 
 ## Pertanyaan terbuka
 

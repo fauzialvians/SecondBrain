@@ -101,6 +101,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وكذلك جعلنا في - 6-123#Teks ayat|Al-An'am 6:123]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولقد مكناكم في - 7-10#Teks ayat|Al-A'raf 7:10]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/يا بني آدم لا - 7-27#Teks ayat|Al-A'raf 7:27]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ألم يروا كم - 6-6#Teks ayat|Al-An'am 6:6]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ولو جعلناه ملكا - 6-9#Teks ayat|Al-An'am 6:9]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ومنهم من يستمع - 6-25#Teks ayat|Al-An'am 6:25]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ولو شاء الله - 6-107#Teks ayat|Al-An'am 6:107]]"
 cssclasses:
   - arabic-note
 ---
@@ -968,6 +972,49 @@ cssclasses:
   - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 7:27:25](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A27%3A25%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ألم يروا كم - 6-6#Teks ayat|Al-An'am 6:6]]
+  - Bentuk ayat: `وَجَعَلْنَا`
+  - Makna pada ayat: dan Kami telah jadikan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 6:6:20](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A6%3A20%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ولو جعلناه ملكا - 6-9#Teks ayat|Al-An'am 6:9]]
+  - Bentuk ayat: `جَعَلْنَاهُ`
+  - Makna pada ayat: Kami jadikannya
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 6:9:2](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A9%3A2%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ولو جعلناه ملكا - 6-9#Teks ayat|Al-An'am 6:9]]
+  - Bentuk ayat: `لَّجَعَلْنَاهُ`
+  - Makna pada ayat: tentu Kami jadikan dia
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; V – 1st person plural perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; اللام لام التوكيد ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `لَّ` (penanda taukid), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 1st person plural perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; اللام لام التوكيد ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 6:9:4](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A9%3A4%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ومنهم من يستمع - 6-25#Teks ayat|Al-An'am 6:25]]
+  - Bentuk ayat: `وَجَعَلْنَا`
+  - Makna pada ayat: dan Kami telah menjadikan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 6:25:5](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A25%3A5%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ولو شاء الله - 6-107#Teks ayat|Al-An'am 6:107]]
+  - Bentuk ayat: `جَعَلْنَاكَ`
+  - Makna pada ayat: Kami menjadikan kamu
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; PRON – 2nd person masculine singular object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; PRON – 2nd person masculine singular object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 6:107:7](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A107%3A7%29)
 
 ## Pertanyaan terbuka
 

@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/أو تسقط السماء - 17-92#Teks ayat|Al-Isra 17:92]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/لو ما تأتينا - 15-7#Teks ayat|Al-Hijr 15:7]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قالوا أوذينا من - 7-129#Teks ayat|Al-A'raf 7:129]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وإن كان كبر - 6-35#Teks ayat|Al-An'am 6:35]]"
 cssclasses:
   - arabic-note
 ---
@@ -60,6 +61,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 2nd person masculine singular imperfect verb, subjunctive mood ; PRON – 1st person plural object pronoun ; فعل مضارع منصوب و«نا» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 7:129:6](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A129%3A6%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وإن كان كبر - 6-35#Teks ayat|Al-An'am 6:35]]
+  - Bentuk ayat: `فَتَأْتِيَهُم`
+  - Makna pada ayat: lalu kamu mendatangkan kepada mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 2nd person masculine singular imperfect verb, subjunctive mood ; PRON – 3rd person masculine plural object pronoun ; الفاء عاطفة ; فعل مضارع منصوب و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (partikel penghubung prefiks), `هُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 2nd person masculine singular imperfect verb, subjunctive mood ; PRON – 3rd person masculine plural object pronoun ; الفاء عاطفة ; فعل مضارع منصوب و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 6:35:17](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A35%3A17%29)
 
 ## Pertanyaan terbuka
 

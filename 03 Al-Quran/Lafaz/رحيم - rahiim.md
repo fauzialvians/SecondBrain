@@ -86,6 +86,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإذ تأذن ربك - 7-167#Teks ayat|Al-A'raf 7:167]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قل لا أجد - 6-145#Teks ayat|Al-An'am 6:145]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي جعلكم - 6-165#Teks ayat|Al-An'am 6:165]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/اعلموا أن الله - 5-98#Teks ayat|Al-Ma'idah 5:98]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وإذا جاءك الذين - 6-54#Teks ayat|Al-An'am 6:54]]"
 cssclasses:
   - arabic-note
 ---
@@ -761,6 +763,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
   - Sumber: [QAC 6:165:21](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A165%3A21%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/اعلموا أن الله - 5-98#Teks ayat|Al-Ma'idah 5:98]]
+  - Bentuk ayat: `رَّحِيمٌ`
+  - Makna pada ayat: Maha Penyayang
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 5:98:9](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A98%3A9%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وإذا جاءك الذين - 6-54#Teks ayat|Al-An'am 6:54]]
+  - Bentuk ayat: `رَّحِيمٌ`
+  - Makna pada ayat: Maha Penyayang
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 6:54:27](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A54%3A27%29)
 
 ## Pertanyaan terbuka
 

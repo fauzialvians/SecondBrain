@@ -37,6 +37,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/ولو ترى إذ - 8-50#Teks ayat|Al-Anfal 8:50]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولما جاء موسى - 7-143#Teks ayat|Al-A'raf 7:143]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإن تدعوهم إلى - 7-198#Teks ayat|Al-A'raf 7:198]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذا سمعوا ما - 5-83#Teks ayat|Al-Ma'idah 5:83]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ولو ترى إذ - 6-27#Teks ayat|Al-An'am 6:27]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ولو ترى إذ - 6-30#Teks ayat|Al-An'am 6:30]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ومن أظلم ممن - 6-93#Teks ayat|Al-An'am 6:93]]"
 cssclasses:
   - arabic-note
 ---
@@ -331,6 +335,34 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular imperfect verb ; PRON – 3rd person masculine plural object pronoun ; الواو استئنافية ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 7:198:7](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A198%3A7%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذا سمعوا ما - 5-83#Teks ayat|Al-Ma'idah 5:83]]
+  - Bentuk ayat: `تَرَىٰ`
+  - Makna pada ayat: kamu lihat
+  - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 2nd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 5:83:7](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A83%3A7%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ولو ترى إذ - 6-27#Teks ayat|Al-An'am 6:27]]
+  - Bentuk ayat: `تَرَىٰ`
+  - Makna pada ayat: kamu melihat
+  - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 2nd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 6:27:2](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A27%3A2%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ولو ترى إذ - 6-30#Teks ayat|Al-An'am 6:30]]
+  - Bentuk ayat: `تَرَىٰ`
+  - Makna pada ayat: kamu melihat
+  - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 2nd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 6:30:2](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A30%3A2%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ومن أظلم ممن - 6-93#Teks ayat|Al-An'am 6:93]]
+  - Bentuk ayat: `تَرَىٰ`
+  - Makna pada ayat: kamu lihat
+  - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 2nd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 6:93:24](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A93%3A24%29)
 
 ## Pertanyaan terbuka
 

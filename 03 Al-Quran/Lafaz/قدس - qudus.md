@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "kudus/suci (dalam Ruhulkudus)"
 occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/قل نزله روح - 16-102#Teks ayat|An-Nahl 16:102]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إذ قال الله - 5-110#Teks ayat|Al-Ma'idah 5:110]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 16:102:4](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A102%3A4%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/إذ قال الله - 5-110#Teks ayat|Al-Ma'idah 5:110]]
+  - Bentuk ayat: `الْقُدُسِ`
+  - Makna pada ayat: qudus
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 5:110:15](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A110%3A15%29)
 
 ## Pertanyaan terbuka
 

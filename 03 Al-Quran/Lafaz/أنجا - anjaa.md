@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/فما كان جواب - 29-24#Teks ayat|Al-Ankabut 29:24]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وإذ قال موسى - 14-6#Teks ayat|Ibrahim 14:6]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/فلما أنجاهم إذا - 10-23#Teks ayat|Yunus 10:23]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل من ينجيكم - 6-63#Teks ayat|Al-An'am 6:63]]"
 cssclasses:
   - arabic-note
 ---
@@ -61,6 +62,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 10:23:2](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A23%3A2%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل من ينجيكم - 6-63#Teks ayat|Al-An'am 6:63]]
+  - Bentuk ayat: `أَنجَانَا`
+  - Makna pada ayat: Dia menyelamatkan kami
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) perfect verb ; PRON – 1st person plural object pronoun ; فعل ماض و«نا» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; PRON – 1st person plural object pronoun ; فعل ماض و«نا» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 6:63:12](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A63%3A12%29)
 
 ## Pertanyaan terbuka
 

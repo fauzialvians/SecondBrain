@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/072 Al-Jinn/وأنا كنا نقعد - 72-9#Teks ayat|Al-Jinn 72:9]]"
   - "[[03 Al-Quran/Ayat/058 Al-Mujadila/فمن لم يجد - 58-4#Teks ayat|Al-Mujadila 58:4]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/والذين كفروا أعمالهم - 24-39#Teks ayat|An-Nur 24:39]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لا يؤاخذكم الله - 5-89#Teks ayat|Al-Ma'idah 5:89]]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +69,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, jussive mood ; PRON – 3rd person masculine singular object pronoun ; فعل مضارع مجزوم والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 24:39:13](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A39%3A13%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/لا يؤاخذكم الله - 5-89#Teks ayat|Al-Ma'idah 5:89]]
+  - Bentuk ayat: `يَجِدْ`
+  - Makna pada ayat: mendapatkan
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 5:89:28](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A89%3A28%29)
 
 ## Pertanyaan terbuka
 

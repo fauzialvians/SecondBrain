@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "mereka membinasakan"
 occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/لو كان عرضا - 9-42#Teks ayat|At-Tawbah 9:42]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وهم ينهون عنه - 6-26#Teks ayat|Al-An'am 6:26]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 9:42:18](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A42%3A18%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وهم ينهون عنه - 6-26#Teks ayat|Al-An'am 6:26]]
+  - Bentuk ayat: `يُهْلِكُونَ`
+  - Makna pada ayat: mereka membinasakan
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 6:26:7](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A26%3A7%29)
 
 ## Pertanyaan terbuka
 

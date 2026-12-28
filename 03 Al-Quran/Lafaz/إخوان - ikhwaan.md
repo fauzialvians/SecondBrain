@@ -20,6 +20,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-23#Teks ayat|At-Tawbah 9:23]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/قل إن كان - 9-24#Teks ayat|At-Tawbah 9:24]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإخوانهم يمدونهم في - 7-202#Teks ayat|Al-A'raf 7:202]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ومن آبائهم وذرياتهم - 6-87#Teks ayat|Al-An'am 6:87]]"
 cssclasses:
   - arabic-note
 ---
@@ -196,6 +197,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `REM – prefixed resumption particle ; N – nominative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو استئنافية ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 7:202:1](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A202%3A1%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ومن آبائهم وذرياتهم - 6-87#Teks ayat|Al-An'am 6:87]]
+  - Bentuk ayat: `وَإِخْوَانِهِمْ ۖ`
+  - Makna pada ayat: dan saudara-saudara mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 6:87:4](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A87%3A4%29)
 
 ## Pertanyaan terbuka
 

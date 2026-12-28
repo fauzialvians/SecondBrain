@@ -32,6 +32,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وجعلوا لله مما - 6-136#Teks ayat|Al-An'am 6:136]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وكذلك زين لكثير - 6-137#Teks ayat|Al-An'am 6:137]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وقالوا ما في - 6-139#Teks ayat|Al-An'am 6:139]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ويوم نحشرهم جميعا - 6-22#Teks ayat|Al-An'am 6:22]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ولقد جئتمونا فرادى - 6-94#Teks ayat|Al-An'am 6:94]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وجعلوا لله شركاء - 6-100#Teks ayat|Al-An'am 6:100]]"
 cssclasses:
   - arabic-note
 ---
@@ -336,6 +339,29 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
   - Sumber: [QAC 6:139:17](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A139%3A17%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ويوم نحشرهم جميعا - 6-22#Teks ayat|Al-An'am 6:22]]
+  - Bentuk ayat: `شُرَكَاؤُكُمُ`
+  - Makna pada ayat: sekutu-sekutu/sesembahan kamu
+  - Fungsi gramatikal: N – nominative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 6:22:9](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A22%3A9%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ولقد جئتمونا فرادى - 6-94#Teks ayat|Al-An'am 6:94]]
+  - Bentuk ayat: `شُرَكَاءُ ۚ`
+  - Makna pada ayat: sekutu-sekutu
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 6:94:21](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A94%3A21%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وجعلوا لله شركاء - 6-100#Teks ayat|Al-An'am 6:100]]
+  - Bentuk ayat: `شُرَكَاءَ`
+  - Makna pada ayat: sekutu-sekutu
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 6:100:3](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A100%3A3%29)
 
 ## Pertanyaan terbuka
 

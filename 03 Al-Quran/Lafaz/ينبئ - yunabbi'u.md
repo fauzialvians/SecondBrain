@@ -16,6 +16,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/وقل اعملوا فسيرى - 9-105#Teks ayat|At-Tawbah 9:105]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/إن الذين فرقوا - 6-159#Teks ayat|Al-An'am 6:159]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قل أغير الله - 6-164#Teks ayat|Al-An'am 6:164]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-105#Teks ayat|Al-Ma'idah 5:105]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي يتوفاكم - 6-60#Teks ayat|Al-An'am 6:60]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ولا تسبوا الذين - 6-108#Teks ayat|Al-An'am 6:108]]"
 cssclasses:
   - arabic-note
 ---
@@ -142,6 +145,33 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular (form II) imperfect verb ; PRON – 2nd person masculine plural object pronoun ; الفاء استئنافية ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 6:164:25](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A164%3A25%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-105#Teks ayat|Al-Ma'idah 5:105]]
+  - Bentuk ayat: `فَيُنَبِّئُكُم`
+  - Makna pada ayat: maka Dia akan menerangkan kepadamu
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular (form II) imperfect verb ; PRON – 2nd person masculine plural object pronoun ; الفاء استئنافية ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (segmen QAC REM), `كُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular (form II) imperfect verb ; PRON – 2nd person masculine plural object pronoun ; الفاء استئنافية ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 5:105:16](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A105%3A16%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي يتوفاكم - 6-60#Teks ayat|Al-An'am 6:60]]
+  - Bentuk ayat: `يُنَبِّئُكُم`
+  - Makna pada ayat: Dia menerangkan kepadamu
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) imperfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) imperfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 6:60:19](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A60%3A19%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ولا تسبوا الذين - 6-108#Teks ayat|Al-An'am 6:108]]
+  - Bentuk ayat: `فَيُنَبِّئُهُم`
+  - Makna pada ayat: lalu Dia menerangkan kepada mereka
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular (form II) imperfect verb ; PRON – 3rd person masculine plural object pronoun ; الفاء استئنافية ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (segmen QAC REM), `هُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular (form II) imperfect verb ; PRON – 3rd person masculine plural object pronoun ; الفاء استئنافية ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 6:108:22](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A108%3A22%29)
 
 ## Pertanyaan terbuka
 

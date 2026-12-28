@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/066 At-Tahrim/يا أيها الذين آمنوا - 66-8#Teks ayat|At-Tahrim 66:8]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/ليدخل المؤمنين والمؤمنات - 48-5#Teks ayat|Al-Fath 48:5]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/هم الذين كفروا - 48-25#Teks ayat|Al-Fath 48:25]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وما لنا لا - 5-84#Teks ayat|Al-Ma'idah 5:84]]"
 cssclasses:
   - arabic-note
 ---
@@ -60,6 +61,15 @@ cssclasses:
   - Imbuhan: `لِّ` (segmen QAC PRP)
   - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 3rd person masculine singular (form IV) imperfect verb, subjunctive mood ; اللام لام التعليل ; فعل مضارع منصوب`
   - Sumber: [QAC 48:25:27](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A25%3A27%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وما لنا لا - 5-84#Teks ayat|Al-Ma'idah 5:84]]
+  - Bentuk ayat: `يُدْخِلَنَا`
+  - Makna pada ayat: memasukkan kami
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb, subjunctive mood ; PRON – 1st person plural object pronoun ; فعل مضارع منصوب و«نا» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb, subjunctive mood ; PRON – 1st person plural object pronoun ; فعل مضارع منصوب و«نا» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 5:84:12](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A84%3A12%29)
 
 ## Pertanyaan terbuka
 

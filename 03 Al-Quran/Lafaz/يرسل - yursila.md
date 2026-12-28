@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/فعسى ربي أن - 18-40#Teks ayat|Al-Kahf 18:40]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/ويسبح الرعد بحمده - 13-13#Teks ayat|Ar-Ra'd 13:13]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وهو الذي يرسل - 7-57#Teks ayat|Al-A'raf 7:57]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو القاهر فوق - 6-61#Teks ayat|Al-An'am 6:61]]"
 cssclasses:
   - arabic-note
 ---
@@ -124,6 +125,14 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 7:57:3](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A57%3A3%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وهو القاهر فوق - 6-61#Teks ayat|Al-An'am 6:61]]
+  - Bentuk ayat: `وَيُرْسِلُ`
+  - Makna pada ayat: dan Dia mengutus
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular (form IV) imperfect verb ; الواو استئنافية ; فعل مضارع
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular (form IV) imperfect verb ; الواو استئنافية ; فعل مضارع`
+  - Sumber: [QAC 6:61:5](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A61%3A5%29)
 
 ## Pertanyaan terbuka
 

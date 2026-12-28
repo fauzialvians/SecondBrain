@@ -137,6 +137,19 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قل فلله الحجة - 6-149#Teks ayat|Al-An'am 6:149]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ولا تقربوا مال - 6-152#Teks ayat|Al-An'am 6:152]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/أو تقولوا لو - 6-157#Teks ayat|Al-An'am 6:157]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذا قيل لهم - 5-104#Teks ayat|Al-Ma'idah 5:104]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-106#Teks ayat|Al-Ma'idah 5:106]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ولو نزلنا عليك - 6-7#Teks ayat|Al-An'am 6:7]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وقالوا لولا أنزل - 6-8#Teks ayat|Al-An'am 6:8]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ولو جعلناه ملكا - 6-9#Teks ayat|Al-An'am 6:9]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ولو ترى إذ - 6-27#Teks ayat|Al-An'am 6:27]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/بل بدا لهم - 6-28#Teks ayat|Al-An'am 6:28]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ولو ترى إذ - 6-30#Teks ayat|Al-An'am 6:30]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وإن كان كبر - 6-35#Teks ayat|Al-An'am 6:35]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل لو أن - 6-58#Teks ayat|Al-An'am 6:58]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ذلك هدى الله - 6-88#Teks ayat|Al-An'am 6:88]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ومن أظلم ممن - 6-93#Teks ayat|Al-An'am 6:93]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ولو شاء الله - 6-107#Teks ayat|Al-An'am 6:107]]"
 cssclasses:
   - arabic-note
 ---
@@ -1203,6 +1216,109 @@ cssclasses:
   - Fungsi gramatikal: COND – conditional particle ; حرف شرط
   - Morfologi QAC: `COND – conditional particle ; حرف شرط`
   - Sumber: [QAC 6:157:3](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A157%3A3%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذا قيل لهم - 5-104#Teks ayat|Al-Ma'idah 5:104]]
+  - Bentuk ayat: `أَوَلَوْ`
+  - Makna pada ayat: apakah meskipun
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; COND – conditional particle ; الهمزة همزة استفهام ; الواو زائدة ; حرف شرط
+  - Imbuhan: `أَ` (segmen QAC INTG), `وَ` (segmen QAC SUP)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; COND – conditional particle ; الهمزة همزة استفهام ; الواو زائدة ; حرف شرط`
+  - Sumber: [QAC 5:104:17](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A104%3A17%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-106#Teks ayat|Al-Ma'idah 5:106]]
+  - Bentuk ayat: `وَلَوْ`
+  - Makna pada ayat: walaupun
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional particle ; الواو استئنافية ; حرف شرط
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional particle ; الواو استئنافية ; حرف شرط`
+  - Sumber: [QAC 5:106:40](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A106%3A40%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ولو نزلنا عليك - 6-7#Teks ayat|Al-An'am 6:7]]
+  - Bentuk ayat: `وَلَوْ`
+  - Makna pada ayat: dan jika
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional particle ; الواو استئنافية ; حرف شرط
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional particle ; الواو استئنافية ; حرف شرط`
+  - Sumber: [QAC 6:7:1](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A7%3A1%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وقالوا لولا أنزل - 6-8#Teks ayat|Al-An'am 6:8]]
+  - Bentuk ayat: `وَلَوْ`
+  - Makna pada ayat: dan kalau
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط`
+  - Sumber: [QAC 6:8:6](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A8%3A6%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ولو جعلناه ملكا - 6-9#Teks ayat|Al-An'am 6:9]]
+  - Bentuk ayat: `وَلَوْ`
+  - Makna pada ayat: dan jika
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط`
+  - Sumber: [QAC 6:9:1](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A9%3A1%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ولو ترى إذ - 6-27#Teks ayat|Al-An'am 6:27]]
+  - Bentuk ayat: `وَلَوْ`
+  - Makna pada ayat: dan kalau
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط`
+  - Sumber: [QAC 6:27:1](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A27%3A1%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/بل بدا لهم - 6-28#Teks ayat|Al-An'am 6:28]]
+  - Bentuk ayat: `وَلَوْ`
+  - Makna pada ayat: dan sekiranya
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional particle ; الواو استئنافية ; حرف شرط
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional particle ; الواو استئنافية ; حرف شرط`
+  - Sumber: [QAC 6:28:9](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A28%3A9%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ولو ترى إذ - 6-30#Teks ayat|Al-An'am 6:30]]
+  - Bentuk ayat: `وَلَوْ`
+  - Makna pada ayat: dan sekiranya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط`
+  - Sumber: [QAC 6:30:1](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A30%3A1%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وإن كان كبر - 6-35#Teks ayat|Al-An'am 6:35]]
+  - Bentuk ayat: `وَلَوْ`
+  - Makna pada ayat: dan jika/kalau
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط`
+  - Sumber: [QAC 6:35:19](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A35%3A19%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل لو أن - 6-58#Teks ayat|Al-An'am 6:58]]
+  - Bentuk ayat: `لَّوْ`
+  - Makna pada ayat: kalau
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 6:58:2](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A58%3A2%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ذلك هدى الله - 6-88#Teks ayat|Al-An'am 6:88]]
+  - Bentuk ayat: `وَلَوْ`
+  - Makna pada ayat: dan kalau
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional particle ; الواو استئنافية ; حرف شرط
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional particle ; الواو استئنافية ; حرف شرط`
+  - Sumber: [QAC 6:88:10](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A88%3A10%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ومن أظلم ممن - 6-93#Teks ayat|Al-An'am 6:93]]
+  - Bentuk ayat: `وَلَوْ`
+  - Makna pada ayat: sekiranya
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional particle ; الواو استئنافية ; حرف شرط
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional particle ; الواو استئنافية ; حرف شرط`
+  - Sumber: [QAC 6:93:23](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A93%3A23%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ولو شاء الله - 6-107#Teks ayat|Al-An'am 6:107]]
+  - Bentuk ayat: `وَلَوْ`
+  - Makna pada ayat: dan kalau
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional particle ; الواو استئنافية ; حرف شرط
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional particle ; الواو استئنافية ; حرف شرط`
+  - Sumber: [QAC 6:107:1](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A107%3A1%29)
 
 ## Pertanyaan terbuka
 

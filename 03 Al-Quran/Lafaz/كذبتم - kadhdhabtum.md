@@ -7,6 +7,7 @@ meaning: "kamu mendustakan"
 occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/حتى إذا جاءوا - 27-84#Teks ayat|An-Naml 27:84]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/قل ما يعبأ - 25-77#Teks ayat|Al-Furqan 25:77]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل إني على - 6-57#Teks ayat|Al-An'am 6:57]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Imbuhan: `تُمْ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural (form II) perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 25:77:9](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A77%3A9%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل إني على - 6-57#Teks ayat|Al-An'am 6:57]]
+  - Bentuk ayat: `وَكَذَّبْتُم`
+  - Makna pada ayat: dan kamu mendustakan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form II) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والتاء ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `تُم` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form II) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 6:57:7](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A57%3A7%29)
 
 ## Pertanyaan terbuka
 

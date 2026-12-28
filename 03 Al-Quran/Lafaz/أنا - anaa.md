@@ -64,6 +64,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/لا شريك له - 6-163#Teks ayat|Al-An'am 6:163]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال ما منعك - 7-12#Teks ayat|Al-A'raf 7:12]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/أبلغكم رسالات ربي - 7-68#Teks ayat|Al-A'raf 7:68]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل إني نهيت - 6-56#Teks ayat|Al-An'am 6:56]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/إني وجهت وجهي - 6-79#Teks ayat|Al-An'am 6:79]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قد جاءكم بصائر - 6-104#Teks ayat|Al-An'am 6:104]]"
 cssclasses:
   - arabic-note
 ---
@@ -534,6 +537,27 @@ cssclasses:
   - Imbuhan: `وَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; PRON – 1st person singular personal pronoun ; الواو استئنافية ; ضمير منفصل`
   - Sumber: [QAC 7:68:4](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A68%3A4%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل إني نهيت - 6-56#Teks ayat|Al-An'am 6:56]]
+  - Bentuk ayat: `أَنَا`
+  - Makna pada ayat: aku
+  - Fungsi gramatikal: PRON – 1st person singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 1st person singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 6:56:19](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A56%3A19%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/إني وجهت وجهي - 6-79#Teks ayat|Al-An'am 6:79]]
+  - Bentuk ayat: `أَنَا`
+  - Makna pada ayat: aku
+  - Fungsi gramatikal: PRON – 1st person singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 1st person singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 6:79:10](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A79%3A10%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قد جاءكم بصائر - 6-104#Teks ayat|Al-An'am 6:104]]
+  - Bentuk ayat: `أَنَا`
+  - Makna pada ayat: aku
+  - Fungsi gramatikal: PRON – 1st person singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 1st person singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 6:104:13](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A104%3A13%29)
 
 ## Pertanyaan terbuka
 

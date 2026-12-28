@@ -41,6 +41,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/إن ربك هو - 6-117#Teks ayat|Al-An'am 6:117]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وما لكم ألا - 6-119#Teks ayat|Al-An'am 6:119]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وإذا جاءتهم آية - 6-124#Teks ayat|Al-An'am 6:124]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وكذلك فتنا بعضهم - 6-53#Teks ayat|Al-An'am 6:53]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل لو أن - 6-58#Teks ayat|Al-An'am 6:58]]"
 cssclasses:
   - arabic-note
 ---
@@ -356,6 +358,21 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
   - Sumber: [QAC 6:124:15](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A124%3A15%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وكذلك فتنا بعضهم - 6-53#Teks ayat|Al-An'am 6:53]]
+  - Bentuk ayat: `بِأَعْلَمَ`
+  - Makna pada ayat: lebih mengetahui
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine singular noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine singular noun ; جار ومجرور`
+  - Sumber: [QAC 6:53:14](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A53%3A14%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل لو أن - 6-58#Teks ayat|Al-An'am 6:58]]
+  - Bentuk ayat: `أَعْلَمُ`
+  - Makna pada ayat: lebih mengetahui
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 6:58:13](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A58%3A13%29)
 
 ## Pertanyaan terbuka
 

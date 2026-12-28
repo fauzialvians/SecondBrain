@@ -17,6 +17,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/فإن تولوا فإنما - 16-82#Teks ayat|An-Nahl 16:82]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/وإن ما نرينك - 13-40#Teks ayat|Ar-Ra'd 13:40]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/هذا بلاغ للناس - 14-52#Teks ayat|Ibrahim 14:52]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وأطيعوا الله وأطيعوا - 5-92#Teks ayat|Al-Ma'idah 5:92]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ما على الرسول - 5-99#Teks ayat|Al-Ma'idah 5:99]]"
 cssclasses:
   - arabic-note
 ---
@@ -141,6 +143,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 14:52:2](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A52%3A2%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وأطيعوا الله وأطيعوا - 5-92#Teks ayat|Al-Ma'idah 5:92]]
+  - Bentuk ayat: `الْبَلَاغُ`
+  - Makna pada ayat: penyampaian
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 5:92:12](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A92%3A12%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/ما على الرسول - 5-99#Teks ayat|Al-Ma'idah 5:99]]
+  - Bentuk ayat: `الْبَلَاغُ ۗ`
+  - Makna pada ayat: penyampaian
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 5:99:5](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A99%3A5%29)
 
 ## Pertanyaan terbuka
 

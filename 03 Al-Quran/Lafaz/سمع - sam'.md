@@ -23,6 +23,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/أولئك الذين طبع - 16-108#Teks ayat|An-Nahl 16:108]]"
   - "[[03 Al-Quran/Ayat/011 Hud/أولئك لم يكونوا - 11-20#Teks ayat|Hud 11:20]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/قل من يرزقكم - 10-31#Teks ayat|Yunus 10:31]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل أرأيتم إن - 6-46#Teks ayat|Al-An'am 6:46]]"
 cssclasses:
   - arabic-note
 ---
@@ -207,6 +208,15 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 10:31:9](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A31%3A9%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل أرأيتم إن - 6-46#Teks ayat|Al-An'am 6:46]]
+  - Bentuk ayat: `سَمْعَكُمْ`
+  - Makna pada ayat: pendengaranmu
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 6:46:6](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A46%3A6%29)
 
 ## Pertanyaan terbuka
 

@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/إلا تنصروه فقد - 9-40#Teks ayat|At-Tawbah 9:40]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ثمانية أزواج من - 6-143#Teks ayat|Al-An'am 6:143]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ومن الإبل اثنين - 6-144#Teks ayat|Al-An'am 6:144]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-106#Teks ayat|Al-Ma'idah 5:106]]"
 cssclasses:
   - arabic-note
 ---
@@ -117,6 +118,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine dual noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine dual noun ; اسم منصوب`
   - Sumber: [QAC 6:144:6](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A144%3A6%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-106#Teks ayat|Al-Ma'idah 5:106]]
+  - Bentuk ayat: `اثْنَانِ`
+  - Makna pada ayat: dua orang
+  - Fungsi gramatikal: N – nominative masculine dual noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine dual noun ; اسم مرفوع`
+  - Sumber: [QAC 5:106:12](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A106%3A12%29)
 
 ## Pertanyaan terbuka
 

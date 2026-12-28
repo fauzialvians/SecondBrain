@@ -83,6 +83,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فلنقصن عليهم بعلم - 7-7#Teks ayat|Al-A'raf 7:7]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ونزعنا ما في - 7-43#Teks ayat|Al-A'raf 7:43]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/هل ينظرون إلا - 7-53#Teks ayat|Al-A'raf 7:53]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ثم لم تكن - 6-23#Teks ayat|Al-An'am 6:23]]"
 cssclasses:
   - arabic-note
 ---
@@ -753,6 +754,14 @@ cssclasses:
   - Imbuhan: `نَّا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع اسم «كان»`
   - Sumber: [QAC 7:53:29](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A53%3A29%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ثم لم تكن - 6-23#Teks ayat|Al-An'am 6:23]]
+  - Bentuk ayat: `كُنَّا`
+  - Makna pada ayat: kami menjadi
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع اسم «كان»
+  - Imbuhan: `نَّا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 6:23:11](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A23%3A11%29)
 
 ## Pertanyaan terbuka
 

@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/031 Luqman/يا بني إنها إن - 31-16#Teks ayat|Luqman 31:16]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ألم تر أن - 22-63#Teks ayat|Al-Hajj 22:63]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/ورفع أبويه على - 12-100#Teks ayat|Yusuf 12:100]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/لا تدركه الأبصار - 6-103#Teks ayat|Al-An'am 6:103]]"
 cssclasses:
   - arabic-note
 ---
@@ -86,6 +87,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
   - Sumber: [QAC 12:100:40](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A100%3A40%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/لا تدركه الأبصار - 6-103#Teks ayat|Al-An'am 6:103]]
+  - Bentuk ayat: `اللَّطِيفُ`
+  - Makna pada ayat: Maha Halus
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 6:103:8](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A103%3A8%29)
 
 ## Pertanyaan terbuka
 

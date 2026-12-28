@@ -30,6 +30,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/ليس على الضعفاء - 9-91#Teks ayat|At-Tawbah 9:91]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإذ قيل لهم - 7-161#Teks ayat|Al-A'raf 7:161]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولا تفسدوا في - 7-56#Teks ayat|Al-A'raf 7:56]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/فأثابهم الله بما - 5-85#Teks ayat|Al-Ma'idah 5:85]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ليس على الذين - 5-93#Teks ayat|Al-Ma'idah 5:93]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ووهبنا له إسحاق - 6-84#Teks ayat|Al-An'am 6:84]]"
 cssclasses:
   - arabic-note
 ---
@@ -255,6 +258,30 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural (form IV) active participle ; اسم مجرور`
   - Sumber: [QAC 7:56:15](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A56%3A15%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/فأثابهم الله بما - 5-85#Teks ayat|Al-Ma'idah 5:85]]
+  - Bentuk ayat: `الْمُحْسِنِينَ`
+  - Makna pada ayat: orang-orang yang berbuat kebaikan
+  - Fungsi gramatikal: N – genitive masculine plural (form IV) active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural (form IV) active participle ; اسم مجرور`
+  - Sumber: [QAC 5:85:14](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A85%3A14%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/ليس على الذين - 5-93#Teks ayat|Al-Ma'idah 5:93]]
+  - Bentuk ayat: `الْمُحْسِنِينَ`
+  - Makna pada ayat: orang-orang yang berbuat kebaikan
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
+  - Sumber: [QAC 5:93:24](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A93%3A24%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ووهبنا له إسحاق - 6-84#Teks ayat|Al-An'am 6:84]]
+  - Bentuk ayat: `الْمُحْسِنِينَ`
+  - Makna pada ayat: orang-orang yang berbuat baik
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
+  - Sumber: [QAC 6:84:21](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A84%3A21%29)
 
 ## Pertanyaan terbuka
 

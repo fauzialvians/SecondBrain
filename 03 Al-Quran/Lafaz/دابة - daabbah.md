@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ولو يؤاخذ الله - 16-61#Teks ayat|An-Nahl 16:61]]"
   - "[[03 Al-Quran/Ayat/011 Hud/وما من دابة - 11-6#Teks ayat|Hud 11:6]]"
   - "[[03 Al-Quran/Ayat/011 Hud/إني توكلت على - 11-56#Teks ayat|Hud 11:56]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وما من دابة - 6-38#Teks ayat|Al-An'am 6:38]]"
 cssclasses:
   - arabic-note
 ---
@@ -138,6 +139,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 11:56:9](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A56%3A9%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وما من دابة - 6-38#Teks ayat|Al-An'am 6:38]]
+  - Bentuk ayat: `دَابَّةٍ`
+  - Makna pada ayat: binatang-binatang
+  - Fungsi gramatikal: N – genitive feminine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 6:38:3](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A38%3A3%29)
 
 ## Pertanyaan terbuka
 

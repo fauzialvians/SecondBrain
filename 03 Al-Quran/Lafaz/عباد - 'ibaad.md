@@ -88,6 +88,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال موسى لقومه - 7-128#Teks ayat|Al-A'raf 7:128]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/إن الذين تدعون - 7-194#Teks ayat|Al-A'raf 7:194]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قل من حرم - 7-32#Teks ayat|Al-A'raf 7:32]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إن تعذبهم فإنهم - 5-118#Teks ayat|Al-Ma'idah 5:118]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو القاهر فوق - 6-18#Teks ayat|Al-An'am 6:18]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو القاهر فوق - 6-61#Teks ayat|Al-An'am 6:61]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ذلك هدى الله - 6-88#Teks ayat|Al-An'am 6:88]]"
 cssclasses:
   - arabic-note
 ---
@@ -855,6 +859,42 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 7:32:8](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A32%3A8%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/إن تعذبهم فإنهم - 5-118#Teks ayat|Al-Ma'idah 5:118]]
+  - Bentuk ayat: `عِبَادُكَ ۖ`
+  - Makna pada ayat: hamba-hamba Engkau
+  - Fungsi gramatikal: N – nominative masculine plural noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine plural noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 5:118:4](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A118%3A4%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وهو القاهر فوق - 6-18#Teks ayat|Al-An'am 6:18]]
+  - Bentuk ayat: `عِبَادِهِ ۚ`
+  - Makna pada ayat: hamba-hambaNya
+  - Fungsi gramatikal: N – genitive masculine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 6:18:4](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A18%3A4%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وهو القاهر فوق - 6-61#Teks ayat|Al-An'am 6:61]]
+  - Bentuk ayat: `عِبَادِهِ ۖ`
+  - Makna pada ayat: hamba-hambaNya
+  - Fungsi gramatikal: N – genitive masculine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 6:61:4](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A61%3A4%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ذلك هدى الله - 6-88#Teks ayat|Al-An'am 6:88]]
+  - Bentuk ayat: `عِبَادِهِ ۚ`
+  - Makna pada ayat: hamba-hambaNya
+  - Fungsi gramatikal: N – genitive masculine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 6:88:9](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A88%3A9%29)
 
 ## Pertanyaan terbuka
 

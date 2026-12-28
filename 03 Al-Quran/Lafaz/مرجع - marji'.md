@@ -16,6 +16,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/متاع في الدنيا - 10-70#Teks ayat|Yunus 10:70]]"
   - "[[03 Al-Quran/Ayat/011 Hud/إلى الله مرجعكم - 11-4#Teks ayat|Hud 11:4]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قل أغير الله - 6-164#Teks ayat|Al-An'am 6:164]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-105#Teks ayat|Al-Ma'idah 5:105]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي يتوفاكم - 6-60#Teks ayat|Al-An'am 6:60]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ولا تسبوا الذين - 6-108#Teks ayat|Al-An'am 6:108]]"
 cssclasses:
   - arabic-note
 ---
@@ -141,6 +144,33 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 6:164:24](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A164%3A24%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-105#Teks ayat|Al-Ma'idah 5:105]]
+  - Bentuk ayat: `مَرْجِعُكُمْ`
+  - Makna pada ayat: tempat kembalimu
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 5:105:14](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A105%3A14%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي يتوفاكم - 6-60#Teks ayat|Al-An'am 6:60]]
+  - Bentuk ayat: `مَرْجِعُكُمْ`
+  - Makna pada ayat: tempat kembalimu
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 6:60:17](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A60%3A17%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ولا تسبوا الذين - 6-108#Teks ayat|Al-An'am 6:108]]
+  - Bentuk ayat: `مَّرْجِعُهُمْ`
+  - Makna pada ayat: tempat kembali
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 6:108:21](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A108%3A21%29)
 
 ## Pertanyaan terbuka
 

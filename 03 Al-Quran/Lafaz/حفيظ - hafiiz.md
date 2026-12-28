@@ -13,6 +13,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/قال اجعلني على - 12-55#Teks ayat|Yusuf 12:55]]"
   - "[[03 Al-Quran/Ayat/011 Hud/فإن تولوا فقد - 11-57#Teks ayat|Hud 11:57]]"
   - "[[03 Al-Quran/Ayat/011 Hud/بقيت الله خير - 11-86#Teks ayat|Hud 11:86]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قد جاءكم بصائر - 6-104#Teks ayat|Al-An'am 6:104]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ولو شاء الله - 6-107#Teks ayat|Al-An'am 6:107]]"
 cssclasses:
   - arabic-note
 ---
@@ -104,6 +106,23 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine singular indefinite active participle ; جار ومجرور`
   - Sumber: [QAC 11:86:11](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A86%3A11%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قد جاءكم بصائر - 6-104#Teks ayat|Al-An'am 6:104]]
+  - Bentuk ayat: `بِحَفِيظٍ`
+  - Makna pada ayat: dengan penjaga
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine singular indefinite active participle ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine singular indefinite active participle ; جار ومجرور`
+  - Sumber: [QAC 6:104:15](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A104%3A15%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ولو شاء الله - 6-107#Teks ayat|Al-An'am 6:107]]
+  - Bentuk ayat: `حَفِيظًا ۖ`
+  - Makna pada ayat: penjaga
+  - Fungsi gramatikal: N – accusative masculine singular indefinite active participle ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite active participle ; اسم منصوب`
+  - Sumber: [QAC 6:107:9](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A107%3A9%29)
 
 ## Pertanyaan terbuka
 

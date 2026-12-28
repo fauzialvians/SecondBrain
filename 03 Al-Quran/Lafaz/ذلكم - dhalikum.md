@@ -38,6 +38,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ولا تقربوا مال - 6-152#Teks ayat|Al-An'am 6:152]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وأن هذا صراطي - 6-153#Teks ayat|Al-An'am 6:153]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإلى مدين أخاهم - 7-85#Teks ayat|Al-A'raf 7:85]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/إن الله فالق - 6-95#Teks ayat|Al-An'am 6:95]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي أنزل - 6-99#Teks ayat|Al-An'am 6:99]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ذلكم الله ربكم - 6-102#Teks ayat|Al-An'am 6:102]]"
 cssclasses:
   - arabic-note
 ---
@@ -313,6 +316,27 @@ cssclasses:
   - Fungsi gramatikal: DEM – 2nd person masculine plural demonstrative pronoun ; اسم اشارة
   - Morfologi QAC: `DEM – 2nd person masculine plural demonstrative pronoun ; اسم اشارة`
   - Sumber: [QAC 7:85:32](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A85%3A32%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/إن الله فالق - 6-95#Teks ayat|Al-An'am 6:95]]
+  - Bentuk ayat: `ذَٰلِكُمُ`
+  - Makna pada ayat: demikian
+  - Fungsi gramatikal: DEM – 2nd person masculine plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – 2nd person masculine plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 6:95:14](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A95%3A14%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي أنزل - 6-99#Teks ayat|Al-An'am 6:99]]
+  - Bentuk ayat: `ذَٰلِكُمْ`
+  - Makna pada ayat: yang demikian
+  - Fungsi gramatikal: DEM – 2nd person masculine plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – 2nd person masculine plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 6:99:41](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A99%3A41%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ذلكم الله ربكم - 6-102#Teks ayat|Al-An'am 6:102]]
+  - Bentuk ayat: `ذَٰلِكُمُ`
+  - Makna pada ayat: demikian itulah
+  - Fungsi gramatikal: DEM – 2nd person masculine plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – 2nd person masculine plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 6:102:1](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A102%3A1%29)
 
 ## Pertanyaan terbuka
 

@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/انظر كيف فضلنا - 17-21#Teks ayat|Al-Isra 17:21]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وربك أعلم بمن - 17-55#Teks ayat|Al-Isra 17:55]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/ولقد كرمنا بني - 17-70#Teks ayat|Al-Isra 17:70]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وإسماعيل واليسع ويونس - 6-86#Teks ayat|Al-An'am 6:86]]"
 cssclasses:
   - arabic-note
 ---
@@ -69,6 +70,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural (form II) perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 17:70:12](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A70%3A12%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وإسماعيل واليسع ويونس - 6-86#Teks ayat|Al-An'am 6:86]]
+  - Bentuk ayat: `فَضَّلْنَا`
+  - Makna pada ayat: Kami lebihkan
+  - Fungsi gramatikal: V – 1st person plural (form II) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural (form II) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 6:86:6](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A86%3A6%29)
 
 ## Pertanyaan terbuka
 

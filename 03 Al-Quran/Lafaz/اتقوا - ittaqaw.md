@@ -15,6 +15,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/مثل الجنة التي - 13-35#Teks ayat|Ar-Ra'd 13:35]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولو أن أهل - 7-96#Teks ayat|Al-A'raf 7:96]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/إن الذين اتقوا - 7-201#Teks ayat|Al-A'raf 7:201]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ليس على الذين - 5-93#Teks ayat|Al-Ma'idah 5:93]]"
 cssclasses:
   - arabic-note
 ---
@@ -121,6 +122,30 @@ cssclasses:
   - Imbuhan: `وْا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 7:201:3](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A201%3A3%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/ليس على الذين - 5-93#Teks ayat|Al-Ma'idah 5:93]]
+  - Bentuk ayat: `اتَّقَوا`
+  - Makna pada ayat: mereka bertakwa
+  - Fungsi gramatikal: V – 3rd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 5:93:12](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A93%3A12%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/ليس على الذين - 5-93#Teks ayat|Al-Ma'idah 5:93]]
+  - Bentuk ayat: `اتَّقَوا`
+  - Makna pada ayat: mereka bertakwa
+  - Fungsi gramatikal: V – 3rd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 5:93:17](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A93%3A17%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/ليس على الذين - 5-93#Teks ayat|Al-Ma'idah 5:93]]
+  - Bentuk ayat: `اتَّقَوا`
+  - Makna pada ayat: mereka bertakwa
+  - Fungsi gramatikal: V – 3rd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 5:93:20](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A93%3A20%29)
 
 ## Pertanyaan terbuka
 

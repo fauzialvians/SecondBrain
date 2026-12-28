@@ -61,6 +61,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال يا قوم ليس - 7-61#Teks ayat|Al-A'raf 7:61]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال يا قوم ليس - 7-67#Teks ayat|Al-A'raf 7:67]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولوطا إذ قال - 7-80#Teks ayat|Al-A'raf 7:80]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قال الله إني - 5-115#Teks ayat|Al-Ma'idah 5:115]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/فقطع دابر القوم - 6-45#Teks ayat|Al-An'am 6:45]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل أندعو من - 6-71#Teks ayat|Al-An'am 6:71]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وإسماعيل واليسع ويونس - 6-86#Teks ayat|Al-An'am 6:86]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/أولئك الذين هدى - 6-90#Teks ayat|Al-An'am 6:90]]"
 cssclasses:
   - arabic-note
 ---
@@ -536,6 +541,46 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
   - Sumber: [QAC 7:80:13](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A80%3A13%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/قال الله إني - 5-115#Teks ayat|Al-Ma'idah 5:115]]
+  - Bentuk ayat: `الْعَالَمِينَ`
+  - Makna pada ayat: semesta alam/umat manusia
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 5:115:17](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A115%3A17%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/فقطع دابر القوم - 6-45#Teks ayat|Al-An'am 6:45]]
+  - Bentuk ayat: `الْعَالَمِينَ`
+  - Makna pada ayat: semesta alam
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 6:45:9](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A45%3A9%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل أندعو من - 6-71#Teks ayat|Al-An'am 6:71]]
+  - Bentuk ayat: `الْعَالَمِينَ`
+  - Makna pada ayat: semesta alam
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 6:71:39](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A71%3A39%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وإسماعيل واليسع ويونس - 6-86#Teks ayat|Al-An'am 6:86]]
+  - Bentuk ayat: `الْعَالَمِينَ`
+  - Makna pada ayat: umat/semesta alam
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 6:86:8](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A86%3A8%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/أولئك الذين هدى - 6-90#Teks ayat|Al-An'am 6:90]]
+  - Bentuk ayat: `لِلْعَالَمِينَ`
+  - Makna pada ayat: untuk umat/semesta alam
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks), `لْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور`
+  - Sumber: [QAC 6:90:16](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A90%3A16%29)
 
 ## Pertanyaan terbuka
 

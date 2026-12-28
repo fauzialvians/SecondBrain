@@ -6,6 +6,8 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "hewan kurban"
 occurrences:
   - "[[03 Al-Quran/Ayat/048 Al-Fath/هم الذين كفروا - 48-25#Teks ayat|Al-Fath 48:25]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-95#Teks ayat|Al-Ma'idah 5:95]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/جعل الله الكعبة - 5-97#Teks ayat|Al-Ma'idah 5:97]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +42,22 @@ cssclasses:
   - Imbuhan: `وَ` (segmen QAC CIRC), `الْ` (artikel penentu isim)
   - Morfologi QAC: `CIRC – prefixed circumstantial particle ; N – accusative masculine noun ; الواو حالية ; اسم منصوب`
   - Sumber: [QAC 48:25:8](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A25%3A8%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-95#Teks ayat|Al-Ma'idah 5:95]]
+  - Bentuk ayat: `هَدْيًا`
+  - Makna pada ayat: (sebagai) korban
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 5:95:24](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A95%3A24%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/جعل الله الكعبة - 5-97#Teks ayat|Al-Ma'idah 5:97]]
+  - Bentuk ayat: `وَالْهَدْيَ`
+  - Makna pada ayat: dan binatang kurban
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 5:97:10](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A97%3A10%29)
 
 ## Pertanyaan terbuka
 

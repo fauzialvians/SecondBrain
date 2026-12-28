@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وكان له ثمر - 18-34#Teks ayat|Al-Kahf 18:34]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وأحيط بثمره فأصبح - 18-42#Teks ayat|Al-Kahf 18:42]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي أنشأ - 6-141#Teks ayat|Al-An'am 6:141]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي أنزل - 6-99#Teks ayat|Al-An'am 6:99]]"
 cssclasses:
   - arabic-note
 ---
@@ -70,6 +71,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 6:141:19](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A141%3A19%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي أنزل - 6-99#Teks ayat|Al-An'am 6:99]]
+  - Bentuk ayat: `ثَمَرِهِ`
+  - Makna pada ayat: buahnya
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 6:99:35](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A99%3A35%29)
 
 ## Pertanyaan terbuka
 

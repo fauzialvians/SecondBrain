@@ -29,6 +29,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/إذ قال يوسف - 12-4#Teks ayat|Yusuf 12:4]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/هو الذي جعل - 10-5#Teks ayat|Yunus 10:5]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/إن ربكم الله - 7-54#Teks ayat|Al-A'raf 7:54]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/فلما رأى القمر - 6-77#Teks ayat|Al-An'am 6:77]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/فالق الإصباح وجعل - 6-96#Teks ayat|Al-An'am 6:96]]"
 cssclasses:
   - arabic-note
 ---
@@ -257,6 +259,22 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun → Moon ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 7:54:21](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A54%3A21%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/فلما رأى القمر - 6-77#Teks ayat|Al-An'am 6:77]]
+  - Bentuk ayat: `الْقَمَرَ`
+  - Makna pada ayat: bulan
+  - Fungsi gramatikal: N – accusative masculine noun → Moon ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun → Moon ; اسم منصوب`
+  - Sumber: [QAC 6:77:3](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A77%3A3%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/فالق الإصباح وجعل - 6-96#Teks ayat|Al-An'am 6:96]]
+  - Bentuk ayat: `وَالْقَمَرَ`
+  - Makna pada ayat: dan bulan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun → Moon ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun → Moon ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 6:96:7](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A96%3A7%29)
 
 ## Pertanyaan terbuka
 

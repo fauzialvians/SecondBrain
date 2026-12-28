@@ -21,6 +21,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/إذ تمشي أختك - 20-40#Teks ayat|Taha 20:40]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/يمحو الله ما - 13-39#Teks ayat|Ar-Ra'd 13:39]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولما رجع موسى - 7-150#Teks ayat|Al-A'raf 7:150]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذ قال الله - 5-116#Teks ayat|Al-Ma'idah 5:116]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وهذا كتاب أنزلناه - 6-92#Teks ayat|Al-An'am 6:92]]"
 cssclasses:
   - arabic-note
 ---
@@ -181,6 +183,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive feminine singular noun ; PRON – 1st person singular possessive pronoun ; اسم مجرور والياء المحذوفة ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 7:150:25](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A150%3A25%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذ قال الله - 5-116#Teks ayat|Al-Ma'idah 5:116]]
+  - Bentuk ayat: `وَأُمِّيَ`
+  - Makna pada ayat: dan ibuku
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative feminine singular noun ; PRON – 1st person singular possessive pronoun ; الواو عاطفة ; اسم منصوب والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `يَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative feminine singular noun ; PRON – 1st person singular possessive pronoun ; الواو عاطفة ; اسم منصوب والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 5:116:11](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A116%3A11%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وهذا كتاب أنزلناه - 6-92#Teks ayat|Al-An'am 6:92]]
+  - Bentuk ayat: `أُمَّ`
+  - Makna pada ayat: ummul
+  - Fungsi gramatikal: N – accusative feminine singular noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine singular noun ; اسم منصوب`
+  - Sumber: [QAC 6:92:10](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A92%3A10%29)
 
 ## Pertanyaan terbuka
 

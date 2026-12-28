@@ -34,6 +34,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/014 Ibrahim/ولا تحسبن الله - 14-42#Teks ayat|Ibrahim 14:42]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/قل من يرزقكم - 10-31#Teks ayat|Yunus 10:31]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإذا صرفت أبصارهم - 7-47#Teks ayat|Al-A'raf 7:47]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل أرأيتم إن - 6-46#Teks ayat|Al-An'am 6:46]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/لا تدركه الأبصار - 6-103#Teks ayat|Al-An'am 6:103]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ونقلب أفئدتهم وأبصارهم - 6-110#Teks ayat|Al-An'am 6:110]]"
 cssclasses:
   - arabic-note
 ---
@@ -315,6 +318,40 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 7:47:3](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A47%3A3%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل أرأيتم إن - 6-46#Teks ayat|Al-An'am 6:46]]
+  - Bentuk ayat: `وَأَبْصَارَكُمْ`
+  - Makna pada ayat: dan penglihatanmu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; الواو عاطفة ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; الواو عاطفة ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 6:46:7](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A46%3A7%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/لا تدركه الأبصار - 6-103#Teks ayat|Al-An'am 6:103]]
+  - Bentuk ayat: `الْأَبْصَارُ`
+  - Makna pada ayat: penglihatan (mata)
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 6:103:3](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A103%3A3%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/لا تدركه الأبصار - 6-103#Teks ayat|Al-An'am 6:103]]
+  - Bentuk ayat: `الْأَبْصَارَ ۖ`
+  - Makna pada ayat: penglihatan/yang kelihatan
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 6:103:6](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A103%3A6%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ونقلب أفئدتهم وأبصارهم - 6-110#Teks ayat|Al-An'am 6:110]]
+  - Bentuk ayat: `وَأَبْصَارَهُمْ`
+  - Makna pada ayat: dan penglihatan mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 6:110:3](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A110%3A3%29)
 
 ## Pertanyaan terbuka
 

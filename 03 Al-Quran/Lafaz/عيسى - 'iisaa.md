@@ -12,6 +12,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ولما جاء عيسى - 43-63#Teks ayat|Az-Zukhruf 43:63]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وإذ أخذنا من - 33-7#Teks ayat|Al-Ahzab 33:7]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/ذلك عيسى ابن - 19-34#Teks ayat|Maryam 19:34]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إذ قال الله - 5-110#Teks ayat|Al-Ma'idah 5:110]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إذ قال الحواريون - 5-112#Teks ayat|Al-Ma'idah 5:112]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قال عيسى ابن - 5-114#Teks ayat|Al-Ma'idah 5:114]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذ قال الله - 5-116#Teks ayat|Al-Ma'idah 5:116]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وزكريا ويحيى وعيسى - 6-85#Teks ayat|Al-An'am 6:85]]"
 cssclasses:
   - arabic-note
 ---
@@ -91,6 +96,45 @@ cssclasses:
   - Fungsi gramatikal: PN – nominative proper noun → Jesus ; اسم علم مرفوع
   - Morfologi QAC: `PN – nominative proper noun → Jesus ; اسم علم مرفوع`
   - Sumber: [QAC 19:34:2](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A34%3A2%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/إذ قال الله - 5-110#Teks ayat|Al-Ma'idah 5:110]]
+  - Bentuk ayat: `يَا عِيسَى`
+  - Makna pada ayat: Wahai Isa
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; PN – accusative proper noun → Jesus ; أداة نداء ; اسم علم منصوب
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; PN – accusative proper noun → Jesus ; أداة نداء ; اسم علم منصوب`
+  - Sumber: [QAC 5:110:4](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A110%3A4%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/إذ قال الحواريون - 5-112#Teks ayat|Al-Ma'idah 5:112]]
+  - Bentuk ayat: `يَا عِيسَى`
+  - Makna pada ayat: Wahai Isa
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; PN – accusative proper noun → Jesus ; أداة نداء ; اسم علم منصوب
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; PN – accusative proper noun → Jesus ; أداة نداء ; اسم علم منصوب`
+  - Sumber: [QAC 5:112:4](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A112%3A4%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/قال عيسى ابن - 5-114#Teks ayat|Al-Ma'idah 5:114]]
+  - Bentuk ayat: `عِيسَى`
+  - Makna pada ayat: Isa
+  - Fungsi gramatikal: PN – nominative proper noun → Jesus ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Jesus ; اسم علم مرفوع`
+  - Sumber: [QAC 5:114:2](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A114%3A2%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذ قال الله - 5-116#Teks ayat|Al-Ma'idah 5:116]]
+  - Bentuk ayat: `يَا عِيسَى`
+  - Makna pada ayat: Wahai Isa
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; PN – accusative proper noun → Jesus ; أداة نداء ; اسم علم منصوب
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; PN – accusative proper noun → Jesus ; أداة نداء ; اسم علم منصوب`
+  - Sumber: [QAC 5:116:4](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A116%3A4%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وزكريا ويحيى وعيسى - 6-85#Teks ayat|Al-An'am 6:85]]
+  - Bentuk ayat: `وَعِيسَىٰ`
+  - Makna pada ayat: dan Isa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – accusative proper noun → Jesus ; الواو عاطفة ; اسم علم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – accusative proper noun → Jesus ; الواو عاطفة ; اسم علم منصوب`
+  - Sumber: [QAC 6:85:3](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A85%3A3%29)
 
 ## Pertanyaan terbuka
 

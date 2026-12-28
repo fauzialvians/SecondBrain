@@ -41,6 +41,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولقد ذرأنا لجهنم - 7-179#Teks ayat|Al-A'raf 7:179]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وما لكم ألا - 6-119#Teks ayat|Al-An'am 6:119]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وكذلك زين لكثير - 6-137#Teks ayat|Al-An'am 6:137]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وما قدروا الله - 6-91#Teks ayat|Al-An'am 6:91]]"
 cssclasses:
   - arabic-note
 ---
@@ -370,6 +371,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine singular indefinite noun ; جار ومجرور`
   - Sumber: [QAC 6:137:3](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A137%3A3%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وما قدروا الله - 6-91#Teks ayat|Al-An'am 6:91]]
+  - Bentuk ayat: `كَثِيرًا ۖ`
+  - Makna pada ayat: kebanyakan/sebagian besar
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 6:91:30](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A91%3A30%29)
 
 ## Pertanyaan terbuka
 

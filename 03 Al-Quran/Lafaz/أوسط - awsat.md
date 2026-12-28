@@ -3,9 +3,10 @@ type: quran-lexeme
 lemma: "أَوْسَط"
 root: "[[03 Al-Quran/Akar Kata/Referensi/وسط|وسط]]"
 part_of_speech: "isim (QAC POS N)"
-meaning: "yang paling bijak"
+meaning: "yang paling bijak; pertengahan/biasa"
 occurrences:
   - "[[03 Al-Quran/Ayat/068 Al-Qalam/قال أوسطهم ألم - 68-28#Teks ayat|Al-Qalam 68:28]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لا يؤاخذكم الله - 5-89#Teks ayat|Al-Ma'idah 5:89]]"
 cssclasses:
   - arabic-note
 ---
@@ -16,7 +17,7 @@ cssclasses:
 > **Lafaz:** أَوْسَط
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/وسط|وسط]]
 > **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
-> **Arti ringkas:** yang paling bijak
+> **Arti ringkas:** yang paling bijak; pertengahan/biasa
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -42,6 +43,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative masculine singular noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 68:28:2](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A28%3A2%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/لا يؤاخذكم الله - 5-89#Teks ayat|Al-Ma'idah 5:89]]
+  - Bentuk ayat: `أَوْسَطِ`
+  - Makna pada ayat: pertengahan/biasa
+  - Fungsi gramatikal: N – genitive masculine singular noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine singular noun ; اسم مجرور`
+  - Sumber: [QAC 5:89:17](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A89%3A17%29)
 
 ## Pertanyaan terbuka
 

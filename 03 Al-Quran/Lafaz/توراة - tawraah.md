@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/048 Al-Fath/محمد رسول الله - 48-29#Teks ayat|Al-Fath 48:29]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/إن الله اشترى - 9-111#Teks ayat|At-Tawbah 9:111]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/الذين يتبعون الرسول - 7-157#Teks ayat|Al-A'raf 7:157]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إذ قال الله - 5-110#Teks ayat|Al-Ma'idah 5:110]]"
 cssclasses:
   - arabic-note
 ---
@@ -77,6 +78,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `PN – genitive proper noun → Torah ; اسم علم مجرور`
   - Sumber: [QAC 7:157:11](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A157%3A11%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/إذ قال الله - 5-110#Teks ayat|Al-Ma'idah 5:110]]
+  - Bentuk ayat: `وَالتَّوْرَاةَ`
+  - Makna pada ayat: dan Taurat
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – accusative proper noun → Torah ; الواو عاطفة ; اسم علم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – accusative proper noun → Torah ; الواو عاطفة ; اسم علم منصوب`
+  - Sumber: [QAC 5:110:25](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A110%3A25%29)
 
 ## Pertanyaan terbuka
 

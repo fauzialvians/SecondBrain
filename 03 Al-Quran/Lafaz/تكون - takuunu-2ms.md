@@ -22,6 +22,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/فاليوم ننجيك ببدنك - 10-92#Teks ayat|Yunus 10:92]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/ولا تكونن من - 10-95#Teks ayat|Yunus 10:95]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/أفغير الله أبتغي - 6-114#Teks ayat|Al-An'am 6:114]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل أغير الله - 6-14#Teks ayat|Al-An'am 6:14]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وإن كان كبر - 6-35#Teks ayat|Al-An'am 6:35]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ولا تطرد الذين - 6-52#Teks ayat|Al-An'am 6:52]]"
 cssclasses:
   - arabic-note
 ---
@@ -196,6 +199,32 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `V – 2nd person masculine singular imperfect verb ; EMPH – emphatic suffix nūn ; فعل مضارع والنون للتوكيد`
   - Sumber: [QAC 6:114:21](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A114%3A21%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل أغير الله - 6-14#Teks ayat|Al-An'am 6:14]]
+  - Bentuk ayat: `تَكُونَنَّ`
+  - Makna pada ayat: sekali-kali kamu menjadi
+  - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb ; EMPH – emphatic suffix nūn ; فعل مضارع والنون للتوكيد
+  - Imbuhan: `نَّ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `V – 2nd person masculine singular imperfect verb ; EMPH – emphatic suffix nūn ; فعل مضارع والنون للتوكيد`
+  - Sumber: [QAC 6:14:22](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A14%3A22%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وإن كان كبر - 6-35#Teks ayat|Al-An'am 6:35]]
+  - Bentuk ayat: `تَكُونَنَّ`
+  - Makna pada ayat: kamu sekali-kali menjadi
+  - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb ; EMPH – emphatic suffix nūn ; فعل مضارع والنون للتوكيد
+  - Imbuhan: `نَّ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `V – 2nd person masculine singular imperfect verb ; EMPH – emphatic suffix nūn ; فعل مضارع والنون للتوكيد`
+  - Sumber: [QAC 6:35:26](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A35%3A26%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ولا تطرد الذين - 6-52#Teks ayat|Al-An'am 6:52]]
+  - Bentuk ayat: `فَتَكُونَ`
+  - Makna pada ayat: maka kamu menjadi
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 2nd person masculine singular imperfect verb, subjunctive mood ; الفاء عاطفة ; فعل مضارع منصوب
+  - Imbuhan: `فَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 2nd person masculine singular imperfect verb, subjunctive mood ; الفاء عاطفة ; فعل مضارع منصوب`
+  - Sumber: [QAC 6:52:23](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A52%3A23%29)
 
 ## Pertanyaan terbuka
 

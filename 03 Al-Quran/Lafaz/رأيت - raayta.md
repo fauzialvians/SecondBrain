@@ -25,6 +25,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/قال يا هارون ما - 20-92#Teks ayat|Taha 20:92]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/قال أرأيتك هذا - 17-62#Teks ayat|Al-Isra 17:62]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال أرأيت إذ - 18-63#Teks ayat|Al-Kahf 18:63]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل أرأيتكم إن - 6-40#Teks ayat|Al-An'am 6:40]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل أرأيتكم إن - 6-47#Teks ayat|Al-An'am 6:47]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وإذا رأيت الذين - 6-68#Teks ayat|Al-An'am 6:68]]"
 cssclasses:
   - arabic-note
 ---
@@ -227,6 +230,32 @@ cssclasses:
   - Imbuhan: `أَ` (segmen QAC INTG), `تَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `INTG – prefixed interrogative alif ; V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; الهمزة همزة استفهام ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 18:63:2](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A63%3A2%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل أرأيتكم إن - 6-40#Teks ayat|Al-An'am 6:40]]
+  - Bentuk ayat: `أَرَأَيْتَكُمْ`
+  - Makna pada ayat: apakah pendapatmu/terangkan kepadaku
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; PRON – 2nd person masculine plural object pronoun ; الهمزة همزة استفهام ; فعل ماض والتاء ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `أَ` (segmen QAC INTG), `تَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; PRON – 2nd person masculine plural object pronoun ; الهمزة همزة استفهام ; فعل ماض والتاء ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 6:40:2](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A40%3A2%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل أرأيتكم إن - 6-47#Teks ayat|Al-An'am 6:47]]
+  - Bentuk ayat: `أَرَأَيْتَكُمْ`
+  - Makna pada ayat: bagaimanakah pendapatmu
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; PRON – 2nd person masculine plural object pronoun ; الهمزة همزة استفهام ; فعل ماض والتاء ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `أَ` (segmen QAC INTG), `تَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; PRON – 2nd person masculine plural object pronoun ; الهمزة همزة استفهام ; فعل ماض والتاء ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 6:47:2](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A47%3A2%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وإذا رأيت الذين - 6-68#Teks ayat|Al-An'am 6:68]]
+  - Bentuk ayat: `رَأَيْتَ`
+  - Makna pada ayat: kamu melihat
+  - Fungsi gramatikal: V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل
+  - Imbuhan: `تَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 6:68:2](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A68%3A2%29)
 
 ## Pertanyaan terbuka
 

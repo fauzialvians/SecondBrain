@@ -27,6 +27,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/خالدين فيها أبدا - 9-22#Teks ayat|At-Tawbah 9:22]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/فإن رجعك الله - 9-83#Teks ayat|At-Tawbah 9:83]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/ولا تصل على - 9-84#Teks ayat|At-Tawbah 9:84]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قال الله هذا - 5-119#Teks ayat|Al-Ma'idah 5:119]]"
 cssclasses:
   - arabic-note
 ---
@@ -230,6 +231,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `T – accusative masculine indefinite time adverb ; ظرف زمان منصوب`
   - Sumber: [QAC 9:84:7](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A84%3A7%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/قال الله هذا - 5-119#Teks ayat|Al-Ma'idah 5:119]]
+  - Bentuk ayat: `أَبَدًا ۚ`
+  - Makna pada ayat: selama-lamanya
+  - Fungsi gramatikal: T – accusative masculine indefinite time adverb ; ظرف زمان منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `T – accusative masculine indefinite time adverb ; ظرف زمان منصوب`
+  - Sumber: [QAC 5:119:16](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A119%3A16%29)
 
 ## Pertanyaan terbuka
 

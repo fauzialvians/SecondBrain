@@ -3,7 +3,7 @@ type: quran-lexeme
 lemma: "مُسْتَقَرّ"
 root: "[[03 Al-Quran/Akar Kata/Referensi/قرر|قرر]]"
 part_of_speech: "isim (QAC POS N)"
-meaning: "tempat menetap/kembali"
+meaning: "tempat menetap/kembali; waktu terjadinya"
 occurrences:
   - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/إلى ربك يومئذ - 75-12#Teks ayat|Al-Qiyamah 75:12]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/والشمس تجري لمستقر - 36-38#Teks ayat|Ya-Sin 36:38]]"
@@ -12,6 +12,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/خالدين فيها حسنت - 25-76#Teks ayat|Al-Furqan 25:76]]"
   - "[[03 Al-Quran/Ayat/011 Hud/وما من دابة - 11-6#Teks ayat|Hud 11:6]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال اهبطوا بعضكم - 7-24#Teks ayat|Al-A'raf 7:24]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/لكل نبإ مستقر - 6-67#Teks ayat|Al-An'am 6:67]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي أنشأكم - 6-98#Teks ayat|Al-An'am 6:98]]"
 cssclasses:
   - arabic-note
 ---
@@ -22,7 +24,7 @@ cssclasses:
 > **Lafaz:** مُسْتَقَرّ
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/قرر|قرر]]
 > **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
-> **Arti ringkas:** tempat menetap/kembali
+> **Arti ringkas:** tempat menetap/kembali; waktu terjadinya
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -97,6 +99,23 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite (form X) passive participle ; اسم مرفوع`
   - Sumber: [QAC 7:24:9](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A24%3A9%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/لكل نبإ مستقر - 6-67#Teks ayat|Al-An'am 6:67]]
+  - Bentuk ayat: `مُّسْتَقَرٌّ ۚ`
+  - Makna pada ayat: masa kepastiannya/terjadinya
+  - Fungsi gramatikal: N – nominative masculine indefinite (form X) passive participle ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite (form X) passive participle ; اسم مرفوع`
+  - Sumber: [QAC 6:67:3](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A67%3A3%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي أنشأكم - 6-98#Teks ayat|Al-An'am 6:98]]
+  - Bentuk ayat: `فَمُسْتَقَرٌّ`
+  - Makna pada ayat: maka tempat tetap
+  - Fungsi gramatikal: REM – prefixed resumption particle ; N – nominative masculine indefinite (form X) passive participle ; الفاء استئنافية ; اسم مرفوع
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; N – nominative masculine indefinite (form X) passive participle ; الفاء استئنافية ; اسم مرفوع`
+  - Sumber: [QAC 6:98:7](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A98%3A7%29)
 
 ## Pertanyaan terbuka
 

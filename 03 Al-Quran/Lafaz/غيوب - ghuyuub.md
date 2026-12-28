@@ -7,6 +7,8 @@ meaning: "segala yang gaib"
 occurrences:
   - "[[03 Al-Quran/Ayat/034 Saba/قل إن ربي - 34-48#Teks ayat|Saba 34:48]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/ألم يعلموا أن - 9-78#Teks ayat|At-Tawbah 9:78]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يوم يجمع الله - 5-109#Teks ayat|Al-Ma'idah 5:109]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذ قال الله - 5-116#Teks ayat|Al-Ma'idah 5:116]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +51,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 9:78:11](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A78%3A11%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يوم يجمع الله - 5-109#Teks ayat|Al-Ma'idah 5:109]]
+  - Bentuk ayat: `الْغُيُوبِ`
+  - Makna pada ayat: perkara-perkara gaib
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 5:109:15](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A109%3A15%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذ قال الله - 5-116#Teks ayat|Al-Ma'idah 5:116]]
+  - Bentuk ayat: `الْغُيُوبِ`
+  - Makna pada ayat: yang gaib
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 5:116:44](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A116%3A44%29)
 
 ## Pertanyaan terbuka
 

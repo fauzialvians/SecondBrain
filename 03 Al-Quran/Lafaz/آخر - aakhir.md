@@ -19,6 +19,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/قاتلوا الذين لا - 9-29#Teks ayat|At-Tawbah 9:29]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/لا يستأذنك الذين - 9-44#Teks ayat|At-Tawbah 9:44]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/إنما يستأذنك الذين - 9-45#Teks ayat|At-Tawbah 9:45]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قال عيسى ابن - 5-114#Teks ayat|Al-Ma'idah 5:114]]"
 cssclasses:
   - arabic-note
 ---
@@ -158,6 +159,15 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine singular noun ; اسم مجرور`
   - Sumber: [QAC 9:45:8](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A45%3A8%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/قال عيسى ابن - 5-114#Teks ayat|Al-Ma'idah 5:114]]
+  - Bentuk ayat: `وَآخِرِنَا`
+  - Makna pada ayat: dan yang kemudian dari kami
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine singular noun ; PRON – 1st person plural possessive pronoun ; الواو عاطفة ; اسم مجرور و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine singular noun ; PRON – 1st person plural possessive pronoun ; الواو عاطفة ; اسم مجرور و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 5:114:16](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A114%3A16%29)
 
 ## Pertanyaan terbuka
 

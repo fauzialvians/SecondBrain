@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/فسبحان الذي بيده - 36-83#Teks ayat|Ya-Sin 36:83]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/قل من بيده - 23-88#Teks ayat|Al-Mu'minun 23:88]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/أولم ينظروا في - 7-185#Teks ayat|Al-A'raf 7:185]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وكذلك نري إبراهيم - 6-75#Teks ayat|Al-An'am 6:75]]"
 cssclasses:
   - arabic-note
 ---
@@ -55,6 +56,13 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 7:185:4](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A185%3A4%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وكذلك نري إبراهيم - 6-75#Teks ayat|Al-An'am 6:75]]
+  - Bentuk ayat: `مَلَكُوتَ`
+  - Makna pada ayat: kerajaan
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 6:75:4](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A75%3A4%29)
 
 ## Pertanyaan terbuka
 

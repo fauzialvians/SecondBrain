@@ -22,6 +22,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/ومنهم من يستمعون - 10-42#Teks ayat|Yunus 10:42]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/وما كان لنفس - 10-100#Teks ayat|Yunus 10:100]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/إن شر الدواب - 8-22#Teks ayat|Al-Anfal 8:22]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ما جعل الله - 5-103#Teks ayat|Al-Ma'idah 5:103]]"
 cssclasses:
   - arabic-note
 ---
@@ -185,6 +186,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 8:22:10](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A22%3A10%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/ما جعل الله - 5-103#Teks ayat|Al-Ma'idah 5:103]]
+  - Bentuk ayat: `يَعْقِلُونَ`
+  - Makna pada ayat: mereka berakal
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 5:103:21](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A103%3A21%29)
 
 ## Pertanyaan terbuka
 

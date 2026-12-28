@@ -7,6 +7,7 @@ meaning: "Kami teguhkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/ونمكن لهم في - 28-6#Teks ayat|Al-Qasas 28:6]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وقالوا إن نتبع - 28-57#Teks ayat|Al-Qasas 28:57]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ألم يروا كم - 6-6#Teks ayat|Al-An'am 6:6]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,13 @@ cssclasses:
   - Fungsi gramatikal: V – 1st person plural (form II) imperfect verb, jussive mood ; فعل مضارع مجزوم
   - Morfologi QAC: `V – 1st person plural (form II) imperfect verb, jussive mood ; فعل مضارع مجزوم`
   - Sumber: [QAC 28:57:10](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A57%3A10%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ألم يروا كم - 6-6#Teks ayat|Al-An'am 6:6]]
+  - Bentuk ayat: `نُمَكِّن`
+  - Makna pada ayat: Kami teguhkan
+  - Fungsi gramatikal: V – 1st person plural (form II) imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 1st person plural (form II) imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 6:6:14](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A6%3A14%29)
 
 ## Pertanyaan terbuka
 

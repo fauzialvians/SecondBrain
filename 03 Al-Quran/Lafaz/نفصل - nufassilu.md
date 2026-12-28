@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/فإن تابوا وأقاموا - 9-11#Teks ayat|At-Tawbah 9:11]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وكذلك نفصل الآيات - 7-174#Teks ayat|Al-A'raf 7:174]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قل من حرم - 7-32#Teks ayat|Al-A'raf 7:32]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وكذلك نفصل الآيات - 6-55#Teks ayat|Al-An'am 6:55]]"
 cssclasses:
   - arabic-note
 ---
@@ -72,6 +73,13 @@ cssclasses:
   - Fungsi gramatikal: V – 1st person plural (form II) imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 1st person plural (form II) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 7:32:23](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A32%3A23%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وكذلك نفصل الآيات - 6-55#Teks ayat|Al-An'am 6:55]]
+  - Bentuk ayat: `نُفَصِّلُ`
+  - Makna pada ayat: Kami jelaskan
+  - Fungsi gramatikal: V – 1st person plural (form II) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 1st person plural (form II) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 6:55:2](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A55%3A2%29)
 
 ## Pertanyaan terbuka
 

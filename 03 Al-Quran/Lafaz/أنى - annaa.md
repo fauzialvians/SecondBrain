@@ -23,6 +23,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/فذلكم الله ربكم - 10-32#Teks ayat|Yunus 10:32]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/قل هل من - 10-34#Teks ayat|Yunus 10:34]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/وقالت اليهود عزير - 9-30#Teks ayat|At-Tawbah 9:30]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/إن الله فالق - 6-95#Teks ayat|Al-An'am 6:95]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/بديع السماوات والأرض - 6-101#Teks ayat|Al-An'am 6:101]]"
 cssclasses:
   - arabic-note
 ---
@@ -188,6 +190,21 @@ cssclasses:
   - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
   - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
   - Sumber: [QAC 9:30:22](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A30%3A22%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/إن الله فالق - 6-95#Teks ayat|Al-An'am 6:95]]
+  - Bentuk ayat: `فَأَنَّىٰ`
+  - Makna pada ayat: maka mengapa
+  - Fungsi gramatikal: REM – prefixed resumption particle ; INTG – interrogative noun ; الفاء استئنافية ; اسم استفهام
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; INTG – interrogative noun ; الفاء استئنافية ; اسم استفهام`
+  - Sumber: [QAC 6:95:16](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A95%3A16%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/بديع السماوات والأرض - 6-101#Teks ayat|Al-An'am 6:101]]
+  - Bentuk ayat: `أَنَّىٰ`
+  - Makna pada ayat: bagaimana
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 6:101:4](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A101%3A4%29)
 
 ## Pertanyaan terbuka
 

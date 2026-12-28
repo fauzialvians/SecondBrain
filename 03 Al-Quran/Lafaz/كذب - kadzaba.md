@@ -30,6 +30,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/سيقول الذين أشركوا - 6-148#Teks ayat|Al-An'am 6:148]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/أو تقولوا لو - 6-157#Teks ayat|Al-An'am 6:157]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فمن أظلم ممن - 7-37#Teks ayat|Al-A'raf 7:37]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ومن أظلم ممن - 6-21#Teks ayat|Al-An'am 6:21]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وكذب به قومك - 6-66#Teks ayat|Al-An'am 6:66]]"
 cssclasses:
   - arabic-note
 ---
@@ -237,6 +239,21 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form II) perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular (form II) perfect verb ; فعل ماض`
   - Sumber: [QAC 7:37:9](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A37%3A9%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ومن أظلم ممن - 6-21#Teks ayat|Al-An'am 6:21]]
+  - Bentuk ayat: `كَذَّبَ`
+  - Makna pada ayat: ia mendustakan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) perfect verb ; فعل ماض`
+  - Sumber: [QAC 6:21:9](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A21%3A9%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وكذب به قومك - 6-66#Teks ayat|Al-An'am 6:66]]
+  - Bentuk ayat: `وَكَذَّبَ`
+  - Makna pada ayat: dan mendustakan
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular (form II) perfect verb ; الواو استئنافية ; فعل ماض
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular (form II) perfect verb ; الواو استئنافية ; فعل ماض`
+  - Sumber: [QAC 6:66:1](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A66%3A1%29)
 
 ## Pertanyaan terbuka
 

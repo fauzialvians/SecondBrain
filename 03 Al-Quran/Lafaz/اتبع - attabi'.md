@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/فأسر بأهلك بقطع - 15-65#Teks ayat|Al-Hijr 15:65]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ثم أوحينا إليك - 16-123#Teks ayat|An-Nahl 16:123]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/واتبع ما يوحى - 10-109#Teks ayat|Yunus 10:109]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/اتبع ما أوحي - 6-106#Teks ayat|Al-An'am 6:106]]"
 cssclasses:
   - arabic-note
 ---
@@ -105,6 +106,13 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form VIII) imperative verb ; الواو عاطفة ; فعل أمر`
   - Sumber: [QAC 10:109:1](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A109%3A1%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/اتبع ما أوحي - 6-106#Teks ayat|Al-An'am 6:106]]
+  - Bentuk ayat: `اتَّبِعْ`
+  - Makna pada ayat: ikutilah
+  - Fungsi gramatikal: V – 2nd person masculine singular (form VIII) imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular (form VIII) imperative verb ; فعل أمر`
+  - Sumber: [QAC 6:106:1](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A106%3A1%29)
 
 ## Pertanyaan terbuka
 

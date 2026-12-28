@@ -3,7 +3,7 @@ type: quran-lexeme
 lemma: "شَهَادَة"
 root: "[[03 Al-Quran/Akar Kata/Referensi/شهد|شهد]]"
 part_of_speech: "isim (QAC POS N)"
-meaning: "kesakisan-kesaksian"
+meaning: "kesaksian; yang nampak/nyata"
 occurrences:
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/هو الله الذي - 59-22#Teks ayat|Al-Hashr 59:22]]"
   - "[[03 Al-Quran/Ayat/062 Al-Jumuah/قل إن الموت - 62-8#Teks ayat|Al-Jumu'ah 62:8]]"
@@ -18,6 +18,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/عالم الغيب والشهادة - 13-9#Teks ayat|Ar-Ra'd 13:9]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/يعتذرون إليكم إذا - 9-94#Teks ayat|At-Tawbah 9:94]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/وقل اعملوا فسيرى - 9-105#Teks ayat|At-Tawbah 9:105]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-106#Teks ayat|Al-Ma'idah 5:106]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/فإن عثر على - 5-107#Teks ayat|Al-Ma'idah 5:107]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ذلك أدنى أن - 5-108#Teks ayat|Al-Ma'idah 5:108]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل أي شيء - 6-19#Teks ayat|Al-An'am 6:19]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي خلق - 6-73#Teks ayat|Al-An'am 6:73]]"
 cssclasses:
   - arabic-note
 ---
@@ -28,7 +33,7 @@ cssclasses:
 > **Lafaz:** شَهَادَة
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/شهد|شهد]]
 > **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
-> **Arti ringkas:** kesakisan-kesaksian
+> **Arti ringkas:** kesaksian; yang nampak/nyata
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -150,6 +155,62 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive feminine noun ; الواو عاطفة ; اسم مجرور`
   - Sumber: [QAC 9:105:12](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A105%3A12%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-106#Teks ayat|Al-Ma'idah 5:106]]
+  - Bentuk ayat: `شَهَادَةُ`
+  - Makna pada ayat: penyaksian
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 5:106:4](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A106%3A4%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-106#Teks ayat|Al-Ma'idah 5:106]]
+  - Bentuk ayat: `شَهَادَةَ`
+  - Makna pada ayat: kesaksian
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 5:106:46](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A106%3A46%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/فإن عثر على - 5-107#Teks ayat|Al-Ma'idah 5:107]]
+  - Bentuk ayat: `لَشَهَادَتُنَا`
+  - Makna pada ayat: sesungguhnya kesaksian kami
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – nominative feminine noun ; PRON – 1st person plural possessive pronoun ; اللام لام التوكيد ; اسم مرفوع و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `لَ` (penanda taukid), `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative feminine noun ; PRON – 1st person plural possessive pronoun ; اللام لام التوكيد ; اسم مرفوع و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 5:107:17](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A107%3A17%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/فإن عثر على - 5-107#Teks ayat|Al-Ma'idah 5:107]]
+  - Bentuk ayat: `شَهَادَتِهِمَا`
+  - Makna pada ayat: kesaksian keduanya
+  - Fungsi gramatikal: N – genitive feminine noun ; PRON – 3rd person masculine dual possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine noun ; PRON – 3rd person masculine dual possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 5:107:20](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A107%3A20%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/ذلك أدنى أن - 5-108#Teks ayat|Al-Ma'idah 5:108]]
+  - Bentuk ayat: `بِالشَّهَادَةِ`
+  - Makna pada ayat: dengan kesaksian
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine noun ; جار ومجرور`
+  - Sumber: [QAC 5:108:5](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A108%3A5%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل أي شيء - 6-19#Teks ayat|Al-An'am 6:19]]
+  - Bentuk ayat: `شَهَادَةً ۖ`
+  - Makna pada ayat: kesaksian
+  - Fungsi gramatikal: N – accusative feminine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 6:19:5](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A19%3A5%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي خلق - 6-73#Teks ayat|Al-An'am 6:73]]
+  - Bentuk ayat: `وَالشَّهَادَةِ ۚ`
+  - Makna pada ayat: dan yang nampak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive feminine noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive feminine noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 6:73:21](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A73%3A21%29)
 
 ## Pertanyaan terbuka
 

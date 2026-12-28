@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وقال الذين كفروا - 14-13#Teks ayat|Ibrahim 14:13]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال الملأ الذين - 7-88#Teks ayat|Al-A'raf 7:88]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وهو الذي يرسل - 7-57#Teks ayat|Al-A'raf 7:57]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي أنزل - 6-99#Teks ayat|Al-An'am 6:99]]"
 cssclasses:
   - arabic-note
 ---
@@ -117,6 +118,13 @@ cssclasses:
   - Fungsi gramatikal: V – 1st person plural (form IV) imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 1st person plural (form IV) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 7:57:26](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A57%3A26%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي أنزل - 6-99#Teks ayat|Al-An'am 6:99]]
+  - Bentuk ayat: `نُّخْرِجُ`
+  - Makna pada ayat: Kami keluarkan
+  - Fungsi gramatikal: V – 1st person plural (form IV) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 1st person plural (form IV) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 6:99:15](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A99%3A15%29)
 
 ## Pertanyaan terbuka
 

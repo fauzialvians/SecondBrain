@@ -21,6 +21,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولما رجع موسى - 7-150#Teks ayat|Al-A'raf 7:150]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولما سكت عن - 7-154#Teks ayat|Al-A'raf 7:154]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإذ أخذ ربك - 7-172#Teks ayat|Al-A'raf 7:172]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل أرأيتم إن - 6-46#Teks ayat|Al-An'am 6:46]]"
 cssclasses:
   - arabic-note
 ---
@@ -180,6 +181,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 7:172:2](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A172%3A2%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل أرأيتم إن - 6-46#Teks ayat|Al-An'am 6:46]]
+  - Bentuk ayat: `أَخَذَ`
+  - Makna pada ayat: mengambil
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 6:46:4](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A46%3A4%29)
 
 ## Pertanyaan terbuka
 

@@ -17,6 +17,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/إن ربك هو - 6-117#Teks ayat|Al-An'am 6:117]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قد خسر الذين - 6-140#Teks ayat|Al-An'am 6:140]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فريقا هدى وفريقا - 7-30#Teks ayat|Al-A'raf 7:30]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل إني نهيت - 6-56#Teks ayat|Al-An'am 6:56]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/الذين آمنوا ولم - 6-82#Teks ayat|Al-An'am 6:82]]"
 cssclasses:
   - arabic-note
 ---
@@ -135,6 +137,21 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural (form VIII) active participle ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural (form VIII) active participle ; اسم مرفوع`
   - Sumber: [QAC 7:30:16](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A30%3A16%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل إني نهيت - 6-56#Teks ayat|Al-An'am 6:56]]
+  - Bentuk ayat: `الْمُهْتَدِينَ`
+  - Makna pada ayat: orang-orang yang mendapat petunjuk
+  - Fungsi gramatikal: N – genitive masculine plural (form VIII) active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural (form VIII) active participle ; اسم مجرور`
+  - Sumber: [QAC 6:56:21](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A56%3A21%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/الذين آمنوا ولم - 6-82#Teks ayat|Al-An'am 6:82]]
+  - Bentuk ayat: `مُّهْتَدُونَ`
+  - Makna pada ayat: orang-orang yang mendapat petunjuk
+  - Fungsi gramatikal: N – nominative masculine plural (form VIII) active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural (form VIII) active participle ; اسم مرفوع`
+  - Sumber: [QAC 6:82:11](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A82%3A11%29)
 
 ## Pertanyaan terbuka
 

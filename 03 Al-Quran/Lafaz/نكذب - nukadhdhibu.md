@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kami mendustakan"
 occurrences:
   - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/وكنا نكذب بيوم - 74-46#Teks ayat|Al-Muddaththir 74:46]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ولو ترى إذ - 6-27#Teks ayat|Al-An'am 6:27]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Fungsi gramatikal: V – 1st person plural (form II) imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 1st person plural (form II) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 74:46:2](https://corpus.quran.com/wordmorphology.jsp?location=%2874%3A46%3A2%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ولو ترى إذ - 6-27#Teks ayat|Al-An'am 6:27]]
+  - Bentuk ayat: `نُكَذِّبَ`
+  - Makna pada ayat: kami akan mendustakan
+  - Fungsi gramatikal: V – 1st person plural (form II) imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 1st person plural (form II) imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 6:27:11](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A27%3A11%29)
 
 ## Pertanyaan terbuka
 

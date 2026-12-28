@@ -9,6 +9,10 @@
 
 ## Peta
 
+### Juz 7
+
+- [[03 Al-Quran/Surah/005 Al-Ma'idah|5 Al-Ma'idah]] (ayat 82–120) · [[03 Al-Quran/Surah/006 Al-An'am|6 Al-An'am]] (ayat 1–110)
+
 ### Juz 8
 
 - [[03 Al-Quran/Surah/006 Al-An'am|6 Al-An'am]] (ayat 111–165) · [[03 Al-Quran/Surah/007 Al-A'raf|7 Al-A'raf]] (ayat 1–87)

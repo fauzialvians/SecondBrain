@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وما منعنا أن - 17-59#Teks ayat|Al-Isra 17:59]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وما نرسل المرسلين - 18-56#Teks ayat|Al-Kahf 18:56]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولما وقع عليهم - 7-134#Teks ayat|Al-A'raf 7:134]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وما نرسل المرسلين - 6-48#Teks ayat|Al-An'am 6:48]]"
 cssclasses:
   - arabic-note
 ---
@@ -74,6 +75,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; V – 1st person plural (form IV) imperfect verb ; EMPH – emphatic suffix nūn ; الواو عاطفة ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد`
   - Sumber: [QAC 7:134:19](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A134%3A19%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وما نرسل المرسلين - 6-48#Teks ayat|Al-An'am 6:48]]
+  - Bentuk ayat: `نُرْسِلُ`
+  - Makna pada ayat: Kami mengutus
+  - Fungsi gramatikal: V – 1st person plural (form IV) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 1st person plural (form IV) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 6:48:2](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A48%3A2%29)
 
 ## Pertanyaan terbuka
 

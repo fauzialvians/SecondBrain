@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "pengikut-pengikut setia"
 occurrences:
   - "[[03 Al-Quran/Ayat/061 As-Saf/يا أيها الذين آمنوا - 61-14#Teks ayat|As-Saf 61:14]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذ أوحيت إلى - 5-111#Teks ayat|Al-Ma'idah 5:111]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `لِ` (huruf jar prefiks), `لْ` (artikel penentu isim)
   - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور`
   - Sumber: [QAC 61:14:12](https://corpus.quran.com/wordmorphology.jsp?location=%2861%3A14%3A12%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذ أوحيت إلى - 5-111#Teks ayat|Al-Ma'idah 5:111]]
+  - Bentuk ayat: `الْحَوَارِيِّينَ`
+  - Makna pada ayat: pengikut yang setia
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 5:111:4](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A111%3A4%29)
 
 ## Pertanyaan terbuka
 

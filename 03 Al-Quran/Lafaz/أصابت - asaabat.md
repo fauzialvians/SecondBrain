@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "menimpa"
 occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ومن الناس من - 22-11#Teks ayat|Al-Hajj 22:11]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-106#Teks ayat|Al-Ma'idah 5:106]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person feminine singular (form IV) perfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 22:11:14](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A11%3A14%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-106#Teks ayat|Al-Ma'idah 5:106]]
+  - Bentuk ayat: `فَأَصَابَتْكُم`
+  - Makna pada ayat: maka/lalu menimpa kamu
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 3rd person feminine singular (form IV) perfect verb ; PRON – 2nd person masculine plural object pronoun ; الفاء عاطفة ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (partikel penghubung prefiks), `كُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 3rd person feminine singular (form IV) perfect verb ; PRON – 2nd person masculine plural object pronoun ; الفاء عاطفة ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 5:106:25](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A106%3A25%29)
 
 ## Pertanyaan terbuka
 

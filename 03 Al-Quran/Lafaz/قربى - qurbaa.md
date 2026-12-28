@@ -15,6 +15,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/ما كان للنبي - 9-113#Teks ayat|At-Tawbah 9:113]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/واعلموا أنما غنمتم - 8-41#Teks ayat|Al-Anfal 8:41]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ولا تقربوا مال - 6-152#Teks ayat|Al-An'am 6:152]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-106#Teks ayat|Al-Ma'idah 5:106]]"
 cssclasses:
   - arabic-note
 ---
@@ -119,6 +120,13 @@ cssclasses:
   - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
   - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
   - Sumber: [QAC 6:152:27](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A152%3A27%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-106#Teks ayat|Al-Ma'idah 5:106]]
+  - Bentuk ayat: `قُرْبَىٰ ۙ`
+  - Makna pada ayat: kerabat
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 5:106:43](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A106%3A43%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "aku dilarang"
 occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/قل إني نهيت - 40-66#Teks ayat|Ghafir 40:66]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل إني نهيت - 6-56#Teks ayat|Al-An'am 6:56]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `تُ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 1st person singular passive perfect verb ; PRON – subject pronoun ; فعل ماض مبني للمجهول والتاء ضمير متصل في محل رفع نائب فاعل`
   - Sumber: [QAC 40:66:3](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A66%3A3%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل إني نهيت - 6-56#Teks ayat|Al-An'am 6:56]]
+  - Bentuk ayat: `نُهِيتُ`
+  - Makna pada ayat: aku dilarang
+  - Fungsi gramatikal: V – 1st person singular passive perfect verb ; PRON – subject pronoun ; فعل ماض مبني للمجهول والتاء ضمير متصل في محل رفع نائب فاعل
+  - Imbuhan: `تُ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person singular passive perfect verb ; PRON – subject pronoun ; فعل ماض مبني للمجهول والتاء ضمير متصل في محل رفع نائب فاعل`
+  - Sumber: [QAC 6:56:3](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A56%3A3%29)
 
 ## Pertanyaan terbuka
 

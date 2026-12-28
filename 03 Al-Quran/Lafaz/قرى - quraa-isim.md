@@ -20,6 +20,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/أوأمن أهل القرى - 7-98#Teks ayat|Al-A'raf 7:98]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/تلك القرى نقص - 7-101#Teks ayat|Al-A'raf 7:101]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ذلك أن لم - 6-131#Teks ayat|Al-An'am 6:131]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وهذا كتاب أنزلناه - 6-92#Teks ayat|Al-An'am 6:92]]"
 cssclasses:
   - arabic-note
 ---
@@ -175,6 +176,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive plural noun ; اسم مجرور`
   - Sumber: [QAC 6:131:7](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A131%3A7%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وهذا كتاب أنزلناه - 6-92#Teks ayat|Al-An'am 6:92]]
+  - Bentuk ayat: `الْقُرَىٰ`
+  - Makna pada ayat: Qura
+  - Fungsi gramatikal: N – genitive plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive plural noun ; اسم مجرور`
+  - Sumber: [QAC 6:92:11](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A92%3A11%29)
 
 ## Pertanyaan terbuka
 

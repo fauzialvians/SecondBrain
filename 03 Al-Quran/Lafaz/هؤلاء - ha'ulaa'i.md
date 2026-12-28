@@ -38,6 +38,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/إن هؤلاء متبر - 7-139#Teks ayat|Al-A'raf 7:139]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال ادخلوا في - 7-38#Teks ayat|Al-A'raf 7:38]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/أهؤلاء الذين أقسمتم - 7-49#Teks ayat|Al-A'raf 7:49]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وكذلك فتنا بعضهم - 6-53#Teks ayat|Al-An'am 6:53]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/أولئك الذين آتيناهم - 6-89#Teks ayat|Al-An'am 6:89]]"
 cssclasses:
   - arabic-note
 ---
@@ -306,6 +308,21 @@ cssclasses:
   - Imbuhan: `أَ` (segmen QAC INTG)
   - Morfologi QAC: `INTG – prefixed interrogative alif ; DEM – plural demonstrative pronoun ; الهمزة همزة استفهام ; اسم اشارة`
   - Sumber: [QAC 7:49:1](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A49%3A1%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وكذلك فتنا بعضهم - 6-53#Teks ayat|Al-An'am 6:53]]
+  - Bentuk ayat: `أَهَٰؤُلَاءِ`
+  - Makna pada ayat: inikah orang-orang yang
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; DEM – plural demonstrative pronoun ; الهمزة همزة استفهام ; اسم اشارة
+  - Imbuhan: `أَ` (segmen QAC INTG)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; DEM – plural demonstrative pronoun ; الهمزة همزة استفهام ; اسم اشارة`
+  - Sumber: [QAC 6:53:6](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A53%3A6%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/أولئك الذين آتيناهم - 6-89#Teks ayat|Al-An'am 6:89]]
+  - Bentuk ayat: `هَٰؤُلَاءِ`
+  - Makna pada ayat: mereka ini
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 6:89:10](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A89%3A10%29)
 
 ## Pertanyaan terbuka
 

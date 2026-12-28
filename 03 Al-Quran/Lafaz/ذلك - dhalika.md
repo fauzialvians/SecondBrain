@@ -333,6 +333,23 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/لهم من جهنم - 7-41#Teks ayat|Al-A'raf 7:41]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وهو الذي يرسل - 7-57#Teks ayat|Al-A'raf 7:57]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/والبلد الطيب يخرج - 7-58#Teks ayat|Al-A'raf 7:58]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لتجدن أشد الناس - 5-82#Teks ayat|Al-Ma'idah 5:82]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/فأثابهم الله بما - 5-85#Teks ayat|Al-Ma'idah 5:85]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لا يؤاخذكم الله - 5-89#Teks ayat|Al-Ma'idah 5:89]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-94#Teks ayat|Al-Ma'idah 5:94]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-95#Teks ayat|Al-Ma'idah 5:95]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/جعل الله الكعبة - 5-97#Teks ayat|Al-Ma'idah 5:97]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ذلك أدنى أن - 5-108#Teks ayat|Al-Ma'idah 5:108]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قال الله هذا - 5-119#Teks ayat|Al-Ma'idah 5:119]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/من يصرف عنه - 6-16#Teks ayat|Al-An'am 6:16]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وكذلك فتنا بعضهم - 6-53#Teks ayat|Al-An'am 6:53]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وكذلك نفصل الآيات - 6-55#Teks ayat|Al-An'am 6:55]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وكذلك نري إبراهيم - 6-75#Teks ayat|Al-An'am 6:75]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ووهبنا له إسحاق - 6-84#Teks ayat|Al-An'am 6:84]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ذلك هدى الله - 6-88#Teks ayat|Al-An'am 6:88]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/فالق الإصباح وجعل - 6-96#Teks ayat|Al-An'am 6:96]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وكذلك نصرف الآيات - 6-105#Teks ayat|Al-An'am 6:105]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ولا تسبوا الذين - 6-108#Teks ayat|Al-An'am 6:108]]"
 cssclasses:
   - arabic-note
 ---
@@ -2844,6 +2861,141 @@ cssclasses:
   - Imbuhan: `كَ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition ka ; DEM – masculine singular demonstrative pronoun ; جار ومجرور`
   - Sumber: [QAC 7:58:13](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A58%3A13%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/لتجدن أشد الناس - 5-82#Teks ayat|Al-Ma'idah 5:82]]
+  - Bentuk ayat: `ذَٰلِكَ`
+  - Makna pada ayat: demikian
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 5:82:19](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A82%3A19%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/فأثابهم الله بما - 5-85#Teks ayat|Al-Ma'idah 5:85]]
+  - Bentuk ayat: `وَذَٰلِكَ`
+  - Makna pada ayat: dan itulah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; DEM – masculine singular demonstrative pronoun ; الواو استئنافية ; اسم اشارة
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; DEM – masculine singular demonstrative pronoun ; الواو استئنافية ; اسم اشارة`
+  - Sumber: [QAC 5:85:12](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A85%3A12%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/لا يؤاخذكم الله - 5-89#Teks ayat|Al-Ma'idah 5:89]]
+  - Bentuk ayat: `ذَٰلِكَ`
+  - Makna pada ayat: demikian
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 5:89:32](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A89%3A32%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/لا يؤاخذكم الله - 5-89#Teks ayat|Al-Ma'idah 5:89]]
+  - Bentuk ayat: `كَذَٰلِكَ`
+  - Makna pada ayat: seperti demikianlah
+  - Fungsi gramatikal: P – prefixed preposition ka ; DEM – masculine singular demonstrative pronoun ; جار ومجرور
+  - Imbuhan: `كَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition ka ; DEM – masculine singular demonstrative pronoun ; جار ومجرور`
+  - Sumber: [QAC 5:89:39](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A89%3A39%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-94#Teks ayat|Al-Ma'idah 5:94]]
+  - Bentuk ayat: `ذَٰلِكَ`
+  - Makna pada ayat: demikian/itu
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 5:94:20](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A94%3A20%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-95#Teks ayat|Al-Ma'idah 5:95]]
+  - Bentuk ayat: `ذَٰلِكَ`
+  - Makna pada ayat: demikian
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 5:95:33](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A95%3A33%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/جعل الله الكعبة - 5-97#Teks ayat|Al-Ma'idah 5:97]]
+  - Bentuk ayat: `ذَٰلِكَ`
+  - Makna pada ayat: demikian
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 5:97:12](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A97%3A12%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/ذلك أدنى أن - 5-108#Teks ayat|Al-Ma'idah 5:108]]
+  - Bentuk ayat: `ذَٰلِكَ`
+  - Makna pada ayat: demikian
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 5:108:1](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A108%3A1%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/قال الله هذا - 5-119#Teks ayat|Al-Ma'idah 5:119]]
+  - Bentuk ayat: `ذَٰلِكَ`
+  - Makna pada ayat: demikian
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 5:119:22](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A119%3A22%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/من يصرف عنه - 6-16#Teks ayat|Al-An'am 6:16]]
+  - Bentuk ayat: `وَذَٰلِكَ`
+  - Makna pada ayat: dan demikian/itulah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; DEM – masculine singular demonstrative pronoun ; الواو استئنافية ; اسم اشارة
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; DEM – masculine singular demonstrative pronoun ; الواو استئنافية ; اسم اشارة`
+  - Sumber: [QAC 6:16:7](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A16%3A7%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وكذلك فتنا بعضهم - 6-53#Teks ayat|Al-An'am 6:53]]
+  - Bentuk ayat: `وَكَذَٰلِكَ`
+  - Makna pada ayat: dan demikianlah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; P – prefixed preposition ka ; DEM – masculine singular demonstrative pronoun ; الواو استئنافية ; جار ومجرور
+  - Imbuhan: `وَ` (segmen QAC REM), `كَ` (huruf jar prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; P – prefixed preposition ka ; DEM – masculine singular demonstrative pronoun ; الواو استئنافية ; جار ومجرور`
+  - Sumber: [QAC 6:53:1](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A53%3A1%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وكذلك نفصل الآيات - 6-55#Teks ayat|Al-An'am 6:55]]
+  - Bentuk ayat: `وَكَذَٰلِكَ`
+  - Makna pada ayat: dan demikianlah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; P – prefixed preposition ka ; DEM – masculine singular demonstrative pronoun ; الواو استئنافية ; جار ومجرور
+  - Imbuhan: `وَ` (segmen QAC REM), `كَ` (huruf jar prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; P – prefixed preposition ka ; DEM – masculine singular demonstrative pronoun ; الواو استئنافية ; جار ومجرور`
+  - Sumber: [QAC 6:55:1](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A55%3A1%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وكذلك نري إبراهيم - 6-75#Teks ayat|Al-An'am 6:75]]
+  - Bentuk ayat: `وَكَذَٰلِكَ`
+  - Makna pada ayat: dan demikianlah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; P – prefixed preposition ka ; DEM – masculine singular demonstrative pronoun ; الواو استئنافية ; جار ومجرور
+  - Imbuhan: `وَ` (segmen QAC REM), `كَ` (huruf jar prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; P – prefixed preposition ka ; DEM – masculine singular demonstrative pronoun ; الواو استئنافية ; جار ومجرور`
+  - Sumber: [QAC 6:75:1](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A75%3A1%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ووهبنا له إسحاق - 6-84#Teks ayat|Al-An'am 6:84]]
+  - Bentuk ayat: `وَكَذَٰلِكَ`
+  - Makna pada ayat: dan demikianlah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; P – prefixed preposition ka ; DEM – masculine singular demonstrative pronoun ; الواو عاطفة ; جار ومجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `كَ` (huruf jar prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – prefixed preposition ka ; DEM – masculine singular demonstrative pronoun ; الواو عاطفة ; جار ومجرور`
+  - Sumber: [QAC 6:84:19](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A84%3A19%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ذلك هدى الله - 6-88#Teks ayat|Al-An'am 6:88]]
+  - Bentuk ayat: `ذَٰلِكَ`
+  - Makna pada ayat: demikianlah/itulah
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 6:88:1](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A88%3A1%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/فالق الإصباح وجعل - 6-96#Teks ayat|Al-An'am 6:96]]
+  - Bentuk ayat: `ذَٰلِكَ`
+  - Makna pada ayat: demikianlah/itulah
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 6:96:9](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A96%3A9%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وكذلك نصرف الآيات - 6-105#Teks ayat|Al-An'am 6:105]]
+  - Bentuk ayat: `وَكَذَٰلِكَ`
+  - Makna pada ayat: dan demikianlah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; P – prefixed preposition ka ; DEM – masculine singular demonstrative pronoun ; الواو عاطفة ; جار ومجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `كَ` (huruf jar prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – prefixed preposition ka ; DEM – masculine singular demonstrative pronoun ; الواو عاطفة ; جار ومجرور`
+  - Sumber: [QAC 6:105:1](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A105%3A1%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ولا تسبوا الذين - 6-108#Teks ayat|Al-An'am 6:108]]
+  - Bentuk ayat: `كَذَٰلِكَ`
+  - Makna pada ayat: demikianlah
+  - Fungsi gramatikal: P – prefixed preposition ka ; DEM – masculine singular demonstrative pronoun ; جار ومجرور
+  - Imbuhan: `كَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition ka ; DEM – masculine singular demonstrative pronoun ; جار ومجرور`
+  - Sumber: [QAC 6:108:13](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A108%3A13%29)
 
 ## Pertanyaan terbuka
 

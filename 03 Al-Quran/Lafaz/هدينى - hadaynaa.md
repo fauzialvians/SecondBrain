@@ -7,6 +7,7 @@ meaning: "Kami telah menunjukkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/076 Al-Insan/إنا هديناه السبيل - 76-3#Teks ayat|Al-Insan 76:3]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/أولئك الذين أنعم - 19-58#Teks ayat|Maryam 19:58]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ووهبنا له إسحاق - 6-84#Teks ayat|Al-An'am 6:84]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,22 @@ cssclasses:
   - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 19:58:20](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A58%3A20%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ووهبنا له إسحاق - 6-84#Teks ayat|Al-An'am 6:84]]
+  - Bentuk ayat: `هَدَيْنَا ۚ`
+  - Makna pada ayat: Kami beri petunjuk
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 6:84:6](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A84%3A6%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ووهبنا له إسحاق - 6-84#Teks ayat|Al-An'am 6:84]]
+  - Bentuk ayat: `هَدَيْنَا`
+  - Makna pada ayat: Kami beri petunjuk
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 6:84:8](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A84%3A8%29)
 
 ## Pertanyaan terbuka
 

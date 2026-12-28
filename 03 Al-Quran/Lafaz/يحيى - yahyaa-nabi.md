@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/فاستجبنا له ووهبنا - 21-90#Teks ayat|Al-Anbiya 21:90]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/يا زكريا إنا نبشرك - 19-7#Teks ayat|Maryam 19:7]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/يا يحيى خذ الكتاب - 19-12#Teks ayat|Maryam 19:12]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وزكريا ويحيى وعيسى - 6-85#Teks ayat|Al-An'am 6:85]]"
 cssclasses:
   - arabic-note
 ---
@@ -57,6 +58,14 @@ cssclasses:
   - Imbuhan: `يَا` (segmen QAC VOC)
   - Morfologi QAC: `VOC – prefixed vocative particle ya ; PN – nominative proper noun → Yahya ; أداة نداء ; اسم علم مرفوع`
   - Sumber: [QAC 19:12:1](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A12%3A1%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وزكريا ويحيى وعيسى - 6-85#Teks ayat|Al-An'am 6:85]]
+  - Bentuk ayat: `وَيَحْيَىٰ`
+  - Makna pada ayat: dan Yahya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – accusative proper noun → Yahya ; الواو عاطفة ; اسم علم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – accusative proper noun → Yahya ; الواو عاطفة ; اسم علم منصوب`
+  - Sumber: [QAC 6:85:2](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A85%3A2%29)
 
 ## Pertanyaan terbuka
 

@@ -32,6 +32,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وأن هذا صراطي - 6-153#Teks ayat|Al-An'am 6:153]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قل إنني هداني - 6-161#Teks ayat|Al-An'am 6:161]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال فبما أغويتني - 7-16#Teks ayat|Al-A'raf 7:16]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/والذين كذبوا بآياتنا - 6-39#Teks ayat|Al-An'am 6:39]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ومن آبائهم وذرياتهم - 6-87#Teks ayat|Al-An'am 6:87]]"
 cssclasses:
   - arabic-note
 ---
@@ -275,6 +277,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `ADJ – accusative masculine (form X) active participle ; صفة منصوبة`
   - Sumber: [QAC 7:16:7](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A16%3A7%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/والذين كذبوا بآياتنا - 6-39#Teks ayat|Al-An'am 6:39]]
+  - Bentuk ayat: `مُّسْتَقِيمٍ`
+  - Makna pada ayat: yang lurus
+  - Fungsi gramatikal: ADJ – genitive masculine indefinite (form X) active participle ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive masculine indefinite (form X) active participle ; صفة مجرورة`
+  - Sumber: [QAC 6:39:17](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A39%3A17%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ومن آبائهم وذرياتهم - 6-87#Teks ayat|Al-An'am 6:87]]
+  - Bentuk ayat: `مُّسْتَقِيمٍ`
+  - Makna pada ayat: yang lurus
+  - Fungsi gramatikal: ADJ – genitive masculine indefinite (form X) active participle ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive masculine indefinite (form X) active participle ; صفة مجرورة`
+  - Sumber: [QAC 6:87:9](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A87%3A9%29)
 
 ## Pertanyaan terbuka
 

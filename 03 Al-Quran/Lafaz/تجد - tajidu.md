@@ -19,6 +19,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/واتل ما أوحي - 18-27#Teks ayat|Al-Kahf 18:27]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال ستجدني إن - 18-69#Teks ayat|Al-Kahf 18:69]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ثم لآتينهم من - 7-17#Teks ayat|Al-A'raf 7:17]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لتجدن أشد الناس - 5-82#Teks ayat|Al-Ma'idah 5:82]]"
 cssclasses:
   - arabic-note
 ---
@@ -157,6 +158,24 @@ cssclasses:
   - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 2nd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 7:17:13](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A17%3A13%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/لتجدن أشد الناس - 5-82#Teks ayat|Al-Ma'idah 5:82]]
+  - Bentuk ayat: `۞ لَتَجِدَنَّ`
+  - Makna pada ayat: sungguh kamu akan mendapati
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; V – 2nd person masculine singular imperfect verb ; EMPH – emphatic suffix nūn ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد
+  - Imbuhan: `لَ` (penanda taukid), `نَّ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 2nd person masculine singular imperfect verb ; EMPH – emphatic suffix nūn ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد`
+  - Sumber: [QAC 5:82:1](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A82%3A1%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/لتجدن أشد الناس - 5-82#Teks ayat|Al-Ma'idah 5:82]]
+  - Bentuk ayat: `وَلَتَجِدَنَّ`
+  - Makna pada ayat: dan sungguh kamu akan mendapati
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; V – 2nd person masculine singular imperfect verb ; EMPH – emphatic suffix nūn ; الواو عاطفة ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `لَ` (penanda taukid), `نَّ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; V – 2nd person masculine singular imperfect verb ; EMPH – emphatic suffix nūn ; الواو عاطفة ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد`
+  - Sumber: [QAC 5:82:10](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A82%3A10%29)
 
 ## Pertanyaan terbuka
 

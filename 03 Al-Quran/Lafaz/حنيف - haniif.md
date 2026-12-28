@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ثم أوحينا إليك - 16-123#Teks ayat|An-Nahl 16:123]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/وأن أقم وجهك - 10-105#Teks ayat|Yunus 10:105]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قل إنني هداني - 6-161#Teks ayat|Al-An'am 6:161]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/إني وجهت وجهي - 6-79#Teks ayat|Al-An'am 6:79]]"
 cssclasses:
   - arabic-note
 ---
@@ -76,6 +77,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 6:161:12](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A161%3A12%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/إني وجهت وجهي - 6-79#Teks ayat|Al-An'am 6:79]]
+  - Bentuk ayat: `حَنِيفًا ۖ`
+  - Makna pada ayat: cenderung/ikhlas
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 6:79:8](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A79%3A8%29)
 
 ## Pertanyaan terbuka
 

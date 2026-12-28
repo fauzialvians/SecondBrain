@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/عالم الغيب والشهادة - 13-9#Teks ayat|Ar-Ra'd 13:9]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/يعتذرون إليكم إذا - 9-94#Teks ayat|At-Tawbah 9:94]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/وقل اعملوا فسيرى - 9-105#Teks ayat|At-Tawbah 9:105]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي خلق - 6-73#Teks ayat|Al-An'am 6:73]]"
 cssclasses:
   - arabic-note
 ---
@@ -128,6 +129,13 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine active participle ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine active participle ; اسم مجرور`
   - Sumber: [QAC 9:105:10](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A105%3A10%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي خلق - 6-73#Teks ayat|Al-An'am 6:73]]
+  - Bentuk ayat: `عَالِمُ`
+  - Makna pada ayat: yang mengetahui
+  - Fungsi gramatikal: N – nominative masculine active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine active participle ; اسم مرفوع`
+  - Sumber: [QAC 6:73:19](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A73%3A19%29)
 
 ## Pertanyaan terbuka
 

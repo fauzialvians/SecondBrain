@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/035 Fatir/يا أيها الناس اذكروا - 35-3#Teks ayat|Fatir 35:3]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/وإذ قال ربك - 15-28#Teks ayat|Al-Hijr 15:28]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/قل من رب - 13-16#Teks ayat|Ar-Ra'd 13:16]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ذلكم الله ربكم - 6-102#Teks ayat|Al-An'am 6:102]]"
 cssclasses:
   - arabic-note
 ---
@@ -92,6 +93,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine active participle ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine active participle ; اسم مرفوع`
   - Sumber: [QAC 13:16:40](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A16%3A40%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ذلكم الله ربكم - 6-102#Teks ayat|Al-An'am 6:102]]
+  - Bentuk ayat: `خَالِقُ`
+  - Makna pada ayat: Pencipta
+  - Fungsi gramatikal: N – nominative masculine active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine active participle ; اسم مرفوع`
+  - Sumber: [QAC 6:102:8](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A102%3A8%29)
 
 ## Pertanyaan terbuka
 

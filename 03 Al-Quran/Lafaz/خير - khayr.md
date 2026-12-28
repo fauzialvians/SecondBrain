@@ -3,7 +3,7 @@ type: quran-lexeme
 lemma: "خَيْر"
 root: "[[03 Al-Quran/Akar Kata/Referensi/خير|خير]]"
 part_of_speech: "sifat"
-meaning: "lebih baik"
+meaning: "lebih baik; kebaikan"
 occurrences:
   - "[[03 Al-Quran/Ayat/097 Al-Qadr/ليلة القدر خير - 97-3#Teks ayat|Al-Qadr 97:3]]"
   - "[[03 Al-Quran/Ayat/087 Al-Ala/والآخرة خير وأبقى - 87-17#Teks ayat|Al-A'la 87:17]]"
@@ -117,6 +117,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/يا بني آدم قد - 7-26#Teks ayat|Al-A'raf 7:26]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإلى مدين أخاهم - 7-85#Teks ayat|Al-A'raf 7:85]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإن كان طائفة - 7-87#Teks ayat|Al-A'raf 7:87]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قال عيسى ابن - 5-114#Teks ayat|Al-Ma'idah 5:114]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وإن يمسسك الله - 6-17#Teks ayat|Al-An'am 6:17]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وما الحياة الدنيا - 6-32#Teks ayat|Al-An'am 6:32]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل إني على - 6-57#Teks ayat|Al-An'am 6:57]]"
 cssclasses:
   - arabic-note
 ---
@@ -127,7 +131,7 @@ cssclasses:
 > **Lafaz:** خَيْر
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/خير|خير]]
 > **Kedudukan:** <span class="pos-isim">sifat</span>
-> **Arti ringkas:** lebih baik
+> **Arti ringkas:** lebih baik; kebaikan
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -1100,6 +1104,37 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
   - Sumber: [QAC 7:87:18](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A87%3A18%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/قال عيسى ابن - 5-114#Teks ayat|Al-Ma'idah 5:114]]
+  - Bentuk ayat: `خَيْرُ`
+  - Makna pada ayat: sebaik-baik
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 5:114:21](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A114%3A21%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وإن يمسسك الله - 6-17#Teks ayat|Al-An'am 6:17]]
+  - Bentuk ayat: `بِخَيْرٍ`
+  - Makna pada ayat: dengan kebaikan
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine singular indefinite noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine singular indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 6:17:12](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A17%3A12%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وما الحياة الدنيا - 6-32#Teks ayat|Al-An'am 6:32]]
+  - Bentuk ayat: `خَيْرٌ`
+  - Makna pada ayat: lebih baik
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 6:32:9](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A32%3A9%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل إني على - 6-57#Teks ayat|Al-An'am 6:57]]
+  - Bentuk ayat: `خَيْرُ`
+  - Makna pada ayat: sebaik-baik
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 6:57:21](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A57%3A21%29)
 
 ## Pertanyaan terbuka
 

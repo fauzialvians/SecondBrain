@@ -138,6 +138,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/سيقول الذين أشركوا - 6-148#Teks ayat|Al-An'am 6:148]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قل أمر ربي - 7-29#Teks ayat|Al-A'raf 7:29]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/يا بني آدم خذوا - 7-31#Teks ayat|Al-A'raf 7:31]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/هو الذي خلقكم - 6-2#Teks ayat|Al-An'am 6:2]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل لا أقول - 6-50#Teks ayat|Al-An'am 6:50]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل إني على - 6-57#Teks ayat|Al-An'am 6:57]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل لو أن - 6-58#Teks ayat|Al-An'am 6:58]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وعنده مفاتح الغيب - 6-59#Teks ayat|Al-An'am 6:59]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وأقسموا بالله جهد - 6-109#Teks ayat|Al-An'am 6:109]]"
 cssclasses:
   - arabic-note
 ---
@@ -1255,6 +1261,58 @@ cssclasses:
   - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
   - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
   - Sumber: [QAC 7:31:5](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A31%3A5%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/هو الذي خلقكم - 6-2#Teks ayat|Al-An'am 6:2]]
+  - Bentuk ayat: `عِندَهُ ۖ`
+  - Makna pada ayat: di sisiNya
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 3rd person masculine singular possessive pronoun ; ظرف مكان منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 3rd person masculine singular possessive pronoun ; ظرف مكان منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 6:2:11](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A2%3A11%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل لا أقول - 6-50#Teks ayat|Al-An'am 6:50]]
+  - Bentuk ayat: `عِندِي`
+  - Makna pada ayat: kepunyaanku/ada padaku
+  - Fungsi gramatikal: LOC – location adverb ; PRON – 1st person singular possessive pronoun ; ظرف مكان والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – location adverb ; PRON – 1st person singular possessive pronoun ; ظرف مكان والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 6:50:5](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A50%3A5%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل إني على - 6-57#Teks ayat|Al-An'am 6:57]]
+  - Bentuk ayat: `عِندِي`
+  - Makna pada ayat: padaku
+  - Fungsi gramatikal: LOC – location adverb ; PRON – 1st person singular possessive pronoun ; ظرف مكان والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – location adverb ; PRON – 1st person singular possessive pronoun ; ظرف مكان والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 6:57:10](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A57%3A10%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل لو أن - 6-58#Teks ayat|Al-An'am 6:58]]
+  - Bentuk ayat: `عِندِي`
+  - Makna pada ayat: pada sisiku
+  - Fungsi gramatikal: LOC – location adverb ; PRON – 1st person singular possessive pronoun ; ظرف مكان والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – location adverb ; PRON – 1st person singular possessive pronoun ; ظرف مكان والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 6:58:4](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A58%3A4%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وعنده مفاتح الغيب - 6-59#Teks ayat|Al-An'am 6:59]]
+  - Bentuk ayat: `۞ وَعِندَهُ`
+  - Makna pada ayat: dan pada sisiNya/Allah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; LOC – accusative location adverb ; PRON – 3rd person masculine singular possessive pronoun ; الواو استئنافية ; ظرف مكان منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (segmen QAC REM), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; LOC – accusative location adverb ; PRON – 3rd person masculine singular possessive pronoun ; الواو استئنافية ; ظرف مكان منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 6:59:1](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A59%3A1%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وأقسموا بالله جهد - 6-109#Teks ayat|Al-An'am 6:109]]
+  - Bentuk ayat: `عِندَ`
+  - Makna pada ayat: di sisi
+  - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 6:109:13](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A109%3A13%29)
 
 ## Pertanyaan terbuka
 

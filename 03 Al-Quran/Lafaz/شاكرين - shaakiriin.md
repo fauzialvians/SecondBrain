@@ -11,6 +11,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال يا موسى إني - 7-144#Teks ayat|Al-A'raf 7:144]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/هو الذي خلقكم - 7-189#Teks ayat|Al-A'raf 7:189]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ثم لآتينهم من - 7-17#Teks ayat|Al-A'raf 7:17]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وكذلك فتنا بعضهم - 6-53#Teks ayat|Al-An'am 6:53]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل من ينجيكم - 6-63#Teks ayat|Al-An'am 6:63]]"
 cssclasses:
   - arabic-note
 ---
@@ -83,6 +85,22 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
   - Sumber: [QAC 7:17:15](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A17%3A15%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وكذلك فتنا بعضهم - 6-53#Teks ayat|Al-An'am 6:53]]
+  - Bentuk ayat: `بِالشَّاكِرِينَ`
+  - Makna pada ayat: terhadap orang-orang yang bersyukur
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine plural active participle ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine plural active participle ; جار ومجرور`
+  - Sumber: [QAC 6:53:15](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A53%3A15%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل من ينجيكم - 6-63#Teks ayat|Al-An'am 6:63]]
+  - Bentuk ayat: `الشَّاكِرِينَ`
+  - Makna pada ayat: orang-orang yang bersyukur
+  - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 6:63:17](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A63%3A17%29)
 
 ## Pertanyaan terbuka
 

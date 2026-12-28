@@ -42,6 +42,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/014 Ibrahim/الحمد لله الذي - 14-39#Teks ayat|Ibrahim 14:39]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/دعواهم فيها سبحانك - 10-10#Teks ayat|Yunus 10:10]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ونزعنا ما في - 7-43#Teks ayat|Al-A'raf 7:43]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/الحمد لله الذي - 6-1#Teks ayat|Al-An'am 6:1]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/فقطع دابر القوم - 6-45#Teks ayat|Al-An'am 6:45]]"
 cssclasses:
   - arabic-note
 ---
@@ -383,6 +385,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 7:43:12](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A43%3A12%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/الحمد لله الذي - 6-1#Teks ayat|Al-An'am 6:1]]
+  - Bentuk ayat: `الْحَمْدُ`
+  - Makna pada ayat: segala puji
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 6:1:1](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A1%3A1%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/فقطع دابر القوم - 6-45#Teks ayat|Al-An'am 6:45]]
+  - Bentuk ayat: `وَالْحَمْدُ`
+  - Makna pada ayat: dan segala puji
+  - Fungsi gramatikal: REM – prefixed resumption particle ; N – nominative masculine noun ; الواو استئنافية ; اسم مرفوع
+  - Imbuhan: `وَ` (segmen QAC REM), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `REM – prefixed resumption particle ; N – nominative masculine noun ; الواو استئنافية ; اسم مرفوع`
+  - Sumber: [QAC 6:45:6](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A45%3A6%29)
 
 ## Pertanyaan terbuka
 

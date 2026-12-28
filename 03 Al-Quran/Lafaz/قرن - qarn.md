@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ثم أنشأنا من - 23-31#Teks ayat|Al-Mu'minun 23:31]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/وكم أهلكنا قبلهم - 19-74#Teks ayat|Maryam 19:74]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/وكم أهلكنا قبلهم - 19-98#Teks ayat|Maryam 19:98]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ألم يروا كم - 6-6#Teks ayat|Al-An'am 6:6]]"
 cssclasses:
   - arabic-note
 ---
@@ -76,6 +77,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 19:98:5](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A98%3A5%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ألم يروا كم - 6-6#Teks ayat|Al-An'am 6:6]]
+  - Bentuk ayat: `قَرْنٍ`
+  - Makna pada ayat: kurun
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 6:6:8](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A6%3A8%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ألم يروا كم - 6-6#Teks ayat|Al-An'am 6:6]]
+  - Bentuk ayat: `قَرْنًا`
+  - Makna pada ayat: kurun/generasi
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 6:6:30](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A6%3A30%29)
 
 ## Pertanyaan terbuka
 

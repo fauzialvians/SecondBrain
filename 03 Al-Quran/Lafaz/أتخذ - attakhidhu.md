@@ -7,6 +7,7 @@ meaning: "aku mengambil"
 occurrences:
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/أأتخذ من دونه - 36-23#Teks ayat|Ya-Sin 36:23]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/يا ويلتى ليتني لم - 25-28#Teks ayat|Al-Furqan 25:28]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل أغير الله - 6-14#Teks ayat|Al-An'am 6:14]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,13 @@ cssclasses:
   - Fungsi gramatikal: V – 1st person singular (form VIII) imperfect verb, jussive mood ; فعل مضارع مجزوم
   - Morfologi QAC: `V – 1st person singular (form VIII) imperfect verb, jussive mood ; فعل مضارع مجزوم`
   - Sumber: [QAC 25:28:4](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A28%3A4%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل أغير الله - 6-14#Teks ayat|Al-An'am 6:14]]
+  - Bentuk ayat: `أَتَّخِذُ`
+  - Makna pada ayat: aku mengambil/menjadikan
+  - Fungsi gramatikal: V – 1st person singular (form VIII) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 1st person singular (form VIII) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 6:14:4](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A14%3A4%29)
 
 ## Pertanyaan terbuka
 

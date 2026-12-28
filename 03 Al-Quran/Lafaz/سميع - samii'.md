@@ -36,6 +36,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإما ينزغنك من - 7-200#Teks ayat|Al-A'raf 7:200]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/فلم تقتلوهم ولكن - 8-17#Teks ayat|Al-Anfal 8:17]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وتمت كلمت ربك - 6-115#Teks ayat|Al-An'am 6:115]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وله ما سكن - 6-13#Teks ayat|Al-An'am 6:13]]"
 cssclasses:
   - arabic-note
 ---
@@ -313,6 +314,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
   - Sumber: [QAC 6:115:10](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A115%3A10%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وله ما سكن - 6-13#Teks ayat|Al-An'am 6:13]]
+  - Bentuk ayat: `السَّمِيعُ`
+  - Makna pada ayat: Maha Mendengar
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 6:13:8](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A13%3A8%29)
 
 ## Pertanyaan terbuka
 

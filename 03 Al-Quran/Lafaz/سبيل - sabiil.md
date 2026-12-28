@@ -107,6 +107,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وأن هذا صراطي - 6-153#Teks ayat|Al-An'am 6:153]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/الذين يصدون عن - 7-45#Teks ayat|Al-A'raf 7:45]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولا تقعدوا بكل - 7-86#Teks ayat|Al-A'raf 7:86]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وكذلك نفصل الآيات - 6-55#Teks ayat|Al-An'am 6:55]]"
 cssclasses:
   - arabic-note
 ---
@@ -985,6 +986,13 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 7:86:8](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A86%3A8%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وكذلك نفصل الآيات - 6-55#Teks ayat|Al-An'am 6:55]]
+  - Bentuk ayat: `سَبِيلُ`
+  - Makna pada ayat: jalan
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 6:55:5](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A55%3A5%29)
 
 ## Pertanyaan terbuka
 

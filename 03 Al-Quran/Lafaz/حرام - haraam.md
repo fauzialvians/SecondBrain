@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/أجعلتم سقاية الحاج - 9-19#Teks ayat|At-Tawbah 9:19]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-28#Teks ayat|At-Tawbah 9:28]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/وما لهم ألا - 8-34#Teks ayat|Al-Anfal 8:34]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/جعل الله الكعبة - 5-97#Teks ayat|Al-Ma'idah 5:97]]"
 cssclasses:
   - arabic-note
 ---
@@ -131,6 +132,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 8:34:10](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A34%3A10%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/جعل الله الكعبة - 5-97#Teks ayat|Al-Ma'idah 5:97]]
+  - Bentuk ayat: `الْحَرَامَ`
+  - Makna pada ayat: suci
+  - Fungsi gramatikal: ADJ – accusative masculine adjective ; صفة منصوبة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – accusative masculine adjective ; صفة منصوبة`
+  - Sumber: [QAC 5:97:5](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A97%3A5%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/جعل الله الكعبة - 5-97#Teks ayat|Al-Ma'idah 5:97]]
+  - Bentuk ayat: `الْحَرَامَ`
+  - Makna pada ayat: suci
+  - Fungsi gramatikal: ADJ – accusative masculine adjective ; صفة منصوبة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – accusative masculine adjective ; صفة منصوبة`
+  - Sumber: [QAC 5:97:9](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A97%3A9%29)
 
 ## Pertanyaan terbuka
 

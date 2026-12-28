@@ -27,6 +27,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/ولا تعجبك أموالهم - 9-85#Teks ayat|At-Tawbah 9:85]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/يريد أن يخرجكم - 7-110#Teks ayat|Al-A'raf 7:110]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/وإذ يعدكم الله - 8-7#Teks ayat|Al-Anfal 8:7]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إنما يريد الشيطان - 5-91#Teks ayat|Al-Ma'idah 5:91]]"
 cssclasses:
   - arabic-note
 ---
@@ -216,6 +217,13 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form IV) imperfect verb ; الواو عاطفة ; فعل مضارع`
   - Sumber: [QAC 8:7:15](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A7%3A15%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/إنما يريد الشيطان - 5-91#Teks ayat|Al-Ma'idah 5:91]]
+  - Bentuk ayat: `يُرِيدُ`
+  - Makna pada ayat: bermaksud
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 5:91:2](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A91%3A2%29)
 
 ## Pertanyaan terbuka
 

@@ -3,11 +3,12 @@ type: quran-lexeme
 lemma: "قِيَام"
 root: "[[03 Al-Quran/Akar Kata/Referensi/قوم|قوم]]"
 part_of_speech: "isim (QAC POS N)"
-meaning: "berdiri/bangun"
+meaning: "berdiri/bangun; penegak/pusat kegiatan"
 occurrences:
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/فما استطاعوا من - 51-45#Teks ayat|Adh-Dhariyat 51:45]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/ونفخ في الصور - 39-68#Teks ayat|Az-Zumar 39:68]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/والذين يبيتون لربهم - 25-64#Teks ayat|Al-Furqan 25:64]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/جعل الله الكعبة - 5-97#Teks ayat|Al-Ma'idah 5:97]]"
 cssclasses:
   - arabic-note
 ---
@@ -18,7 +19,7 @@ cssclasses:
 > **Lafaz:** قِيَام
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/قوم|قوم]]
 > **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
-> **Arti ringkas:** berdiri/bangun
+> **Arti ringkas:** berdiri/bangun; penegak/pusat kegiatan
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -60,6 +61,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural indefinite active participle ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 25:64:5](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A64%3A5%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/جعل الله الكعبة - 5-97#Teks ayat|Al-Ma'idah 5:97]]
+  - Bentuk ayat: `قِيَامًا`
+  - Makna pada ayat: menegakkan
+  - Fungsi gramatikal: N – accusative masculine plural indefinite active participle ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine plural indefinite active participle ; اسم منصوب`
+  - Sumber: [QAC 5:97:6](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A97%3A6%29)
 
 ## Pertanyaan terbuka
 

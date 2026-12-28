@@ -33,6 +33,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/الر تلك آيات - 12-1#Teks ayat|Yusuf 12:1]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/الر تلك آيات - 10-1#Teks ayat|Yunus 10:1]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/تلك القرى نقص - 7-101#Teks ayat|Al-A'raf 7:101]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وتلك حجتنا آتيناها - 6-83#Teks ayat|Al-An'am 6:83]]"
 cssclasses:
   - arabic-note
 ---
@@ -266,6 +267,14 @@ cssclasses:
   - Fungsi gramatikal: DEM – feminine singular demonstrative pronoun ; اسم اشارة
   - Morfologi QAC: `DEM – feminine singular demonstrative pronoun ; اسم اشارة`
   - Sumber: [QAC 7:101:1](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A101%3A1%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وتلك حجتنا آتيناها - 6-83#Teks ayat|Al-An'am 6:83]]
+  - Bentuk ayat: `وَتِلْكَ`
+  - Makna pada ayat: dan itulah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; DEM – feminine singular demonstrative pronoun ; الواو استئنافية ; اسم اشارة
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; DEM – feminine singular demonstrative pronoun ; الواو استئنافية ; اسم اشارة`
+  - Sumber: [QAC 6:83:1](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A83%3A1%29)
 
 ## Pertanyaan terbuka
 

@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/ومن يهد الله - 17-97#Teks ayat|Al-Isra 17:97]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/ومنهم من يستمعون - 10-42#Teks ayat|Yunus 10:42]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/إن شر الدواب - 8-22#Teks ayat|Al-Anfal 8:22]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/والذين كذبوا بآياتنا - 6-39#Teks ayat|Al-An'am 6:39]]"
 cssclasses:
   - arabic-note
 ---
@@ -104,6 +105,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – nominative plural noun ; اسم مرفوع`
   - Sumber: [QAC 8:22:6](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A22%3A6%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/والذين كذبوا بآياتنا - 6-39#Teks ayat|Al-An'am 6:39]]
+  - Bentuk ayat: `صُمٌّ`
+  - Makna pada ayat: pekak/tuli
+  - Fungsi gramatikal: N – nominative plural indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative plural indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 6:39:4](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A39%3A4%29)
 
 ## Pertanyaan terbuka
 

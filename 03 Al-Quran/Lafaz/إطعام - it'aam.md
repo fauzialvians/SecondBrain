@@ -7,6 +7,7 @@ meaning: "memberi makan"
 occurrences:
   - "[[03 Al-Quran/Ayat/090 Al-Balad/أو إطعام في - 90-14#Teks ayat|Al-Balad 90:14]]"
   - "[[03 Al-Quran/Ayat/058 Al-Mujadila/فمن لم يجد - 58-4#Teks ayat|Al-Mujadila 58:4]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لا يؤاخذكم الله - 5-89#Teks ayat|Al-Ma'idah 5:89]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,13 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; N – nominative masculine (form IV) verbal noun ; الفاء استئنافية ; اسم مرفوع`
   - Sumber: [QAC 58:4:14](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A4%3A14%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/لا يؤاخذكم الله - 5-89#Teks ayat|Al-Ma'idah 5:89]]
+  - Bentuk ayat: `إِطْعَامُ`
+  - Makna pada ayat: memberi makan
+  - Fungsi gramatikal: N – nominative masculine (form IV) verbal noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine (form IV) verbal noun ; اسم مرفوع`
+  - Sumber: [QAC 5:89:13](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A89%3A13%29)
 
 ## Pertanyaan terbuka
 

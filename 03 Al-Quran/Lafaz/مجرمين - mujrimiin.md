@@ -39,6 +39,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/فإن كذبوك فقل - 6-147#Teks ayat|Al-An'am 6:147]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/إن الذين كذبوا - 7-40#Teks ayat|Al-A'raf 7:40]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وأمطرنا عليهم مطرا - 7-84#Teks ayat|Al-A'raf 7:84]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وكذلك نفصل الآيات - 6-55#Teks ayat|Al-An'am 6:55]]"
 cssclasses:
   - arabic-note
 ---
@@ -329,6 +330,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural (form IV) active participle ; اسم مجرور`
   - Sumber: [QAC 7:84:8](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A84%3A8%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وكذلك نفصل الآيات - 6-55#Teks ayat|Al-An'am 6:55]]
+  - Bentuk ayat: `الْمُجْرِمِينَ`
+  - Makna pada ayat: orang-orang yang berdosa
+  - Fungsi gramatikal: N – genitive masculine plural (form IV) active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural (form IV) active participle ; اسم مجرور`
+  - Sumber: [QAC 6:55:6](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A55%3A6%29)
 
 ## Pertanyaan terbuka
 

@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/035 Fatir/الحمد لله فاطر - 35-1#Teks ayat|Fatir 35:1]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/رب قد آتيتني - 12-101#Teks ayat|Yusuf 12:101]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/قالت رسلهم أفي - 14-10#Teks ayat|Ibrahim 14:10]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل أغير الله - 6-14#Teks ayat|Al-An'am 6:14]]"
 cssclasses:
   - arabic-note
 ---
@@ -71,6 +72,13 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine active participle ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine active participle ; اسم مجرور`
   - Sumber: [QAC 14:10:6](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A10%3A6%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل أغير الله - 6-14#Teks ayat|Al-An'am 6:14]]
+  - Bentuk ayat: `فَاطِرِ`
+  - Makna pada ayat: Pencipta
+  - Fungsi gramatikal: N – genitive masculine active participle ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine active participle ; اسم مجرور`
+  - Sumber: [QAC 6:14:6](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A14%3A6%29)
 
 ## Pertanyaan terbuka
 

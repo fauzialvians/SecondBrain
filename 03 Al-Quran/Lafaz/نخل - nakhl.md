@@ -15,6 +15,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/قال آمنتم له - 20-71#Teks ayat|Taha 20:71]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/واضرب لهم مثلا - 18-32#Teks ayat|Al-Kahf 18:32]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي أنشأ - 6-141#Teks ayat|Al-An'am 6:141]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي أنزل - 6-99#Teks ayat|Al-An'am 6:99]]"
 cssclasses:
   - arabic-note
 ---
@@ -126,6 +127,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun → Date Palm ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 6:141:8](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A141%3A8%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي أنزل - 6-99#Teks ayat|Al-An'am 6:99]]
+  - Bentuk ayat: `النَّخْلِ`
+  - Makna pada ayat: pohon kurma
+  - Fungsi gramatikal: N – genitive masculine noun → Date Palm ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun → Date Palm ; اسم مجرور`
+  - Sumber: [QAC 6:99:20](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A99%3A20%29)
 
 ## Pertanyaan terbuka
 

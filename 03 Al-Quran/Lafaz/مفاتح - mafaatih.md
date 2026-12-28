@@ -7,6 +7,7 @@ meaning: "kunci-kunci"
 occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/إن قارون كان - 28-76#Teks ayat|Al-Qasas 28:76]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/ليس على الأعمى - 24-61#Teks ayat|An-Nur 24:61]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وعنده مفاتح الغيب - 6-59#Teks ayat|Al-An'am 6:59]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative masculine plural noun → Key ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 24:61:47](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A61%3A47%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وعنده مفاتح الغيب - 6-59#Teks ayat|Al-An'am 6:59]]
+  - Bentuk ayat: `مَفَاتِحُ`
+  - Makna pada ayat: kunci-kunci
+  - Fungsi gramatikal: N – nominative masculine plural noun → Key ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural noun → Key ; اسم مرفوع`
+  - Sumber: [QAC 6:59:2](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A59%3A2%29)
 
 ## Pertanyaan terbuka
 

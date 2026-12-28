@@ -7,6 +7,7 @@ meaning: "bertanya"
 occurrences:
   - "[[03 Al-Quran/Ayat/067 Al-Mulk/تكاد تميز من - 67-8#Teks ayat|Al-Mulk 67:8]]"
   - "[[03 Al-Quran/Ayat/070 Al-Maarij/سأل سائل بعذاب - 70-1#Teks ayat|Al-Ma'arij 70:1]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قد سألها قوم - 5-102#Teks ayat|Al-Ma'idah 5:102]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,15 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 70:1:1](https://corpus.quran.com/wordmorphology.jsp?location=%2870%3A1%3A1%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/قد سألها قوم - 5-102#Teks ayat|Al-Ma'idah 5:102]]
+  - Bentuk ayat: `سَأَلَهَا`
+  - Makna pada ayat: telah menanyakannya
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; PRON – 3rd person feminine singular object pronoun ; فعل ماض و«ها» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 3rd person feminine singular object pronoun ; فعل ماض و«ها» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 5:102:2](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A102%3A2%29)
 
 ## Pertanyaan terbuka
 

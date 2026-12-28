@@ -34,6 +34,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/إذ قال يوسف - 12-4#Teks ayat|Yusuf 12:4]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/هو الذي جعل - 10-5#Teks ayat|Yunus 10:5]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/إن ربكم الله - 7-54#Teks ayat|Al-A'raf 7:54]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/فلما رأى الشمس - 6-78#Teks ayat|Al-An'am 6:78]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/فالق الإصباح وجعل - 6-96#Teks ayat|Al-An'am 6:96]]"
 cssclasses:
   - arabic-note
 ---
@@ -301,6 +303,22 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative feminine noun → Sun ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 7:54:20](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A54%3A20%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/فلما رأى الشمس - 6-78#Teks ayat|Al-An'am 6:78]]
+  - Bentuk ayat: `الشَّمْسَ`
+  - Makna pada ayat: matahari
+  - Fungsi gramatikal: N – accusative feminine noun → Sun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine noun → Sun ; اسم منصوب`
+  - Sumber: [QAC 6:78:3](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A78%3A3%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/فالق الإصباح وجعل - 6-96#Teks ayat|Al-An'am 6:96]]
+  - Bentuk ayat: `وَالشَّمْسَ`
+  - Makna pada ayat: dan matahari
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative feminine noun → Sun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative feminine noun → Sun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 6:96:6](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A96%3A6%29)
 
 ## Pertanyaan terbuka
 

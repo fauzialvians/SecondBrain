@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/080 Abasa/وصاحبته وبنيه - 80-36#Teks ayat|'Abasa 80:36]]"
   - "[[03 Al-Quran/Ayat/070 Al-Maarij/وصاحبته وأخيه - 70-12#Teks ayat|Al-Ma'arij 70:12]]"
   - "[[03 Al-Quran/Ayat/072 Al-Jinn/وأنه تعالى جد - 72-3#Teks ayat|Al-Jinn 72:3]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/بديع السماوات والأرض - 6-101#Teks ayat|Al-An'am 6:101]]"
 cssclasses:
   - arabic-note
 ---
@@ -62,6 +63,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 72:3:7](https://corpus.quran.com/wordmorphology.jsp?location=%2872%3A3%3A7%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/بديع السماوات والأرض - 6-101#Teks ayat|Al-An'am 6:101]]
+  - Bentuk ayat: `صَاحِبَةٌ ۖ`
+  - Makna pada ayat: teman wanita (isteri)
+  - Fungsi gramatikal: N – nominative feminine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative feminine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 6:101:11](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A101%3A11%29)
 
 ## Pertanyaan terbuka
 

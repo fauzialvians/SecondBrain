@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/104 Al-Humazah/الذي جمع مالا - 104-2#Teks ayat|Al-Humazah 104:2]]"
   - "[[03 Al-Quran/Ayat/070 Al-Maarij/وجمع فأوعى - 70-18#Teks ayat|Al-Ma'arij 70:18]]"
   - "[[03 Al-Quran/Ayat/020 Taha/فتولى فرعون فجمع - 20-60#Teks ayat|Taha 20:60]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وإن كان كبر - 6-35#Teks ayat|Al-An'am 6:35]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,15 @@ cssclasses:
   - Imbuhan: `فَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular perfect verb ; الفاء عاطفة ; فعل ماض`
   - Sumber: [QAC 20:60:3](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A60%3A3%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وإن كان كبر - 6-35#Teks ayat|Al-An'am 6:35]]
+  - Bentuk ayat: `لَجَمَعَهُمْ`
+  - Makna pada ayat: tentu Dia menghimpun/menjadikan mereka
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; اللام لام التوكيد ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `لَ` (penanda taukid), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; اللام لام التوكيد ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 6:35:22](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A35%3A22%29)
 
 ## Pertanyaan terbuka
 

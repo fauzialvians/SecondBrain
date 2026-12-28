@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/يا ويلتى ليتني لم - 25-28#Teks ayat|Al-Furqan 25:28]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/فأجاءها المخاض إلى - 19-23#Teks ayat|Maryam 19:23]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وأحيط بثمره فأصبح - 18-42#Teks ayat|Al-Kahf 18:42]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ولو ترى إذ - 6-27#Teks ayat|Al-An'am 6:27]]"
 cssclasses:
   - arabic-note
 ---
@@ -150,6 +151,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `VOC – prefixed vocative particle ya ; ACC – accusative particle ; PRON – 1st person singular object pronoun ; أداة نداء ; حرف نصب من اخوات «ان» والياء ضمير متصل في محل نصب اسم «ليت»`
   - Sumber: [QAC 18:42:15](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A42%3A15%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ولو ترى إذ - 6-27#Teks ayat|Al-An'am 6:27]]
+  - Bentuk ayat: `يَا لَيْتَنَا`
+  - Makna pada ayat: kiranya
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; ACC – accusative particle ; PRON – 1st person plural object pronoun ; أداة نداء ; حرف نصب من اخوات «ان» و«نا» ضمير متصل في محل نصب اسم «ليت»
+  - Imbuhan: `يَا` (segmen QAC VOC), `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; ACC – accusative particle ; PRON – 1st person plural object pronoun ; أداة نداء ; حرف نصب من اخوات «ان» و«نا» ضمير متصل في محل نصب اسم «ليت»`
+  - Sumber: [QAC 6:27:8](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A27%3A8%29)
 
 ## Pertanyaan terbuka
 

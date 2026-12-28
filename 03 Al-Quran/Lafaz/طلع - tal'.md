@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/050 Qaf/والنخل باسقات لها - 50-10#Teks ayat|Qaf 50:10]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/طلعها كأنه رءوس - 37-65#Teks ayat|As-Saffat 37:65]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وزروع ونخل طلعها - 26-148#Teks ayat|Ash-Shu'ara 26:148]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي أنزل - 6-99#Teks ayat|Al-An'am 6:99]]"
 cssclasses:
   - arabic-note
 ---
@@ -60,6 +61,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مرفوع و«ها» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 26:148:3](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A148%3A3%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي أنزل - 6-99#Teks ayat|Al-An'am 6:99]]
+  - Bentuk ayat: `طَلْعِهَا`
+  - Makna pada ayat: mayangnya
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مجرور و«ها» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مجرور و«ها» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 6:99:22](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A99%3A22%29)
 
 ## Pertanyaan terbuka
 

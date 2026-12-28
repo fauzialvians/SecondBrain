@@ -35,6 +35,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/ولقد كذب أصحاب - 15-80#Teks ayat|Al-Hijr 15:80]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فلنسألن الذين أرسل - 7-6#Teks ayat|Al-A'raf 7:6]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فعقروا الناقة وعتوا - 7-77#Teks ayat|Al-A'raf 7:77]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ولقد كذبت رسل - 6-34#Teks ayat|Al-An'am 6:34]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وما نرسل المرسلين - 6-48#Teks ayat|Al-An'am 6:48]]"
 cssclasses:
   - arabic-note
 ---
@@ -302,6 +304,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural (form IV) passive participle ; اسم مجرور`
   - Sumber: [QAC 7:77:15](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A77%3A15%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ولقد كذبت رسل - 6-34#Teks ayat|Al-An'am 6:34]]
+  - Bentuk ayat: `الْمُرْسَلِينَ`
+  - Makna pada ayat: Rasul-Rasul
+  - Fungsi gramatikal: N – genitive masculine plural (form IV) passive participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural (form IV) passive participle ; اسم مجرور`
+  - Sumber: [QAC 6:34:22](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A34%3A22%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وما نرسل المرسلين - 6-48#Teks ayat|Al-An'am 6:48]]
+  - Bentuk ayat: `الْمُرْسَلِينَ`
+  - Makna pada ayat: para Rasul
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) passive participle ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural (form IV) passive participle ; اسم منصوب`
+  - Sumber: [QAC 6:48:3](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A48%3A3%29)
 
 ## Pertanyaan terbuka
 

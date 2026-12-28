@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kamu mengambil"
 occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/حتى إذا بلغ - 18-86#Teks ayat|Al-Kahf 18:86]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وإذ قال إبراهيم - 6-74#Teks ayat|Al-An'am 6:74]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,14 @@ cssclasses:
   - Fungsi gramatikal: V – 2nd person masculine singular (form VIII) imperfect verb, subjunctive mood ; فعل مضارع منصوب
   - Morfologi QAC: `V – 2nd person masculine singular (form VIII) imperfect verb, subjunctive mood ; فعل مضارع منصوب`
   - Sumber: [QAC 18:86:22](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A86%3A22%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وإذ قال إبراهيم - 6-74#Teks ayat|Al-An'am 6:74]]
+  - Bentuk ayat: `أَتَتَّخِذُ`
+  - Makna pada ayat: apakah kamu mengambil/jadikan
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; V – 2nd person masculine singular (form VIII) imperfect verb ; الهمزة همزة استفهام ; فعل مضارع
+  - Imbuhan: `أَ` (segmen QAC INTG)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; V – 2nd person masculine singular (form VIII) imperfect verb ; الهمزة همزة استفهام ; فعل مضارع`
+  - Sumber: [QAC 6:74:6](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A74%3A6%29)
 
 ## Pertanyaan terbuka
 

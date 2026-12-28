@@ -6,6 +6,8 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "puasa"
 occurrences:
   - "[[03 Al-Quran/Ayat/058 Al-Mujadila/فمن لم يجد - 58-4#Teks ayat|Al-Mujadila 58:4]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لا يؤاخذكم الله - 5-89#Teks ayat|Al-Ma'idah 5:89]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-95#Teks ayat|Al-Ma'idah 5:95]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +43,22 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; N – nominative masculine noun ; الفاء استئنافية ; اسم مرفوع`
   - Sumber: [QAC 58:4:4](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A4%3A4%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/لا يؤاخذكم الله - 5-89#Teks ayat|Al-Ma'idah 5:89]]
+  - Bentuk ayat: `فَصِيَامُ`
+  - Makna pada ayat: maka berpuasalah
+  - Fungsi gramatikal: RSLT – prefixed result particle ; N – nominative masculine noun ; الفاء واقعة في جواب الشرط ; اسم مرفوع
+  - Imbuhan: `فَ` (segmen QAC RSLT)
+  - Morfologi QAC: `RSLT – prefixed result particle ; N – nominative masculine noun ; الفاء واقعة في جواب الشرط ; اسم مرفوع`
+  - Sumber: [QAC 5:89:29](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A89%3A29%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-95#Teks ayat|Al-Ma'idah 5:95]]
+  - Bentuk ayat: `صِيَامًا`
+  - Makna pada ayat: berpuasa
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 5:95:34](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A95%3A34%29)
 
 ## Pertanyaan terbuka
 

@@ -43,6 +43,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/يا بني آدم لا - 7-27#Teks ayat|Al-A'raf 7:27]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/يا بني آدم خذوا - 7-31#Teks ayat|Al-A'raf 7:31]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/يا بني آدم إما - 7-35#Teks ayat|Al-A'raf 7:35]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إذ قال الله - 5-110#Teks ayat|Al-Ma'idah 5:110]]"
 cssclasses:
   - arabic-note
 ---
@@ -371,6 +372,13 @@ cssclasses:
   - Imbuhan: `يَا` (segmen QAC VOC)
   - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – accusative masculine plural noun → Children of Adam ; أداة نداء ; اسم منصوب`
   - Sumber: [QAC 7:35:1](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A35%3A1%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/إذ قال الله - 5-110#Teks ayat|Al-Ma'idah 5:110]]
+  - Bentuk ayat: `بَنِي`
+  - Makna pada ayat: Bani
+  - Fungsi gramatikal: N – accusative masculine plural noun → Children of Israel ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun → Children of Israel ; اسم منصوب`
+  - Sumber: [QAC 5:110:49](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A110%3A49%29)
 
 ## Pertanyaan terbuka
 

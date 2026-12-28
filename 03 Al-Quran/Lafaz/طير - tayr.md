@@ -19,6 +19,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ألم يروا إلى - 16-79#Teks ayat|An-Nahl 16:79]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/ودخل معه السجن - 12-36#Teks ayat|Yusuf 12:36]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/يا صاحبي السجن أما - 12-41#Teks ayat|Yusuf 12:41]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إذ قال الله - 5-110#Teks ayat|Al-Ma'idah 5:110]]"
 cssclasses:
   - arabic-note
 ---
@@ -156,6 +157,22 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine noun → Bird ; اسم مرفوع`
   - Sumber: [QAC 12:41:12](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A41%3A12%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/إذ قال الله - 5-110#Teks ayat|Al-Ma'idah 5:110]]
+  - Bentuk ayat: `الطَّيْرِ`
+  - Makna pada ayat: burung
+  - Fungsi gramatikal: N – genitive masculine noun → Bird ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun → Bird ; اسم مجرور`
+  - Sumber: [QAC 5:110:32](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A110%3A32%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/إذ قال الله - 5-110#Teks ayat|Al-Ma'idah 5:110]]
+  - Bentuk ayat: `طَيْرًا`
+  - Makna pada ayat: burung
+  - Fungsi gramatikal: N – accusative masculine indefinite noun → Bird ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun → Bird ; اسم منصوب`
+  - Sumber: [QAC 5:110:37](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A110%3A37%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "tangga"
 occurrences:
   - "[[03 Al-Quran/Ayat/052 At-Tur/أم لهم سلم - 52-38#Teks ayat|At-Tur 52:38]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وإن كان كبر - 6-35#Teks ayat|Al-An'am 6:35]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 52:38:3](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A38%3A3%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وإن كان كبر - 6-35#Teks ayat|Al-An'am 6:35]]
+  - Bentuk ayat: `سُلَّمًا`
+  - Makna pada ayat: tangga
+  - Fungsi gramatikal: N – accusative masculine indefinite noun → Ladder ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun → Ladder ; اسم منصوب`
+  - Sumber: [QAC 6:35:14](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A35%3A14%29)
 
 ## Pertanyaan terbuka
 

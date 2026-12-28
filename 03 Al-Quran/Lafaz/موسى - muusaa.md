@@ -115,6 +115,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ومن قوم موسى - 7-159#Teks ayat|Al-A'raf 7:159]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وقطعناهم اثنتي عشرة - 7-160#Teks ayat|Al-A'raf 7:160]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ثم آتينا موسى - 6-154#Teks ayat|Al-An'am 6:154]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ووهبنا له إسحاق - 6-84#Teks ayat|Al-An'am 6:84]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وما قدروا الله - 6-91#Teks ayat|Al-An'am 6:91]]"
 cssclasses:
   - arabic-note
 ---
@@ -967,6 +969,21 @@ cssclasses:
   - Fungsi gramatikal: PN – accusative masculine proper noun → Musa ; اسم علم منصوب
   - Morfologi QAC: `PN – accusative masculine proper noun → Musa ; اسم علم منصوب`
   - Sumber: [QAC 6:154:3](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A154%3A3%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ووهبنا له إسحاق - 6-84#Teks ayat|Al-An'am 6:84]]
+  - Bentuk ayat: `وَمُوسَىٰ`
+  - Makna pada ayat: dan Musa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – accusative masculine proper noun → Musa ; الواو عاطفة ; اسم علم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – accusative masculine proper noun → Musa ; الواو عاطفة ; اسم علم منصوب`
+  - Sumber: [QAC 6:84:17](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A84%3A17%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وما قدروا الله - 6-91#Teks ayat|Al-An'am 6:91]]
+  - Bentuk ayat: `مُوسَىٰ`
+  - Makna pada ayat: Musa
+  - Fungsi gramatikal: PN – nominative masculine proper noun → Musa ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative masculine proper noun → Musa ; اسم علم مرفوع`
+  - Sumber: [QAC 6:91:22](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A91%3A22%29)
 
 ## Pertanyaan terbuka
 

@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/047 Muhammad/مثل الجنة التي - 47-15#Teks ayat|Muhammad 47:15]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/ودخل معه السجن - 12-36#Teks ayat|Yusuf 12:36]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/يا صاحبي السجن أما - 12-41#Teks ayat|Yusuf 12:41]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-90#Teks ayat|Al-Ma'idah 5:90]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إنما يريد الشيطان - 5-91#Teks ayat|Al-Ma'idah 5:91]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +60,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun → Wine ; اسم منصوب`
   - Sumber: [QAC 12:41:7](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A41%3A7%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-90#Teks ayat|Al-Ma'idah 5:90]]
+  - Bentuk ayat: `الْخَمْرُ`
+  - Makna pada ayat: minuman keras
+  - Fungsi gramatikal: N – nominative masculine noun → Wine ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun → Wine ; اسم مرفوع`
+  - Sumber: [QAC 5:90:5](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A90%3A5%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/إنما يريد الشيطان - 5-91#Teks ayat|Al-Ma'idah 5:91]]
+  - Bentuk ayat: `الْخَمْرِ`
+  - Makna pada ayat: minuman keras
+  - Fungsi gramatikal: N – genitive masculine noun → Wine ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun → Wine ; اسم مجرور`
+  - Sumber: [QAC 5:91:10](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A91%3A10%29)
 
 ## Pertanyaan terbuka
 

@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وما أصابكم من - 42-30#Teks ayat|Ash-Shuraa 42:30]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/ولولا أن تصيبهم - 28-47#Teks ayat|Al-Qasas 28:47]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/إن تصبك حسنة - 9-50#Teks ayat|At-Tawbah 9:50]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-106#Teks ayat|Al-Ma'idah 5:106]]"
 cssclasses:
   - arabic-note
 ---
@@ -77,6 +78,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative feminine indefinite (form IV) active participle ; اسم مرفوع`
   - Sumber: [QAC 9:50:7](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A50%3A7%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-106#Teks ayat|Al-Ma'idah 5:106]]
+  - Bentuk ayat: `مُّصِيبَةُ`
+  - Makna pada ayat: bencana
+  - Fungsi gramatikal: N – nominative feminine (form IV) active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine (form IV) active participle ; اسم مرفوع`
+  - Sumber: [QAC 5:106:26](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A106%3A26%29)
 
 ## Pertanyaan terbuka
 
