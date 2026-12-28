@@ -56,6 +56,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/ولقد استهزئ برسل - 13-32#Teks ayat|Ar-Ra'd 13:32]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/ألم تر كيف - 14-24#Teks ayat|Ibrahim 14:24]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وسكنتم في مساكن - 14-45#Teks ayat|Ibrahim 14:45]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ثم جعلناكم خلائف - 10-14#Teks ayat|Yunus 10:14]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/قل هل من - 10-35#Teks ayat|Yunus 10:35]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/بل كذبوا بما - 10-39#Teks ayat|Yunus 10:39]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/فكذبوه فنجيناه ومن - 10-73#Teks ayat|Yunus 10:73]]"
 cssclasses:
   - arabic-note
 ---
@@ -452,6 +456,34 @@ cssclasses:
   - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
   - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
   - Sumber: [QAC 14:45:9](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A45%3A9%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ثم جعلناكم خلائف - 10-14#Teks ayat|Yunus 10:14]]
+  - Bentuk ayat: `كَيْفَ`
+  - Makna pada ayat: bagaimana
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 10:14:9](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A14%3A9%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/قل هل من - 10-35#Teks ayat|Yunus 10:35]]
+  - Bentuk ayat: `كَيْفَ`
+  - Makna pada ayat: bagaimana
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 10:35:28](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A35%3A28%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/بل كذبوا بما - 10-39#Teks ayat|Yunus 10:39]]
+  - Bentuk ayat: `كَيْفَ`
+  - Makna pada ayat: bagaimana
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 10:39:16](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A39%3A16%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/فكذبوه فنجيناه ومن - 10-73#Teks ayat|Yunus 10:73]]
+  - Bentuk ayat: `كَيْفَ`
+  - Makna pada ayat: bagaimana
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 10:73:14](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A73%3A14%29)
 
 ## Pertanyaan terbuka
 

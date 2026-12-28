@@ -13,6 +13,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/وإذا أذقنا الناس - 30-36#Teks ayat|Ar-Rum 30:36]]"
   - "[[03 Al-Quran/Ayat/020 Taha/فألقاها فإذا هي - 20-20#Teks ayat|Taha 20:20]]"
   - "[[03 Al-Quran/Ayat/020 Taha/قال بل ألقوا - 20-66#Teks ayat|Taha 20:66]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وإذا أذقنا الناس - 10-21#Teks ayat|Yunus 10:21]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/فلما أنجاهم إذا - 10-23#Teks ayat|Yunus 10:23]]"
 cssclasses:
   - arabic-note
 ---
@@ -101,6 +103,20 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; SUR – surprise particle ; الفاء استئنافية ; حرف فجاءة`
   - Sumber: [QAC 20:66:4](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A66%3A4%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وإذا أذقنا الناس - 10-21#Teks ayat|Yunus 10:21]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: tiba-tiba
+  - Fungsi gramatikal: SUR – surprise particle ; حرف فجاءة
+  - Morfologi QAC: `SUR – surprise particle ; حرف فجاءة`
+  - Sumber: [QAC 10:21:9](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A21%3A9%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/فلما أنجاهم إذا - 10-23#Teks ayat|Yunus 10:23]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: tiba-tiba
+  - Fungsi gramatikal: SUR – surprise particle ; حرف فجاءة
+  - Morfologi QAC: `SUR – surprise particle ; حرف فجاءة`
+  - Sumber: [QAC 10:23:3](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A23%3A3%29)
 
 ## Pertanyaan terbuka
 

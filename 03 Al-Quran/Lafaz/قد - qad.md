@@ -249,6 +249,19 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/ولقد همت به - 12-24#Teks ayat|Yusuf 12:24]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/وقال نسوة في - 12-30#Teks ayat|Yusuf 12:30]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/قالت فذلكن الذي - 12-32#Teks ayat|Yusuf 12:32]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/يعتذرون إليكم إذا - 9-94#Teks ayat|At-Tawbah 9:94]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/لقد تاب الله - 9-117#Teks ayat|At-Tawbah 9:117]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/لقد جاءكم رسول - 9-128#Teks ayat|At-Tawbah 9:128]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ولقد أهلكنا القرون - 10-13#Teks ayat|Yunus 10:13]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/قل لو شاء - 10-16#Teks ayat|Yunus 10:16]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ويوم يحشرهم كأن - 10-45#Teks ayat|Yunus 10:45]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/أثم إذا ما - 10-51#Teks ayat|Yunus 10:51]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/يا أيها الناس قد - 10-57#Teks ayat|Yunus 10:57]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/قال قد أجيبت - 10-89#Teks ayat|Yunus 10:89]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/آلآن وقد عصيت - 10-91#Teks ayat|Yunus 10:91]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ولقد بوأنا بني - 10-93#Teks ayat|Yunus 10:93]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/فإن كنت في - 10-94#Teks ayat|Yunus 10:94]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/قل يا أيها الناس - 10-108#Teks ayat|Yunus 10:108]]"
 cssclasses:
   - arabic-note
 ---
@@ -2341,6 +2354,110 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; CERT – particle of certainty ; الواو عاطفة ; اللام لام التوكيد ; حرف تحقيق`
   - Sumber: [QAC 12:32:6](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A32%3A6%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/يعتذرون إليكم إذا - 9-94#Teks ayat|At-Tawbah 9:94]]
+  - Bentuk ayat: `قَدْ`
+  - Makna pada ayat: sesungguhnya
+  - Fungsi gramatikal: CERT – particle of certainty ; حرف تحقيق
+  - Morfologi QAC: `CERT – particle of certainty ; حرف تحقيق`
+  - Sumber: [QAC 9:94:12](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A94%3A12%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/لقد تاب الله - 9-117#Teks ayat|At-Tawbah 9:117]]
+  - Bentuk ayat: `لَّقَد`
+  - Makna pada ayat: sesungguhnya
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; CERT – particle of certainty ; اللام لام التوكيد ; حرف تحقيق
+  - Imbuhan: `لَّ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; CERT – particle of certainty ; اللام لام التوكيد ; حرف تحقيق`
+  - Sumber: [QAC 9:117:1](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A117%3A1%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/لقد جاءكم رسول - 9-128#Teks ayat|At-Tawbah 9:128]]
+  - Bentuk ayat: `لَقَدْ`
+  - Makna pada ayat: sesungguhnya
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; CERT – particle of certainty ; اللام لام التوكيد ; حرف تحقيق
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; CERT – particle of certainty ; اللام لام التوكيد ; حرف تحقيق`
+  - Sumber: [QAC 9:128:1](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A128%3A1%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ولقد أهلكنا القرون - 10-13#Teks ayat|Yunus 10:13]]
+  - Bentuk ayat: `وَلَقَدْ`
+  - Makna pada ayat: dan sesungguhnya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; CERT – particle of certainty ; الواو عاطفة ; اللام لام التوكيد ; حرف تحقيق
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; CERT – particle of certainty ; الواو عاطفة ; اللام لام التوكيد ; حرف تحقيق`
+  - Sumber: [QAC 10:13:1](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A13%3A1%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/قل لو شاء - 10-16#Teks ayat|Yunus 10:16]]
+  - Bentuk ayat: `فَقَدْ`
+  - Makna pada ayat: maka sesungguhnya
+  - Fungsi gramatikal: REM – prefixed resumption particle ; CERT – particle of certainty ; الفاء استئنافية ; حرف تحقيق
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; CERT – particle of certainty ; الفاء استئنافية ; حرف تحقيق`
+  - Sumber: [QAC 10:16:11](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A16%3A11%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ويوم يحشرهم كأن - 10-45#Teks ayat|Yunus 10:45]]
+  - Bentuk ayat: `قَدْ`
+  - Makna pada ayat: sesungguhnya
+  - Fungsi gramatikal: CERT – particle of certainty ; حرف تحقيق
+  - Morfologi QAC: `CERT – particle of certainty ; حرف تحقيق`
+  - Sumber: [QAC 10:45:12](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A45%3A12%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/أثم إذا ما - 10-51#Teks ayat|Yunus 10:51]]
+  - Bentuk ayat: `وَقَدْ`
+  - Makna pada ayat: dan sungguh/padahal
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; CERT – particle of certainty ; الواو عاطفة ; حرف تحقيق
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; CERT – particle of certainty ; الواو عاطفة ; حرف تحقيق`
+  - Sumber: [QAC 10:51:8](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A51%3A8%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/يا أيها الناس قد - 10-57#Teks ayat|Yunus 10:57]]
+  - Bentuk ayat: `قَدْ`
+  - Makna pada ayat: sungguh
+  - Fungsi gramatikal: CERT – particle of certainty ; حرف تحقيق
+  - Morfologi QAC: `CERT – particle of certainty ; حرف تحقيق`
+  - Sumber: [QAC 10:57:3](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A57%3A3%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/قال قد أجيبت - 10-89#Teks ayat|Yunus 10:89]]
+  - Bentuk ayat: `قَدْ`
+  - Makna pada ayat: sesungguhnya
+  - Fungsi gramatikal: CERT – particle of certainty ; حرف تحقيق
+  - Morfologi QAC: `CERT – particle of certainty ; حرف تحقيق`
+  - Sumber: [QAC 10:89:2](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A89%3A2%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/آلآن وقد عصيت - 10-91#Teks ayat|Yunus 10:91]]
+  - Bentuk ayat: `وَقَدْ`
+  - Makna pada ayat: dan/padahal sesungguhnya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; CERT – particle of certainty ; الواو عاطفة ; حرف تحقيق
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; CERT – particle of certainty ; الواو عاطفة ; حرف تحقيق`
+  - Sumber: [QAC 10:91:2](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A91%3A2%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ولقد بوأنا بني - 10-93#Teks ayat|Yunus 10:93]]
+  - Bentuk ayat: `وَلَقَدْ`
+  - Makna pada ayat: dan sesungguhnya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; CERT – particle of certainty ; الواو عاطفة ; اللام لام التوكيد ; حرف تحقيق
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; CERT – particle of certainty ; الواو عاطفة ; اللام لام التوكيد ; حرف تحقيق`
+  - Sumber: [QAC 10:93:1](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A93%3A1%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/فإن كنت في - 10-94#Teks ayat|Yunus 10:94]]
+  - Bentuk ayat: `لَقَدْ`
+  - Makna pada ayat: sesungguhnya
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; CERT – particle of certainty ; اللام لام التوكيد ; حرف تحقيق
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; CERT – particle of certainty ; اللام لام التوكيد ; حرف تحقيق`
+  - Sumber: [QAC 10:94:14](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A94%3A14%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/قل يا أيها الناس - 10-108#Teks ayat|Yunus 10:108]]
+  - Bentuk ayat: `قَدْ`
+  - Makna pada ayat: sesungguhnya
+  - Fungsi gramatikal: CERT – particle of certainty ; حرف تحقيق
+  - Morfologi QAC: `CERT – particle of certainty ; حرف تحقيق`
+  - Sumber: [QAC 10:108:4](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A108%3A4%29)
 
 ## Pertanyaan terbuka
 

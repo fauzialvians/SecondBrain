@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ادعوهم لآبائهم هو - 33-5#Teks ayat|Al-Ahzab 33:5]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وجعلنا الليل والنهار - 17-12#Teks ayat|Al-Isra 17:12]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/فلما استيأسوا منه - 12-80#Teks ayat|Yusuf 12:80]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/هو الذي جعل - 10-5#Teks ayat|Yunus 10:5]]"
 cssclasses:
   - arabic-note
 ---
@@ -87,6 +88,14 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 12:80:9](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A80%3A9%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/هو الذي جعل - 10-5#Teks ayat|Yunus 10:5]]
+  - Bentuk ayat: `لِتَعْلَمُوا`
+  - Makna pada ayat: agar kamu mengetahui
+  - Fungsi gramatikal: PRP – prefixed particle of purpose lām ; V – 2nd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; اللام لام التعليل ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `لِ` (segmen QAC PRP), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 2nd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; اللام لام التعليل ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 10:5:10](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A5%3A10%29)
 
 ## Pertanyaan terbuka
 

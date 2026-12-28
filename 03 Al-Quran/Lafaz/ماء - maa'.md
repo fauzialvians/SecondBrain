@@ -55,6 +55,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/وهو الذي خلق - 11-7#Teks ayat|Hud 11:7]]"
   - "[[03 Al-Quran/Ayat/011 Hud/قال سآوي إلى - 11-43#Teks ayat|Hud 11:43]]"
   - "[[03 Al-Quran/Ayat/011 Hud/وقيل يا أرض ابلعي - 11-44#Teks ayat|Hud 11:44]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/إنما مثل الحياة - 10-24#Teks ayat|Yunus 10:24]]"
 cssclasses:
   - arabic-note
 ---
@@ -515,6 +516,15 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 11:44:8](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A44%3A8%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/إنما مثل الحياة - 10-24#Teks ayat|Yunus 10:24]]
+  - Bentuk ayat: `كَمَاءٍ`
+  - Makna pada ayat: seperti air
+  - Fungsi gramatikal: P – prefixed preposition ka ; N – genitive masculine indefinite noun ; جار ومجرور
+  - Imbuhan: `كَ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition ka ; N – genitive masculine indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 10:24:5](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A24%3A5%29)
 
 ## Pertanyaan terbuka
 

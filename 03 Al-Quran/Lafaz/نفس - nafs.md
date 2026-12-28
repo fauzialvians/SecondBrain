@@ -85,6 +85,13 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/وقال نسوة في - 12-30#Teks ayat|Yusuf 12:30]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/قالت فذلكن الذي - 12-32#Teks ayat|Yusuf 12:32]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/قال ما خطبكن - 12-51#Teks ayat|Yusuf 12:51]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ما كان لأهل - 9-120#Teks ayat|At-Tawbah 9:120]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وإذا تتلى عليهم - 10-15#Teks ayat|Yunus 10:15]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/هنالك تبلو كل - 10-30#Teks ayat|Yunus 10:30]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/قل لا أملك - 10-49#Teks ayat|Yunus 10:49]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ولو أن لكل - 10-54#Teks ayat|Yunus 10:54]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وما كان لنفس - 10-100#Teks ayat|Yunus 10:100]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/قل يا أيها الناس - 10-108#Teks ayat|Yunus 10:108]]"
 cssclasses:
   - arabic-note
 ---
@@ -852,6 +859,67 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive feminine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 12:51:26](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A51%3A26%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ما كان لأهل - 9-120#Teks ayat|At-Tawbah 9:120]]
+  - Bentuk ayat: `نَّفْسِهِ ۚ`
+  - Makna pada ayat: dirinya (Rasul)
+  - Fungsi gramatikal: N – genitive feminine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 9:120:18](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A120%3A18%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وإذا تتلى عليهم - 10-15#Teks ayat|Yunus 10:15]]
+  - Bentuk ayat: `نَفْسِي ۖ`
+  - Makna pada ayat: diriku sendiri
+  - Fungsi gramatikal: N – nominative feminine singular noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative feminine singular noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 10:15:25](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A15%3A25%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/هنالك تبلو كل - 10-30#Teks ayat|Yunus 10:30]]
+  - Bentuk ayat: `نَفْسٍ`
+  - Makna pada ayat: diri/jiwa
+  - Fungsi gramatikal: N – genitive feminine singular indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine singular indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 10:30:4](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A30%3A4%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/قل لا أملك - 10-49#Teks ayat|Yunus 10:49]]
+  - Bentuk ayat: `لِنَفْسِي`
+  - Makna pada ayat: bagi diriku
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive feminine singular noun ; PRON – 1st person singular possessive pronoun ; جار ومجرور والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `لِ` (huruf jar prefiks), `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive feminine singular noun ; PRON – 1st person singular possessive pronoun ; جار ومجرور والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 10:49:4](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A49%3A4%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ولو أن لكل - 10-54#Teks ayat|Yunus 10:54]]
+  - Bentuk ayat: `نَفْسٍ`
+  - Makna pada ayat: diri
+  - Fungsi gramatikal: N – genitive feminine singular indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine singular indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 10:54:4](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A54%3A4%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وما كان لنفس - 10-100#Teks ayat|Yunus 10:100]]
+  - Bentuk ayat: `لِنَفْسٍ`
+  - Makna pada ayat: bagi seseorang
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive feminine singular indefinite noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive feminine singular indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 10:100:3](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A100%3A3%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/قل يا أيها الناس - 10-108#Teks ayat|Yunus 10:108]]
+  - Bentuk ayat: `لِنَفْسِهِ ۖ`
+  - Makna pada ayat: bagi dirinya sendiri
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive feminine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `لِ` (huruf jar prefiks), `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive feminine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 10:108:13](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A108%3A13%29)
 
 ## Pertanyaan terbuka
 

@@ -64,6 +64,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وما أرسلنا من - 14-4#Teks ayat|Ibrahim 14:4]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/قالت لهم رسلهم - 14-11#Teks ayat|Ibrahim 14:11]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/يثبت الله الذين - 14-27#Teks ayat|Ibrahim 14:27]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/والله يدعو إلى - 10-25#Teks ayat|Yunus 10:25]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وإن يمسسك الله - 10-107#Teks ayat|Yunus 10:107]]"
 cssclasses:
   - arabic-note
 ---
@@ -574,6 +576,20 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 14:27:18](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A27%3A18%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/والله يدعو إلى - 10-25#Teks ayat|Yunus 10:25]]
+  - Bentuk ayat: `يَشَاءُ`
+  - Makna pada ayat: Dia kehendaki
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 10:25:8](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A25%3A8%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وإن يمسسك الله - 10-107#Teks ayat|Yunus 10:107]]
+  - Bentuk ayat: `يَشَاءُ`
+  - Makna pada ayat: Dia kehendaki
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 10:107:19](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A107%3A19%29)
 
 ## Pertanyaan terbuka
 

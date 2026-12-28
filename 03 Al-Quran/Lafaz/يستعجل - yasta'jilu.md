@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "minta disegerakan"
 occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/يستعجل بها الذين - 42-18#Teks ayat|Ash-Shuraa 42:18]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/قل أرأيتم إن - 10-50#Teks ayat|Yunus 10:50]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form X) imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular (form X) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 42:18:1](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A18%3A1%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/قل أرأيتم إن - 10-50#Teks ayat|Yunus 10:50]]
+  - Bentuk ayat: `يَسْتَعْجِلُ`
+  - Makna pada ayat: minta disegerakan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form X) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form X) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 10:50:10](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A50%3A10%29)
 
 ## Pertanyaan terbuka
 

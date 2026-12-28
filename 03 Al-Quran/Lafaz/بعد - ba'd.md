@@ -101,6 +101,15 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/وقال الذي نجا - 12-45#Teks ayat|Yusuf 12:45]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/ثم يأتي من - 12-48#Teks ayat|Yusuf 12:48]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/ثم يأتي من - 12-49#Teks ayat|Yusuf 12:49]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ما كان للنبي - 9-113#Teks ayat|At-Tawbah 9:113]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وما كان الله - 9-115#Teks ayat|At-Tawbah 9:115]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/لقد تاب الله - 9-117#Teks ayat|At-Tawbah 9:117]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/إن ربكم الله - 10-3#Teks ayat|Yunus 10:3]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ثم جعلناكم خلائف - 10-14#Teks ayat|Yunus 10:14]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وإذا أذقنا الناس - 10-21#Teks ayat|Yunus 10:21]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/فذلكم الله ربكم - 10-32#Teks ayat|Yunus 10:32]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ثم بعثنا من - 10-74#Teks ayat|Yunus 10:74]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ثم بعثنا من - 10-75#Teks ayat|Yunus 10:75]]"
 cssclasses:
   - arabic-note
 ---
@@ -900,6 +909,75 @@ cssclasses:
   - Fungsi gramatikal: N – genitive noun ; اسم مجرور
   - Morfologi QAC: `N – genitive noun ; اسم مجرور`
   - Sumber: [QAC 12:49:4](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A49%3A4%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ما كان للنبي - 9-113#Teks ayat|At-Tawbah 9:113]]
+  - Bentuk ayat: `بَعْدِ`
+  - Makna pada ayat: sesudah
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 9:113:14](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A113%3A14%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وما كان الله - 9-115#Teks ayat|At-Tawbah 9:115]]
+  - Bentuk ayat: `بَعْدَ`
+  - Makna pada ayat: sesudah
+  - Fungsi gramatikal: T – accusative time adverb ; ظرف زمان منصوب
+  - Morfologi QAC: `T – accusative time adverb ; ظرف زمان منصوب`
+  - Sumber: [QAC 9:115:6](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A115%3A6%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/لقد تاب الله - 9-117#Teks ayat|At-Tawbah 9:117]]
+  - Bentuk ayat: `بَعْدِ`
+  - Makna pada ayat: sesudah
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 9:117:14](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A117%3A14%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/إن ربكم الله - 10-3#Teks ayat|Yunus 10:3]]
+  - Bentuk ayat: `بَعْدِ`
+  - Makna pada ayat: sesudah
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 10:3:22](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A3%3A22%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ثم جعلناكم خلائف - 10-14#Teks ayat|Yunus 10:14]]
+  - Bentuk ayat: `بَعْدِهِمْ`
+  - Makna pada ayat: sesudah mereka
+  - Fungsi gramatikal: N – genitive noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 10:14:7](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A14%3A7%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وإذا أذقنا الناس - 10-21#Teks ayat|Yunus 10:21]]
+  - Bentuk ayat: `بَعْدِ`
+  - Makna pada ayat: sesudah
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 10:21:6](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A21%3A6%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/فذلكم الله ربكم - 10-32#Teks ayat|Yunus 10:32]]
+  - Bentuk ayat: `بَعْدَ`
+  - Makna pada ayat: sesudah
+  - Fungsi gramatikal: T – accusative time adverb ; ظرف زمان منصوب
+  - Morfologi QAC: `T – accusative time adverb ; ظرف زمان منصوب`
+  - Sumber: [QAC 10:32:6](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A32%3A6%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ثم بعثنا من - 10-74#Teks ayat|Yunus 10:74]]
+  - Bentuk ayat: `بَعْدِهِ`
+  - Makna pada ayat: sesudahnya
+  - Fungsi gramatikal: N – genitive noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 10:74:4](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A74%3A4%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ثم بعثنا من - 10-75#Teks ayat|Yunus 10:75]]
+  - Bentuk ayat: `بَعْدِهِم`
+  - Makna pada ayat: sesudah mereka
+  - Fungsi gramatikal: N – genitive noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 10:75:4](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A75%3A4%29)
 
 ## Pertanyaan terbuka
 

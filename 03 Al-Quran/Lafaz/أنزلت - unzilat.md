@@ -7,6 +7,8 @@ meaning: "diturunkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/047 Muhammad/ويقول الذين آمنوا - 47-20#Teks ayat|Muhammad 47:20]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/ولا يصدنك عن - 28-87#Teks ayat|Al-Qasas 28:87]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وإذا ما أنزلت - 9-124#Teks ayat|At-Tawbah 9:124]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وإذا ما أنزلت - 9-127#Teks ayat|At-Tawbah 9:127]]"
 cssclasses:
   - arabic-note
 ---
@@ -47,6 +49,20 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person feminine singular (form IV) passive perfect verb ; فعل ماض مبني للمجهول
   - Morfologi QAC: `V – 3rd person feminine singular (form IV) passive perfect verb ; فعل ماض مبني للمجهول`
   - Sumber: [QAC 28:87:8](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A87%3A8%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وإذا ما أنزلت - 9-124#Teks ayat|At-Tawbah 9:124]]
+  - Bentuk ayat: `أُنزِلَتْ`
+  - Makna pada ayat: diturunkan
+  - Fungsi gramatikal: V – 3rd person feminine singular (form IV) passive perfect verb ; فعل ماض مبني للمجهول
+  - Morfologi QAC: `V – 3rd person feminine singular (form IV) passive perfect verb ; فعل ماض مبني للمجهول`
+  - Sumber: [QAC 9:124:3](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A124%3A3%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وإذا ما أنزلت - 9-127#Teks ayat|At-Tawbah 9:127]]
+  - Bentuk ayat: `أُنزِلَتْ`
+  - Makna pada ayat: diturunkan
+  - Fungsi gramatikal: V – 3rd person feminine singular (form IV) passive perfect verb ; فعل ماض مبني للمجهول
+  - Morfologi QAC: `V – 3rd person feminine singular (form IV) passive perfect verb ; فعل ماض مبني للمجهول`
+  - Sumber: [QAC 9:127:3](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A127%3A3%29)
 
 ## Pertanyaan terbuka
 

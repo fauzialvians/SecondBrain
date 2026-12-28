@@ -53,6 +53,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/فلعلك تارك بعض - 11-12#Teks ayat|Hud 11:12]]"
   - "[[03 Al-Quran/Ayat/011 Hud/إن نقول إلا - 11-54#Teks ayat|Hud 11:54]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/قال قائل منهم - 12-10#Teks ayat|Yusuf 12:10]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وإذا ما أنزلت - 9-127#Teks ayat|At-Tawbah 9:127]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وإما نرينك بعض - 10-46#Teks ayat|Yunus 10:46]]"
 cssclasses:
   - arabic-note
 ---
@@ -795,6 +797,30 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 12:10:12](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A10%3A12%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وإذا ما أنزلت - 9-127#Teks ayat|At-Tawbah 9:127]]
+  - Bentuk ayat: `بَعْضُهُمْ`
+  - Makna pada ayat: sebagian mereka
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 9:127:6](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A127%3A6%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وإذا ما أنزلت - 9-127#Teks ayat|At-Tawbah 9:127]]
+  - Bentuk ayat: `بَعْضٍ`
+  - Makna pada ayat: sebagian lainnya
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 9:127:8](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A127%3A8%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وإما نرينك بعض - 10-46#Teks ayat|Yunus 10:46]]
+  - Bentuk ayat: `بَعْضَ`
+  - Makna pada ayat: sebagian (Kemenag; gloss Quran.com pada token ini tidak sesuai)
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 10:46:3](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A46%3A3%29)
 
 ## Pertanyaan terbuka
 

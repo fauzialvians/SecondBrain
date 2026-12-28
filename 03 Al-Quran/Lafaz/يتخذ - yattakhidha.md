@@ -13,6 +13,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/019 Maryam/ما كان لله - 19-35#Teks ayat|Maryam 19:35]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/وما ينبغي للرحمن - 19-92#Teks ayat|Maryam 19:92]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وقل الحمد لله - 17-111#Teks ayat|Al-Isra 17:111]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ومن الأعراب من - 9-98#Teks ayat|At-Tawbah 9:98]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ومن الأعراب من - 9-99#Teks ayat|At-Tawbah 9:99]]"
 cssclasses:
   - arabic-note
 ---
@@ -98,6 +100,21 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form VIII) imperfect verb, jussive mood ; فعل مضارع مجزوم
   - Morfologi QAC: `V – 3rd person masculine singular (form VIII) imperfect verb, jussive mood ; فعل مضارع مجزوم`
   - Sumber: [QAC 17:111:6](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A111%3A6%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ومن الأعراب من - 9-98#Teks ayat|At-Tawbah 9:98]]
+  - Bentuk ayat: `يَتَّخِذُ`
+  - Makna pada ayat: mengambil/memandang
+  - Fungsi gramatikal: V – 3rd person masculine singular (form VIII) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form VIII) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 9:98:4](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A98%3A4%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ومن الأعراب من - 9-99#Teks ayat|At-Tawbah 9:99]]
+  - Bentuk ayat: `وَيَتَّخِذُ`
+  - Makna pada ayat: dan ia mengambil/memandang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form VIII) imperfect verb ; الواو عاطفة ; فعل مضارع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form VIII) imperfect verb ; الواو عاطفة ; فعل مضارع`
+  - Sumber: [QAC 9:99:8](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A99%3A8%29)
 
 ## Pertanyaan terbuka
 

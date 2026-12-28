@@ -20,6 +20,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/ولئن شئنا لنذهبن - 17-86#Teks ayat|Al-Isra 17:86]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/قال لن أرسله - 12-66#Teks ayat|Yusuf 12:66]]"
   - "[[03 Al-Quran/Ayat/011 Hud/فلعلك تارك بعض - 11-12#Teks ayat|Hud 11:12]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/قل يا أيها الناس - 10-108#Teks ayat|Yunus 10:108]]"
 cssclasses:
   - arabic-note
 ---
@@ -169,6 +170,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 11:12:27](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A12%3A27%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/قل يا أيها الناس - 10-108#Teks ayat|Yunus 10:108]]
+  - Bentuk ayat: `بِوَكِيلٍ`
+  - Makna pada ayat: penjaga
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 10:108:22](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A108%3A22%29)
 
 ## Pertanyaan terbuka
 

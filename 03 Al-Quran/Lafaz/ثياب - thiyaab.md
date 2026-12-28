@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/والقواعد من النساء - 24-60#Teks ayat|An-Nur 24:60]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/هذان خصمان اختصموا - 22-19#Teks ayat|Al-Hajj 22:19]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/أولئك لهم جنات - 18-31#Teks ayat|Al-Kahf 18:31]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ألا إنهم يثنون - 11-5#Teks ayat|Hud 11:5]]"
 cssclasses:
   - arabic-note
 ---
@@ -98,6 +99,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine plural indefinite noun ; اسم منصوب`
   - Sumber: [QAC 18:31:16](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A31%3A16%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ألا إنهم يثنون - 11-5#Teks ayat|Hud 11:5]]
+  - Bentuk ayat: `ثِيَابَهُمْ`
+  - Makna pada ayat: pakaian mereka
+  - Fungsi gramatikal: N – accusative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 11:5:10](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A5%3A10%29)
 
 ## Pertanyaan terbuka
 

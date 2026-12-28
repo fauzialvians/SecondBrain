@@ -7,6 +7,7 @@ meaning: "kamu telah berbuat"
 occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وفعلت فعلتك التي - 26-19#Teks ayat|Ash-Shu'ara 26:19]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قالوا أأنت فعلت - 21-62#Teks ayat|Al-Anbiya 21:62]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ولا تدع من - 10-106#Teks ayat|Yunus 10:106]]"
 cssclasses:
   - arabic-note
 ---
@@ -57,6 +58,14 @@ cssclasses:
   - Imbuhan: `تَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 21:62:3](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A62%3A3%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ولا تدع من - 10-106#Teks ayat|Yunus 10:106]]
+  - Bentuk ayat: `فَعَلْتَ`
+  - Makna pada ayat: kamu berbuat
+  - Fungsi gramatikal: V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل
+  - Imbuhan: `تَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 10:106:12](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A106%3A12%29)
 
 ## Pertanyaan terbuka
 

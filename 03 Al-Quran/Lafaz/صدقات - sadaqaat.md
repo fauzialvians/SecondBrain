@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "bersedekah"
 occurrences:
   - "[[03 Al-Quran/Ayat/058 Al-Mujadila/أأشفقتم أن تقدموا - 58-13#Teks ayat|Al-Mujadila 58:13]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ألم يعلموا أن - 9-104#Teks ayat|At-Tawbah 9:104]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative feminine plural indefinite noun ; اسم منصوب`
   - Sumber: [QAC 58:13:7](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A13%3A7%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ألم يعلموا أن - 9-104#Teks ayat|At-Tawbah 9:104]]
+  - Bentuk ayat: `الصَّدَقَاتِ`
+  - Makna pada ayat: sedekah
+  - Fungsi gramatikal: N – genitive feminine plural noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
+  - Sumber: [QAC 9:104:11](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A104%3A11%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "penyesalan"
 occurrences:
   - "[[03 Al-Quran/Ayat/034 Saba/وقال الذين استضعفوا - 34-33#Teks ayat|Saba 34:33]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ولو أن لكل - 10-54#Teks ayat|Yunus 10:54]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
   - Sumber: [QAC 34:33:19](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A33%3A19%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ولو أن لكل - 10-54#Teks ayat|Yunus 10:54]]
+  - Bentuk ayat: `النَّدَامَةَ`
+  - Makna pada ayat: penyesalan
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 10:54:12](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A54%3A12%29)
 
 ## Pertanyaan terbuka
 

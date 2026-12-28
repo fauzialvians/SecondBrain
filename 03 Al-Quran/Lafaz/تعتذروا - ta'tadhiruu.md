@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kamu mengemukakan uzur"
 occurrences:
   - "[[03 Al-Quran/Ayat/066 At-Tahrim/يا أيها الذين كفروا - 66-7#Teks ayat|At-Tahrim 66:7]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/يعتذرون إليكم إذا - 9-94#Teks ayat|At-Tawbah 9:94]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `وا۟` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural (form VIII) imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 66:7:5](https://corpus.quran.com/wordmorphology.jsp?location=%2866%3A7%3A5%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/يعتذرون إليكم إذا - 9-94#Teks ayat|At-Tawbah 9:94]]
+  - Bentuk ayat: `تَعْتَذِرُوا`
+  - Makna pada ayat: kamu mengemukakan 'udzur
+  - Fungsi gramatikal: V – 2nd person masculine plural (form VIII) imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural (form VIII) imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 9:94:8](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A94%3A8%29)
 
 ## Pertanyaan terbuka
 

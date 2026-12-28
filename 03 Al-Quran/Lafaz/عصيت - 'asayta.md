@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kamu mendurhakai"
 occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/ألا تتبعن أفعصيت - 20-93#Teks ayat|Taha 20:93]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/آلآن وقد عصيت - 10-91#Teks ayat|Yunus 10:91]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `أَ` (segmen QAC INTG), `فَ` (segmen QAC SUP), `تَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; الهمزة همزة استفهام ; الفاء زائدة ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 20:93:3](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A93%3A3%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/آلآن وقد عصيت - 10-91#Teks ayat|Yunus 10:91]]
+  - Bentuk ayat: `عَصَيْتَ`
+  - Makna pada ayat: kamu telah durhaka
+  - Fungsi gramatikal: V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل
+  - Imbuhan: `تَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 10:91:3](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A91%3A3%29)
 
 ## Pertanyaan terbuka
 

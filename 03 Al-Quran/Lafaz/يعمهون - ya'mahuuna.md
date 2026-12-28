@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/إن الذين لا - 27-4#Teks ayat|An-Naml 27:4]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ولو رحمناهم وكشفنا - 23-75#Teks ayat|Al-Mu'minun 23:75]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/لعمرك إنهم لفي - 15-72#Teks ayat|Al-Hijr 15:72]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ولو يعجل الله - 10-11#Teks ayat|Yunus 10:11]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 15:72:5](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A72%3A5%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ولو يعجل الله - 10-11#Teks ayat|Yunus 10:11]]
+  - Bentuk ayat: `يَعْمَهُونَ`
+  - Makna pada ayat: mereka bingung
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 10:11:18](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A11%3A18%29)
 
 ## Pertanyaan terbuka
 

@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي إنا - 33-50#Teks ayat|Al-Ahzab 33:50]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ترجي من تشاء - 33-51#Teks ayat|Al-Ahzab 33:51]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/رب قد آتيتني - 12-101#Teks ayat|Yusuf 12:101]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وقال موسى ربنا - 10-88#Teks ayat|Yunus 10:88]]"
 cssclasses:
   - arabic-note
 ---
@@ -60,6 +61,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 2nd person masculine singular (form IV) perfect verb ; PRON – subject pronoun ; PRON – 1st person singular object pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل والياء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 12:101:3](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A101%3A3%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وقال موسى ربنا - 10-88#Teks ayat|Yunus 10:88]]
+  - Bentuk ayat: `آتَيْتَ`
+  - Makna pada ayat: telah Engkau datangkan/berikan
+  - Fungsi gramatikal: V – 2nd person masculine singular (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل
+  - Imbuhan: `تَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine singular (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 10:88:5](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A88%3A5%29)
 
 ## Pertanyaan terbuka
 

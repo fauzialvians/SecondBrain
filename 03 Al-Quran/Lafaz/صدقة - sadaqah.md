@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "bersedekahlah"
 occurrences:
   - "[[03 Al-Quran/Ayat/058 Al-Mujadila/يا أيها الذين آمنوا - 58-12#Teks ayat|Al-Mujadila 58:12]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/خذ من أموالهم - 9-103#Teks ayat|At-Tawbah 9:103]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 58:12:11](https://corpus.quran.com/wordmorphology.jsp?location=%2858%3A12%3A11%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/خذ من أموالهم - 9-103#Teks ayat|At-Tawbah 9:103]]
+  - Bentuk ayat: `صَدَقَةً`
+  - Makna pada ayat: sedekah
+  - Fungsi gramatikal: N – accusative feminine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 9:103:4](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A103%3A4%29)
 
 ## Pertanyaan terbuka
 

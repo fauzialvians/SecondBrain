@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/يدعو لمن ضره - 22-13#Teks ayat|Al-Hajj 22:13]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/يوم يدعوكم فتستجيبون - 17-52#Teks ayat|Al-Isra 17:52]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/قالت رسلهم أفي - 14-10#Teks ayat|Ibrahim 14:10]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/والله يدعو إلى - 10-25#Teks ayat|Yunus 10:25]]"
 cssclasses:
   - arabic-note
 ---
@@ -140,6 +141,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 14:10:9](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A10%3A9%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/والله يدعو إلى - 10-25#Teks ayat|Yunus 10:25]]
+  - Bentuk ayat: `يَدْعُو`
+  - Makna pada ayat: Dia menyeru
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 10:25:2](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A25%3A2%29)
 
 ## Pertanyaan terbuka
 

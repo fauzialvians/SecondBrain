@@ -6,6 +6,8 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "tunggulah"
 occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/وانتظروا إنا منتظرون - 11-122#Teks ayat|Hud 11:122]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ويقولون لولا أنزل - 10-20#Teks ayat|Yunus 10:20]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/فهل ينتظرون إلا - 10-102#Teks ayat|Yunus 10:102]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +42,22 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 11:122:1](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A122%3A1%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ويقولون لولا أنزل - 10-20#Teks ayat|Yunus 10:20]]
+  - Bentuk ayat: `فَانتَظِرُوا`
+  - Makna pada ayat: maka tunggulah olehmu
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `فَ` (segmen QAC REM), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 10:20:12](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A20%3A12%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/فهل ينتظرون إلا - 10-102#Teks ayat|Yunus 10:102]]
+  - Bentuk ayat: `فَانتَظِرُوا`
+  - Makna pada ayat: maka tunggulah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `فَ` (segmen QAC REM), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 10:102:11](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A102%3A11%29)
 
 ## Pertanyaan terbuka
 

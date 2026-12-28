@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/الله يتوفى الأنفس - 39-42#Teks ayat|Az-Zumar 39:42]]"
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/قل يتوفاكم ملك - 32-11#Teks ayat|As-Sajdah 32:11]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/والله خلقكم ثم - 16-70#Teks ayat|An-Nahl 16:70]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/قل يا أيها الناس - 10-104#Teks ayat|Yunus 10:104]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular (form V) imperfect verb, subjunctive mood ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع منصوب والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 16:70:4](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A70%3A4%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/قل يا أيها الناس - 10-104#Teks ayat|Yunus 10:104]]
+  - Bentuk ayat: `يَتَوَفَّاكُمْ ۖ`
+  - Makna pada ayat: Dia mewafatkan kamu
+  - Fungsi gramatikal: V – 3rd person masculine singular (form V) imperfect verb, subjunctive mood ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع منصوب والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular (form V) imperfect verb, subjunctive mood ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع منصوب والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 10:104:21](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A104%3A21%29)
 
 ## Pertanyaan terbuka
 

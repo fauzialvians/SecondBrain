@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/قال إني ليحزنني - 12-13#Teks ayat|Yusuf 12:13]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/وقال الملك إني - 12-43#Teks ayat|Yusuf 12:43]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/يوسف أيها الصديق - 12-46#Teks ayat|Yusuf 12:46]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/إنما مثل الحياة - 10-24#Teks ayat|Yunus 10:24]]"
 cssclasses:
   - arabic-note
 ---
@@ -104,6 +105,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; PRON – 3rd person feminine plural object pronoun ; فعل مضارع و«هن» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 12:46:9](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A46%3A9%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/إنما مثل الحياة - 10-24#Teks ayat|Yunus 10:24]]
+  - Bentuk ayat: `يَأْكُلُ`
+  - Makna pada ayat: memakan
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 10:24:14](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A24%3A14%29)
 
 ## Pertanyaan terbuka
 

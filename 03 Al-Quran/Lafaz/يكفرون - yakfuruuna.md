@@ -11,6 +11,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/019 Maryam/كلا سيكفرون بعبادتهم - 19-82#Teks ayat|Maryam 19:82]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/والله جعل لكم - 16-72#Teks ayat|An-Nahl 16:72]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/كذلك أرسلناك في - 13-30#Teks ayat|Ar-Ra'd 13:30]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/إليه مرجعكم جميعا - 10-4#Teks ayat|Yunus 10:4]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/متاع في الدنيا - 10-70#Teks ayat|Yunus 10:70]]"
 cssclasses:
   - arabic-note
 ---
@@ -85,6 +87,22 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 13:30:16](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A30%3A16%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/إليه مرجعكم جميعا - 10-4#Teks ayat|Yunus 10:4]]
+  - Bentuk ayat: `يَكْفُرُونَ`
+  - Makna pada ayat: mereka kafir
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 10:4:28](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A4%3A28%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/متاع في الدنيا - 10-70#Teks ayat|Yunus 10:70]]
+  - Bentuk ayat: `يَكْفُرُونَ`
+  - Makna pada ayat: mereka kafir
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 10:70:13](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A70%3A13%29)
 
 ## Pertanyaan terbuka
 

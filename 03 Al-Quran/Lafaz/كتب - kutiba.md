@@ -6,6 +6,8 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "telah ditetapkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/كتب عليه أنه - 22-4#Teks ayat|Al-Hajj 22:4]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ما كان لأهل - 9-120#Teks ayat|At-Tawbah 9:120]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ولا ينفقون نفقة - 9-121#Teks ayat|At-Tawbah 9:121]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +41,20 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular passive perfect verb ; فعل ماض مبني للمجهول
   - Morfologi QAC: `V – 3rd person masculine singular passive perfect verb ; فعل ماض مبني للمجهول`
   - Sumber: [QAC 22:4:1](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A4%3A1%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ما كان لأهل - 9-120#Teks ayat|At-Tawbah 9:120]]
+  - Bentuk ayat: `كُتِبَ`
+  - Makna pada ayat: ditulis
+  - Fungsi gramatikal: V – 3rd person masculine singular passive perfect verb ; فعل ماض مبني للمجهول
+  - Morfologi QAC: `V – 3rd person masculine singular passive perfect verb ; فعل ماض مبني للمجهول`
+  - Sumber: [QAC 9:120:42](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A120%3A42%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ولا ينفقون نفقة - 9-121#Teks ayat|At-Tawbah 9:121]]
+  - Bentuk ayat: `كُتِبَ`
+  - Makna pada ayat: dituliskan
+  - Fungsi gramatikal: V – 3rd person masculine singular passive perfect verb ; فعل ماض مبني للمجهول
+  - Morfologi QAC: `V – 3rd person masculine singular passive perfect verb ; فعل ماض مبني للمجهول`
+  - Sumber: [QAC 9:121:11](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A121%3A11%29)
 
 ## Pertanyaan terbuka
 

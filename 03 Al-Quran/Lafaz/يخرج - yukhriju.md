@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/ألم تر أن - 39-21#Teks ayat|Az-Zumar 39:21]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/يخرج الحي من - 30-19#Teks ayat|Ar-Rum 30:19]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/ألا يسجدوا لله - 27-25#Teks ayat|An-Naml 27:25]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/قل من يرزقكم - 10-31#Teks ayat|Yunus 10:31]]"
 cssclasses:
   - arabic-note
 ---
@@ -93,6 +94,21 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 27:25:5](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A25%3A5%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/قل من يرزقكم - 10-31#Teks ayat|Yunus 10:31]]
+  - Bentuk ayat: `يُخْرِجُ`
+  - Makna pada ayat: mengeluarkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 10:31:12](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A31%3A12%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/قل من يرزقكم - 10-31#Teks ayat|Yunus 10:31]]
+  - Bentuk ayat: `وَيُخْرِجُ`
+  - Makna pada ayat: dan mengeluarkan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form IV) imperfect verb ; الواو عاطفة ; فعل مضارع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form IV) imperfect verb ; الواو عاطفة ; فعل مضارع`
+  - Sumber: [QAC 10:31:16](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A31%3A16%29)
 
 ## Pertanyaan terbuka
 

@@ -33,6 +33,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/شاكرا لأنعمه اجتباه - 16-121#Teks ayat|An-Nahl 16:121]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/الر كتاب أنزلناه - 14-1#Teks ayat|Ibrahim 14:1]]"
   - "[[03 Al-Quran/Ayat/011 Hud/إني توكلت على - 11-56#Teks ayat|Hud 11:56]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/والله يدعو إلى - 10-25#Teks ayat|Yunus 10:25]]"
 cssclasses:
   - arabic-note
 ---
@@ -279,6 +280,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 11:56:17](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A56%3A17%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/والله يدعو إلى - 10-25#Teks ayat|Yunus 10:25]]
+  - Bentuk ayat: `صِرَاطٍ`
+  - Makna pada ayat: jalan
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 10:25:10](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A25%3A10%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kamu membacakan"
 occurrences:
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/كذلك أرسلناك في - 13-30#Teks ayat|Ar-Ra'd 13:30]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وما تكون في - 10-61#Teks ayat|Yunus 10:61]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,13 @@ cssclasses:
   - Imbuhan: `لِّ` (segmen QAC PRP)
   - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 2nd person masculine singular imperfect verb, subjunctive mood ; اللام لام التعليل ; فعل مضارع منصوب`
   - Sumber: [QAC 13:30:10](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A30%3A10%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وما تكون في - 10-61#Teks ayat|Yunus 10:61]]
+  - Bentuk ayat: `تَتْلُو`
+  - Makna pada ayat: kamu membaca
+  - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 2nd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 10:61:6](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A61%3A6%29)
 
 ## Pertanyaan terbuka
 

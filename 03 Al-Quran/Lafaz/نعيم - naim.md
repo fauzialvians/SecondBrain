@@ -19,6 +19,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/031 Luqman/إن الذين آمنوا - 31-8#Teks ayat|Luqman 31:8]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/واجعلني من ورثة - 26-85#Teks ayat|Ash-Shu'ara 26:85]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/الملك يومئذ لله - 22-56#Teks ayat|Al-Hajj 22:56]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/إن الذين آمنوا - 10-9#Teks ayat|Yunus 10:9]]"
 cssclasses:
   - arabic-note
 ---
@@ -161,6 +162,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 22:56:12](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A56%3A12%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/إن الذين آمنوا - 10-9#Teks ayat|Yunus 10:9]]
+  - Bentuk ayat: `النَّعِيمِ`
+  - Makna pada ayat: kenikmatan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 10:9:15](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A9%3A15%29)
 
 ## Pertanyaan terbuka
 

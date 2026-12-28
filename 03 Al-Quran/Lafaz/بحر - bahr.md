@@ -27,6 +27,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال أرأيت إذ - 18-63#Teks ayat|Al-Kahf 18:63]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وهو الذي سخر - 16-14#Teks ayat|An-Nahl 16:14]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/الله الذي خلق - 14-32#Teks ayat|Ibrahim 14:32]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/هو الذي يسيركم - 10-22#Teks ayat|Yunus 10:22]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وجاوزنا ببني إسرائيل - 10-90#Teks ayat|Yunus 10:90]]"
 cssclasses:
   - arabic-note
 ---
@@ -238,6 +240,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 14:32:21](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A32%3A21%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/هو الذي يسيركم - 10-22#Teks ayat|Yunus 10:22]]
+  - Bentuk ayat: `وَالْبَحْرِ ۖ`
+  - Makna pada ayat: dan lautan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 10:22:6](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A22%3A6%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وجاوزنا ببني إسرائيل - 10-90#Teks ayat|Yunus 10:90]]
+  - Bentuk ayat: `الْبَحْرَ`
+  - Makna pada ayat: laut
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 10:90:4](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A90%3A4%29)
 
 ## Pertanyaan terbuka
 

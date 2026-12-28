@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/050 Qaf/ونزلنا من السماء - 50-9#Teks ayat|Qaf 50:9]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/فما زالت تلك - 21-15#Teks ayat|Al-Anbiya 21:15]]"
   - "[[03 Al-Quran/Ayat/011 Hud/ذلك من أنباء - 11-100#Teks ayat|Hud 11:100]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/إنما مثل الحياة - 10-24#Teks ayat|Yunus 10:24]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine indefinite noun ; الواو عاطفة ; اسم مرفوع`
   - Sumber: [QAC 11:100:9](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A100%3A9%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/إنما مثل الحياة - 10-24#Teks ayat|Yunus 10:24]]
+  - Bentuk ayat: `حَصِيدًا`
+  - Makna pada ayat: tanaman yang sudah disabit
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 10:24:34](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A24%3A34%29)
 
 ## Pertanyaan terbuka
 

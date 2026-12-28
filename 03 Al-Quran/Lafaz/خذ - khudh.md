@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/019 Maryam/يا يحيى خذ الكتاب - 19-12#Teks ayat|Maryam 19:12]]"
   - "[[03 Al-Quran/Ayat/020 Taha/قال خذها ولا - 20-21#Teks ayat|Taha 20:21]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/قالوا يا أيها العزيز - 12-78#Teks ayat|Yusuf 12:78]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/خذ من أموالهم - 9-103#Teks ayat|At-Tawbah 9:103]]"
 cssclasses:
   - arabic-note
 ---
@@ -67,6 +68,13 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular imperative verb ; الفاء استئنافية ; فعل أمر`
   - Sumber: [QAC 12:78:9](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A78%3A9%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/خذ من أموالهم - 9-103#Teks ayat|At-Tawbah 9:103]]
+  - Bentuk ayat: `خُذْ`
+  - Makna pada ayat: ambillah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 9:103:1](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A103%3A1%29)
 
 ## Pertanyaan terbuka
 

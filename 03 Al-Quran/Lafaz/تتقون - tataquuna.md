@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فأرسلنا فيهم رسولا - 23-32#Teks ayat|Al-Mu'minun 23:32]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/سيقولون لله قل - 23-87#Teks ayat|Al-Mu'minun 23:87]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وله ما في - 16-52#Teks ayat|An-Nahl 16:52]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/قل من يرزقكم - 10-31#Teks ayat|Yunus 10:31]]"
 cssclasses:
   - arabic-note
 ---
@@ -131,6 +132,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 16:52:11](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A52%3A11%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/قل من يرزقكم - 10-31#Teks ayat|Yunus 10:31]]
+  - Bentuk ayat: `تَتَّقُونَ`
+  - Makna pada ayat: kamu bertakwa
+  - Fungsi gramatikal: V – 2nd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 10:31:27](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A31%3A27%29)
 
 ## Pertanyaan terbuka
 

@@ -35,6 +35,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/ولقد آتينا موسى - 17-101#Teks ayat|Al-Isra 17:101]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/بالبينات والزبر وأنزلنا - 16-44#Teks ayat|An-Nahl 16:44]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/ألم يأتكم نبأ - 14-9#Teks ayat|Ibrahim 14:9]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ولقد أهلكنا القرون - 10-13#Teks ayat|Yunus 10:13]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وإذا تتلى عليهم - 10-15#Teks ayat|Yunus 10:15]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ثم بعثنا من - 10-74#Teks ayat|Yunus 10:74]]"
 cssclasses:
   - arabic-note
 ---
@@ -302,6 +305,30 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine plural noun ; جار ومجرور`
   - Sumber: [QAC 14:9:20](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A9%3A20%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ولقد أهلكنا القرون - 10-13#Teks ayat|Yunus 10:13]]
+  - Bentuk ayat: `بِالْبَيِّنَاتِ`
+  - Makna pada ayat: dengan keterangan-keterangan nyata
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine plural noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine plural noun ; جار ومجرور`
+  - Sumber: [QAC 10:13:10](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A13%3A10%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وإذا تتلى عليهم - 10-15#Teks ayat|Yunus 10:15]]
+  - Bentuk ayat: `بَيِّنَاتٍ ۙ`
+  - Makna pada ayat: yang nyata
+  - Fungsi gramatikal: N – accusative feminine plural indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine plural indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 10:15:5](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A15%3A5%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ثم بعثنا من - 10-74#Teks ayat|Yunus 10:74]]
+  - Bentuk ayat: `بِالْبَيِّنَاتِ`
+  - Makna pada ayat: dengan keterangan yang nyata
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine plural noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine plural noun ; جار ومجرور`
+  - Sumber: [QAC 10:74:9](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A74%3A9%29)
 
 ## Pertanyaan terbuka
 

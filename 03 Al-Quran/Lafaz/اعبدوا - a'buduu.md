@@ -25,6 +25,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/وإلى عاد أخاهم - 11-50#Teks ayat|Hud 11:50]]"
   - "[[03 Al-Quran/Ayat/011 Hud/وإلى ثمود أخاهم - 11-61#Teks ayat|Hud 11:61]]"
   - "[[03 Al-Quran/Ayat/011 Hud/وإلى مدين أخاهم - 11-84#Teks ayat|Hud 11:84]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/إن ربكم الله - 10-3#Teks ayat|Yunus 10:3]]"
 cssclasses:
   - arabic-note
 ---
@@ -219,6 +220,15 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 11:84:7](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A84%3A7%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/إن ربكم الله - 10-3#Teks ayat|Yunus 10:3]]
+  - Bentuk ayat: `فَاعْبُدُوهُ ۚ`
+  - Makna pada ayat: maka sembahlah Dia
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; الفاء استئنافية ; فعل أمر والواو ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (segmen QAC REM), `و` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; الفاء استئنافية ; فعل أمر والواو ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 10:3:27](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A3%3A27%29)
 
 ## Pertanyaan terbuka
 

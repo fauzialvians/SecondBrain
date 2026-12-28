@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/069 Al-Haqqah/وما أدراك ما - 69-3#Teks ayat|Al-Haqqah 69:3]]"
   - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/وما أدراك ما - 74-27#Teks ayat|Al-Muddaththir 74:27]]"
   - "[[03 Al-Quran/Ayat/077 Al-Mursalat/وما أدراك ما - 77-14#Teks ayat|Al-Mursalat 77:14]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/قل لو شاء - 10-16#Teks ayat|Yunus 10:16]]"
 cssclasses:
   - arabic-note
 ---
@@ -153,6 +154,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; PRON – 2nd person masculine singular object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 77:14:2](https://corpus.quran.com/wordmorphology.jsp?location=%2877%3A14%3A2%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/قل لو شاء - 10-16#Teks ayat|Yunus 10:16]]
+  - Bentuk ayat: `أَدْرَاكُم`
+  - Makna pada ayat: Dia beritahukan kepadamu
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) perfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 10:16:9](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A16%3A9%29)
 
 ## Pertanyaan terbuka
 

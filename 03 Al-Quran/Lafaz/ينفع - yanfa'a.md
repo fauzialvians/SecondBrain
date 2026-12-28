@@ -19,6 +19,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/أنزل من السماء - 13-17#Teks ayat|Ar-Ra'd 13:17]]"
   - "[[03 Al-Quran/Ayat/011 Hud/ولا ينفعكم نصحي - 11-34#Teks ayat|Hud 11:34]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/وقال الذي اشتراه - 12-21#Teks ayat|Yusuf 12:21]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ويعبدون من دون - 10-18#Teks ayat|Yunus 10:18]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ولا تدع من - 10-106#Teks ayat|Yunus 10:106]]"
 cssclasses:
   - arabic-note
 ---
@@ -161,6 +163,24 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, subjunctive mood ; PRON – 1st person plural object pronoun ; فعل مضارع منصوب و«نا» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 12:21:11](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A21%3A11%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ويعبدون من دون - 10-18#Teks ayat|Yunus 10:18]]
+  - Bentuk ayat: `يَنفَعُهُمْ`
+  - Makna pada ayat: memberi manfaat kepada mereka
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 10:18:9](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A18%3A9%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ولا تدع من - 10-106#Teks ayat|Yunus 10:106]]
+  - Bentuk ayat: `يَنفَعُكَ`
+  - Makna pada ayat: memberi manfaat padamu
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; PRON – 2nd person masculine singular object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; PRON – 2nd person masculine singular object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 10:106:8](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A106%3A8%29)
 
 ## Pertanyaan terbuka
 

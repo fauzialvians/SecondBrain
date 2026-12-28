@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/035 Fatir/الذي أحلنا دار - 35-35#Teks ayat|Fatir 35:35]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/فلما جاوزا قال - 18-62#Teks ayat|Al-Kahf 18:62]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/لا يمسهم فيها - 15-48#Teks ayat|Al-Hijr 15:48]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ما كان لأهل - 9-120#Teks ayat|At-Tawbah 9:120]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 15:48:4](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A48%3A4%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ما كان لأهل - 9-120#Teks ayat|At-Tawbah 9:120]]
+  - Bentuk ayat: `نَصَبٌ`
+  - Makna pada ayat: kepayahan
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 9:120:25](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A120%3A25%29)
 
 ## Pertanyaan terbuka
 

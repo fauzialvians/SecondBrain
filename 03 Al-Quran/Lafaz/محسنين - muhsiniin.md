@@ -26,6 +26,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/واصبر فإن الله - 11-115#Teks ayat|Hud 11:115]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/ولما بلغ أشده - 12-22#Teks ayat|Yusuf 12:22]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/ودخل معه السجن - 12-36#Teks ayat|Yusuf 12:36]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ما كان لأهل - 9-120#Teks ayat|At-Tawbah 9:120]]"
 cssclasses:
   - arabic-note
 ---
@@ -219,6 +220,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural (form IV) active participle ; اسم مجرور`
   - Sumber: [QAC 12:36:27](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A36%3A27%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ما كان لأهل - 9-120#Teks ayat|At-Tawbah 9:120]]
+  - Bentuk ayat: `الْمُحْسِنِينَ`
+  - Makna pada ayat: orang-orang yang berbuat baik
+  - Fungsi gramatikal: N – genitive masculine plural (form IV) active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural (form IV) active participle ; اسم مجرور`
+  - Sumber: [QAC 9:120:52](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A120%3A52%29)
 
 ## Pertanyaan terbuka
 

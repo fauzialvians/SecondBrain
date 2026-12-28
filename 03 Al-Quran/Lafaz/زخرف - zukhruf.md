@@ -7,6 +7,7 @@ meaning: "perhiasan"
 occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وزخرفا وإن كل - 43-35#Teks ayat|Az-Zukhruf 43:35]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/أو يكون لك - 17-93#Teks ayat|Al-Isra 17:93]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/إنما مثل الحياة - 10-24#Teks ayat|Yunus 10:24]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 17:93:6](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A93%3A6%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/إنما مثل الحياة - 10-24#Teks ayat|Yunus 10:24]]
+  - Bentuk ayat: `زُخْرُفَهَا`
+  - Makna pada ayat: keindahannya
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم منصوب و«ها» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم منصوب و«ها» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 10:24:21](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A24%3A21%29)
 
 ## Pertanyaan terbuka
 

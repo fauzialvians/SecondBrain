@@ -23,6 +23,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/وقل للمؤمنات يغضضن - 24-31#Teks ayat|An-Nur 24:31]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/إنما المؤمنون الذين - 24-62#Teks ayat|An-Nur 24:62]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/قالت لهم رسلهم - 14-11#Teks ayat|Ibrahim 14:11]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وقل اعملوا فسيرى - 9-105#Teks ayat|At-Tawbah 9:105]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وما كان المؤمنون - 9-122#Teks ayat|At-Tawbah 9:122]]"
 cssclasses:
   - arabic-note
 ---
@@ -190,6 +192,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine plural (form IV) active participle ; اسم مرفوع`
   - Sumber: [QAC 14:11:29](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A11%3A29%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وقل اعملوا فسيرى - 9-105#Teks ayat|At-Tawbah 9:105]]
+  - Bentuk ayat: `وَالْمُؤْمِنُونَ ۖ`
+  - Makna pada ayat: dan orang-orang mukmin
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural (form IV) active participle ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural (form IV) active participle ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 9:105:7](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A105%3A7%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وما كان المؤمنون - 9-122#Teks ayat|At-Tawbah 9:122]]
+  - Bentuk ayat: `الْمُؤْمِنُونَ`
+  - Makna pada ayat: orang-orang mukmin
+  - Fungsi gramatikal: N – nominative masculine plural (form IV) active participle ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural (form IV) active participle ; اسم مرفوع`
+  - Sumber: [QAC 9:122:3](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A122%3A3%29)
 
 ## Pertanyaan terbuka
 

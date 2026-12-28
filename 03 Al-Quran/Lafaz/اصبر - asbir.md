@@ -23,6 +23,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/واصبر وما صبرك - 16-127#Teks ayat|An-Nahl 16:127]]"
   - "[[03 Al-Quran/Ayat/011 Hud/تلك من أنباء - 11-49#Teks ayat|Hud 11:49]]"
   - "[[03 Al-Quran/Ayat/011 Hud/واصبر فإن الله - 11-115#Teks ayat|Hud 11:115]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/واتبع ما يوحى - 10-109#Teks ayat|Yunus 10:109]]"
 cssclasses:
   - arabic-note
 ---
@@ -193,6 +194,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; الواو عاطفة ; فعل أمر`
   - Sumber: [QAC 11:115:1](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A115%3A1%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/واتبع ما يوحى - 10-109#Teks ayat|Yunus 10:109]]
+  - Bentuk ayat: `وَاصْبِرْ`
+  - Makna pada ayat: dan bersabarlah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; الواو عاطفة ; فعل أمر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; الواو عاطفة ; فعل أمر`
+  - Sumber: [QAC 10:109:5](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A109%3A5%29)
 
 ## Pertanyaan terbuka
 

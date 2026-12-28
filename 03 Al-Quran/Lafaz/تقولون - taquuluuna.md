@@ -9,6 +9,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/إذ تلقونه بألسنتكم - 24-15#Teks ayat|An-Nur 24:15]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/فقد كذبوكم بما - 25-19#Teks ayat|Al-Furqan 25:19]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/أفأصفاكم ربكم بالبنين - 17-40#Teks ayat|Al-Isra 17:40]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/قالوا اتخذ الله - 10-68#Teks ayat|Yunus 10:68]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/قال موسى أتقولون - 10-77#Teks ayat|Yunus 10:77]]"
 cssclasses:
   - arabic-note
 ---
@@ -69,6 +71,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; اللام لام التوكيد ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 17:40:9](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A40%3A9%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/قالوا اتخذ الله - 10-68#Teks ayat|Yunus 10:68]]
+  - Bentuk ayat: `أَتَقُولُونَ`
+  - Makna pada ayat: apakah kamu mengatakan
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; الهمزة همزة استفهام ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `أَ` (segmen QAC INTG), `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; الهمزة همزة استفهام ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 10:68:20](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A68%3A20%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/قال موسى أتقولون - 10-77#Teks ayat|Yunus 10:77]]
+  - Bentuk ayat: `أَتَقُولُونَ`
+  - Makna pada ayat: apakah kamu mengatakan
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; الهمزة همزة استفهام ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `أَ` (segmen QAC INTG), `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; الهمزة همزة استفهام ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 10:77:3](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A77%3A3%29)
 
 ## Pertanyaan terbuka
 

@@ -48,6 +48,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/قيل يا نوح اهبط - 11-48#Teks ayat|Hud 11:48]]"
   - "[[03 Al-Quran/Ayat/011 Hud/وكذلك أخذ ربك - 11-102#Teks ayat|Hud 11:102]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/واستبقا الباب وقدت - 12-25#Teks ayat|Yusuf 12:25]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/إليه مرجعكم جميعا - 10-4#Teks ayat|Yunus 10:4]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وقال موسى ربنا - 10-88#Teks ayat|Yunus 10:88]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ولو جاءتهم كل - 10-97#Teks ayat|Yunus 10:97]]"
 cssclasses:
   - arabic-note
 ---
@@ -419,6 +422,30 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
   - Sumber: [QAC 12:25:23](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A25%3A23%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/إليه مرجعكم جميعا - 10-4#Teks ayat|Yunus 10:4]]
+  - Bentuk ayat: `أَلِيمٌ`
+  - Makna pada ayat: pedih
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 10:4:25](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A4%3A25%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وقال موسى ربنا - 10-88#Teks ayat|Yunus 10:88]]
+  - Bentuk ayat: `الْأَلِيمَ`
+  - Makna pada ayat: pedih
+  - Fungsi gramatikal: ADJ – accusative masculine singular adjective ; صفة منصوبة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – accusative masculine singular adjective ; صفة منصوبة`
+  - Sumber: [QAC 10:88:29](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A88%3A29%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ولو جاءتهم كل - 10-97#Teks ayat|Yunus 10:97]]
+  - Bentuk ayat: `الْأَلِيمَ`
+  - Makna pada ayat: pedih
+  - Fungsi gramatikal: ADJ – accusative masculine singular adjective ; صفة منصوبة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – accusative masculine singular adjective ; صفة منصوبة`
+  - Sumber: [QAC 10:97:8](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A97%3A8%29)
 
 ## Pertanyaan terbuka
 

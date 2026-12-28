@@ -97,6 +97,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/قال يا بني لا - 12-5#Teks ayat|Yusuf 12:5]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/إذ قالوا ليوسف - 12-8#Teks ayat|Yusuf 12:8]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/وقال نسوة في - 12-30#Teks ayat|Yusuf 12:30]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/أكان للناس عجبا - 10-2#Teks ayat|Yunus 10:2]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وما تكون في - 10-61#Teks ayat|Yunus 10:61]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/فلما جاءهم الحق - 10-76#Teks ayat|Yunus 10:76]]"
 cssclasses:
   - arabic-note
 ---
@@ -860,6 +863,30 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite (form IV) active participle ; اسم مجرور`
   - Sumber: [QAC 12:30:18](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A30%3A18%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/أكان للناس عجبا - 10-2#Teks ayat|Yunus 10:2]]
+  - Bentuk ayat: `مُّبِينٌ`
+  - Makna pada ayat: nyata
+  - Fungsi gramatikal: ADJ – nominative masculine indefinite (form IV) active participle ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine indefinite (form IV) active participle ; صفة مرفوعة`
+  - Sumber: [QAC 10:2:26](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A2%3A26%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وما تكون في - 10-61#Teks ayat|Yunus 10:61]]
+  - Bentuk ayat: `مُّبِينٍ`
+  - Makna pada ayat: yang nyata (Kemenag; gloss Quran.com pada token ini tidak sesuai)
+  - Fungsi gramatikal: N – genitive masculine indefinite (form IV) active participle ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite (form IV) active participle ; اسم مجرور`
+  - Sumber: [QAC 10:61:42](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A61%3A42%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/فلما جاءهم الحق - 10-76#Teks ayat|Yunus 10:76]]
+  - Bentuk ayat: `مُّبِينٌ`
+  - Makna pada ayat: yang nyata
+  - Fungsi gramatikal: ADJ – nominative masculine indefinite (form IV) active participle ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine indefinite (form IV) active participle ; صفة مرفوعة`
+  - Sumber: [QAC 10:76:10](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A76%3A10%29)
 
 ## Pertanyaan terbuka
 

@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/فانطلقا حتى إذا - 18-71#Teks ayat|Al-Kahf 18:71]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/فانطلقا حتى إذا - 18-74#Teks ayat|Al-Kahf 18:74]]"
   - "[[03 Al-Quran/Ayat/011 Hud/قالوا يا هود ما - 11-53#Teks ayat|Hud 11:53]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/قالوا أجئتنا لتلفتنا - 10-78#Teks ayat|Yunus 10:78]]"
 cssclasses:
   - arabic-note
 ---
@@ -108,6 +109,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; PRON – 1st person plural object pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل و«نا» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 11:53:4](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A53%3A4%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/قالوا أجئتنا لتلفتنا - 10-78#Teks ayat|Yunus 10:78]]
+  - Bentuk ayat: `أَجِئْتَنَا`
+  - Makna pada ayat: apakah kamu datang kepada kami
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; PRON – 1st person plural object pronoun ; الهمزة همزة استفهام ; فعل ماض والتاء ضمير متصل في محل رفع فاعل و«نا» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `أَ` (segmen QAC INTG), `تَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; PRON – 1st person plural object pronoun ; الهمزة همزة استفهام ; فعل ماض والتاء ضمير متصل في محل رفع فاعل و«نا» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 10:78:2](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A78%3A2%29)
 
 ## Pertanyaan terbuka
 

@@ -22,6 +22,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/إنهم إن يظهروا - 18-20#Teks ayat|Al-Kahf 18:20]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/ودخل جنته وهو - 18-35#Teks ayat|Al-Kahf 18:35]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/ومن أظلم ممن - 18-57#Teks ayat|Al-Kahf 18:57]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/والسابقون الأولون من - 9-100#Teks ayat|At-Tawbah 9:100]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/لا تقم فيه - 9-108#Teks ayat|At-Tawbah 9:108]]"
 cssclasses:
   - arabic-note
 ---
@@ -185,6 +187,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `T – accusative masculine indefinite time adverb ; ظرف زمان منصوب`
   - Sumber: [QAC 18:57:30](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A57%3A30%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/والسابقون الأولون من - 9-100#Teks ayat|At-Tawbah 9:100]]
+  - Bentuk ayat: `أَبَدًا ۚ`
+  - Makna pada ayat: selamanya
+  - Fungsi gramatikal: T – accusative masculine indefinite time adverb ; ظرف زمان منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `T – accusative masculine indefinite time adverb ; ظرف زمان منصوب`
+  - Sumber: [QAC 9:100:22](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A100%3A22%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/لا تقم فيه - 9-108#Teks ayat|At-Tawbah 9:108]]
+  - Bentuk ayat: `أَبَدًا ۚ`
+  - Makna pada ayat: selama-lamanya
+  - Fungsi gramatikal: T – accusative masculine indefinite time adverb ; ظرف زمان منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `T – accusative masculine indefinite time adverb ; ظرف زمان منصوب`
+  - Sumber: [QAC 9:108:4](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A108%3A4%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kamu mendapat kesusahan"
 occurrences:
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/واعلموا أن فيكم - 49-7#Teks ayat|Al-Hujurat 49:7]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/لقد جاءكم رسول - 9-128#Teks ayat|At-Tawbah 9:128]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 2nd person masculine plural perfect verb ; PRON – subject pronoun ; اللام لام التوكيد ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 49:7:12](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A7%3A12%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/لقد جاءكم رسول - 9-128#Teks ayat|At-Tawbah 9:128]]
+  - Bentuk ayat: `عَنِتُّمْ`
+  - Makna pada ayat: kamu derita
+  - Fungsi gramatikal: V – 2nd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل
+  - Imbuhan: `تُّمْ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 9:128:9](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A128%3A9%29)
 
 ## Pertanyaan terbuka
 

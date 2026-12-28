@@ -215,6 +215,17 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/ويا قوم اعملوا على - 11-93#Teks ayat|Hud 11:93]]"
   - "[[03 Al-Quran/Ayat/011 Hud/إن في ذلك - 11-103#Teks ayat|Hud 11:103]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/واستبقا الباب وقدت - 12-25#Teks ayat|Yusuf 12:25]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وممن حولكم من - 9-101#Teks ayat|At-Tawbah 9:101]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/إليه مرجعكم جميعا - 10-4#Teks ayat|Yunus 10:4]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وإذا تتلى عليهم - 10-15#Teks ayat|Yunus 10:15]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/قل أرأيتم إن - 10-50#Teks ayat|Yunus 10:50]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ثم قيل للذين - 10-52#Teks ayat|Yunus 10:52]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ولو أن لكل - 10-54#Teks ayat|Yunus 10:54]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/متاع في الدنيا - 10-70#Teks ayat|Yunus 10:70]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وقال موسى ربنا - 10-88#Teks ayat|Yunus 10:88]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ولو جاءتهم كل - 10-97#Teks ayat|Yunus 10:97]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/فلولا كانت قرية - 10-98#Teks ayat|Yunus 10:98]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وأن استغفروا ربكم - 11-3#Teks ayat|Hud 11:3]]"
 cssclasses:
   - arabic-note
 ---
@@ -2013,6 +2024,92 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 12:25:22](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A25%3A22%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وممن حولكم من - 9-101#Teks ayat|At-Tawbah 9:101]]
+  - Bentuk ayat: `عَذَابٍ`
+  - Makna pada ayat: azab/siksa
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 9:101:21](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A101%3A21%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/إليه مرجعكم جميعا - 10-4#Teks ayat|Yunus 10:4]]
+  - Bentuk ayat: `وَعَذَابٌ`
+  - Makna pada ayat: dan azab
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine indefinite noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine indefinite noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 10:4:24](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A4%3A24%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وإذا تتلى عليهم - 10-15#Teks ayat|Yunus 10:15]]
+  - Bentuk ayat: `عَذَابَ`
+  - Makna pada ayat: siksa
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 10:15:37](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A15%3A37%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/قل أرأيتم إن - 10-50#Teks ayat|Yunus 10:50]]
+  - Bentuk ayat: `عَذَابُهُ`
+  - Makna pada ayat: siksaanNya
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 10:50:5](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A50%3A5%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ثم قيل للذين - 10-52#Teks ayat|Yunus 10:52]]
+  - Bentuk ayat: `عَذَابَ`
+  - Makna pada ayat: siksaan
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 10:52:6](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A52%3A6%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ولو أن لكل - 10-54#Teks ayat|Yunus 10:54]]
+  - Bentuk ayat: `الْعَذَابَ ۖ`
+  - Makna pada ayat: siksaan
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 10:54:15](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A54%3A15%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/متاع في الدنيا - 10-70#Teks ayat|Yunus 10:70]]
+  - Bentuk ayat: `الْعَذَابَ`
+  - Makna pada ayat: siksaan
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 10:70:9](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A70%3A9%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وقال موسى ربنا - 10-88#Teks ayat|Yunus 10:88]]
+  - Bentuk ayat: `الْعَذَابَ`
+  - Makna pada ayat: siksaan
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 10:88:28](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A88%3A28%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ولو جاءتهم كل - 10-97#Teks ayat|Yunus 10:97]]
+  - Bentuk ayat: `الْعَذَابَ`
+  - Makna pada ayat: siksaan
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 10:97:7](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A97%3A7%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/فلولا كانت قرية - 10-98#Teks ayat|Yunus 10:98]]
+  - Bentuk ayat: `عَذَابَ`
+  - Makna pada ayat: siksaan
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 10:98:14](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A98%3A14%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وأن استغفروا ربكم - 11-3#Teks ayat|Hud 11:3]]
+  - Bentuk ayat: `عَذَابَ`
+  - Makna pada ayat: siksaan
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 11:3:23](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A3%3A23%29)
 
 ## Pertanyaan terbuka
 

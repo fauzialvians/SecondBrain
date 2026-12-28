@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/076 Al-Insan/إن هؤلاء يحبون - 76-27#Teks ayat|Al-Insan 76:27]]"
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/والذين تبوءوا الدار - 59-9#Teks ayat|Al-Hashr 59:9]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/إن الذين يحبون - 24-19#Teks ayat|An-Nur 24:19]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/لا تقم فيه - 9-108#Teks ayat|At-Tawbah 9:108]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 24:19:3](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A19%3A3%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/لا تقم فيه - 9-108#Teks ayat|At-Tawbah 9:108]]
+  - Bentuk ayat: `يُحِبُّونَ`
+  - Makna pada ayat: mereka senang/ingin
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 9:108:18](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A108%3A18%29)
 
 ## Pertanyaan terbuka
 

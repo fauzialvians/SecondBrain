@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "sisi"
 occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/أن تقول نفس - 39-56#Teks ayat|Az-Zumar 39:56]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وإذا مس الإنسان - 10-12#Teks ayat|Yunus 10:12]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,15 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 39:56:9](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A56%3A9%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وإذا مس الإنسان - 10-12#Teks ayat|Yunus 10:12]]
+  - Bentuk ayat: `لِجَنبِهِ`
+  - Makna pada ayat: dalam keadaan berbaring
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `لِ` (huruf jar prefiks), `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 10:12:6](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A12%3A6%29)
 
 ## Pertanyaan terbuka
 

@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/منيبين إليه واتقوه - 30-31#Teks ayat|Ar-Rum 30:31]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/وأقيموا الصلاة وآتوا - 24-56#Teks ayat|An-Nur 24:56]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وجاهدوا في الله - 22-78#Teks ayat|Al-Hajj 22:78]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وأوحينا إلى موسى - 10-87#Teks ayat|Yunus 10:87]]"
 cssclasses:
   - arabic-note
 ---
@@ -104,6 +105,14 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 22:78:33](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A78%3A33%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وأوحينا إلى موسى - 10-87#Teks ayat|Yunus 10:87]]
+  - Bentuk ayat: `وَأَقِيمُوا`
+  - Makna pada ayat: dan dirikanlah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 10:87:13](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A87%3A13%29)
 
 ## Pertanyaan terbuka
 

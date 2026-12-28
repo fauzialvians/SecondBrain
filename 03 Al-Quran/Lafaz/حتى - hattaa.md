@@ -54,6 +54,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/له معقبات من - 13-11#Teks ayat|Ar-Ra'd 13:11]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/ولو أن قرآنا - 13-31#Teks ayat|Ar-Ra'd 13:31]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/ثم بدا لهم - 12-35#Teks ayat|Yusuf 12:35]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وما كان الله - 9-115#Teks ayat|At-Tawbah 9:115]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وقال موسى ربنا - 10-88#Teks ayat|Yunus 10:88]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ولقد بوأنا بني - 10-93#Teks ayat|Yunus 10:93]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ولو جاءتهم كل - 10-97#Teks ayat|Yunus 10:97]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ولو شاء ربك - 10-99#Teks ayat|Yunus 10:99]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/واتبع ما يوحى - 10-109#Teks ayat|Yunus 10:109]]"
 cssclasses:
   - arabic-note
 ---
@@ -423,6 +429,48 @@ cssclasses:
   - Fungsi gramatikal: P – preposition ; حرف جر
   - Morfologi QAC: `P – preposition ; حرف جر`
   - Sumber: [QAC 12:35:10](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A35%3A10%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وما كان الله - 9-115#Teks ayat|At-Tawbah 9:115]]
+  - Bentuk ayat: `حَتَّىٰ`
+  - Makna pada ayat: sehingga
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 9:115:9](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A115%3A9%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وقال موسى ربنا - 10-88#Teks ayat|Yunus 10:88]]
+  - Bentuk ayat: `حَتَّىٰ`
+  - Makna pada ayat: sehingga
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 10:88:26](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A88%3A26%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ولقد بوأنا بني - 10-93#Teks ayat|Yunus 10:93]]
+  - Bentuk ayat: `حَتَّىٰ`
+  - Makna pada ayat: sehingga
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 10:93:12](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A93%3A12%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ولو جاءتهم كل - 10-97#Teks ayat|Yunus 10:97]]
+  - Bentuk ayat: `حَتَّىٰ`
+  - Makna pada ayat: sehingga
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 10:97:5](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A97%3A5%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ولو شاء ربك - 10-99#Teks ayat|Yunus 10:99]]
+  - Bentuk ayat: `حَتَّىٰ`
+  - Makna pada ayat: sehingga
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 10:99:13](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A99%3A13%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/واتبع ما يوحى - 10-109#Teks ayat|Yunus 10:109]]
+  - Bentuk ayat: `حَتَّىٰ`
+  - Makna pada ayat: sehingga/sampai
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 10:109:6](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A109%3A6%29)
 
 ## Pertanyaan terbuka
 

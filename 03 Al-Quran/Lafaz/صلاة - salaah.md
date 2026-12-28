@@ -3,7 +3,7 @@ type: quran-lexeme
 lemma: "صَلَاة"
 root: "[[03 Al-Quran/Akar Kata/Referensi/صلو|صلو]]"
 part_of_speech: "isim (QAC POS N)"
-meaning: "sholat"
+meaning: "sholat; doa"
 occurrences:
   - "[[03 Al-Quran/Ayat/098 Al-Bayyinah/وما أمروا إلا - 98-5#Teks ayat|Al-Bayyinah 98:5]]"
   - "[[03 Al-Quran/Ayat/073 Al-Muzzammil/۞ إن ربك يعلم - 73-20#Teks ayat|Al-Muzzammil 73:20]]"
@@ -39,6 +39,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/014 Ibrahim/رب اجعلني مقيم - 14-40#Teks ayat|Ibrahim 14:40]]"
   - "[[03 Al-Quran/Ayat/011 Hud/قالوا يا شعيب أصلاتك - 11-87#Teks ayat|Hud 11:87]]"
   - "[[03 Al-Quran/Ayat/011 Hud/وأقم الصلاة طرفي - 11-114#Teks ayat|Hud 11:114]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/خذ من أموالهم - 9-103#Teks ayat|At-Tawbah 9:103]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وأوحينا إلى موسى - 10-87#Teks ayat|Yunus 10:87]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,7 +51,7 @@ cssclasses:
 > **Lafaz:** صَلَاة
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/صلو|صلو]]
 > **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
-> **Arti ringkas:** sholat
+> **Arti ringkas:** sholat; doa
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -354,6 +356,23 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
   - Sumber: [QAC 11:114:2](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A114%3A2%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/خذ من أموالهم - 9-103#Teks ayat|At-Tawbah 9:103]]
+  - Bentuk ayat: `صَلَاتَكَ`
+  - Makna pada ayat: doa kamu
+  - Fungsi gramatikal: N – accusative feminine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative feminine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 9:103:11](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A103%3A11%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وأوحينا إلى موسى - 10-87#Teks ayat|Yunus 10:87]]
+  - Bentuk ayat: `الصَّلَاةَ ۗ`
+  - Makna pada ayat: sholat
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 10:87:14](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A87%3A14%29)
 
 ## Pertanyaan terbuka
 

@@ -26,6 +26,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/قالوا إن يسرق - 12-77#Teks ayat|Yusuf 12:77]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/قالوا يا أيها العزيز - 12-78#Teks ayat|Yusuf 12:78]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/يتجرعه ولا يكاد - 14-17#Teks ayat|Ibrahim 14:17]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/هو الذي يسيركم - 10-22#Teks ayat|Yunus 10:22]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ويوم نحشرهم جميعا - 10-28#Teks ayat|Yunus 10:28]]"
 cssclasses:
   - arabic-note
 ---
@@ -220,6 +222,23 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 14:17:9](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A17%3A9%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/هو الذي يسيركم - 10-22#Teks ayat|Yunus 10:22]]
+  - Bentuk ayat: `مَكَانٍ`
+  - Makna pada ayat: tempat/penjuru
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 10:22:25](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A22%3A25%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ويوم نحشرهم جميعا - 10-28#Teks ayat|Yunus 10:28]]
+  - Bentuk ayat: `مَكَانَكُمْ`
+  - Makna pada ayat: tempat kamu
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 10:28:8](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A28%3A8%29)
 
 ## Pertanyaan terbuka
 

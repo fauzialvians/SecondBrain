@@ -34,6 +34,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/وإني لغفار لمن - 20-82#Teks ayat|Taha 20:82]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/من عمل صالحا - 16-97#Teks ayat|An-Nahl 16:97]]"
   - "[[03 Al-Quran/Ayat/011 Hud/قال يا نوح إنه - 11-46#Teks ayat|Hud 11:46]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وآخرون اعترفوا بذنوبهم - 9-102#Teks ayat|At-Tawbah 9:102]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ما كان لأهل - 9-120#Teks ayat|At-Tawbah 9:120]]"
 cssclasses:
   - arabic-note
 ---
@@ -293,6 +295,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite active participle ; اسم مجرور`
   - Sumber: [QAC 11:46:10](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A46%3A10%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وآخرون اعترفوا بذنوبهم - 9-102#Teks ayat|At-Tawbah 9:102]]
+  - Bentuk ayat: `صَالِحًا`
+  - Makna pada ayat: yang baik
+  - Fungsi gramatikal: N – accusative masculine indefinite active participle ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite active participle ; اسم منصوب`
+  - Sumber: [QAC 9:102:6](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A102%3A6%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ما كان لأهل - 9-120#Teks ayat|At-Tawbah 9:120]]
+  - Bentuk ayat: `صَالِحٌ ۚ`
+  - Makna pada ayat: sholeh
+  - Fungsi gramatikal: ADJ – nominative masculine indefinite active participle ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine indefinite active participle ; صفة مرفوعة`
+  - Sumber: [QAC 9:120:46](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A120%3A46%29)
 
 ## Pertanyaan terbuka
 

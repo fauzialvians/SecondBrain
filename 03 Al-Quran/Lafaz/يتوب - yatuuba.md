@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ليعذب الله المنافقين - 33-73#Teks ayat|Al-Ahzab 33:73]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ليجزي الله الصادقين - 33-24#Teks ayat|Al-Ahzab 33:24]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/ومن تاب وعمل - 25-71#Teks ayat|Al-Furqan 25:71]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وآخرون اعترفوا بذنوبهم - 9-102#Teks ayat|At-Tawbah 9:102]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وآخرون مرجون لأمر - 9-106#Teks ayat|At-Tawbah 9:106]]"
 cssclasses:
   - arabic-note
 ---
@@ -56,6 +58,20 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 25:71:6](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A71%3A6%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وآخرون اعترفوا بذنوبهم - 9-102#Teks ayat|At-Tawbah 9:102]]
+  - Bentuk ayat: `يَتُوبَ`
+  - Makna pada ayat: Dia menerima taubat
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 9:102:12](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A102%3A12%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وآخرون مرجون لأمر - 9-106#Teks ayat|At-Tawbah 9:106]]
+  - Bentuk ayat: `يَتُوبُ`
+  - Makna pada ayat: Dia menerima taubat
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 9:106:8](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A106%3A8%29)
 
 ## Pertanyaan terbuka
 

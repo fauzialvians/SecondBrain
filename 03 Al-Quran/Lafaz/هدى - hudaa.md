@@ -49,6 +49,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ويوم نبعث في - 16-89#Teks ayat|An-Nahl 16:89]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/قل نزله روح - 16-102#Teks ayat|An-Nahl 16:102]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/لقد كان في - 12-111#Teks ayat|Yusuf 12:111]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/يا أيها الناس قد - 10-57#Teks ayat|Yunus 10:57]]"
 cssclasses:
   - arabic-note
 ---
@@ -445,6 +446,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine indefinite noun ; الواو عاطفة ; اسم مجرور`
   - Sumber: [QAC 12:111:20](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A111%3A20%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/يا أيها الناس قد - 10-57#Teks ayat|Yunus 10:57]]
+  - Bentuk ayat: `وَهُدًى`
+  - Makna pada ayat: dan petunjuk
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine indefinite noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine indefinite noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 10:57:12](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A57%3A12%29)
 
 ## Pertanyaan terbuka
 

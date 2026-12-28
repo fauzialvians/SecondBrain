@@ -17,6 +17,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/014 Ibrahim/قالت رسلهم أفي - 14-10#Teks ayat|Ibrahim 14:10]]"
   - "[[03 Al-Quran/Ayat/011 Hud/قالوا يا صالح قد - 11-62#Teks ayat|Hud 11:62]]"
   - "[[03 Al-Quran/Ayat/011 Hud/ولقد آتينا موسى - 11-110#Teks ayat|Hud 11:110]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/فإن كنت في - 10-94#Teks ayat|Yunus 10:94]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/قل يا أيها الناس - 10-104#Teks ayat|Yunus 10:104]]"
 cssclasses:
   - arabic-note
 ---
@@ -139,6 +141,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 11:110:16](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A110%3A16%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/فإن كنت في - 10-94#Teks ayat|Yunus 10:94]]
+  - Bentuk ayat: `شَكٍّ`
+  - Makna pada ayat: keraguan
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 10:94:4](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A94%3A4%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/قل يا أيها الناس - 10-104#Teks ayat|Yunus 10:104]]
+  - Bentuk ayat: `شَكٍّ`
+  - Makna pada ayat: keraguan
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 10:104:7](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A104%3A7%29)
 
 ## Pertanyaan terbuka
 

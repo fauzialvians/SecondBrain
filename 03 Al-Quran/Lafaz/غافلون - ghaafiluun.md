@@ -12,6 +12,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/أولئك الذين طبع - 16-108#Teks ayat|An-Nahl 16:108]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/نحن نقص عليك - 12-3#Teks ayat|Yusuf 12:3]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/قال إني ليحزنني - 12-13#Teks ayat|Yusuf 12:13]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/إن الذين لا - 10-7#Teks ayat|Yunus 10:7]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/فكفى بالله شهيدا - 10-29#Teks ayat|Yunus 10:29]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/فاليوم ننجيك ببدنك - 10-92#Teks ayat|Yunus 10:92]]"
 cssclasses:
   - arabic-note
 ---
@@ -89,6 +92,31 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
   - Sumber: [QAC 12:13:13](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A13%3A13%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/إن الذين لا - 10-7#Teks ayat|Yunus 10:7]]
+  - Bentuk ayat: `غَافِلُونَ`
+  - Makna pada ayat: orang-orang yang lalai
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 10:7:15](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A7%3A15%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/فكفى بالله شهيدا - 10-29#Teks ayat|Yunus 10:29]]
+  - Bentuk ayat: `لَغَافِلِينَ`
+  - Makna pada ayat: sungguh lalai/tidak tahu
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – accusative masculine plural active participle ; اللام لام التوكيد ; اسم منصوب
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – accusative masculine plural active participle ; اللام لام التوكيد ; اسم منصوب`
+  - Sumber: [QAC 10:29:10](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A29%3A10%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/فاليوم ننجيك ببدنك - 10-92#Teks ayat|Yunus 10:92]]
+  - Bentuk ayat: `لَغَافِلُونَ`
+  - Makna pada ayat: sungguh mereka lalai
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – nominative masculine plural active participle ; اللام لام التوكيد ; اسم مرفوع
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine plural active participle ; اللام لام التوكيد ; اسم مرفوع`
+  - Sumber: [QAC 10:92:14](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A92%3A14%29)
 
 ## Pertanyaan terbuka
 

@@ -52,6 +52,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/وأتبعوا في هذه - 11-60#Teks ayat|Hud 11:60]]"
   - "[[03 Al-Quran/Ayat/011 Hud/يقدم قومه يوم - 11-98#Teks ayat|Hud 11:98]]"
   - "[[03 Al-Quran/Ayat/011 Hud/وأتبعوا في هذه - 11-99#Teks ayat|Hud 11:99]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وما ظن الذين - 10-60#Teks ayat|Yunus 10:60]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ولقد بوأنا بني - 10-93#Teks ayat|Yunus 10:93]]"
 cssclasses:
   - arabic-note
 ---
@@ -455,6 +457,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
   - Sumber: [QAC 11:99:6](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A99%3A6%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وما ظن الذين - 10-60#Teks ayat|Yunus 10:60]]
+  - Bentuk ayat: `الْقِيَامَةِ ۗ`
+  - Makna pada ayat: kiamat
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 10:60:9](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A60%3A9%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ولقد بوأنا بني - 10-93#Teks ayat|Yunus 10:93]]
+  - Bentuk ayat: `الْقِيَامَةِ`
+  - Makna pada ayat: kiamat
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 10:93:20](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A93%3A20%29)
 
 ## Pertanyaan terbuka
 

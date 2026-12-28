@@ -87,6 +87,14 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/أفمن كان على - 11-17#Teks ayat|Hud 11:17]]"
   - "[[03 Al-Quran/Ayat/011 Hud/ولقد أرسلنا موسى - 11-96#Teks ayat|Hud 11:96]]"
   - "[[03 Al-Quran/Ayat/011 Hud/ولقد آتينا موسى - 11-110#Teks ayat|Hud 11:110]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ثم بعثنا من - 10-75#Teks ayat|Yunus 10:75]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/قال موسى أتقولون - 10-77#Teks ayat|Yunus 10:77]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/فلما جاء السحرة - 10-80#Teks ayat|Yunus 10:80]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/فلما ألقوا قال - 10-81#Teks ayat|Yunus 10:81]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/فما آمن لموسى - 10-83#Teks ayat|Yunus 10:83]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وقال موسى يا قوم - 10-84#Teks ayat|Yunus 10:84]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وأوحينا إلى موسى - 10-87#Teks ayat|Yunus 10:87]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وقال موسى ربنا - 10-88#Teks ayat|Yunus 10:88]]"
 cssclasses:
   - arabic-note
 ---
@@ -723,6 +731,63 @@ cssclasses:
   - Fungsi gramatikal: PN – nominative masculine proper noun → Musa ; اسم علم مرفوع
   - Morfologi QAC: `PN – nominative masculine proper noun → Musa ; اسم علم مرفوع`
   - Sumber: [QAC 11:110:3](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A110%3A3%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ثم بعثنا من - 10-75#Teks ayat|Yunus 10:75]]
+  - Bentuk ayat: `مُّوسَىٰ`
+  - Makna pada ayat: Musa
+  - Fungsi gramatikal: PN – accusative masculine proper noun → Musa ; اسم علم منصوب
+  - Morfologi QAC: `PN – accusative masculine proper noun → Musa ; اسم علم منصوب`
+  - Sumber: [QAC 10:75:5](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A75%3A5%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/قال موسى أتقولون - 10-77#Teks ayat|Yunus 10:77]]
+  - Bentuk ayat: `مُوسَىٰ`
+  - Makna pada ayat: Musa
+  - Fungsi gramatikal: PN – nominative masculine proper noun → Musa ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative masculine proper noun → Musa ; اسم علم مرفوع`
+  - Sumber: [QAC 10:77:2](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A77%3A2%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/فلما جاء السحرة - 10-80#Teks ayat|Yunus 10:80]]
+  - Bentuk ayat: `مُّوسَىٰ`
+  - Makna pada ayat: Musa
+  - Fungsi gramatikal: PN – nominative masculine proper noun → Musa ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative masculine proper noun → Musa ; اسم علم مرفوع`
+  - Sumber: [QAC 10:80:6](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A80%3A6%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/فلما ألقوا قال - 10-81#Teks ayat|Yunus 10:81]]
+  - Bentuk ayat: `مُوسَىٰ`
+  - Makna pada ayat: Musa
+  - Fungsi gramatikal: PN – nominative masculine proper noun → Musa ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative masculine proper noun → Musa ; اسم علم مرفوع`
+  - Sumber: [QAC 10:81:4](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A81%3A4%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/فما آمن لموسى - 10-83#Teks ayat|Yunus 10:83]]
+  - Bentuk ayat: `لِمُوسَىٰ`
+  - Makna pada ayat: kepada Musa
+  - Fungsi gramatikal: P – prefixed preposition lām ; PN – genitive masculine proper noun → Musa ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PN – genitive masculine proper noun → Musa ; جار ومجرور`
+  - Sumber: [QAC 10:83:3](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A83%3A3%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وقال موسى يا قوم - 10-84#Teks ayat|Yunus 10:84]]
+  - Bentuk ayat: `مُوسَىٰ`
+  - Makna pada ayat: Musa
+  - Fungsi gramatikal: PN – nominative masculine proper noun → Musa ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative masculine proper noun → Musa ; اسم علم مرفوع`
+  - Sumber: [QAC 10:84:2](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A84%3A2%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وأوحينا إلى موسى - 10-87#Teks ayat|Yunus 10:87]]
+  - Bentuk ayat: `مُوسَىٰ`
+  - Makna pada ayat: Musa
+  - Fungsi gramatikal: PN – genitive masculine proper noun → Musa ; اسم علم مجرور
+  - Morfologi QAC: `PN – genitive masculine proper noun → Musa ; اسم علم مجرور`
+  - Sumber: [QAC 10:87:3](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A87%3A3%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وقال موسى ربنا - 10-88#Teks ayat|Yunus 10:88]]
+  - Bentuk ayat: `مُوسَىٰ`
+  - Makna pada ayat: Musa
+  - Fungsi gramatikal: PN – nominative masculine proper noun → Musa ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative masculine proper noun → Musa ; اسم علم مرفوع`
+  - Sumber: [QAC 10:88:2](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A88%3A2%29)
 
 ## Pertanyaan terbuka
 

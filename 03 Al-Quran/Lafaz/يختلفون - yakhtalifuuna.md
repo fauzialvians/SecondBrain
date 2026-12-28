@@ -12,6 +12,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/إن هذا القرآن - 27-76#Teks ayat|An-Naml 27:76]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ليبين لهم الذي - 16-39#Teks ayat|An-Nahl 16:39]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/إنما جعل السبت - 16-124#Teks ayat|An-Nahl 16:124]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وما كان الناس - 10-19#Teks ayat|Yunus 10:19]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ولقد بوأنا بني - 10-93#Teks ayat|Yunus 10:93]]"
 cssclasses:
   - arabic-note
 ---
@@ -94,6 +96,22 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 16:124:17](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A124%3A17%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وما كان الناس - 10-19#Teks ayat|Yunus 10:19]]
+  - Bentuk ayat: `يَخْتَلِفُونَ`
+  - Makna pada ayat: mereka perselisihkan
+  - Fungsi gramatikal: V – 3rd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 10:19:17](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A19%3A17%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ولقد بوأنا بني - 10-93#Teks ayat|Yunus 10:93]]
+  - Bentuk ayat: `يَخْتَلِفُونَ`
+  - Makna pada ayat: mereka perselisihkan
+  - Fungsi gramatikal: V – 3rd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 10:93:24](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A93%3A24%29)
 
 ## Pertanyaan terbuka
 

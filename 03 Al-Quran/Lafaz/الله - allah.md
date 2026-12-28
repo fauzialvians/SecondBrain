@@ -973,6 +973,87 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/ما تعبدون من - 12-40#Teks ayat|Yusuf 12:40]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/قال ما خطبكن - 12-51#Teks ayat|Yusuf 12:51]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/ذلك ليعلم أني - 12-52#Teks ayat|Yusuf 12:52]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/إنما السبيل على - 9-93#Teks ayat|At-Tawbah 9:93]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/يعتذرون إليكم إذا - 9-94#Teks ayat|At-Tawbah 9:94]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/سيحلفون بالله لكم - 9-95#Teks ayat|At-Tawbah 9:95]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/يحلفون لكم لترضوا - 9-96#Teks ayat|At-Tawbah 9:96]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/الأعراب أشد كفرا - 9-97#Teks ayat|At-Tawbah 9:97]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ومن الأعراب من - 9-98#Teks ayat|At-Tawbah 9:98]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ومن الأعراب من - 9-99#Teks ayat|At-Tawbah 9:99]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/والسابقون الأولون من - 9-100#Teks ayat|At-Tawbah 9:100]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وآخرون اعترفوا بذنوبهم - 9-102#Teks ayat|At-Tawbah 9:102]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/خذ من أموالهم - 9-103#Teks ayat|At-Tawbah 9:103]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ألم يعلموا أن - 9-104#Teks ayat|At-Tawbah 9:104]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وقل اعملوا فسيرى - 9-105#Teks ayat|At-Tawbah 9:105]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وآخرون مرجون لأمر - 9-106#Teks ayat|At-Tawbah 9:106]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/والذين اتخذوا مسجدا - 9-107#Teks ayat|At-Tawbah 9:107]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/لا تقم فيه - 9-108#Teks ayat|At-Tawbah 9:108]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/أفمن أسس بنيانه - 9-109#Teks ayat|At-Tawbah 9:109]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/لا يزال بنيانهم - 9-110#Teks ayat|At-Tawbah 9:110]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/إن الله اشترى - 9-111#Teks ayat|At-Tawbah 9:111]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/التائبون العابدون الحامدون - 9-112#Teks ayat|At-Tawbah 9:112]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وما كان استغفار - 9-114#Teks ayat|At-Tawbah 9:114]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وما كان الله - 9-115#Teks ayat|At-Tawbah 9:115]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/إن الله له - 9-116#Teks ayat|At-Tawbah 9:116]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/لقد تاب الله - 9-117#Teks ayat|At-Tawbah 9:117]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وعلى الثلاثة الذين - 9-118#Teks ayat|At-Tawbah 9:118]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-119#Teks ayat|At-Tawbah 9:119]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ما كان لأهل - 9-120#Teks ayat|At-Tawbah 9:120]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ولا ينفقون نفقة - 9-121#Teks ayat|At-Tawbah 9:121]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-123#Teks ayat|At-Tawbah 9:123]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وإذا ما أنزلت - 9-127#Teks ayat|At-Tawbah 9:127]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/فإن تولوا فقل - 9-129#Teks ayat|At-Tawbah 9:129]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/إن ربكم الله - 10-3#Teks ayat|Yunus 10:3]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/إليه مرجعكم جميعا - 10-4#Teks ayat|Yunus 10:4]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/هو الذي جعل - 10-5#Teks ayat|Yunus 10:5]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/إن في اختلاف - 10-6#Teks ayat|Yunus 10:6]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/دعواهم فيها سبحانك - 10-10#Teks ayat|Yunus 10:10]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ولو يعجل الله - 10-11#Teks ayat|Yunus 10:11]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/قل لو شاء - 10-16#Teks ayat|Yunus 10:16]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/فمن أظلم ممن - 10-17#Teks ayat|Yunus 10:17]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ويعبدون من دون - 10-18#Teks ayat|Yunus 10:18]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ويقولون لولا أنزل - 10-20#Teks ayat|Yunus 10:20]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وإذا أذقنا الناس - 10-21#Teks ayat|Yunus 10:21]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/هو الذي يسيركم - 10-22#Teks ayat|Yunus 10:22]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/والله يدعو إلى - 10-25#Teks ayat|Yunus 10:25]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/والذين كسبوا السيئات - 10-27#Teks ayat|Yunus 10:27]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/فكفى بالله شهيدا - 10-29#Teks ayat|Yunus 10:29]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/هنالك تبلو كل - 10-30#Teks ayat|Yunus 10:30]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/قل من يرزقكم - 10-31#Teks ayat|Yunus 10:31]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/فذلكم الله ربكم - 10-32#Teks ayat|Yunus 10:32]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/قل هل من - 10-34#Teks ayat|Yunus 10:34]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/قل هل من - 10-35#Teks ayat|Yunus 10:35]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وما يتبع أكثرهم - 10-36#Teks ayat|Yunus 10:36]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وما كان هذا - 10-37#Teks ayat|Yunus 10:37]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/أم يقولون افتراه - 10-38#Teks ayat|Yunus 10:38]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/إن الله لا - 10-44#Teks ayat|Yunus 10:44]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ويوم يحشرهم كأن - 10-45#Teks ayat|Yunus 10:45]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وإما نرينك بعض - 10-46#Teks ayat|Yunus 10:46]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/قل لا أملك - 10-49#Teks ayat|Yunus 10:49]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ألا إن لله - 10-55#Teks ayat|Yunus 10:55]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/قل بفضل الله - 10-58#Teks ayat|Yunus 10:58]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/قل أرأيتم ما - 10-59#Teks ayat|Yunus 10:59]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وما ظن الذين - 10-60#Teks ayat|Yunus 10:60]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ألا إن أولياء - 10-62#Teks ayat|Yunus 10:62]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/لهم البشرى في - 10-64#Teks ayat|Yunus 10:64]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ولا يحزنك قولهم - 10-65#Teks ayat|Yunus 10:65]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ألا إن لله - 10-66#Teks ayat|Yunus 10:66]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/قالوا اتخذ الله - 10-68#Teks ayat|Yunus 10:68]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/قل إن الذين - 10-69#Teks ayat|Yunus 10:69]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/واتل عليهم نبأ - 10-71#Teks ayat|Yunus 10:71]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/فإن توليتم فما - 10-72#Teks ayat|Yunus 10:72]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/فلما ألقوا قال - 10-81#Teks ayat|Yunus 10:81]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ويحق الله الحق - 10-82#Teks ayat|Yunus 10:82]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وقال موسى يا قوم - 10-84#Teks ayat|Yunus 10:84]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/فقالوا على الله - 10-85#Teks ayat|Yunus 10:85]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ولا تكونن من - 10-95#Teks ayat|Yunus 10:95]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وما كان لنفس - 10-100#Teks ayat|Yunus 10:100]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/قل يا أيها الناس - 10-104#Teks ayat|Yunus 10:104]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ولا تدع من - 10-106#Teks ayat|Yunus 10:106]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وإن يمسسك الله - 10-107#Teks ayat|Yunus 10:107]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/واتبع ما يوحى - 10-109#Teks ayat|Yunus 10:109]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ألا تعبدوا إلا - 11-2#Teks ayat|Hud 11:2]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/إلى الله مرجعكم - 11-4#Teks ayat|Hud 11:4]]"
 cssclasses:
   - arabic-note
 ---
@@ -10664,6 +10745,796 @@ cssclasses:
   - Fungsi gramatikal: PN – accusative proper noun → Allah ; لفظ الجلالة منصوب
   - Morfologi QAC: `PN – accusative proper noun → Allah ; لفظ الجلالة منصوب`
   - Sumber: [QAC 12:52:8](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A52%3A8%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/إنما السبيل على - 9-93#Teks ayat|At-Tawbah 9:93]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 9:93:14](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A93%3A14%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/يعتذرون إليكم إذا - 9-94#Teks ayat|At-Tawbah 9:94]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 9:94:14](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A94%3A14%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/يعتذرون إليكم إذا - 9-94#Teks ayat|At-Tawbah 9:94]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 9:94:18](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A94%3A18%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/سيحلفون بالله لكم - 9-95#Teks ayat|At-Tawbah 9:95]]
+  - Bentuk ayat: `بِاللَّهِ`
+  - Makna pada ayat: dengan Allah
+  - Fungsi gramatikal: P – prefixed preposition bi ; PN – genitive proper noun → Allah ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PN – genitive proper noun → Allah ; جار ومجرور`
+  - Sumber: [QAC 9:95:2](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A95%3A2%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/يحلفون لكم لترضوا - 9-96#Teks ayat|At-Tawbah 9:96]]
+  - Bentuk ayat: `اللَّهَ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – accusative proper noun → Allah ; لفظ الجلالة منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Allah ; لفظ الجلالة منصوب`
+  - Sumber: [QAC 9:96:9](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A96%3A9%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/الأعراب أشد كفرا - 9-97#Teks ayat|At-Tawbah 9:97]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 9:97:11](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A97%3A11%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/الأعراب أشد كفرا - 9-97#Teks ayat|At-Tawbah 9:97]]
+  - Bentuk ayat: `وَاللَّهُ`
+  - Makna pada ayat: dan Allah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – nominative proper noun → Allah ; الواو عاطفة ; لفظ الجلالة مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – nominative proper noun → Allah ; الواو عاطفة ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 9:97:14](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A97%3A14%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ومن الأعراب من - 9-98#Teks ayat|At-Tawbah 9:98]]
+  - Bentuk ayat: `وَاللَّهُ`
+  - Makna pada ayat: dan Allah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – nominative proper noun → Allah ; الواو عاطفة ; لفظ الجلالة مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – nominative proper noun → Allah ; الواو عاطفة ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 9:98:14](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A98%3A14%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ومن الأعراب من - 9-99#Teks ayat|At-Tawbah 9:99]]
+  - Bentuk ayat: `بِاللَّهِ`
+  - Makna pada ayat: kepada Allah
+  - Fungsi gramatikal: P – prefixed preposition bi ; PN – genitive proper noun → Allah ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PN – genitive proper noun → Allah ; جار ومجرور`
+  - Sumber: [QAC 9:99:5](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A99%3A5%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ومن الأعراب من - 9-99#Teks ayat|At-Tawbah 9:99]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 9:99:13](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A99%3A13%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ومن الأعراب من - 9-99#Teks ayat|At-Tawbah 9:99]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 9:99:21](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A99%3A21%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ومن الأعراب من - 9-99#Teks ayat|At-Tawbah 9:99]]
+  - Bentuk ayat: `اللَّهَ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – accusative proper noun → Allah ; لفظ الجلالة منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Allah ; لفظ الجلالة منصوب`
+  - Sumber: [QAC 9:99:25](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A99%3A25%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/والسابقون الأولون من - 9-100#Teks ayat|At-Tawbah 9:100]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 9:100:10](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A100%3A10%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وآخرون اعترفوا بذنوبهم - 9-102#Teks ayat|At-Tawbah 9:102]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 9:102:10](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A102%3A10%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وآخرون اعترفوا بذنوبهم - 9-102#Teks ayat|At-Tawbah 9:102]]
+  - Bentuk ayat: `اللَّهَ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – accusative proper noun → Allah ; لفظ الجلالة منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Allah ; لفظ الجلالة منصوب`
+  - Sumber: [QAC 9:102:15](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A102%3A15%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/خذ من أموالهم - 9-103#Teks ayat|At-Tawbah 9:103]]
+  - Bentuk ayat: `وَاللَّهُ`
+  - Makna pada ayat: dan Allah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – nominative proper noun → Allah ; الواو عاطفة ; لفظ الجلالة مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – nominative proper noun → Allah ; الواو عاطفة ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 9:103:14](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A103%3A14%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ألم يعلموا أن - 9-104#Teks ayat|At-Tawbah 9:104]]
+  - Bentuk ayat: `اللَّهَ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – accusative proper noun → Allah ; لفظ الجلالة منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Allah ; لفظ الجلالة منصوب`
+  - Sumber: [QAC 9:104:4](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A104%3A4%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ألم يعلموا أن - 9-104#Teks ayat|At-Tawbah 9:104]]
+  - Bentuk ayat: `اللَّهَ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – accusative proper noun → Allah ; لفظ الجلالة منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Allah ; لفظ الجلالة منصوب`
+  - Sumber: [QAC 9:104:13](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A104%3A13%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وقل اعملوا فسيرى - 9-105#Teks ayat|At-Tawbah 9:105]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 9:105:4](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A105%3A4%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وآخرون مرجون لأمر - 9-106#Teks ayat|At-Tawbah 9:106]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 9:106:4](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A106%3A4%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وآخرون مرجون لأمر - 9-106#Teks ayat|At-Tawbah 9:106]]
+  - Bentuk ayat: `وَاللَّهُ`
+  - Makna pada ayat: dan Allah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – nominative proper noun → Allah ; الواو عاطفة ; لفظ الجلالة مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – nominative proper noun → Allah ; الواو عاطفة ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 9:106:10](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A106%3A10%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/والذين اتخذوا مسجدا - 9-107#Teks ayat|At-Tawbah 9:107]]
+  - Bentuk ayat: `اللَّهَ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – accusative proper noun → Allah ; لفظ الجلالة منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Allah ; لفظ الجلالة منصوب`
+  - Sumber: [QAC 9:107:12](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A107%3A12%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/والذين اتخذوا مسجدا - 9-107#Teks ayat|At-Tawbah 9:107]]
+  - Bentuk ayat: `وَاللَّهُ`
+  - Makna pada ayat: dan Allah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – nominative proper noun → Allah ; الواو عاطفة ; لفظ الجلالة مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – nominative proper noun → Allah ; الواو عاطفة ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 9:107:21](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A107%3A21%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/لا تقم فيه - 9-108#Teks ayat|At-Tawbah 9:108]]
+  - Bentuk ayat: `وَاللَّهُ`
+  - Makna pada ayat: dan Allah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – nominative proper noun → Allah ; الواو عاطفة ; لفظ الجلالة مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – nominative proper noun → Allah ; الواو عاطفة ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 9:108:21](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A108%3A21%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/أفمن أسس بنيانه - 9-109#Teks ayat|At-Tawbah 9:109]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 9:109:7](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A109%3A7%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/أفمن أسس بنيانه - 9-109#Teks ayat|At-Tawbah 9:109]]
+  - Bentuk ayat: `وَاللَّهُ`
+  - Makna pada ayat: dan Allah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – nominative proper noun → Allah ; الواو عاطفة ; لفظ الجلالة مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – nominative proper noun → Allah ; الواو عاطفة ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 9:109:23](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A109%3A23%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/لا يزال بنيانهم - 9-110#Teks ayat|At-Tawbah 9:110]]
+  - Bentuk ayat: `وَاللَّهُ`
+  - Makna pada ayat: dan Allah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – nominative proper noun → Allah ; الواو عاطفة ; لفظ الجلالة مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – nominative proper noun → Allah ; الواو عاطفة ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 9:110:13](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A110%3A13%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/إن الله اشترى - 9-111#Teks ayat|At-Tawbah 9:111]]
+  - Bentuk ayat: `اللَّهَ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – accusative proper noun → Allah ; لفظ الجلالة منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Allah ; لفظ الجلالة منصوب`
+  - Sumber: [QAC 9:111:2](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A111%3A2%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/إن الله اشترى - 9-111#Teks ayat|At-Tawbah 9:111]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 9:111:14](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A111%3A14%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/إن الله اشترى - 9-111#Teks ayat|At-Tawbah 9:111]]
+  - Bentuk ayat: `اللَّهِ ۚ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 9:111:28](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A111%3A28%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/التائبون العابدون الحامدون - 9-112#Teks ayat|At-Tawbah 9:112]]
+  - Bentuk ayat: `اللَّهِ ۗ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 9:112:14](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A112%3A14%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وما كان استغفار - 9-114#Teks ayat|At-Tawbah 9:114]]
+  - Bentuk ayat: `لِّلَّهِ`
+  - Makna pada ayat: bagi Allah
+  - Fungsi gramatikal: P – prefixed preposition lām ; PN – genitive proper noun → Allah ; جار ومجرور
+  - Imbuhan: `لِّ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PN – genitive proper noun → Allah ; جار ومجرور`
+  - Sumber: [QAC 9:114:16](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A114%3A16%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وما كان الله - 9-115#Teks ayat|At-Tawbah 9:115]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 9:115:3](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A115%3A3%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وما كان الله - 9-115#Teks ayat|At-Tawbah 9:115]]
+  - Bentuk ayat: `اللَّهَ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – accusative proper noun → Allah ; لفظ الجلالة منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Allah ; لفظ الجلالة منصوب`
+  - Sumber: [QAC 9:115:15](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A115%3A15%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/إن الله له - 9-116#Teks ayat|At-Tawbah 9:116]]
+  - Bentuk ayat: `اللَّهَ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – accusative proper noun → Allah ; لفظ الجلالة منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Allah ; لفظ الجلالة منصوب`
+  - Sumber: [QAC 9:116:2](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A116%3A2%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/إن الله له - 9-116#Teks ayat|At-Tawbah 9:116]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 9:116:13](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A116%3A13%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/لقد تاب الله - 9-117#Teks ayat|At-Tawbah 9:117]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 9:117:3](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A117%3A3%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وعلى الثلاثة الذين - 9-118#Teks ayat|At-Tawbah 9:118]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 9:118:20](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A118%3A20%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وعلى الثلاثة الذين - 9-118#Teks ayat|At-Tawbah 9:118]]
+  - Bentuk ayat: `اللَّهَ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – accusative proper noun → Allah ; لفظ الجلالة منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Allah ; لفظ الجلالة منصوب`
+  - Sumber: [QAC 9:118:28](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A118%3A28%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-119#Teks ayat|At-Tawbah 9:119]]
+  - Bentuk ayat: `اللَّهَ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – accusative proper noun → Allah ; لفظ الجلالة منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Allah ; لفظ الجلالة منصوب`
+  - Sumber: [QAC 9:119:5](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A119%3A5%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ما كان لأهل - 9-120#Teks ayat|At-Tawbah 9:120]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 9:120:13](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A120%3A13%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ما كان لأهل - 9-120#Teks ayat|At-Tawbah 9:120]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 9:120:30](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A120%3A30%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ما كان لأهل - 9-120#Teks ayat|At-Tawbah 9:120]]
+  - Bentuk ayat: `اللَّهَ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – accusative proper noun → Allah ; لفظ الجلالة منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Allah ; لفظ الجلالة منصوب`
+  - Sumber: [QAC 9:120:48](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A120%3A48%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ولا ينفقون نفقة - 9-121#Teks ayat|At-Tawbah 9:121]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 9:121:14](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A121%3A14%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-123#Teks ayat|At-Tawbah 9:123]]
+  - Bentuk ayat: `اللَّهَ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – accusative proper noun → Allah ; لفظ الجلالة منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Allah ; لفظ الجلالة منصوب`
+  - Sumber: [QAC 9:123:14](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A123%3A14%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وإذا ما أنزلت - 9-127#Teks ayat|At-Tawbah 9:127]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 9:127:16](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A127%3A16%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/فإن تولوا فقل - 9-129#Teks ayat|At-Tawbah 9:129]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 9:129:5](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A129%3A5%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/إن ربكم الله - 10-3#Teks ayat|Yunus 10:3]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 10:3:3](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A3%3A3%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/إن ربكم الله - 10-3#Teks ayat|Yunus 10:3]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 10:3:25](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A3%3A25%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/إليه مرجعكم جميعا - 10-4#Teks ayat|Yunus 10:4]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 10:4:5](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A4%3A5%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/هو الذي جعل - 10-5#Teks ayat|Yunus 10:5]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 10:5:16](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A5%3A16%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/إن في اختلاف - 10-6#Teks ayat|Yunus 10:6]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 10:6:8](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A6%3A8%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/دعواهم فيها سبحانك - 10-10#Teks ayat|Yunus 10:10]]
+  - Bentuk ayat: `لِلَّهِ`
+  - Makna pada ayat: bagi Allah
+  - Fungsi gramatikal: P – prefixed preposition lām ; PN – genitive proper noun → Allah ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PN – genitive proper noun → Allah ; جار ومجرور`
+  - Sumber: [QAC 10:10:12](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A10%3A12%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ولو يعجل الله - 10-11#Teks ayat|Yunus 10:11]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 10:11:3](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A11%3A3%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/قل لو شاء - 10-16#Teks ayat|Yunus 10:16]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 10:16:4](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A16%3A4%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/فمن أظلم ممن - 10-17#Teks ayat|Yunus 10:17]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 10:17:6](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A17%3A6%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ويعبدون من دون - 10-18#Teks ayat|Yunus 10:18]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 10:18:4](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A18%3A4%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ويعبدون من دون - 10-18#Teks ayat|Yunus 10:18]]
+  - Bentuk ayat: `اللَّهِ ۚ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 10:18:14](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A18%3A14%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ويعبدون من دون - 10-18#Teks ayat|Yunus 10:18]]
+  - Bentuk ayat: `اللَّهَ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – accusative proper noun → Allah ; لفظ الجلالة منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Allah ; لفظ الجلالة منصوب`
+  - Sumber: [QAC 10:18:17](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A18%3A17%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ويقولون لولا أنزل - 10-20#Teks ayat|Yunus 10:20]]
+  - Bentuk ayat: `لِلَّهِ`
+  - Makna pada ayat: kepunyaan Allah
+  - Fungsi gramatikal: P – prefixed preposition lām ; PN – genitive proper noun → Allah ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PN – genitive proper noun → Allah ; جار ومجرور`
+  - Sumber: [QAC 10:20:11](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A20%3A11%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وإذا أذقنا الناس - 10-21#Teks ayat|Yunus 10:21]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 10:21:15](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A21%3A15%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/هو الذي يسيركم - 10-22#Teks ayat|Yunus 10:22]]
+  - Bentuk ayat: `اللَّهَ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – accusative proper noun → Allah ; لفظ الجلالة منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Allah ; لفظ الجلالة منصوب`
+  - Sumber: [QAC 10:22:31](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A22%3A31%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/والله يدعو إلى - 10-25#Teks ayat|Yunus 10:25]]
+  - Bentuk ayat: `وَاللَّهُ`
+  - Makna pada ayat: dan Allah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – nominative proper noun → Allah ; الواو عاطفة ; لفظ الجلالة مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – nominative proper noun → Allah ; الواو عاطفة ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 10:25:1](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A25%3A1%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/والذين كسبوا السيئات - 10-27#Teks ayat|Yunus 10:27]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 10:27:12](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A27%3A12%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/فكفى بالله شهيدا - 10-29#Teks ayat|Yunus 10:29]]
+  - Bentuk ayat: `بِاللَّهِ`
+  - Makna pada ayat: dengan Allah
+  - Fungsi gramatikal: P – prefixed preposition bi ; PN – genitive proper noun → Allah ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PN – genitive proper noun → Allah ; جار ومجرور`
+  - Sumber: [QAC 10:29:2](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A29%3A2%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/هنالك تبلو كل - 10-30#Teks ayat|Yunus 10:30]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 10:30:9](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A30%3A9%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/قل من يرزقكم - 10-31#Teks ayat|Yunus 10:31]]
+  - Bentuk ayat: `اللَّهُ ۚ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 10:31:24](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A31%3A24%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/فذلكم الله ربكم - 10-32#Teks ayat|Yunus 10:32]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 10:32:2](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A32%3A2%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/قل هل من - 10-34#Teks ayat|Yunus 10:34]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 10:34:11](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A34%3A11%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/قل هل من - 10-35#Teks ayat|Yunus 10:35]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 10:35:10](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A35%3A10%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وما يتبع أكثرهم - 10-36#Teks ayat|Yunus 10:36]]
+  - Bentuk ayat: `اللَّهَ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – accusative proper noun → Allah ; لفظ الجلالة منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Allah ; لفظ الجلالة منصوب`
+  - Sumber: [QAC 10:36:14](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A36%3A14%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وما كان هذا - 10-37#Teks ayat|Yunus 10:37]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 10:37:9](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A37%3A9%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/أم يقولون افتراه - 10-38#Teks ayat|Yunus 10:38]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 10:38:13](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A38%3A13%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/إن الله لا - 10-44#Teks ayat|Yunus 10:44]]
+  - Bentuk ayat: `اللَّهَ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – accusative proper noun → Allah ; لفظ الجلالة منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Allah ; لفظ الجلالة منصوب`
+  - Sumber: [QAC 10:44:2](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A44%3A2%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ويوم يحشرهم كأن - 10-45#Teks ayat|Yunus 10:45]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 10:45:17](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A45%3A17%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وإما نرينك بعض - 10-46#Teks ayat|Yunus 10:46]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 10:46:11](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A46%3A11%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/قل لا أملك - 10-49#Teks ayat|Yunus 10:49]]
+  - Bentuk ayat: `اللَّهُ ۗ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 10:49:11](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A49%3A11%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ألا إن لله - 10-55#Teks ayat|Yunus 10:55]]
+  - Bentuk ayat: `لِلَّهِ`
+  - Makna pada ayat: kepunyaan Allah
+  - Fungsi gramatikal: P – prefixed preposition lām ; PN – genitive proper noun → Allah ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PN – genitive proper noun → Allah ; جار ومجرور`
+  - Sumber: [QAC 10:55:3](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A55%3A3%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ألا إن لله - 10-55#Teks ayat|Yunus 10:55]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 10:55:11](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A55%3A11%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/قل بفضل الله - 10-58#Teks ayat|Yunus 10:58]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 10:58:3](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A58%3A3%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/قل أرأيتم ما - 10-59#Teks ayat|Yunus 10:59]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 10:59:5](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A59%3A5%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/قل أرأيتم ما - 10-59#Teks ayat|Yunus 10:59]]
+  - Bentuk ayat: `آللَّهُ`
+  - Makna pada ayat: apakah Allah
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; PN – nominative proper noun → Allah ; الهمزة همزة استفهام ; لفظ الجلالة مرفوع
+  - Imbuhan: `آ` (segmen QAC INTG)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; PN – nominative proper noun → Allah ; الهمزة همزة استفهام ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 10:59:14](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A59%3A14%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/قل أرأيتم ما - 10-59#Teks ayat|Yunus 10:59]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 10:59:19](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A59%3A19%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وما ظن الذين - 10-60#Teks ayat|Yunus 10:60]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 10:60:6](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A60%3A6%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وما ظن الذين - 10-60#Teks ayat|Yunus 10:60]]
+  - Bentuk ayat: `اللَّهَ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – accusative proper noun → Allah ; لفظ الجلالة منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Allah ; لفظ الجلالة منصوب`
+  - Sumber: [QAC 10:60:11](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A60%3A11%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ألا إن أولياء - 10-62#Teks ayat|Yunus 10:62]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 10:62:4](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A62%3A4%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/لهم البشرى في - 10-64#Teks ayat|Yunus 10:64]]
+  - Bentuk ayat: `اللَّهِ ۚ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 10:64:11](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A64%3A11%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ولا يحزنك قولهم - 10-65#Teks ayat|Yunus 10:65]]
+  - Bentuk ayat: `لِلَّهِ`
+  - Makna pada ayat: kepunyaan Allah
+  - Fungsi gramatikal: P – prefixed preposition lām ; PN – genitive proper noun → Allah ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PN – genitive proper noun → Allah ; جار ومجرور`
+  - Sumber: [QAC 10:65:6](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A65%3A6%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ألا إن لله - 10-66#Teks ayat|Yunus 10:66]]
+  - Bentuk ayat: `لِلَّهِ`
+  - Makna pada ayat: kepunyaan Allah
+  - Fungsi gramatikal: P – prefixed preposition lām ; PN – genitive proper noun → Allah ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PN – genitive proper noun → Allah ; جار ومجرور`
+  - Sumber: [QAC 10:66:3](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A66%3A3%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ألا إن لله - 10-66#Teks ayat|Yunus 10:66]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 10:66:16](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A66%3A16%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/قالوا اتخذ الله - 10-68#Teks ayat|Yunus 10:68]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 10:68:3](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A68%3A3%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/قالوا اتخذ الله - 10-68#Teks ayat|Yunus 10:68]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 10:68:22](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A68%3A22%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/قل إن الذين - 10-69#Teks ayat|Yunus 10:69]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 10:69:6](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A69%3A6%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/واتل عليهم نبأ - 10-71#Teks ayat|Yunus 10:71]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 10:71:16](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A71%3A16%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/واتل عليهم نبأ - 10-71#Teks ayat|Yunus 10:71]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 10:71:18](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A71%3A18%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/فإن توليتم فما - 10-72#Teks ayat|Yunus 10:72]]
+  - Bentuk ayat: `اللَّهِ ۖ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 10:72:11](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A72%3A11%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/فلما ألقوا قال - 10-81#Teks ayat|Yunus 10:81]]
+  - Bentuk ayat: `اللَّهَ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – accusative proper noun → Allah ; لفظ الجلالة منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Allah ; لفظ الجلالة منصوب`
+  - Sumber: [QAC 10:81:10](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A81%3A10%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/فلما ألقوا قال - 10-81#Teks ayat|Yunus 10:81]]
+  - Bentuk ayat: `اللَّهَ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – accusative proper noun → Allah ; لفظ الجلالة منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Allah ; لفظ الجلالة منصوب`
+  - Sumber: [QAC 10:81:13](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A81%3A13%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ويحق الله الحق - 10-82#Teks ayat|Yunus 10:82]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 10:82:2](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A82%3A2%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وقال موسى يا قوم - 10-84#Teks ayat|Yunus 10:84]]
+  - Bentuk ayat: `بِاللَّهِ`
+  - Makna pada ayat: kepada Allah
+  - Fungsi gramatikal: P – prefixed preposition bi ; PN – genitive proper noun → Allah ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PN – genitive proper noun → Allah ; جار ومجرور`
+  - Sumber: [QAC 10:84:7](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A84%3A7%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/فقالوا على الله - 10-85#Teks ayat|Yunus 10:85]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 10:85:3](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A85%3A3%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ولا تكونن من - 10-95#Teks ayat|Yunus 10:95]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 10:95:7](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A95%3A7%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وما كان لنفس - 10-100#Teks ayat|Yunus 10:100]]
+  - Bentuk ayat: `اللَّهِ ۚ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 10:100:8](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A100%3A8%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/قل يا أيها الناس - 10-104#Teks ayat|Yunus 10:104]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 10:104:16](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A104%3A16%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/قل يا أيها الناس - 10-104#Teks ayat|Yunus 10:104]]
+  - Bentuk ayat: `اللَّهَ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – accusative proper noun → Allah ; لفظ الجلالة منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Allah ; لفظ الجلالة منصوب`
+  - Sumber: [QAC 10:104:19](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A104%3A19%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ولا تدع من - 10-106#Teks ayat|Yunus 10:106]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 10:106:5](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A106%3A5%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وإن يمسسك الله - 10-107#Teks ayat|Yunus 10:107]]
+  - Bentuk ayat: `اللَّهُ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 10:107:3](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A107%3A3%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/واتبع ما يوحى - 10-109#Teks ayat|Yunus 10:109]]
+  - Bentuk ayat: `اللَّهُ ۚ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Allah ; لفظ الجلالة مرفوع`
+  - Sumber: [QAC 10:109:8](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A109%3A8%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ألا تعبدوا إلا - 11-2#Teks ayat|Hud 11:2]]
+  - Bentuk ayat: `اللَّهَ ۚ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – accusative proper noun → Allah ; لفظ الجلالة منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Allah ; لفظ الجلالة منصوب`
+  - Sumber: [QAC 11:2:4](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A2%3A4%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/إلى الله مرجعكم - 11-4#Teks ayat|Hud 11:4]]
+  - Bentuk ayat: `اللَّهِ`
+  - Makna pada ayat: Allah
+  - Fungsi gramatikal: PN – genitive proper noun → Allah ; لفظ الجلالة مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Allah ; لفظ الجلالة مجرور`
+  - Sumber: [QAC 11:4:2](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A4%3A2%29)
 
 ## Pertanyaan terbuka
 

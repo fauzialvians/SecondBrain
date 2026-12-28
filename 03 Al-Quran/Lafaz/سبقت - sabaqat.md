@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/إن الذين سبقت - 21-101#Teks ayat|Al-Anbiya 21:101]]"
   - "[[03 Al-Quran/Ayat/020 Taha/ولولا كلمة سبقت - 20-129#Teks ayat|Taha 20:129]]"
   - "[[03 Al-Quran/Ayat/011 Hud/ولقد آتينا موسى - 11-110#Teks ayat|Hud 11:110]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وما كان الناس - 10-19#Teks ayat|Yunus 10:19]]"
 cssclasses:
   - arabic-note
 ---
@@ -79,6 +80,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 11:110:9](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A110%3A9%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وما كان الناس - 10-19#Teks ayat|Yunus 10:19]]
+  - Bentuk ayat: `سَبَقَتْ`
+  - Makna pada ayat: terdahulu
+  - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 10:19:10](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A19%3A10%29)
 
 ## Pertanyaan terbuka
 

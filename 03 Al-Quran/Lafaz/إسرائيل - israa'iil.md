@@ -26,6 +26,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وقضينا إلى بني - 17-4#Teks ayat|Al-Isra 17:4]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/ولقد آتينا موسى - 17-101#Teks ayat|Al-Isra 17:101]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وقلنا من بعده - 17-104#Teks ayat|Al-Isra 17:104]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وجاوزنا ببني إسرائيل - 10-90#Teks ayat|Yunus 10:90]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ولقد بوأنا بني - 10-93#Teks ayat|Yunus 10:93]]"
 cssclasses:
   - arabic-note
 ---
@@ -201,6 +203,27 @@ cssclasses:
   - Fungsi gramatikal: PN – genitive proper noun → Israel ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
   - Morfologi QAC: `PN – genitive proper noun → Israel ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
   - Sumber: [QAC 17:104:5](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A104%3A5%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وجاوزنا ببني إسرائيل - 10-90#Teks ayat|Yunus 10:90]]
+  - Bentuk ayat: `إِسْرَائِيلَ`
+  - Makna pada ayat: Israil
+  - Fungsi gramatikal: PN – genitive proper noun → Israel ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive proper noun → Israel ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 10:90:3](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A90%3A3%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وجاوزنا ببني إسرائيل - 10-90#Teks ayat|Yunus 10:90]]
+  - Bentuk ayat: `إِسْرَائِيلَ`
+  - Makna pada ayat: Israil
+  - Fungsi gramatikal: PN – genitive proper noun → Israel ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive proper noun → Israel ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 10:90:24](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A90%3A24%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ولقد بوأنا بني - 10-93#Teks ayat|Yunus 10:93]]
+  - Bentuk ayat: `إِسْرَائِيلَ`
+  - Makna pada ayat: Israil
+  - Fungsi gramatikal: PN – genitive proper noun → Israel ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive proper noun → Israel ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 10:93:4](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A93%3A4%29)
 
 ## Pertanyaan terbuka
 

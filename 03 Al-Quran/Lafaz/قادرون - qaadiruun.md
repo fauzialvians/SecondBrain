@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/077 Al-Mursalat/فقدرنا فنعم القادرون - 77-23#Teks ayat|Al-Mursalat 77:23]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/وأنزلنا من السماء - 23-18#Teks ayat|Al-Mu'minun 23:18]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/وإنا على أن - 23-95#Teks ayat|Al-Mu'minun 23:95]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/إنما مثل الحياة - 10-24#Teks ayat|Yunus 10:24]]"
 cssclasses:
   - arabic-note
 ---
@@ -71,6 +72,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine plural active participle ; اللام لام التوكيد ; اسم مرفوع`
   - Sumber: [QAC 23:95:7](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A95%3A7%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/إنما مثل الحياة - 10-24#Teks ayat|Yunus 10:24]]
+  - Bentuk ayat: `قَادِرُونَ`
+  - Makna pada ayat: mereka menguasai
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 10:24:26](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A24%3A26%29)
 
 ## Pertanyaan terbuka
 

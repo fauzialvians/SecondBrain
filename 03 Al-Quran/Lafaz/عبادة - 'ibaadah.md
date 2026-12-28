@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/قل إنما أنا - 18-110#Teks ayat|Al-Kahf 18:110]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/رب السماوات والأرض - 19-65#Teks ayat|Maryam 19:65]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/كلا سيكفرون بعبادتهم - 19-82#Teks ayat|Maryam 19:82]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/فكفى بالله شهيدا - 10-29#Teks ayat|Yunus 10:29]]"
 cssclasses:
   - arabic-note
 ---
@@ -91,6 +92,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine noun ; PRON – 3rd person masculine plural possessive pronoun ; جار ومجرور و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 19:82:3](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A82%3A3%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/فكفى بالله شهيدا - 10-29#Teks ayat|Yunus 10:29]]
+  - Bentuk ayat: `عِبَادَتِكُمْ`
+  - Makna pada ayat: penyembahan kamu
+  - Fungsi gramatikal: N – genitive feminine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 10:29:9](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A29%3A9%29)
 
 ## Pertanyaan terbuka
 

@@ -35,6 +35,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/جنات عدن يدخلونها - 16-31#Teks ayat|An-Nahl 16:31]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/مثل الجنة التي - 13-35#Teks ayat|Ar-Ra'd 13:35]]"
   - "[[03 Al-Quran/Ayat/011 Hud/تلك من أنباء - 11-49#Teks ayat|Hud 11:49]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-123#Teks ayat|At-Tawbah 9:123]]"
 cssclasses:
   - arabic-note
 ---
@@ -302,6 +303,14 @@ cssclasses:
   - Imbuhan: `لِ` (huruf jar prefiks), `لْ` (artikel penentu isim)
   - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural (form VIII) active participle ; جار ومجرور`
   - Sumber: [QAC 11:49:19](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A49%3A19%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-123#Teks ayat|At-Tawbah 9:123]]
+  - Bentuk ayat: `الْمُتَّقِينَ`
+  - Makna pada ayat: orang-orang yang bertakwa
+  - Fungsi gramatikal: N – genitive masculine plural (form VIII) active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural (form VIII) active participle ; اسم مجرور`
+  - Sumber: [QAC 9:123:16](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A123%3A16%29)
 
 ## Pertanyaan terbuka
 

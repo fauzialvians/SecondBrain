@@ -56,6 +56,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/ورفع أبويه على - 12-100#Teks ayat|Yusuf 12:100]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وما أرسلنا من - 14-4#Teks ayat|Ibrahim 14:4]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/وكذلك يجتبيك ربك - 12-6#Teks ayat|Yusuf 12:6]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/الأعراب أشد كفرا - 9-97#Teks ayat|At-Tawbah 9:97]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وآخرون مرجون لأمر - 9-106#Teks ayat|At-Tawbah 9:106]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/لا يزال بنيانهم - 9-110#Teks ayat|At-Tawbah 9:110]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/الر تلك آيات - 10-1#Teks ayat|Yunus 10:1]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/الر كتاب أحكمت - 11-1#Teks ayat|Hud 11:1]]"
 cssclasses:
   - arabic-note
 ---
@@ -491,6 +496,46 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
   - Sumber: [QAC 12:6:25](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A6%3A25%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/الأعراب أشد كفرا - 9-97#Teks ayat|At-Tawbah 9:97]]
+  - Bentuk ayat: `حَكِيمٌ`
+  - Makna pada ayat: Maha Bijaksana
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 9:97:16](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A97%3A16%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وآخرون مرجون لأمر - 9-106#Teks ayat|At-Tawbah 9:106]]
+  - Bentuk ayat: `حَكِيمٌ`
+  - Makna pada ayat: Maha Bijaksana
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 9:106:12](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A106%3A12%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/لا يزال بنيانهم - 9-110#Teks ayat|At-Tawbah 9:110]]
+  - Bentuk ayat: `حَكِيمٌ`
+  - Makna pada ayat: Maha Bijaksana
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 9:110:15](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A110%3A15%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/الر تلك آيات - 10-1#Teks ayat|Yunus 10:1]]
+  - Bentuk ayat: `الْحَكِيمِ`
+  - Makna pada ayat: hikmah
+  - Fungsi gramatikal: ADJ – genitive masculine singular adjective ; صفة مجرورة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine singular adjective ; صفة مجرورة`
+  - Sumber: [QAC 10:1:5](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A1%3A5%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/الر كتاب أحكمت - 11-1#Teks ayat|Hud 11:1]]
+  - Bentuk ayat: `حَكِيمٍ`
+  - Makna pada ayat: Maha Bijaksana
+  - Fungsi gramatikal: N – genitive masculine singular indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine singular indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 11:1:9](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A1%3A9%29)
 
 ## Pertanyaan terbuka
 

@@ -61,6 +61,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وسخر لكم الشمس - 14-33#Teks ayat|Ibrahim 14:33]]"
   - "[[03 Al-Quran/Ayat/011 Hud/قالوا يا لوط إنا - 11-81#Teks ayat|Hud 11:81]]"
   - "[[03 Al-Quran/Ayat/011 Hud/وأقم الصلاة طرفي - 11-114#Teks ayat|Hud 11:114]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/إن في اختلاف - 10-6#Teks ayat|Yunus 10:6]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/إنما مثل الحياة - 10-24#Teks ayat|Yunus 10:24]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/والذين كسبوا السيئات - 10-27#Teks ayat|Yunus 10:27]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/هو الذي جعل - 10-67#Teks ayat|Yunus 10:67]]"
 cssclasses:
   - arabic-note
 ---
@@ -602,6 +606,38 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 11:114:7](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A114%3A7%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/إن في اختلاف - 10-6#Teks ayat|Yunus 10:6]]
+  - Bentuk ayat: `اللَّيْلِ`
+  - Makna pada ayat: malam
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 10:6:4](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A6%3A4%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/إنما مثل الحياة - 10-24#Teks ayat|Yunus 10:24]]
+  - Bentuk ayat: `لَيْلًا`
+  - Makna pada ayat: malam
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 10:24:30](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A24%3A30%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/والذين كسبوا السيئات - 10-27#Teks ayat|Yunus 10:27]]
+  - Bentuk ayat: `اللَّيْلِ`
+  - Makna pada ayat: malam
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 10:27:20](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A27%3A20%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/هو الذي جعل - 10-67#Teks ayat|Yunus 10:67]]
+  - Bentuk ayat: `اللَّيْلَ`
+  - Makna pada ayat: malam
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 10:67:5](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A67%3A5%29)
 
 ## Pertanyaan terbuka
 

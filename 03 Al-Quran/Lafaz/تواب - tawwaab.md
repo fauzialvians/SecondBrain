@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/110 An-Nasr/فسبح بحمد ربك - 110-3#Teks ayat|An-Nasr 110:3]]"
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/يا أيها الذين آمنوا - 49-12#Teks ayat|Al-Hujurat 49:12]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/ولولا فضل الله - 24-10#Teks ayat|An-Nur 24:10]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ألم يعلموا أن - 9-104#Teks ayat|At-Tawbah 9:104]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وعلى الثلاثة الذين - 9-118#Teks ayat|At-Tawbah 9:118]]"
 cssclasses:
   - arabic-note
 ---
@@ -57,6 +59,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine singular indefinite active participle ; اسم مرفوع`
   - Sumber: [QAC 24:10:8](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A10%3A8%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ألم يعلموا أن - 9-104#Teks ayat|At-Tawbah 9:104]]
+  - Bentuk ayat: `التَّوَّابُ`
+  - Makna pada ayat: Maha Penerima taubat
+  - Fungsi gramatikal: N – nominative masculine singular active participle ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine singular active participle ; اسم مرفوع`
+  - Sumber: [QAC 9:104:15](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A104%3A15%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وعلى الثلاثة الذين - 9-118#Teks ayat|At-Tawbah 9:118]]
+  - Bentuk ayat: `التَّوَّابُ`
+  - Makna pada ayat: Maha Penerima taubat
+  - Fungsi gramatikal: N – nominative masculine singular active participle ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine singular active participle ; اسم مرفوع`
+  - Sumber: [QAC 9:118:30](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A118%3A30%29)
 
 ## Pertanyaan terbuka
 

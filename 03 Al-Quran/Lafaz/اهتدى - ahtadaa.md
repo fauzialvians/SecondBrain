@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/وإني لغفار لمن - 20-82#Teks ayat|Taha 20:82]]"
   - "[[03 Al-Quran/Ayat/020 Taha/قل كل متربص - 20-135#Teks ayat|Taha 20:135]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/من اهتدى فإنما - 17-15#Teks ayat|Al-Isra 17:15]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/قل يا أيها الناس - 10-108#Teks ayat|Yunus 10:108]]"
 cssclasses:
   - arabic-note
 ---
@@ -80,6 +81,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form VIII) perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular (form VIII) perfect verb ; فعل ماض`
   - Sumber: [QAC 17:15:2](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A15%3A2%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/قل يا أيها الناس - 10-108#Teks ayat|Yunus 10:108]]
+  - Bentuk ayat: `اهْتَدَىٰ`
+  - Makna pada ayat: mendapat petunjuk
+  - Fungsi gramatikal: V – 3rd person masculine singular (form VIII) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form VIII) perfect verb ; فعل ماض`
+  - Sumber: [QAC 10:108:10](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A108%3A10%29)
 
 ## Pertanyaan terbuka
 

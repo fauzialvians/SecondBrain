@@ -15,6 +15,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/فما ظنكم برب - 37-87#Teks ayat|As-Saffat 37:87]]"
   - "[[03 Al-Quran/Ayat/038 Sad/وما خلقنا السماء - 38-27#Teks ayat|Sad 38:27]]"
   - "[[03 Al-Quran/Ayat/034 Saba/ولقد صدق عليهم - 34-20#Teks ayat|Saba 34:20]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وما يتبع أكثرهم - 10-36#Teks ayat|Yunus 10:36]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وما ظن الذين - 10-60#Teks ayat|Yunus 10:60]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ألا إن لله - 10-66#Teks ayat|Yunus 10:66]]"
 cssclasses:
   - arabic-note
 ---
@@ -138,6 +141,37 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 34:20:5](https://corpus.quran.com/wordmorphology.jsp?location=%2834%3A20%3A5%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وما يتبع أكثرهم - 10-36#Teks ayat|Yunus 10:36]]
+  - Bentuk ayat: `ظَنًّا ۚ`
+  - Makna pada ayat: persangkaan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 10:36:5](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A36%3A5%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وما يتبع أكثرهم - 10-36#Teks ayat|Yunus 10:36]]
+  - Bentuk ayat: `الظَّنَّ`
+  - Makna pada ayat: persangkaan
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 10:36:7](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A36%3A7%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وما ظن الذين - 10-60#Teks ayat|Yunus 10:60]]
+  - Bentuk ayat: `ظَنُّ`
+  - Makna pada ayat: dugaan
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 10:60:2](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A60%3A2%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ألا إن لله - 10-66#Teks ayat|Yunus 10:66]]
+  - Bentuk ayat: `الظَّنَّ`
+  - Makna pada ayat: persangkaan
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 10:66:21](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A66%3A21%29)
 
 ## Pertanyaan terbuka
 

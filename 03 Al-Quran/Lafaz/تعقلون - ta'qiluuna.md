@@ -19,6 +19,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/وما أرسلنا من - 12-109#Teks ayat|Yusuf 12:109]]"
   - "[[03 Al-Quran/Ayat/011 Hud/يا قوم لا أسألكم - 11-51#Teks ayat|Hud 11:51]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/إنا أنزلناه قرآنا - 12-2#Teks ayat|Yusuf 12:2]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/قل لو شاء - 10-16#Teks ayat|Yunus 10:16]]"
 cssclasses:
   - arabic-note
 ---
@@ -158,6 +159,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 12:2:6](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A2%3A6%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/قل لو شاء - 10-16#Teks ayat|Yunus 10:16]]
+  - Bentuk ayat: `تَعْقِلُونَ`
+  - Makna pada ayat: kalian menggunakan akal
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 10:16:18](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A16%3A18%29)
 
 ## Pertanyaan terbuka
 

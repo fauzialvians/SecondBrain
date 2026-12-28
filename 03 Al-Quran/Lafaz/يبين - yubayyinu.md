@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ليبين لهم الذي - 16-39#Teks ayat|An-Nahl 16:39]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ولا تكونوا كالتي - 16-92#Teks ayat|An-Nahl 16:92]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وما أرسلنا من - 14-4#Teks ayat|Ibrahim 14:4]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وما كان الله - 9-115#Teks ayat|At-Tawbah 9:115]]"
 cssclasses:
   - arabic-note
 ---
@@ -92,6 +93,13 @@ cssclasses:
   - Imbuhan: `لِ` (segmen QAC PRP)
   - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 3rd person masculine singular (form II) imperfect verb, subjunctive mood ; اللام لام التعليل ; فعل مضارع منصوب`
   - Sumber: [QAC 14:4:8](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A4%3A8%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وما كان الله - 9-115#Teks ayat|At-Tawbah 9:115]]
+  - Bentuk ayat: `يُبَيِّنَ`
+  - Makna pada ayat: Dia jelaskan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 9:115:10](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A115%3A10%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,7 @@ meaning: "para penolong/pemberi syafaat"
 occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/أم اتخذوا من - 39-43#Teks ayat|Az-Zumar 39:43]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/ولم يكن لهم - 30-13#Teks ayat|Ar-Rum 30:13]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ويعبدون من دون - 10-18#Teks ayat|Yunus 10:18]]"
 cssclasses:
   - arabic-note
 ---
@@ -47,6 +48,15 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
   - Sumber: [QAC 30:13:6](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A13%3A6%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ويعبدون من دون - 10-18#Teks ayat|Yunus 10:18]]
+  - Bentuk ayat: `شُفَعَاؤُنَا`
+  - Makna pada ayat: pemberi syafaat kepada kami
+  - Fungsi gramatikal: N – nominative masculine plural noun ; PRON – 1st person plural possessive pronoun ; اسم مرفوع و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine plural noun ; PRON – 1st person plural possessive pronoun ; اسم مرفوع و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 10:18:12](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A18%3A12%29)
 
 ## Pertanyaan terbuka
 

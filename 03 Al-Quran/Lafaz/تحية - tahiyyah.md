@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/أولئك يجزون الغرفة - 25-75#Teks ayat|Al-Furqan 25:75]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/ليس على الأعمى - 24-61#Teks ayat|An-Nur 24:61]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وأدخل الذين آمنوا - 14-23#Teks ayat|Ibrahim 14:23]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/دعواهم فيها سبحانك - 10-10#Teks ayat|Yunus 10:10]]"
 cssclasses:
   - arabic-note
 ---
@@ -70,6 +71,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative feminine (form II) verbal noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 14:23:15](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A23%3A15%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/دعواهم فيها سبحانك - 10-10#Teks ayat|Yunus 10:10]]
+  - Bentuk ayat: `وَتَحِيَّتُهُمْ`
+  - Makna pada ayat: dan penghormatan mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative feminine (form II) verbal noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative feminine (form II) verbal noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 10:10:5](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A10%3A5%29)
 
 ## Pertanyaan terbuka
 

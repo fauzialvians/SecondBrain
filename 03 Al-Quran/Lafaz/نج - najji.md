@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فخرج منها خائفا - 28-21#Teks ayat|Al-Qasas 28:21]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فافتح بيني وبينهم - 26-118#Teks ayat|Ash-Shu'ara 26:118]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/رب نجني وأهلي - 26-169#Teks ayat|Ash-Shu'ara 26:169]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ونجنا برحمتك من - 10-86#Teks ayat|Yunus 10:86]]"
 cssclasses:
   - arabic-note
 ---
@@ -81,6 +82,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 2nd person masculine singular (form II) imperative verb ; PRON – 1st person singular object pronoun ; فعل أمر والياء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 26:169:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A169%3A2%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ونجنا برحمتك من - 10-86#Teks ayat|Yunus 10:86]]
+  - Bentuk ayat: `وَنَجِّنَا`
+  - Makna pada ayat: dan selamatkanlah kami
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form II) imperative verb ; PRON – 1st person plural object pronoun ; الواو عاطفة ; فعل أمر و«نا» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form II) imperative verb ; PRON – 1st person plural object pronoun ; الواو عاطفة ; فعل أمر و«نا» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 10:86:1](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A86%3A1%29)
 
 ## Pertanyaan terbuka
 

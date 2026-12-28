@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وإذ يقول المنافقون - 33-12#Teks ayat|Al-Ahzab 33:12]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/أفي قلوبهم مرض - 24-50#Teks ayat|An-Nur 24:50]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ليجعل ما يلقي - 22-53#Teks ayat|Al-Hajj 22:53]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وأما الذين في - 9-125#Teks ayat|At-Tawbah 9:125]]"
 cssclasses:
   - arabic-note
 ---
@@ -104,6 +105,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 22:53:9](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A53%3A9%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وأما الذين في - 9-125#Teks ayat|At-Tawbah 9:125]]
+  - Bentuk ayat: `مَّرَضٌ`
+  - Makna pada ayat: penyakit
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 9:125:5](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A125%3A5%29)
 
 ## Pertanyaan terbuka
 

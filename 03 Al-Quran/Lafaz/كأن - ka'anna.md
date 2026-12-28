@@ -26,6 +26,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/فلما جاءت قيل - 27-42#Teks ayat|An-Naml 27:42]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/الله نور السماوات - 24-35#Teks ayat|An-Nur 24:35]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/حنفاء لله غير - 22-31#Teks ayat|Al-Hajj 22:31]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/والذين كسبوا السيئات - 10-27#Teks ayat|Yunus 10:27]]"
 cssclasses:
   - arabic-note
 ---
@@ -239,6 +240,13 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; ACC – accusative particle ; PREV – preventive particle mā ; الفاء استئنافية ; كافة ومكفوفة`
   - Sumber: [QAC 22:31:9](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A31%3A9%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/والذين كسبوا السيئات - 10-27#Teks ayat|Yunus 10:27]]
+  - Bentuk ayat: `كَأَنَّمَا`
+  - Makna pada ayat: seakan-akan
+  - Fungsi gramatikal: ACC – accusative particle ; PREV – preventive particle mā ; كافة ومكفوفة
+  - Morfologi QAC: `ACC – accusative particle ; PREV – preventive particle mā ; كافة ومكفوفة`
+  - Sumber: [QAC 10:27:15](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A27%3A15%29)
 
 ## Pertanyaan terbuka
 

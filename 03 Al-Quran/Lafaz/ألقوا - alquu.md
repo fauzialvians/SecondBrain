@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/قال بل ألقوا - 20-66#Teks ayat|Taha 20:66]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/اذهبوا بقميصي هذا - 12-93#Teks ayat|Yusuf 12:93]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/قال قائل منهم - 12-10#Teks ayat|Yusuf 12:10]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/فلما جاء السحرة - 10-80#Teks ayat|Yunus 10:80]]"
 cssclasses:
   - arabic-note
 ---
@@ -79,6 +80,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 12:10:7](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A10%3A7%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/فلما جاء السحرة - 10-80#Teks ayat|Yunus 10:80]]
+  - Bentuk ayat: `أَلْقُوا`
+  - Makna pada ayat: lemparkan
+  - Fungsi gramatikal: V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 10:80:7](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A80%3A7%29)
 
 ## Pertanyaan terbuka
 

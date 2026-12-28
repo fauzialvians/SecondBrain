@@ -24,6 +24,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/قل من رب - 13-16#Teks ayat|Ar-Ra'd 13:16]]"
   - "[[03 Al-Quran/Ayat/011 Hud/أولئك لم يكونوا - 11-20#Teks ayat|Hud 11:20]]"
   - "[[03 Al-Quran/Ayat/011 Hud/ولا تركنوا إلى - 11-113#Teks ayat|Hud 11:113]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ألا إن أولياء - 10-62#Teks ayat|Yunus 10:62]]"
 cssclasses:
   - arabic-note
 ---
@@ -188,6 +189,13 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
   - Sumber: [QAC 11:113:14](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A113%3A14%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ألا إن أولياء - 10-62#Teks ayat|Yunus 10:62]]
+  - Bentuk ayat: `أَوْلِيَاءَ`
+  - Makna pada ayat: wali-wali
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 10:62:3](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A62%3A3%29)
 
 ## Pertanyaan terbuka
 

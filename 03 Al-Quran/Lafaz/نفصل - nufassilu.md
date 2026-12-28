@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "Kami jelaskan"
 occurrences:
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/ضرب لكم مثلا - 30-28#Teks ayat|Ar-Rum 30:28]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/إنما مثل الحياة - 10-24#Teks ayat|Yunus 10:24]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,13 @@ cssclasses:
   - Fungsi gramatikal: V – 1st person plural (form II) imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 1st person plural (form II) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 30:28:24](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A28%3A24%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/إنما مثل الحياة - 10-24#Teks ayat|Yunus 10:24]]
+  - Bentuk ayat: `نُفَصِّلُ`
+  - Makna pada ayat: Kami jelaskan
+  - Fungsi gramatikal: V – 1st person plural (form II) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 1st person plural (form II) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 10:24:40](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A24%3A40%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,8 @@ meaning: "Madinah"
 occurrences:
   - "[[03 Al-Quran/Ayat/063 Al-Munafiqun/يقولون لئن رجعنا - 63-8#Teks ayat|Al-Munafiqun 63:8]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/لئن لم ينته - 33-60#Teks ayat|Al-Ahzab 33:60]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وممن حولكم من - 9-101#Teks ayat|At-Tawbah 9:101]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ما كان لأهل - 9-120#Teks ayat|At-Tawbah 9:120]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +52,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `PN – genitive feminine proper noun → Medinah ; اسم علم مجرور`
   - Sumber: [QAC 33:60:11](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A60%3A11%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وممن حولكم من - 9-101#Teks ayat|At-Tawbah 9:101]]
+  - Bentuk ayat: `الْمَدِينَةِ ۖ`
+  - Makna pada ayat: Madinah
+  - Fungsi gramatikal: PN – genitive feminine singular proper noun → Medinah ; اسم علم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `PN – genitive feminine singular proper noun → Medinah ; اسم علم مجرور`
+  - Sumber: [QAC 9:101:8](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A101%3A8%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ما كان لأهل - 9-120#Teks ayat|At-Tawbah 9:120]]
+  - Bentuk ayat: `الْمَدِينَةِ`
+  - Makna pada ayat: Madinah
+  - Fungsi gramatikal: PN – genitive feminine singular proper noun → Medinah ; اسم علم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `PN – genitive feminine singular proper noun → Medinah ; اسم علم مجرور`
+  - Sumber: [QAC 9:120:4](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A120%3A4%29)
 
 ## Pertanyaan terbuka
 

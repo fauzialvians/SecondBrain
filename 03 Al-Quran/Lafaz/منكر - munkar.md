@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/الذين إن مكناهم - 22-41#Teks ayat|Al-Hajj 22:41]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وإذا تتلى عليهم - 22-72#Teks ayat|Al-Hajj 22:72]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/إن الله يأمر - 16-90#Teks ayat|An-Nahl 16:90]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/التائبون العابدون الحامدون - 9-112#Teks ayat|At-Tawbah 9:112]]"
 cssclasses:
   - arabic-note
 ---
@@ -104,6 +105,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine (form IV) passive participle ; الواو عاطفة ; اسم مجرور`
   - Sumber: [QAC 16:90:12](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A90%3A12%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/التائبون العابدون الحامدون - 9-112#Teks ayat|At-Tawbah 9:112]]
+  - Bentuk ayat: `الْمُنكَرِ`
+  - Makna pada ayat: kemungkaran
+  - Fungsi gramatikal: N – genitive masculine (form IV) passive participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine (form IV) passive participle ; اسم مجرور`
+  - Sumber: [QAC 9:112:11](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A112%3A11%29)
 
 ## Pertanyaan terbuka
 

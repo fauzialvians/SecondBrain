@@ -22,6 +22,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ولو يؤاخذ الله - 16-61#Teks ayat|An-Nahl 16:61]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/الله الذي رفع - 13-2#Teks ayat|Ar-Ra'd 13:2]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/قالت رسلهم أفي - 14-10#Teks ayat|Ibrahim 14:10]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/وأن استغفروا ربكم - 11-3#Teks ayat|Hud 11:3]]"
 cssclasses:
   - arabic-note
 ---
@@ -185,6 +186,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite (form II) passive participle ; اسم مجرور`
   - Sumber: [QAC 14:10:17](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A10%3A17%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/وأن استغفروا ربكم - 11-3#Teks ayat|Hud 11:3]]
+  - Bentuk ayat: `مُّسَمًّى`
+  - Makna pada ayat: tertentu
+  - Fungsi gramatikal: N – genitive masculine indefinite (form II) passive participle ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite (form II) passive participle ; اسم مجرور`
+  - Sumber: [QAC 11:3:12](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A3%3A12%29)
 
 ## Pertanyaan terbuka
 

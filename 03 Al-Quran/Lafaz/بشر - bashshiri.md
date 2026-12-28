@@ -9,6 +9,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وبشر المؤمنين بأن - 33-47#Teks ayat|Al-Ahzab 33:47]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ولكل أمة جعلنا - 22-34#Teks ayat|Al-Hajj 22:34]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/لن ينال الله - 22-37#Teks ayat|Al-Hajj 22:37]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/التائبون العابدون الحامدون - 9-112#Teks ayat|At-Tawbah 9:112]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/أكان للناس عجبا - 10-2#Teks ayat|Yunus 10:2]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وأوحينا إلى موسى - 10-87#Teks ayat|Yunus 10:87]]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +71,30 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form II) imperative verb ; الواو عاطفة ; فعل أمر`
   - Sumber: [QAC 22:37:19](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A37%3A19%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/التائبون العابدون الحامدون - 9-112#Teks ayat|At-Tawbah 9:112]]
+  - Bentuk ayat: `وَبَشِّرِ`
+  - Makna pada ayat: dan gembirakanlah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form II) imperative verb ; الواو عاطفة ; فعل أمر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form II) imperative verb ; الواو عاطفة ; فعل أمر`
+  - Sumber: [QAC 9:112:15](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A112%3A15%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/أكان للناس عجبا - 10-2#Teks ayat|Yunus 10:2]]
+  - Bentuk ayat: `وَبَشِّرِ`
+  - Makna pada ayat: dan gembirakanlah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form II) imperative verb ; الواو عاطفة ; فعل أمر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form II) imperative verb ; الواو عاطفة ; فعل أمر`
+  - Sumber: [QAC 10:2:12](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A2%3A12%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وأوحينا إلى موسى - 10-87#Teks ayat|Yunus 10:87]]
+  - Bentuk ayat: `وَبَشِّرِ`
+  - Makna pada ayat: dan gembirakanlah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form II) imperative verb ; الواو عاطفة ; فعل أمر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form II) imperative verb ; الواو عاطفة ; فعل أمر`
+  - Sumber: [QAC 10:87:15](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A87%3A15%29)
 
 ## Pertanyaan terbuka
 

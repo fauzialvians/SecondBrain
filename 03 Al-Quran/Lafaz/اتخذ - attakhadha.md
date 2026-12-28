@@ -22,6 +22,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وينذر الذين قالوا - 18-4#Teks ayat|Al-Kahf 18:4]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/فلما بلغا مجمع - 18-61#Teks ayat|Al-Kahf 18:61]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال أرأيت إذ - 18-63#Teks ayat|Al-Kahf 18:63]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/قالوا اتخذ الله - 10-68#Teks ayat|Yunus 10:68]]"
 cssclasses:
   - arabic-note
 ---
@@ -173,6 +174,13 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form VIII) perfect verb ; الواو عاطفة ; فعل ماض`
   - Sumber: [QAC 18:63:16](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A63%3A16%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/قالوا اتخذ الله - 10-68#Teks ayat|Yunus 10:68]]
+  - Bentuk ayat: `اتَّخَذَ`
+  - Makna pada ayat: mengambil/mempunyai
+  - Fungsi gramatikal: V – 3rd person masculine singular (form VIII) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form VIII) perfect verb ; فعل ماض`
+  - Sumber: [QAC 10:68:2](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A68%3A2%29)
 
 ## Pertanyaan terbuka
 

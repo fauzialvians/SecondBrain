@@ -3,9 +3,10 @@ type: quran-lexeme
 lemma: "صَلِّ"
 root: "[[03 Al-Quran/Akar Kata/Referensi/صلو]]"
 part_of_speech: "fiil amar bentuk II orang kedua tunggal maskulin"
-meaning: "dirikanlah salat"
+meaning: "dirikanlah salat; doakanlah"
 occurrences:
   - "[[03 Al-Quran/Ayat/108 Al-Kawthar/فصل لربك وانحر - 108-2#Teks ayat|Al-Kawthar 108:2]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/خذ من أموالهم - 9-103#Teks ayat|At-Tawbah 9:103]]"
 cssclasses:
   - arabic-note
 ---
@@ -16,7 +17,7 @@ cssclasses:
 > **Lafaz:** صَلِّ
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/صلو|صلو]]
 > **Kedudukan:** <span class="pos-fiil">fiil amar bentuk II orang kedua tunggal maskulin</span>
-> **Arti ringkas:** dirikanlah salat
+> **Arti ringkas:** dirikanlah salat; doakanlah
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -42,6 +43,14 @@ cssclasses:
   - Imbuhan: `فَ` (fa istinaf/penyambung)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular (form II) imperative verb ; الفاء استئنافية ; فعل أمر`
   - Sumber: [QAC 108:2:1](https://corpus.quran.com/wordmorphology.jsp?location=%28108%3A2%3A1%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/خذ من أموالهم - 9-103#Teks ayat|At-Tawbah 9:103]]
+  - Bentuk ayat: `وَصَلِّ`
+  - Makna pada ayat: dan doakanlah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form II) imperative verb ; الواو عاطفة ; فعل أمر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form II) imperative verb ; الواو عاطفة ; فعل أمر`
+  - Sumber: [QAC 9:103:8](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A103%3A8%29)
 
 ## Pertanyaan terbuka
 

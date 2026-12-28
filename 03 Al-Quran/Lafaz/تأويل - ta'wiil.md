@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/قال لا يأتيكما - 12-37#Teks ayat|Yusuf 12:37]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/قالوا أضغاث أحلام - 12-44#Teks ayat|Yusuf 12:44]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/وقال الذي نجا - 12-45#Teks ayat|Yusuf 12:45]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/بل كذبوا بما - 10-39#Teks ayat|Yunus 10:39]]"
 cssclasses:
   - arabic-note
 ---
@@ -128,6 +129,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine (form II) verbal noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 12:45:10](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A45%3A10%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/بل كذبوا بما - 10-39#Teks ayat|Yunus 10:39]]
+  - Bentuk ayat: `تَأْوِيلُهُ ۚ`
+  - Makna pada ayat: penjelasannya
+  - Fungsi gramatikal: N – nominative masculine (form II) verbal noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine (form II) verbal noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 10:39:9](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A39%3A9%29)
 
 ## Pertanyaan terbuka
 

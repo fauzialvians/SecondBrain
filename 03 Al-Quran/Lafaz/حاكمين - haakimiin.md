@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/095 At-Tin/أليس الله بأحكم - 95-8#Teks ayat|At-Tin 95:8]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/فلما استيأسوا منه - 12-80#Teks ayat|Yusuf 12:80]]"
   - "[[03 Al-Quran/Ayat/011 Hud/ونادى نوح ربه - 11-45#Teks ayat|Hud 11:45]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/واتبع ما يوحى - 10-109#Teks ayat|Yunus 10:109]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
   - Sumber: [QAC 11:45:15](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A45%3A15%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/واتبع ما يوحى - 10-109#Teks ayat|Yunus 10:109]]
+  - Bentuk ayat: `الْحَاكِمِينَ`
+  - Makna pada ayat: para hakim
+  - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 10:109:11](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A109%3A11%29)
 
 ## Pertanyaan terbuka
 

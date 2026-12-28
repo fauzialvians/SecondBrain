@@ -19,6 +19,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/نحن أعلم بما - 17-47#Teks ayat|Al-Isra 17:47]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال له صاحبه - 18-37#Teks ayat|Al-Kahf 18:37]]"
   - "[[03 Al-Quran/Ayat/011 Hud/وجاءه قومه يهرعون - 11-78#Teks ayat|Hud 11:78]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/أكان للناس عجبا - 10-2#Teks ayat|Yunus 10:2]]"
 cssclasses:
   - arabic-note
 ---
@@ -184,6 +185,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 11:78:25](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A78%3A25%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/أكان للناس عجبا - 10-2#Teks ayat|Yunus 10:2]]
+  - Bentuk ayat: `رَجُلٍ`
+  - Makna pada ayat: seorang laki-laki
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 10:2:7](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A2%3A7%29)
 
 ## Pertanyaan terbuka
 

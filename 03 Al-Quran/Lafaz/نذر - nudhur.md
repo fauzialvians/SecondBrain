@@ -3,7 +3,7 @@ type: quran-lexeme
 lemma: "نُذُر"
 root: "[[03 Al-Quran/Akar Kata/Referensi/نذر|نذر]]"
 part_of_speech: "isim (QAC POS N)"
-meaning: "antara pemberi peringatan"
+meaning: "para pemberi peringatan; peringatan-peringatan"
 occurrences:
   - "[[03 Al-Quran/Ayat/053 An-Najm/هذا نذير من - 53-56#Teks ayat|An-Najm 53:56]]"
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/حكمة بالغة فما - 54-5#Teks ayat|Al-Qamar 54:5]]"
@@ -18,6 +18,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/فذوقوا عذابي ونذر - 54-39#Teks ayat|Al-Qamar 54:39]]"
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/ولقد جاء آل - 54-41#Teks ayat|Al-Qamar 54:41]]"
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/واذكر أخا عاد - 46-21#Teks ayat|Al-Ahqaf 46:21]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/قل انظروا ماذا - 10-101#Teks ayat|Yunus 10:101]]"
 cssclasses:
   - arabic-note
 ---
@@ -28,7 +29,7 @@ cssclasses:
 > **Lafaz:** نُذُر
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/نذر|نذر]]
 > **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
-> **Arti ringkas:** antara pemberi peringatan
+> **Arti ringkas:** para pemberi peringatan; peringatan-peringatan
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -149,6 +150,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
   - Sumber: [QAC 46:21:10](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A21%3A10%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/قل انظروا ماذا - 10-101#Teks ayat|Yunus 10:101]]
+  - Bentuk ayat: `وَالنُّذُرُ`
+  - Makna pada ayat: dan ancaman
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 10:101:10](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A101%3A10%29)
 
 ## Pertanyaan terbuka
 

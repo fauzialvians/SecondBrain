@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "Kami selamatkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/فاستجبنا له ونجيناه - 21-88#Teks ayat|Al-Anbiya 21:88]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ثم ننجي رسلنا - 10-103#Teks ayat|Yunus 10:103]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,13 @@ cssclasses:
   - Fungsi gramatikal: V – 1st person plural (form IV) imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 1st person plural (form IV) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 21:88:7](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A88%3A7%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ثم ننجي رسلنا - 10-103#Teks ayat|Yunus 10:103]]
+  - Bentuk ayat: `نُنجِ`
+  - Makna pada ayat: menyelamatkan
+  - Fungsi gramatikal: V – 1st person plural (form IV) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 1st person plural (form IV) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 10:103:9](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A103%3A9%29)
 
 ## Pertanyaan terbuka
 

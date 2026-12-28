@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/اسلك يدك في - 28-32#Teks ayat|Al-Qasas 28:32]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/وأدخل يدك في - 27-12#Teks ayat|An-Naml 27:12]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ولوطا آتيناه حكما - 21-74#Teks ayat|Al-Anbiya 21:74]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/يحلفون لكم لترضوا - 9-96#Teks ayat|At-Tawbah 9:96]]"
 cssclasses:
   - arabic-note
 ---
@@ -99,6 +100,14 @@ cssclasses:
   - Fungsi gramatikal: ADJ – accusative masculine plural active participle ; صفة منصوبة
   - Morfologi QAC: `ADJ – accusative masculine plural active participle ; صفة منصوبة`
   - Sumber: [QAC 21:74:16](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A74%3A16%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/يحلفون لكم لترضوا - 9-96#Teks ayat|At-Tawbah 9:96]]
+  - Bentuk ayat: `الْفَاسِقِينَ`
+  - Makna pada ayat: orang-orang yang fasik
+  - Fungsi gramatikal: ADJ – genitive masculine plural active participle ; صفة مجرورة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine plural active participle ; صفة مجرورة`
+  - Sumber: [QAC 9:96:14](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A96%3A14%29)
 
 ## Pertanyaan terbuka
 

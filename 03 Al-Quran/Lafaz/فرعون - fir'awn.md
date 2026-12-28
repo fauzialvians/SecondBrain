@@ -53,6 +53,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/قال لقد علمت - 17-102#Teks ayat|Al-Isra 17:102]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وإذ قال موسى - 14-6#Teks ayat|Ibrahim 14:6]]"
   - "[[03 Al-Quran/Ayat/011 Hud/إلى فرعون وملئه - 11-97#Teks ayat|Hud 11:97]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ثم بعثنا من - 10-75#Teks ayat|Yunus 10:75]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وقال فرعون ائتوني - 10-79#Teks ayat|Yunus 10:79]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/فما آمن لموسى - 10-83#Teks ayat|Yunus 10:83]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وقال موسى ربنا - 10-88#Teks ayat|Yunus 10:88]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وجاوزنا ببني إسرائيل - 10-90#Teks ayat|Yunus 10:90]]"
 cssclasses:
   - arabic-note
 ---
@@ -460,6 +465,48 @@ cssclasses:
   - Fungsi gramatikal: PN – accusative masculine proper noun → Pharaoh ; اسم علم منصوب
   - Morfologi QAC: `PN – accusative masculine proper noun → Pharaoh ; اسم علم منصوب`
   - Sumber: [QAC 11:97:9](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A97%3A9%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ثم بعثنا من - 10-75#Teks ayat|Yunus 10:75]]
+  - Bentuk ayat: `فِرْعَوْنَ`
+  - Makna pada ayat: Fir'aun
+  - Fungsi gramatikal: PN – genitive masculine proper noun → Pharaoh ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive masculine proper noun → Pharaoh ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 10:75:8](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A75%3A8%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وقال فرعون ائتوني - 10-79#Teks ayat|Yunus 10:79]]
+  - Bentuk ayat: `فِرْعَوْنُ`
+  - Makna pada ayat: Fir'aun
+  - Fungsi gramatikal: PN – nominative masculine proper noun → Pharaoh ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative masculine proper noun → Pharaoh ; اسم علم مرفوع`
+  - Sumber: [QAC 10:79:2](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A79%3A2%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/فما آمن لموسى - 10-83#Teks ayat|Yunus 10:83]]
+  - Bentuk ayat: `فِرْعَوْنَ`
+  - Makna pada ayat: Fir'aun
+  - Fungsi gramatikal: PN – genitive masculine proper noun → Pharaoh ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive masculine proper noun → Pharaoh ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 10:83:11](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A83%3A11%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/فما آمن لموسى - 10-83#Teks ayat|Yunus 10:83]]
+  - Bentuk ayat: `فِرْعَوْنَ`
+  - Makna pada ayat: Fir'aun
+  - Fungsi gramatikal: PN – accusative masculine proper noun → Pharaoh ; اسم علم منصوب
+  - Morfologi QAC: `PN – accusative masculine proper noun → Pharaoh ; اسم علم منصوب`
+  - Sumber: [QAC 10:83:16](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A83%3A16%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وقال موسى ربنا - 10-88#Teks ayat|Yunus 10:88]]
+  - Bentuk ayat: `فِرْعَوْنَ`
+  - Makna pada ayat: Fir'aun
+  - Fungsi gramatikal: PN – accusative masculine proper noun → Pharaoh ; اسم علم منصوب
+  - Morfologi QAC: `PN – accusative masculine proper noun → Pharaoh ; اسم علم منصوب`
+  - Sumber: [QAC 10:88:6](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A88%3A6%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وجاوزنا ببني إسرائيل - 10-90#Teks ayat|Yunus 10:90]]
+  - Bentuk ayat: `فِرْعَوْنُ`
+  - Makna pada ayat: Fir'aun
+  - Fungsi gramatikal: PN – nominative masculine proper noun → Pharaoh ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative masculine proper noun → Pharaoh ; اسم علم مرفوع`
+  - Sumber: [QAC 10:90:6](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A90%3A6%29)
 
 ## Pertanyaan terbuka
 

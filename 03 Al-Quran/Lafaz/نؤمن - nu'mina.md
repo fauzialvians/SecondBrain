@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فقالوا أنؤمن لبشرين - 23-47#Teks ayat|Al-Mu'minun 23:47]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وقالوا لن نؤمن - 17-90#Teks ayat|Al-Isra 17:90]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/أو يكون لك - 17-93#Teks ayat|Al-Isra 17:93]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/يعتذرون إليكم إذا - 9-94#Teks ayat|At-Tawbah 9:94]]"
 cssclasses:
   - arabic-note
 ---
@@ -73,6 +74,13 @@ cssclasses:
   - Fungsi gramatikal: V – 1st person plural (form IV) imperfect verb, subjunctive mood ; فعل مضارع منصوب
   - Morfologi QAC: `V – 1st person plural (form IV) imperfect verb, subjunctive mood ; فعل مضارع منصوب`
   - Sumber: [QAC 17:93:12](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A93%3A12%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/يعتذرون إليكم إذا - 9-94#Teks ayat|At-Tawbah 9:94]]
+  - Bentuk ayat: `نُّؤْمِنَ`
+  - Makna pada ayat: kami percaya
+  - Fungsi gramatikal: V – 1st person plural (form IV) imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 1st person plural (form IV) imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 9:94:10](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A94%3A10%29)
 
 ## Pertanyaan terbuka
 

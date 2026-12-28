@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/يعذب من يشاء - 29-21#Teks ayat|Al-Ankabut 29:21]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال أما من - 18-87#Teks ayat|Al-Kahf 18:87]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/ربكم أعلم بكم - 17-54#Teks ayat|Al-Isra 17:54]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وآخرون مرجون لأمر - 9-106#Teks ayat|At-Tawbah 9:106]]"
 cssclasses:
   - arabic-note
 ---
@@ -144,6 +145,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular (form II) imperfect verb, jussive mood ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع مجزوم والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 17:54:10](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A54%3A10%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وآخرون مرجون لأمر - 9-106#Teks ayat|At-Tawbah 9:106]]
+  - Bentuk ayat: `يُعَذِّبُهُمْ`
+  - Makna pada ayat: Dia mengazab/menyiksa mereka
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) imperfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) imperfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 9:106:6](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A106%3A6%29)
 
 ## Pertanyaan terbuka
 

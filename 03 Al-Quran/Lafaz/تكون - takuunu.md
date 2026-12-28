@@ -18,6 +18,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/أو يلقى إليه - 25-8#Teks ayat|Al-Furqan 25:8]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/أفلم يسيروا في - 22-46#Teks ayat|Al-Hajj 22:46]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ولا تكونوا كالتي - 16-92#Teks ayat|An-Nahl 16:92]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/فإن كنت في - 10-94#Teks ayat|Yunus 10:94]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ولا تكونن من - 10-95#Teks ayat|Yunus 10:95]]"
 cssclasses:
   - arabic-note
 ---
@@ -146,7 +148,28 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person feminine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
   - Sumber: [QAC 16:92:15](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A92%3A15%29)
 
+- [[03 Al-Quran/Ayat/010 Yunus/فإن كنت في - 10-94#Teks ayat|Yunus 10:94]]
+  - Bentuk ayat: `تَكُونَنَّ`
+  - Makna pada ayat: sekali-kali kamu adalah
+  - Fungsi gramatikal: V – 3rd person feminine singular imperfect verb ; EMPH – emphatic suffix nūn ; فعل مضارع والنون للتوكيد
+  - Imbuhan: `نَّ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `V – 3rd person feminine singular imperfect verb ; EMPH – emphatic suffix nūn ; فعل مضارع والنون للتوكيد`
+  - Sumber: [QAC 10:94:20](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A94%3A20%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ولا تكونن من - 10-95#Teks ayat|Yunus 10:95]]
+  - Bentuk ayat: `تَكُونَنَّ`
+  - Makna pada ayat: sekali-kali kamu adalah
+  - Fungsi gramatikal: V – 3rd person feminine singular imperfect verb ; EMPH – emphatic suffix nūn ; فعل مضارع والنون للتوكيد
+  - Imbuhan: `نَّ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `V – 3rd person feminine singular imperfect verb ; EMPH – emphatic suffix nūn ; فعل مضارع والنون للتوكيد`
+  - Sumber: [QAC 10:95:2](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A95%3A2%29)
+
 ## Pertanyaan terbuka
+
+- QAC menandai `تَكُونَنَّ` (10:94:20) sebagai orang ketiga feminin, sedangkan gloss dan terjemahan Kemenag memaknainya orang kedua. Perlu dibandingkan dengan rujukan i‘rab.
+- QAC menandai `تَكُونَنَّ` (10:95:2) sebagai orang ketiga feminin, sedangkan gloss dan terjemahan Kemenag memaknainya orang kedua. Perlu dibandingkan dengan rujukan i‘rab.
 
 ## Tautan
 

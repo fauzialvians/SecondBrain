@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/ولقد وصلنا لهم - 28-51#Teks ayat|Al-Qasas 28:51]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وما ذرأ لكم - 16-13#Teks ayat|An-Nahl 16:13]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/تؤتي أكلها كل - 14-25#Teks ayat|Ibrahim 14:25]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/أولا يرون أنهم - 9-126#Teks ayat|At-Tawbah 9:126]]"
 cssclasses:
   - arabic-note
 ---
@@ -94,6 +95,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form V) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 14:25:12](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A25%3A12%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/أولا يرون أنهم - 9-126#Teks ayat|At-Tawbah 9:126]]
+  - Bentuk ayat: `يَذَّكَّرُونَ`
+  - Makna pada ayat: mereka mengambil pelajaran/ingat
+  - Fungsi gramatikal: V – 3rd person masculine plural (form V) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form V) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 9:126:16](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A126%3A16%29)
 
 ## Pertanyaan terbuka
 

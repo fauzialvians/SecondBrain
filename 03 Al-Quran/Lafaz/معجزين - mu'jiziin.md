@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/أو يأخذهم في - 16-46#Teks ayat|An-Nahl 16:46]]"
   - "[[03 Al-Quran/Ayat/011 Hud/أولئك لم يكونوا - 11-20#Teks ayat|Hud 11:20]]"
   - "[[03 Al-Quran/Ayat/011 Hud/قال إنما يأتيكم - 11-33#Teks ayat|Hud 11:33]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ويستنبئونك أحق هو - 10-53#Teks ayat|Yunus 10:53]]"
 cssclasses:
   - arabic-note
 ---
@@ -92,6 +93,14 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine plural (form IV) active participle ; جار ومجرور`
   - Sumber: [QAC 11:33:10](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A33%3A10%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ويستنبئونك أحق هو - 10-53#Teks ayat|Yunus 10:53]]
+  - Bentuk ayat: `بِمُعْجِزِينَ`
+  - Makna pada ayat: dengan orang-orang yang terlepas
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine plural (form IV) active participle ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine plural (form IV) active participle ; جار ومجرور`
+  - Sumber: [QAC 10:53:11](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A53%3A11%29)
 
 ## Pertanyaan terbuka
 

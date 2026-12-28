@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/وما أنت بهاد - 30-53#Teks ayat|Ar-Rum 30:53]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/وما أنت بهادي - 27-81#Teks ayat|An-Naml 27:81]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/ومن يهد الله - 17-97#Teks ayat|Al-Isra 17:97]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ومنهم من ينظر - 10-43#Teks ayat|Yunus 10:43]]"
 cssclasses:
   - arabic-note
 ---
@@ -67,6 +68,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – accusative masculine plural indefinite adjective ; صفة منصوبة`
   - Sumber: [QAC 17:97:19](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A97%3A19%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ومنهم من ينظر - 10-43#Teks ayat|Yunus 10:43]]
+  - Bentuk ayat: `الْعُمْيَ`
+  - Makna pada ayat: orang yang buta
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 10:43:7](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A43%3A7%29)
 
 ## Pertanyaan terbuka
 

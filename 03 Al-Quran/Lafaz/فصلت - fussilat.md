@@ -7,6 +7,7 @@ meaning: "dijelaskan"
 occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/كتاب فصلت آياته - 41-3#Teks ayat|Fussilat 41:3]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/ولو جعلناه قرآنا - 41-44#Teks ayat|Fussilat 41:44]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/الر كتاب أحكمت - 11-1#Teks ayat|Hud 11:1]]"
 cssclasses:
   - arabic-note
 ---
@@ -47,6 +48,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person feminine singular (form II) passive perfect verb ; فعل ماض مبني للمجهول
   - Morfologi QAC: `V – 3rd person feminine singular (form II) passive perfect verb ; فعل ماض مبني للمجهول`
   - Sumber: [QAC 41:44:7](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A44%3A7%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/الر كتاب أحكمت - 11-1#Teks ayat|Hud 11:1]]
+  - Bentuk ayat: `فُصِّلَتْ`
+  - Makna pada ayat: dijelaskan terperinci
+  - Fungsi gramatikal: V – 3rd person feminine singular (form II) passive perfect verb ; فعل ماض مبني للمجهول
+  - Morfologi QAC: `V – 3rd person feminine singular (form II) passive perfect verb ; فعل ماض مبني للمجهول`
+  - Sumber: [QAC 11:1:6](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A1%3A6%29)
 
 ## Pertanyaan terbuka
 

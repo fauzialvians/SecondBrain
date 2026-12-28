@@ -7,6 +7,8 @@ meaning: "lebih berhak"
 occurrences:
   - "[[03 Al-Quran/Ayat/048 Al-Fath/إذ جعل الذين - 48-26#Teks ayat|Al-Fath 48:26]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وإذ تقول للذي - 33-37#Teks ayat|Al-Ahzab 33:37]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/لا تقم فيه - 9-108#Teks ayat|At-Tawbah 9:108]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/قل هل من - 10-35#Teks ayat|Yunus 10:35]]"
 cssclasses:
   - arabic-note
 ---
@@ -47,6 +49,20 @@ cssclasses:
   - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
   - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
   - Sumber: [QAC 33:37:23](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A37%3A23%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/لا تقم فيه - 9-108#Teks ayat|At-Tawbah 9:108]]
+  - Bentuk ayat: `أَحَقُّ`
+  - Makna pada ayat: lebih hak/patut
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 9:108:12](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A108%3A12%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/قل هل من - 10-35#Teks ayat|Yunus 10:35]]
+  - Bentuk ayat: `أَحَقُّ`
+  - Makna pada ayat: lebih berhak
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 10:35:17](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A35%3A17%29)
 
 ## Pertanyaan terbuka
 

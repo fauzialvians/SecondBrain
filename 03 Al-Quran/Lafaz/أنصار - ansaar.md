@@ -3,10 +3,12 @@ type: quran-lexeme
 lemma: "أَنصَار"
 root: "[[03 Al-Quran/Akar Kata/Referensi/نصر|نصر]]"
 part_of_speech: "isim (QAC POS N)"
-meaning: "penolong"
+meaning: "penolong; orang-orang Ansar"
 occurrences:
   - "[[03 Al-Quran/Ayat/071 Nuh/مما خطيئاتهم أغرقوا - 71-25#Teks ayat|Nuh 71:25]]"
   - "[[03 Al-Quran/Ayat/061 As-Saf/يا أيها الذين آمنوا - 61-14#Teks ayat|As-Saf 61:14]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/والسابقون الأولون من - 9-100#Teks ayat|At-Tawbah 9:100]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/لقد تاب الله - 9-117#Teks ayat|At-Tawbah 9:117]]"
 cssclasses:
   - arabic-note
 ---
@@ -17,7 +19,7 @@ cssclasses:
 > **Lafaz:** أَنصَار
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/نصر|نصر]]
 > **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
-> **Arti ringkas:** penolong
+> **Arti ringkas:** penolong; orang-orang Ansar
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -65,6 +67,22 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
   - Sumber: [QAC 61:14:20](https://corpus.quran.com/wordmorphology.jsp?location=%2861%3A14%3A20%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/والسابقون الأولون من - 9-100#Teks ayat|At-Tawbah 9:100]]
+  - Bentuk ayat: `وَالْأَنصَارِ`
+  - Makna pada ayat: dan orang-orang anshor
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural noun → Ansar ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural noun → Ansar ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 9:100:5](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A100%3A5%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/لقد تاب الله - 9-117#Teks ayat|At-Tawbah 9:117]]
+  - Bentuk ayat: `وَالْأَنصَارِ`
+  - Makna pada ayat: dan orang-orang Anshor
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural noun → Ansar ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural noun → Ansar ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 9:117:7](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A117%3A7%29)
 
 ## Pertanyaan terbuka
 

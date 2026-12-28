@@ -3,7 +3,7 @@ type: quran-lexeme
 lemma: "أَوَّلُون"
 root: "[[03 Al-Quran/Akar Kata/Referensi/أول|أول]]"
 part_of_speech: "sifat (QAC POS ADJ)"
-meaning: "terdahulu"
+meaning: "terdahulu; yang pertama"
 occurrences:
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/أوآباؤنا الأولون - 56-48#Teks ayat|Al-Waqi'ah 56:48]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/لا إله إلا - 44-8#Teks ayat|Ad-Dukhan 44:8]]"
@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/أفلم يدبروا القول - 23-68#Teks ayat|Al-Mu'minun 23:68]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/لقد وعدنا نحن - 23-83#Teks ayat|Al-Mu'minun 23:83]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وإذا قيل لهم - 16-24#Teks ayat|An-Nahl 16:24]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/والسابقون الأولون من - 9-100#Teks ayat|At-Tawbah 9:100]]"
 cssclasses:
   - arabic-note
 ---
@@ -27,7 +28,7 @@ cssclasses:
 > **Lafaz:** أَوَّلُون
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/أول|أول]]
 > **Kedudukan:** <span class="pos-isim">sifat (QAC POS ADJ)</span>
-> **Arti ringkas:** terdahulu
+> **Arti ringkas:** terdahulu; yang pertama
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -140,6 +141,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `ADJ – genitive masculine plural adjective ; صفة مجرورة`
   - Sumber: [QAC 16:24:9](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A24%3A9%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/والسابقون الأولون من - 9-100#Teks ayat|At-Tawbah 9:100]]
+  - Bentuk ayat: `الْأَوَّلُونَ`
+  - Makna pada ayat: yang pertama
+  - Fungsi gramatikal: ADJ – nominative masculine plural adjective ; صفة مرفوعة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – nominative masculine plural adjective ; صفة مرفوعة`
+  - Sumber: [QAC 9:100:2](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A100%3A2%29)
 
 ## Pertanyaan terbuka
 

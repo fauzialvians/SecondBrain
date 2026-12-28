@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "bercampur"
 occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/واضرب لهم مثل - 18-45#Teks ayat|Al-Kahf 18:45]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/إنما مثل الحياة - 10-24#Teks ayat|Yunus 10:24]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular (form VIII) perfect verb ; الفاء استئنافية ; فعل ماض`
   - Sumber: [QAC 18:45:10](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A45%3A10%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/إنما مثل الحياة - 10-24#Teks ayat|Yunus 10:24]]
+  - Bentuk ayat: `فَاخْتَلَطَ`
+  - Makna pada ayat: maka/lalu ia bercampur
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular (form VIII) perfect verb ; الفاء استئنافية ; فعل ماض
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular (form VIII) perfect verb ; الفاء استئنافية ; فعل ماض`
+  - Sumber: [QAC 10:24:9](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A24%3A9%29)
 
 ## Pertanyaan terbuka
 

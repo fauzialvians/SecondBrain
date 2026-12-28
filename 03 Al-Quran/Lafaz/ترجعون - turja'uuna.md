@@ -20,6 +20,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/أفحسبتم أنما خلقناكم - 23-115#Teks ayat|Al-Mu'minun 23:115]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/كل نفس ذائقة - 21-35#Teks ayat|Al-Anbiya 21:35]]"
   - "[[03 Al-Quran/Ayat/011 Hud/ولا ينفعكم نصحي - 11-34#Teks ayat|Hud 11:34]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/هو يحيي ويميت - 10-56#Teks ayat|Yunus 10:56]]"
 cssclasses:
   - arabic-note
 ---
@@ -166,6 +167,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
   - Sumber: [QAC 11:34:18](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A34%3A18%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/هو يحيي ويميت - 10-56#Teks ayat|Yunus 10:56]]
+  - Bentuk ayat: `تُرْجَعُونَ`
+  - Makna pada ayat: kalian dikembalikan
+  - Fungsi gramatikal: V – 2nd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
+  - Sumber: [QAC 10:56:5](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A56%3A5%29)
 
 ## Pertanyaan terbuka
 

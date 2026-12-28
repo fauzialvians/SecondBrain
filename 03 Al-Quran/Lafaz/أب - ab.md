@@ -43,6 +43,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/قالوا يا أبانا ما - 12-11#Teks ayat|Yusuf 12:11]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/وجاءوا أباهم عشاء - 12-16#Teks ayat|Yusuf 12:16]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/قالوا يا أبانا إنا - 12-17#Teks ayat|Yusuf 12:17]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وما كان استغفار - 9-114#Teks ayat|At-Tawbah 9:114]]"
 cssclasses:
   - arabic-note
 ---
@@ -462,6 +463,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – accusative masculine singular noun ; PRON – 1st person plural possessive pronoun ; أداة نداء ; اسم منصوب و«نا» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 12:17:2](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A17%3A2%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وما كان استغفار - 9-114#Teks ayat|At-Tawbah 9:114]]
+  - Bentuk ayat: `لِأَبِيهِ`
+  - Makna pada ayat: untuk bapaknya
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `لِ` (huruf jar prefiks), `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 9:114:5](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A114%3A5%29)
 
 ## Pertanyaan terbuka
 

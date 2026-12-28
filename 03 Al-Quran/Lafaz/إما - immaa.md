@@ -11,6 +11,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/حتى إذا بلغ - 18-86#Teks ayat|Al-Kahf 18:86]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/قل من كان - 19-75#Teks ayat|Maryam 19:75]]"
   - "[[03 Al-Quran/Ayat/020 Taha/قالوا يا موسى إما - 20-65#Teks ayat|Taha 20:65]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وآخرون مرجون لأمر - 9-106#Teks ayat|At-Tawbah 9:106]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وإما نرينك بعض - 10-46#Teks ayat|Yunus 10:46]]"
 cssclasses:
   - arabic-note
 ---
@@ -122,9 +124,32 @@ cssclasses:
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; EXL – explanation particle ; الواو عاطفة ; حرف تفصيل`
   - Sumber: [QAC 20:65:6](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A65%3A6%29)
 
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وآخرون مرجون لأمر - 9-106#Teks ayat|At-Tawbah 9:106]]
+  - Bentuk ayat: `إِمَّا`
+  - Makna pada ayat: adapun/adakalanya
+  - Fungsi gramatikal: EXL – explanation particle ; حرف تفصيل
+  - Morfologi QAC: `EXL – explanation particle ; حرف تفصيل`
+  - Sumber: [QAC 9:106:5](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A106%3A5%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وآخرون مرجون لأمر - 9-106#Teks ayat|At-Tawbah 9:106]]
+  - Bentuk ayat: `وَإِمَّا`
+  - Makna pada ayat: dan adapun/adakalanya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; EXL – explanation particle ; الواو عاطفة ; حرف تفصيل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; EXL – explanation particle ; الواو عاطفة ; حرف تفصيل`
+  - Sumber: [QAC 9:106:7](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A106%3A7%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وإما نرينك بعض - 10-46#Teks ayat|Yunus 10:46]]
+  - Bentuk ayat: `وَإِمَّا`
+  - Makna pada ayat: dan jika (Kemenag; gloss Quran.com pada token ini tidak sesuai)
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; EXL – explanation particle ; الواو عاطفة ; حرف تفصيل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; EXL – explanation particle ; الواو عاطفة ; حرف تفصيل`
+  - Sumber: [QAC 10:46:1](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A46%3A1%29)
+
 ## Pertanyaan terbuka
 
-
+- QAC menandai `وَإِمَّا` (10:46:1) sebagai partikel pemerinci, sedangkan terjemahan Kemenag memaknainya “jika”. Perlu dibandingkan dengan rujukan i‘rab.
 
 ## Tautan
 

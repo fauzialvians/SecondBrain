@@ -32,6 +32,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/أولم يروا أنا - 13-41#Teks ayat|Ar-Ra'd 13:41]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/ربنا اغفر لي - 14-41#Teks ayat|Ibrahim 14:41]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/ليجزي الله كل - 14-51#Teks ayat|Ibrahim 14:51]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/هو الذي جعل - 10-5#Teks ayat|Yunus 10:5]]"
 cssclasses:
   - arabic-note
 ---
@@ -290,6 +291,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine (form III) verbal noun ; اسم مجرور`
   - Sumber: [QAC 14:51:10](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A51%3A10%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/هو الذي جعل - 10-5#Teks ayat|Yunus 10:5]]
+  - Bentuk ayat: `وَالْحِسَابَ ۚ`
+  - Makna pada ayat: dan perhitungan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine (form III) verbal noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine (form III) verbal noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 10:5:13](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A5%3A13%29)
 
 ## Pertanyaan terbuka
 

@@ -41,6 +41,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/وقل إني أنا - 15-89#Teks ayat|Al-Hijr 15:89]]"
   - "[[03 Al-Quran/Ayat/011 Hud/فلعلك تارك بعض - 11-12#Teks ayat|Hud 11:12]]"
   - "[[03 Al-Quran/Ayat/011 Hud/ولقد أرسلنا نوحا - 11-25#Teks ayat|Hud 11:25]]"
+  - "[[03 Al-Quran/Ayat/011 Hud/ألا تعبدوا إلا - 11-2#Teks ayat|Hud 11:2]]"
 cssclasses:
   - arabic-note
 ---
@@ -379,6 +380,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 11:25:8](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A25%3A8%29)
+
+- [[03 Al-Quran/Ayat/011 Hud/ألا تعبدوا إلا - 11-2#Teks ayat|Hud 11:2]]
+  - Bentuk ayat: `نَذِيرٌ`
+  - Makna pada ayat: pemberi peringatan
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 11:2:8](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A2%3A8%29)
 
 ## Pertanyaan terbuka
 

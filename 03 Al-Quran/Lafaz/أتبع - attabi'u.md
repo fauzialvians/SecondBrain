@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/قل ما كنت - 46-9#Teks ayat|Al-Ahqaf 46:9]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/قل فأتوا بكتاب - 28-49#Teks ayat|Al-Qasas 28:49]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال له موسى - 18-66#Teks ayat|Al-Kahf 18:66]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وإذا تتلى عليهم - 10-15#Teks ayat|Yunus 10:15]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 1st person singular (form VIII) imperfect verb ; PRON – 2nd person masculine singular object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 18:66:5](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A66%3A5%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وإذا تتلى عليهم - 10-15#Teks ayat|Yunus 10:15]]
+  - Bentuk ayat: `أَتَّبِعُ`
+  - Makna pada ayat: aku mengikuti
+  - Fungsi gramatikal: V – 1st person singular (form VIII) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 1st person singular (form VIII) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 10:15:27](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A15%3A27%29)
 
 ## Pertanyaan terbuka
 

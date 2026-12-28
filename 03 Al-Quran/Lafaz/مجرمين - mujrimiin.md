@@ -31,6 +31,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وترى المجرمين يومئذ - 14-49#Teks ayat|Ibrahim 14:49]]"
   - "[[03 Al-Quran/Ayat/011 Hud/ويا قوم استغفروا ربكم - 11-52#Teks ayat|Hud 11:52]]"
   - "[[03 Al-Quran/Ayat/011 Hud/فلولا كان من - 11-116#Teks ayat|Hud 11:116]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ولقد أهلكنا القرون - 10-13#Teks ayat|Yunus 10:13]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ثم بعثنا من - 10-75#Teks ayat|Yunus 10:75]]"
 cssclasses:
   - arabic-note
 ---
@@ -259,6 +261,21 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
   - Sumber: [QAC 11:116:26](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A116%3A26%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ولقد أهلكنا القرون - 10-13#Teks ayat|Yunus 10:13]]
+  - Bentuk ayat: `الْمُجْرِمِينَ`
+  - Makna pada ayat: orang-orang yang berbuat dosa
+  - Fungsi gramatikal: ADJ – accusative masculine plural (form IV) active participle ; صفة منصوبة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – accusative masculine plural (form IV) active participle ; صفة منصوبة`
+  - Sumber: [QAC 10:13:17](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A13%3A17%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ثم بعثنا من - 10-75#Teks ayat|Yunus 10:75]]
+  - Bentuk ayat: `مُّجْرِمِينَ`
+  - Makna pada ayat: orang-orang yang berdosa
+  - Fungsi gramatikal: ADJ – accusative masculine plural (form IV) active participle ; صفة منصوبة
+  - Morfologi QAC: `ADJ – accusative masculine plural (form IV) active participle ; صفة منصوبة`
+  - Sumber: [QAC 10:75:14](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A75%3A14%29)
 
 ## Pertanyaan terbuka
 

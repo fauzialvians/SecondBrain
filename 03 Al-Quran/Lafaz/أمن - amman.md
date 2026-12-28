@@ -14,6 +14,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/أمن يجيب المضطر - 27-62#Teks ayat|An-Naml 27:62]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/أمن يهديكم في - 27-63#Teks ayat|An-Naml 27:63]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/أمن يبدأ الخلق - 27-64#Teks ayat|An-Naml 27:64]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/قل من يرزقكم - 10-31#Teks ayat|Yunus 10:31]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/قل هل من - 10-35#Teks ayat|Yunus 10:35]]"
 cssclasses:
   - arabic-note
 ---
@@ -104,6 +106,20 @@ cssclasses:
   - Fungsi gramatikal: CONJ – coordinating conjunction ; REL – relative pronoun ; حرف عطف ; اسم موصول
   - Morfologi QAC: `CONJ – coordinating conjunction ; REL – relative pronoun ; حرف عطف ; اسم موصول`
   - Sumber: [QAC 27:64:1](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A64%3A1%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/قل من يرزقكم - 10-31#Teks ayat|Yunus 10:31]]
+  - Bentuk ayat: `أَمَّن`
+  - Makna pada ayat: atau siapakah
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; INTG – interrogative noun ; حرف عطف ; اسم استفهام
+  - Morfologi QAC: `CONJ – coordinating conjunction ; INTG – interrogative noun ; حرف عطف ; اسم استفهام`
+  - Sumber: [QAC 10:31:7](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A31%3A7%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/قل هل من - 10-35#Teks ayat|Yunus 10:35]]
+  - Bentuk ayat: `أَمَّن`
+  - Makna pada ayat: ataukah orang
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; REL – relative pronoun ; حرف عطف ; اسم موصول
+  - Morfologi QAC: `CONJ – coordinating conjunction ; REL – relative pronoun ; حرف عطف ; اسم موصول`
+  - Sumber: [QAC 10:35:20](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A35%3A20%29)
 
 ## Pertanyaan terbuka
 

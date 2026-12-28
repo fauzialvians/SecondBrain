@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/يوم يقول المنافقون - 57-13#Teks ayat|Al-Hadid 57:13]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/لئن لم ينته - 33-60#Teks ayat|Al-Ahzab 33:60]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وإذ يقول المنافقون - 33-12#Teks ayat|Al-Ahzab 33:12]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وممن حولكم من - 9-101#Teks ayat|At-Tawbah 9:101]]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +69,13 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine plural (form III) active participle ; اسم مرفوع`
   - Sumber: [QAC 33:12:3](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A12%3A3%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وممن حولكم من - 9-101#Teks ayat|At-Tawbah 9:101]]
+  - Bentuk ayat: `مُنَافِقُونَ ۖ`
+  - Makna pada ayat: orang-orang munafik
+  - Fungsi gramatikal: N – nominative masculine plural (form III) active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural (form III) active participle ; اسم مرفوع`
+  - Sumber: [QAC 9:101:5](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A101%3A5%29)
 
 ## Pertanyaan terbuka
 

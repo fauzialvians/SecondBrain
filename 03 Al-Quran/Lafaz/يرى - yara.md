@@ -12,6 +12,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/034 Saba/ويرى الذين أوتوا - 34-6#Teks ayat|Saba 34:6]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/الذي يراك حين - 26-218#Teks ayat|Ash-Shu'ara 26:218]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/أو كظلمات في - 24-40#Teks ayat|An-Nur 24:40]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/يعتذرون إليكم إذا - 9-94#Teks ayat|At-Tawbah 9:94]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وقل اعملوا فسيرى - 9-105#Teks ayat|At-Tawbah 9:105]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وإذا ما أنزلت - 9-127#Teks ayat|At-Tawbah 9:127]]"
 cssclasses:
   - arabic-note
 ---
@@ -93,6 +96,31 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, subjunctive mood ; PRON – 3rd person feminine singular object pronoun ; فعل مضارع منصوب و«ها» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 24:40:23](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A40%3A23%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/يعتذرون إليكم إذا - 9-94#Teks ayat|At-Tawbah 9:94]]
+  - Bentuk ayat: `وَسَيَرَى`
+  - Makna pada ayat: dan akan melihat
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; FUT – prefixed future particle sa ; V – 3rd person masculine singular imperfect verb, subjunctive mood ; الواو عاطفة ; حرف استقبال ; فعل مضارع منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `سَ` (segmen QAC FUT)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; FUT – prefixed future particle sa ; V – 3rd person masculine singular imperfect verb, subjunctive mood ; الواو عاطفة ; حرف استقبال ; فعل مضارع منصوب`
+  - Sumber: [QAC 9:94:17](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A94%3A17%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وقل اعملوا فسيرى - 9-105#Teks ayat|At-Tawbah 9:105]]
+  - Bentuk ayat: `فَسَيَرَى`
+  - Makna pada ayat: maka akan melihat
+  - Fungsi gramatikal: REM – prefixed resumption particle ; FUT – prefixed future particle sa ; V – 3rd person masculine singular imperfect verb, subjunctive mood ; الفاء استئنافية ; حرف استقبال ; فعل مضارع منصوب
+  - Imbuhan: `فَ` (segmen QAC REM), `سَ` (segmen QAC FUT)
+  - Morfologi QAC: `REM – prefixed resumption particle ; FUT – prefixed future particle sa ; V – 3rd person masculine singular imperfect verb, subjunctive mood ; الفاء استئنافية ; حرف استقبال ; فعل مضارع منصوب`
+  - Sumber: [QAC 9:105:3](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A105%3A3%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وإذا ما أنزلت - 9-127#Teks ayat|At-Tawbah 9:127]]
+  - Bentuk ayat: `يَرَاكُم`
+  - Makna pada ayat: melihatmu
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, subjunctive mood ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع منصوب والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, subjunctive mood ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع منصوب والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 9:127:10](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A127%3A10%29)
 
 ## Pertanyaan terbuka
 

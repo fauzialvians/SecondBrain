@@ -7,6 +7,7 @@ meaning: "Injil"
 occurrences:
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/ثم قفينا على - 57-27#Teks ayat|Al-Hadid 57:27]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/محمد رسول الله - 48-29#Teks ayat|Al-Fath 48:29]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/إن الله اشترى - 9-111#Teks ayat|At-Tawbah 9:111]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `PN – genitive proper noun → Injeel ; اسم علم مجرور`
   - Sumber: [QAC 48:29:31](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A29%3A31%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/إن الله اشترى - 9-111#Teks ayat|At-Tawbah 9:111]]
+  - Bentuk ayat: `وَالْإِنجِيلِ`
+  - Makna pada ayat: dan Injil
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – genitive proper noun → Injeel ; الواو عاطفة ; اسم علم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – genitive proper noun → Injeel ; الواو عاطفة ; اسم علم مجرور`
+  - Sumber: [QAC 9:111:22](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A111%3A22%29)
 
 ## Pertanyaan terbuka
 

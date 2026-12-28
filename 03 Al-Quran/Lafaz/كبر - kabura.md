@@ -3,11 +3,12 @@ type: quran-lexeme
 lemma: "كَبُرَ"
 root: "[[03 Al-Quran/Akar Kata/Referensi/كبر|كبر]]"
 part_of_speech: "fiil (QAC POS V)"
-meaning: "besar"
+meaning: "besar; terasa berat"
 occurrences:
   - "[[03 Al-Quran/Ayat/061 As-Saf/كبر مقتا عند - 61-3#Teks ayat|As-Saf 61:3]]"
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/شرع لكم من - 42-13#Teks ayat|Ash-Shuraa 42:13]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/الذين يجادلون في - 40-35#Teks ayat|Ghafir 40:35]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/واتل عليهم نبأ - 10-71#Teks ayat|Yunus 10:71]]"
 cssclasses:
   - arabic-note
 ---
@@ -18,7 +19,7 @@ cssclasses:
 > **Lafaz:** كَبُرَ
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/كبر|كبر]]
 > **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
-> **Arti ringkas:** besar
+> **Arti ringkas:** besar; terasa berat
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -56,6 +57,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 40:35:9](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A35%3A9%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/واتل عليهم نبأ - 10-71#Teks ayat|Yunus 10:71]]
+  - Bentuk ayat: `كَبُرَ`
+  - Makna pada ayat: terasa berat
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 10:71:11](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A71%3A11%29)
 
 ## Pertanyaan terbuka
 

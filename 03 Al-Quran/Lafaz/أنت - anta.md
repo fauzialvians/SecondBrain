@@ -59,6 +59,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/قالوا يا شعيب أصلاتك - 11-87#Teks ayat|Hud 11:87]]"
   - "[[03 Al-Quran/Ayat/011 Hud/قالوا يا شعيب ما - 11-91#Teks ayat|Hud 11:91]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/قالوا يا أبانا إنا - 12-17#Teks ayat|Yusuf 12:17]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ومنهم من يستمعون - 10-42#Teks ayat|Yunus 10:42]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ومنهم من ينظر - 10-43#Teks ayat|Yunus 10:43]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/ولو شاء ربك - 10-99#Teks ayat|Yunus 10:99]]"
 cssclasses:
   - arabic-note
 ---
@@ -482,6 +485,30 @@ cssclasses:
   - Fungsi gramatikal: PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل
   - Morfologi QAC: `PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل`
   - Sumber: [QAC 12:17:13](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A17%3A13%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ومنهم من يستمعون - 10-42#Teks ayat|Yunus 10:42]]
+  - Bentuk ayat: `أَفَأَنتَ`
+  - Makna pada ayat: apakah kamu
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; PRON – 2nd person masculine singular personal pronoun ; الهمزة همزة استفهام ; الفاء زائدة ; ضمير منفصل
+  - Imbuhan: `أَ` (segmen QAC INTG), `فَ` (segmen QAC SUP)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; PRON – 2nd person masculine singular personal pronoun ; الهمزة همزة استفهام ; الفاء زائدة ; ضمير منفصل`
+  - Sumber: [QAC 10:42:5](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A42%3A5%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ومنهم من ينظر - 10-43#Teks ayat|Yunus 10:43]]
+  - Bentuk ayat: `أَفَأَنتَ`
+  - Makna pada ayat: apakah kamu
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; PRON – 2nd person masculine singular personal pronoun ; الهمزة همزة استفهام ; الفاء زائدة ; ضمير منفصل
+  - Imbuhan: `أَ` (segmen QAC INTG), `فَ` (segmen QAC SUP)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; PRON – 2nd person masculine singular personal pronoun ; الهمزة همزة استفهام ; الفاء زائدة ; ضمير منفصل`
+  - Sumber: [QAC 10:43:5](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A43%3A5%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/ولو شاء ربك - 10-99#Teks ayat|Yunus 10:99]]
+  - Bentuk ayat: `أَفَأَنتَ`
+  - Makna pada ayat: apakah kamu
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; PRON – 2nd person masculine singular personal pronoun ; الهمزة همزة استفهام ; الفاء زائدة ; ضمير منفصل
+  - Imbuhan: `أَ` (segmen QAC INTG), `فَ` (segmen QAC SUP)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; PRON – 2nd person masculine singular personal pronoun ; الهمزة همزة استفهام ; الفاء زائدة ; ضمير منفصل`
+  - Sumber: [QAC 10:99:10](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A99%3A10%29)
 
 ## Pertanyaan terbuka
 

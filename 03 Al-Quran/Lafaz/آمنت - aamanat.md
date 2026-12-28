@@ -7,6 +7,8 @@ meaning: "beriman"
 occurrences:
   - "[[03 Al-Quran/Ayat/061 As-Saf/يا أيها الذين آمنوا - 61-14#Teks ayat|As-Saf 61:14]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ما آمنت قبلهم - 21-6#Teks ayat|Al-Anbiya 21:6]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/وجاوزنا ببني إسرائيل - 10-90#Teks ayat|Yunus 10:90]]"
+  - "[[03 Al-Quran/Ayat/010 Yunus/فلولا كانت قرية - 10-98#Teks ayat|Yunus 10:98]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +51,20 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person feminine singular (form IV) perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person feminine singular (form IV) perfect verb ; فعل ماض`
   - Sumber: [QAC 21:6:2](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A6%3A2%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/وجاوزنا ببني إسرائيل - 10-90#Teks ayat|Yunus 10:90]]
+  - Bentuk ayat: `آمَنَتْ`
+  - Makna pada ayat: mempercaya
+  - Fungsi gramatikal: V – 3rd person feminine singular (form IV) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular (form IV) perfect verb ; فعل ماض`
+  - Sumber: [QAC 10:90:21](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A90%3A21%29)
+
+- [[03 Al-Quran/Ayat/010 Yunus/فلولا كانت قرية - 10-98#Teks ayat|Yunus 10:98]]
+  - Bentuk ayat: `آمَنَتْ`
+  - Makna pada ayat: beriman
+  - Fungsi gramatikal: V – 3rd person feminine singular (form IV) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular (form IV) perfect verb ; فعل ماض`
+  - Sumber: [QAC 10:98:4](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A98%3A4%29)
 
 ## Pertanyaan terbuka
 

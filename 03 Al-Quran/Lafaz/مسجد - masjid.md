@@ -11,6 +11,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/سبحان الذي أسرى - 17-1#Teks ayat|Al-Isra 17:1]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/إن أحسنتم أحسنتم - 17-7#Teks ayat|Al-Isra 17:7]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وكذلك أعثرنا عليهم - 18-21#Teks ayat|Al-Kahf 18:21]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/والذين اتخذوا مسجدا - 9-107#Teks ayat|At-Tawbah 9:107]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/لا تقم فيه - 9-108#Teks ayat|At-Tawbah 9:108]]"
 cssclasses:
   - arabic-note
 ---
@@ -93,6 +95,23 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun → Mosque ; اسم منصوب`
   - Sumber: [QAC 18:21:32](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A21%3A32%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/والذين اتخذوا مسجدا - 9-107#Teks ayat|At-Tawbah 9:107]]
+  - Bentuk ayat: `مَسْجِدًا`
+  - Makna pada ayat: mesjid
+  - Fungsi gramatikal: N – accusative masculine indefinite noun → Mosque ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun → Mosque ; اسم منصوب`
+  - Sumber: [QAC 9:107:3](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A107%3A3%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/لا تقم فيه - 9-108#Teks ayat|At-Tawbah 9:108]]
+  - Bentuk ayat: `لَّمَسْجِدٌ`
+  - Makna pada ayat: sungguh mesjid
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – nominative masculine indefinite noun → Mosque ; اللام لام التوكيد ; اسم مرفوع
+  - Imbuhan: `لَّ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine indefinite noun → Mosque ; اللام لام التوكيد ; اسم مرفوع`
+  - Sumber: [QAC 9:108:5](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A108%3A5%29)
 
 ## Pertanyaan terbuka
 
