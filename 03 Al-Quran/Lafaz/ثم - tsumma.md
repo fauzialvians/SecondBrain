@@ -221,6 +221,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/ثم ننجي رسلنا - 10-103#Teks ayat|Yunus 10:103]]"
   - "[[03 Al-Quran/Ayat/011 Hud/الر كتاب أحكمت - 11-1#Teks ayat|Hud 11:1]]"
   - "[[03 Al-Quran/Ayat/011 Hud/وأن استغفروا ربكم - 11-3#Teks ayat|Hud 11:3]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/الذين عاهدت منهم - 8-56#Teks ayat|Al-Anfal 8:56]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/إلا الذين عاهدتم - 9-4#Teks ayat|At-Tawbah 9:4]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وإن أحد من - 9-6#Teks ayat|At-Tawbah 9:6]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/لقد نصركم الله - 9-25#Teks ayat|At-Tawbah 9:25]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ثم أنزل الله - 9-26#Teks ayat|At-Tawbah 9:26]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ثم يتوب الله - 9-27#Teks ayat|At-Tawbah 9:27]]"
 cssclasses:
   - arabic-note
 ---
@@ -1944,6 +1950,48 @@ cssclasses:
   - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
   - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
   - Sumber: [QAC 11:3:4](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A3%3A4%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/الذين عاهدت منهم - 8-56#Teks ayat|Al-Anfal 8:56]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 8:56:4](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A56%3A4%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/إلا الذين عاهدتم - 9-4#Teks ayat|At-Tawbah 9:4]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 9:4:6](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A4%3A6%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وإن أحد من - 9-6#Teks ayat|At-Tawbah 9:6]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 9:6:11](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A6%3A11%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/لقد نصركم الله - 9-25#Teks ayat|At-Tawbah 9:25]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 9:25:21](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A25%3A21%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ثم أنزل الله - 9-26#Teks ayat|At-Tawbah 9:26]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 9:26:1](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A26%3A1%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ثم يتوب الله - 9-27#Teks ayat|At-Tawbah 9:27]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 9:27:1](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A27%3A1%29)
 
 ## Pertanyaan terbuka
 

@@ -10,6 +10,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وقال الله لا - 16-51#Teks ayat|An-Nahl 16:51]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/وهو الذي مد - 13-3#Teks ayat|Ar-Ra'd 13:3]]"
   - "[[03 Al-Quran/Ayat/011 Hud/حتى إذا جاء - 11-40#Teks ayat|Hud 11:40]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/إن عدة الشهور - 9-36#Teks ayat|At-Tawbah 9:36]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/إلا تنصروه فقد - 9-40#Teks ayat|At-Tawbah 9:40]]"
 cssclasses:
   - arabic-note
 ---
@@ -71,6 +73,20 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine dual noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine dual noun ; اسم مرفوع`
   - Sumber: [QAC 11:40:13](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A40%3A13%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/إن عدة الشهور - 9-36#Teks ayat|At-Tawbah 9:36]]
+  - Bentuk ayat: `اثْنَا`
+  - Makna pada ayat: dua
+  - Fungsi gramatikal: N – nominative masculine dual noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine dual noun ; اسم مرفوع`
+  - Sumber: [QAC 9:36:6](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A36%3A6%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/إلا تنصروه فقد - 9-40#Teks ayat|At-Tawbah 9:40]]
+  - Bentuk ayat: `اثْنَيْنِ`
+  - Makna pada ayat: dua orang
+  - Fungsi gramatikal: N – genitive masculine dual noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine dual noun ; اسم مجرور`
+  - Sumber: [QAC 9:40:11](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A40%3A11%29)
 
 ## Pertanyaan terbuka
 

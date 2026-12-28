@@ -3,11 +3,12 @@ type: quran-lexeme
 lemma: "يَظْهَرُوا"
 root: "[[03 Al-Quran/Akar Kata/Referensi/ظهر|ظهر]]"
 part_of_speech: "fiil (QAC POS V)"
-meaning: "terang/mengerti"
+meaning: "terang/mengerti; menang/mengalahkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/وقل للمؤمنات يغضضن - 24-31#Teks ayat|An-Nur 24:31]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/فما اسطاعوا أن - 18-97#Teks ayat|Al-Kahf 18:97]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/إنهم إن يظهروا - 18-20#Teks ayat|Al-Kahf 18:20]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/كيف وإن يظهروا - 9-8#Teks ayat|At-Tawbah 9:8]]"
 cssclasses:
   - arabic-note
 ---
@@ -18,7 +19,7 @@ cssclasses:
 > **Lafaz:** يَظْهَرُوا
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/ظهر|ظهر]]
 > **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
-> **Arti ringkas:** terang/mengerti
+> **Arti ringkas:** terang/mengerti; menang/mengalahkan
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -59,6 +60,14 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 18:20:3](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A20%3A3%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/كيف وإن يظهروا - 9-8#Teks ayat|At-Tawbah 9:8]]
+  - Bentuk ayat: `يَظْهَرُوا`
+  - Makna pada ayat: mereka menampakkan/mengalahkan
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 9:8:3](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A8%3A3%29)
 
 ## Pertanyaan terbuka
 

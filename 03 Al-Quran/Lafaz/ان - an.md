@@ -306,6 +306,22 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/وما كان لنفس - 10-100#Teks ayat|Yunus 10:100]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/قل يا أيها الناس - 10-104#Teks ayat|Yunus 10:104]]"
   - "[[03 Al-Quran/Ayat/011 Hud/وأن استغفروا ربكم - 11-3#Teks ayat|Hud 11:3]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/وإن يريدوا أن - 8-62#Teks ayat|Al-Anfal 8:62]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/ما كان لنبي - 8-67#Teks ayat|Al-Anfal 8:67]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ألا تقاتلون قوما - 9-13#Teks ayat|At-Tawbah 9:13]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/أم حسبتم أن - 9-16#Teks ayat|At-Tawbah 9:16]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ما كان للمشركين - 9-17#Teks ayat|At-Tawbah 9:17]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/إنما يعمر مساجد - 9-18#Teks ayat|At-Tawbah 9:18]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/يريدون أن يطفئوا - 9-32#Teks ayat|At-Tawbah 9:32]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/لا يستأذنك الذين - 9-44#Teks ayat|At-Tawbah 9:44]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/قل هل تربصون - 9-52#Teks ayat|At-Tawbah 9:52]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وما منعهم أن - 9-54#Teks ayat|At-Tawbah 9:54]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/يحلفون بالله لكم - 9-62#Teks ayat|At-Tawbah 9:62]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/يحذر المنافقون أن - 9-64#Teks ayat|At-Tawbah 9:64]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/يحلفون بالله ما - 9-74#Teks ayat|At-Tawbah 9:74]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/فرح المخلفون بمقعدهم - 9-81#Teks ayat|At-Tawbah 9:81]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ولا تعجبك أموالهم - 9-85#Teks ayat|At-Tawbah 9:85]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/رضوا بأن يكونوا - 9-87#Teks ayat|At-Tawbah 9:87]]"
 cssclasses:
   - arabic-note
 ---
@@ -2718,6 +2734,126 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; SUB – subordinating conjunction ; الواو عاطفة ; حرف مصدري`
   - Sumber: [QAC 11:3:1](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A3%3A1%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/وإن يريدوا أن - 8-62#Teks ayat|Al-Anfal 8:62]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: akan
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 8:62:3](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A62%3A3%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/ما كان لنبي - 8-67#Teks ayat|Al-Anfal 8:67]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 8:67:4](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A67%3A4%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ألا تقاتلون قوما - 9-13#Teks ayat|At-Tawbah 9:13]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 9:13:16](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A13%3A16%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/أم حسبتم أن - 9-16#Teks ayat|At-Tawbah 9:16]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 9:16:3](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A16%3A3%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ما كان للمشركين - 9-17#Teks ayat|At-Tawbah 9:17]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 9:17:4](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A17%3A4%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/إنما يعمر مساجد - 9-18#Teks ayat|At-Tawbah 9:18]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 9:18:20](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A18%3A20%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/يريدون أن يطفئوا - 9-32#Teks ayat|At-Tawbah 9:32]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa/untuk
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 9:32:2](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A32%3A2%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/يريدون أن يطفئوا - 9-32#Teks ayat|At-Tawbah 9:32]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 9:32:10](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A32%3A10%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/لا يستأذنك الذين - 9-44#Teks ayat|At-Tawbah 9:44]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa/untuk
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 9:44:8](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A44%3A8%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/قل هل تربصون - 9-52#Teks ayat|At-Tawbah 9:52]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 9:52:11](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A52%3A11%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وما منعهم أن - 9-54#Teks ayat|At-Tawbah 9:54]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 9:54:3](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A54%3A3%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/يحلفون بالله لكم - 9-62#Teks ayat|At-Tawbah 9:62]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 9:62:8](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A62%3A8%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/يحذر المنافقون أن - 9-64#Teks ayat|At-Tawbah 9:64]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: jika
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 9:64:3](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A64%3A3%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/يحلفون بالله ما - 9-74#Teks ayat|At-Tawbah 9:74]]
+  - Bentuk ayat: `أَنْ`
+  - Makna pada ayat: telah
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 9:74:19](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A74%3A19%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/فرح المخلفون بمقعدهم - 9-81#Teks ayat|At-Tawbah 9:81]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: untuk
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 9:81:8](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A81%3A8%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ولا تعجبك أموالهم - 9-85#Teks ayat|At-Tawbah 9:85]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: untuk
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 9:85:8](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A85%3A8%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/رضوا بأن يكونوا - 9-87#Teks ayat|At-Tawbah 9:87]]
+  - Bentuk ayat: `بِأَن`
+  - Makna pada ayat: bahwa mereka
+  - Fungsi gramatikal: P – prefixed preposition bi ; SUB – subordinating conjunction ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; SUB – subordinating conjunction ; جار ومجرور`
+  - Sumber: [QAC 9:87:2](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A87%3A2%29)
 
 ## Pertanyaan terbuka
 

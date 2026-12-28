@@ -7,6 +7,7 @@ meaning: "perang"
 occurrences:
   - "[[03 Al-Quran/Ayat/047 Muhammad/ويقول الذين آمنوا - 47-20#Teks ayat|Muhammad 47:20]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ورد الله الذين - 33-25#Teks ayat|Al-Ahzab 33:25]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/يا أيها النبي حرض - 8-65#Teks ayat|Al-Anfal 8:65]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 33:25:12](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A25%3A12%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/يا أيها النبي حرض - 8-65#Teks ayat|Al-Anfal 8:65]]
+  - Bentuk ayat: `الْقِتَالِ ۚ`
+  - Makna pada ayat: berperang
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 8:65:6](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A65%3A6%29)
 
 ## Pertanyaan terbuka
 

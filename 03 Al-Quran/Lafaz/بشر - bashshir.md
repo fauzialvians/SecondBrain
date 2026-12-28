@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/والذين اجتنبوا الطاغوت - 39-17#Teks ayat|Az-Zumar 39:17]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/إنما تنذر من - 36-11#Teks ayat|Ya-Sin 36:11]]"
   - "[[03 Al-Quran/Ayat/031 Luqman/وإذا تتلى عليه - 31-7#Teks ayat|Luqman 31:7]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-34#Teks ayat|At-Tawbah 9:34]]"
 cssclasses:
   - arabic-note
 ---
@@ -81,6 +82,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular (form II) imperative verb ; PRON – 3rd person masculine singular object pronoun ; الفاء استئنافية ; فعل أمر والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 31:7:14](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A7%3A14%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-34#Teks ayat|At-Tawbah 9:34]]
+  - Bentuk ayat: `فَبَشِّرْهُم`
+  - Makna pada ayat: maka beritakan kepada mereka
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine singular (form II) imperative verb ; PRON – 3rd person masculine plural object pronoun ; الفاء استئنافية ; فعل أمر و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (segmen QAC REM), `هُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular (form II) imperative verb ; PRON – 3rd person masculine plural object pronoun ; الفاء استئنافية ; فعل أمر و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 9:34:26](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A34%3A26%29)
 
 ## Pertanyaan terbuka
 

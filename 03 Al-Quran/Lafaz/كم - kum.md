@@ -221,6 +221,16 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/قل أرأيتم ما - 10-59#Teks ayat|Yunus 10:59]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/هو الذي جعل - 10-67#Teks ayat|Yunus 10:67]]"
   - "[[03 Al-Quran/Ayat/011 Hud/ألا تعبدوا إلا - 11-2#Teks ayat|Hud 11:2]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/وإذ زين لهم - 8-48#Teks ayat|Al-Anfal 8:48]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/يا أيها النبي قل - 8-70#Teks ayat|Al-Anfal 8:70]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/إن الذين آمنوا - 8-72#Teks ayat|Al-Anfal 8:72]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وأذان من الله - 9-3#Teks ayat|At-Tawbah 9:3]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/كيف يكون للمشركين - 9-7#Teks ayat|At-Tawbah 9:7]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-38#Teks ayat|At-Tawbah 9:38]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/انفروا خفافا وثقالا - 9-41#Teks ayat|At-Tawbah 9:41]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/قل هل تربصون - 9-52#Teks ayat|At-Tawbah 9:52]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ومنهم الذين يؤذون - 9-61#Teks ayat|At-Tawbah 9:61]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/يحلفون بالله لكم - 9-62#Teks ayat|At-Tawbah 9:62]]"
 cssclasses:
   - arabic-note
 ---
@@ -2272,6 +2282,102 @@ cssclasses:
   - Imbuhan: `لَ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition lām ; PRON – 2nd person masculine plural personal pronoun ; جار ومجرور`
   - Sumber: [QAC 11:2:6](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A2%3A6%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/وإذ زين لهم - 8-48#Teks ayat|Al-Anfal 8:48]]
+  - Bentuk ayat: `لَكُمُ`
+  - Makna pada ayat: bagi kalian
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 2nd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 2nd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 8:48:9](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A48%3A9%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/وإذ زين لهم - 8-48#Teks ayat|Al-Anfal 8:48]]
+  - Bentuk ayat: `لَّكُمْ ۖ`
+  - Makna pada ayat: bagi kalian
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 2nd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَّ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 2nd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 8:48:15](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A48%3A15%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/يا أيها النبي قل - 8-70#Teks ayat|Al-Anfal 8:70]]
+  - Bentuk ayat: `لَكُمْ ۗ`
+  - Makna pada ayat: bagi kalian
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 2nd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 2nd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 8:70:21](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A70%3A21%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/إن الذين آمنوا - 8-72#Teks ayat|Al-Anfal 8:72]]
+  - Bentuk ayat: `لَكُم`
+  - Makna pada ayat: bagi kalian
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 2nd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 2nd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 8:72:23](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A72%3A23%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وأذان من الله - 9-3#Teks ayat|At-Tawbah 9:3]]
+  - Bentuk ayat: `لَّكُمْ ۖ`
+  - Makna pada ayat: bagi kalian
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 2nd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَّ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 2nd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 9:3:20](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A3%3A20%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/كيف يكون للمشركين - 9-7#Teks ayat|At-Tawbah 9:7]]
+  - Bentuk ayat: `لَكُمْ`
+  - Makna pada ayat: bagi kalian
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 2nd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 2nd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 9:7:17](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A7%3A17%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-38#Teks ayat|At-Tawbah 9:38]]
+  - Bentuk ayat: `لَكُمْ`
+  - Makna pada ayat: bagi kalian
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 2nd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 2nd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 9:38:5](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A38%3A5%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-38#Teks ayat|At-Tawbah 9:38]]
+  - Bentuk ayat: `لَكُمُ`
+  - Makna pada ayat: bagi kalian
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 2nd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 2nd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 9:38:8](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A38%3A8%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/انفروا خفافا وثقالا - 9-41#Teks ayat|At-Tawbah 9:41]]
+  - Bentuk ayat: `لَّكُمْ`
+  - Makna pada ayat: bagi kalian
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 2nd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَّ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 2nd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 9:41:12](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A41%3A12%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/قل هل تربصون - 9-52#Teks ayat|At-Tawbah 9:52]]
+  - Bentuk ayat: `بِكُمْ`
+  - Makna pada ayat: dengan/untuk kalian
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 2nd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 2nd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 9:52:10](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A52%3A10%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ومنهم الذين يؤذون - 9-61#Teks ayat|At-Tawbah 9:61]]
+  - Bentuk ayat: `لَّكُمْ`
+  - Makna pada ayat: bagi kalian
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 2nd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَّ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 2nd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 9:61:11](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A61%3A11%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/يحلفون بالله لكم - 9-62#Teks ayat|At-Tawbah 9:62]]
+  - Bentuk ayat: `لَكُمْ`
+  - Makna pada ayat: bagi kalian
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 2nd person masculine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 2nd person masculine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 9:62:3](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A62%3A3%29)
 
 ## Pertanyaan terbuka
 

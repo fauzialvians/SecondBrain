@@ -9,6 +9,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/والذين يؤتون ما - 23-60#Teks ayat|Al-Mu'minun 23:60]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/الذين إن مكناهم - 22-41#Teks ayat|Al-Hajj 22:41]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/قال لن أرسله - 12-66#Teks ayat|Yusuf 12:66]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/فإذا انسلخ الأشهر - 9-5#Teks ayat|At-Tawbah 9:5]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/فإن تابوا وأقاموا - 9-11#Teks ayat|At-Tawbah 9:11]]"
 cssclasses:
   - arabic-note
 ---
@@ -69,6 +71,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 12:66:17](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A66%3A17%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/فإذا انسلخ الأشهر - 9-5#Teks ayat|At-Tawbah 9:5]]
+  - Bentuk ayat: `وَآتَوُا`
+  - Makna pada ayat: dan mereka menunaikan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وُا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 9:5:19](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A5%3A19%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/فإن تابوا وأقاموا - 9-11#Teks ayat|At-Tawbah 9:11]]
+  - Bentuk ayat: `وَآتَوُا`
+  - Makna pada ayat: dan mereka menunaikan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وُا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 9:11:5](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A11%3A5%29)
 
 ## Pertanyaan terbuka
 

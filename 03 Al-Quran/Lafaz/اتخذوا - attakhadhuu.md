@@ -25,6 +25,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/هؤلاء قومنا اتخذوا - 18-15#Teks ayat|Al-Kahf 18:15]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وما نرسل المرسلين - 18-56#Teks ayat|Al-Kahf 18:56]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/والذين اتخذوا مسجدا - 9-107#Teks ayat|At-Tawbah 9:107]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/اتخذوا أحبارهم ورهبانهم - 9-31#Teks ayat|At-Tawbah 9:31]]"
 cssclasses:
   - arabic-note
 ---
@@ -213,6 +214,14 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 9:107:2](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A107%3A2%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/اتخذوا أحبارهم ورهبانهم - 9-31#Teks ayat|At-Tawbah 9:31]]
+  - Bentuk ayat: `اتَّخَذُوا`
+  - Makna pada ayat: mereka mengambil/menjadikan
+  - Fungsi gramatikal: V – 3rd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 9:31:1](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A31%3A1%29)
 
 ## Pertanyaan terbuka
 

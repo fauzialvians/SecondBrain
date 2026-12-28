@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/إن فرعون علا - 28-4#Teks ayat|Al-Qasas 28:4]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/وقل للمؤمنات يغضضن - 24-31#Teks ayat|An-Nur 24:31]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وإذ قال موسى - 14-6#Teks ayat|Ibrahim 14:6]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/قل إن كان - 9-24#Teks ayat|At-Tawbah 9:24]]"
 cssclasses:
   - arabic-note
 ---
@@ -121,6 +122,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 14:6:18](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A6%3A18%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/قل إن كان - 9-24#Teks ayat|At-Tawbah 9:24]]
+  - Bentuk ayat: `وَأَبْنَاؤُكُمْ`
+  - Makna pada ayat: dan anak-anakmu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 9:24:5](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A24%3A5%29)
 
 ## Pertanyaan terbuka
 

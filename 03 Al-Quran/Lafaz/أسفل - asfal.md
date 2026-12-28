@@ -7,6 +7,7 @@ meaning: "paling rendah/rendah"
 occurrences:
   - "[[03 Al-Quran/Ayat/095 At-Tin/ثم رددناه أسفل - 95-5#Teks ayat|At-Tin 95:5]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/إذ جاءوكم من - 33-10#Teks ayat|Al-Ahzab 33:10]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/إذ أنتم بالعدوة - 8-42#Teks ayat|Al-Anfal 8:42]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,13 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine singular noun ; اسم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
   - Morfologi QAC: `N – genitive masculine singular noun ; اسم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
   - Sumber: [QAC 33:10:6](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A10%3A6%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/إذ أنتم بالعدوة - 8-42#Teks ayat|Al-Anfal 8:42]]
+  - Bentuk ayat: `أَسْفَلَ`
+  - Makna pada ayat: lebih rendah
+  - Fungsi gramatikal: LOC – accusative masculine singular location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative masculine singular location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 8:42:9](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A42%3A9%29)
 
 ## Pertanyaan terbuka
 

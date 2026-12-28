@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/019 Maryam/أسمع بهم وأبصر - 19-38#Teks ayat|Maryam 19:38]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/قل لئن اجتمعت - 17-88#Teks ayat|Al-Isra 17:88]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/هؤلاء قومنا اتخذوا - 18-15#Teks ayat|Al-Kahf 18:15]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وما منعهم أن - 9-54#Teks ayat|At-Tawbah 9:54]]"
 cssclasses:
   - arabic-note
 ---
@@ -78,6 +79,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 18:15:8](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A15%3A8%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وما منعهم أن - 9-54#Teks ayat|At-Tawbah 9:54]]
+  - Bentuk ayat: `يَأْتُونَ`
+  - Makna pada ayat: mereka datang/mengerjakan
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 9:54:13](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A54%3A13%29)
 
 ## Pertanyaan terbuka
 

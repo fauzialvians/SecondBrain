@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "tuhan-tuhan"
 occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/يا صاحبي السجن أأرباب - 12-39#Teks ayat|Yusuf 12:39]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/اتخذوا أحبارهم ورهبانهم - 9-31#Teks ayat|At-Tawbah 9:31]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `INTG – prefixed interrogative alif ; N – nominative masculine plural indefinite noun ; الهمزة همزة استفهام ; اسم مرفوع`
   - Sumber: [QAC 12:39:3](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A39%3A3%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/اتخذوا أحبارهم ورهبانهم - 9-31#Teks ayat|At-Tawbah 9:31]]
+  - Bentuk ayat: `أَرْبَابًا`
+  - Makna pada ayat: sebagai Tuhan
+  - Fungsi gramatikal: N – accusative masculine plural indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine plural indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 9:31:4](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A31%3A4%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,7 @@ meaning: "tiada berguna"
 occurrences:
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/حكمة بالغة فما - 54-5#Teks ayat|Al-Qamar 54:5]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/أأتخذ من دونه - 36-23#Teks ayat|Ya-Sin 36:23]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/لقد نصركم الله - 9-25#Teks ayat|At-Tawbah 9:25]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person feminine singular (form IV) imperfect verb, jussive mood ; فعل مضارع مجزوم
   - Morfologi QAC: `V – 3rd person feminine singular (form IV) imperfect verb, jussive mood ; فعل مضارع مجزوم`
   - Sumber: [QAC 36:23:10](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A23%3A10%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/لقد نصركم الله - 9-25#Teks ayat|At-Tawbah 9:25]]
+  - Bentuk ayat: `تُغْنِ`
+  - Makna pada ayat: mencukupi/memberi manfaat
+  - Fungsi gramatikal: V – 3rd person feminine singular (form IV) imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 3rd person feminine singular (form IV) imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 9:25:13](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A25%3A13%29)
 
 ## Pertanyaan terbuka
 

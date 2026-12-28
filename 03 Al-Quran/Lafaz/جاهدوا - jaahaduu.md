@@ -8,6 +8,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/إنما المؤمنون الذين - 49-15#Teks ayat|Al-Hujurat 49:15]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/والذين جاهدوا فينا - 29-69#Teks ayat|Al-Ankabut 29:69]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ثم إن ربك - 16-110#Teks ayat|An-Nahl 16:110]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/إن الذين آمنوا - 8-72#Teks ayat|Al-Anfal 8:72]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/والذين آمنوا وهاجروا - 8-74#Teks ayat|Al-Anfal 8:74]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/والذين آمنوا من - 8-75#Teks ayat|Al-Anfal 8:75]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/أم حسبتم أن - 9-16#Teks ayat|At-Tawbah 9:16]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/الذين آمنوا وهاجروا - 9-20#Teks ayat|At-Tawbah 9:20]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/لكن الرسول والذين - 9-88#Teks ayat|At-Tawbah 9:88]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +64,54 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form III) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 16:110:11](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A110%3A11%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/إن الذين آمنوا - 8-72#Teks ayat|Al-Anfal 8:72]]
+  - Bentuk ayat: `وَجَاهَدُوا`
+  - Makna pada ayat: dan mereka berjihad
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural (form III) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural (form III) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 8:72:5](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A72%3A5%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/والذين آمنوا وهاجروا - 8-74#Teks ayat|Al-Anfal 8:74]]
+  - Bentuk ayat: `وَجَاهَدُوا`
+  - Makna pada ayat: dan mereka berjihad
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural (form III) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural (form III) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 8:74:4](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A74%3A4%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/والذين آمنوا من - 8-75#Teks ayat|Al-Anfal 8:75]]
+  - Bentuk ayat: `وَجَاهَدُوا`
+  - Makna pada ayat: dan mereka berjihad
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural (form III) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural (form III) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 8:75:6](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A75%3A6%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/أم حسبتم أن - 9-16#Teks ayat|At-Tawbah 9:16]]
+  - Bentuk ayat: `جَاهَدُوا`
+  - Makna pada ayat: (mereka) berjihad
+  - Fungsi gramatikal: V – 3rd person masculine plural (form III) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form III) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 9:16:9](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A16%3A9%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/الذين آمنوا وهاجروا - 9-20#Teks ayat|At-Tawbah 9:20]]
+  - Bentuk ayat: `وَجَاهَدُوا`
+  - Makna pada ayat: dan mereka berjihad
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural (form III) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural (form III) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 9:20:4](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A20%3A4%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/لكن الرسول والذين - 9-88#Teks ayat|At-Tawbah 9:88]]
+  - Bentuk ayat: `جَاهَدُوا`
+  - Makna pada ayat: mereka berjihad
+  - Fungsi gramatikal: V – 3rd person masculine plural (form III) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form III) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 9:88:6](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A88%3A6%29)
 
 ## Pertanyaan terbuka
 

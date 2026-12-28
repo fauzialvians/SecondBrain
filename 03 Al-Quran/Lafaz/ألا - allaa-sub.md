@@ -24,6 +24,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/ما تعبدون من - 12-40#Teks ayat|Yusuf 12:40]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/الأعراب أشد كفرا - 9-97#Teks ayat|At-Tawbah 9:97]]"
   - "[[03 Al-Quran/Ayat/011 Hud/ألا تعبدوا إلا - 11-2#Teks ayat|Hud 11:2]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ولا على الذين - 9-92#Teks ayat|At-Tawbah 9:92]]"
 cssclasses:
   - arabic-note
 ---
@@ -184,6 +185,13 @@ cssclasses:
   - Fungsi gramatikal: SUB – subordinating conjunction ; NEG – negative particle ; حرف مصدري ; حرف نفي
   - Morfologi QAC: `SUB – subordinating conjunction ; NEG – negative particle ; حرف مصدري ; حرف نفي`
   - Sumber: [QAC 11:2:1](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A2%3A1%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ولا على الذين - 9-92#Teks ayat|At-Tawbah 9:92]]
+  - Bentuk ayat: `أَلَّا`
+  - Makna pada ayat: karena tidak
+  - Fungsi gramatikal: SUB – subordinating conjunction ; NEG – negative particle ; حرف مصدري ; حرف نفي
+  - Morfologi QAC: `SUB – subordinating conjunction ; NEG – negative particle ; حرف مصدري ; حرف نفي`
+  - Sumber: [QAC 9:92:20](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A92%3A20%29)
 
 ## Pertanyaan terbuka
 

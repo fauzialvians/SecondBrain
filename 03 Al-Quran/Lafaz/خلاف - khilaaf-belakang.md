@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "sepeninggal/belakang"
 occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وإن كادوا ليستفزونك - 17-76#Teks ayat|Al-Isra 17:76]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/فرح المخلفون بمقعدهم - 9-81#Teks ayat|At-Tawbah 9:81]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 17:76:11](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A76%3A11%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/فرح المخلفون بمقعدهم - 9-81#Teks ayat|At-Tawbah 9:81]]
+  - Bentuk ayat: `خِلَافَ`
+  - Makna pada ayat: dibelakang
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 9:81:4](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A81%3A4%29)
 
 ## Pertanyaan terbuka
 

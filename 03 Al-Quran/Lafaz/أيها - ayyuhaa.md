@@ -87,6 +87,15 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/يا أيها الناس قد - 10-57#Teks ayat|Yunus 10:57]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/قل يا أيها الناس - 10-104#Teks ayat|Yunus 10:104]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/قل يا أيها الناس - 10-108#Teks ayat|Yunus 10:108]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/يا أيها الذين آمنوا - 8-45#Teks ayat|Al-Anfal 8:45]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/يا أيها النبي حسبك - 8-64#Teks ayat|Al-Anfal 8:64]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/يا أيها النبي حرض - 8-65#Teks ayat|Al-Anfal 8:65]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/يا أيها النبي قل - 8-70#Teks ayat|Al-Anfal 8:70]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-23#Teks ayat|At-Tawbah 9:23]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-28#Teks ayat|At-Tawbah 9:28]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-34#Teks ayat|At-Tawbah 9:34]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-38#Teks ayat|At-Tawbah 9:38]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها النبي جاهد - 9-73#Teks ayat|At-Tawbah 9:73]]"
 cssclasses:
   - arabic-note
 ---
@@ -764,6 +773,78 @@ cssclasses:
   - Imbuhan: `يَا` (segmen QAC VOC)
   - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – nominative noun ; أداة نداء ; اسم مرفوع`
   - Sumber: [QAC 10:108:2](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A108%3A2%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/يا أيها الذين آمنوا - 8-45#Teks ayat|Al-Anfal 8:45]]
+  - Bentuk ayat: `يَا أَيُّهَا`
+  - Makna pada ayat: wahai
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – nominative noun ; أداة نداء ; اسم مرفوع
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – nominative noun ; أداة نداء ; اسم مرفوع`
+  - Sumber: [QAC 8:45:1](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A45%3A1%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/يا أيها النبي حسبك - 8-64#Teks ayat|Al-Anfal 8:64]]
+  - Bentuk ayat: `يَا أَيُّهَا`
+  - Makna pada ayat: wahai
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – nominative noun ; أداة نداء ; اسم مرفوع
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – nominative noun ; أداة نداء ; اسم مرفوع`
+  - Sumber: [QAC 8:64:1](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A64%3A1%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/يا أيها النبي حرض - 8-65#Teks ayat|Al-Anfal 8:65]]
+  - Bentuk ayat: `يَا أَيُّهَا`
+  - Makna pada ayat: wahai
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – nominative noun ; أداة نداء ; اسم مرفوع
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – nominative noun ; أداة نداء ; اسم مرفوع`
+  - Sumber: [QAC 8:65:1](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A65%3A1%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/يا أيها النبي قل - 8-70#Teks ayat|Al-Anfal 8:70]]
+  - Bentuk ayat: `يَا أَيُّهَا`
+  - Makna pada ayat: wahai
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – nominative noun ; أداة نداء ; اسم مرفوع
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – nominative noun ; أداة نداء ; اسم مرفوع`
+  - Sumber: [QAC 8:70:1](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A70%3A1%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-23#Teks ayat|At-Tawbah 9:23]]
+  - Bentuk ayat: `يَا أَيُّهَا`
+  - Makna pada ayat: wahai
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – nominative noun ; أداة نداء ; اسم مرفوع
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – nominative noun ; أداة نداء ; اسم مرفوع`
+  - Sumber: [QAC 9:23:1](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A23%3A1%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-28#Teks ayat|At-Tawbah 9:28]]
+  - Bentuk ayat: `يَا أَيُّهَا`
+  - Makna pada ayat: wahai
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – nominative noun ; أداة نداء ; اسم مرفوع
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – nominative noun ; أداة نداء ; اسم مرفوع`
+  - Sumber: [QAC 9:28:1](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A28%3A1%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-34#Teks ayat|At-Tawbah 9:34]]
+  - Bentuk ayat: `۞ يَا أَيُّهَا`
+  - Makna pada ayat: wahai
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – nominative noun ; أداة نداء ; اسم مرفوع
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – nominative noun ; أداة نداء ; اسم مرفوع`
+  - Sumber: [QAC 9:34:1](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A34%3A1%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-38#Teks ayat|At-Tawbah 9:38]]
+  - Bentuk ayat: `يَا أَيُّهَا`
+  - Makna pada ayat: wahai
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – nominative noun ; أداة نداء ; اسم مرفوع
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – nominative noun ; أداة نداء ; اسم مرفوع`
+  - Sumber: [QAC 9:38:1](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A38%3A1%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها النبي جاهد - 9-73#Teks ayat|At-Tawbah 9:73]]
+  - Bentuk ayat: `يَا أَيُّهَا`
+  - Makna pada ayat: wahai
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – nominative noun ; أداة نداء ; اسم مرفوع
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – nominative noun ; أداة نداء ; اسم مرفوع`
+  - Sumber: [QAC 9:73:1](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A73%3A1%29)
 
 ## Pertanyaan terbuka
 

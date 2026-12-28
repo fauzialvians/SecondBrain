@@ -10,6 +10,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/إنما السبيل على - 9-93#Teks ayat|At-Tawbah 9:93]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/والسابقون الأولون من - 9-100#Teks ayat|At-Tawbah 9:100]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/إن الذين لا - 10-7#Teks ayat|Yunus 10:7]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ومنهم من يلمزك - 9-58#Teks ayat|At-Tawbah 9:58]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ولو أنهم رضوا - 9-59#Teks ayat|At-Tawbah 9:59]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/رضوا بأن يكونوا - 9-87#Teks ayat|At-Tawbah 9:87]]"
 cssclasses:
   - arabic-note
 ---
@@ -77,6 +80,30 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 10:7:6](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A7%3A6%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ومنهم من يلمزك - 9-58#Teks ayat|At-Tawbah 9:58]]
+  - Bentuk ayat: `رَضُوا`
+  - Makna pada ayat: mereka bersenang hati
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 9:58:9](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A58%3A9%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ولو أنهم رضوا - 9-59#Teks ayat|At-Tawbah 9:59]]
+  - Bentuk ayat: `رَضُوا`
+  - Makna pada ayat: mereka senang hati
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 9:59:3](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A59%3A3%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/رضوا بأن يكونوا - 9-87#Teks ayat|At-Tawbah 9:87]]
+  - Bentuk ayat: `رَضُوا`
+  - Makna pada ayat: mereka rela
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 9:87:1](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A87%3A1%29)
 
 ## Pertanyaan terbuka
 

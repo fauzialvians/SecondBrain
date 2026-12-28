@@ -32,6 +32,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/فلما سمعت بمكرهن - 12-31#Teks ayat|Yusuf 12:31]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/قالت فذلكن الذي - 12-32#Teks ayat|Yusuf 12:32]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/قال ما خطبكن - 12-51#Teks ayat|Yusuf 12:51]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وقالت اليهود عزير - 9-30#Teks ayat|At-Tawbah 9:30]]"
 cssclasses:
   - arabic-note
 ---
@@ -254,6 +255,22 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 12:51:17](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A51%3A17%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وقالت اليهود عزير - 9-30#Teks ayat|At-Tawbah 9:30]]
+  - Bentuk ayat: `وَقَالَتِ`
+  - Makna pada ayat: dan berkata
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person feminine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person feminine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 9:30:1](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A30%3A1%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وقالت اليهود عزير - 9-30#Teks ayat|At-Tawbah 9:30]]
+  - Bentuk ayat: `وَقَالَتِ`
+  - Makna pada ayat: dan berkata
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person feminine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person feminine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 9:30:6](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A30%3A6%29)
 
 ## Pertanyaan terbuka
 

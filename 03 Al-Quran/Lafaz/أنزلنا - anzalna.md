@@ -43,6 +43,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/إنا أنزلناه قرآنا - 12-2#Teks ayat|Yusuf 12:2]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/إنما مثل الحياة - 10-24#Teks ayat|Yunus 10:24]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/فإن كنت في - 10-94#Teks ayat|Yunus 10:94]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/واعلموا أنما غنمتم - 8-41#Teks ayat|Al-Anfal 8:41]]"
 cssclasses:
   - arabic-note
 ---
@@ -402,6 +403,14 @@ cssclasses:
   - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 10:94:6](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A94%3A6%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/واعلموا أنما غنمتم - 8-41#Teks ayat|Al-Anfal 8:41]]
+  - Bentuk ayat: `أَنزَلْنَا`
+  - Makna pada ayat: Kami turunkan
+  - Fungsi gramatikal: V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 8:41:21](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A41%3A21%29)
 
 ## Pertanyaan terbuka
 

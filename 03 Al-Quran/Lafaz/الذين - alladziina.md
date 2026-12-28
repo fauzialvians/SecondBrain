@@ -556,6 +556,46 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/فهل ينتظرون إلا - 10-102#Teks ayat|Yunus 10:102]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/ثم ننجي رسلنا - 10-103#Teks ayat|Yunus 10:103]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/قل يا أيها الناس - 10-104#Teks ayat|Yunus 10:104]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/يا أيها الذين آمنوا - 8-45#Teks ayat|Al-Anfal 8:45]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/ولا تكونوا كالذين - 8-47#Teks ayat|Al-Anfal 8:47]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/إذ يقول المنافقون - 8-49#Teks ayat|Al-Anfal 8:49]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/ولو ترى إذ - 8-50#Teks ayat|Al-Anfal 8:50]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/كدأب آل فرعون - 8-52#Teks ayat|Al-Anfal 8:52]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/كدأب آل فرعون - 8-54#Teks ayat|Al-Anfal 8:54]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/إن شر الدواب - 8-55#Teks ayat|Al-Anfal 8:55]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/الذين عاهدت منهم - 8-56#Teks ayat|Al-Anfal 8:56]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/ولا يحسبن الذين - 8-59#Teks ayat|Al-Anfal 8:59]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/يا أيها النبي حرض - 8-65#Teks ayat|Al-Anfal 8:65]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/إن الذين آمنوا - 8-72#Teks ayat|Al-Anfal 8:72]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/والذين كفروا بعضهم - 8-73#Teks ayat|Al-Anfal 8:73]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/والذين آمنوا وهاجروا - 8-74#Teks ayat|Al-Anfal 8:74]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/والذين آمنوا من - 8-75#Teks ayat|Al-Anfal 8:75]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/براءة من الله - 9-1#Teks ayat|At-Tawbah 9:1]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وأذان من الله - 9-3#Teks ayat|At-Tawbah 9:3]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/إلا الذين عاهدتم - 9-4#Teks ayat|At-Tawbah 9:4]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/كيف يكون للمشركين - 9-7#Teks ayat|At-Tawbah 9:7]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/أم حسبتم أن - 9-16#Teks ayat|At-Tawbah 9:16]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/الذين آمنوا وهاجروا - 9-20#Teks ayat|At-Tawbah 9:20]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-23#Teks ayat|At-Tawbah 9:23]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ثم أنزل الله - 9-26#Teks ayat|At-Tawbah 9:26]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-28#Teks ayat|At-Tawbah 9:28]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/قاتلوا الذين لا - 9-29#Teks ayat|At-Tawbah 9:29]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وقالت اليهود عزير - 9-30#Teks ayat|At-Tawbah 9:30]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-34#Teks ayat|At-Tawbah 9:34]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/إنما النسيء زيادة - 9-37#Teks ayat|At-Tawbah 9:37]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-38#Teks ayat|At-Tawbah 9:38]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/إلا تنصروه فقد - 9-40#Teks ayat|At-Tawbah 9:40]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/عفا الله عنك - 9-43#Teks ayat|At-Tawbah 9:43]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/لا يستأذنك الذين - 9-44#Teks ayat|At-Tawbah 9:44]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/إنما يستأذنك الذين - 9-45#Teks ayat|At-Tawbah 9:45]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ومنهم الذين يؤذون - 9-61#Teks ayat|At-Tawbah 9:61]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/كالذين من قبلكم - 9-69#Teks ayat|At-Tawbah 9:69]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ألم يأتهم نبأ - 9-70#Teks ayat|At-Tawbah 9:70]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/الذين يلمزون المطوعين - 9-79#Teks ayat|At-Tawbah 9:79]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/لكن الرسول والذين - 9-88#Teks ayat|At-Tawbah 9:88]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وجاء المعذرون من - 9-90#Teks ayat|At-Tawbah 9:90]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ليس على الضعفاء - 9-91#Teks ayat|At-Tawbah 9:91]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ولا على الذين - 9-92#Teks ayat|At-Tawbah 9:92]]"
 cssclasses:
   - arabic-note
 ---
@@ -5158,6 +5198,379 @@ cssclasses:
   - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
   - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
   - Sumber: [QAC 10:104:12](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A104%3A12%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/يا أيها الذين آمنوا - 8-45#Teks ayat|Al-Anfal 8:45]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 8:45:2](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A45%3A2%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/ولا تكونوا كالذين - 8-47#Teks ayat|Al-Anfal 8:47]]
+  - Bentuk ayat: `كَالَّذِينَ`
+  - Makna pada ayat: seperti orang-orang yang
+  - Fungsi gramatikal: P – prefixed preposition ka ; REL – masculine plural relative pronoun ; جار ومجرور
+  - Imbuhan: `كَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition ka ; REL – masculine plural relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 8:47:3](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A47%3A3%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/إذ يقول المنافقون - 8-49#Teks ayat|Al-Anfal 8:49]]
+  - Bentuk ayat: `وَالَّذِينَ`
+  - Makna pada ayat: dan orang-orang yang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – masculine plural relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – masculine plural relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 8:49:4](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A49%3A4%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/ولو ترى إذ - 8-50#Teks ayat|Al-Anfal 8:50]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 8:50:5](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A50%3A5%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/كدأب آل فرعون - 8-52#Teks ayat|Al-Anfal 8:52]]
+  - Bentuk ayat: `وَالَّذِينَ`
+  - Makna pada ayat: dan orang-orang yang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – masculine plural relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – masculine plural relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 8:52:4](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A52%3A4%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/كدأب آل فرعون - 8-54#Teks ayat|Al-Anfal 8:54]]
+  - Bentuk ayat: `وَالَّذِينَ`
+  - Makna pada ayat: dan orang-orang yang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – masculine plural relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – masculine plural relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 8:54:4](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A54%3A4%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/إن شر الدواب - 8-55#Teks ayat|Al-Anfal 8:55]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 8:55:6](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A55%3A6%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/الذين عاهدت منهم - 8-56#Teks ayat|Al-Anfal 8:56]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 8:56:1](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A56%3A1%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/ولا يحسبن الذين - 8-59#Teks ayat|Al-Anfal 8:59]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 8:59:3](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A59%3A3%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/يا أيها النبي حرض - 8-65#Teks ayat|Al-Anfal 8:65]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 8:65:21](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A65%3A21%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/إن الذين آمنوا - 8-72#Teks ayat|Al-Anfal 8:72]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 8:72:2](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A72%3A2%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/إن الذين آمنوا - 8-72#Teks ayat|Al-Anfal 8:72]]
+  - Bentuk ayat: `وَالَّذِينَ`
+  - Makna pada ayat: dan orang-orang yang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – masculine plural relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – masculine plural relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 8:72:11](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A72%3A11%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/إن الذين آمنوا - 8-72#Teks ayat|Al-Anfal 8:72]]
+  - Bentuk ayat: `وَالَّذِينَ`
+  - Makna pada ayat: dan orang-orang yang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – masculine plural relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – masculine plural relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 8:72:18](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A72%3A18%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/والذين كفروا بعضهم - 8-73#Teks ayat|Al-Anfal 8:73]]
+  - Bentuk ayat: `وَالَّذِينَ`
+  - Makna pada ayat: dan orang-orang yang
+  - Fungsi gramatikal: REM – prefixed resumption particle ; REL – masculine plural relative pronoun ; الواو استئنافية ; اسم موصول
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; REL – masculine plural relative pronoun ; الواو استئنافية ; اسم موصول`
+  - Sumber: [QAC 8:73:1](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A73%3A1%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/والذين آمنوا وهاجروا - 8-74#Teks ayat|Al-Anfal 8:74]]
+  - Bentuk ayat: `وَالَّذِينَ`
+  - Makna pada ayat: dan orang-orang yang
+  - Fungsi gramatikal: REM – prefixed resumption particle ; REL – masculine plural relative pronoun ; الواو استئنافية ; اسم موصول
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; REL – masculine plural relative pronoun ; الواو استئنافية ; اسم موصول`
+  - Sumber: [QAC 8:74:1](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A74%3A1%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/والذين آمنوا وهاجروا - 8-74#Teks ayat|Al-Anfal 8:74]]
+  - Bentuk ayat: `وَالَّذِينَ`
+  - Makna pada ayat: dan orang-orang yang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – masculine plural relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – masculine plural relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 8:74:8](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A74%3A8%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/والذين آمنوا من - 8-75#Teks ayat|Al-Anfal 8:75]]
+  - Bentuk ayat: `وَالَّذِينَ`
+  - Makna pada ayat: dan orang-orang yang
+  - Fungsi gramatikal: REM – prefixed resumption particle ; REL – masculine plural relative pronoun ; الواو استئنافية ; اسم موصول
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; REL – masculine plural relative pronoun ; الواو استئنافية ; اسم موصول`
+  - Sumber: [QAC 8:75:1](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A75%3A1%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/براءة من الله - 9-1#Teks ayat|At-Tawbah 9:1]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 9:1:6](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A1%3A6%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وأذان من الله - 9-3#Teks ayat|At-Tawbah 9:3]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 9:3:29](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A3%3A29%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/إلا الذين عاهدتم - 9-4#Teks ayat|At-Tawbah 9:4]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 9:4:2](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A4%3A2%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/كيف يكون للمشركين - 9-7#Teks ayat|At-Tawbah 9:7]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 9:7:10](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A7%3A10%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/أم حسبتم أن - 9-16#Teks ayat|At-Tawbah 9:16]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 9:16:8](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A16%3A8%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/الذين آمنوا وهاجروا - 9-20#Teks ayat|At-Tawbah 9:20]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 9:20:1](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A20%3A1%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-23#Teks ayat|At-Tawbah 9:23]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 9:23:2](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A23%3A2%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ثم أنزل الله - 9-26#Teks ayat|At-Tawbah 9:26]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 9:26:14](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A26%3A14%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-28#Teks ayat|At-Tawbah 9:28]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 9:28:2](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A28%3A2%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/قاتلوا الذين لا - 9-29#Teks ayat|At-Tawbah 9:29]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 9:29:2](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A29%3A2%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/قاتلوا الذين لا - 9-29#Teks ayat|At-Tawbah 9:29]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 9:29:20](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A29%3A20%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وقالت اليهود عزير - 9-30#Teks ayat|At-Tawbah 9:30]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 9:30:16](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A30%3A16%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-34#Teks ayat|At-Tawbah 9:34]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 9:34:2](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A34%3A2%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-34#Teks ayat|At-Tawbah 9:34]]
+  - Bentuk ayat: `وَالَّذِينَ`
+  - Makna pada ayat: dan orang-orang yang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – masculine plural relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – masculine plural relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 9:34:17](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A34%3A17%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/إنما النسيء زيادة - 9-37#Teks ayat|At-Tawbah 9:37]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 9:37:8](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A37%3A8%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-38#Teks ayat|At-Tawbah 9:38]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 9:38:2](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A38%3A2%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/إلا تنصروه فقد - 9-40#Teks ayat|At-Tawbah 9:40]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 9:40:8](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A40%3A8%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/إلا تنصروه فقد - 9-40#Teks ayat|At-Tawbah 9:40]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 9:40:34](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A40%3A34%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/عفا الله عنك - 9-43#Teks ayat|At-Tawbah 9:43]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 9:43:10](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A43%3A10%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/لا يستأذنك الذين - 9-44#Teks ayat|At-Tawbah 9:44]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 9:44:3](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A44%3A3%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/إنما يستأذنك الذين - 9-45#Teks ayat|At-Tawbah 9:45]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 9:45:3](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A45%3A3%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ومنهم الذين يؤذون - 9-61#Teks ayat|At-Tawbah 9:61]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 9:61:2](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A61%3A2%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ومنهم الذين يؤذون - 9-61#Teks ayat|At-Tawbah 9:61]]
+  - Bentuk ayat: `لِّلَّذِينَ`
+  - Makna pada ayat: bagi orang-orang yang
+  - Fungsi gramatikal: P – prefixed preposition lām ; REL – masculine plural relative pronoun ; جار ومجرور
+  - Imbuhan: `لِّ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; REL – masculine plural relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 9:61:17](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A61%3A17%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ومنهم الذين يؤذون - 9-61#Teks ayat|At-Tawbah 9:61]]
+  - Bentuk ayat: `وَالَّذِينَ`
+  - Makna pada ayat: dan orang-orang yang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – masculine plural relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – masculine plural relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 9:61:20](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A61%3A20%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/كالذين من قبلكم - 9-69#Teks ayat|At-Tawbah 9:69]]
+  - Bentuk ayat: `كَالَّذِينَ`
+  - Makna pada ayat: seperti orang-orang yang
+  - Fungsi gramatikal: P – prefixed preposition ka ; REL – masculine plural relative pronoun ; جار ومجرور
+  - Imbuhan: `كَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition ka ; REL – masculine plural relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 9:69:1](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A69%3A1%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/كالذين من قبلكم - 9-69#Teks ayat|At-Tawbah 9:69]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 9:69:17](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A69%3A17%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ألم يأتهم نبأ - 9-70#Teks ayat|At-Tawbah 9:70]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 9:70:4](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A70%3A4%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/الذين يلمزون المطوعين - 9-79#Teks ayat|At-Tawbah 9:79]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 9:79:1](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A79%3A1%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/الذين يلمزون المطوعين - 9-79#Teks ayat|At-Tawbah 9:79]]
+  - Bentuk ayat: `وَالَّذِينَ`
+  - Makna pada ayat: dan orang-orang yang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – masculine plural relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – masculine plural relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 9:79:8](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A79%3A8%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/لكن الرسول والذين - 9-88#Teks ayat|At-Tawbah 9:88]]
+  - Bentuk ayat: `وَالَّذِينَ`
+  - Makna pada ayat: dan orang-orang yang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – masculine plural relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – masculine plural relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 9:88:3](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A88%3A3%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وجاء المعذرون من - 9-90#Teks ayat|At-Tawbah 9:90]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 9:90:8](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A90%3A8%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وجاء المعذرون من - 9-90#Teks ayat|At-Tawbah 9:90]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 9:90:13](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A90%3A13%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ليس على الضعفاء - 9-91#Teks ayat|At-Tawbah 9:91]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 9:91:9](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A91%3A9%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ولا على الذين - 9-92#Teks ayat|At-Tawbah 9:92]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 9:92:3](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A92%3A3%29)
 
 ## Pertanyaan terbuka
 

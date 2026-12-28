@@ -93,6 +93,17 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/ولا يحزنك قولهم - 10-65#Teks ayat|Yunus 10:65]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/وقال فرعون ائتوني - 10-79#Teks ayat|Yunus 10:79]]"
   - "[[03 Al-Quran/Ayat/011 Hud/ألا إنهم يثنون - 11-5#Teks ayat|Hud 11:5]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/إذ أنتم بالعدوة - 8-42#Teks ayat|Al-Anfal 8:42]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/إذ يريكهم الله - 8-43#Teks ayat|Al-Anfal 8:43]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/ذلك بأن الله - 8-53#Teks ayat|Al-Anfal 8:53]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/وإن جنحوا للسلم - 8-61#Teks ayat|Al-Anfal 8:61]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/وإن يريدوا خيانتك - 8-71#Teks ayat|Al-Anfal 8:71]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/والذين آمنوا من - 8-75#Teks ayat|Al-Anfal 8:75]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ويذهب غيظ قلوبهم - 9-15#Teks ayat|At-Tawbah 9:15]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-28#Teks ayat|At-Tawbah 9:28]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/لا يستأذنك الذين - 9-44#Teks ayat|At-Tawbah 9:44]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/لو خرجوا فيكم - 9-47#Teks ayat|At-Tawbah 9:47]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/إنما الصدقات للفقراء - 9-60#Teks ayat|At-Tawbah 9:60]]"
 cssclasses:
   - arabic-note
 ---
@@ -825,6 +836,94 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 11:5:17](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A5%3A17%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/إذ أنتم بالعدوة - 8-42#Teks ayat|Al-Anfal 8:42]]
+  - Bentuk ayat: `عَلِيمٌ`
+  - Makna pada ayat: Maha Mengetahui
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 8:42:35](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A42%3A35%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/إذ يريكهم الله - 8-43#Teks ayat|Al-Anfal 8:43]]
+  - Bentuk ayat: `عَلِيمٌ`
+  - Makna pada ayat: Maha Mengetahui
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 8:43:18](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A43%3A18%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/ذلك بأن الله - 8-53#Teks ayat|Al-Anfal 8:53]]
+  - Bentuk ayat: `عَلِيمٌ`
+  - Makna pada ayat: Maha Mengetahui
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 8:53:18](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A53%3A18%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/وإن جنحوا للسلم - 8-61#Teks ayat|Al-Anfal 8:61]]
+  - Bentuk ayat: `الْعَلِيمُ`
+  - Makna pada ayat: Maha Mengetahui
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 8:61:12](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A61%3A12%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/وإن يريدوا خيانتك - 8-71#Teks ayat|Al-Anfal 8:71]]
+  - Bentuk ayat: `عَلِيمٌ`
+  - Makna pada ayat: Maha Mengetahui
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 8:71:12](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A71%3A12%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/والذين آمنوا من - 8-75#Teks ayat|Al-Anfal 8:75]]
+  - Bentuk ayat: `عَلِيمٌ`
+  - Makna pada ayat: Maha Mengetahui
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 8:75:22](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A75%3A22%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ويذهب غيظ قلوبهم - 9-15#Teks ayat|At-Tawbah 9:15]]
+  - Bentuk ayat: `عَلِيمٌ`
+  - Makna pada ayat: Maha Mengetahui
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 9:15:10](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A15%3A10%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-28#Teks ayat|At-Tawbah 9:28]]
+  - Bentuk ayat: `عَلِيمٌ`
+  - Makna pada ayat: Maha Mengetahui
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 9:28:26](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A28%3A26%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/لا يستأذنك الذين - 9-44#Teks ayat|At-Tawbah 9:44]]
+  - Bentuk ayat: `عَلِيمٌ`
+  - Makna pada ayat: Maha Mengetahui
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 9:44:13](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A44%3A13%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/لو خرجوا فيكم - 9-47#Teks ayat|At-Tawbah 9:47]]
+  - Bentuk ayat: `عَلِيمٌ`
+  - Makna pada ayat: Maha Mengetahui
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 9:47:16](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A47%3A16%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/إنما الصدقات للفقراء - 9-60#Teks ayat|At-Tawbah 9:60]]
+  - Bentuk ayat: `عَلِيمٌ`
+  - Makna pada ayat: Maha Mengetahui
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 9:60:21](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A60%3A21%29)
 
 ## Pertanyaan terbuka
 

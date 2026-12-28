@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "dia memperlihatkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/079 An-Naziat/فأراه الآية الكبرى - 79-20#Teks ayat|An-Nazi'at 79:20]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/إذ يريكهم الله - 8-43#Teks ayat|Al-Anfal 8:43]]"
 cssclasses:
   - arabic-note
 ---
@@ -43,7 +44,18 @@ cssclasses:
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine singular object pronoun ; الفاء استئنافية ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 79:20:1](https://corpus.quran.com/wordmorphology.jsp?location=%2879%3A20%3A1%29)
 
+- [[03 Al-Quran/Ayat/008 Al-Anfal/إذ يريكهم الله - 8-43#Teks ayat|Al-Anfal 8:43]]
+  - Bentuk ayat: `أَرَاكَهُمْ`
+  - Makna pada ayat: (Allah) menampakkan mereka kepadamu
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 8:43:8](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A43%3A8%29)
+
 ## Pertanyaan terbuka
+
+- QAC menandai `أَرَاكَهُمْ` (8:43:8) sebagai fiil madhi tanpa keterangan bentuk IV, sedangkan gloss dan terjemahan Kemenag memaknainya “memperlihatkan”. Perlu dibandingkan dengan rujukan i‘rab.
 
 ## Tautan
 

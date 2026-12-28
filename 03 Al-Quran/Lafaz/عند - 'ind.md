@@ -115,6 +115,13 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/ويعبدون من دون - 10-18#Teks ayat|Yunus 10:18]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/قالوا اتخذ الله - 10-68#Teks ayat|Yunus 10:68]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/فلما جاءهم الحق - 10-76#Teks ayat|Yunus 10:76]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/إن شر الدواب - 8-55#Teks ayat|Al-Anfal 8:55]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/كيف يكون للمشركين - 9-7#Teks ayat|At-Tawbah 9:7]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/أجعلتم سقاية الحاج - 9-19#Teks ayat|At-Tawbah 9:19]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/الذين آمنوا وهاجروا - 9-20#Teks ayat|At-Tawbah 9:20]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/خالدين فيها أبدا - 9-22#Teks ayat|At-Tawbah 9:22]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/إن عدة الشهور - 9-36#Teks ayat|At-Tawbah 9:36]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/قل هل تربصون - 9-52#Teks ayat|At-Tawbah 9:52]]"
 cssclasses:
   - arabic-note
 ---
@@ -1035,6 +1042,74 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive noun ; PRON – 1st person plural possessive pronoun ; اسم مجرور و«نا» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 10:76:5](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A76%3A5%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/إن شر الدواب - 8-55#Teks ayat|Al-Anfal 8:55]]
+  - Bentuk ayat: `عِندَ`
+  - Makna pada ayat: di sisi
+  - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 8:55:4](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A55%3A4%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/كيف يكون للمشركين - 9-7#Teks ayat|At-Tawbah 9:7]]
+  - Bentuk ayat: `عِندَ`
+  - Makna pada ayat: disisi
+  - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 9:7:5](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A7%3A5%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/كيف يكون للمشركين - 9-7#Teks ayat|At-Tawbah 9:7]]
+  - Bentuk ayat: `وَعِندَ`
+  - Makna pada ayat: dan disisi
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; LOC – accusative location adverb ; الواو عاطفة ; ظرف مكان منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; LOC – accusative location adverb ; الواو عاطفة ; ظرف مكان منصوب`
+  - Sumber: [QAC 9:7:7](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A7%3A7%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/كيف يكون للمشركين - 9-7#Teks ayat|At-Tawbah 9:7]]
+  - Bentuk ayat: `عِندَ`
+  - Makna pada ayat: disisi
+  - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 9:7:12](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A7%3A12%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/أجعلتم سقاية الحاج - 9-19#Teks ayat|At-Tawbah 9:19]]
+  - Bentuk ayat: `عِندَ`
+  - Makna pada ayat: disisi
+  - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 9:19:18](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A19%3A18%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/الذين آمنوا وهاجروا - 9-20#Teks ayat|At-Tawbah 9:20]]
+  - Bentuk ayat: `عِندَ`
+  - Makna pada ayat: disisi
+  - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 9:20:12](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A20%3A12%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/خالدين فيها أبدا - 9-22#Teks ayat|At-Tawbah 9:22]]
+  - Bentuk ayat: `عِندَهُ`
+  - Makna pada ayat: disisiNya
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 3rd person masculine singular possessive pronoun ; ظرف مكان منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 3rd person masculine singular possessive pronoun ; ظرف مكان منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 9:22:6](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A22%3A6%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/إن عدة الشهور - 9-36#Teks ayat|At-Tawbah 9:36]]
+  - Bentuk ayat: `عِندَ`
+  - Makna pada ayat: disisi
+  - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 9:36:4](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A36%3A4%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/قل هل تربصون - 9-52#Teks ayat|At-Tawbah 9:52]]
+  - Bentuk ayat: `عِندِهِ`
+  - Makna pada ayat: sisiNya
+  - Fungsi gramatikal: N – genitive noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 9:52:16](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A52%3A16%29)
 
 ## Pertanyaan terbuka
 

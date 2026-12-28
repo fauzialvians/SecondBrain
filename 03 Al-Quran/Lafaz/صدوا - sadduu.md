@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/047 Muhammad/إن الذين كفروا - 47-34#Teks ayat|Muhammad 47:34]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/هم الذين كفروا - 48-25#Teks ayat|Al-Fath 48:25]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/الذين كفروا وصدوا - 16-88#Teks ayat|An-Nahl 16:88]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/اشتروا بآيات الله - 9-9#Teks ayat|At-Tawbah 9:9]]"
 cssclasses:
   - arabic-note
 ---
@@ -96,6 +97,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 16:88:3](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A88%3A3%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/اشتروا بآيات الله - 9-9#Teks ayat|At-Tawbah 9:9]]
+  - Bentuk ayat: `فَصَدُّوا`
+  - Makna pada ayat: maka/lalu mereka menghalangi
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الفاء عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `فَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الفاء عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 9:9:6](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A9%3A6%29)
 
 ## Pertanyaan terbuka
 

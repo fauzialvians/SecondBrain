@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/ومن يهد الله - 39-37#Teks ayat|Az-Zumar 39:37]]"
   - "[[03 Al-Quran/Ayat/038 Sad/ص والقرآن ذي - 38-1#Teks ayat|Sad 38:1]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/قرآنا عربيا غير - 39-28#Teks ayat|Az-Zumar 39:28]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/واعلموا أنما غنمتم - 8-41#Teks ayat|Al-Anfal 8:41]]"
 cssclasses:
   - arabic-note
 ---
@@ -89,6 +90,14 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
   - Sumber: [QAC 39:28:4](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A28%3A4%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/واعلموا أنما غنمتم - 8-41#Teks ayat|Al-Anfal 8:41]]
+  - Bentuk ayat: `وَلِذِي`
+  - Makna pada ayat: dan untuk yang dimiliki
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; P – prefixed preposition lām ; N – genitive masculine singular noun ; الواو عاطفة ; جار ومجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – prefixed preposition lām ; N – genitive masculine singular noun ; الواو عاطفة ; جار ومجرور`
+  - Sumber: [QAC 8:41:10](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A41%3A10%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,7 @@ meaning: "mereka sama"
 occurrences:
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/أفمن كان مؤمنا - 32-18#Teks ayat|As-Sajdah 32:18]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ضرب الله مثلا - 16-75#Teks ayat|An-Nahl 16:75]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/أجعلتم سقاية الحاج - 9-19#Teks ayat|At-Tawbah 9:19]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 16:75:21](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A75%3A21%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/أجعلتم سقاية الحاج - 9-19#Teks ayat|At-Tawbah 9:19]]
+  - Bentuk ayat: `يَسْتَوُونَ`
+  - Makna pada ayat: tidak sama
+  - Fungsi gramatikal: V – 3rd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 9:19:17](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A19%3A17%29)
 
 ## Pertanyaan terbuka
 

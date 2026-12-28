@@ -60,6 +60,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/إذ قال يوسف - 12-4#Teks ayat|Yusuf 12:4]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/وإذا تتلى عليهم - 10-15#Teks ayat|Yunus 10:15]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/وإن كذبوك فقل - 10-41#Teks ayat|Yunus 10:41]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ومنهم من يقول - 9-49#Teks ayat|At-Tawbah 9:49]]"
 cssclasses:
   - arabic-note
 ---
@@ -575,6 +576,14 @@ cssclasses:
   - Imbuhan: `لِّ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition lām ; PRON – 1st person singular personal pronoun ; جار ومجرور`
   - Sumber: [QAC 10:41:4](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A41%3A4%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ومنهم من يقول - 9-49#Teks ayat|At-Tawbah 9:49]]
+  - Bentuk ayat: `لِّي`
+  - Makna pada ayat: untukku
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 1st person singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لِّ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 1st person singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 9:49:5](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A49%3A5%29)
 
 ## Pertanyaan terbuka
 

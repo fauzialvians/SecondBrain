@@ -19,6 +19,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/إنما قولنا لشيء - 16-40#Teks ayat|An-Nahl 16:40]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/قالت فذلكن الذي - 12-32#Teks ayat|Yusuf 12:32]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/وإذا تتلى عليهم - 10-15#Teks ayat|Yunus 10:15]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/كيف يكون للمشركين - 9-7#Teks ayat|At-Tawbah 9:7]]"
 cssclasses:
   - arabic-note
 ---
@@ -151,6 +152,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 10:15:19](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A15%3A19%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/كيف يكون للمشركين - 9-7#Teks ayat|At-Tawbah 9:7]]
+  - Bentuk ayat: `يَكُونُ`
+  - Makna pada ayat: ada/jadi
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 9:7:2](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A7%3A2%29)
 
 ## Pertanyaan terbuka
 

@@ -12,6 +12,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/وقال يا بني لا - 12-67#Teks ayat|Yusuf 12:67]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/قالت لهم رسلهم - 14-11#Teks ayat|Ibrahim 14:11]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وما لنا ألا - 14-12#Teks ayat|Ibrahim 14:12]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/إذ يقول المنافقون - 8-49#Teks ayat|Al-Anfal 8:49]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/قل لن يصيبنا - 9-51#Teks ayat|At-Tawbah 9:51]]"
 cssclasses:
   - arabic-note
 ---
@@ -93,6 +95,21 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM), `لْ` (segmen QAC IMPV)
   - Morfologi QAC: `REM – prefixed resumption particle ; IMPV – prefixed imperative particle lām ; V – 3rd person masculine singular (form V) imperfect verb, jussive mood ; الفاء استئنافية ; اللام لام الامر ; فعل مضارع مجزوم`
   - Sumber: [QAC 14:12:16](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A12%3A16%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/إذ يقول المنافقون - 8-49#Teks ayat|Al-Anfal 8:49]]
+  - Bentuk ayat: `يَتَوَكَّلْ`
+  - Makna pada ayat: bertawakkal
+  - Fungsi gramatikal: V – 3rd person masculine singular (form V) imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 3rd person masculine singular (form V) imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 8:49:12](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A49%3A12%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/قل لن يصيبنا - 9-51#Teks ayat|At-Tawbah 9:51]]
+  - Bentuk ayat: `فَلْيَتَوَكَّلِ`
+  - Makna pada ayat: maka/hendaklah bertawakkal
+  - Fungsi gramatikal: REM – prefixed resumption particle ; IMPV – prefixed imperative particle lām ; V – 3rd person masculine singular (form V) imperfect verb, jussive mood ; الفاء استئنافية ; اللام لام الامر ; فعل مضارع مجزوم
+  - Imbuhan: `فَ` (segmen QAC REM), `لْ` (segmen QAC IMPV)
+  - Morfologi QAC: `REM – prefixed resumption particle ; IMPV – prefixed imperative particle lām ; V – 3rd person masculine singular (form V) imperfect verb, jussive mood ; الفاء استئنافية ; اللام لام الامر ; فعل مضارع مجزوم`
+  - Sumber: [QAC 9:51:13](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A51%3A13%29)
 
 ## Pertanyaan terbuka
 

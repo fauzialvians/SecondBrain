@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/063 Al-Munafiqun/هم الذين يقولون - 63-7#Teks ayat|Al-Munafiqun 63:7]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/وما لكم ألا - 57-10#Teks ayat|Al-Hadid 57:10]]"
   - "[[03 Al-Quran/Ayat/047 Muhammad/ها أنتم هؤلاء تدعون - 47-38#Teks ayat|Muhammad 47:38]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/وأعدوا لهم ما - 8-60#Teks ayat|Al-Anfal 8:60]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,14 @@ cssclasses:
   - Imbuhan: `لِ` (segmen QAC PRP), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 2nd person masculine plural (form IV) imperfect verb, subjunctive mood ; PRON – subject pronoun ; اللام لام التعليل ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 47:38:4](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A38%3A4%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/وأعدوا لهم ما - 8-60#Teks ayat|Al-Anfal 8:60]]
+  - Bentuk ayat: `تُنفِقُوا`
+  - Makna pada ayat: kamu nafkahkan
+  - Fungsi gramatikal: V – 2nd person masculine plural (form IV) imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural (form IV) imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 8:60:23](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A60%3A23%29)
 
 ## Pertanyaan terbuka
 

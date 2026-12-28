@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وما منعنا أن - 17-59#Teks ayat|Al-Isra 17:59]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وما منع الناس - 17-94#Teks ayat|Al-Isra 17:94]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وما منع الناس - 18-55#Teks ayat|Al-Kahf 18:55]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وما منعهم أن - 9-54#Teks ayat|At-Tawbah 9:54]]"
 cssclasses:
   - arabic-note
 ---
@@ -77,6 +78,15 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 18:55:2](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A55%3A2%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وما منعهم أن - 9-54#Teks ayat|At-Tawbah 9:54]]
+  - Bentuk ayat: `مَنَعَهُمْ`
+  - Makna pada ayat: menghalangi mereka
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 9:54:2](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A54%3A2%29)
 
 ## Pertanyaan terbuka
 

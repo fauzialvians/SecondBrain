@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ثم يوم القيامة - 16-27#Teks ayat|An-Nahl 16:27]]"
   - "[[03 Al-Quran/Ayat/011 Hud/فلما جاء أمرنا - 11-66#Teks ayat|Hud 11:66]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/فلولا كانت قرية - 10-98#Teks ayat|Yunus 10:98]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ألم يعلموا أنه - 9-63#Teks ayat|At-Tawbah 9:63]]"
 cssclasses:
   - arabic-note
 ---
@@ -84,6 +85,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 10:98:15](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A98%3A15%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ألم يعلموا أنه - 9-63#Teks ayat|At-Tawbah 9:63]]
+  - Bentuk ayat: `الْخِزْيُ`
+  - Makna pada ayat: kehinaan
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 9:63:15](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A63%3A15%29)
 
 ## Pertanyaan terbuka
 

@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/050 Qaf/رزقا للعباد وأحيينا - 50-11#Teks ayat|Qaf 50:11]]"
   - "[[03 Al-Quran/Ayat/050 Qaf/يوم يسمعون الصيحة - 50-42#Teks ayat|Qaf 50:42]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/قالوا ربنا أمتنا - 40-11#Teks ayat|Ghafir 40:11]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ولو أرادوا الخروج - 9-46#Teks ayat|At-Tawbah 9:46]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/فإن رجعك الله - 9-83#Teks ayat|At-Tawbah 9:83]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +60,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 40:11:11](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A11%3A11%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ولو أرادوا الخروج - 9-46#Teks ayat|At-Tawbah 9:46]]
+  - Bentuk ayat: `الْخُرُوجَ`
+  - Makna pada ayat: keluar/berangkat
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 9:46:3](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A46%3A3%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/فإن رجعك الله - 9-83#Teks ayat|At-Tawbah 9:83]]
+  - Bentuk ayat: `لِلْخُرُوجِ`
+  - Makna pada ayat: untuk keluar
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks), `لْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 9:83:8](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A83%3A8%29)
 
 ## Pertanyaan terbuka
 

@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/قال ما خطبكن - 12-51#Teks ayat|Yusuf 12:51]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/أثم إذا ما - 10-51#Teks ayat|Yunus 10:51]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/آلآن وقد عصيت - 10-91#Teks ayat|Yunus 10:91]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/الآن خفف الله - 8-66#Teks ayat|Al-Anfal 8:66]]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +69,14 @@ cssclasses:
   - Imbuhan: `آ` (segmen QAC INTG), `لْآ` (artikel penentu isim)
   - Morfologi QAC: `INTG – prefixed interrogative alif ; T – accusative time adverb ; الهمزة همزة استفهام ; ظرف زمان منصوب`
   - Sumber: [QAC 10:91:1](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A91%3A1%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/الآن خفف الله - 8-66#Teks ayat|Al-Anfal 8:66]]
+  - Bentuk ayat: `الْآنَ`
+  - Makna pada ayat: sekarang
+  - Fungsi gramatikal: T – accusative time adverb ; ظرف زمان منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `T – accusative time adverb ; ظرف زمان منصوب`
+  - Sumber: [QAC 8:66:1](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A66%3A1%29)
 
 ## Pertanyaan terbuka
 

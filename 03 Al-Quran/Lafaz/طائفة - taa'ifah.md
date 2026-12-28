@@ -11,6 +11,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/إن فرعون علا - 28-4#Teks ayat|Al-Qasas 28:4]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/الزانية والزاني فاجلدوا - 24-2#Teks ayat|An-Nur 24:2]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/وما كان المؤمنون - 9-122#Teks ayat|At-Tawbah 9:122]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/لا تعتذروا قد - 9-66#Teks ayat|At-Tawbah 9:66]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/فإن رجعك الله - 9-83#Teks ayat|At-Tawbah 9:83]]"
 cssclasses:
   - arabic-note
 ---
@@ -95,6 +97,30 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative feminine singular indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 9:122:12](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A122%3A12%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/لا تعتذروا قد - 9-66#Teks ayat|At-Tawbah 9:66]]
+  - Bentuk ayat: `طَائِفَةٍ`
+  - Makna pada ayat: segolongan
+  - Fungsi gramatikal: N – genitive feminine singular indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine singular indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 9:66:10](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A66%3A10%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/لا تعتذروا قد - 9-66#Teks ayat|At-Tawbah 9:66]]
+  - Bentuk ayat: `طَائِفَةً`
+  - Makna pada ayat: segolongan
+  - Fungsi gramatikal: N – accusative feminine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 9:66:13](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A66%3A13%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/فإن رجعك الله - 9-83#Teks ayat|At-Tawbah 9:83]]
+  - Bentuk ayat: `طَائِفَةٍ`
+  - Makna pada ayat: suatu golongan
+  - Fungsi gramatikal: N – genitive feminine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 9:83:5](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A83%3A5%29)
 
 ## Pertanyaan terbuka
 

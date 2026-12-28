@@ -7,6 +7,7 @@ meaning: "belas"
 occurrences:
   - "[[03 Al-Quran/Ayat/074 Al-Muddaththir/عليها تسعة عشر - 74-30#Teks ayat|Al-Muddaththir 74:30]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/إذ قال يوسف - 12-4#Teks ayat|Yusuf 12:4]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/إن عدة الشهور - 9-36#Teks ayat|At-Tawbah 9:36]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 12:4:9](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A4%3A9%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/إن عدة الشهور - 9-36#Teks ayat|At-Tawbah 9:36]]
+  - Bentuk ayat: `عَشَرَ`
+  - Makna pada ayat: belas
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 9:36:7](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A36%3A7%29)
 
 ## Pertanyaan terbuka
 

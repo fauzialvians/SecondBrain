@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/ولو أن قرآنا - 13-31#Teks ayat|Ar-Ra'd 13:31]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/ولقد أرسلنا رسلا - 13-38#Teks ayat|Ar-Ra'd 13:38]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/قل لعبادي الذين - 14-31#Teks ayat|Ibrahim 14:31]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/قل إن كان - 9-24#Teks ayat|At-Tawbah 9:24]]"
 cssclasses:
   - arabic-note
 ---
@@ -96,6 +97,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
   - Sumber: [QAC 14:31:15](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A31%3A15%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/قل إن كان - 9-24#Teks ayat|At-Tawbah 9:24]]
+  - Bentuk ayat: `يَأْتِيَ`
+  - Makna pada ayat: mendatangkan
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 9:24:26](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A24%3A26%29)
 
 ## Pertanyaan terbuka
 

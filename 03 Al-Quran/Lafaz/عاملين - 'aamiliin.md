@@ -3,10 +3,11 @@ type: quran-lexeme
 lemma: "عَامِلِين"
 root: "[[03 Al-Quran/Akar Kata/Referensi/عمل|عمل]]"
 part_of_speech: "isim (QAC POS N)"
-meaning: "orang-orang yang beramal"
+meaning: "orang-orang yang beramal; amil/pengurus zakat"
 occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/وقالوا الحمد لله - 39-74#Teks ayat|Az-Zumar 39:74]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/والذين آمنوا وعملوا - 29-58#Teks ayat|Al-Ankabut 29:58]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/إنما الصدقات للفقراء - 9-60#Teks ayat|At-Tawbah 9:60]]"
 cssclasses:
   - arabic-note
 ---
@@ -17,7 +18,7 @@ cssclasses:
 > **Lafaz:** عَامِلِين
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/عمل|عمل]]
 > **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
-> **Arti ringkas:** orang-orang yang beramal
+> **Arti ringkas:** orang-orang yang beramal; amil/pengurus zakat
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -49,6 +50,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
   - Sumber: [QAC 29:58:17](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A58%3A17%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/إنما الصدقات للفقراء - 9-60#Teks ayat|At-Tawbah 9:60]]
+  - Bentuk ayat: `وَالْعَامِلِينَ`
+  - Makna pada ayat: dan 'amil/pengurus
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural active participle ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural active participle ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 9:60:5](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A60%3A5%29)
 
 ## Pertanyaan terbuka
 

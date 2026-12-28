@@ -3,7 +3,7 @@ type: quran-lexeme
 lemma: "كِتَاب"
 root: "[[03 Al-Quran/Akar Kata/Referensi/كتب|كتب]]"
 part_of_speech: "isim (QAC POS N)"
-meaning: "suatu kitab"
+meaning: "suatu kitab; ketetapan"
 occurrences:
   - "[[03 Al-Quran/Ayat/078 An-Naba/وكل شيء أحصيناه - 78-29#Teks ayat|An-Naba 78:29]]"
   - "[[03 Al-Quran/Ayat/083 Al-Mutaffifin/كلا إن كتاب - 83-7#Teks ayat|Al-Mutaffifin 83:7]]"
@@ -134,6 +134,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/وما تكون في - 10-61#Teks ayat|Yunus 10:61]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/فإن كنت في - 10-94#Teks ayat|Yunus 10:94]]"
   - "[[03 Al-Quran/Ayat/011 Hud/الر كتاب أحكمت - 11-1#Teks ayat|Hud 11:1]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/لولا كتاب من - 8-68#Teks ayat|Al-Anfal 8:68]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/والذين آمنوا من - 8-75#Teks ayat|Al-Anfal 8:75]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/قاتلوا الذين لا - 9-29#Teks ayat|At-Tawbah 9:29]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/إن عدة الشهور - 9-36#Teks ayat|At-Tawbah 9:36]]"
 cssclasses:
   - arabic-note
 ---
@@ -144,7 +148,7 @@ cssclasses:
 > **Lafaz:** كِتَاب
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/كتب|كتب]]
 > **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
-> **Arti ringkas:** suatu kitab
+> **Arti ringkas:** suatu kitab; ketetapan
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -1257,6 +1261,36 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 11:1:2](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A1%3A2%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/لولا كتاب من - 8-68#Teks ayat|Al-Anfal 8:68]]
+  - Bentuk ayat: `كِتَابٌ`
+  - Makna pada ayat: ketetapan
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 8:68:2](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A68%3A2%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/والذين آمنوا من - 8-75#Teks ayat|Al-Anfal 8:75]]
+  - Bentuk ayat: `كِتَابِ`
+  - Makna pada ayat: Kitab
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 8:75:16](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A75%3A16%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/قاتلوا الذين لا - 9-29#Teks ayat|At-Tawbah 9:29]]
+  - Bentuk ayat: `الْكِتَابَ`
+  - Makna pada ayat: Al Kitab
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 9:29:22](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A29%3A22%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/إن عدة الشهور - 9-36#Teks ayat|At-Tawbah 9:36]]
+  - Bentuk ayat: `كِتَابِ`
+  - Makna pada ayat: ketetapan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 9:36:10](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A36%3A10%29)
 
 ## Pertanyaan terbuka
 

@@ -109,6 +109,17 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/أولئك مأواهم النار - 10-8#Teks ayat|Yunus 10:8]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/للذين أحسنوا الحسنى - 10-26#Teks ayat|Yunus 10:26]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/والذين كسبوا السيئات - 10-27#Teks ayat|Yunus 10:27]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/إن الذين آمنوا - 8-72#Teks ayat|Al-Anfal 8:72]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/والذين آمنوا وهاجروا - 8-74#Teks ayat|Al-Anfal 8:74]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/والذين آمنوا من - 8-75#Teks ayat|Al-Anfal 8:75]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/لا يرقبون في - 9-10#Teks ayat|At-Tawbah 9:10]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ما كان للمشركين - 9-17#Teks ayat|At-Tawbah 9:17]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/إنما يعمر مساجد - 9-18#Teks ayat|At-Tawbah 9:18]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/الذين آمنوا وهاجروا - 9-20#Teks ayat|At-Tawbah 9:20]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-23#Teks ayat|At-Tawbah 9:23]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/كالذين من قبلكم - 9-69#Teks ayat|At-Tawbah 9:69]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/والمؤمنون والمؤمنات بعضهم - 9-71#Teks ayat|At-Tawbah 9:71]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/لكن الرسول والذين - 9-88#Teks ayat|At-Tawbah 9:88]]"
 cssclasses:
   - arabic-note
 ---
@@ -954,6 +965,104 @@ cssclasses:
   - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
   - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
   - Sumber: [QAC 10:27:22](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A27%3A22%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/إن الذين آمنوا - 8-72#Teks ayat|Al-Anfal 8:72]]
+  - Bentuk ayat: `أُولَٰئِكَ`
+  - Makna pada ayat: mereka itulah
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 8:72:14](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A72%3A14%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/والذين آمنوا وهاجروا - 8-74#Teks ayat|Al-Anfal 8:74]]
+  - Bentuk ayat: `أُولَٰئِكَ`
+  - Makna pada ayat: mereka itulah
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 8:74:11](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A74%3A11%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/والذين آمنوا من - 8-75#Teks ayat|Al-Anfal 8:75]]
+  - Bentuk ayat: `فَأُولَٰئِكَ`
+  - Makna pada ayat: maka mereka itu
+  - Fungsi gramatikal: SUP – prefixed supplemental particle ; DEM – plural demonstrative pronoun ; الفاء زائدة ; اسم اشارة
+  - Imbuhan: `فَ` (segmen QAC SUP)
+  - Morfologi QAC: `SUP – prefixed supplemental particle ; DEM – plural demonstrative pronoun ; الفاء زائدة ; اسم اشارة`
+  - Sumber: [QAC 8:75:8](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A75%3A8%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/لا يرقبون في - 9-10#Teks ayat|At-Tawbah 9:10]]
+  - Bentuk ayat: `وَأُولَٰئِكَ`
+  - Makna pada ayat: dan mereka itu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; DEM – plural demonstrative pronoun ; الواو عاطفة ; اسم اشارة
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; DEM – plural demonstrative pronoun ; الواو عاطفة ; اسم اشارة`
+  - Sumber: [QAC 9:10:8](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A10%3A8%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ما كان للمشركين - 9-17#Teks ayat|At-Tawbah 9:17]]
+  - Bentuk ayat: `أُولَٰئِكَ`
+  - Makna pada ayat: mereka itu
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 9:17:12](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A17%3A12%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/إنما يعمر مساجد - 9-18#Teks ayat|At-Tawbah 9:18]]
+  - Bentuk ayat: `أُولَٰئِكَ`
+  - Makna pada ayat: mereka itu
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 9:18:19](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A18%3A19%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/الذين آمنوا وهاجروا - 9-20#Teks ayat|At-Tawbah 9:20]]
+  - Bentuk ayat: `وَأُولَٰئِكَ`
+  - Makna pada ayat: dan mereka itu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; DEM – plural demonstrative pronoun ; الواو عاطفة ; اسم اشارة
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; DEM – plural demonstrative pronoun ; الواو عاطفة ; اسم اشارة`
+  - Sumber: [QAC 9:20:14](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A20%3A14%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-23#Teks ayat|At-Tawbah 9:23]]
+  - Bentuk ayat: `فَأُولَٰئِكَ`
+  - Makna pada ayat: maka mereka itu
+  - Fungsi gramatikal: REM – prefixed resumption particle ; DEM – plural demonstrative pronoun ; الفاء استئنافية ; اسم اشارة
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; DEM – plural demonstrative pronoun ; الفاء استئنافية ; اسم اشارة`
+  - Sumber: [QAC 9:23:17](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A23%3A17%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/كالذين من قبلكم - 9-69#Teks ayat|At-Tawbah 9:69]]
+  - Bentuk ayat: `أُولَٰئِكَ`
+  - Makna pada ayat: mereka itu
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 9:69:24](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A69%3A24%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/كالذين من قبلكم - 9-69#Teks ayat|At-Tawbah 9:69]]
+  - Bentuk ayat: `وَأُولَٰئِكَ`
+  - Makna pada ayat: dan mereka itu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; DEM – plural demonstrative pronoun ; الواو عاطفة ; اسم اشارة
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; DEM – plural demonstrative pronoun ; الواو عاطفة ; اسم اشارة`
+  - Sumber: [QAC 9:69:30](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A69%3A30%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/والمؤمنون والمؤمنات بعضهم - 9-71#Teks ayat|At-Tawbah 9:71]]
+  - Bentuk ayat: `أُولَٰئِكَ`
+  - Makna pada ayat: mereka itu
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 9:71:18](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A71%3A18%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/لكن الرسول والذين - 9-88#Teks ayat|At-Tawbah 9:88]]
+  - Bentuk ayat: `وَأُولَٰئِكَ`
+  - Makna pada ayat: dan mereka itu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; DEM – plural demonstrative pronoun ; الواو عاطفة ; اسم اشارة
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; DEM – plural demonstrative pronoun ; الواو عاطفة ; اسم اشارة`
+  - Sumber: [QAC 9:88:9](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A88%3A9%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/لكن الرسول والذين - 9-88#Teks ayat|At-Tawbah 9:88]]
+  - Bentuk ayat: `وَأُولَٰئِكَ`
+  - Makna pada ayat: dan mereka itu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; DEM – plural demonstrative pronoun ; الواو عاطفة ; اسم اشارة
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; DEM – plural demonstrative pronoun ; الواو عاطفة ; اسم اشارة`
+  - Sumber: [QAC 9:88:12](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A88%3A12%29)
 
 ## Pertanyaan terbuka
 

@@ -329,6 +329,14 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/وإن يمسسك الله - 10-107#Teks ayat|Yunus 10:107]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/واتبع ما يوحى - 10-109#Teks ayat|Yunus 10:109]]"
   - "[[03 Al-Quran/Ayat/011 Hud/إلى الله مرجعكم - 11-4#Teks ayat|Hud 11:4]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/وإن جنحوا للسلم - 8-61#Teks ayat|Al-Anfal 8:61]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/وإن يريدوا أن - 8-62#Teks ayat|Al-Anfal 8:62]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وأذان من الله - 9-3#Teks ayat|At-Tawbah 9:3]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/اتخذوا أحبارهم ورهبانهم - 9-31#Teks ayat|At-Tawbah 9:31]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/هو الذي أرسل - 9-33#Teks ayat|At-Tawbah 9:33]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/قل لن يصيبنا - 9-51#Teks ayat|At-Tawbah 9:51]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ومنهم الذين يؤذون - 9-61#Teks ayat|At-Tawbah 9:61]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وعد الله المؤمنين - 9-72#Teks ayat|At-Tawbah 9:72]]"
 cssclasses:
   - arabic-note
 ---
@@ -3056,6 +3064,63 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRON – 3rd person masculine singular personal pronoun ; الواو عاطفة ; ضمير منفصل`
   - Sumber: [QAC 11:4:4](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A4%3A4%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/وإن جنحوا للسلم - 8-61#Teks ayat|Al-Anfal 8:61]]
+  - Bentuk ayat: `هُوَ`
+  - Makna pada ayat: Dia
+  - Fungsi gramatikal: PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 8:61:10](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A61%3A10%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/وإن يريدوا أن - 8-62#Teks ayat|Al-Anfal 8:62]]
+  - Bentuk ayat: `هُوَ`
+  - Makna pada ayat: Dia
+  - Fungsi gramatikal: PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 8:62:8](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A62%3A8%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وأذان من الله - 9-3#Teks ayat|At-Tawbah 9:3]]
+  - Bentuk ayat: `فَهُوَ`
+  - Makna pada ayat: maka itu
+  - Fungsi gramatikal: REM – prefixed resumption particle ; PRON – 3rd person masculine singular personal pronoun ; الفاء استئنافية ; ضمير منفصل
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; PRON – 3rd person masculine singular personal pronoun ; الفاء استئنافية ; ضمير منفصل`
+  - Sumber: [QAC 9:3:18](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A3%3A18%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/اتخذوا أحبارهم ورهبانهم - 9-31#Teks ayat|At-Tawbah 9:31]]
+  - Bentuk ayat: `هُوَ ۚ`
+  - Makna pada ayat: Dia
+  - Fungsi gramatikal: PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 9:31:20](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A31%3A20%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/هو الذي أرسل - 9-33#Teks ayat|At-Tawbah 9:33]]
+  - Bentuk ayat: `هُوَ`
+  - Makna pada ayat: Dia
+  - Fungsi gramatikal: PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 9:33:1](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A33%3A1%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/قل لن يصيبنا - 9-51#Teks ayat|At-Tawbah 9:51]]
+  - Bentuk ayat: `هُوَ`
+  - Makna pada ayat: Dia
+  - Fungsi gramatikal: PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 9:51:9](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A51%3A9%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ومنهم الذين يؤذون - 9-61#Teks ayat|At-Tawbah 9:61]]
+  - Bentuk ayat: `هُوَ`
+  - Makna pada ayat: ia (Nabi)
+  - Fungsi gramatikal: PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 9:61:6](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A61%3A6%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وعد الله المؤمنين - 9-72#Teks ayat|At-Tawbah 9:72]]
+  - Bentuk ayat: `هُوَ`
+  - Makna pada ayat: ia/itulah
+  - Fungsi gramatikal: PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 9:72:22](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A72%3A22%29)
 
 ## Pertanyaan terbuka
 

@@ -15,6 +15,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي اتق - 33-1#Teks ayat|Al-Ahzab 33:1]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ليجزي الله الصادقين - 33-24#Teks ayat|Al-Ahzab 33:24]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وليعلمن الله الذين - 29-11#Teks ayat|Al-Ankabut 29:11]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/المنافقون والمنافقات بعضهم - 9-67#Teks ayat|At-Tawbah 9:67]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وعد الله المنافقين - 9-68#Teks ayat|At-Tawbah 9:68]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها النبي جاهد - 9-73#Teks ayat|At-Tawbah 9:73]]"
 cssclasses:
   - arabic-note
 ---
@@ -122,6 +125,30 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine plural (form III) active participle ; اسم منصوب`
   - Sumber: [QAC 29:11:6](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A11%3A6%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/المنافقون والمنافقات بعضهم - 9-67#Teks ayat|At-Tawbah 9:67]]
+  - Bentuk ayat: `الْمُنَافِقِينَ`
+  - Makna pada ayat: orang-orang munafik
+  - Fungsi gramatikal: N – accusative masculine plural (form III) active participle ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural (form III) active participle ; اسم منصوب`
+  - Sumber: [QAC 9:67:17](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A67%3A17%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وعد الله المنافقين - 9-68#Teks ayat|At-Tawbah 9:68]]
+  - Bentuk ayat: `الْمُنَافِقِينَ`
+  - Makna pada ayat: orang-orang munafik laki-laki
+  - Fungsi gramatikal: N – accusative masculine plural (form III) active participle ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural (form III) active participle ; اسم منصوب`
+  - Sumber: [QAC 9:68:3](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A68%3A3%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها النبي جاهد - 9-73#Teks ayat|At-Tawbah 9:73]]
+  - Bentuk ayat: `وَالْمُنَافِقِينَ`
+  - Makna pada ayat: dan orang-orang munafik
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural (form III) active participle ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural (form III) active participle ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 9:73:5](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A73%3A5%29)
 
 ## Pertanyaan terbuka
 

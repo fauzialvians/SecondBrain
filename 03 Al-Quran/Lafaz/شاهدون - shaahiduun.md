@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وما كنت بجانب - 28-44#Teks ayat|Al-Qasas 28:44]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قال بل ربكم - 21-56#Teks ayat|Al-Anbiya 21:56]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وداوود وسليمان إذ - 21-78#Teks ayat|Al-Anbiya 21:78]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ما كان للمشركين - 9-17#Teks ayat|At-Tawbah 9:17]]"
 cssclasses:
   - arabic-note
 ---
@@ -66,6 +67,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
   - Sumber: [QAC 21:78:14](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A78%3A14%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ما كان للمشركين - 9-17#Teks ayat|At-Tawbah 9:17]]
+  - Bentuk ayat: `شَاهِدِينَ`
+  - Makna pada ayat: mereka mengakui
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 9:17:8](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A17%3A8%29)
 
 ## Pertanyaan terbuka
 

@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فأوحينا إليه أن - 23-27#Teks ayat|Al-Mu'minun 23:27]]"
   - "[[03 Al-Quran/Ayat/020 Taha/كذلك نقص عليك - 20-99#Teks ayat|Taha 20:99]]"
   - "[[03 Al-Quran/Ayat/011 Hud/حتى إذا جاء - 11-40#Teks ayat|Hud 11:40]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/لولا كتاب من - 8-68#Teks ayat|Al-Anfal 8:68]]"
 cssclasses:
   - arabic-note
 ---
@@ -65,6 +66,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 11:40:17](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A40%3A17%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/لولا كتاب من - 8-68#Teks ayat|Al-Anfal 8:68]]
+  - Bentuk ayat: `سَبَقَ`
+  - Makna pada ayat: terdahulu
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 8:68:5](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A68%3A5%29)
 
 ## Pertanyaan terbuka
 

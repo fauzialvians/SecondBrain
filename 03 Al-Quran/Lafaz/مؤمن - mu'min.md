@@ -18,6 +18,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/ومن أراد الآخرة - 17-19#Teks ayat|Al-Isra 17:19]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/من عمل صالحا - 16-97#Teks ayat|An-Nahl 16:97]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/قالوا يا أبانا إنا - 12-17#Teks ayat|Yusuf 12:17]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/لا يرقبون في - 9-10#Teks ayat|At-Tawbah 9:10]]"
 cssclasses:
   - arabic-note
 ---
@@ -151,6 +152,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine indefinite (form IV) active participle ; جار ومجرور`
   - Sumber: [QAC 12:17:14](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A17%3A14%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/لا يرقبون في - 9-10#Teks ayat|At-Tawbah 9:10]]
+  - Bentuk ayat: `مُؤْمِنٍ`
+  - Makna pada ayat: orang-orang mukmin
+  - Fungsi gramatikal: N – genitive masculine indefinite (form IV) active participle ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite (form IV) active participle ; اسم مجرور`
+  - Sumber: [QAC 9:10:4](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A10%3A4%29)
 
 ## Pertanyaan terbuka
 

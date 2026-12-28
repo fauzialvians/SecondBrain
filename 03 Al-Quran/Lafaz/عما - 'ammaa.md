@@ -36,6 +36,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/ولله غيب السماوات - 11-123#Teks ayat|Hud 11:123]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/ويعبدون من دون - 10-18#Teks ayat|Yunus 10:18]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/قالوا أجئتنا لتلفتنا - 10-78#Teks ayat|Yunus 10:78]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/اتخذوا أحبارهم ورهبانهم - 9-31#Teks ayat|At-Tawbah 9:31]]"
 cssclasses:
   - arabic-note
 ---
@@ -287,6 +288,13 @@ cssclasses:
   - Fungsi gramatikal: P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول
   - Morfologi QAC: `P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول`
   - Sumber: [QAC 10:78:4](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A78%3A4%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/اتخذوا أحبارهم ورهبانهم - 9-31#Teks ayat|At-Tawbah 9:31]]
+  - Bentuk ayat: `عَمَّا`
+  - Makna pada ayat: dari apa
+  - Fungsi gramatikal: P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول
+  - Morfologi QAC: `P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول`
+  - Sumber: [QAC 9:31:22](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A31%3A22%29)
 
 ## Pertanyaan terbuka
 

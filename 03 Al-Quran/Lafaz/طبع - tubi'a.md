@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "dikunci/ditutup"
 occurrences:
   - "[[03 Al-Quran/Ayat/063 Al-Munafiqun/ذلك بأنهم آمنوا - 63-3#Teks ayat|Al-Munafiqun 63:3]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/رضوا بأن يكونوا - 9-87#Teks ayat|At-Tawbah 9:87]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC CAUS)
   - Morfologi QAC: `CAUS – prefixed particle of cause ; V – 3rd person masculine singular passive perfect verb ; الفاء سببية ; فعل ماض مبني للمجهول`
   - Sumber: [QAC 63:3:6](https://corpus.quran.com/wordmorphology.jsp?location=%2863%3A3%3A6%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/رضوا بأن يكونوا - 9-87#Teks ayat|At-Tawbah 9:87]]
+  - Bentuk ayat: `وَطُبِعَ`
+  - Makna pada ayat: dan telah dicap/kunci mati
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular passive perfect verb ; الواو عاطفة ; فعل ماض مبني للمجهول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular passive perfect verb ; الواو عاطفة ; فعل ماض مبني للمجهول`
+  - Sumber: [QAC 9:87:6](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A87%3A6%29)
 
 ## Pertanyaan terbuka
 

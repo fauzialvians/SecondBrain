@@ -15,6 +15,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/والله أخرجكم من - 16-78#Teks ayat|An-Nahl 16:78]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/ورفع أبويه على - 12-100#Teks ayat|Yusuf 12:100]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/الله الذي خلق - 14-32#Teks ayat|Ibrahim 14:32]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/إلا تنصروه فقد - 9-40#Teks ayat|At-Tawbah 9:40]]"
 cssclasses:
   - arabic-note
 ---
@@ -119,6 +120,15 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular (form IV) perfect verb ; الفاء استئنافية ; فعل ماض`
   - Sumber: [QAC 14:32:10](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A32%3A10%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/إلا تنصروه فقد - 9-40#Teks ayat|At-Tawbah 9:40]]
+  - Bentuk ayat: `أَخْرَجَهُ`
+  - Makna pada ayat: mengusirnya
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) perfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 9:40:7](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A40%3A7%29)
 
 ## Pertanyaan terbuka
 

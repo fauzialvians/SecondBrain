@@ -48,6 +48,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/قالوا لقد علمت - 11-79#Teks ayat|Hud 11:79]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/قالوا يا أبانا إنا - 12-17#Teks ayat|Yusuf 12:17]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/واتبعت ملة آبائي - 12-38#Teks ayat|Yusuf 12:38]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/قل لن يصيبنا - 9-51#Teks ayat|At-Tawbah 9:51]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/قل هل تربصون - 9-52#Teks ayat|At-Tawbah 9:52]]"
 cssclasses:
   - arabic-note
 ---
@@ -427,6 +429,22 @@ cssclasses:
   - Imbuhan: `لَ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition lām ; PRON – 1st person plural personal pronoun ; جار ومجرور`
   - Sumber: [QAC 12:38:9](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A38%3A9%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/قل لن يصيبنا - 9-51#Teks ayat|At-Tawbah 9:51]]
+  - Bentuk ayat: `لَنَا`
+  - Makna pada ayat: bagi kami
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 1st person plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 1st person plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 9:51:8](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A51%3A8%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/قل هل تربصون - 9-52#Teks ayat|At-Tawbah 9:52]]
+  - Bentuk ayat: `بِنَا`
+  - Makna pada ayat: bagi kami
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 1st person plural personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 1st person plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 9:52:4](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A52%3A4%29)
 
 ## Pertanyaan terbuka
 

@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/ولولا أن تصيبهم - 28-47#Teks ayat|Al-Qasas 28:47]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ذلك بما قدمت - 22-10#Teks ayat|Al-Hajj 22:10]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/ومن أظلم ممن - 18-57#Teks ayat|Al-Kahf 18:57]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/ذلك بما قدمت - 8-51#Teks ayat|Al-Anfal 8:51]]"
 cssclasses:
   - arabic-note
 ---
@@ -104,6 +105,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person feminine singular (form II) perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person feminine singular (form II) perfect verb ; فعل ماض`
   - Sumber: [QAC 18:57:11](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A57%3A11%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/ذلك بما قدمت - 8-51#Teks ayat|Al-Anfal 8:51]]
+  - Bentuk ayat: `قَدَّمَتْ`
+  - Makna pada ayat: memperbuat
+  - Fungsi gramatikal: V – 3rd person feminine singular (form II) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular (form II) perfect verb ; فعل ماض`
+  - Sumber: [QAC 8:51:3](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A51%3A3%29)
 
 ## Pertanyaan terbuka
 

@@ -18,6 +18,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/والسابقون الأولون من - 9-100#Teks ayat|At-Tawbah 9:100]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/إن الله اشترى - 9-111#Teks ayat|At-Tawbah 9:111]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/لهم البشرى في - 10-64#Teks ayat|Yunus 10:64]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وعد الله المؤمنين - 9-72#Teks ayat|At-Tawbah 9:72]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/أعد الله لهم - 9-89#Teks ayat|At-Tawbah 9:89]]"
 cssclasses:
   - arabic-note
 ---
@@ -149,6 +151,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 10:64:14](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A64%3A14%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وعد الله المؤمنين - 9-72#Teks ayat|At-Tawbah 9:72]]
+  - Bentuk ayat: `الْفَوْزُ`
+  - Makna pada ayat: keuntungan
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 9:72:23](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A72%3A23%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/أعد الله لهم - 9-89#Teks ayat|At-Tawbah 9:89]]
+  - Bentuk ayat: `الْفَوْزُ`
+  - Makna pada ayat: kemenangan
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 9:89:12](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A89%3A12%29)
 
 ## Pertanyaan terbuka
 

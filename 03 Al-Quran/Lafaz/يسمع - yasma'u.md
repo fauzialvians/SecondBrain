@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/031 Luqman/وإذا تتلى عليه - 31-7#Teks ayat|Luqman 31:7]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قل إنما أنذركم - 21-45#Teks ayat|Al-Anbiya 21:45]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/إذ قال لأبيه - 19-42#Teks ayat|Maryam 19:42]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وإن أحد من - 9-6#Teks ayat|At-Tawbah 9:6]]"
 cssclasses:
   - arabic-note
 ---
@@ -83,6 +84,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 19:42:9](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A42%3A9%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وإن أحد من - 9-6#Teks ayat|At-Tawbah 9:6]]
+  - Bentuk ayat: `يَسْمَعَ`
+  - Makna pada ayat: dia mendengar
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 9:6:8](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A6%3A8%29)
 
 ## Pertanyaan terbuka
 

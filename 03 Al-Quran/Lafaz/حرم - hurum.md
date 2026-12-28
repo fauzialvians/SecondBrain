@@ -1,0 +1,59 @@
+---
+type: quran-lexeme
+lemma: "حُرُم"
+root: "[[03 Al-Quran/Akar Kata/Referensi/حرم|حرم]]"
+part_of_speech: "sifat (QAC POS ADJ)"
+meaning: "yang dihormati; haram (tentang bulan)"
+occurrences:
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/فإذا انسلخ الأشهر - 9-5#Teks ayat|At-Tawbah 9:5]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/إن عدة الشهور - 9-36#Teks ayat|At-Tawbah 9:36]]"
+cssclasses:
+  - arabic-note
+---
+
+# حُرُم — hurum
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** حُرُم
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/حرم|حرم]]
+> **Kedudukan:** <span class="pos-isim">sifat (QAC POS ADJ)</span>
+> **Arti ringkas:** yang dihormati; haram (tentang bulan)
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** حُرُم  
+**Transliterasi:** hurum  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/حرم|حرم]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+- Keputusan canonical: Tulisannya sama, tetapi bentuk atau artinya berbeda; dipisah dari [[03 Al-Quran/Lafaz/حرم - haram]] (tanah suci).
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/فإذا انسلخ الأشهر - 9-5#Teks ayat|At-Tawbah 9:5]]
+  - Bentuk ayat: `الْحُرُمُ`
+  - Makna pada ayat: Haram
+  - Fungsi gramatikal: ADJ – nominative masculine plural adjective ; صفة مرفوعة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – nominative masculine plural adjective ; صفة مرفوعة`
+  - Sumber: [QAC 9:5:4](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A5%3A4%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/إن عدة الشهور - 9-36#Teks ayat|At-Tawbah 9:36]]
+  - Bentuk ayat: `حُرُمٌ ۚ`
+  - Makna pada ayat: yang dihormati
+  - Fungsi gramatikal: ADJ – nominative masculine plural indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine plural indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 9:36:18](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A36%3A18%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/حرم|حرم]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

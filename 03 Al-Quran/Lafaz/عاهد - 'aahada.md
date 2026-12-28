@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "berjanji"
 occurrences:
   - "[[03 Al-Quran/Ayat/048 Al-Fath/إن الذين يبايعونك - 48-10#Teks ayat|Al-Fath 48:10]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ومنهم من عاهد - 9-75#Teks ayat|At-Tawbah 9:75]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form III) perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular (form III) perfect verb ; فعل ماض`
   - Sumber: [QAC 48:10:20](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A10%3A20%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ومنهم من عاهد - 9-75#Teks ayat|At-Tawbah 9:75]]
+  - Bentuk ayat: `عَاهَدَ`
+  - Makna pada ayat: ia berjanji
+  - Fungsi gramatikal: V – 3rd person masculine singular (form III) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form III) perfect verb ; فعل ماض`
+  - Sumber: [QAC 9:75:3](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A75%3A3%29)
 
 ## Pertanyaan terbuka
 

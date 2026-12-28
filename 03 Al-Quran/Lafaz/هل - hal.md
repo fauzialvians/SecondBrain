@@ -79,6 +79,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/قل هل من - 10-35#Teks ayat|Yunus 10:35]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/ثم قيل للذين - 10-52#Teks ayat|Yunus 10:52]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/فهل ينتظرون إلا - 10-102#Teks ayat|Yunus 10:102]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/قل هل تربصون - 9-52#Teks ayat|At-Tawbah 9:52]]"
 cssclasses:
   - arabic-note
 ---
@@ -668,6 +669,13 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; INTG – interrogative particle ; الفاء استئنافية ; حرف استفهام`
   - Sumber: [QAC 10:102:1](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A102%3A1%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/قل هل تربصون - 9-52#Teks ayat|At-Tawbah 9:52]]
+  - Bentuk ayat: `هَلْ`
+  - Makna pada ayat: apakah
+  - Fungsi gramatikal: INTG – interrogative particle ; حرف استفهام
+  - Morfologi QAC: `INTG – interrogative particle ; حرف استفهام`
+  - Sumber: [QAC 9:52:2](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A52%3A2%29)
 
 ## Pertanyaan terbuka
 

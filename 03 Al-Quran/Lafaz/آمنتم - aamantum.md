@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/قال آمنتم له - 20-71#Teks ayat|Taha 20:71]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/أثم إذا ما - 10-51#Teks ayat|Yunus 10:51]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/وقال موسى يا قوم - 10-84#Teks ayat|Yunus 10:84]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/واعلموا أنما غنمتم - 8-41#Teks ayat|Al-Anfal 8:41]]"
 cssclasses:
   - arabic-note
 ---
@@ -67,6 +68,14 @@ cssclasses:
   - Imbuhan: `تُم` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 10:84:6](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A84%3A6%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/واعلموا أنما غنمتم - 8-41#Teks ayat|Al-Anfal 8:41]]
+  - Bentuk ayat: `آمَنتُم`
+  - Makna pada ayat: kamu beriman
+  - Fungsi gramatikal: V – 2nd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل
+  - Imbuhan: `تُم` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 8:41:18](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A41%3A18%29)
 
 ## Pertanyaan terbuka
 

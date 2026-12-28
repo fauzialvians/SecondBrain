@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/061 As-Saf/ومن أظلم ممن - 61-7#Teks ayat|As-Saf 61:7]]"
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/يمنون عليك أن - 49-17#Teks ayat|Al-Hujurat 49:17]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/أفمن شرح الله - 39-22#Teks ayat|Az-Zumar 39:22]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/يحلفون بالله ما - 9-74#Teks ayat|At-Tawbah 9:74]]"
 cssclasses:
   - arabic-note
 ---
@@ -60,6 +61,15 @@ cssclasses:
   - Imbuhan: `لِ` (huruf jar prefiks), `لْ` (artikel penentu isim)
   - Morfologi QAC: `P – prefixed preposition lām ; PN – genitive masculine (form IV) verbal noun → Islam ; جار ومجرور`
   - Sumber: [QAC 39:22:5](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A22%3A5%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/يحلفون بالله ما - 9-74#Teks ayat|At-Tawbah 9:74]]
+  - Bentuk ayat: `إِسْلَامِهِمْ`
+  - Makna pada ayat: Islam mereka
+  - Fungsi gramatikal: N – genitive masculine (form IV) verbal noun → Islam ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine (form IV) verbal noun → Islam ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 9:74:11](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A74%3A11%29)
 
 ## Pertanyaan terbuka
 

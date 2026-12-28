@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/062 Al-Jumuah/فإذا قضيت الصلاة - 62-10#Teks ayat|Al-Jumu'ah 62:10]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/وقل للمؤمنات يغضضن - 24-31#Teks ayat|An-Nur 24:31]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/يا أيها الذين آمنوا - 22-77#Teks ayat|Al-Hajj 22:77]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/يا أيها الذين آمنوا - 8-45#Teks ayat|Al-Anfal 8:45]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 22:77:11](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A77%3A11%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/يا أيها الذين آمنوا - 8-45#Teks ayat|Al-Anfal 8:45]]
+  - Bentuk ayat: `تُفْلِحُونَ`
+  - Makna pada ayat: kamu beruntung
+  - Fungsi gramatikal: V – 2nd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 8:45:12](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A45%3A12%29)
 
 ## Pertanyaan terbuka
 

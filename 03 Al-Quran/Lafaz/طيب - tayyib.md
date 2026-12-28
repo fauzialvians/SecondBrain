@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/035 Fatir/من كان يريد - 35-10#Teks ayat|Fatir 35:10]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وهدوا إلى الطيب - 22-24#Teks ayat|Al-Hajj 22:24]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/فكلوا مما رزقكم - 16-114#Teks ayat|An-Nahl 16:114]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/فكلوا مما غنمتم - 8-69#Teks ayat|Al-Anfal 8:69]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
   - Sumber: [QAC 16:114:6](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A114%3A6%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/فكلوا مما غنمتم - 8-69#Teks ayat|Al-Anfal 8:69]]
+  - Bentuk ayat: `طَيِّبًا ۚ`
+  - Makna pada ayat: yang baik
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 8:69:5](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A69%3A5%29)
 
 ## Pertanyaan terbuka
 

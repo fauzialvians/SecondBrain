@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/كلوا وارعوا أنعامكم - 20-54#Teks ayat|Taha 20:54]]"
   - "[[03 Al-Quran/Ayat/020 Taha/كلوا من طيبات - 20-81#Teks ayat|Taha 20:81]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/فكلوا مما رزقكم - 16-114#Teks ayat|An-Nahl 16:114]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/فكلوا مما غنمتم - 8-69#Teks ayat|Al-Anfal 8:69]]"
 cssclasses:
   - arabic-note
 ---
@@ -140,6 +141,14 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 16:114:1](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A114%3A1%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/فكلوا مما غنمتم - 8-69#Teks ayat|Al-Anfal 8:69]]
+  - Bentuk ayat: `فَكُلُوا`
+  - Makna pada ayat: maka makanlah
+  - Fungsi gramatikal: CAUS – prefixed particle of cause ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; الفاء سببية ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `فَ` (segmen QAC CAUS), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CAUS – prefixed particle of cause ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; الفاء سببية ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 8:69:1](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A69%3A1%29)
 
 ## Pertanyaan terbuka
 

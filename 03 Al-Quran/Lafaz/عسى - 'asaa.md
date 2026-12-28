@@ -23,6 +23,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/قال بل سولت - 12-83#Teks ayat|Yusuf 12:83]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/وقال الذي اشتراه - 12-21#Teks ayat|Yusuf 12:21]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/وآخرون اعترفوا بذنوبهم - 9-102#Teks ayat|At-Tawbah 9:102]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/إنما يعمر مساجد - 9-18#Teks ayat|At-Tawbah 9:18]]"
 cssclasses:
   - arabic-note
 ---
@@ -185,6 +186,14 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 9:102:9](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A102%3A9%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/إنما يعمر مساجد - 9-18#Teks ayat|At-Tawbah 9:18]]
+  - Bentuk ayat: `فَعَسَىٰ`
+  - Makna pada ayat: maka mudah-mudahan
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الفاء استئنافية ; فعل ماض
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الفاء استئنافية ; فعل ماض`
+  - Sumber: [QAC 9:18:18](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A18%3A18%29)
 
 ## Pertanyaan terbuka
 

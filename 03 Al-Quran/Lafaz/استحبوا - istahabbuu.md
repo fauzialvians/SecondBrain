@@ -7,6 +7,7 @@ meaning: "mereka menyukai"
 occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/وأما ثمود فهديناهم - 41-17#Teks ayat|Fussilat 41:17]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ذلك بأنهم استحبوا - 16-107#Teks ayat|An-Nahl 16:107]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-23#Teks ayat|At-Tawbah 9:23]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form X) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 16:107:3](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A107%3A3%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-23#Teks ayat|At-Tawbah 9:23]]
+  - Bentuk ayat: `اسْتَحَبُّوا`
+  - Makna pada ayat: mereka menginginkan/menyukai
+  - Fungsi gramatikal: V – 3rd person masculine plural (form X) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form X) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 9:23:10](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A23%3A10%29)
 
 ## Pertanyaan terbuka
 

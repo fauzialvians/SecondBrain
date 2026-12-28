@@ -7,6 +7,7 @@ meaning: "Kami jelaskan"
 occurrences:
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/ضرب لكم مثلا - 30-28#Teks ayat|Ar-Rum 30:28]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/إنما مثل الحياة - 10-24#Teks ayat|Yunus 10:24]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/فإن تابوا وأقاموا - 9-11#Teks ayat|At-Tawbah 9:11]]"
 cssclasses:
   - arabic-note
 ---
@@ -47,6 +48,14 @@ cssclasses:
   - Fungsi gramatikal: V – 1st person plural (form II) imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 1st person plural (form II) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 10:24:40](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A24%3A40%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/فإن تابوا وأقاموا - 9-11#Teks ayat|At-Tawbah 9:11]]
+  - Bentuk ayat: `وَنُفَصِّلُ`
+  - Makna pada ayat: dan Kami jelaskan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person plural (form II) imperfect verb ; الواو عاطفة ; فعل مضارع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural (form II) imperfect verb ; الواو عاطفة ; فعل مضارع`
+  - Sumber: [QAC 9:11:10](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A11%3A10%29)
 
 ## Pertanyaan terbuka
 

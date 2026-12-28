@@ -351,6 +351,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/فلما ألقوا قال - 10-81#Teks ayat|Yunus 10:81]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/وجاوزنا ببني إسرائيل - 10-90#Teks ayat|Yunus 10:90]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/وإن يمسسك الله - 10-107#Teks ayat|Yunus 10:107]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/وأعدوا لهم ما - 8-60#Teks ayat|Al-Anfal 8:60]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/ما كان لنبي - 8-67#Teks ayat|Al-Anfal 8:67]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/إنما النسيء زيادة - 9-37#Teks ayat|At-Tawbah 9:37]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ولو أرادوا الخروج - 9-46#Teks ayat|At-Tawbah 9:46]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ألم يعلموا أنه - 9-63#Teks ayat|At-Tawbah 9:63]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/فلما آتاهم من - 9-76#Teks ayat|At-Tawbah 9:76]]"
 cssclasses:
   - arabic-note
 ---
@@ -3474,6 +3480,54 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
   - Sumber: [QAC 10:107:17](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A107%3A17%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/وأعدوا لهم ما - 8-60#Teks ayat|Al-Anfal 8:60]]
+  - Bentuk ayat: `بِهِ`
+  - Makna pada ayat: dengannya
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 8:60:11](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A60%3A11%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/ما كان لنبي - 8-67#Teks ayat|Al-Anfal 8:67]]
+  - Bentuk ayat: `لَهُ`
+  - Makna pada ayat: baginya
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 8:67:6](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A67%3A6%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/إنما النسيء زيادة - 9-37#Teks ayat|At-Tawbah 9:37]]
+  - Bentuk ayat: `بِهِ`
+  - Makna pada ayat: dengannya
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 9:37:7](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A37%3A7%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ولو أرادوا الخروج - 9-46#Teks ayat|At-Tawbah 9:46]]
+  - Bentuk ayat: `لَهُ`
+  - Makna pada ayat: baginya
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 9:46:5](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A46%3A5%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ألم يعلموا أنه - 9-63#Teks ayat|At-Tawbah 9:63]]
+  - Bentuk ayat: `لَهُ`
+  - Makna pada ayat: baginya
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 9:63:9](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A63%3A9%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/فلما آتاهم من - 9-76#Teks ayat|At-Tawbah 9:76]]
+  - Bentuk ayat: `بِهِ`
+  - Makna pada ayat: dengannya
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 9:76:6](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A76%3A6%29)
 
 ## Pertanyaan terbuka
 

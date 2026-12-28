@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/لقد جئناكم بالحق - 43-78#Teks ayat|Az-Zukhruf 43:78]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/أم يقولون به - 23-70#Teks ayat|Al-Mu'minun 23:70]]"
   - "[[03 Al-Quran/Ayat/011 Hud/قال يا قوم أرأيتم - 11-28#Teks ayat|Hud 11:28]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/لقد ابتغوا الفتنة - 9-48#Teks ayat|At-Tawbah 9:48]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وما منعهم أن - 9-54#Teks ayat|At-Tawbah 9:54]]"
 cssclasses:
   - arabic-note
 ---
@@ -55,6 +57,20 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
   - Sumber: [QAC 11:28:19](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A28%3A19%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/لقد ابتغوا الفتنة - 9-48#Teks ayat|At-Tawbah 9:48]]
+  - Bentuk ayat: `كَارِهُونَ`
+  - Makna pada ayat: orang-orang yang tidak menyukai
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 9:48:16](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A48%3A16%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وما منعهم أن - 9-54#Teks ayat|At-Tawbah 9:54]]
+  - Bentuk ayat: `كَارِهُونَ`
+  - Makna pada ayat: orang-orang yang terpaksa
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 9:54:22](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A54%3A22%29)
 
 ## Pertanyaan terbuka
 

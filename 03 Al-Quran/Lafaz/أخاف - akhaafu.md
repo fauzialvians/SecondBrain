@@ -22,6 +22,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/قال إني ليحزنني - 12-13#Teks ayat|Yusuf 12:13]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/وإذا تتلى عليهم - 10-15#Teks ayat|Yunus 10:15]]"
   - "[[03 Al-Quran/Ayat/011 Hud/وأن استغفروا ربكم - 11-3#Teks ayat|Hud 11:3]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/وإذ زين لهم - 8-48#Teks ayat|Al-Anfal 8:48]]"
 cssclasses:
   - arabic-note
 ---
@@ -171,6 +172,13 @@ cssclasses:
   - Fungsi gramatikal: V – 1st person singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 1st person singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 11:3:21](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A3%3A21%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/وإذ زين لهم - 8-48#Teks ayat|Al-Anfal 8:48]]
+  - Bentuk ayat: `أَخَافُ`
+  - Makna pada ayat: saya takut
+  - Fungsi gramatikal: V – 1st person singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 1st person singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 8:48:32](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A48%3A32%29)
 
 ## Pertanyaan terbuka
 

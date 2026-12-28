@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/047 Muhammad/إن الذين كفروا - 47-34#Teks ayat|Muhammad 47:34]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/والذين هاجروا في - 22-58#Teks ayat|Al-Hajj 22:58]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/وأما الذين في - 9-125#Teks ayat|At-Tawbah 9:125]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ولا تصل على - 9-84#Teks ayat|At-Tawbah 9:84]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 9:125:10](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A125%3A10%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ولا تصل على - 9-84#Teks ayat|At-Tawbah 9:84]]
+  - Bentuk ayat: `وَمَاتُوا`
+  - Makna pada ayat: dan mereka mati
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 9:84:16](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A84%3A16%29)
 
 ## Pertanyaan terbuka
 

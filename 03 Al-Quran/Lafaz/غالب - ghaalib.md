@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "yang mengalahkan/berkuasa"
 occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/وقال الذي اشتراه - 12-21#Teks ayat|Yusuf 12:21]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/وإذ زين لهم - 8-48#Teks ayat|Al-Anfal 8:48]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite active participle ; اسم مرفوع`
   - Sumber: [QAC 12:21:25](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A21%3A25%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/وإذ زين لهم - 8-48#Teks ayat|Al-Anfal 8:48]]
+  - Bentuk ayat: `غَالِبَ`
+  - Makna pada ayat: menang
+  - Fungsi gramatikal: N – accusative masculine active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine active participle ; اسم منصوب`
+  - Sumber: [QAC 8:48:8](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A48%3A8%29)
 
 ## Pertanyaan terbuka
 

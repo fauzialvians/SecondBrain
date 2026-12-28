@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/035 Fatir/والله الذي أرسل - 35-9#Teks ayat|Fatir 35:9]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/وهو الذي أرسل - 25-48#Teks ayat|Al-Furqan 25:48]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فأرسل فرعون في - 26-53#Teks ayat|Ash-Shu'ara 26:53]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/هو الذي أرسل - 9-33#Teks ayat|At-Tawbah 9:33]]"
 cssclasses:
   - arabic-note
 ---
@@ -82,6 +83,13 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular (form IV) perfect verb ; الفاء استئنافية ; فعل ماض`
   - Sumber: [QAC 26:53:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A53%3A1%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/هو الذي أرسل - 9-33#Teks ayat|At-Tawbah 9:33]]
+  - Bentuk ayat: `أَرْسَلَ`
+  - Makna pada ayat: mengutus
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض`
+  - Sumber: [QAC 9:33:3](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A33%3A3%29)
 
 ## Pertanyaan terbuka
 

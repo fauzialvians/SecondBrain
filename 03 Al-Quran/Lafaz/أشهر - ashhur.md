@@ -6,6 +6,8 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "bulan"
 occurrences:
   - "[[03 Al-Quran/Ayat/065 At-Talaq/واللائي يئسن من - 65-4#Teks ayat|At-Talaq 65:4]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/فسيحوا في الأرض - 9-2#Teks ayat|At-Tawbah 9:2]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/فإذا انسلخ الأشهر - 9-5#Teks ayat|At-Tawbah 9:5]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +43,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine plural indefinite noun ; اسم مجرور`
   - Sumber: [QAC 65:4:11](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A4%3A11%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/فسيحوا في الأرض - 9-2#Teks ayat|At-Tawbah 9:2]]
+  - Bentuk ayat: `أَشْهُرٍ`
+  - Makna pada ayat: bulan
+  - Fungsi gramatikal: N – genitive masculine plural indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine plural indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 9:2:5](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A2%3A5%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/فإذا انسلخ الأشهر - 9-5#Teks ayat|At-Tawbah 9:5]]
+  - Bentuk ayat: `الْأَشْهُرُ`
+  - Makna pada ayat: bulan-bulan
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 9:5:3](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A5%3A3%29)
 
 ## Pertanyaan terbuka
 

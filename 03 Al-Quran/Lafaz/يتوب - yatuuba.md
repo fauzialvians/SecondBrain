@@ -10,6 +10,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/ومن تاب وعمل - 25-71#Teks ayat|Al-Furqan 25:71]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/وآخرون اعترفوا بذنوبهم - 9-102#Teks ayat|At-Tawbah 9:102]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/وآخرون مرجون لأمر - 9-106#Teks ayat|At-Tawbah 9:106]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ويذهب غيظ قلوبهم - 9-15#Teks ayat|At-Tawbah 9:15]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ثم يتوب الله - 9-27#Teks ayat|At-Tawbah 9:27]]"
 cssclasses:
   - arabic-note
 ---
@@ -72,6 +74,21 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 9:106:8](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A106%3A8%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ويذهب غيظ قلوبهم - 9-15#Teks ayat|At-Tawbah 9:15]]
+  - Bentuk ayat: `وَيَتُوبُ`
+  - Makna pada ayat: dan menerima taubat
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb ; الواو عاطفة ; فعل مضارع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb ; الواو عاطفة ; فعل مضارع`
+  - Sumber: [QAC 9:15:4](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A15%3A4%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ثم يتوب الله - 9-27#Teks ayat|At-Tawbah 9:27]]
+  - Bentuk ayat: `يَتُوبُ`
+  - Makna pada ayat: menerima taubat
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 9:27:2](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A27%3A2%29)
 
 ## Pertanyaan terbuka
 

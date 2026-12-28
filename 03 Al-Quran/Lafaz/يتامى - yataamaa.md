@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "anak-anak yatim"
 occurrences:
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/ما أفاء الله - 59-7#Teks ayat|Al-Hashr 59:7]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/واعلموا أنما غنمتم - 8-41#Teks ayat|Al-Anfal 8:41]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive plural noun ; الواو عاطفة ; اسم مجرور`
   - Sumber: [QAC 59:7:13](https://corpus.quran.com/wordmorphology.jsp?location=%2859%3A7%3A13%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/واعلموا أنما غنمتم - 8-41#Teks ayat|Al-Anfal 8:41]]
+  - Bentuk ayat: `وَالْيَتَامَىٰ`
+  - Makna pada ayat: dan anak-anak yatim
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive plural noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive plural noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 8:41:12](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A41%3A12%29)
 
 ## Pertanyaan terbuka
 

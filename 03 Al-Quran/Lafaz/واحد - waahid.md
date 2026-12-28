@@ -26,6 +26,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/014 Ibrahim/يوم تبدل الأرض - 14-48#Teks ayat|Ibrahim 14:48]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/هذا بلاغ للناس - 14-52#Teks ayat|Ibrahim 14:52]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/يا صاحبي السجن أأرباب - 12-39#Teks ayat|Yusuf 12:39]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/اتخذوا أحبارهم ورهبانهم - 9-31#Teks ayat|At-Tawbah 9:31]]"
 cssclasses:
   - arabic-note
 ---
@@ -222,6 +223,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
   - Sumber: [QAC 12:39:8](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A39%3A8%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/اتخذوا أحبارهم ورهبانهم - 9-31#Teks ayat|At-Tawbah 9:31]]
+  - Bentuk ayat: `وَاحِدًا ۖ`
+  - Makna pada ayat: yang Esa
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 9:31:16](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A31%3A16%29)
 
 ## Pertanyaan terbuka
 

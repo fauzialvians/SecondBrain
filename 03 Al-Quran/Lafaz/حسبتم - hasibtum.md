@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kamu mengira"
 occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/أفحسبتم أنما خلقناكم - 23-115#Teks ayat|Al-Mu'minun 23:115]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/أم حسبتم أن - 9-16#Teks ayat|At-Tawbah 9:16]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `أَ` (segmen QAC INTG), `فَ` (segmen QAC SUP), `تُمْ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; V – 2nd person masculine plural perfect verb ; PRON – subject pronoun ; الهمزة همزة استفهام ; الفاء زائدة ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 23:115:1](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A115%3A1%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/أم حسبتم أن - 9-16#Teks ayat|At-Tawbah 9:16]]
+  - Bentuk ayat: `حَسِبْتُمْ`
+  - Makna pada ayat: kamu menyangka
+  - Fungsi gramatikal: V – 2nd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل
+  - Imbuhan: `تُمْ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 9:16:2](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A16%3A2%29)
 
 ## Pertanyaan terbuka
 

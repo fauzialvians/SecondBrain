@@ -20,6 +20,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/قال رب إني - 11-47#Teks ayat|Hud 11:47]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/قالوا لئن أكله - 12-14#Teks ayat|Yusuf 12:14]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/ولا تكونن من - 10-95#Teks ayat|Yunus 10:95]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/كالذين من قبلكم - 9-69#Teks ayat|At-Tawbah 9:69]]"
 cssclasses:
   - arabic-note
 ---
@@ -167,6 +168,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
   - Sumber: [QAC 10:95:10](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A95%3A10%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/كالذين من قبلكم - 9-69#Teks ayat|At-Tawbah 9:69]]
+  - Bentuk ayat: `الْخَاسِرُونَ`
+  - Makna pada ayat: orang-orang yang merugi
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 9:69:32](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A69%3A32%29)
 
 ## Pertanyaan terbuka
 

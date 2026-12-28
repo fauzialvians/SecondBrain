@@ -94,6 +94,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/أفمن أسس بنيانه - 9-109#Teks ayat|At-Tawbah 9:109]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/أم يقولون افتراه - 10-38#Teks ayat|Yunus 10:38]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/قل أرأيتم ما - 10-59#Teks ayat|Yunus 10:59]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/أم حسبتم أن - 9-16#Teks ayat|At-Tawbah 9:16]]"
 cssclasses:
   - arabic-note
 ---
@@ -793,6 +794,13 @@ cssclasses:
   - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
   - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
   - Sumber: [QAC 10:59:17](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A59%3A17%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/أم حسبتم أن - 9-16#Teks ayat|At-Tawbah 9:16]]
+  - Bentuk ayat: `أَمْ`
+  - Makna pada ayat: apakah
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 9:16:1](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A16%3A1%29)
 
 ## Pertanyaan terbuka
 

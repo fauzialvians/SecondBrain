@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ولئن سألتهم من - 29-61#Teks ayat|Al-Ankabut 29:61]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ولئن سألتهم من - 29-63#Teks ayat|Al-Ankabut 29:63]]"
   - "[[03 Al-Quran/Ayat/031 Luqman/ولئن سألتهم من - 31-25#Teks ayat|Luqman 31:25]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ولئن سألتهم ليقولن - 9-65#Teks ayat|At-Tawbah 9:65]]"
 cssclasses:
   - arabic-note
 ---
@@ -91,6 +92,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 31:25:2](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A25%3A2%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ولئن سألتهم ليقولن - 9-65#Teks ayat|At-Tawbah 9:65]]
+  - Bentuk ayat: `سَأَلْتَهُمْ`
+  - Makna pada ayat: kamu tanyakan kepada mereka
+  - Fungsi gramatikal: V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `تَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 9:65:2](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A65%3A2%29)
 
 ## Pertanyaan terbuka
 

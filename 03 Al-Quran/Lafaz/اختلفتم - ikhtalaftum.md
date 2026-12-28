@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kamu perselisihkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وما اختلفتم فيه - 42-10#Teks ayat|Ash-Shuraa 42:10]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/إذ أنتم بالعدوة - 8-42#Teks ayat|Al-Anfal 8:42]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,15 @@ cssclasses:
   - Imbuhan: `تُمْ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 42:10:2](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A10%3A2%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/إذ أنتم بالعدوة - 8-42#Teks ayat|Al-Anfal 8:42]]
+  - Bentuk ayat: `لَاخْتَلَفْتُمْ`
+  - Makna pada ayat: pasti kamu berselisih
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; V – 2nd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; اللام لام التوكيد ; فعل ماض والتاء ضمير متصل في محل رفع فاعل
+  - Imbuhan: `لَ` (penanda taukid), `تُمْ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 2nd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; اللام لام التوكيد ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 8:42:13](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A42%3A13%29)
 
 ## Pertanyaan terbuka
 

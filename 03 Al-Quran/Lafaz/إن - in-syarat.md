@@ -249,6 +249,35 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/ولا تدع من - 10-106#Teks ayat|Yunus 10:106]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/وإن يمسسك الله - 10-107#Teks ayat|Yunus 10:107]]"
   - "[[03 Al-Quran/Ayat/011 Hud/وأن استغفروا ربكم - 11-3#Teks ayat|Hud 11:3]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/واعلموا أنما غنمتم - 8-41#Teks ayat|Al-Anfal 8:41]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/فإما تثقفنهم في - 8-57#Teks ayat|Al-Anfal 8:57]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/وإما تخافن من - 8-58#Teks ayat|Al-Anfal 8:58]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/وإن جنحوا للسلم - 8-61#Teks ayat|Al-Anfal 8:61]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/وإن يريدوا أن - 8-62#Teks ayat|Al-Anfal 8:62]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/يا أيها النبي حرض - 8-65#Teks ayat|Al-Anfal 8:65]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/الآن خفف الله - 8-66#Teks ayat|Al-Anfal 8:66]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/يا أيها النبي قل - 8-70#Teks ayat|Al-Anfal 8:70]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/وإن يريدوا خيانتك - 8-71#Teks ayat|Al-Anfal 8:71]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/إن الذين آمنوا - 8-72#Teks ayat|Al-Anfal 8:72]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/والذين كفروا بعضهم - 8-73#Teks ayat|Al-Anfal 8:73]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وأذان من الله - 9-3#Teks ayat|At-Tawbah 9:3]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/فإذا انسلخ الأشهر - 9-5#Teks ayat|At-Tawbah 9:5]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وإن أحد من - 9-6#Teks ayat|At-Tawbah 9:6]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/كيف وإن يظهروا - 9-8#Teks ayat|At-Tawbah 9:8]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/فإن تابوا وأقاموا - 9-11#Teks ayat|At-Tawbah 9:11]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وإن نكثوا أيمانهم - 9-12#Teks ayat|At-Tawbah 9:12]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ألا تقاتلون قوما - 9-13#Teks ayat|At-Tawbah 9:13]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-23#Teks ayat|At-Tawbah 9:23]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/قل إن كان - 9-24#Teks ayat|At-Tawbah 9:24]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-28#Teks ayat|At-Tawbah 9:28]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/انفروا خفافا وثقالا - 9-41#Teks ayat|At-Tawbah 9:41]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/إن تصبك حسنة - 9-50#Teks ayat|At-Tawbah 9:50]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ومنهم من يلمزك - 9-58#Teks ayat|At-Tawbah 9:58]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/يحلفون بالله لكم - 9-62#Teks ayat|At-Tawbah 9:62]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/لا تعتذروا قد - 9-66#Teks ayat|At-Tawbah 9:66]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/يحلفون بالله ما - 9-74#Teks ayat|At-Tawbah 9:74]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/استغفر لهم أو - 9-80#Teks ayat|At-Tawbah 9:80]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/فإن رجعك الله - 9-83#Teks ayat|At-Tawbah 9:83]]"
 cssclasses:
   - arabic-note
 ---
@@ -2271,6 +2300,281 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط`
   - Sumber: [QAC 11:3:18](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A3%3A18%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/واعلموا أنما غنمتم - 8-41#Teks ayat|Al-Anfal 8:41]]
+  - Bentuk ayat: `إِن`
+  - Makna pada ayat: jika
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 8:41:16](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A41%3A16%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/فإما تثقفنهم في - 8-57#Teks ayat|Al-Anfal 8:57]]
+  - Bentuk ayat: `فَإِمَّا`
+  - Makna pada ayat: maka jika
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional particle ; SUP – supplemental particle ; الفاء استئنافية ; حرف شرط ; حرف زائد
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional particle ; SUP – supplemental particle ; الفاء استئنافية ; حرف شرط ; حرف زائد`
+  - Sumber: [QAC 8:57:1](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A57%3A1%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/وإما تخافن من - 8-58#Teks ayat|Al-Anfal 8:58]]
+  - Bentuk ayat: `وَإِمَّا`
+  - Makna pada ayat: dan jika
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional particle ; SUP – supplemental particle ; الواو استئنافية ; حرف شرط ; حرف زائد
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional particle ; SUP – supplemental particle ; الواو استئنافية ; حرف شرط ; حرف زائد`
+  - Sumber: [QAC 8:58:1](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A58%3A1%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/وإن جنحوا للسلم - 8-61#Teks ayat|Al-Anfal 8:61]]
+  - Bentuk ayat: `۞ وَإِن`
+  - Makna pada ayat: dan jika
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional particle ; الواو استئنافية ; حرف شرط
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional particle ; الواو استئنافية ; حرف شرط`
+  - Sumber: [QAC 8:61:1](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A61%3A1%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/وإن يريدوا أن - 8-62#Teks ayat|Al-Anfal 8:62]]
+  - Bentuk ayat: `وَإِن`
+  - Makna pada ayat: dan jika
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط`
+  - Sumber: [QAC 8:62:1](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A62%3A1%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/يا أيها النبي حرض - 8-65#Teks ayat|Al-Anfal 8:65]]
+  - Bentuk ayat: `إِن`
+  - Makna pada ayat: jika
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 8:65:7](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A65%3A7%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/يا أيها النبي حرض - 8-65#Teks ayat|Al-Anfal 8:65]]
+  - Bentuk ayat: `وَإِن`
+  - Makna pada ayat: dan jika
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط`
+  - Sumber: [QAC 8:65:14](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A65%3A14%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/الآن خفف الله - 8-66#Teks ayat|Al-Anfal 8:66]]
+  - Bentuk ayat: `فَإِن`
+  - Makna pada ayat: maka jika
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional particle ; الفاء استئنافية ; حرف شرط
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional particle ; الفاء استئنافية ; حرف شرط`
+  - Sumber: [QAC 8:66:9](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A66%3A9%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/الآن خفف الله - 8-66#Teks ayat|Al-Anfal 8:66]]
+  - Bentuk ayat: `وَإِن`
+  - Makna pada ayat: dan jika
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط`
+  - Sumber: [QAC 8:66:16](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A66%3A16%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/يا أيها النبي قل - 8-70#Teks ayat|Al-Anfal 8:70]]
+  - Bentuk ayat: `إِن`
+  - Makna pada ayat: jika
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 8:70:9](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A70%3A9%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/وإن يريدوا خيانتك - 8-71#Teks ayat|Al-Anfal 8:71]]
+  - Bentuk ayat: `وَإِن`
+  - Makna pada ayat: jika
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط`
+  - Sumber: [QAC 8:71:1](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A71%3A1%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/إن الذين آمنوا - 8-72#Teks ayat|Al-Anfal 8:72]]
+  - Bentuk ayat: `وَإِنِ`
+  - Makna pada ayat: dan jika
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional particle ; الواو استئنافية ; حرف شرط
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional particle ; الواو استئنافية ; حرف شرط`
+  - Sumber: [QAC 8:72:30](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A72%3A30%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/والذين كفروا بعضهم - 8-73#Teks ayat|Al-Anfal 8:73]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: jika tidak (Kemenag; gloss Quran.com pada token ini tidak sesuai)
+  - Fungsi gramatikal: COND – conditional particle ; NEG – negative particle ; حرف شرط ; حرف نفي
+  - Morfologi QAC: `COND – conditional particle ; NEG – negative particle ; حرف شرط ; حرف نفي`
+  - Sumber: [QAC 8:73:6](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A73%3A6%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وأذان من الله - 9-3#Teks ayat|At-Tawbah 9:3]]
+  - Bentuk ayat: `فَإِن`
+  - Makna pada ayat: maka jika
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional particle ; الفاء استئنافية ; حرف شرط
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional particle ; الفاء استئنافية ; حرف شرط`
+  - Sumber: [QAC 9:3:16](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A3%3A16%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وأذان من الله - 9-3#Teks ayat|At-Tawbah 9:3]]
+  - Bentuk ayat: `وَإِن`
+  - Makna pada ayat: dan jika
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط`
+  - Sumber: [QAC 9:3:21](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A3%3A21%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/فإذا انسلخ الأشهر - 9-5#Teks ayat|At-Tawbah 9:5]]
+  - Bentuk ayat: `فَإِن`
+  - Makna pada ayat: maka jika
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional particle ; الفاء استئنافية ; حرف شرط
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional particle ; الفاء استئنافية ; حرف شرط`
+  - Sumber: [QAC 9:5:15](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A5%3A15%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وإن أحد من - 9-6#Teks ayat|At-Tawbah 9:6]]
+  - Bentuk ayat: `وَإِنْ`
+  - Makna pada ayat: dan jika
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط`
+  - Sumber: [QAC 9:6:1](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A6%3A1%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/كيف وإن يظهروا - 9-8#Teks ayat|At-Tawbah 9:8]]
+  - Bentuk ayat: `وَإِن`
+  - Makna pada ayat: dan jika
+  - Fungsi gramatikal: CIRC – prefixed circumstantial particle ; COND – conditional particle ; الواو حالية ; حرف شرط
+  - Imbuhan: `وَ` (segmen QAC CIRC)
+  - Morfologi QAC: `CIRC – prefixed circumstantial particle ; COND – conditional particle ; الواو حالية ; حرف شرط`
+  - Sumber: [QAC 9:8:2](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A8%3A2%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/فإن تابوا وأقاموا - 9-11#Teks ayat|At-Tawbah 9:11]]
+  - Bentuk ayat: `فَإِن`
+  - Makna pada ayat: maka jika
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional particle ; الفاء استئنافية ; حرف شرط
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional particle ; الفاء استئنافية ; حرف شرط`
+  - Sumber: [QAC 9:11:1](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A11%3A1%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وإن نكثوا أيمانهم - 9-12#Teks ayat|At-Tawbah 9:12]]
+  - Bentuk ayat: `وَإِن`
+  - Makna pada ayat: dan jika
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط`
+  - Sumber: [QAC 9:12:1](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A12%3A1%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ألا تقاتلون قوما - 9-13#Teks ayat|At-Tawbah 9:13]]
+  - Bentuk ayat: `إِن`
+  - Makna pada ayat: jika
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 9:13:18](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A13%3A18%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-23#Teks ayat|At-Tawbah 9:23]]
+  - Bentuk ayat: `إِنِ`
+  - Makna pada ayat: jika
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 9:23:9](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A23%3A9%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/قل إن كان - 9-24#Teks ayat|At-Tawbah 9:24]]
+  - Bentuk ayat: `إِن`
+  - Makna pada ayat: jika
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 9:24:2](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A24%3A2%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-28#Teks ayat|At-Tawbah 9:28]]
+  - Bentuk ayat: `وَإِنْ`
+  - Makna pada ayat: dan jika
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط`
+  - Sumber: [QAC 9:28:14](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A28%3A14%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-28#Teks ayat|At-Tawbah 9:28]]
+  - Bentuk ayat: `إِن`
+  - Makna pada ayat: jika
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 9:28:22](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A28%3A22%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/انفروا خفافا وثقالا - 9-41#Teks ayat|At-Tawbah 9:41]]
+  - Bentuk ayat: `إِن`
+  - Makna pada ayat: jika
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 9:41:13](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A41%3A13%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/إن تصبك حسنة - 9-50#Teks ayat|At-Tawbah 9:50]]
+  - Bentuk ayat: `إِن`
+  - Makna pada ayat: jika (Kemenag; gloss Quran.com pada token ini tidak sesuai)
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 9:50:1](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A50%3A1%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/إن تصبك حسنة - 9-50#Teks ayat|At-Tawbah 9:50]]
+  - Bentuk ayat: `وَإِن`
+  - Makna pada ayat: dan jika
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط`
+  - Sumber: [QAC 9:50:5](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A50%3A5%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ومنهم من يلمزك - 9-58#Teks ayat|At-Tawbah 9:58]]
+  - Bentuk ayat: `فَإِنْ`
+  - Makna pada ayat: maka jika
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional particle ; الفاء استئنافية ; حرف شرط
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional particle ; الفاء استئنافية ; حرف شرط`
+  - Sumber: [QAC 9:58:6](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A58%3A6%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ومنهم من يلمزك - 9-58#Teks ayat|At-Tawbah 9:58]]
+  - Bentuk ayat: `وَإِن`
+  - Makna pada ayat: dan jika
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط`
+  - Sumber: [QAC 9:58:10](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A58%3A10%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/يحلفون بالله لكم - 9-62#Teks ayat|At-Tawbah 9:62]]
+  - Bentuk ayat: `إِن`
+  - Makna pada ayat: jika
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 9:62:10](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A62%3A10%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/لا تعتذروا قد - 9-66#Teks ayat|At-Tawbah 9:66]]
+  - Bentuk ayat: `إِن`
+  - Makna pada ayat: jika
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 9:66:7](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A66%3A7%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/يحلفون بالله ما - 9-74#Teks ayat|At-Tawbah 9:74]]
+  - Bentuk ayat: `فَإِن`
+  - Makna pada ayat: maka jika
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional particle ; الفاء استئنافية ; حرف شرط
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional particle ; الفاء استئنافية ; حرف شرط`
+  - Sumber: [QAC 9:74:25](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A74%3A25%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/يحلفون بالله ما - 9-74#Teks ayat|At-Tawbah 9:74]]
+  - Bentuk ayat: `وَإِن`
+  - Makna pada ayat: dan jika
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط`
+  - Sumber: [QAC 9:74:30](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A74%3A30%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/استغفر لهم أو - 9-80#Teks ayat|At-Tawbah 9:80]]
+  - Bentuk ayat: `إِن`
+  - Makna pada ayat: jika/kendatipun
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 9:80:7](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A80%3A7%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/فإن رجعك الله - 9-83#Teks ayat|At-Tawbah 9:83]]
+  - Bentuk ayat: `فَإِن`
+  - Makna pada ayat: maka jika
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional particle ; الفاء استئنافية ; حرف شرط
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional particle ; الفاء استئنافية ; حرف شرط`
+  - Sumber: [QAC 9:83:1](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A83%3A1%29)
 
 ## Pertanyaan terbuka
 

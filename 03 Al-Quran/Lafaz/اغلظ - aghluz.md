@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "bersikap keraslah"
 occurrences:
   - "[[03 Al-Quran/Ayat/066 At-Tahrim/يا أيها النبي جاهد - 66-9#Teks ayat|At-Tahrim 66:9]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها النبي جاهد - 9-73#Teks ayat|At-Tawbah 9:73]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; الواو عاطفة ; فعل أمر`
   - Sumber: [QAC 66:9:6](https://corpus.quran.com/wordmorphology.jsp?location=%2866%3A9%3A6%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها النبي جاهد - 9-73#Teks ayat|At-Tawbah 9:73]]
+  - Bentuk ayat: `وَاغْلُظْ`
+  - Makna pada ayat: dan bersikap keraslah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; الواو عاطفة ; فعل أمر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; الواو عاطفة ; فعل أمر`
+  - Sumber: [QAC 9:73:6](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A73%3A6%29)
 
 ## Pertanyaan terbuka
 

@@ -54,6 +54,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/ودخل معه السجن - 12-36#Teks ayat|Yusuf 12:36]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/يا صاحبي السجن أما - 12-41#Teks ayat|Yusuf 12:41]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/وإذا ما أنزلت - 9-127#Teks ayat|At-Tawbah 9:127]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/إلا الذين عاهدتم - 9-4#Teks ayat|At-Tawbah 9:4]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وإن أحد من - 9-6#Teks ayat|At-Tawbah 9:6]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ولا تصل على - 9-84#Teks ayat|At-Tawbah 9:84]]"
 cssclasses:
   - arabic-note
 ---
@@ -493,6 +496,30 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 9:127:12](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A127%3A12%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/إلا الذين عاهدتم - 9-4#Teks ayat|At-Tawbah 9:4]]
+  - Bentuk ayat: `أَحَدًا`
+  - Makna pada ayat: seseorang
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 9:4:13](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A4%3A13%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وإن أحد من - 9-6#Teks ayat|At-Tawbah 9:6]]
+  - Bentuk ayat: `أَحَدٌ`
+  - Makna pada ayat: seseorang
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 9:6:2](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A6%3A2%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ولا تصل على - 9-84#Teks ayat|At-Tawbah 9:84]]
+  - Bentuk ayat: `أَحَدٍ`
+  - Makna pada ayat: seseorang
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 9:84:4](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A84%3A4%29)
 
 ## Pertanyaan terbuka
 

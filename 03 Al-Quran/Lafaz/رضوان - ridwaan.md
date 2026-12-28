@@ -11,6 +11,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/047 Muhammad/ذلك بأنهم اتبعوا - 47-28#Teks ayat|Muhammad 47:28]]"
   - "[[03 Al-Quran/Ayat/048 Al-Fath/محمد رسول الله - 48-29#Teks ayat|Al-Fath 48:29]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/أفمن أسس بنيانه - 9-109#Teks ayat|At-Tawbah 9:109]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/يبشرهم ربهم برحمة - 9-21#Teks ayat|At-Tawbah 9:21]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وعد الله المؤمنين - 9-72#Teks ayat|At-Tawbah 9:72]]"
 cssclasses:
   - arabic-note
 ---
@@ -90,6 +92,24 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine indefinite noun ; الواو عاطفة ; اسم مجرور`
   - Sumber: [QAC 9:109:8](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A109%3A8%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/يبشرهم ربهم برحمة - 9-21#Teks ayat|At-Tawbah 9:21]]
+  - Bentuk ayat: `وَرِضْوَانٍ`
+  - Makna pada ayat: dan keridhaan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine indefinite noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine indefinite noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 9:21:5](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A21%3A5%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وعد الله المؤمنين - 9-72#Teks ayat|At-Tawbah 9:72]]
+  - Bentuk ayat: `وَرِضْوَانٌ`
+  - Makna pada ayat: dan keridhaan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine indefinite noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine indefinite noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 9:72:17](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A72%3A17%29)
 
 ## Pertanyaan terbuka
 

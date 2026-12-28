@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فأما من تاب - 28-67#Teks ayat|Al-Qasas 28:67]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فمن ثقلت موازينه - 23-102#Teks ayat|Al-Mu'minun 23:102]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/إنما كان قول - 24-51#Teks ayat|An-Nur 24:51]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/لكن الرسول والذين - 9-88#Teks ayat|At-Tawbah 9:88]]"
 cssclasses:
   - arabic-note
 ---
@@ -104,6 +105,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine plural (form IV) active participle ; اسم مرفوع`
   - Sumber: [QAC 24:51:18](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A51%3A18%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/لكن الرسول والذين - 9-88#Teks ayat|At-Tawbah 9:88]]
+  - Bentuk ayat: `الْمُفْلِحُونَ`
+  - Makna pada ayat: orang-orang yang beruntung
+  - Fungsi gramatikal: N – nominative masculine plural (form IV) active participle ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural (form IV) active participle ; اسم مرفوع`
+  - Sumber: [QAC 9:88:14](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A88%3A14%29)
 
 ## Pertanyaan terbuka
 

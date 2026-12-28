@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/قل يا عبادي الذين - 39-53#Teks ayat|Az-Zumar 39:53]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يصلح لكم أعمالكم - 33-71#Teks ayat|Al-Ahzab 33:71]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/قال لا تثريب - 12-92#Teks ayat|Yusuf 12:92]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/يا أيها النبي قل - 8-70#Teks ayat|Al-Anfal 8:70]]"
 cssclasses:
   - arabic-note
 ---
@@ -107,6 +108,14 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 12:92:6](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A92%3A6%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/يا أيها النبي قل - 8-70#Teks ayat|Al-Anfal 8:70]]
+  - Bentuk ayat: `وَيَغْفِرْ`
+  - Makna pada ayat: dan Dia akan mengampuni
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb, jussive mood ; الواو عاطفة ; فعل مضارع مجزوم
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb, jussive mood ; الواو عاطفة ; فعل مضارع مجزوم`
+  - Sumber: [QAC 8:70:20](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A70%3A20%29)
 
 ## Pertanyaan terbuka
 

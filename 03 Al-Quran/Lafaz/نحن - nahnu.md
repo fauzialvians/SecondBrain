@@ -68,6 +68,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/قالوا أضغاث أحلام - 12-44#Teks ayat|Yusuf 12:44]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/وممن حولكم من - 9-101#Teks ayat|At-Tawbah 9:101]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/قالوا أجئتنا لتلفتنا - 10-78#Teks ayat|Yunus 10:78]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/قل هل تربصون - 9-52#Teks ayat|At-Tawbah 9:52]]"
 cssclasses:
   - arabic-note
 ---
@@ -581,6 +582,14 @@ cssclasses:
   - Fungsi gramatikal: PRON – 1st person plural personal pronoun ; ضمير منفصل
   - Morfologi QAC: `PRON – 1st person plural personal pronoun ; ضمير منفصل`
   - Sumber: [QAC 10:78:14](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A78%3A14%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/قل هل تربصون - 9-52#Teks ayat|At-Tawbah 9:52]]
+  - Bentuk ayat: `وَنَحْنُ`
+  - Makna pada ayat: dan/sedang kami
+  - Fungsi gramatikal: CIRC – prefixed circumstantial particle ; PRON – 1st person plural personal pronoun ; الواو حالية ; ضمير منفصل
+  - Imbuhan: `وَ` (segmen QAC CIRC)
+  - Morfologi QAC: `CIRC – prefixed circumstantial particle ; PRON – 1st person plural personal pronoun ; الواو حالية ; ضمير منفصل`
+  - Sumber: [QAC 9:52:8](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A52%3A8%29)
 
 ## Pertanyaan terbuka
 

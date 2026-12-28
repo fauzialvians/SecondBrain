@@ -84,6 +84,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/وإن كذبوك فقل - 10-41#Teks ayat|Yunus 10:41]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/ويستنبئونك أحق هو - 10-53#Teks ayat|Yunus 10:53]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/فلما جاء السحرة - 10-80#Teks ayat|Yunus 10:80]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/إذ أنتم بالعدوة - 8-42#Teks ayat|Al-Anfal 8:42]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/وأعدوا لهم ما - 8-60#Teks ayat|Al-Anfal 8:60]]"
 cssclasses:
   - arabic-note
 ---
@@ -709,6 +711,21 @@ cssclasses:
   - Fungsi gramatikal: PRON – 2nd person masculine plural personal pronoun ; ضمير منفصل
   - Morfologi QAC: `PRON – 2nd person masculine plural personal pronoun ; ضمير منفصل`
   - Sumber: [QAC 10:80:9](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A80%3A9%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/إذ أنتم بالعدوة - 8-42#Teks ayat|Al-Anfal 8:42]]
+  - Bentuk ayat: `أَنتُم`
+  - Makna pada ayat: kamu
+  - Fungsi gramatikal: PRON – 2nd person masculine plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 2nd person masculine plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 8:42:2](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A42%3A2%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/وأعدوا لهم ما - 8-60#Teks ayat|Al-Anfal 8:60]]
+  - Bentuk ayat: `وَأَنتُمْ`
+  - Makna pada ayat: dan kalian
+  - Fungsi gramatikal: REM – prefixed resumption particle ; PRON – 2nd person masculine plural personal pronoun ; الواو استئنافية ; ضمير منفصل
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; PRON – 2nd person masculine plural personal pronoun ; الواو استئنافية ; ضمير منفصل`
+  - Sumber: [QAC 8:60:31](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A60%3A31%29)
 
 ## Pertanyaan terbuka
 

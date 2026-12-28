@@ -28,6 +28,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/ونزعنا ما في - 15-47#Teks ayat|Al-Hijr 15:47]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/يا أيها الناس قد - 10-57#Teks ayat|Yunus 10:57]]"
   - "[[03 Al-Quran/Ayat/011 Hud/ألا إنهم يثنون - 11-5#Teks ayat|Hud 11:5]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/إذ يريكهم الله - 8-43#Teks ayat|Al-Anfal 8:43]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/قاتلوهم يعذبهم الله - 9-14#Teks ayat|At-Tawbah 9:14]]"
 cssclasses:
   - arabic-note
 ---
@@ -254,6 +256,21 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
   - Sumber: [QAC 11:5:19](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A5%3A19%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/إذ يريكهم الله - 8-43#Teks ayat|Al-Anfal 8:43]]
+  - Bentuk ayat: `الصُّدُورِ`
+  - Makna pada ayat: dada/hati
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 8:43:20](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A43%3A20%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/قاتلوهم يعذبهم الله - 9-14#Teks ayat|At-Tawbah 9:14]]
+  - Bentuk ayat: `صُدُورَ`
+  - Makna pada ayat: dada/hati
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 9:14:9](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A14%3A9%29)
 
 ## Pertanyaan terbuka
 

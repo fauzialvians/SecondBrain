@@ -3,10 +3,11 @@ type: quran-lexeme
 lemma: "ظَهَرَ"
 root: "[[03 Al-Quran/Akar Kata/Referensi/ظهر|ظهر]]"
 part_of_speech: "fiil (QAC POS V)"
-meaning: "tampak"
+meaning: "tampak; menang"
 occurrences:
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/ظهر الفساد في - 30-41#Teks ayat|Ar-Rum 30:41]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/وقل للمؤمنات يغضضن - 24-31#Teks ayat|An-Nur 24:31]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/لقد ابتغوا الفتنة - 9-48#Teks ayat|At-Tawbah 9:48]]"
 cssclasses:
   - arabic-note
 ---
@@ -17,7 +18,7 @@ cssclasses:
 > **Lafaz:** ظَهَرَ
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/ظهر|ظهر]]
 > **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
-> **Arti ringkas:** tampak
+> **Arti ringkas:** tampak; menang
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -47,6 +48,14 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 24:31:13](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A31%3A13%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/لقد ابتغوا الفتنة - 9-48#Teks ayat|At-Tawbah 9:48]]
+  - Bentuk ayat: `وَظَهَرَ`
+  - Makna pada ayat: dan menanglah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 9:48:12](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A48%3A12%29)
 
 ## Pertanyaan terbuka
 

@@ -32,6 +32,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/014 Ibrahim/هذا بلاغ للناس - 14-52#Teks ayat|Ibrahim 14:52]]"
   - "[[03 Al-Quran/Ayat/011 Hud/فلولا كان من - 11-116#Teks ayat|Hud 11:116]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/ما كان للنبي - 9-113#Teks ayat|At-Tawbah 9:113]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/والذين آمنوا من - 8-75#Teks ayat|Al-Anfal 8:75]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وإذا أنزلت سورة - 9-86#Teks ayat|At-Tawbah 9:86]]"
 cssclasses:
   - arabic-note
 ---
@@ -273,6 +275,21 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
   - Sumber: [QAC 9:113:11](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A113%3A11%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/والذين آمنوا من - 8-75#Teks ayat|Al-Anfal 8:75]]
+  - Bentuk ayat: `وَأُولُو`
+  - Makna pada ayat: dan orang mempunyai
+  - Fungsi gramatikal: REM – prefixed resumption particle ; N – nominative masculine plural noun ; الواو استئنافية ; اسم مرفوع
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; N – nominative masculine plural noun ; الواو استئنافية ; اسم مرفوع`
+  - Sumber: [QAC 8:75:10](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A75%3A10%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وإذا أنزلت سورة - 9-86#Teks ayat|At-Tawbah 9:86]]
+  - Bentuk ayat: `أُولُو`
+  - Makna pada ayat: orang-orang yang mempunyai
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 9:86:11](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A86%3A11%29)
 
 ## Pertanyaan terbuka
 

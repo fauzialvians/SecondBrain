@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/ومن الأعراب من - 9-99#Teks ayat|At-Tawbah 9:99]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/وممن حولكم من - 9-101#Teks ayat|At-Tawbah 9:101]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/ما كان لأهل - 9-120#Teks ayat|At-Tawbah 9:120]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/وجاء المعذرون من - 9-90#Teks ayat|At-Tawbah 9:90]]"
 cssclasses:
   - arabic-note
 ---
@@ -112,6 +113,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural noun → Bedouin ; اسم مجرور`
   - Sumber: [QAC 9:120:8](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A120%3A8%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/وجاء المعذرون من - 9-90#Teks ayat|At-Tawbah 9:90]]
+  - Bentuk ayat: `الْأَعْرَابِ`
+  - Makna pada ayat: orang-orang Arab dusun
+  - Fungsi gramatikal: N – genitive masculine plural noun → Bedouin ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun → Bedouin ; اسم مجرور`
+  - Sumber: [QAC 9:90:4](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A90%3A4%29)
 
 ## Pertanyaan terbuka
 

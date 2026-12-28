@@ -33,6 +33,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/قال سوف أستغفر - 12-98#Teks ayat|Yusuf 12:98]]"
   - "[[03 Al-Quran/Ayat/011 Hud/فسوف تعلمون من - 11-39#Teks ayat|Hud 11:39]]"
   - "[[03 Al-Quran/Ayat/011 Hud/ويا قوم اعملوا على - 11-93#Teks ayat|Hud 11:93]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-28#Teks ayat|At-Tawbah 9:28]]"
 cssclasses:
   - arabic-note
 ---
@@ -284,6 +285,14 @@ cssclasses:
   - Fungsi gramatikal: FUT – future particle ; حرف استقبال
   - Morfologi QAC: `FUT – future particle ; حرف استقبال`
   - Sumber: [QAC 11:93:7](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A93%3A7%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-28#Teks ayat|At-Tawbah 9:28]]
+  - Bentuk ayat: `فَسَوْفَ`
+  - Makna pada ayat: maka nanti
+  - Fungsi gramatikal: REM – prefixed resumption particle ; FUT – future particle ; الفاء استئنافية ; حرف استقبال
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; FUT – future particle ; الفاء استئنافية ; حرف استقبال`
+  - Sumber: [QAC 9:28:17](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A28%3A17%29)
 
 ## Pertanyaan terbuka
 

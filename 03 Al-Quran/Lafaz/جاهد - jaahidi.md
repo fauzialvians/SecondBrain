@@ -7,6 +7,7 @@ meaning: "perangilah"
 occurrences:
   - "[[03 Al-Quran/Ayat/066 At-Tahrim/يا أيها النبي جاهد - 66-9#Teks ayat|At-Tahrim 66:9]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/فلا تطع الكافرين - 25-52#Teks ayat|Al-Furqan 25:52]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها النبي جاهد - 9-73#Teks ayat|At-Tawbah 9:73]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form III) imperative verb ; PRON – 3rd person masculine plural object pronoun ; الواو عاطفة ; فعل أمر و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 25:52:4](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A52%3A4%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها النبي جاهد - 9-73#Teks ayat|At-Tawbah 9:73]]
+  - Bentuk ayat: `جَاهِدِ`
+  - Makna pada ayat: perangilah
+  - Fungsi gramatikal: V – 2nd person masculine singular (form III) imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular (form III) imperative verb ; فعل أمر`
+  - Sumber: [QAC 9:73:3](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A73%3A3%29)
 
 ## Pertanyaan terbuka
 

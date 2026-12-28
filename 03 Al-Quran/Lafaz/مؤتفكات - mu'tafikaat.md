@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "negeri-negeri yang dijungkirbalikkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/069 Al-Haqqah/وجاء فرعون ومن - 69-9#Teks ayat|Al-Haqqah 69:9]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/ألم يأتهم نبأ - 9-70#Teks ayat|At-Tawbah 9:70]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative feminine plural (form VIII) active participle ; الواو عاطفة ; اسم مرفوع`
   - Sumber: [QAC 69:9:5](https://corpus.quran.com/wordmorphology.jsp?location=%2869%3A9%3A5%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/ألم يأتهم نبأ - 9-70#Teks ayat|At-Tawbah 9:70]]
+  - Bentuk ayat: `وَالْمُؤْتَفِكَاتِ ۚ`
+  - Makna pada ayat: dan negeri yang telah musnah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive feminine plural (form VIII) active participle ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive feminine plural (form VIII) active participle ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 9:70:15](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A70%3A15%29)
 
 ## Pertanyaan terbuka
 

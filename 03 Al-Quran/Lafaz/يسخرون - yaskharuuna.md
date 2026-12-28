@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "mereka memperolok-olok"
 occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/بل عجبت ويسخرون - 37-12#Teks ayat|As-Saffat 37:12]]"
+  - "[[03 Al-Quran/Ayat/009 At-Tawbah/الذين يلمزون المطوعين - 9-79#Teks ayat|At-Tawbah 9:79]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `وَ` (segmen QAC CIRC), `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CIRC – prefixed circumstantial particle ; V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; الواو حالية ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 37:12:3](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A12%3A3%29)
+
+- [[03 Al-Quran/Ayat/009 At-Tawbah/الذين يلمزون المطوعين - 9-79#Teks ayat|At-Tawbah 9:79]]
+  - Bentuk ayat: `فَيَسْخَرُونَ`
+  - Makna pada ayat: maka mereka menghina
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `فَ` (segmen QAC REM), `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 9:79:13](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A79%3A13%29)
 
 ## Pertanyaan terbuka
 
