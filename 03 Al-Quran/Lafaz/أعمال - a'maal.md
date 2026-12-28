@@ -39,6 +39,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/كالذين من قبلكم - 9-69#Teks ayat|At-Tawbah 9:69]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/والذين كذبوا بآياتنا - 7-147#Teks ayat|Al-A'raf 7:147]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ويقول الذين آمنوا - 5-53#Teks ayat|Al-Ma'idah 5:53]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/أولئك الذين حبطت - 3-22#Teks ayat|Ali 'Imran 3:22]"
 cssclasses:
   - arabic-note
 ---
@@ -389,6 +390,14 @@ cssclasses:
   - Morfologi QAC: `N – nominative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 5:53:13](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A53%3A13%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/أولئك الذين حبطت - 3-22#Teks ayat|Ali 'Imran 3:22]]
+  - Bentuk ayat: `أَعْمَالُهُمْ`
+  - Makna pada ayat: amal-amal mereka
+  - Fungsi gramatikal: N – nominative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – nominative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 3:22:4](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A22%3A4%29)
 ## Pertanyaan terbuka
 
 ## Tautan

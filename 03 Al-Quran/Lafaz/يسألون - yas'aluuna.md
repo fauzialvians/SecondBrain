@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/يسألونك عن الساعة - 7-187#Teks ayat|Al-A'raf 7:187]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/يسألونك عن الأنفال - 8-1#Teks ayat|Al-Anfal 8:1]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يسألونك ماذا أحل - 5-4#Teks ayat|Al-Ma'idah 5:4]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/للفقراء الذين أحصروا - 2-273#Teks ayat|Al-Baqarah 2:273]"
 cssclasses:
   - arabic-note
 ---
@@ -130,6 +131,13 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; PRON – 2nd person masculine singular object pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 5:4:1](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A4%3A1%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/للفقراء الذين أحصروا - 2-273#Teks ayat|Al-Baqarah 2:273]]
+  - Bentuk ayat: `يَسْأَلُونَ`
+  - Makna pada ayat: mereka meminta
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:273:20](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A273%3A20%29)
 ## Pertanyaan terbuka
 
 ## Tautan

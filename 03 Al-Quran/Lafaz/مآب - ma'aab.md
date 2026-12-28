@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/هذا وإن للطاغين - 38-55#Teks ayat|Sad 38:55]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/الذين آمنوا وعملوا - 13-29#Teks ayat|Ar-Ra'd 13:29]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/والذين آتيناهم الكتاب - 13-36#Teks ayat|Ar-Ra'd 13:36]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/زين للناس حب - 3-14#Teks ayat|Ali 'Imran 3:14]"
 cssclasses:
   - arabic-note
 ---
@@ -103,6 +104,13 @@ cssclasses:
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 13:36:25](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A36%3A25%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/زين للناس حب - 3-14#Teks ayat|Ali 'Imran 3:14]]
+  - Bentuk ayat: `الْمَآبِ`
+  - Makna pada ayat: tempat kembali
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 3:14:24](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A14%3A24%29)
 ## Pertanyaan terbuka
 
 ## Tautan

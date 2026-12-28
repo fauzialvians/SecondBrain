@@ -20,6 +20,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/014 Ibrahim/رب اجعلني مقيم - 14-40#Teks ayat|Ibrahim 14:40]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وجاوزنا ببني إسرائيل - 7-138#Teks ayat|Al-A'raf 7:138]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/وما لكم لا - 4-75#Teks ayat|An-Nisa 4:75]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال إبراهيم - 2-260#Teks ayat|Al-Baqarah 2:260]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/قال رب اجعل - 3-41#Teks ayat|Ali 'Imran 3:41]"
 cssclasses:
   - arabic-note
 ---
@@ -177,6 +179,20 @@ cssclasses:
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; الواو عاطفة ; فعل أمر`
   - Sumber: [QAC 4:75:27](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A75%3A27%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال إبراهيم - 2-260#Teks ayat|Al-Baqarah 2:260]]
+  - Bentuk ayat: `اجْعَلْ`
+  - Makna pada ayat: jadikan/letakkan
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 2:260:25](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A260%3A25%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قال رب اجعل - 3-41#Teks ayat|Ali 'Imran 3:41]]
+  - Bentuk ayat: `اجْعَل`
+  - Makna pada ayat: jadikanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 3:41:3](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A41%3A3%29)
 ## Pertanyaan terbuka
 
 ## Tautan

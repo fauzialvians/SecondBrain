@@ -23,6 +23,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قل من ينجيكم - 6-63#Teks ayat|Al-An'am 6:63]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي جعل - 6-97#Teks ayat|Al-An'am 6:97]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يهدي به الله - 5-16#Teks ayat|Al-Ma'idah 5:16]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الله ولي الذين - 2-257#Teks ayat|Al-Baqarah 2:257]"
 cssclasses:
   - arabic-note
 ---
@@ -200,6 +201,20 @@ cssclasses:
   - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
   - Sumber: [QAC 5:16:11](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A16%3A11%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الله ولي الذين - 2-257#Teks ayat|Al-Baqarah 2:257]]
+  - Bentuk ayat: `الظُّلُمَاتِ`
+  - Makna pada ayat: kegelapan
+  - Fungsi gramatikal: N – genitive feminine plural noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
+  - Sumber: [QAC 2:257:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A257%3A7%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الله ولي الذين - 2-257#Teks ayat|Al-Baqarah 2:257]]
+  - Bentuk ayat: `الظُّلُمَاتِ ۗ`
+  - Makna pada ayat: kegelapan
+  - Fungsi gramatikal: N – genitive feminine plural noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
+  - Sumber: [QAC 2:257:18](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A257%3A18%29)
 ## Pertanyaan terbuka
 
 

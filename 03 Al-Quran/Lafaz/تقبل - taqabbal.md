@@ -6,6 +6,8 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "perkenankanlah"
 occurrences:
   - "[[03 Al-Quran/Ayat/014 Ibrahim/رب اجعلني مقيم - 14-40#Teks ayat|Ibrahim 14:40]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/إذ قالت امرأت - 3-35#Teks ayat|Ali 'Imran 3:35]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/فتقبلها ربها بقبول - 3-37#Teks ayat|Ali 'Imran 3:37]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +43,22 @@ cssclasses:
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form V) imperative verb ; الواو عاطفة ; فعل أمر`
   - Sumber: [QAC 14:40:8](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A40%3A8%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إذ قالت امرأت - 3-35#Teks ayat|Ali 'Imran 3:35]]
+  - Bentuk ayat: `فَتَقَبَّلْ`
+  - Makna pada ayat: maka/karena itu terimalah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine singular (form V) imperative verb ; الفاء استئنافية ; فعل أمر
+  - Imbuhan: `فَ` (partikel fa prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular (form V) imperative verb ; الفاء استئنافية ; فعل أمر`
+  - Sumber: [QAC 3:35:13](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A35%3A13%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فتقبلها ربها بقبول - 3-37#Teks ayat|Ali 'Imran 3:37]]
+  - Bentuk ayat: `فَتَقَبَّلَهَا`
+  - Makna pada ayat: maka menerimanya
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular (form V) perfect verb ; PRON – 3rd person feminine singular object pronoun ; الفاء استئنافية ; فعل ماض و«ها» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (partikel fa prefiks), `هَا` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular (form V) perfect verb ; PRON – 3rd person feminine singular object pronoun ; الفاء استئنافية ; فعل ماض و«ها» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 3:37:1](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A37%3A1%29)
 ## Pertanyaan terbuka
 
 ## Tautan

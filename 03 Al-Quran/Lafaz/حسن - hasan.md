@@ -21,6 +21,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/وأن استغفروا ربكم - 11-3#Teks ayat|Hud 11:3]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/فلم تقتلوهم ولكن - 8-17#Teks ayat|Al-Anfal 8:17]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ولقد أخذ الله - 5-12#Teks ayat|Al-Ma'idah 5:12]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/فتقبلها ربها بقبول - 3-37#Teks ayat|Ali 'Imran 3:37]"
 cssclasses:
   - arabic-note
 ---
@@ -177,6 +178,20 @@ cssclasses:
   - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
   - Sumber: [QAC 5:12:27](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A12%3A27%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فتقبلها ربها بقبول - 3-37#Teks ayat|Ali 'Imran 3:37]]
+  - Bentuk ayat: `حَسَنٍ`
+  - Makna pada ayat: yang baik
+  - Fungsi gramatikal: ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة
+  - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
+  - Sumber: [QAC 3:37:4](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A37%3A4%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فتقبلها ربها بقبول - 3-37#Teks ayat|Ali 'Imran 3:37]]
+  - Bentuk ayat: `حَسَنًا`
+  - Makna pada ayat: yang baik
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 3:37:7](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A37%3A7%29)
 ## Pertanyaan terbuka
 
 

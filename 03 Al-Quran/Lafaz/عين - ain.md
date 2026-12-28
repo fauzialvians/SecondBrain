@@ -20,6 +20,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/إذ تمشي أختك - 20-40#Teks ayat|Taha 20:40]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وقطعناهم اثنتي عشرة - 7-160#Teks ayat|Al-A'raf 7:160]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وكتبنا عليهم فيها - 5-45#Teks ayat|Al-Ma'idah 5:45]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/قد كان لكم - 3-13#Teks ayat|Ali 'Imran 3:13]"
 cssclasses:
   - arabic-note
 ---
@@ -178,6 +179,13 @@ cssclasses:
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine noun → Eye ; جار ومجرور`
   - Sumber: [QAC 5:45:8](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A45%3A8%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قد كان لكم - 3-13#Teks ayat|Ali 'Imran 3:13]]
+  - Bentuk ayat: `الْعَيْنِ ۚ`
+  - Makna pada ayat: mata
+  - Fungsi gramatikal: N – genitive feminine noun → Eye ; اسم مجرور
+  - Morfologi QAC: `N – genitive feminine noun → Eye ; اسم مجرور`
+  - Sumber: [QAC 3:13:18](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A13%3A18%29)
 ## Pertanyaan terbuka
 
 ## Tautan

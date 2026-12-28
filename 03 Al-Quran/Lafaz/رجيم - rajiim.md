@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/وحفظناها من كل - 15-17#Teks ayat|Al-Hijr 15:17]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/قال فاخرج منها - 15-34#Teks ayat|Al-Hijr 15:34]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/فإذا قرأت القرآن - 16-98#Teks ayat|An-Nahl 16:98]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/فلما وضعتها قالت - 3-36#Teks ayat|Ali 'Imran 3:36]"
 cssclasses:
   - arabic-note
 ---
@@ -78,6 +79,13 @@ cssclasses:
   - Morfologi QAC: `ADJ – genitive masculine singular adjective ; صفة مجرورة`
   - Sumber: [QAC 16:98:8](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A98%3A8%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فلما وضعتها قالت - 3-36#Teks ayat|Ali 'Imran 3:36]]
+  - Bentuk ayat: `الرَّجِيمِ`
+  - Makna pada ayat: yang terkutuk
+  - Fungsi gramatikal: ADJ – genitive masculine singular adjective ; صفة مجرورة
+  - Morfologi QAC: `ADJ – genitive masculine singular adjective ; صفة مجرورة`
+  - Sumber: [QAC 3:36:24](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A36%3A24%29)
 ## Pertanyaan terbuka
 
 ## Tautan

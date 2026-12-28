@@ -111,6 +111,13 @@ occurrences:
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ليسوا سواء من - 3-113#Teks ayat|Ali 'Imran 3:113]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وإذ غدوت من - 3-121#Teks ayat|Ali 'Imran 3:121]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وإن من أهل - 3-199#Teks ayat|Ali 'Imran 3:199]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/قل يا أهل الكتاب - 3-64#Teks ayat|Ali 'Imran 3:64]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/يا أهل الكتاب لم - 3-65#Teks ayat|Ali 'Imran 3:65]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ودت طائفة من - 3-69#Teks ayat|Ali 'Imran 3:69]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/يا أهل الكتاب لم - 3-70#Teks ayat|Ali 'Imran 3:70]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/يا أهل الكتاب لم - 3-71#Teks ayat|Ali 'Imran 3:71]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/وقالت طائفة من - 3-72#Teks ayat|Ali 'Imran 3:72]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ومن أهل الكتاب - 3-75#Teks ayat|Ali 'Imran 3:75]"
 cssclasses:
   - arabic-note
 ---
@@ -1077,6 +1084,59 @@ cssclasses:
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 3:199:3](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A199%3A3%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قل يا أهل الكتاب - 3-64#Teks ayat|Ali 'Imran 3:64]]
+  - Bentuk ayat: `يَا أَهْلَ`
+  - Makna pada ayat: Wahai ahli
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – accusative masculine noun ; أداة نداء ; اسم منصوب
+  - Imbuhan: `يَ` (imbuhan prefiks)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – accusative masculine noun ; أداة نداء ; اسم منصوب`
+  - Sumber: [QAC 3:64:2](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A64%3A2%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/يا أهل الكتاب لم - 3-65#Teks ayat|Ali 'Imran 3:65]]
+  - Bentuk ayat: `يَا أَهْلَ`
+  - Makna pada ayat: Wahai ahli
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – accusative masculine noun ; أداة نداء ; اسم منصوب
+  - Imbuhan: `يَ` (imbuhan prefiks)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – accusative masculine noun ; أداة نداء ; اسم منصوب`
+  - Sumber: [QAC 3:65:1](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A65%3A1%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ودت طائفة من - 3-69#Teks ayat|Ali 'Imran 3:69]]
+  - Bentuk ayat: `أَهْلِ`
+  - Makna pada ayat: Ahli
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 3:69:4](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A69%3A4%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/يا أهل الكتاب لم - 3-70#Teks ayat|Ali 'Imran 3:70]]
+  - Bentuk ayat: `يَا أَهْلَ`
+  - Makna pada ayat: Wahai ahli
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – accusative masculine noun ; أداة نداء ; اسم منصوب
+  - Imbuhan: `يَ` (imbuhan prefiks)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – accusative masculine noun ; أداة نداء ; اسم منصوب`
+  - Sumber: [QAC 3:70:1](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A70%3A1%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/يا أهل الكتاب لم - 3-71#Teks ayat|Ali 'Imran 3:71]]
+  - Bentuk ayat: `يَا أَهْلَ`
+  - Makna pada ayat: Wahai ahli
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – accusative masculine noun ; أداة نداء ; اسم منصوب
+  - Imbuhan: `يَ` (imbuhan prefiks)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – accusative masculine noun ; أداة نداء ; اسم منصوب`
+  - Sumber: [QAC 3:71:1](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A71%3A1%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وقالت طائفة من - 3-72#Teks ayat|Ali 'Imran 3:72]]
+  - Bentuk ayat: `أَهْلِ`
+  - Makna pada ayat: Ahli
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 3:72:4](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A72%3A4%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ومن أهل الكتاب - 3-75#Teks ayat|Ali 'Imran 3:75]]
+  - Bentuk ayat: `أَهْلِ`
+  - Makna pada ayat: Ahli
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 3:75:2](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A75%3A2%29)
 ## Pertanyaan terbuka
 
 ## Tautan

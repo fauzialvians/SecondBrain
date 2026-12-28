@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/قل يا أهل الكتاب - 3-98#Teks ayat|Ali 'Imran 3:98]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وكيف تكفرون وأنتم - 3-101#Teks ayat|Ali 'Imran 3:101]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/يوم تبيض وجوه - 3-106#Teks ayat|Ali 'Imran 3:106]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/يا أهل الكتاب لم - 3-70#Teks ayat|Ali 'Imran 3:70]"
 cssclasses:
   - arabic-note
 ---
@@ -133,6 +134,13 @@ cssclasses:
   - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 3:106:17](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A106%3A17%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/يا أهل الكتاب لم - 3-70#Teks ayat|Ali 'Imran 3:70]]
+  - Bentuk ayat: `تَكْفُرُونَ`
+  - Makna pada ayat: kalian kafir
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 3:70:4](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A70%3A4%29)
 ## Pertanyaan terbuka
 
 

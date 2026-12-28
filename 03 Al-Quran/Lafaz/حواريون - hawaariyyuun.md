@@ -7,6 +7,7 @@ meaning: "pengikut-pengikut yang setia"
 occurrences:
   - "[[03 Al-Quran/Ayat/061 As-Saf/يا أيها الذين آمنوا - 61-14#Teks ayat|As-Saf 61:14]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إذ قال الحواريون - 5-112#Teks ayat|Al-Ma'idah 5:112]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/فلما أحس عيسى - 3-52#Teks ayat|Ali 'Imran 3:52]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,13 @@ cssclasses:
   - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
   - Sumber: [QAC 5:112:3](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A112%3A3%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فلما أحس عيسى - 3-52#Teks ayat|Ali 'Imran 3:52]]
+  - Bentuk ayat: `الْحَوَارِيُّونَ`
+  - Makna pada ayat: orang-orang Hawariyun
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 3:52:12](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A52%3A12%29)
 ## Pertanyaan terbuka
 
 

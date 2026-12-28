@@ -19,6 +19,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أهل الكتاب قد - 5-19#Teks ayat|Al-Ma'idah 5:19]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يريد الله ليبين - 4-26#Teks ayat|An-Nisa 4:26]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/واعتصموا بحبل الله - 3-103#Teks ayat|Ali 'Imran 3:103]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أيود أحدكم أن - 2-266#Teks ayat|Al-Baqarah 2:266]"
 cssclasses:
   - arabic-note
 ---
@@ -150,6 +151,13 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine singular (form II) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 3:103:29](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A103%3A29%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أيود أحدكم أن - 2-266#Teks ayat|Al-Baqarah 2:266]]
+  - Bentuk ayat: `يُبَيِّنُ`
+  - Makna pada ayat: menerangkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 2:266:30](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A266%3A30%29)
 ## Pertanyaan terbuka
 
 ## Tautan

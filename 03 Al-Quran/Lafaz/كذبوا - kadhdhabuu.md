@@ -67,6 +67,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/والذين كفروا وكذبوا - 5-10#Teks ayat|Al-Ma'idah 5:10]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لقد أخذنا ميثاق - 5-70#Teks ayat|Al-Ma'idah 5:70]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/فإن كذبوك فقد - 3-184#Teks ayat|Ali 'Imran 3:184]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/كدأب آل فرعون - 3-11#Teks ayat|Ali 'Imran 3:11]"
 cssclasses:
   - arabic-note
 ---
@@ -633,6 +634,13 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine plural (form II) perfect verb ; PRON – subject pronoun ; PRON – 2nd person masculine singular object pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 3:184:2](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A184%3A2%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/كدأب آل فرعون - 3-11#Teks ayat|Ali 'Imran 3:11]]
+  - Bentuk ayat: `كَذَّبُوا`
+  - Makna pada ayat: mereka mendustakan
+  - Fungsi gramatikal: V – 3rd person masculine plural (form II) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 3rd person masculine plural (form II) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 3:11:7](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A11%3A7%29)
 ## Pertanyaan terbuka
 
 ## Tautan

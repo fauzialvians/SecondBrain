@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "keduanya menjadi"
 occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/وقال الذين كفروا - 41-29#Teks ayat|Fussilat 41:29]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-282#Teks ayat|Al-Baqarah 2:282]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,13 @@ cssclasses:
   - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 3rd person masculine dual imperfect verb, subjunctive mood ; PRON – subject pronoun ; اللام لام التعليل ; فعل مضارع منصوب والألف ضمير متصل في محل رفع اسم «يكون»`
   - Sumber: [QAC 41:29:14](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A29%3A14%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-282#Teks ayat|Al-Baqarah 2:282]]
+  - Bentuk ayat: `يَكُونَا`
+  - Makna pada ayat: ada
+  - Fungsi gramatikal: V – 3rd person masculine dual imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والألف ضمير متصل في محل رفع اسم «يكون»
+  - Morfologi QAC: `V – 3rd person masculine dual imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والألف ضمير متصل في محل رفع اسم «يكون»`
+  - Sumber: [QAC 2:282:58](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A282%3A58%29)
 ## Pertanyaan terbuka
 
 ## Tautan

@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "nafkah/infak"
 occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/ولا ينفقون نفقة - 9-121#Teks ayat|At-Tawbah 9:121]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وما أنفقتم من - 2-270#Teks ayat|Al-Baqarah 2:270]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,13 @@ cssclasses:
   - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 9:121:3](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A121%3A3%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وما أنفقتم من - 2-270#Teks ayat|Al-Baqarah 2:270]]
+  - Bentuk ayat: `نَّفَقَةٍ`
+  - Makna pada ayat: sesuatu nafkah
+  - Fungsi gramatikal: N – genitive feminine indefinite noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 2:270:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A270%3A4%29)
 ## Pertanyaan terbuka
 
 ## Tautan

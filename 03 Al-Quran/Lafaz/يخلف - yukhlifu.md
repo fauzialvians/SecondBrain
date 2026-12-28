@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/وعد الله لا - 30-6#Teks ayat|Ar-Rum 30:6]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ويستعجلونك بالعذاب ولن - 22-47#Teks ayat|Al-Hajj 22:47]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/ولو أن قرآنا - 13-31#Teks ayat|Ar-Ra'd 13:31]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ربنا إنك جامع - 3-9#Teks ayat|Ali 'Imran 3:9]"
 cssclasses:
   - arabic-note
 ---
@@ -74,6 +75,13 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 13:31:50](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A31%3A50%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ربنا إنك جامع - 3-9#Teks ayat|Ali 'Imran 3:9]]
+  - Bentuk ayat: `يُخْلِفُ`
+  - Makna pada ayat: Dia menyalahi
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 3:9:12](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A9%3A12%29)
 ## Pertanyaan terbuka
 
 ## Tautan

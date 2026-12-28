@@ -38,6 +38,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ما المسيح ابن - 5-75#Teks ayat|Al-Ma'idah 5:75]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لعن الذين كفروا - 5-78#Teks ayat|Al-Ma'idah 5:78]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/واعبدوا الله ولا - 4-36#Teks ayat|An-Nisa 4:36]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/تلك الرسل فضلنا - 2-253#Teks ayat|Al-Baqarah 2:253]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/إذ قالت الملائكة - 3-45#Teks ayat|Ali 'Imran 3:45]"
 cssclasses:
   - arabic-note
 ---
@@ -329,6 +331,20 @@ cssclasses:
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun ; الواو عاطفة ; اسم مجرور`
   - Sumber: [QAC 4:36:20](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A36%3A20%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/تلك الرسل فضلنا - 2-253#Teks ayat|Al-Baqarah 2:253]]
+  - Bentuk ayat: `ابْنَ`
+  - Makna pada ayat: anak
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 2:253:16](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A253%3A16%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إذ قالت الملائكة - 3-45#Teks ayat|Ali 'Imran 3:45]]
+  - Bentuk ayat: `ابْنُ`
+  - Makna pada ayat: anak
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 3:45:13](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A45%3A13%29)
 ## Pertanyaan terbuka
 
 

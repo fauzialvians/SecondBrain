@@ -70,6 +70,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين اشتروا - 3-177#Teks ayat|Ali 'Imran 3:177]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/لا تحسبن الذين - 3-188#Teks ayat|Ali 'Imran 3:188]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/وليست التوبة للذين - 4-18#Teks ayat|An-Nisa 4:18]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين يكفرون - 3-21#Teks ayat|Ali 'Imran 3:21]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين يشترون - 3-77#Teks ayat|Ali 'Imran 3:77]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين كفروا - 3-91#Teks ayat|Ali 'Imran 3:91]"
 cssclasses:
   - arabic-note
 ---
@@ -618,6 +621,27 @@ cssclasses:
   - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
   - Sumber: [QAC 4:18:24](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A18%3A24%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين يكفرون - 3-21#Teks ayat|Ali 'Imran 3:21]]
+  - Bentuk ayat: `أَلِيمٍ`
+  - Makna pada ayat: yang pedih
+  - Fungsi gramatikal: ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة
+  - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
+  - Sumber: [QAC 3:21:18](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A21%3A18%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين يشترون - 3-77#Teks ayat|Ali 'Imran 3:77]]
+  - Bentuk ayat: `أَلِيمٌ`
+  - Makna pada ayat: pedih
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 3:77:27](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A77%3A27%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين كفروا - 3-91#Teks ayat|Ali 'Imran 3:91]]
+  - Bentuk ayat: `أَلِيمٌ`
+  - Makna pada ayat: yang pedih
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 3:91:20](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A91%3A20%29)
 ## Pertanyaan terbuka
 
 ## Tautan

@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/إني وجهت وجهي - 6-79#Teks ayat|Al-An'am 6:79]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن أحسن دينا - 4-125#Teks ayat|An-Nisa 4:125]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/قل صدق الله - 3-95#Teks ayat|Ali 'Imran 3:95]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ما كان إبراهيم - 3-67#Teks ayat|Ali 'Imran 3:67]"
 cssclasses:
   - arabic-note
 ---
@@ -104,6 +105,13 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 3:95:7](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A95%3A7%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ما كان إبراهيم - 3-67#Teks ayat|Ali 'Imran 3:67]]
+  - Bentuk ayat: `حَنِيفًا`
+  - Makna pada ayat: seorang yang lurus
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 3:67:9](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A67%3A9%29)
 ## Pertanyaan terbuka
 
 ## Tautan

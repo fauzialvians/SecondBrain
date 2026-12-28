@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "harta yang banyak"
 occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/وإن أردتم استبدال - 4-20#Teks ayat|An-Nisa 4:20]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ومن أهل الكتاب - 3-75#Teks ayat|Ali 'Imran 3:75]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 4:20:9](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A20%3A9%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ومن أهل الكتاب - 3-75#Teks ayat|Ali 'Imran 3:75]]
+  - Bentuk ayat: `بِقِنطَارٍ`
+  - Makna pada ayat: dengan harta yang banyak
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 3:75:7](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A75%3A7%29)
 ## Pertanyaan terbuka
 
 ## Tautan

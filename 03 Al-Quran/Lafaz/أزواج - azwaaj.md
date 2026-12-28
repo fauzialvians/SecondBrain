@@ -47,6 +47,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ثمانية أزواج من - 6-143#Teks ayat|Al-An'am 6:143]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/والذين آمنوا وعملوا - 4-57#Teks ayat|An-Nisa 4:57]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ولكم نصف ما - 4-12#Teks ayat|An-Nisa 4:12]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/قل أؤنبئكم بخير - 3-15#Teks ayat|Ali 'Imran 3:15]"
 cssclasses:
   - arabic-note
 ---
@@ -468,6 +469,14 @@ cssclasses:
   - Morfologi QAC: `N – nominative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 4:12:5](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A12%3A5%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قل أؤنبئكم بخير - 3-15#Teks ayat|Ali 'Imran 3:15]]
+  - Bentuk ayat: `وَأَزْوَاجٌ`
+  - Makna pada ayat: dan isteri-isteri
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural indefinite noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural indefinite noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 3:15:17](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A15%3A17%29)
 ## Pertanyaan terbuka
 
 ## Tautan

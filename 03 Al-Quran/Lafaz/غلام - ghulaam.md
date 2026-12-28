@@ -15,6 +15,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/فانطلقا حتى إذا - 18-74#Teks ayat|Al-Kahf 18:74]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/قالوا لا توجل - 15-53#Teks ayat|Al-Hijr 15:53]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/وجاءت سيارة فأرسلوا - 12-19#Teks ayat|Yusuf 12:19]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/قال رب أنى - 3-40#Teks ayat|Ali 'Imran 3:40]"
 cssclasses:
   - arabic-note
 ---
@@ -126,6 +127,13 @@ cssclasses:
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 12:19:10](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A19%3A10%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قال رب أنى - 3-40#Teks ayat|Ali 'Imran 3:40]]
+  - Bentuk ayat: `غُلَامٌ`
+  - Makna pada ayat: seorang anak
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 3:40:6](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A40%3A6%29)
 ## Pertanyaan terbuka
 
 ## Tautan

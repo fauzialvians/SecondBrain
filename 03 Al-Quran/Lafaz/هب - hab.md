@@ -10,6 +10,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/والذين يقولون ربنا - 25-74#Teks ayat|Al-Furqan 25:74]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/رب هب لي - 26-83#Teks ayat|Ash-Shu'ara 26:83]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/وإني خفت الموالي - 19-5#Teks ayat|Maryam 19:5]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ربنا لا تزغ - 3-8#Teks ayat|Ali 'Imran 3:8]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/هنالك دعا زكريا - 3-38#Teks ayat|Ali 'Imran 3:38]"
 cssclasses:
   - arabic-note
 ---
@@ -74,6 +76,21 @@ cssclasses:
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular imperative verb ; الفاء استئنافية ; فعل أمر`
   - Sumber: [QAC 19:5:9](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A5%3A9%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ربنا لا تزغ - 3-8#Teks ayat|Ali 'Imran 3:8]]
+  - Bentuk ayat: `وَهَبْ`
+  - Makna pada ayat: berilah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; الواو عاطفة ; فعل أمر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; الواو عاطفة ; فعل أمر`
+  - Sumber: [QAC 3:8:8](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A8%3A8%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/هنالك دعا زكريا - 3-38#Teks ayat|Ali 'Imran 3:38]]
+  - Bentuk ayat: `هَبْ`
+  - Makna pada ayat: berilah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 3:38:7](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A38%3A7%29)
 ## Pertanyaan terbuka
 
 ## Tautan

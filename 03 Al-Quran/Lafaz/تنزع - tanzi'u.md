@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "ia mencabut/menggelimpangkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/تنزع الناس كأنهم - 54-20#Teks ayat|Al-Qamar 54:20]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/قل اللهم مالك - 3-26#Teks ayat|Ali 'Imran 3:26]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person feminine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 54:20:1](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A20%3A1%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قل اللهم مالك - 3-26#Teks ayat|Ali 'Imran 3:26]]
+  - Bentuk ayat: `وَتَنزِعُ`
+  - Makna pada ayat: dan Engkau cabut
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperfect verb ; الواو عاطفة ; فعل مضارع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperfect verb ; الواو عاطفة ; فعل مضارع`
+  - Sumber: [QAC 3:26:9](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A26%3A9%29)
 ## Pertanyaan terbuka
 
 

@@ -7,6 +7,7 @@ meaning: "tidur"
 occurrences:
   - "[[03 Al-Quran/Ayat/078 An-Naba/وجعلنا نومكم سباتا - 78-9#Teks ayat|An-Naba 78:9]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/وهو الذي جعل - 25-47#Teks ayat|Al-Furqan 25:47]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الله لا إله - 2-255#Teks ayat|Al-Baqarah 2:255]"
 cssclasses:
   - arabic-note
 ---
@@ -52,6 +53,13 @@ cssclasses:
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 25:47:7](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A47%3A7%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الله لا إله - 2-255#Teks ayat|Al-Baqarah 2:255]]
+  - Bentuk ayat: `نَوْمٌ ۚ`
+  - Makna pada ayat: tidur
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 2:255:12](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A255%3A12%29)
 ## Pertanyaan terbuka
 
 ## Tautan

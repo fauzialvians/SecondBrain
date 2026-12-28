@@ -29,6 +29,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذا جاءوكم قالوا - 5-61#Teks ayat|Al-Ma'idah 5:61]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ها أنتم أولاء تحبونهم - 3-119#Teks ayat|Ali 'Imran 3:119]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ربنا إننا سمعنا - 3-193#Teks ayat|Ali 'Imran 3:193]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/هو الذي أنزل - 3-7#Teks ayat|Ali 'Imran 3:7]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/الذين يقولون ربنا - 3-16#Teks ayat|Ali 'Imran 3:16]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/فلما أحس عيسى - 3-52#Teks ayat|Ali 'Imran 3:52]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ربنا آمنا بما - 3-53#Teks ayat|Ali 'Imran 3:53]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/قل آمنا بالله - 3-84#Teks ayat|Ali 'Imran 3:84]"
 cssclasses:
   - arabic-note
 ---
@@ -249,6 +254,41 @@ cssclasses:
   - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; الفاء عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 3:193:10](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A193%3A10%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/هو الذي أنزل - 3-7#Teks ayat|Ali 'Imran 3:7]]
+  - Bentuk ayat: `آمَنَّا`
+  - Makna pada ayat: kami beriman
+  - Fungsi gramatikal: V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 3:7:36](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A7%3A36%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/الذين يقولون ربنا - 3-16#Teks ayat|Ali 'Imran 3:16]]
+  - Bentuk ayat: `آمَنَّا`
+  - Makna pada ayat: kami telah beriman
+  - Fungsi gramatikal: V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 3:16:5](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A16%3A5%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فلما أحس عيسى - 3-52#Teks ayat|Ali 'Imran 3:52]]
+  - Bentuk ayat: `آمَنَّا`
+  - Makna pada ayat: kami beriman
+  - Fungsi gramatikal: V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 3:52:16](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A52%3A16%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ربنا آمنا بما - 3-53#Teks ayat|Ali 'Imran 3:53]]
+  - Bentuk ayat: `آمَنَّا`
+  - Makna pada ayat: kami telah beriman
+  - Fungsi gramatikal: V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 3:53:2](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A53%3A2%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قل آمنا بالله - 3-84#Teks ayat|Ali 'Imran 3:84]]
+  - Bentuk ayat: `آمَنَّا`
+  - Makna pada ayat: kami beriman
+  - Fungsi gramatikal: V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 3:84:2](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A84%3A2%29)
 ## Pertanyaan terbuka
 
 

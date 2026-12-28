@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/ذلكم بأنه إذا - 40-12#Teks ayat|Ghafir 40:12]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/قل آمنوا به - 17-107#Teks ayat|Al-Isra 17:107]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ما كان الله - 3-179#Teks ayat|Ali 'Imran 3:179]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ولا تؤمنوا إلا - 3-73#Teks ayat|Ali 'Imran 3:73]"
 cssclasses:
   - arabic-note
 ---
@@ -132,6 +133,13 @@ cssclasses:
   - Morfologi QAC: `V – 2nd person masculine plural (form IV) imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 3:179:32](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A179%3A32%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ولا تؤمنوا إلا - 3-73#Teks ayat|Ali 'Imran 3:73]]
+  - Bentuk ayat: `تُؤْمِنُوا`
+  - Makna pada ayat: kamu percaya
+  - Fungsi gramatikal: V – 2nd person masculine plural (form IV) imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 2nd person masculine plural (form IV) imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 3:73:2](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A73%3A2%29)
 ## Pertanyaan terbuka
 
 

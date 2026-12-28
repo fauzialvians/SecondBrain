@@ -34,6 +34,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الرسول لا - 5-41#Teks ayat|Al-Ma'idah 5:41]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وحسبوا ألا تكون - 5-71#Teks ayat|Al-Ma'idah 5:71]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ستجدون آخرين يريدون - 4-91#Teks ayat|An-Nisa 4:91]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/هو الذي أنزل - 3-7#Teks ayat|Ali 'Imran 3:7]"
 cssclasses:
   - arabic-note
 ---
@@ -297,6 +298,13 @@ cssclasses:
   - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
   - Sumber: [QAC 4:91:12](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A91%3A12%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/هو الذي أنزل - 3-7#Teks ayat|Ali 'Imran 3:7]]
+  - Bentuk ayat: `الْفِتْنَةِ`
+  - Makna pada ayat: fitnah
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 3:7:24](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A7%3A24%29)
 ## Pertanyaan terbuka
 
 - Gloss Quran.com untuk `فِتْنَتُهُمْ` (6:23:4) adalah “fitnah mereka”, sedangkan terjemahan Kemenag memakai “jawaban atas kebohongan mereka”. Perlu dibandingkan dengan rujukan leksikal.

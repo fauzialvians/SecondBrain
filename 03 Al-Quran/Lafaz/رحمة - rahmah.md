@@ -110,6 +110,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وأما الذين ابيضت - 3-107#Teks ayat|Ali 'Imran 3:107]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ولئن قتلتم في - 3-157#Teks ayat|Ali 'Imran 3:157]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/فبما رحمة من - 3-159#Teks ayat|Ali 'Imran 3:159]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ربنا لا تزغ - 3-8#Teks ayat|Ali 'Imran 3:8]"
 cssclasses:
   - arabic-note
 ---
@@ -1045,6 +1046,13 @@ cssclasses:
   - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 3:159:2](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A159%3A2%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ربنا لا تزغ - 3-8#Teks ayat|Ali 'Imran 3:8]]
+  - Bentuk ayat: `رَحْمَةً ۚ`
+  - Makna pada ayat: rahmat
+  - Fungsi gramatikal: N – accusative feminine indefinite noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 3:8:12](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A8%3A12%29)
 ## Pertanyaan terbuka
 
 ## Tautan

@@ -71,6 +71,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/إن أول بيت - 3-96#Teks ayat|Ali 'Imran 3:96]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/فيه آيات بينات - 3-97#Teks ayat|Ali 'Imran 3:97]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/تلك آيات الله - 3-108#Teks ayat|Ali 'Imran 3:108]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن الله اصطفى - 3-33#Teks ayat|Ali 'Imran 3:33]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/وإذ قالت الملائكة - 3-42#Teks ayat|Ali 'Imran 3:42]"
 cssclasses:
   - arabic-note
 ---
@@ -627,6 +629,20 @@ cssclasses:
   - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور`
   - Sumber: [QAC 3:108:11](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A108%3A11%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن الله اصطفى - 3-33#Teks ayat|Ali 'Imran 3:33]]
+  - Bentuk ayat: `الْعَالَمِينَ`
+  - Makna pada ayat: semesta alam
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 3:33:11](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A33%3A11%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وإذ قالت الملائكة - 3-42#Teks ayat|Ali 'Imran 3:42]]
+  - Bentuk ayat: `الْعَالَمِينَ`
+  - Makna pada ayat: semesta alam
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 3:42:12](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A42%3A12%29)
 ## Pertanyaan terbuka
 
 ## Tautan

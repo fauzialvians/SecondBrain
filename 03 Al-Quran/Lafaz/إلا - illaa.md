@@ -558,6 +558,28 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-19#Teks ayat|An-Nisa 4:19]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ولا تنكحوا ما - 4-22#Teks ayat|An-Nisa 4:22]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/حرمت عليكم أمهاتكم - 4-23#Teks ayat|An-Nisa 4:23]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الله لا إله - 2-255#Teks ayat|Al-Baqarah 2:255]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-267#Teks ayat|Al-Baqarah 2:267]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يؤتي الحكمة من - 2-269#Teks ayat|Al-Baqarah 2:269]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ليس عليك هداهم - 2-272#Teks ayat|Al-Baqarah 2:272]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الذين يأكلون الربا - 2-275#Teks ayat|Al-Baqarah 2:275]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-282#Teks ayat|Al-Baqarah 2:282]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/لا يكلف الله - 2-286#Teks ayat|Al-Baqarah 2:286]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/الله لا إله - 3-2#Teks ayat|Ali 'Imran 3:2]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/هو الذي يصوركم - 3-6#Teks ayat|Ali 'Imran 3:6]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/هو الذي أنزل - 3-7#Teks ayat|Ali 'Imran 3:7]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/شهد الله أنه - 3-18#Teks ayat|Ali 'Imran 3:18]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن الدين عند - 3-19#Teks ayat|Ali 'Imran 3:19]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ذلك بأنهم قالوا - 3-24#Teks ayat|Ali 'Imran 3:24]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/لا يتخذ المؤمنون - 3-28#Teks ayat|Ali 'Imran 3:28]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/قال رب اجعل - 3-41#Teks ayat|Ali 'Imran 3:41]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن هذا لهو - 3-62#Teks ayat|Ali 'Imran 3:62]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/قل يا أهل الكتاب - 3-64#Teks ayat|Ali 'Imran 3:64]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/يا أهل الكتاب لم - 3-65#Teks ayat|Ali 'Imran 3:65]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ودت طائفة من - 3-69#Teks ayat|Ali 'Imran 3:69]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ولا تؤمنوا إلا - 3-73#Teks ayat|Ali 'Imran 3:73]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ومن أهل الكتاب - 3-75#Teks ayat|Ali 'Imran 3:75]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/إلا الذين تابوا - 3-89#Teks ayat|Ali 'Imran 3:89]"
 cssclasses:
   - arabic-note
 ---
@@ -4810,6 +4832,188 @@ cssclasses:
   - Morfologi QAC: `EXP – exceptive particle ; أداة استثناء`
   - Sumber: [QAC 4:23:46](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A23%3A46%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الله لا إله - 2-255#Teks ayat|Al-Baqarah 2:255]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: melainkan
+  - Fungsi gramatikal: EXP – exceptive particle ; أداة استثناء
+  - Morfologi QAC: `EXP – exceptive particle ; أداة استثناء`
+  - Sumber: [QAC 2:255:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A255%3A4%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الله لا إله - 2-255#Teks ayat|Al-Baqarah 2:255]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: EXP – exceptive particle ; أداة استثناء
+  - Morfologi QAC: `EXP – exceptive particle ; أداة استثناء`
+  - Sumber: [QAC 2:255:25](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A255%3A25%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الله لا إله - 2-255#Teks ayat|Al-Baqarah 2:255]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 2:255:38](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A255%3A38%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-267#Teks ayat|Al-Baqarah 2:267]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: melainkan
+  - Fungsi gramatikal: CERT – particle of certainty ; حرف تحقيق
+  - Morfologi QAC: `CERT – particle of certainty ; حرف تحقيق`
+  - Sumber: [QAC 2:267:21](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A267%3A21%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يؤتي الحكمة من - 2-269#Teks ayat|Al-Baqarah 2:269]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: melainkan
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 2:269:14](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A269%3A14%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ليس عليك هداهم - 2-272#Teks ayat|Al-Baqarah 2:272]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali/melainkan
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 2:272:16](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A272%3A16%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الذين يأكلون الربا - 2-275#Teks ayat|Al-Baqarah 2:275]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: melainkan
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 2:275:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A275%3A6%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-282#Teks ayat|Al-Baqarah 2:282]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: EXP – exceptive particle ; أداة استثناء
+  - Morfologi QAC: `EXP – exceptive particle ; أداة استثناء`
+  - Sumber: [QAC 2:282:96](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A282%3A96%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/لا يكلف الله - 2-286#Teks ayat|Al-Baqarah 2:286]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: melainkan
+  - Fungsi gramatikal: EXP – exceptive particle ; أداة استثناء
+  - Morfologi QAC: `EXP – exceptive particle ; أداة استثناء`
+  - Sumber: [QAC 2:286:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A286%3A5%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/الله لا إله - 3-2#Teks ayat|Ali 'Imran 3:2]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali/melainkan
+  - Fungsi gramatikal: EXP – exceptive particle ; أداة استثناء
+  - Morfologi QAC: `EXP – exceptive particle ; أداة استثناء`
+  - Sumber: [QAC 3:2:4](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A2%3A4%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/هو الذي يصوركم - 3-6#Teks ayat|Ali 'Imran 3:6]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: melainkan
+  - Fungsi gramatikal: EXP – exceptive particle ; أداة استثناء
+  - Morfologi QAC: `EXP – exceptive particle ; أداة استثناء`
+  - Sumber: [QAC 3:6:10](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A6%3A10%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/هو الذي أنزل - 3-7#Teks ayat|Ali 'Imran 3:7]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: melainkan
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 3:7:30](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A7%3A30%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/هو الذي أنزل - 3-7#Teks ayat|Ali 'Imran 3:7]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: melainkan
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 3:7:44](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A7%3A44%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/شهد الله أنه - 3-18#Teks ayat|Ali 'Imran 3:18]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: melainkan
+  - Fungsi gramatikal: EXP – exceptive particle ; أداة استثناء
+  - Morfologi QAC: `EXP – exceptive particle ; أداة استثناء`
+  - Sumber: [QAC 3:18:6](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A18%3A6%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/شهد الله أنه - 3-18#Teks ayat|Ali 'Imran 3:18]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: melainkan
+  - Fungsi gramatikal: EXP – exceptive particle ; أداة استثناء
+  - Morfologi QAC: `EXP – exceptive particle ; أداة استثناء`
+  - Sumber: [QAC 3:18:15](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A18%3A15%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن الدين عند - 3-19#Teks ayat|Ali 'Imran 3:19]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 3:19:11](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A19%3A11%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ذلك بأنهم قالوا - 3-24#Teks ayat|Ali 'Imran 3:24]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 3:24:7](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A24%3A7%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/لا يتخذ المؤمنون - 3-28#Teks ayat|Ali 'Imran 3:28]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 3:28:17](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A28%3A17%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قال رب اجعل - 3-41#Teks ayat|Ali 'Imran 3:41]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: EXP – exceptive particle ; أداة استثناء
+  - Morfologi QAC: `EXP – exceptive particle ; أداة استثناء`
+  - Sumber: [QAC 3:41:13](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A41%3A13%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن هذا لهو - 3-62#Teks ayat|Ali 'Imran 3:62]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 3:62:9](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A62%3A9%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قل يا أهل الكتاب - 3-64#Teks ayat|Ali 'Imran 3:64]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 3:64:12](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A64%3A12%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/يا أهل الكتاب لم - 3-65#Teks ayat|Ali 'Imran 3:65]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: melainkan
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 3:65:11](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A65%3A11%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ودت طائفة من - 3-69#Teks ayat|Ali 'Imran 3:69]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: melainkan
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 3:69:10](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A69%3A10%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ولا تؤمنوا إلا - 3-73#Teks ayat|Ali 'Imran 3:73]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: melainkan
+  - Fungsi gramatikal: EXP – exceptive particle ; أداة استثناء
+  - Morfologi QAC: `EXP – exceptive particle ; أداة استثناء`
+  - Sumber: [QAC 3:73:3](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A73%3A3%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ومن أهل الكتاب - 3-75#Teks ayat|Ali 'Imran 3:75]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 3:75:18](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A75%3A18%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إلا الذين تابوا - 3-89#Teks ayat|Ali 'Imran 3:89]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: EXP – exceptive particle ; أداة استثناء
+  - Morfologi QAC: `EXP – exceptive particle ; أداة استثناء`
+  - Sumber: [QAC 3:89:1](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A89%3A1%29)
 ## Pertanyaan terbuka
 
 - QAC menandai `إِلَّا` (9:39:1) sebagai partikel pembatas, sedangkan gloss dan terjemahan Kemenag memaknainya “jika tidak”. Perlu dibandingkan dengan rujukan i‘rab.

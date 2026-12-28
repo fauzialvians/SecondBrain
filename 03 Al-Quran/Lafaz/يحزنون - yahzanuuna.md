@@ -12,6 +12,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وما نرسل المرسلين - 6-48#Teks ayat|Al-An'am 6:48]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إن الذين آمنوا - 5-69#Teks ayat|Al-Ma'idah 5:69]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/فرحين بما آتاهم - 3-170#Teks ayat|Ali 'Imran 3:170]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الذين ينفقون أموالهم - 2-262#Teks ayat|Al-Baqarah 2:262]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الذين ينفقون أموالهم - 2-274#Teks ayat|Al-Baqarah 2:274]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين آمنوا - 2-277#Teks ayat|Al-Baqarah 2:277]"
 cssclasses:
   - arabic-note
 ---
@@ -95,6 +98,27 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 3:170:19](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A170%3A19%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الذين ينفقون أموالهم - 2-262#Teks ayat|Al-Baqarah 2:262]]
+  - Bentuk ayat: `يَحْزَنُونَ`
+  - Makna pada ayat: (mereka) bersedih hati
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:262:24](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A262%3A24%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الذين ينفقون أموالهم - 2-274#Teks ayat|Al-Baqarah 2:274]]
+  - Bentuk ayat: `يَحْزَنُونَ`
+  - Makna pada ayat: (mereka) bersedih hati
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:274:17](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A274%3A17%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين آمنوا - 2-277#Teks ayat|Al-Baqarah 2:277]]
+  - Bentuk ayat: `يَحْزَنُونَ`
+  - Makna pada ayat: (mereka) bersedih hati
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:277:19](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A277%3A19%29)
 ## Pertanyaan terbuka
 
 ## Tautan

@@ -143,6 +143,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ولقد صدقكم الله - 3-152#Teks ayat|Ali 'Imran 3:152]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ثم أنزل عليكم - 3-154#Teks ayat|Ali 'Imran 3:154]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/فبما رحمة من - 3-159#Teks ayat|Ali 'Imran 3:159]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الذين يأكلون الربا - 2-275#Teks ayat|Al-Baqarah 2:275]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/قالت رب أنى - 3-47#Teks ayat|Ali 'Imran 3:47]"
 cssclasses:
   - arabic-note
 ---
@@ -1389,6 +1391,21 @@ cssclasses:
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 3:159:21](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A159%3A21%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الذين يأكلون الربا - 2-275#Teks ayat|Al-Baqarah 2:275]]
+  - Bentuk ayat: `وَأَمْرُهُ`
+  - Makna pada ayat: dan urusannya
+  - Fungsi gramatikal: CIRC – prefixed circumstantial particle ; N – nominative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; الواو حالية ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هُ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `CIRC – prefixed circumstantial particle ; N – nominative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; الواو حالية ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:275:35](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A275%3A35%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قالت رب أنى - 3-47#Teks ayat|Ali 'Imran 3:47]]
+  - Bentuk ayat: `أَمْرًا`
+  - Makna pada ayat: sesuatu
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 3:47:18](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A47%3A18%29)
 ## Pertanyaan terbuka
 
 - Gloss Quran.com untuk `أَمْرَ` (7:150:14) adalah “perintah”, sedangkan terjemahan Kemenag memakai “janji”. Perlu dibandingkan dengan rujukan leksikal.

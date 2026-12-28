@@ -287,6 +287,13 @@ occurrences:
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/الذين يذكرون الله - 3-191#Teks ayat|Ali 'Imran 3:191]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن يعص الله - 4-14#Teks ayat|An-Nisa 4:14]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/وليست التوبة للذين - 4-18#Teks ayat|An-Nisa 4:18]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/من قبل هدى - 3-4#Teks ayat|Ali 'Imran 3:4]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/الذين يقولون ربنا - 3-16#Teks ayat|Ali 'Imran 3:16]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين يكفرون - 3-21#Teks ayat|Ali 'Imran 3:21]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/فأما الذين كفروا - 3-56#Teks ayat|Ali 'Imran 3:56]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين يشترون - 3-77#Teks ayat|Ali 'Imran 3:77]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/خالدين فيها لا - 3-88#Teks ayat|Ali 'Imran 3:88]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين كفروا - 3-91#Teks ayat|Ali 'Imran 3:91]"
 cssclasses:
   - arabic-note
 ---
@@ -2675,6 +2682,56 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 4:18:23](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A18%3A23%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/من قبل هدى - 3-4#Teks ayat|Ali 'Imran 3:4]]
+  - Bentuk ayat: `عَذَابٌ`
+  - Makna pada ayat: siksa
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 3:4:13](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A4%3A13%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/الذين يقولون ربنا - 3-16#Teks ayat|Ali 'Imran 3:16]]
+  - Bentuk ayat: `عَذَابَ`
+  - Makna pada ayat: siksa
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 3:16:10](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A16%3A10%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين يكفرون - 3-21#Teks ayat|Ali 'Imran 3:21]]
+  - Bentuk ayat: `بِعَذَابٍ`
+  - Makna pada ayat: dengan siksa
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 3:21:17](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A21%3A17%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فأما الذين كفروا - 3-56#Teks ayat|Ali 'Imran 3:56]]
+  - Bentuk ayat: `عَذَابًا`
+  - Makna pada ayat: siksa
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 3:56:5](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A56%3A5%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين يشترون - 3-77#Teks ayat|Ali 'Imran 3:77]]
+  - Bentuk ayat: `عَذَابٌ`
+  - Makna pada ayat: azab/siksa
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 3:77:26](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A77%3A26%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/خالدين فيها لا - 3-88#Teks ayat|Ali 'Imran 3:88]]
+  - Bentuk ayat: `الْعَذَابُ`
+  - Makna pada ayat: siksa
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 3:88:6](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A88%3A6%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين كفروا - 3-91#Teks ayat|Ali 'Imran 3:91]]
+  - Bentuk ayat: `عَذَابٌ`
+  - Makna pada ayat: siksa
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 3:91:19](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A91%3A19%29)
 ## Pertanyaan terbuka
 
 ## Tautan

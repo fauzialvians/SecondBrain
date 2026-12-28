@@ -17,6 +17,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ولو أنهم أقاموا - 5-66#Teks ayat|Al-Ma'idah 5:66]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قل يا أهل الكتاب - 5-68#Teks ayat|Al-Ma'idah 5:68]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/كل الطعام كان - 3-93#Teks ayat|Ali 'Imran 3:93]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/نزل عليك الكتاب - 3-3#Teks ayat|Ali 'Imran 3:3]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ويعلمه الكتاب والحكمة - 3-48#Teks ayat|Ali 'Imran 3:48]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ومصدقا لما بين - 3-50#Teks ayat|Ali 'Imran 3:50]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/يا أهل الكتاب لم - 3-65#Teks ayat|Ali 'Imran 3:65]"
 cssclasses:
   - arabic-note
 ---
@@ -157,6 +161,35 @@ cssclasses:
   - Morfologi QAC: `P – prefixed preposition bi ; PN – genitive proper noun → Torah ; جار ومجرور`
   - Sumber: [QAC 3:93:20](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A93%3A20%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/نزل عليك الكتاب - 3-3#Teks ayat|Ali 'Imran 3:3]]
+  - Bentuk ayat: `التَّوْرَاةَ`
+  - Makna pada ayat: Taurat
+  - Fungsi gramatikal: PN – accusative proper noun → Torah ; اسم علم منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Torah ; اسم علم منصوب`
+  - Sumber: [QAC 3:3:10](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A3%3A10%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ويعلمه الكتاب والحكمة - 3-48#Teks ayat|Ali 'Imran 3:48]]
+  - Bentuk ayat: `وَالتَّوْرَاةَ`
+  - Makna pada ayat: dan Taurat
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PN – accusative proper noun → Torah ; الواو عاطفة ; اسم علم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – accusative proper noun → Torah ; الواو عاطفة ; اسم علم منصوب`
+  - Sumber: [QAC 3:48:4](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A48%3A4%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ومصدقا لما بين - 3-50#Teks ayat|Ali 'Imran 3:50]]
+  - Bentuk ayat: `التَّوْرَاةِ`
+  - Makna pada ayat: Taurat
+  - Fungsi gramatikal: PN – genitive proper noun → Torah ; اسم علم مجرور
+  - Morfologi QAC: `PN – genitive proper noun → Torah ; اسم علم مجرور`
+  - Sumber: [QAC 3:50:6](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A50%3A6%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/يا أهل الكتاب لم - 3-65#Teks ayat|Ali 'Imran 3:65]]
+  - Bentuk ayat: `التَّوْرَاةُ`
+  - Makna pada ayat: Taurat
+  - Fungsi gramatikal: PN – nominative proper noun → Torah ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Torah ; اسم علم مرفوع`
+  - Sumber: [QAC 3:65:9](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A65%3A9%29)
 ## Pertanyaan terbuka
 
 

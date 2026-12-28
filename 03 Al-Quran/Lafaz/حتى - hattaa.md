@@ -83,6 +83,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ما كان الله - 3-179#Teks ayat|Ali 'Imran 3:179]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/الذين قالوا إن - 3-183#Teks ayat|Ali 'Imran 3:183]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/واللاتي يأتين الفاحشة - 4-15#Teks ayat|An-Nisa 4:15]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/لن تنالوا البر - 3-92#Teks ayat|Ali 'Imran 3:92]"
 cssclasses:
   - arabic-note
 ---
@@ -663,6 +664,13 @@ cssclasses:
   - Morfologi QAC: `P – preposition ; حرف جر`
   - Sumber: [QAC 4:15:15](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A15%3A15%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/لن تنالوا البر - 3-92#Teks ayat|Ali 'Imran 3:92]]
+  - Bentuk ayat: `حَتَّىٰ`
+  - Makna pada ayat: sehingga (sebelum)
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 3:92:4](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A92%3A4%29)
 ## Pertanyaan terbuka
 
 ## Tautan

@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/ولا يملك الذين - 43-86#Teks ayat|Az-Zukhruf 43:86]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/حتى إذا ما - 41-20#Teks ayat|Fussilat 41:20]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/قال هي راودتني - 12-26#Teks ayat|Yusuf 12:26]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/شهد الله أنه - 3-18#Teks ayat|Ali 'Imran 3:18]"
 cssclasses:
   - arabic-note
 ---
@@ -66,6 +67,13 @@ cssclasses:
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
   - Sumber: [QAC 12:26:6](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A26%3A6%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/شهد الله أنه - 3-18#Teks ayat|Ali 'Imran 3:18]]
+  - Bentuk ayat: `شَهِدَ`
+  - Makna pada ayat: menyaksikan
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 3:18:1](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A18%3A1%29)
 ## Pertanyaan terbuka
 
 ## Tautan

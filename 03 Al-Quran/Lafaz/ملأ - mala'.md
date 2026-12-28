@@ -34,6 +34,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال الملأ من - 7-60#Teks ayat|Al-A'raf 7:60]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال الملأ الذين - 7-66#Teks ayat|Al-A'raf 7:66]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال الملأ الذين - 7-75#Teks ayat|Al-A'raf 7:75]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين كفروا - 3-91#Teks ayat|Ali 'Imran 3:91]"
 cssclasses:
   - arabic-note
 ---
@@ -302,6 +303,13 @@ cssclasses:
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 7:75:2](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A75%3A2%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين كفروا - 3-91#Teks ayat|Ali 'Imran 3:91]]
+  - Bentuk ayat: `مِّلْءُ`
+  - Makna pada ayat: sepenuhnya
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 3:91:11](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A91%3A11%29)
 ## Pertanyaan terbuka
 
 ## Tautan

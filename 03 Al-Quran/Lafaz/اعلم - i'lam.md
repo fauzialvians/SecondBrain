@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/047 Muhammad/فاعلم أنه لا - 47-19#Teks ayat|Muhammad 47:19]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فإن لم يستجيبوا - 28-50#Teks ayat|Al-Qasas 28:50]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وأن احكم بينهم - 5-49#Teks ayat|Al-Ma'idah 5:49]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال إبراهيم - 2-260#Teks ayat|Al-Baqarah 2:260]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,14 @@ cssclasses:
   - Morfologi QAC: `RSLT – prefixed result particle ; V – 2nd person masculine singular imperative verb ; الفاء واقعة في جواب الشرط ; فعل أمر`
   - Sumber: [QAC 5:49:21](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A49%3A21%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال إبراهيم - 2-260#Teks ayat|Al-Baqarah 2:260]]
+  - Bentuk ayat: `وَاعْلَمْ`
+  - Makna pada ayat: dan ketahuilah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; الواو عاطفة ; فعل أمر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; الواو عاطفة ; فعل أمر`
+  - Sumber: [QAC 2:260:35](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A260%3A35%29)
 ## Pertanyaan terbuka
 
 ## Tautan

@@ -38,6 +38,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يهدي به الله - 5-16#Teks ayat|Al-Ma'idah 5:16]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ولهديناهم صراطا مستقيما - 4-68#Teks ayat|An-Nisa 4:68]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وكيف تكفرون وأنتم - 3-101#Teks ayat|Ali 'Imran 3:101]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن الله ربي - 3-51#Teks ayat|Ali 'Imran 3:51]"
 cssclasses:
   - arabic-note
 ---
@@ -330,6 +331,13 @@ cssclasses:
   - Morfologi QAC: `ADJ – genitive masculine indefinite (form X) active participle ; صفة مجرورة`
   - Sumber: [QAC 3:101:17](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A101%3A17%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن الله ربي - 3-51#Teks ayat|Ali 'Imran 3:51]]
+  - Bentuk ayat: `مُّسْتَقِيمٌ`
+  - Makna pada ayat: yang lurus
+  - Fungsi gramatikal: ADJ – nominative masculine indefinite (form X) active participle ; صفة مرفوعة
+  - Morfologi QAC: `ADJ – nominative masculine indefinite (form X) active participle ; صفة مرفوعة`
+  - Sumber: [QAC 3:51:8](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A51%3A8%29)
 ## Pertanyaan terbuka
 
 

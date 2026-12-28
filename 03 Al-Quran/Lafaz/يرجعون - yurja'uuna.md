@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/ألا إن لله - 24-64#Teks ayat|An-Nur 24:64]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/إنا نحن نرث - 19-40#Teks ayat|Maryam 19:40]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/إنما يستجيب الذين - 6-36#Teks ayat|Al-An'am 6:36]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/أفغير دين الله - 3-83#Teks ayat|Ali 'Imran 3:83]"
 cssclasses:
   - arabic-note
 ---
@@ -77,6 +78,13 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
   - Sumber: [QAC 6:36:10](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A36%3A10%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/أفغير دين الله - 3-83#Teks ayat|Ali 'Imran 3:83]]
+  - Bentuk ayat: `يُرْجَعُونَ`
+  - Makna pada ayat: mereka dikembalikan
+  - Fungsi gramatikal: V – 3rd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل
+  - Morfologi QAC: `V – 3rd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
+  - Sumber: [QAC 3:83:14](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A83%3A14%29)
 ## Pertanyaan terbuka
 
 ## Tautan

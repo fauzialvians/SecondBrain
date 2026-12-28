@@ -9,6 +9,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/019 Maryam/ذكر رحمت ربك - 19-2#Teks ayat|Maryam 19:2]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/يا زكريا إنا نبشرك - 19-7#Teks ayat|Maryam 19:7]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وزكريا ويحيى وعيسى - 6-85#Teks ayat|Al-An'am 6:85]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/فتقبلها ربها بقبول - 3-37#Teks ayat|Ali 'Imran 3:37]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/هنالك دعا زكريا - 3-38#Teks ayat|Ali 'Imran 3:38]"
 cssclasses:
   - arabic-note
 ---
@@ -67,6 +69,27 @@ cssclasses:
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – accusative proper noun → Zechariah ; الواو عاطفة ; اسم علم منصوب`
   - Sumber: [QAC 6:85:1](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A85%3A1%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فتقبلها ربها بقبول - 3-37#Teks ayat|Ali 'Imran 3:37]]
+  - Bentuk ayat: `زَكَرِيَّا ۖ`
+  - Makna pada ayat: Zakaria
+  - Fungsi gramatikal: PN – accusative proper noun → Zechariah ; اسم علم منصوب
+  - Morfologi QAC: `PN – accusative proper noun → Zechariah ; اسم علم منصوب`
+  - Sumber: [QAC 3:37:9](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A37%3A9%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فتقبلها ربها بقبول - 3-37#Teks ayat|Ali 'Imran 3:37]]
+  - Bentuk ayat: `زَكَرِيَّا`
+  - Makna pada ayat: Zakaria
+  - Fungsi gramatikal: PN – nominative proper noun → Zechariah ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Zechariah ; اسم علم مرفوع`
+  - Sumber: [QAC 3:37:13](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A37%3A13%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/هنالك دعا زكريا - 3-38#Teks ayat|Ali 'Imran 3:38]]
+  - Bentuk ayat: `زَكَرِيَّا`
+  - Makna pada ayat: Zakaria
+  - Fungsi gramatikal: PN – nominative proper noun → Zechariah ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → Zechariah ; اسم علم مرفوع`
+  - Sumber: [QAC 3:38:3](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A38%3A3%29)
 ## Pertanyaan terbuka
 
 ## Tautan

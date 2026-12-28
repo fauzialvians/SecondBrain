@@ -350,6 +350,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/فاستجاب لهم ربهم - 3-195#Teks ayat|Ali 'Imran 3:195]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/وآتوا النساء صدقاتهن - 4-4#Teks ayat|An-Nisa 4:4]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/واللذان يأتيانها منكم - 4-16#Teks ayat|An-Nisa 4:16]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن تبدوا الصدقات - 2-271#Teks ayat|Al-Baqarah 2:271]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/لا يكلف الله - 2-286#Teks ayat|Al-Baqarah 2:286]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين كفروا - 3-10#Teks ayat|Ali 'Imran 3:10]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/خالدين فيها لا - 3-88#Teks ayat|Ali 'Imran 3:88]"
 cssclasses:
   - arabic-note
 ---
@@ -3406,6 +3410,38 @@ cssclasses:
   - Morfologi QAC: `P – preposition ; PRON – 3rd person dual object pronoun ; جار ومجرور`
   - Sumber: [QAC 4:16:9](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A16%3A9%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إن تبدوا الصدقات - 2-271#Teks ayat|Al-Baqarah 2:271]]
+  - Bentuk ayat: `عَنكُم`
+  - Makna pada ayat: dari kalian
+  - Fungsi gramatikal: P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `كُم` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:271:14](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A271%3A14%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/لا يكلف الله - 2-286#Teks ayat|Al-Baqarah 2:286]]
+  - Bentuk ayat: `عَنَّا`
+  - Makna pada ayat: dari kami
+  - Fungsi gramatikal: P – preposition ; PRON – 1st person plural object pronoun ; جار ومجرور
+  - Imbuhan: `ا` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 1st person plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:286:40](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A286%3A40%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين كفروا - 3-10#Teks ayat|Ali 'Imran 3:10]]
+  - Bentuk ayat: `عَنْهُمْ`
+  - Makna pada ayat: dari mereka
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `هُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 3:10:6](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A10%3A6%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/خالدين فيها لا - 3-88#Teks ayat|Ali 'Imran 3:88]]
+  - Bentuk ayat: `عَنْهُمُ`
+  - Makna pada ayat: dari mereka
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `هُمُ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 3:88:5](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A88%3A5%29)
 ## Pertanyaan terbuka
 
 ## Tautan

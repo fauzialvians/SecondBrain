@@ -27,6 +27,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-59#Teks ayat|An-Nisa 4:59]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-136#Teks ayat|An-Nisa 4:136]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/يؤمنون بالله واليوم - 3-114#Teks ayat|Ali 'Imran 3:114]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-264#Teks ayat|Al-Baqarah 2:264]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/وقالت طائفة من - 3-72#Teks ayat|Ali 'Imran 3:72]"
 cssclasses:
   - arabic-note
 ---
@@ -232,6 +234,21 @@ cssclasses:
   - Morfologi QAC: `ADJ – genitive masculine singular adjective ; صفة مجرورة`
   - Sumber: [QAC 3:114:4](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A114%3A4%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-264#Teks ayat|Al-Baqarah 2:264]]
+  - Bentuk ayat: `الْآخِرِ ۖ`
+  - Makna pada ayat: akhirat
+  - Fungsi gramatikal: ADJ – genitive masculine singular adjective ; صفة مجرورة
+  - Morfologi QAC: `ADJ – genitive masculine singular adjective ; صفة مجرورة`
+  - Sumber: [QAC 2:264:18](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A264%3A18%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وقالت طائفة من - 3-72#Teks ayat|Ali 'Imran 3:72]]
+  - Bentuk ayat: `آخِرَهُ`
+  - Makna pada ayat: pada akhirnya
+  - Fungsi gramatikal: T – accusative masculine singular time adverb ; PRON – 3rd person masculine singular possessive pronoun ; ظرف زمان منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `T – accusative masculine singular time adverb ; PRON – 3rd person masculine singular possessive pronoun ; ظرف زمان منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 3:72:15](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A72%3A15%29)
 ## Pertanyaan terbuka
 
 

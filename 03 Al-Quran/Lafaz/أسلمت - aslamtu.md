@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "aku berserah diri"
 occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/قيل لها ادخلي - 27-44#Teks ayat|An-Naml 27:44]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/فإن حاجوك فقل - 3-20#Teks ayat|Ali 'Imran 3:20]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,13 @@ cssclasses:
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person singular (form IV) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 27:44:23](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A44%3A23%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فإن حاجوك فقل - 3-20#Teks ayat|Ali 'Imran 3:20]]
+  - Bentuk ayat: `أَسْلَمْتُ`
+  - Makna pada ayat: aku menyerahkan
+  - Fungsi gramatikal: V – 1st person singular (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 1st person singular (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 3:20:4](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A20%3A4%29)
 ## Pertanyaan terbuka
 
 ## Tautan

@@ -11,6 +11,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/إن الله يدخل - 22-23#Teks ayat|Al-Hajj 22:23]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/أولئك لهم جنات - 18-31#Teks ayat|Al-Kahf 18:31]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-34#Teks ayat|At-Tawbah 9:34]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/زين للناس حب - 3-14#Teks ayat|Ali 'Imran 3:14]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين كفروا - 3-91#Teks ayat|Ali 'Imran 3:91]"
 cssclasses:
   - arabic-note
 ---
@@ -86,6 +88,20 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine noun → Gold ; اسم منصوب`
   - Sumber: [QAC 9:34:19](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A34%3A19%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/زين للناس حب - 3-14#Teks ayat|Ali 'Imran 3:14]]
+  - Bentuk ayat: `الذَّهَبِ`
+  - Makna pada ayat: emas
+  - Fungsi gramatikal: N – genitive masculine noun → Gold ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun → Gold ; اسم مجرور`
+  - Sumber: [QAC 3:14:11](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A14%3A11%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين كفروا - 3-91#Teks ayat|Ali 'Imran 3:91]]
+  - Bentuk ayat: `ذَهَبًا`
+  - Makna pada ayat: emas
+  - Fungsi gramatikal: N – accusative masculine indefinite noun → Gold ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine indefinite noun → Gold ; اسم منصوب`
+  - Sumber: [QAC 3:91:13](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A91%3A13%29)
 ## Pertanyaan terbuka
 
 ## Tautan

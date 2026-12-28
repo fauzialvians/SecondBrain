@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "mintalah kesaksian"
 occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/واللاتي يأتين الفاحشة - 4-15#Teks ayat|An-Nisa 4:15]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-282#Teks ayat|Al-Baqarah 2:282]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Morfologi QAC: `SUP – prefixed supplemental particle ; V – 2nd person masculine plural (form X) imperative verb ; PRON – subject pronoun ; الفاء زائدة ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 4:15:6](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A15%3A6%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-282#Teks ayat|Al-Baqarah 2:282]]
+  - Bentuk ayat: `وَاسْتَشْهِدُوا`
+  - Makna pada ayat: dan persaksikanlah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form X) imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form X) imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:282:52](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A282%3A52%29)
 ## Pertanyaan terbuka
 
 ## Tautan

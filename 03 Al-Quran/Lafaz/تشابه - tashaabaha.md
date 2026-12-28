@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "serupa"
 occurrences:
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/قل من رب - 13-16#Teks ayat|Ar-Ra'd 13:16]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/هو الذي أنزل - 3-7#Teks ayat|Ali 'Imran 3:7]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,13 @@ cssclasses:
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular (form VI) perfect verb ; الفاء استئنافية ; فعل ماض`
   - Sumber: [QAC 13:16:35](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A16%3A35%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/هو الذي أنزل - 3-7#Teks ayat|Ali 'Imran 3:7]]
+  - Bentuk ayat: `تَشَابَهَ`
+  - Makna pada ayat: mutasyabihat
+  - Fungsi gramatikal: V – 3rd person masculine singular (form VI) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form VI) perfect verb ; فعل ماض`
+  - Sumber: [QAC 3:7:21](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A7%3A21%29)
 ## Pertanyaan terbuka
 
 ## Tautan

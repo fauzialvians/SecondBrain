@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/073 Al-Muzzammil/إن ناشئة الليل - 73-6#Teks ayat|Al-Muzzammil 73:6]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/إن هذا القرآن - 17-9#Teks ayat|Al-Isra 17:9]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/من الذين هادوا - 4-46#Teks ayat|An-Nisa 4:46]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-282#Teks ayat|Al-Baqarah 2:282]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,14 @@ cssclasses:
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine singular noun ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 4:46:30](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A46%3A30%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-282#Teks ayat|Al-Baqarah 2:282]]
+  - Bentuk ayat: `وَأَقْوَمُ`
+  - Makna pada ayat: dan lebih menguatkan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine singular noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine singular noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 2:282:91](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A282%3A91%29)
 ## Pertanyaan terbuka
 
 ## Tautan

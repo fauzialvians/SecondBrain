@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/082 Al-Infitar/يا أيها الإنسان ما - 82-6#Teks ayat|Al-Infitar 82:6]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/ينادونهم ألم نكن - 57-14#Teks ayat|Al-Hadid 57:14]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/إذ يقول المنافقون - 8-49#Teks ayat|Al-Anfal 8:49]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ذلك بأنهم قالوا - 3-24#Teks ayat|Ali 'Imran 3:24]"
 cssclasses:
   - arabic-note
 ---
@@ -61,6 +62,14 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 8:49:8](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A49%3A8%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ذلك بأنهم قالوا - 3-24#Teks ayat|Ali 'Imran 3:24]]
+  - Bentuk ayat: `وَغَرَّهُمْ`
+  - Makna pada ayat: dan memperdayakan mereka
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; الواو استئنافية ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; الواو استئنافية ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 3:24:10](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A24%3A10%29)
 ## Pertanyaan terbuka
 
 ## Tautan

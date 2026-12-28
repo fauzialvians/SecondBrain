@@ -74,6 +74,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/أوعجبتم أن جاءكم - 7-63#Teks ayat|Al-A'raf 7:63]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/أوعجبتم أن جاءكم - 7-69#Teks ayat|Al-A'raf 7:69]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إنما يريد الشيطان - 5-91#Teks ayat|Al-Ma'idah 5:91]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ذلك نتلوه عليك - 3-58#Teks ayat|Ali 'Imran 3:58]"
 cssclasses:
   - arabic-note
 ---
@@ -687,6 +688,14 @@ cssclasses:
   - Morfologi QAC: `N – genitive masculine verbal noun ; اسم مجرور`
   - Sumber: [QAC 5:91:14](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A91%3A14%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ذلك نتلوه عليك - 3-58#Teks ayat|Ali 'Imran 3:58]]
+  - Bentuk ayat: `وَالذِّكْرِ`
+  - Makna pada ayat: dan Adz Dzikir/Al Quran
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine verbal noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine verbal noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 3:58:6](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A58%3A6%29)
 ## Pertanyaan terbuka
 
 ## Tautan

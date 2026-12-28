@@ -12,6 +12,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال هذا فراق - 18-78#Teks ayat|Al-Kahf 18:78]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/وقال الذي نجا - 12-45#Teks ayat|Yusuf 12:45]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قل هل أنبئكم - 5-60#Teks ayat|Al-Ma'idah 5:60]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/قل أؤنبئكم بخير - 3-15#Teks ayat|Ali 'Imran 3:15]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ورسولا إلى بني - 3-49#Teks ayat|Ali 'Imran 3:49]"
 cssclasses:
   - arabic-note
 ---
@@ -102,6 +104,22 @@ cssclasses:
   - Morfologi QAC: `V – 1st person singular (form II) imperfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 5:60:3](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A60%3A3%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قل أؤنبئكم بخير - 3-15#Teks ayat|Ali 'Imran 3:15]]
+  - Bentuk ayat: `أَؤُنَبِّئُكُم`
+  - Makna pada ayat: maukah aku beritakan kepadamu
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; V – 1st person singular (form II) imperfect verb ; PRON – 2nd person masculine plural object pronoun ; الهمزة همزة استفهام ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `أَ` (imbuhan prefiks), `كُم` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; V – 1st person singular (form II) imperfect verb ; PRON – 2nd person masculine plural object pronoun ; الهمزة همزة استفهام ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 3:15:2](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A15%3A2%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ورسولا إلى بني - 3-49#Teks ayat|Ali 'Imran 3:49]]
+  - Bentuk ayat: `وَأُنَبِّئُكُم`
+  - Makna pada ayat: dan aku kabarkan kepadamu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person singular (form II) imperfect verb ; PRON – 2nd person masculine plural object pronoun ; الواو عاطفة ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `كُم` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person singular (form II) imperfect verb ; PRON – 2nd person masculine plural object pronoun ; الواو عاطفة ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 3:49:31](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A49%3A31%29)
 ## Pertanyaan terbuka
 
 ## Tautan

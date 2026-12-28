@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وذر الذين اتخذوا - 6-70#Teks ayat|Al-An'am 6:70]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/إن الذين يكفرون - 4-150#Teks ayat|An-Nisa 4:150]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ضربت عليهم الذلة - 3-112#Teks ayat|Ali 'Imran 3:112]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين يكفرون - 3-21#Teks ayat|Ali 'Imran 3:21]"
 cssclasses:
   - arabic-note
 ---
@@ -131,6 +132,13 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 3:112:24](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A112%3A24%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين يكفرون - 3-21#Teks ayat|Ali 'Imran 3:21]]
+  - Bentuk ayat: `يَكْفُرُونَ`
+  - Makna pada ayat: (mereka) kafir
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 3:21:3](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A21%3A3%29)
 ## Pertanyaan terbuka
 
 ## Tautan

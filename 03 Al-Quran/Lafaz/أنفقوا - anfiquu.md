@@ -11,6 +11,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/آمنوا بالله ورسوله - 57-7#Teks ayat|Al-Hadid 57:7]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/وإذا قيل لهم - 36-47#Teks ayat|Ya-Sin 36:47]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/قل أنفقوا طوعا - 9-53#Teks ayat|At-Tawbah 9:53]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-254#Teks ayat|Al-Baqarah 2:254]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-267#Teks ayat|Al-Baqarah 2:267]"
 cssclasses:
   - arabic-note
 ---
@@ -87,6 +89,20 @@ cssclasses:
   - Morfologi QAC: `V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 9:53:2](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A53%3A2%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-254#Teks ayat|Al-Baqarah 2:254]]
+  - Bentuk ayat: `أَنفِقُوا`
+  - Makna pada ayat: belanjakanlah
+  - Fungsi gramatikal: V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:254:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A254%3A4%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-267#Teks ayat|Al-Baqarah 2:267]]
+  - Bentuk ayat: `أَنفِقُوا`
+  - Makna pada ayat: nafkahkanlah
+  - Fungsi gramatikal: V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:267:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A267%3A4%29)
 ## Pertanyaan terbuka
 
 ## Tautan

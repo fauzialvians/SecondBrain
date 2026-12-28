@@ -40,6 +40,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال الذين استكبروا - 7-76#Teks ayat|Al-A'raf 7:76]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/أولئك هم الكافرون - 4-151#Teks ayat|An-Nisa 4:151]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إنا أنزلنا التوراة - 5-44#Teks ayat|Al-Ma'idah 5:44]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-254#Teks ayat|Al-Baqarah 2:254]"
 cssclasses:
   - arabic-note
 ---
@@ -333,6 +334,14 @@ cssclasses:
   - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
   - Sumber: [QAC 5:44:41](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A44%3A41%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-254#Teks ayat|Al-Baqarah 2:254]]
+  - Bentuk ayat: `وَالْكَافِرُونَ`
+  - Makna pada ayat: dan orang-orang kafir
+  - Fungsi gramatikal: REM – prefixed resumption particle ; N – nominative masculine plural active participle ; الواو استئنافية ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; N – nominative masculine plural active participle ; الواو استئنافية ; اسم مرفوع`
+  - Sumber: [QAC 2:254:19](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A254%3A19%29)
 ## Pertanyaan terbuka
 
 ## Tautan

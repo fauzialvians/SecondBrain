@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/سماعون للكذب أكالون - 5-42#Teks ayat|Al-Ma'idah 5:42]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وأنزلنا إليك الكتاب - 5-48#Teks ayat|Al-Ma'idah 5:48]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وأن احكم بينهم - 5-49#Teks ayat|Al-Ma'idah 5:49]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/إذ قال الله - 3-55#Teks ayat|Ali 'Imran 3:55]"
 cssclasses:
   - arabic-note
 ---
@@ -92,6 +93,14 @@ cssclasses:
   - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
   - Sumber: [QAC 5:49:2](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A49%3A2%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إذ قال الله - 3-55#Teks ayat|Ali 'Imran 3:55]]
+  - Bentuk ayat: `فَأَحْكُمُ`
+  - Makna pada ayat: maka Aku memutuskan
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 1st person singular imperfect verb ; الفاء عاطفة ; فعل مضارع
+  - Imbuhan: `فَ` (partikel fa prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 1st person singular imperfect verb ; الفاء عاطفة ; فعل مضارع`
+  - Sumber: [QAC 3:55:25](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A55%3A25%29)
 ## Pertanyaan terbuka
 
 ## Tautan

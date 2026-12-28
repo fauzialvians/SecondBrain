@@ -83,6 +83,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/واتقوا النار التي - 3-131#Teks ayat|Ali 'Imran 3:131]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وليمحص الله الذين - 3-141#Teks ayat|Ali 'Imran 3:141]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وما كان قولهم - 3-147#Teks ayat|Ali 'Imran 3:147]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-264#Teks ayat|Al-Baqarah 2:264]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/لا يكلف الله - 2-286#Teks ayat|Al-Baqarah 2:286]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/لا يتخذ المؤمنون - 3-28#Teks ayat|Ali 'Imran 3:28]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/قل أطيعوا الله - 3-32#Teks ayat|Ali 'Imran 3:32]"
 cssclasses:
   - arabic-note
 ---
@@ -743,6 +747,34 @@ cssclasses:
   - Morfologi QAC: `ADJ – genitive masculine plural active participle ; صفة مجرورة`
   - Sumber: [QAC 3:147:19](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A147%3A19%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-264#Teks ayat|Al-Baqarah 2:264]]
+  - Bentuk ayat: `الْكَافِرِينَ`
+  - Makna pada ayat: orang-orang kafir
+  - Fungsi gramatikal: ADJ – accusative masculine plural active participle ; صفة منصوبة
+  - Morfologi QAC: `ADJ – accusative masculine plural active participle ; صفة منصوبة`
+  - Sumber: [QAC 2:264:38](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A264%3A38%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/لا يكلف الله - 2-286#Teks ayat|Al-Baqarah 2:286]]
+  - Bentuk ayat: `الْكَافِرِينَ`
+  - Makna pada ayat: orang-orang kafir
+  - Fungsi gramatikal: ADJ – genitive masculine plural active participle ; صفة مجرورة
+  - Morfologi QAC: `ADJ – genitive masculine plural active participle ; صفة مجرورة`
+  - Sumber: [QAC 2:286:49](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A286%3A49%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/لا يتخذ المؤمنون - 3-28#Teks ayat|Ali 'Imran 3:28]]
+  - Bentuk ayat: `الْكَافِرِينَ`
+  - Makna pada ayat: orang-orang kafir
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 3:28:4](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A28%3A4%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قل أطيعوا الله - 3-32#Teks ayat|Ali 'Imran 3:32]]
+  - Bentuk ayat: `الْكَافِرِينَ`
+  - Makna pada ayat: orang-orang kafir
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 3:32:11](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A32%3A11%29)
 ## Pertanyaan terbuka
 
 ## Tautan

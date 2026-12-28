@@ -19,6 +19,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/وتوكل على الحي - 25-58#Teks ayat|Al-Furqan 25:58]]"
   - "[[03 Al-Quran/Ayat/020 Taha/فاصبر على ما - 20-130#Teks ayat|Taha 20:130]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/فسبح بحمد ربك - 15-98#Teks ayat|Al-Hijr 15:98]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/قال رب اجعل - 3-41#Teks ayat|Ali 'Imran 3:41]"
 cssclasses:
   - arabic-note
 ---
@@ -170,6 +171,14 @@ cssclasses:
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular (form II) imperative verb ; الفاء استئنافية ; فعل أمر`
   - Sumber: [QAC 15:98:1](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A98%3A1%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قال رب اجعل - 3-41#Teks ayat|Ali 'Imran 3:41]]
+  - Bentuk ayat: `وَسَبِّحْ`
+  - Makna pada ayat: dan bertasbihlah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form II) imperative verb ; الواو عاطفة ; فعل أمر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form II) imperative verb ; الواو عاطفة ; فعل أمر`
+  - Sumber: [QAC 3:41:18](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A41%3A18%29)
 ## Pertanyaan terbuka
 
 ## Tautan

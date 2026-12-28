@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/014 Ibrahim/قل لعبادي الذين - 14-31#Teks ayat|Ibrahim 14:31]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/ألم يعلموا أن - 9-78#Teks ayat|At-Tawbah 9:78]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو الله في - 6-3#Teks ayat|Al-An'am 6:3]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الذين ينفقون أموالهم - 2-274#Teks ayat|Al-Baqarah 2:274]"
 cssclasses:
   - arabic-note
 ---
@@ -116,6 +117,13 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 6:3:8](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A3%3A8%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الذين ينفقون أموالهم - 2-274#Teks ayat|Al-Baqarah 2:274]]
+  - Bentuk ayat: `سِرًّا`
+  - Makna pada ayat: (secara) sembunyi
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 2:274:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A274%3A6%29)
 ## Pertanyaan terbuka
 
 ## Tautan

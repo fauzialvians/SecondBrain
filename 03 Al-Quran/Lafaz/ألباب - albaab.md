@@ -17,6 +17,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/014 Ibrahim/هذا بلاغ للناس - 14-52#Teks ayat|Ibrahim 14:52]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قل لا يستوي - 5-100#Teks ayat|Al-Ma'idah 5:100]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/إن في خلق - 3-190#Teks ayat|Ali 'Imran 3:190]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يؤتي الحكمة من - 2-269#Teks ayat|Al-Baqarah 2:269]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/هو الذي أنزل - 3-7#Teks ayat|Ali 'Imran 3:7]"
 cssclasses:
   - arabic-note
 ---
@@ -141,6 +143,20 @@ cssclasses:
   - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
   - Sumber: [QAC 3:190:11](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A190%3A11%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يؤتي الحكمة من - 2-269#Teks ayat|Al-Baqarah 2:269]]
+  - Bentuk ayat: `الْأَلْبَابِ`
+  - Makna pada ayat: berpengetahuan/berilmu
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 2:269:16](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A269%3A16%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/هو الذي أنزل - 3-7#Teks ayat|Ali 'Imran 3:7]]
+  - Bentuk ayat: `الْأَلْبَابِ`
+  - Makna pada ayat: orang-orang yang berpengetahuan
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 3:7:46](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A7%3A46%29)
 ## Pertanyaan terbuka
 
 

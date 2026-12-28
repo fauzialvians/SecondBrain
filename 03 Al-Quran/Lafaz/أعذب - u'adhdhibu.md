@@ -7,6 +7,7 @@ meaning: "aku menyiksa"
 occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/لأعذبنه عذابا شديدا - 27-21#Teks ayat|An-Naml 27:21]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قال الله إني - 5-115#Teks ayat|Al-Ma'idah 5:115]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/فأما الذين كفروا - 3-56#Teks ayat|Ali 'Imran 3:56]"
 cssclasses:
   - arabic-note
 ---
@@ -62,6 +63,14 @@ cssclasses:
   - Morfologi QAC: `V – 1st person singular (form II) imperfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل مضارع والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 5:115:14](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A115%3A14%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فأما الذين كفروا - 3-56#Teks ayat|Ali 'Imran 3:56]]
+  - Bentuk ayat: `فَأُعَذِّبُهُمْ`
+  - Makna pada ayat: maka akan Aku siksa mereka
+  - Fungsi gramatikal: RSLT – prefixed result particle ; V – 1st person singular (form II) imperfect verb ; PRON – 3rd person masculine plural object pronoun ; الفاء واقعة في جواب الشرط ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (partikel fa prefiks), `هُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `RSLT – prefixed result particle ; V – 1st person singular (form II) imperfect verb ; PRON – 3rd person masculine plural object pronoun ; الفاء واقعة في جواب الشرط ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 3:56:4](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A56%3A4%29)
 ## Pertanyaan terbuka
 
 ## Tautan

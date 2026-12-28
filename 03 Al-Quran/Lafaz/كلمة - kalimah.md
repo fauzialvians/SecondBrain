@@ -29,6 +29,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وأورثنا القوم الذين - 7-137#Teks ayat|Al-A'raf 7:137]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وتمت كلمت ربك - 6-115#Teks ayat|Al-An'am 6:115]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أهل الكتاب لا - 4-171#Teks ayat|An-Nisa 4:171]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/فنادته الملائكة وهو - 3-39#Teks ayat|Ali 'Imran 3:39]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/إذ قالت الملائكة - 3-45#Teks ayat|Ali 'Imran 3:45]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/قل يا أهل الكتاب - 3-64#Teks ayat|Ali 'Imran 3:64]"
 cssclasses:
   - arabic-note
 ---
@@ -246,6 +249,29 @@ cssclasses:
   - Morfologi QAC: `REM – prefixed resumption particle ; N – nominative feminine noun ; PRON – 3rd person masculine singular possessive pronoun ; الواو استئنافية ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 4:171:20](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A171%3A20%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فنادته الملائكة وهو - 3-39#Teks ayat|Ali 'Imran 3:39]]
+  - Bentuk ayat: `بِكَلِمَةٍ`
+  - Makna pada ayat: dengan kalimat
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine indefinite noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 3:39:13](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A39%3A13%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إذ قالت الملائكة - 3-45#Teks ayat|Ali 'Imran 3:45]]
+  - Bentuk ayat: `بِكَلِمَةٍ`
+  - Makna pada ayat: dengan kalimat
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine indefinite noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 3:45:8](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A45%3A8%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قل يا أهل الكتاب - 3-64#Teks ayat|Ali 'Imran 3:64]]
+  - Bentuk ayat: `كَلِمَةٍ`
+  - Makna pada ayat: satu kalimat
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 3:64:6](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A64%3A6%29)
 ## Pertanyaan terbuka
 
 ## Tautan

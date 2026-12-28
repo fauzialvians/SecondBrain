@@ -350,6 +350,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/وابتلوا اليتامى حتى - 4-6#Teks ayat|An-Nisa 4:6]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/وإذا حضر القسمة - 4-8#Teks ayat|An-Nisa 4:8]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/وليست التوبة للذين - 4-18#Teks ayat|An-Nisa 4:18]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-282#Teks ayat|Al-Baqarah 2:282]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/فكيف إذا جمعناهم - 3-25#Teks ayat|Ali 'Imran 3:25]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/قالت رب أنى - 3-47#Teks ayat|Ali 'Imran 3:47]"
 cssclasses:
   - arabic-note
 ---
@@ -3180,6 +3183,41 @@ cssclasses:
   - Morfologi QAC: `T – time adverb ; ظرف زمان`
   - Sumber: [QAC 4:18:7](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A18%3A7%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-282#Teks ayat|Al-Baqarah 2:282]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: apabila
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 2:282:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A282%3A4%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-282#Teks ayat|Al-Baqarah 2:282]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: apabila
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 2:282:75](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A282%3A75%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-282#Teks ayat|Al-Baqarah 2:282]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: apabila
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 2:282:109](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A282%3A109%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فكيف إذا جمعناهم - 3-25#Teks ayat|Ali 'Imran 3:25]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: apabila
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 3:25:2](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A25%3A2%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قالت رب أنى - 3-47#Teks ayat|Ali 'Imran 3:47]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: apabila
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 3:47:16](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A47%3A16%29)
 ## Pertanyaan terbuka
 
 ## Tautan

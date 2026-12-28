@@ -19,6 +19,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/الله يعلم ما - 13-8#Teks ayat|Ar-Ra'd 13:8]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن يعمل من - 4-124#Teks ayat|An-Nisa 4:124]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/فاستجاب لهم ربهم - 3-195#Teks ayat|Ali 'Imran 3:195]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/فلما وضعتها قالت - 3-36#Teks ayat|Ali 'Imran 3:36]"
 cssclasses:
   - arabic-note
 ---
@@ -152,6 +153,21 @@ cssclasses:
   - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
   - Sumber: [QAC 3:195:13](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A195%3A13%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فلما وضعتها قالت - 3-36#Teks ayat|Ali 'Imran 3:36]]
+  - Bentuk ayat: `أُنثَىٰ`
+  - Makna pada ayat: seorang anak perempuan
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 3:36:7](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A36%3A7%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فلما وضعتها قالت - 3-36#Teks ayat|Ali 'Imran 3:36]]
+  - Bentuk ayat: `كَالْأُنثَىٰ ۖ`
+  - Makna pada ayat: seperti anak perempuan
+  - Fungsi gramatikal: P – prefixed preposition ka ; N – genitive feminine noun ; جار ومجرور
+  - Imbuhan: `كَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition ka ; N – genitive feminine noun ; جار ومجرور`
+  - Sumber: [QAC 3:36:14](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A36%3A14%29)
 ## Pertanyaan terbuka
 
 ## Tautan

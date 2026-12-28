@@ -91,6 +91,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وما جعله الله - 3-126#Teks ayat|Ali 'Imran 3:126]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يوصيكم الله في - 4-11#Teks ayat|An-Nisa 4:11]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/إنما التوبة على - 4-17#Teks ayat|An-Nisa 4:17]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال إبراهيم - 2-260#Teks ayat|Al-Baqarah 2:260]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/هو الذي يصوركم - 3-6#Teks ayat|Ali 'Imran 3:6]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/شهد الله أنه - 3-18#Teks ayat|Ali 'Imran 3:18]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ذلك نتلوه عليك - 3-58#Teks ayat|Ali 'Imran 3:58]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن هذا لهو - 3-62#Teks ayat|Ali 'Imran 3:62]"
 cssclasses:
   - arabic-note
 ---
@@ -807,6 +812,41 @@ cssclasses:
   - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
   - Sumber: [QAC 4:17:20](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A17%3A20%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال إبراهيم - 2-260#Teks ayat|Al-Baqarah 2:260]]
+  - Bentuk ayat: `حَكِيمٌ`
+  - Makna pada ayat: Maha Bijaksana
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 2:260:39](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A260%3A39%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/هو الذي يصوركم - 3-6#Teks ayat|Ali 'Imran 3:6]]
+  - Bentuk ayat: `الْحَكِيمُ`
+  - Makna pada ayat: Maha Bijaksana
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 3:6:13](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A6%3A13%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/شهد الله أنه - 3-18#Teks ayat|Ali 'Imran 3:18]]
+  - Bentuk ayat: `الْحَكِيمُ`
+  - Makna pada ayat: Maha Bijaksana
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 3:18:18](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A18%3A18%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ذلك نتلوه عليك - 3-58#Teks ayat|Ali 'Imran 3:58]]
+  - Bentuk ayat: `الْحَكِيمِ`
+  - Makna pada ayat: yang penuh hikmah
+  - Fungsi gramatikal: ADJ – genitive masculine singular adjective ; صفة مجرورة
+  - Morfologi QAC: `ADJ – genitive masculine singular adjective ; صفة مجرورة`
+  - Sumber: [QAC 3:58:7](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A58%3A7%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن هذا لهو - 3-62#Teks ayat|Ali 'Imran 3:62]]
+  - Bentuk ayat: `الْحَكِيمُ`
+  - Makna pada ayat: Maha Bijaksana
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 3:62:15](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A62%3A15%29)
 ## Pertanyaan terbuka
 
 

@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/إن في ذلك - 23-30#Teks ayat|Al-Mu'minun 23:30]]"
   - "[[03 Al-Quran/Ayat/020 Taha/قالوا إن هذان - 20-63#Teks ayat|Taha 20:63]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/وإن كان أصحاب - 15-78#Teks ayat|Al-Hijr 15:78]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/فإن حاجوك فقل - 3-20#Teks ayat|Ali 'Imran 3:20]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +69,14 @@ cssclasses:
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; CERT – particle of certainty ; الواو عاطفة ; حرف تحقيق`
   - Sumber: [QAC 15:78:1](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A78%3A1%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فإن حاجوك فقل - 3-20#Teks ayat|Ali 'Imran 3:20]]
+  - Bentuk ayat: `وَّإِن`
+  - Makna pada ayat: dan jika
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط
+  - Imbuhan: `وَّ` (imbuhan prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط`
+  - Sumber: [QAC 3:20:19](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A20%3A19%29)
 ## Pertanyaan terbuka
 
 ## Tautan

@@ -936,6 +936,41 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/وليست التوبة للذين - 4-18#Teks ayat|An-Nisa 4:18]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-19#Teks ayat|An-Nisa 4:19]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/حرمت عليكم أمهاتكم - 4-23#Teks ayat|An-Nisa 4:23]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-254#Teks ayat|Al-Baqarah 2:254]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الله لا إله - 2-255#Teks ayat|Al-Baqarah 2:255]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/لا إكراه في - 2-256#Teks ayat|Al-Baqarah 2:256]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تر إلى - 2-258#Teks ayat|Al-Baqarah 2:258]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الذين ينفقون أموالهم - 2-262#Teks ayat|Al-Baqarah 2:262]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-264#Teks ayat|Al-Baqarah 2:264]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/للفقراء الذين أحصروا - 2-273#Teks ayat|Al-Baqarah 2:273]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الذين ينفقون أموالهم - 2-274#Teks ayat|Al-Baqarah 2:274]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الذين يأكلون الربا - 2-275#Teks ayat|Al-Baqarah 2:275]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يمحق الله الربا - 2-276#Teks ayat|Al-Baqarah 2:276]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين آمنوا - 2-277#Teks ayat|Al-Baqarah 2:277]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فإن لم تفعلوا - 2-279#Teks ayat|Al-Baqarah 2:279]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/واتقوا يوما ترجعون - 2-281#Teks ayat|Al-Baqarah 2:281]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-282#Teks ayat|Al-Baqarah 2:282]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/آمن الرسول بما - 2-285#Teks ayat|Al-Baqarah 2:285]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/لا يكلف الله - 2-286#Teks ayat|Al-Baqarah 2:286]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/الله لا إله - 3-2#Teks ayat|Ali 'Imran 3:2]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن الله لا - 3-5#Teks ayat|Ali 'Imran 3:5]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/هو الذي يصوركم - 3-6#Teks ayat|Ali 'Imran 3:6]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ربنا إنك جامع - 3-9#Teks ayat|Ali 'Imran 3:9]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين كفروا - 3-10#Teks ayat|Ali 'Imran 3:10]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/شهد الله أنه - 3-18#Teks ayat|Ali 'Imran 3:18]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/فكيف إذا جمعناهم - 3-25#Teks ayat|Ali 'Imran 3:25]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/قل أطيعوا الله - 3-32#Teks ayat|Ali 'Imran 3:32]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/وأما الذين آمنوا - 3-57#Teks ayat|Ali 'Imran 3:57]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/قل يا أهل الكتاب - 3-64#Teks ayat|Ali 'Imran 3:64]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/يا أهل الكتاب لم - 3-65#Teks ayat|Ali 'Imran 3:65]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ها أنتم هؤلاء حاججتم - 3-66#Teks ayat|Ali 'Imran 3:66]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ما كان إبراهيم - 3-67#Teks ayat|Ali 'Imran 3:67]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ومن أهل الكتاب - 3-75#Teks ayat|Ali 'Imran 3:75]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين يشترون - 3-77#Teks ayat|Ali 'Imran 3:77]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ولا يأمركم أن - 3-80#Teks ayat|Ali 'Imran 3:80]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/قل آمنا بالله - 3-84#Teks ayat|Ali 'Imran 3:84]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/كيف يهدي الله - 3-86#Teks ayat|Ali 'Imran 3:86]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/خالدين فيها لا - 3-88#Teks ayat|Ali 'Imran 3:88]"
 cssclasses:
   - arabic-note
 ---
@@ -9912,6 +9947,482 @@ cssclasses:
   - Morfologi QAC: `RSLT – prefixed result particle ; NEG – negative particle ; الفاء واقعة في جواب الشرط ; نافية تعمل عمل «أن»`
   - Sumber: [QAC 4:23:34](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A23%3A34%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-254#Teks ayat|Al-Baqarah 2:254]]
+  - Bentuk ayat: `لَّا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; نافية بمنزلة «ليس»
+  - Morfologi QAC: `NEG – negative particle ; نافية بمنزلة «ليس»`
+  - Sumber: [QAC 2:254:12](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A254%3A12%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-254#Teks ayat|Al-Baqarah 2:254]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak ada
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; نافية بمنزلة «ليس»
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; نافية بمنزلة «ليس»`
+  - Sumber: [QAC 2:254:15](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A254%3A15%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-254#Teks ayat|Al-Baqarah 2:254]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak ada
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; نافية بمنزلة «ليس»
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; نافية بمنزلة «ليس»`
+  - Sumber: [QAC 2:254:17](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A254%3A17%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الله لا إله - 2-255#Teks ayat|Al-Baqarah 2:255]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; نافية تعمل عمل «أن»
+  - Morfologi QAC: `NEG – negative particle ; نافية تعمل عمل «أن»`
+  - Sumber: [QAC 2:255:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A255%3A2%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الله لا إله - 2-255#Teks ayat|Al-Baqarah 2:255]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 2:255:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A255%3A8%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الله لا إله - 2-255#Teks ayat|Al-Baqarah 2:255]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 2:255:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A255%3A11%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الله لا إله - 2-255#Teks ayat|Al-Baqarah 2:255]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 2:255:33](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A255%3A33%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الله لا إله - 2-255#Teks ayat|Al-Baqarah 2:255]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: REM – prefixed resumption particle ; NEG – negative particle ; الواو استئنافية ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; NEG – negative particle ; الواو استئنافية ; حرف نفي`
+  - Sumber: [QAC 2:255:45](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A255%3A45%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/لا إكراه في - 2-256#Teks ayat|Al-Baqarah 2:256]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak ada
+  - Fungsi gramatikal: NEG – negative particle ; نافية تعمل عمل «أن»
+  - Morfologi QAC: `NEG – negative particle ; نافية تعمل عمل «أن»`
+  - Sumber: [QAC 2:256:1](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A256%3A1%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/لا إكراه في - 2-256#Teks ayat|Al-Baqarah 2:256]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak akan
+  - Fungsi gramatikal: NEG – negative particle ; نافية تعمل عمل «أن»
+  - Morfologi QAC: `NEG – negative particle ; نافية تعمل عمل «أن»`
+  - Sumber: [QAC 2:256:19](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A256%3A19%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تر إلى - 2-258#Teks ayat|Al-Baqarah 2:258]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 2:258:40](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A258%3A40%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الذين ينفقون أموالهم - 2-262#Teks ayat|Al-Baqarah 2:262]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 2:262:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A262%3A8%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الذين ينفقون أموالهم - 2-262#Teks ayat|Al-Baqarah 2:262]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak ada
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 2:262:13](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A262%3A13%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الذين ينفقون أموالهم - 2-262#Teks ayat|Al-Baqarah 2:262]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak ada
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 2:262:19](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A262%3A19%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الذين ينفقون أموالهم - 2-262#Teks ayat|Al-Baqarah 2:262]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 2:262:22](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A262%3A22%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-264#Teks ayat|Al-Baqarah 2:264]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 2:264:14](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A264%3A14%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-264#Teks ayat|Al-Baqarah 2:264]]
+  - Bentuk ayat: `لَّا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 2:264:28](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A264%3A28%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-264#Teks ayat|Al-Baqarah 2:264]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 2:264:35](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A264%3A35%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/للفقراء الذين أحصروا - 2-273#Teks ayat|Al-Baqarah 2:273]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 2:273:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A273%3A7%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/للفقراء الذين أحصروا - 2-273#Teks ayat|Al-Baqarah 2:273]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 2:273:19](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A273%3A19%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الذين ينفقون أموالهم - 2-274#Teks ayat|Al-Baqarah 2:274]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak ada
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 2:274:12](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A274%3A12%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الذين ينفقون أموالهم - 2-274#Teks ayat|Al-Baqarah 2:274]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 2:274:15](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A274%3A15%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الذين يأكلون الربا - 2-275#Teks ayat|Al-Baqarah 2:275]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 2:275:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A275%3A4%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يمحق الله الربا - 2-276#Teks ayat|Al-Baqarah 2:276]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 2:276:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A276%3A7%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين آمنوا - 2-277#Teks ayat|Al-Baqarah 2:277]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak ada
+  - Fungsi gramatikal: REM – prefixed resumption particle ; NEG – negative particle ; الواو استئنافية ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; NEG – negative particle ; الواو استئنافية ; حرف نفي`
+  - Sumber: [QAC 2:277:14](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A277%3A14%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين آمنوا - 2-277#Teks ayat|Al-Baqarah 2:277]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: REM – prefixed resumption particle ; NEG – negative particle ; الواو استئنافية ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; NEG – negative particle ; الواو استئنافية ; حرف نفي`
+  - Sumber: [QAC 2:277:17](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A277%3A17%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فإن لم تفعلوا - 2-279#Teks ayat|Al-Baqarah 2:279]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 2:279:14](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A279%3A14%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/واتقوا يوما ترجعون - 2-281#Teks ayat|Al-Baqarah 2:281]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 2:281:14](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A281%3A14%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-282#Teks ayat|Al-Baqarah 2:282]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 2:282:15](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A282%3A15%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-282#Teks ayat|Al-Baqarah 2:282]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 2:282:44](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A282%3A44%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-282#Teks ayat|Al-Baqarah 2:282]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan jangan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 2:282:72](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A282%3A72%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-282#Teks ayat|Al-Baqarah 2:282]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan jangan
+  - Fungsi gramatikal: REM – prefixed resumption particle ; NEG – negative particle ; الواو استئنافية ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; NEG – negative particle ; الواو استئنافية ; حرف نفي`
+  - Sumber: [QAC 2:282:111](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A282%3A111%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-282#Teks ayat|Al-Baqarah 2:282]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan jangan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 2:282:114](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A282%3A114%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/آمن الرسول بما - 2-285#Teks ayat|Al-Baqarah 2:285]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 2:285:15](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A285%3A15%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/لا يكلف الله - 2-286#Teks ayat|Al-Baqarah 2:286]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 2:286:1](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A286%3A1%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/لا يكلف الله - 2-286#Teks ayat|Al-Baqarah 2:286]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; نافية تعمل عمل «أن»
+  - Morfologi QAC: `NEG – negative particle ; نافية تعمل عمل «أن»`
+  - Sumber: [QAC 2:286:35](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A286%3A35%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/الله لا إله - 3-2#Teks ayat|Ali 'Imran 3:2]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak ada
+  - Fungsi gramatikal: NEG – negative particle ; نافية تعمل عمل «أن»
+  - Morfologi QAC: `NEG – negative particle ; نافية تعمل عمل «أن»`
+  - Sumber: [QAC 3:2:2](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A2%3A2%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن الله لا - 3-5#Teks ayat|Ali 'Imran 3:5]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 3:5:3](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A5%3A3%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن الله لا - 3-5#Teks ayat|Ali 'Imran 3:5]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 3:5:9](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A5%3A9%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/هو الذي يصوركم - 3-6#Teks ayat|Ali 'Imran 3:6]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak ada
+  - Fungsi gramatikal: NEG – negative particle ; نافية تعمل عمل «أن»
+  - Morfologi QAC: `NEG – negative particle ; نافية تعمل عمل «أن»`
+  - Sumber: [QAC 3:6:8](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A6%3A8%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ربنا إنك جامع - 3-9#Teks ayat|Ali 'Imran 3:9]]
+  - Bentuk ayat: `لَّا`
+  - Makna pada ayat: tidak ada
+  - Fungsi gramatikal: NEG – negative particle ; نافية تعمل عمل «أن»
+  - Morfologi QAC: `NEG – negative particle ; نافية تعمل عمل «أن»`
+  - Sumber: [QAC 3:9:6](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A9%3A6%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ربنا إنك جامع - 3-9#Teks ayat|Ali 'Imran 3:9]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 3:9:11](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A9%3A11%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين كفروا - 3-10#Teks ayat|Ali 'Imran 3:10]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 3:10:8](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A10%3A8%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/شهد الله أنه - 3-18#Teks ayat|Ali 'Imran 3:18]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak ada
+  - Fungsi gramatikal: NEG – negative particle ; نافية تعمل عمل «أن»
+  - Morfologi QAC: `NEG – negative particle ; نافية تعمل عمل «أن»`
+  - Sumber: [QAC 3:18:4](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A18%3A4%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/شهد الله أنه - 3-18#Teks ayat|Ali 'Imran 3:18]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak ada
+  - Fungsi gramatikal: NEG – negative particle ; نافية تعمل عمل «أن»
+  - Morfologi QAC: `NEG – negative particle ; نافية تعمل عمل «أن»`
+  - Sumber: [QAC 3:18:13](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A18%3A13%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فكيف إذا جمعناهم - 3-25#Teks ayat|Ali 'Imran 3:25]]
+  - Bentuk ayat: `لَّا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; نافية تعمل عمل «أن»
+  - Morfologi QAC: `NEG – negative particle ; نافية تعمل عمل «أن»`
+  - Sumber: [QAC 3:25:5](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A25%3A5%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فكيف إذا جمعناهم - 3-25#Teks ayat|Ali 'Imran 3:25]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 3:25:14](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A25%3A14%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قل أطيعوا الله - 3-32#Teks ayat|Ali 'Imran 3:32]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 3:32:9](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A32%3A9%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وأما الذين آمنوا - 3-57#Teks ayat|Ali 'Imran 3:57]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 3:57:9](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A57%3A9%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قل يا أهل الكتاب - 3-64#Teks ayat|Ali 'Imran 3:64]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 3:64:14](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A64%3A14%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قل يا أهل الكتاب - 3-64#Teks ayat|Ali 'Imran 3:64]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 3:64:18](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A64%3A18%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/يا أهل الكتاب لم - 3-65#Teks ayat|Ali 'Imran 3:65]]
+  - Bentuk ayat: `أَفَلَا`
+  - Makna pada ayat: apakah tidak
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; NEG – negative particle ; الهمزة همزة استفهام ; الفاء زائدة ; حرف نفي
+  - Imbuhan: `أَ` (imbuhan prefiks), `فَ` (partikel fa prefiks)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; NEG – negative particle ; الهمزة همزة استفهام ; الفاء زائدة ; حرف نفي`
+  - Sumber: [QAC 3:65:14](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A65%3A14%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ها أنتم هؤلاء حاججتم - 3-66#Teks ayat|Ali 'Imran 3:66]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 3:66:18](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A66%3A18%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ما كان إبراهيم - 3-67#Teks ayat|Ali 'Imran 3:67]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan bukan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 3:67:5](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A67%3A5%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ومن أهل الكتاب - 3-75#Teks ayat|Ali 'Imran 3:75]]
+  - Bentuk ayat: `لَّا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 3:75:15](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A75%3A15%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين يشترون - 3-77#Teks ayat|Ali 'Imran 3:77]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; نافية تعمل عمل «أن»
+  - Morfologi QAC: `NEG – negative particle ; نافية تعمل عمل «أن»`
+  - Sumber: [QAC 3:77:10](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A77%3A10%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين يشترون - 3-77#Teks ayat|Ali 'Imran 3:77]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 3:77:15](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A77%3A15%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين يشترون - 3-77#Teks ayat|Ali 'Imran 3:77]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 3:77:18](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A77%3A18%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين يشترون - 3-77#Teks ayat|Ali 'Imran 3:77]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 3:77:23](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A77%3A23%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ولا يأمركم أن - 3-80#Teks ayat|Ali 'Imran 3:80]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 3:80:1](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A80%3A1%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قل آمنا بالله - 3-84#Teks ayat|Ali 'Imran 3:84]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 3:84:22](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A84%3A22%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/كيف يهدي الله - 3-86#Teks ayat|Ali 'Imran 3:86]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 3:86:15](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A86%3A15%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/خالدين فيها لا - 3-88#Teks ayat|Ali 'Imran 3:88]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 3:88:3](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A88%3A3%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/خالدين فيها لا - 3-88#Teks ayat|Ali 'Imran 3:88]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 3:88:7](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A88%3A7%29)
 ## Pertanyaan terbuka
 
 ## Tautan

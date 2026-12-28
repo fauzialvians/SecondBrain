@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال فعلتها إذا - 26-20#Teks ayat|Ash-Shu'ara 26:20]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/واغفر لأبي إنه - 26-86#Teks ayat|Ash-Shu'ara 26:86]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/قال ومن يقنط - 15-56#Teks ayat|Al-Hijr 15:56]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين كفروا - 3-90#Teks ayat|Ali 'Imran 3:90]"
 cssclasses:
   - arabic-note
 ---
@@ -97,6 +98,13 @@ cssclasses:
   - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
   - Sumber: [QAC 15:56:8](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A56%3A8%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين كفروا - 3-90#Teks ayat|Ali 'Imran 3:90]]
+  - Bentuk ayat: `الضَّالُّونَ`
+  - Makna pada ayat: orang-orang yang sesat
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 3:90:14](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A90%3A14%29)
 ## Pertanyaan terbuka
 
 ## Tautan

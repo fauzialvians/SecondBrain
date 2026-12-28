@@ -15,6 +15,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ودوا لو تكفرون - 4-89#Teks ayat|An-Nisa 4:89]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-144#Teks ayat|An-Nisa 4:144]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/يا أيها الذين آمنوا - 3-118#Teks ayat|Ali 'Imran 3:118]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ولا يأمركم أن - 3-80#Teks ayat|Ali 'Imran 3:80]"
 cssclasses:
   - arabic-note
 ---
@@ -131,6 +132,13 @@ cssclasses:
   - Morfologi QAC: `V – 2nd person masculine plural (form VIII) imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 3:118:5](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A118%3A5%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ولا يأمركم أن - 3-80#Teks ayat|Ali 'Imran 3:80]]
+  - Bentuk ayat: `تَتَّخِذُوا`
+  - Makna pada ayat: kamu menjadikan
+  - Fungsi gramatikal: V – 2nd person masculine plural (form VIII) imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 2nd person masculine plural (form VIII) imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 3:80:4](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A80%3A4%29)
 ## Pertanyaan terbuka
 
 

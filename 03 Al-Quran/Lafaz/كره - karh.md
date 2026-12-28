@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/ولله يسجد من - 13-15#Teks ayat|Ar-Ra'd 13:15]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/قل أنفقوا طوعا - 9-53#Teks ayat|At-Tawbah 9:53]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-19#Teks ayat|An-Nisa 4:19]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/أفغير دين الله - 3-83#Teks ayat|Ali 'Imran 3:83]"
 cssclasses:
   - arabic-note
 ---
@@ -69,6 +70,14 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 4:19:10](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A19%3A10%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/أفغير دين الله - 3-83#Teks ayat|Ali 'Imran 3:83]]
+  - Bentuk ayat: `وَكَرْهًا`
+  - Makna pada ayat: dan terpaksa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 3:83:12](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A83%3A12%29)
 ## Pertanyaan terbuka
 
 ## Tautan

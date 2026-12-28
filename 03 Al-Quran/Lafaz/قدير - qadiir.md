@@ -42,6 +42,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/إن يشأ يذهبكم - 4-133#Teks ayat|An-Nisa 4:133]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/أولما أصابتكم مصيبة - 3-165#Teks ayat|Ali 'Imran 3:165]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ولله ملك السماوات - 3-189#Teks ayat|Ali 'Imran 3:189]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أو كالذي مر - 2-259#Teks ayat|Al-Baqarah 2:259]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/لله ما في السماوات - 2-284#Teks ayat|Al-Baqarah 2:284]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/قل اللهم مالك - 3-26#Teks ayat|Ali 'Imran 3:26]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/قل إن تخفوا - 3-29#Teks ayat|Ali 'Imran 3:29]"
 cssclasses:
   - arabic-note
 ---
@@ -367,6 +371,34 @@ cssclasses:
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 3:189:9](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A189%3A9%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أو كالذي مر - 2-259#Teks ayat|Al-Baqarah 2:259]]
+  - Bentuk ayat: `قَدِيرٌ`
+  - Makna pada ayat: Maha Kuasa
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 2:259:67](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A259%3A67%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/لله ما في السماوات - 2-284#Teks ayat|Al-Baqarah 2:284]]
+  - Bentuk ayat: `قَدِيرٌ`
+  - Makna pada ayat: Maha Kuasa
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 2:284:28](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A284%3A28%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قل اللهم مالك - 3-26#Teks ayat|Ali 'Imran 3:26]]
+  - Bentuk ayat: `قَدِيرٌ`
+  - Makna pada ayat: Maha Kuasa
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 3:26:25](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A26%3A25%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قل إن تخفوا - 3-29#Teks ayat|Ali 'Imran 3:29]]
+  - Bentuk ayat: `قَدِيرٌ`
+  - Makna pada ayat: Maha Kuasa
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 3:29:22](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A29%3A22%29)
 ## Pertanyaan terbuka
 
 

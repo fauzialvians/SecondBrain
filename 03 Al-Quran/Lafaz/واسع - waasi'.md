@@ -9,6 +9,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/وأنكحوا الأيامى منكم - 24-32#Teks ayat|An-Nur 24:32]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-54#Teks ayat|Al-Ma'idah 5:54]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/وإن يتفرقا يغن - 4-130#Teks ayat|An-Nisa 4:130]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/مثل الذين ينفقون - 2-261#Teks ayat|Al-Baqarah 2:261]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الشيطان يعدكم الفقر - 2-268#Teks ayat|Al-Baqarah 2:268]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ولا تؤمنوا إلا - 3-73#Teks ayat|Ali 'Imran 3:73]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +71,27 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine indefinite active participle ; اسم منصوب`
   - Sumber: [QAC 4:130:10](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A130%3A10%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/مثل الذين ينفقون - 2-261#Teks ayat|Al-Baqarah 2:261]]
+  - Bentuk ayat: `وَاسِعٌ`
+  - Makna pada ayat: Maha Luas (karuniaNya)
+  - Fungsi gramatikal: N – nominative masculine indefinite active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine indefinite active participle ; اسم مرفوع`
+  - Sumber: [QAC 2:261:23](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A261%3A23%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الشيطان يعدكم الفقر - 2-268#Teks ayat|Al-Baqarah 2:268]]
+  - Bentuk ayat: `وَاسِعٌ`
+  - Makna pada ayat: Maha Luas
+  - Fungsi gramatikal: N – nominative masculine indefinite active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine indefinite active participle ; اسم مرفوع`
+  - Sumber: [QAC 2:268:12](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A268%3A12%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ولا تؤمنوا إلا - 3-73#Teks ayat|Ali 'Imran 3:73]]
+  - Bentuk ayat: `وَاسِعٌ`
+  - Makna pada ayat: Maha Luas
+  - Fungsi gramatikal: N – nominative masculine indefinite active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine indefinite active participle ; اسم مرفوع`
+  - Sumber: [QAC 3:73:31](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A73%3A31%29)
 ## Pertanyaan terbuka
 
 

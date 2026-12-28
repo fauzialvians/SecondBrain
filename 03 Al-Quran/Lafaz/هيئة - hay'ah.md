@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "bentuk"
 occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إذ قال الله - 5-110#Teks ayat|Al-Ma'idah 5:110]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ورسولا إلى بني - 3-49#Teks ayat|Ali 'Imran 3:49]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Morfologi QAC: `P – prefixed preposition ka ; N – genitive feminine noun ; جار ومجرور`
   - Sumber: [QAC 5:110:31](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A110%3A31%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ورسولا إلى بني - 3-49#Teks ayat|Ali 'Imran 3:49]]
+  - Bentuk ayat: `كَهَيْئَةِ`
+  - Makna pada ayat: seperti bentuk
+  - Fungsi gramatikal: P – prefixed preposition ka ; N – genitive feminine noun ; جار ومجرور
+  - Imbuhan: `كَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition ka ; N – genitive feminine noun ; جار ومجرور`
+  - Sumber: [QAC 3:49:16](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A49%3A16%29)
 ## Pertanyaan terbuka
 
 ## Tautan

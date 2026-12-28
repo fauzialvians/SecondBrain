@@ -19,6 +19,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/وقال لفتيانه اجعلوا - 12-62#Teks ayat|Yusuf 12:62]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وقطعناهم في الأرض - 7-168#Teks ayat|Al-A'raf 7:168]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وكذلك نفصل الآيات - 7-174#Teks ayat|Al-A'raf 7:174]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/وقالت طائفة من - 3-72#Teks ayat|Ali 'Imran 3:72]"
 cssclasses:
   - arabic-note
 ---
@@ -158,6 +159,13 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 7:174:5](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A174%3A5%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وقالت طائفة من - 3-72#Teks ayat|Ali 'Imran 3:72]]
+  - Bentuk ayat: `يَرْجِعُونَ`
+  - Makna pada ayat: (mereka) kembali
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 3:72:17](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A72%3A17%29)
 ## Pertanyaan terbuka
 
 ## Tautan

@@ -25,6 +25,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يهدي به الله - 5-16#Teks ayat|Al-Ma'idah 5:16]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن أحسن دينا - 4-125#Teks ayat|An-Nisa 4:125]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/أفمن اتبع رضوان - 3-162#Teks ayat|Ali 'Imran 3:162]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/فإن حاجوك فقل - 3-20#Teks ayat|Ali 'Imran 3:20]"
 cssclasses:
   - arabic-note
 ---
@@ -211,6 +212,14 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine singular (form VIII) perfect verb ; فعل ماض`
   - Sumber: [QAC 3:162:2](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A162%3A2%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فإن حاجوك فقل - 3-20#Teks ayat|Ali 'Imran 3:20]]
+  - Bentuk ayat: `اتَّبَعَنِ ۗ`
+  - Makna pada ayat: mengikuti aku
+  - Fungsi gramatikal: V – 3rd person masculine singular (form VIII) perfect verb ; PRON – 1st person singular object pronoun ; فعل ماض والياء المحذوفة ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نِ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `V – 3rd person masculine singular (form VIII) perfect verb ; PRON – 1st person singular object pronoun ; فعل ماض والياء المحذوفة ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 3:20:8](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A20%3A8%29)
 ## Pertanyaan terbuka
 
 ## Tautan

@@ -146,6 +146,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/إلا الذين تابوا - 4-146#Teks ayat|An-Nisa 4:146]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وكأين من نبي - 3-146#Teks ayat|Ali 'Imran 3:146]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ربنا إننا سمعنا - 3-193#Teks ayat|Ali 'Imran 3:193]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/يا مريم اقنتي لربك - 3-43#Teks ayat|Ali 'Imran 3:43]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ربنا آمنا بما - 3-53#Teks ayat|Ali 'Imran 3:53]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/وإذ أخذ الله - 3-81#Teks ayat|Ali 'Imran 3:81]"
 cssclasses:
   - arabic-note
 ---
@@ -1388,6 +1391,36 @@ cssclasses:
   - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
   - Sumber: [QAC 3:193:19](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A193%3A19%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/يا مريم اقنتي لربك - 3-43#Teks ayat|Ali 'Imran 3:43]]
+  - Bentuk ayat: `مَعَ`
+  - Makna pada ayat: bersama
+  - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 3:43:6](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A43%3A6%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ربنا آمنا بما - 3-53#Teks ayat|Ali 'Imran 3:53]]
+  - Bentuk ayat: `مَعَ`
+  - Makna pada ayat: bersama
+  - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 3:53:8](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A53%3A8%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وإذ أخذ الله - 3-81#Teks ayat|Ali 'Imran 3:81]]
+  - Bentuk ayat: `مَعَكُمْ`
+  - Makna pada ayat: bersamamu/ada padamu
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 2nd person masculine plural possessive pronoun ; ظرف مكان منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 2nd person masculine plural possessive pronoun ; ظرف مكان منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 3:81:16](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A81%3A16%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وإذ أخذ الله - 3-81#Teks ayat|Ali 'Imran 3:81]]
+  - Bentuk ayat: `مَعَكُم`
+  - Makna pada ayat: bersama kamu
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 2nd person masculine plural possessive pronoun ; ظرف مكان منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُم` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 2nd person masculine plural possessive pronoun ; ظرف مكان منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 3:81:31](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A81%3A31%29)
 ## Pertanyaan terbuka
 
 

@@ -89,6 +89,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ولا تؤتوا السفهاء - 4-5#Teks ayat|An-Nisa 4:5]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/وإذا حضر القسمة - 4-8#Teks ayat|An-Nisa 4:8]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/وليخش الذين لو - 4-9#Teks ayat|An-Nisa 4:9]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قول معروف ومغفرة - 2-263#Teks ayat|Al-Baqarah 2:263]"
 cssclasses:
   - arabic-note
 ---
@@ -818,6 +819,13 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine indefinite verbal noun ; اسم منصوب`
   - Sumber: [QAC 4:9:14](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A9%3A14%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قول معروف ومغفرة - 2-263#Teks ayat|Al-Baqarah 2:263]]
+  - Bentuk ayat: `۞ قَوْلٌ`
+  - Makna pada ayat: perkataan
+  - Fungsi gramatikal: N – nominative masculine indefinite verbal noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine indefinite verbal noun ; اسم مرفوع`
+  - Sumber: [QAC 2:263:1](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A263%3A1%29)
 ## Pertanyaan terbuka
 
 ## Tautan

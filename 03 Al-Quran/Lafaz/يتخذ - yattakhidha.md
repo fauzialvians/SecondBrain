@@ -17,6 +17,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/ومن الأعراب من - 9-99#Teks ayat|At-Tawbah 9:99]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ولأضلنهم ولأمنينهم ولآمرنهم - 4-119#Teks ayat|An-Nisa 4:119]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/إن يمسسكم قرح - 3-140#Teks ayat|Ali 'Imran 3:140]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/لا يتخذ المؤمنون - 3-28#Teks ayat|Ali 'Imran 3:28]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/قل يا أهل الكتاب - 3-64#Teks ayat|Ali 'Imran 3:64]"
 cssclasses:
   - arabic-note
 ---
@@ -133,6 +135,20 @@ cssclasses:
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form VIII) imperfect verb, subjunctive mood ; الواو عاطفة ; فعل مضارع منصوب`
   - Sumber: [QAC 3:140:18](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A140%3A18%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/لا يتخذ المؤمنون - 3-28#Teks ayat|Ali 'Imran 3:28]]
+  - Bentuk ayat: `يَتَّخِذِ`
+  - Makna pada ayat: mengambil/menjadikan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form VIII) imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 3rd person masculine singular (form VIII) imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 3:28:2](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A28%3A2%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قل يا أهل الكتاب - 3-64#Teks ayat|Ali 'Imran 3:64]]
+  - Bentuk ayat: `يَتَّخِذَ`
+  - Makna pada ayat: menjadikan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form VIII) imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 3rd person masculine singular (form VIII) imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 3:64:19](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A64%3A19%29)
 ## Pertanyaan terbuka
 
 ## Tautan

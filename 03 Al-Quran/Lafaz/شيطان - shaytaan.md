@@ -62,6 +62,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يعدهم ويمنيهم وما - 4-120#Teks ayat|An-Nisa 4:120]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين تولوا - 3-155#Teks ayat|Ali 'Imran 3:155]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/إنما ذلكم الشيطان - 3-175#Teks ayat|Ali 'Imran 3:175]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الشيطان يعدكم الفقر - 2-268#Teks ayat|Al-Baqarah 2:268]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الذين يأكلون الربا - 2-275#Teks ayat|Al-Baqarah 2:275]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/فلما وضعتها قالت - 3-36#Teks ayat|Ali 'Imran 3:36]"
 cssclasses:
   - arabic-note
 ---
@@ -602,6 +605,27 @@ cssclasses:
   - Morfologi QAC: `PN – nominative masculine proper noun → Satan ; اسم علم مرفوع`
   - Sumber: [QAC 3:175:3](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A175%3A3%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الشيطان يعدكم الفقر - 2-268#Teks ayat|Al-Baqarah 2:268]]
+  - Bentuk ayat: `الشَّيْطَانُ`
+  - Makna pada ayat: syaitan
+  - Fungsi gramatikal: PN – nominative masculine proper noun → Satan ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative masculine proper noun → Satan ; اسم علم مرفوع`
+  - Sumber: [QAC 2:268:1](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A268%3A1%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الذين يأكلون الربا - 2-275#Teks ayat|Al-Baqarah 2:275]]
+  - Bentuk ayat: `الشَّيْطَانُ`
+  - Makna pada ayat: syaitan
+  - Fungsi gramatikal: PN – nominative masculine proper noun → Satan ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative masculine proper noun → Satan ; اسم علم مرفوع`
+  - Sumber: [QAC 2:275:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A275%3A11%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فلما وضعتها قالت - 3-36#Teks ayat|Ali 'Imran 3:36]]
+  - Bentuk ayat: `الشَّيْطَانِ`
+  - Makna pada ayat: syaitan
+  - Fungsi gramatikal: PN – genitive masculine proper noun → Satan ; اسم علم مجرور
+  - Morfologi QAC: `PN – genitive masculine proper noun → Satan ; اسم علم مجرور`
+  - Sumber: [QAC 3:36:23](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A36%3A23%29)
 ## Pertanyaan terbuka
 
 ## Tautan

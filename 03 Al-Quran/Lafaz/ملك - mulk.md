@@ -41,6 +41,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/أم لهم نصيب - 4-53#Teks ayat|An-Nisa 4:53]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/أم يحسدون الناس - 4-54#Teks ayat|An-Nisa 4:54]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ولله ملك السماوات - 3-189#Teks ayat|Ali 'Imran 3:189]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تر إلى - 2-258#Teks ayat|Al-Baqarah 2:258]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/قل اللهم مالك - 3-26#Teks ayat|Ali 'Imran 3:26]"
 cssclasses:
   - arabic-note
 ---
@@ -349,6 +351,34 @@ cssclasses:
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 3:189:2](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A189%3A2%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تر إلى - 2-258#Teks ayat|Al-Baqarah 2:258]]
+  - Bentuk ayat: `الْمُلْكَ`
+  - Makna pada ayat: kerajaan/pemerintahan
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 2:258:12](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A258%3A12%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قل اللهم مالك - 3-26#Teks ayat|Ali 'Imran 3:26]]
+  - Bentuk ayat: `الْمُلْكِ`
+  - Makna pada ayat: kerajaan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 3:26:4](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A26%3A4%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قل اللهم مالك - 3-26#Teks ayat|Ali 'Imran 3:26]]
+  - Bentuk ayat: `الْمُلْكَ`
+  - Makna pada ayat: kerajaan
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 3:26:6](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A26%3A6%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قل اللهم مالك - 3-26#Teks ayat|Ali 'Imran 3:26]]
+  - Bentuk ayat: `الْمُلْكَ`
+  - Makna pada ayat: kerajaan
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 3:26:10](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A26%3A10%29)
 ## Pertanyaan terbuka
 
 ## Tautan

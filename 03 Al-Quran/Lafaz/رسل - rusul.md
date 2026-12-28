@@ -91,6 +91,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/الذين قالوا إن - 3-183#Teks ayat|Ali 'Imran 3:183]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/فإن كذبوك فقد - 3-184#Teks ayat|Ali 'Imran 3:184]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ربنا وآتنا ما - 3-194#Teks ayat|Ali 'Imran 3:194]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/تلك الرسل فضلنا - 2-253#Teks ayat|Al-Baqarah 2:253]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/آمن الرسول بما - 2-285#Teks ayat|Al-Baqarah 2:285]"
 cssclasses:
   - arabic-note
 ---
@@ -897,6 +899,29 @@ cssclasses:
   - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 3:194:6](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A194%3A6%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/تلك الرسل فضلنا - 2-253#Teks ayat|Al-Baqarah 2:253]]
+  - Bentuk ayat: `الرُّسُلُ`
+  - Makna pada ayat: Rasul-Rasul
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 2:253:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A253%3A2%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/آمن الرسول بما - 2-285#Teks ayat|Al-Baqarah 2:285]]
+  - Bentuk ayat: `وَرُسُلِهِ`
+  - Makna pada ayat: dan Rasul-RasulNya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; الواو عاطفة ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هِ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; الواو عاطفة ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:285:14](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A285%3A14%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/آمن الرسول بما - 2-285#Teks ayat|Al-Baqarah 2:285]]
+  - Bentuk ayat: `رُّسُلِهِ ۚ`
+  - Makna pada ayat: rasul-rasulNya
+  - Fungsi gramatikal: N – genitive masculine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:285:20](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A285%3A20%29)
 ## Pertanyaan terbuka
 
 

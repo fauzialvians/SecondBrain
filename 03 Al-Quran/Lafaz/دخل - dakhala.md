@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/ودخل جنته وهو - 18-35#Teks ayat|Al-Kahf 18:35]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/ودخل معه السجن - 12-36#Teks ayat|Yusuf 12:36]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/فيه آيات بينات - 3-97#Teks ayat|Ali 'Imran 3:97]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/فتقبلها ربها بقبول - 3-37#Teks ayat|Ali 'Imran 3:37]"
 cssclasses:
   - arabic-note
 ---
@@ -78,6 +79,13 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 3:97:7](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A97%3A7%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فتقبلها ربها بقبول - 3-37#Teks ayat|Ali 'Imran 3:37]]
+  - Bentuk ayat: `دَخَلَ`
+  - Makna pada ayat: masuk
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 3:37:11](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A37%3A11%29)
 ## Pertanyaan terbuka
 
 

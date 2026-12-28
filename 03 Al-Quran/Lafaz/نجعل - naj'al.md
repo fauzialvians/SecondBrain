@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/وقال الذين كفروا - 41-29#Teks ayat|Fussilat 41:29]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/حتى إذا بلغ - 18-90#Teks ayat|Al-Kahf 18:90]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/يا زكريا إنا نبشرك - 19-7#Teks ayat|Maryam 19:7]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/فمن حاجك فيه - 3-61#Teks ayat|Ali 'Imran 3:61]"
 cssclasses:
   - arabic-note
 ---
@@ -74,6 +75,14 @@ cssclasses:
   - Morfologi QAC: `V – 1st person plural imperfect verb, jussive mood ; فعل مضارع مجزوم`
   - Sumber: [QAC 19:7:8](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A7%3A8%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فمن حاجك فيه - 3-61#Teks ayat|Ali 'Imran 3:61]]
+  - Bentuk ayat: `فَنَجْعَل`
+  - Makna pada ayat: maka kami jadikan
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 1st person plural imperfect verb, jussive mood ; الفاء عاطفة ; فعل مضارع مجزوم
+  - Imbuhan: `فَ` (partikel fa prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 1st person plural imperfect verb, jussive mood ; الفاء عاطفة ; فعل مضارع مجزوم`
+  - Sumber: [QAC 3:61:21](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A61%3A21%29)
 ## Pertanyaan terbuka
 
 ## Tautan

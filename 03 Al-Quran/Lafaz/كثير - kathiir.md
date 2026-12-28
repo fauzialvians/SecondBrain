@@ -61,6 +61,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/لتبلون في أموالكم - 3-186#Teks ayat|Ali 'Imran 3:186]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الناس اتقوا - 4-1#Teks ayat|An-Nisa 4:1]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-19#Teks ayat|An-Nisa 4:19]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يؤتي الحكمة من - 2-269#Teks ayat|Al-Baqarah 2:269]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/قال رب اجعل - 3-41#Teks ayat|Ali 'Imran 3:41]"
 cssclasses:
   - arabic-note
 ---
@@ -560,6 +562,20 @@ cssclasses:
   - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
   - Sumber: [QAC 4:19:34](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A19%3A34%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يؤتي الحكمة من - 2-269#Teks ayat|Al-Baqarah 2:269]]
+  - Bentuk ayat: `كَثِيرًا ۗ`
+  - Makna pada ayat: banyak
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 2:269:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A269%3A11%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قال رب اجعل - 3-41#Teks ayat|Ali 'Imran 3:41]]
+  - Bentuk ayat: `كَثِيرًا`
+  - Makna pada ayat: sebanyak-banyaknya
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 3:41:17](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A41%3A17%29)
 ## Pertanyaan terbuka
 
 

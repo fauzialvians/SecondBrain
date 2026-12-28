@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/بلى إن تصبروا - 3-125#Teks ayat|Ali 'Imran 3:125]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ما كان الله - 3-179#Teks ayat|Ali 'Imran 3:179]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/لتبلون في أموالكم - 3-186#Teks ayat|Ali 'Imran 3:186]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/لا يتخذ المؤمنون - 3-28#Teks ayat|Ali 'Imran 3:28]"
 cssclasses:
   - arabic-note
 ---
@@ -113,6 +114,13 @@ cssclasses:
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form VIII) imperfect verb, jussive mood ; PRON – subject pronoun ; الواو عاطفة ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 3:186:19](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A186%3A19%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/لا يتخذ المؤمنون - 3-28#Teks ayat|Ali 'Imran 3:28]]
+  - Bentuk ayat: `تَتَّقُوا`
+  - Makna pada ayat: kamu memelihara diri
+  - Fungsi gramatikal: V – 2nd person masculine plural (form VIII) imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 2nd person masculine plural (form VIII) imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 3:28:19](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A28%3A19%29)
 ## Pertanyaan terbuka
 
 ## Tautan

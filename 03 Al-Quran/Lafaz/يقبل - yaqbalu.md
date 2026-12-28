@@ -7,6 +7,8 @@ meaning: "menerima"
 occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وهو الذي يقبل - 42-25#Teks ayat|Ash-Shuraa 42:25]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/ألم يعلموا أن - 9-104#Teks ayat|At-Tawbah 9:104]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ومن يبتغ غير - 3-85#Teks ayat|Ali 'Imran 3:85]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين كفروا - 3-91#Teks ayat|Ali 'Imran 3:91]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +50,20 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 9:104:6](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A104%3A6%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ومن يبتغ غير - 3-85#Teks ayat|Ali 'Imran 3:85]]
+  - Bentuk ayat: `يُقْبَلَ`
+  - Makna pada ayat: diterima
+  - Fungsi gramatikal: V – 3rd person masculine singular passive imperfect verb, subjunctive mood ; فعل مضارع مبني للمجهول منصوب
+  - Morfologi QAC: `V – 3rd person masculine singular passive imperfect verb, subjunctive mood ; فعل مضارع مبني للمجهول منصوب`
+  - Sumber: [QAC 3:85:7](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A85%3A7%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين كفروا - 3-91#Teks ayat|Ali 'Imran 3:91]]
+  - Bentuk ayat: `يُقْبَلَ`
+  - Makna pada ayat: diterima
+  - Fungsi gramatikal: V – 3rd person masculine singular passive imperfect verb, subjunctive mood ; فعل مضارع مبني للمجهول منصوب
+  - Morfologi QAC: `V – 3rd person masculine singular passive imperfect verb, subjunctive mood ; فعل مضارع مبني للمجهول منصوب`
+  - Sumber: [QAC 3:91:8](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A91%3A8%29)
 ## Pertanyaan terbuka
 
 ## Tautan

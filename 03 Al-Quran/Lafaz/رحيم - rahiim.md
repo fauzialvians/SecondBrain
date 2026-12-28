@@ -104,6 +104,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ولله ما في - 3-129#Teks ayat|Ali 'Imran 3:129]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/واللذان يأتيانها منكم - 4-16#Teks ayat|An-Nisa 4:16]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/حرمت عليكم أمهاتكم - 4-23#Teks ayat|An-Nisa 4:23]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/قل إن كنتم - 3-31#Teks ayat|Ali 'Imran 3:31]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/إلا الذين تابوا - 3-89#Teks ayat|Ali 'Imran 3:89]"
 cssclasses:
   - arabic-note
 ---
@@ -924,6 +926,20 @@ cssclasses:
   - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
   - Sumber: [QAC 4:23:54](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A23%3A54%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قل إن كنتم - 3-31#Teks ayat|Ali 'Imran 3:31]]
+  - Bentuk ayat: `رَّحِيمٌ`
+  - Makna pada ayat: Maha Penyayang
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 3:31:14](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A31%3A14%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إلا الذين تابوا - 3-89#Teks ayat|Ali 'Imran 3:89]]
+  - Bentuk ayat: `رَّحِيمٌ`
+  - Makna pada ayat: Maha Penyayang
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 3:89:11](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A89%3A11%29)
 ## Pertanyaan terbuka
 
 

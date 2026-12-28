@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/ما أفاء الله - 59-7#Teks ayat|Al-Hashr 59:7]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/إنما السبيل على - 9-93#Teks ayat|At-Tawbah 9:93]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/لقد سمع الله - 3-181#Teks ayat|Ali 'Imran 3:181]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/للفقراء الذين أحصروا - 2-273#Teks ayat|Al-Baqarah 2:273]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,13 @@ cssclasses:
   - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
   - Sumber: [QAC 3:181:11](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A181%3A11%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/للفقراء الذين أحصروا - 2-273#Teks ayat|Al-Baqarah 2:273]]
+  - Bentuk ayat: `أَغْنِيَاءَ`
+  - Makna pada ayat: orang-orang kaya
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 2:273:14](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A273%3A14%29)
 ## Pertanyaan terbuka
 
 

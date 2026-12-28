@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/073 Al-Muzzammil/رب المشرق والمغرب - 73-9#Teks ayat|Al-Muzzammil 73:9]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال رب المشرق - 26-28#Teks ayat|Ash-Shu'ara 26:28]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/حتى إذا بلغ - 18-86#Teks ayat|Al-Kahf 18:86]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تر إلى - 2-258#Teks ayat|Al-Baqarah 2:258]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,13 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 18:86:4](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A86%3A4%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تر إلى - 2-258#Teks ayat|Al-Baqarah 2:258]]
+  - Bentuk ayat: `الْمَغْرِبِ`
+  - Makna pada ayat: barat
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 2:258:35](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A258%3A35%29)
 ## Pertanyaan terbuka
 
 ## Tautan

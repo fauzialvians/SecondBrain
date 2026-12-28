@@ -129,6 +129,17 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/وابتلوا اليتامى حتى - 4-6#Teks ayat|An-Nisa 4:6]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/تلك حدود الله - 4-13#Teks ayat|An-Nisa 4:13]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن يعص الله - 4-14#Teks ayat|An-Nisa 4:14]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/لا إكراه في - 2-256#Teks ayat|Al-Baqarah 2:256]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-264#Teks ayat|Al-Baqarah 2:264]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يؤتي الحكمة من - 2-269#Teks ayat|Al-Baqarah 2:269]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الذين يأكلون الربا - 2-275#Teks ayat|Al-Baqarah 2:275]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإن كنتم على - 2-283#Teks ayat|Al-Baqarah 2:283]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن الدين عند - 3-19#Teks ayat|Ali 'Imran 3:19]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/لا يتخذ المؤمنون - 3-28#Teks ayat|Ali 'Imran 3:28]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/فمن حاجك فيه - 3-61#Teks ayat|Ali 'Imran 3:61]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/بلى من أوفى - 3-76#Teks ayat|Ali 'Imran 3:76]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/فمن تولى بعد - 3-82#Teks ayat|Ali 'Imran 3:82]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ومن يبتغ غير - 3-85#Teks ayat|Ali 'Imran 3:85]"
 cssclasses:
   - arabic-note
 ---
@@ -1239,6 +1250,101 @@ cssclasses:
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional noun ; الواو عاطفة ; اسم شرط`
   - Sumber: [QAC 4:14:1](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A14%3A1%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/لا إكراه في - 2-256#Teks ayat|Al-Baqarah 2:256]]
+  - Bentuk ayat: `فَمَن`
+  - Makna pada ayat: maka barang siapa
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional noun ; الفاء استئنافية ; اسم شرط
+  - Imbuhan: `فَ` (partikel fa prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional noun ; الفاء استئنافية ; اسم شرط`
+  - Sumber: [QAC 2:256:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A256%3A10%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-264#Teks ayat|Al-Baqarah 2:264]]
+  - Bentuk ayat: `بِالْمَنِّ`
+  - Makna pada ayat: dengan umpatan
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 2:264:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A264%3A7%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يؤتي الحكمة من - 2-269#Teks ayat|Al-Baqarah 2:269]]
+  - Bentuk ayat: `وَمَن`
+  - Makna pada ayat: dan siapa
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional noun ; الواو استئنافية ; اسم شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional noun ; الواو استئنافية ; اسم شرط`
+  - Sumber: [QAC 2:269:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A269%3A5%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الذين يأكلون الربا - 2-275#Teks ayat|Al-Baqarah 2:275]]
+  - Bentuk ayat: `فَمَن`
+  - Makna pada ayat: maka barang siapa
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional noun ; الفاء استئنافية ; اسم شرط
+  - Imbuhan: `فَ` (partikel fa prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional noun ; الفاء استئنافية ; اسم شرط`
+  - Sumber: [QAC 2:275:26](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A275%3A26%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الذين يأكلون الربا - 2-275#Teks ayat|Al-Baqarah 2:275]]
+  - Bentuk ayat: `وَمَنْ`
+  - Makna pada ayat: dan barang siapa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; COND – conditional noun ; الواو عاطفة ; اسم شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional noun ; الواو عاطفة ; اسم شرط`
+  - Sumber: [QAC 2:275:38](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A275%3A38%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإن كنتم على - 2-283#Teks ayat|Al-Baqarah 2:283]]
+  - Bentuk ayat: `وَمَن`
+  - Makna pada ayat: dan barang siapa
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional noun ; الواو استئنافية ; اسم شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional noun ; الواو استئنافية ; اسم شرط`
+  - Sumber: [QAC 2:283:24](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A283%3A24%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن الدين عند - 3-19#Teks ayat|Ali 'Imran 3:19]]
+  - Bentuk ayat: `وَمَن`
+  - Makna pada ayat: dan barang siapa
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional noun ; الواو استئنافية ; اسم شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional noun ; الواو استئنافية ; اسم شرط`
+  - Sumber: [QAC 3:19:19](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A19%3A19%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/لا يتخذ المؤمنون - 3-28#Teks ayat|Ali 'Imran 3:28]]
+  - Bentuk ayat: `وَمَن`
+  - Makna pada ayat: dan barang siapa
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional noun ; الواو استئنافية ; اسم شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional noun ; الواو استئنافية ; اسم شرط`
+  - Sumber: [QAC 3:28:9](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A28%3A9%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فمن حاجك فيه - 3-61#Teks ayat|Ali 'Imran 3:61]]
+  - Bentuk ayat: `فَمَنْ`
+  - Makna pada ayat: maka siapa
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional noun ; الفاء استئنافية ; اسم شرط
+  - Imbuhan: `فَ` (partikel fa prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional noun ; الفاء استئنافية ; اسم شرط`
+  - Sumber: [QAC 3:61:1](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A61%3A1%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/بلى من أوفى - 3-76#Teks ayat|Ali 'Imran 3:76]]
+  - Bentuk ayat: `مَنْ`
+  - Makna pada ayat: siapa/orang
+  - Fungsi gramatikal: COND – conditional noun ; اسم شرط
+  - Morfologi QAC: `COND – conditional noun ; اسم شرط`
+  - Sumber: [QAC 3:76:2](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A76%3A2%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فمن تولى بعد - 3-82#Teks ayat|Ali 'Imran 3:82]]
+  - Bentuk ayat: `فَمَن`
+  - Makna pada ayat: maka barang siapa
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional noun ; الفاء استئنافية ; اسم شرط
+  - Imbuhan: `فَ` (partikel fa prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional noun ; الفاء استئنافية ; اسم شرط`
+  - Sumber: [QAC 3:82:1](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A82%3A1%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ومن يبتغ غير - 3-85#Teks ayat|Ali 'Imran 3:85]]
+  - Bentuk ayat: `وَمَن`
+  - Makna pada ayat: dan barang siapa
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional noun ; الواو استئنافية ; اسم شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional noun ; الواو استئنافية ; اسم شرط`
+  - Sumber: [QAC 3:85:1](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A85%3A1%29)
 ## Pertanyaan terbuka
 
 ## Tautan

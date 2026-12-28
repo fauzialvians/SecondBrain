@@ -15,6 +15,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ما أصابك من - 4-79#Teks ayat|An-Nisa 4:79]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ويستفتونك في النساء - 4-127#Teks ayat|An-Nisa 4:127]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وما يفعلوا من - 3-115#Teks ayat|Ali 'Imran 3:115]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وما أنفقتم من - 2-270#Teks ayat|Al-Baqarah 2:270]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ليس عليك هداهم - 2-272#Teks ayat|Al-Baqarah 2:272]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/للفقراء الذين أحصروا - 2-273#Teks ayat|Al-Baqarah 2:273]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/لن تنالوا البر - 3-92#Teks ayat|Ali 'Imran 3:92]"
 cssclasses:
   - arabic-note
 ---
@@ -143,6 +147,46 @@ cssclasses:
   - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional noun ; الواو استئنافية ; اسم شرط`
   - Sumber: [QAC 3:115:1](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A115%3A1%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وما أنفقتم من - 2-270#Teks ayat|Al-Baqarah 2:270]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan apa
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional noun ; الواو استئنافية ; اسم شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional noun ; الواو استئنافية ; اسم شرط`
+  - Sumber: [QAC 2:270:1](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A270%3A1%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ليس عليك هداهم - 2-272#Teks ayat|Al-Baqarah 2:272]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan apa
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional noun ; الواو استئنافية ; اسم شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional noun ; الواو استئنافية ; اسم شرط`
+  - Sumber: [QAC 2:272:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A272%3A9%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ليس عليك هداهم - 2-272#Teks ayat|Al-Baqarah 2:272]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan apa
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional noun ; الواو استئنافية ; اسم شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional noun ; الواو استئنافية ; اسم شرط`
+  - Sumber: [QAC 2:272:20](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A272%3A20%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/للفقراء الذين أحصروا - 2-273#Teks ayat|Al-Baqarah 2:273]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan apa
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional noun ; الواو استئنافية ; اسم شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional noun ; الواو استئنافية ; اسم شرط`
+  - Sumber: [QAC 2:273:23](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A273%3A23%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/لن تنالوا البر - 3-92#Teks ayat|Ali 'Imran 3:92]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan apa
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional noun ; الواو استئنافية ; اسم شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional noun ; الواو استئنافية ; اسم شرط`
+  - Sumber: [QAC 3:92:8](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A92%3A8%29)
 ## Pertanyaan terbuka
 
 ## Tautan

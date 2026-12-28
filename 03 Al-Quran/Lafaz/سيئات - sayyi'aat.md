@@ -38,6 +38,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ربنا إننا سمعنا - 3-193#Teks ayat|Ali 'Imran 3:193]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/فاستجاب لهم ربهم - 3-195#Teks ayat|Ali 'Imran 3:195]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/وليست التوبة للذين - 4-18#Teks ayat|An-Nisa 4:18]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن تبدوا الصدقات - 2-271#Teks ayat|Al-Baqarah 2:271]"
 cssclasses:
   - arabic-note
 ---
@@ -354,6 +355,14 @@ cssclasses:
   - Morfologi QAC: `N – accusative feminine plural noun ; اسم منصوب`
   - Sumber: [QAC 4:18:5](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A18%3A5%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إن تبدوا الصدقات - 2-271#Teks ayat|Al-Baqarah 2:271]]
+  - Bentuk ayat: `سَيِّئَاتِكُمْ ۗ`
+  - Makna pada ayat: kesalahan-kesalahanmu
+  - Fungsi gramatikal: N – genitive feminine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – genitive feminine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:271:16](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A271%3A16%29)
 ## Pertanyaan terbuka
 
 ## Tautan

@@ -25,6 +25,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وربك الغني ذو - 6-133#Teks ayat|Al-An'am 6:133]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ووهبنا له إسحاق - 6-84#Teks ayat|Al-An'am 6:84]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/وليخش الذين لو - 4-9#Teks ayat|An-Nisa 4:9]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أيود أحدكم أن - 2-266#Teks ayat|Al-Baqarah 2:266]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ذرية بعضها من - 3-34#Teks ayat|Ali 'Imran 3:34]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/فلما وضعتها قالت - 3-36#Teks ayat|Ali 'Imran 3:36]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/هنالك دعا زكريا - 3-38#Teks ayat|Ali 'Imran 3:38]"
 cssclasses:
   - arabic-note
 ---
@@ -240,6 +244,35 @@ cssclasses:
   - Morfologi QAC: `N – accusative indefinite noun ; اسم منصوب`
   - Sumber: [QAC 4:9:7](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A9%3A7%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أيود أحدكم أن - 2-266#Teks ayat|Al-Baqarah 2:266]]
+  - Bentuk ayat: `ذُرِّيَّةٌ`
+  - Makna pada ayat: keturunan
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 2:266:22](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A266%3A22%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ذرية بعضها من - 3-34#Teks ayat|Ali 'Imran 3:34]]
+  - Bentuk ayat: `ذُرِّيَّةً`
+  - Makna pada ayat: suatu keturunan
+  - Fungsi gramatikal: N – accusative feminine indefinite noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 3:34:1](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A34%3A1%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فلما وضعتها قالت - 3-36#Teks ayat|Ali 'Imran 3:36]]
+  - Bentuk ayat: `وَذُرِّيَّتَهَا`
+  - Makna pada ayat: dan keturunannya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative feminine noun ; PRON – 3rd person feminine singular possessive pronoun ; الواو عاطفة ; اسم منصوب و«ها» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هَا` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative feminine noun ; PRON – 3rd person feminine singular possessive pronoun ; الواو عاطفة ; اسم منصوب و«ها» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 3:36:21](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A36%3A21%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/هنالك دعا زكريا - 3-38#Teks ayat|Ali 'Imran 3:38]]
+  - Bentuk ayat: `ذُرِّيَّةً`
+  - Makna pada ayat: keturunan
+  - Fungsi gramatikal: N – accusative feminine indefinite noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 3:38:11](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A38%3A11%29)
 ## Pertanyaan terbuka
 
 ## Tautan

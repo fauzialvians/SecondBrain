@@ -11,6 +11,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/ألا تعلوا علي - 27-31#Teks ayat|An-Naml 27:31]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/فناداها من تحتها - 19-24#Teks ayat|Maryam 19:24]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قل تعالوا أتل - 6-151#Teks ayat|Al-An'am 6:151]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-282#Teks ayat|Al-Baqarah 2:282]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/قال رب اجعل - 3-41#Teks ayat|Ali 'Imran 3:41]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/قل يا أهل الكتاب - 3-64#Teks ayat|Ali 'Imran 3:64]"
 cssclasses:
   - arabic-note
 ---
@@ -82,6 +85,34 @@ cssclasses:
   - Morfologi QAC: `INT – particle of interpretation ; PRO – prohibition particle ; حرف تفسير ; حرف نهي`
   - Sumber: [QAC 6:151:8](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A151%3A8%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-282#Teks ayat|Al-Baqarah 2:282]]
+  - Bentuk ayat: `أَلَّا`
+  - Makna pada ayat: untuk tidak
+  - Fungsi gramatikal: SUB – subordinating conjunction ; NEG – negative particle ; حرف مصدري ; حرف نفي
+  - Morfologi QAC: `SUB – subordinating conjunction ; NEG – negative particle ; حرف مصدري ; حرف نفي`
+  - Sumber: [QAC 2:282:94](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A282%3A94%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-282#Teks ayat|Al-Baqarah 2:282]]
+  - Bentuk ayat: `أَلَّا`
+  - Makna pada ayat: untuk tidak
+  - Fungsi gramatikal: SUB – subordinating conjunction ; NEG – negative particle ; حرف مصدري ; حرف نفي
+  - Morfologi QAC: `SUB – subordinating conjunction ; NEG – negative particle ; حرف مصدري ; حرف نفي`
+  - Sumber: [QAC 2:282:106](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A282%3A106%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قال رب اجعل - 3-41#Teks ayat|Ali 'Imran 3:41]]
+  - Bentuk ayat: `أَلَّا`
+  - Makna pada ayat: bahwa tidak
+  - Fungsi gramatikal: SUB – subordinating conjunction ; NEG – negative particle ; حرف مصدري ; حرف نفي
+  - Morfologi QAC: `SUB – subordinating conjunction ; NEG – negative particle ; حرف مصدري ; حرف نفي`
+  - Sumber: [QAC 3:41:8](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A41%3A8%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قل يا أهل الكتاب - 3-64#Teks ayat|Ali 'Imran 3:64]]
+  - Bentuk ayat: `أَلَّا`
+  - Makna pada ayat: bahwa tidak
+  - Fungsi gramatikal: SUB – subordinating conjunction ; NEG – negative particle ; حرف مصدري ; حرف نفي
+  - Morfologi QAC: `SUB – subordinating conjunction ; NEG – negative particle ; حرف مصدري ; حرف نفي`
+  - Sumber: [QAC 3:64:10](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A64%3A10%29)
 ## Pertanyaan terbuka
 
 ## Tautan

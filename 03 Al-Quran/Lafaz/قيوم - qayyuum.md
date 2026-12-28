@@ -6,6 +6,8 @@ part_of_speech: "sifat (QAC POS ADJ)"
 meaning: "Yang Berdiri Sendiri"
 occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/وعنت الوجوه للحي - 20-111#Teks ayat|Taha 20:111]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الله لا إله - 2-255#Teks ayat|Al-Baqarah 2:255]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/الله لا إله - 3-2#Teks ayat|Ali 'Imran 3:2]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +43,20 @@ cssclasses:
   - Morfologi QAC: `ADJ – genitive masculine singular adjective ; صفة مجرورة`
   - Sumber: [QAC 20:111:4](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A111%3A4%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الله لا إله - 2-255#Teks ayat|Al-Baqarah 2:255]]
+  - Bentuk ayat: `الْقَيُّومُ ۚ`
+  - Makna pada ayat: terus menerus mengurus
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 2:255:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A255%3A7%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/الله لا إله - 3-2#Teks ayat|Ali 'Imran 3:2]]
+  - Bentuk ayat: `الْقَيُّومُ`
+  - Makna pada ayat: berdiri sendiri
+  - Fungsi gramatikal: ADJ – nominative masculine singular adjective ; صفة مرفوعة
+  - Morfologi QAC: `ADJ – nominative masculine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 3:2:7](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A2%3A7%29)
 ## Pertanyaan terbuka
 
 ## Tautan

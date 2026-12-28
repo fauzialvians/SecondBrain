@@ -7,6 +7,7 @@ meaning: "kami mempersekutukan"
 occurrences:
   - "[[03 Al-Quran/Ayat/072 Al-Jinn/يهدي إلى الرشد - 72-2#Teks ayat|Al-Jinn 72:2]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/واتبعت ملة آبائي - 12-38#Teks ayat|Yusuf 12:38]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/قل يا أهل الكتاب - 3-64#Teks ayat|Ali 'Imran 3:64]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,13 @@ cssclasses:
   - Morfologi QAC: `V – 1st person plural (form IV) imperfect verb, subjunctive mood ; فعل مضارع منصوب`
   - Sumber: [QAC 12:38:11](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A38%3A11%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قل يا أهل الكتاب - 3-64#Teks ayat|Ali 'Imran 3:64]]
+  - Bentuk ayat: `نُشْرِكَ`
+  - Makna pada ayat: kami menyekutukan
+  - Fungsi gramatikal: V – 1st person plural (form IV) imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 1st person plural (form IV) imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 3:64:15](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A64%3A15%29)
 ## Pertanyaan terbuka
 
 

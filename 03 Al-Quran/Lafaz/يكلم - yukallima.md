@@ -7,6 +7,8 @@ meaning: "berkata (dengan)"
 occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وما كان لبشر - 42-51#Teks ayat|Ash-Shuraa 42:51]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/واتخذ قوم موسى - 7-148#Teks ayat|Al-A'raf 7:148]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ويكلم الناس في - 3-46#Teks ayat|Ali 'Imran 3:46]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين يشترون - 3-77#Teks ayat|Ali 'Imran 3:77]"
 cssclasses:
   - arabic-note
 ---
@@ -52,6 +54,22 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine singular (form II) imperfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 7:148:16](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A148%3A16%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ويكلم الناس في - 3-46#Teks ayat|Ali 'Imran 3:46]]
+  - Bentuk ayat: `وَيُكَلِّمُ`
+  - Makna pada ayat: dan dia berbicara
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form II) imperfect verb ; الواو عاطفة ; فعل مضارع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form II) imperfect verb ; الواو عاطفة ; فعل مضارع`
+  - Sumber: [QAC 3:46:1](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A46%3A1%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين يشترون - 3-77#Teks ayat|Ali 'Imran 3:77]]
+  - Bentuk ayat: `يُكَلِّمُهُمُ`
+  - Makna pada ayat: berbicara dengan mereka
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) imperfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُمُ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) imperfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 3:77:16](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A77%3A16%29)
 ## Pertanyaan terbuka
 
 ## Tautan

@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/والمحصنات من النساء - 4-24#Teks ayat|An-Nisa 4:24]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن لم يستطع - 4-25#Teks ayat|An-Nisa 4:25]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/كل نفس ذائقة - 3-185#Teks ayat|Ali 'Imran 3:185]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/وأما الذين آمنوا - 3-57#Teks ayat|Ali 'Imran 3:57]"
 cssclasses:
   - arabic-note
 ---
@@ -143,6 +144,14 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 3:185:7](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A185%3A7%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وأما الذين آمنوا - 3-57#Teks ayat|Ali 'Imran 3:57]]
+  - Bentuk ayat: `أُجُورَهُمْ ۗ`
+  - Makna pada ayat: pahala mereka
+  - Fungsi gramatikal: N – accusative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 3:57:7](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A57%3A7%29)
 ## Pertanyaan terbuka
 
 ## Tautan

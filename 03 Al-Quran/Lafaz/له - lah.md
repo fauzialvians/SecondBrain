@@ -21,6 +21,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/053 An-Najm/فاسجدوا لله واعبدوا ۩ - 53-62#Teks ayat|An-Najm 53:62]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/سبح لله ما - 57-1#Teks ayat|Al-Hadid 57:1]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/وما لكم ألا - 57-10#Teks ayat|Al-Hadid 57:10]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/فإن حاجوك فقل - 3-20#Teks ayat|Ali 'Imran 3:20]"
 cssclasses:
   - arabic-note
 ---
@@ -177,6 +178,14 @@ cssclasses:
   - Morfologi QAC: `CIRC – prefixed circumstantial particle ; P – prefixed preposition lām ; PN – genitive proper noun → Allah ; الواو حالية ; جار ومجرور`
   - Sumber: [QAC 57:10:8](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A10%3A8%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فإن حاجوك فقل - 3-20#Teks ayat|Ali 'Imran 3:20]]
+  - Bentuk ayat: `لِلَّهِ`
+  - Makna pada ayat: kepada Allah
+  - Fungsi gramatikal: P – prefixed preposition lām ; PN – genitive proper noun → Allah ; جار ومجرور
+  - Imbuhan: `لِ` (imbuhan prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PN – genitive proper noun → Allah ; جار ومجرور`
+  - Sumber: [QAC 3:20:6](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A20%3A6%29)
 ## Pertanyaan terbuka
 
 ## Tautan

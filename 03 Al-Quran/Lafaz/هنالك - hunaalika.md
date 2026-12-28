@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/هنالك الولاية لله - 18-44#Teks ayat|Al-Kahf 18:44]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/هنالك تبلو كل - 10-30#Teks ayat|Yunus 10:30]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فغلبوا هنالك وانقلبوا - 7-119#Teks ayat|Al-A'raf 7:119]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/هنالك دعا زكريا - 3-38#Teks ayat|Ali 'Imran 3:38]"
 cssclasses:
   - arabic-note
 ---
@@ -96,6 +97,13 @@ cssclasses:
   - Morfologi QAC: `T – time adverb ; ظرف زمان`
   - Sumber: [QAC 7:119:2](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A119%3A2%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/هنالك دعا زكريا - 3-38#Teks ayat|Ali 'Imran 3:38]]
+  - Bentuk ayat: `هُنَالِكَ`
+  - Makna pada ayat: disanalah
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 3:38:1](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A38%3A1%29)
 ## Pertanyaan terbuka
 
 ## Tautan

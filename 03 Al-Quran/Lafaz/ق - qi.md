@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/الذين يحملون العرش - 40-7#Teks ayat|Ghafir 40:7]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/وقهم السيئات ومن - 40-9#Teks ayat|Ghafir 40:9]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/الذين يذكرون الله - 3-191#Teks ayat|Ali 'Imran 3:191]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/الذين يقولون ربنا - 3-16#Teks ayat|Ali 'Imran 3:16]"
 cssclasses:
   - arabic-note
 ---
@@ -63,6 +64,14 @@ cssclasses:
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular imperative verb ; PRON – 1st person plural object pronoun ; الفاء استئنافية ; فعل أمر و«نا» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 3:191:19](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A191%3A19%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/الذين يقولون ربنا - 3-16#Teks ayat|Ali 'Imran 3:16]]
+  - Bentuk ayat: `وَقِنَا`
+  - Makna pada ayat: dan peliharalah kami
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; PRON – 1st person plural object pronoun ; الواو عاطفة ; فعل أمر و«نا» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `ا` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; PRON – 1st person plural object pronoun ; الواو عاطفة ; فعل أمر و«نا» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 3:16:9](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A16%3A9%29)
 ## Pertanyaan terbuka
 
 ## Tautan

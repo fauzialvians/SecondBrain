@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/وإذ يتحاجون في - 40-47#Teks ayat|Ghafir 40:47]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وبرزوا لله جميعا - 14-21#Teks ayat|Ibrahim 14:21]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/ليس على الضعفاء - 9-91#Teks ayat|At-Tawbah 9:91]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أيود أحدكم أن - 2-266#Teks ayat|Al-Baqarah 2:266]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,13 @@ cssclasses:
   - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
   - Sumber: [QAC 9:91:3](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A91%3A3%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أيود أحدكم أن - 2-266#Teks ayat|Al-Baqarah 2:266]]
+  - Bentuk ayat: `ضُعَفَاءُ`
+  - Makna pada ayat: yang lemah
+  - Fungsi gramatikal: ADJ – nominative masculine plural adjective ; صفة مرفوعة
+  - Morfologi QAC: `ADJ – nominative masculine plural adjective ; صفة مرفوعة`
+  - Sumber: [QAC 2:266:23](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A266%3A23%29)
 ## Pertanyaan terbuka
 
 ## Tautan

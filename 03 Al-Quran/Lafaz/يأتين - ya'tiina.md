@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وأذن في الناس - 22-27#Teks ayat|Al-Hajj 22:27]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/واللاتي يأتين الفاحشة - 4-15#Teks ayat|An-Nisa 4:15]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-19#Teks ayat|An-Nisa 4:19]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال إبراهيم - 2-260#Teks ayat|Al-Baqarah 2:260]"
 cssclasses:
   - arabic-note
 ---
@@ -78,6 +79,14 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person feminine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والنون ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 4:19:19](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A19%3A19%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال إبراهيم - 2-260#Teks ayat|Al-Baqarah 2:260]]
+  - Bentuk ayat: `يَأْتِينَكَ`
+  - Makna pada ayat: niscaya dia akan datang kepadamu
+  - Fungsi gramatikal: V – 3rd person feminine plural imperfect verb ; PRON – subject pronoun ; PRON – 2nd person masculine singular object pronoun ; فعل مضارع والنون ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كَ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `V – 3rd person feminine plural imperfect verb ; PRON – subject pronoun ; PRON – 2nd person masculine singular object pronoun ; فعل مضارع والنون ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 2:260:33](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A260%3A33%29)
 ## Pertanyaan terbuka
 
 

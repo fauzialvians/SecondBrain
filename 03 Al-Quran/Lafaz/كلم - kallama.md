@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولما جاء موسى - 7-143#Teks ayat|Al-A'raf 7:143]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ولو أننا نزلنا - 6-111#Teks ayat|Al-An'am 6:111]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ورسلا قد قصصناهم - 4-164#Teks ayat|An-Nisa 4:164]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/تلك الرسل فضلنا - 2-253#Teks ayat|Al-Baqarah 2:253]"
 cssclasses:
   - arabic-note
 ---
@@ -71,6 +72,13 @@ cssclasses:
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular (form II) perfect verb ; الواو استئنافية ; فعل ماض`
   - Sumber: [QAC 4:164:11](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A164%3A11%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/تلك الرسل فضلنا - 2-253#Teks ayat|Al-Baqarah 2:253]]
+  - Bentuk ayat: `كَلَّمَ`
+  - Makna pada ayat: berkata-kata
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) perfect verb ; فعل ماض`
+  - Sumber: [QAC 2:253:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A253%3A9%29)
 ## Pertanyaan terbuka
 
 ## Tautan

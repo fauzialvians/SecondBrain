@@ -27,6 +27,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/والذين إذا فعلوا - 3-135#Teks ayat|Ali 'Imran 3:135]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وما كان قولهم - 3-147#Teks ayat|Ali 'Imran 3:147]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ربنا إننا سمعنا - 3-193#Teks ayat|Ali 'Imran 3:193]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/كدأب آل فرعون - 3-11#Teks ayat|Ali 'Imran 3:11]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/الذين يقولون ربنا - 3-16#Teks ayat|Ali 'Imran 3:16]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/قل إن كنتم - 3-31#Teks ayat|Ali 'Imran 3:31]"
 cssclasses:
   - arabic-note
 ---
@@ -258,6 +261,30 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 1st person plural possessive pronoun ; اسم منصوب و«نا» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 3:193:14](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A193%3A14%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/كدأب آل فرعون - 3-11#Teks ayat|Ali 'Imran 3:11]]
+  - Bentuk ayat: `بِذُنُوبِهِمْ ۗ`
+  - Makna pada ayat: dosa-dosa mereka
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; جار ومجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِ` (huruf jar prefiks), `هِمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; جار ومجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 3:11:11](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A11%3A11%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/الذين يقولون ربنا - 3-16#Teks ayat|Ali 'Imran 3:16]]
+  - Bentuk ayat: `ذُنُوبَنَا`
+  - Makna pada ayat: segala dosa kami
+  - Fungsi gramatikal: N – accusative masculine plural noun ; PRON – 1st person plural possessive pronoun ; اسم منصوب و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 1st person plural possessive pronoun ; اسم منصوب و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 3:16:8](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A16%3A8%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قل إن كنتم - 3-31#Teks ayat|Ali 'Imran 3:31]]
+  - Bentuk ayat: `ذُنُوبَكُمْ ۗ`
+  - Makna pada ayat: dosa-dosamu
+  - Fungsi gramatikal: N – accusative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 3:31:11](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A31%3A11%29)
 ## Pertanyaan terbuka
 
 ## Tautan

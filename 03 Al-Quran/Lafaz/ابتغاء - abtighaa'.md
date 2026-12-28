@@ -14,6 +14,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/والذين صبروا ابتغاء - 13-22#Teks ayat|Ar-Ra'd 13:22]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ولا تهنوا في - 4-104#Teks ayat|An-Nisa 4:104]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/لا خير في - 4-114#Teks ayat|An-Nisa 4:114]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومثل الذين ينفقون - 2-265#Teks ayat|Al-Baqarah 2:265]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ليس عليك هداهم - 2-272#Teks ayat|Al-Baqarah 2:272]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/هو الذي أنزل - 3-7#Teks ayat|Ali 'Imran 3:7]"
 cssclasses:
   - arabic-note
 ---
@@ -108,6 +111,35 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine (form VIII) verbal noun ; اسم منصوب`
   - Sumber: [QAC 4:114:20](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A114%3A20%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومثل الذين ينفقون - 2-265#Teks ayat|Al-Baqarah 2:265]]
+  - Bentuk ayat: `ابْتِغَاءَ`
+  - Makna pada ayat: karena mencari
+  - Fungsi gramatikal: N – accusative masculine (form VIII) verbal noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine (form VIII) verbal noun ; اسم منصوب`
+  - Sumber: [QAC 2:265:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A265%3A5%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ليس عليك هداهم - 2-272#Teks ayat|Al-Baqarah 2:272]]
+  - Bentuk ayat: `ابْتِغَاءَ`
+  - Makna pada ayat: karena mencari
+  - Fungsi gramatikal: N – accusative masculine (form VIII) verbal noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine (form VIII) verbal noun ; اسم منصوب`
+  - Sumber: [QAC 2:272:17](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A272%3A17%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/هو الذي أنزل - 3-7#Teks ayat|Ali 'Imran 3:7]]
+  - Bentuk ayat: `ابْتِغَاءَ`
+  - Makna pada ayat: untuk mengharapkan
+  - Fungsi gramatikal: N – accusative masculine (form VIII) verbal noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine (form VIII) verbal noun ; اسم منصوب`
+  - Sumber: [QAC 3:7:23](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A7%3A23%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/هو الذي أنزل - 3-7#Teks ayat|Ali 'Imran 3:7]]
+  - Bentuk ayat: `وَابْتِغَاءَ`
+  - Makna pada ayat: dan mengharapkan/mencari
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine (form VIII) verbal noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine (form VIII) verbal noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 3:7:25](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A7%3A25%29)
 ## Pertanyaan terbuka
 
 ## Tautan

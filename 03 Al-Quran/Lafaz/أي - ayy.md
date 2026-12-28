@@ -29,6 +29,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قل أي شيء - 6-19#Teks ayat|Al-An'am 6:19]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وكيف أخاف ما - 6-81#Teks ayat|Al-An'am 6:81]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يوصيكم الله في - 4-11#Teks ayat|An-Nisa 4:11]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ذلك من أنباء - 3-44#Teks ayat|Ali 'Imran 3:44]"
 cssclasses:
   - arabic-note
 ---
@@ -246,6 +247,14 @@ cssclasses:
   - Morfologi QAC: `INTG – nominative interrogative noun ; PRON – 3rd person masculine plural object pronoun ; اسم استفهام مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 4:11:60](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A11%3A60%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ذلك من أنباء - 3-44#Teks ayat|Ali 'Imran 3:44]]
+  - Bentuk ayat: `أَيُّهُمْ`
+  - Makna pada ayat: siapa diantara mereka
+  - Fungsi gramatikal: INTG – nominative interrogative noun ; PRON – 3rd person masculine plural object pronoun ; اسم استفهام مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `INTG – nominative interrogative noun ; PRON – 3rd person masculine plural object pronoun ; اسم استفهام مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 3:44:13](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A44%3A13%29)
 ## Pertanyaan terbuka
 
 ## Tautan

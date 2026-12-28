@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ولقد أرسلنا نوحا - 29-14#Teks ayat|Al-Ankabut 29:14]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ويستعجلونك بالعذاب ولن - 22-47#Teks ayat|Al-Hajj 22:47]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قال فإنها محرمة - 5-26#Teks ayat|Al-Ma'idah 5:26]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الله لا إله - 2-255#Teks ayat|Al-Baqarah 2:255]"
 cssclasses:
   - arabic-note
 ---
@@ -87,6 +88,13 @@ cssclasses:
   - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 5:26:6](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A26%3A6%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الله لا إله - 2-255#Teks ayat|Al-Baqarah 2:255]]
+  - Bentuk ayat: `سِنَةٌ`
+  - Makna pada ayat: kantuk
+  - Fungsi gramatikal: N – nominative feminine indefinite noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 2:255:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A255%3A10%29)
 ## Pertanyaan terbuka
 
 

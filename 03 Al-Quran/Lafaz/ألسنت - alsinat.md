@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ويجعلون لله ما - 16-62#Teks ayat|An-Nahl 16:62]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ولا تقولوا لما - 16-116#Teks ayat|An-Nahl 16:116]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/من الذين هادوا - 4-46#Teks ayat|An-Nisa 4:46]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/وإن منهم لفريقا - 3-78#Teks ayat|Ali 'Imran 3:78]"
 cssclasses:
   - arabic-note
 ---
@@ -123,6 +124,14 @@ cssclasses:
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine plural noun → Tongue ; PRON – 3rd person masculine plural possessive pronoun ; جار ومجرور و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 4:46:16](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A46%3A16%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وإن منهم لفريقا - 3-78#Teks ayat|Ali 'Imran 3:78]]
+  - Bentuk ayat: `أَلْسِنَتَهُم`
+  - Makna pada ayat: lidah mereka
+  - Fungsi gramatikal: N – accusative masculine plural noun → Tongue ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُم` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – accusative masculine plural noun → Tongue ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 3:78:5](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A78%3A5%29)
 ## Pertanyaan terbuka
 
 ## Tautan

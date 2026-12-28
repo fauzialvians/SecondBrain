@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/014 Ibrahim/ألم تر كيف - 14-24#Teks ayat|Ibrahim 14:24]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/هو الذي يسيركم - 10-22#Teks ayat|Yunus 10:22]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/وعد الله المؤمنين - 9-72#Teks ayat|At-Tawbah 9:72]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/هنالك دعا زكريا - 3-38#Teks ayat|Ali 'Imran 3:38]"
 cssclasses:
   - arabic-note
 ---
@@ -104,6 +105,13 @@ cssclasses:
   - Morfologi QAC: `ADJ – accusative feminine singular indefinite adjective ; صفة منصوبة`
   - Sumber: [QAC 9:72:13](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A72%3A13%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/هنالك دعا زكريا - 3-38#Teks ayat|Ali 'Imran 3:38]]
+  - Bentuk ayat: `طَيِّبَةً ۖ`
+  - Makna pada ayat: yang baik
+  - Fungsi gramatikal: ADJ – accusative feminine singular indefinite adjective ; صفة منصوبة
+  - Morfologi QAC: `ADJ – accusative feminine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 3:38:12](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A38%3A12%29)
 ## Pertanyaan terbuka
 
 

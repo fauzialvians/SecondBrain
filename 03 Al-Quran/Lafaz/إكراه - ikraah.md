@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "pemaksaan"
 occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/وليستعفف الذين لا - 24-33#Teks ayat|An-Nur 24:33]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/لا إكراه في - 2-256#Teks ayat|Al-Baqarah 2:256]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,13 @@ cssclasses:
   - Morfologi QAC: `N – genitive masculine (form IV) verbal noun ; PRON – 3rd person feminine plural possessive pronoun ; اسم مجرور و«هن» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 24:33:46](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A33%3A46%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/لا إكراه في - 2-256#Teks ayat|Al-Baqarah 2:256]]
+  - Bentuk ayat: `إِكْرَاهَ`
+  - Makna pada ayat: paksaan
+  - Fungsi gramatikal: N – accusative masculine (form IV) verbal noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine (form IV) verbal noun ; اسم منصوب`
+  - Sumber: [QAC 2:256:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A256%3A2%29)
 ## Pertanyaan terbuka
 
 ## Tautan

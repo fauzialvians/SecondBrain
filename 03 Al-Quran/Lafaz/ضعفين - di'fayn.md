@@ -7,6 +7,7 @@ meaning: "dua kali lipat"
 occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ربنا آتهم ضعفين - 33-68#Teks ayat|Al-Ahzab 33:68]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا نساء النبي من - 33-30#Teks ayat|Al-Ahzab 33:30]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومثل الذين ينفقون - 2-265#Teks ayat|Al-Baqarah 2:265]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,13 @@ cssclasses:
   - Morfologi QAC: `ADJ – nominative masculine dual adjective ; صفة مرفوعة`
   - Sumber: [QAC 33:30:11](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A30%3A11%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومثل الذين ينفقون - 2-265#Teks ayat|Al-Baqarah 2:265]]
+  - Bentuk ayat: `ضِعْفَيْنِ`
+  - Makna pada ayat: dua kali lipat
+  - Fungsi gramatikal: N – accusative masculine dual noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine dual noun ; اسم منصوب`
+  - Sumber: [QAC 2:265:18](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A265%3A18%29)
 ## Pertanyaan terbuka
 
 ## Tautan

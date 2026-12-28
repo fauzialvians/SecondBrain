@@ -12,6 +12,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وهو الذي أحياكم - 22-66#Teks ayat|Al-Hajj 22:66]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/والله أنزل من - 16-65#Teks ayat|An-Nahl 16:65]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/من أجل ذلك - 5-32#Teks ayat|Al-Ma'idah 5:32]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تر إلى - 2-258#Teks ayat|Al-Baqarah 2:258]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ورسولا إلى بني - 3-49#Teks ayat|Ali 'Imran 3:49]"
 cssclasses:
   - arabic-note
 ---
@@ -106,6 +108,21 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; فعل ماض`
   - Sumber: [QAC 5:32:25](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A32%3A25%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تر إلى - 2-258#Teks ayat|Al-Baqarah 2:258]]
+  - Bentuk ayat: `أُحْيِي`
+  - Makna pada ayat: saya menghidupkan
+  - Fungsi gramatikal: V – 1st person singular (form IV) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 1st person singular (form IV) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 2:258:22](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A258%3A22%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ورسولا إلى بني - 3-49#Teks ayat|Ali 'Imran 3:49]]
+  - Bentuk ayat: `وَأُحْيِي`
+  - Makna pada ayat: dan aku menghidupkan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person singular (form IV) imperfect verb ; الواو عاطفة ; فعل مضارع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person singular (form IV) imperfect verb ; الواو عاطفة ; فعل مضارع`
+  - Sumber: [QAC 3:49:27](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A49%3A27%29)
 ## Pertanyaan terbuka
 
 ## Tautan

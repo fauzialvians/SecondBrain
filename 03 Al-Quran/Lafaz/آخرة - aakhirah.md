@@ -103,6 +103,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/فآتاهم الله ثواب - 3-148#Teks ayat|Ali 'Imran 3:148]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ولقد صدقكم الله - 3-152#Teks ayat|Ali 'Imran 3:152]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ولا يحزنك الذين - 3-176#Teks ayat|Ali 'Imran 3:176]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/أولئك الذين حبطت - 3-22#Teks ayat|Ali 'Imran 3:22]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/إذ قالت الملائكة - 3-45#Teks ayat|Ali 'Imran 3:45]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/فأما الذين كفروا - 3-56#Teks ayat|Ali 'Imran 3:56]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين يشترون - 3-77#Teks ayat|Ali 'Imran 3:77]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ومن يبتغ غير - 3-85#Teks ayat|Ali 'Imran 3:85]"
 cssclasses:
   - arabic-note
 ---
@@ -934,6 +939,44 @@ cssclasses:
   - Morfologi QAC: `N – genitive feminine singular noun ; اسم مجرور`
   - Sumber: [QAC 3:176:19](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A176%3A19%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/أولئك الذين حبطت - 3-22#Teks ayat|Ali 'Imran 3:22]]
+  - Bentuk ayat: `وَالْآخِرَةِ`
+  - Makna pada ayat: dan akhirat
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive feminine singular noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive feminine singular noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 3:22:7](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A22%3A7%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إذ قالت الملائكة - 3-45#Teks ayat|Ali 'Imran 3:45]]
+  - Bentuk ayat: `وَالْآخِرَةِ`
+  - Makna pada ayat: dan akhirat
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive feminine singular noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive feminine singular noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 3:45:18](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A45%3A18%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فأما الذين كفروا - 3-56#Teks ayat|Ali 'Imran 3:56]]
+  - Bentuk ayat: `وَالْآخِرَةِ`
+  - Makna pada ayat: dan akhirat
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive feminine singular noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive feminine singular noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 3:56:9](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A56%3A9%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين يشترون - 3-77#Teks ayat|Ali 'Imran 3:77]]
+  - Bentuk ayat: `الْآخِرَةِ`
+  - Makna pada ayat: akhirat
+  - Fungsi gramatikal: N – genitive feminine singular noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive feminine singular noun ; اسم مجرور`
+  - Sumber: [QAC 3:77:14](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A77%3A14%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ومن يبتغ غير - 3-85#Teks ayat|Ali 'Imran 3:85]]
+  - Bentuk ayat: `الْآخِرَةِ`
+  - Makna pada ayat: akhirat
+  - Fungsi gramatikal: N – genitive feminine singular noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive feminine singular noun ; اسم مجرور`
+  - Sumber: [QAC 3:85:11](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A85%3A11%29)
 ## Pertanyaan terbuka
 
 ## Tautan

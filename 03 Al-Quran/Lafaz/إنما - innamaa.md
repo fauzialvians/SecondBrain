@@ -18,6 +18,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/064 At-Taghabun/إنما أموالكم وأولادكم - 64-15#Teks ayat|At-Taghabun 64:15]]"
   - "[[03 Al-Quran/Ayat/066 At-Tahrim/يا أيها الذين كفروا - 66-7#Teks ayat|At-Tahrim 66:7]]"
   - "[[03 Al-Quran/Ayat/052 At-Tur/اصلوها فاصبروا أو - 52-16#Teks ayat|At-Tur 52:16]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الذين يأكلون الربا - 2-275#Teks ayat|Al-Baqarah 2:275]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/فإن حاجوك فقل - 3-20#Teks ayat|Ali 'Imran 3:20]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/قالت رب أنى - 3-47#Teks ayat|Ali 'Imran 3:47]"
 cssclasses:
   - arabic-note
 ---
@@ -148,6 +151,29 @@ cssclasses:
   - Morfologi QAC: `ACC – accusative particle ; PREV – preventive particle mā ; كافة ومكفوفة`
   - Sumber: [QAC 52:16:8](https://corpus.quran.com/wordmorphology.jsp?location=%2852%3A16%3A8%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الذين يأكلون الربا - 2-275#Teks ayat|Al-Baqarah 2:275]]
+  - Bentuk ayat: `إِنَّمَا`
+  - Makna pada ayat: sesungguhnya hanyalah
+  - Fungsi gramatikal: ACC – accusative particle ; PREV – preventive particle mā ; كافة ومكفوفة
+  - Morfologi QAC: `ACC – accusative particle ; PREV – preventive particle mā ; كافة ومكفوفة`
+  - Sumber: [QAC 2:275:17](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A275%3A17%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فإن حاجوك فقل - 3-20#Teks ayat|Ali 'Imran 3:20]]
+  - Bentuk ayat: `فَإِنَّمَا`
+  - Makna pada ayat: maka sesungguhnya hanyalah
+  - Fungsi gramatikal: RSLT – prefixed result particle ; ACC – accusative particle ; PREV – preventive particle mā ; الفاء واقعة في جواب الشرط ; كافة ومكفوفة
+  - Imbuhan: `فَ` (partikel fa prefiks)
+  - Morfologi QAC: `RSLT – prefixed result particle ; ACC – accusative particle ; PREV – preventive particle mā ; الفاء واقعة في جواب الشرط ; كافة ومكفوفة`
+  - Sumber: [QAC 3:20:21](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A20%3A21%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قالت رب أنى - 3-47#Teks ayat|Ali 'Imran 3:47]]
+  - Bentuk ayat: `فَإِنَّمَا`
+  - Makna pada ayat: maka sesungguhnya
+  - Fungsi gramatikal: RSLT – prefixed result particle ; ACC – accusative particle ; PREV – preventive particle mā ; الفاء واقعة في جواب الشرط ; كافة ومكفوفة
+  - Imbuhan: `فَ` (partikel fa prefiks)
+  - Morfologi QAC: `RSLT – prefixed result particle ; ACC – accusative particle ; PREV – preventive particle mā ; الفاء واقعة في جواب الشرط ; كافة ومكفوفة`
+  - Sumber: [QAC 3:47:19](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A47%3A19%29)
 ## Pertanyaan terbuka
 
 ## Tautan

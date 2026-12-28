@@ -10,6 +10,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/أفمن هو قائم - 13-33#Teks ayat|Ar-Ra'd 13:33]]"
   - "[[03 Al-Quran/Ayat/011 Hud/ذلك من أنباء - 11-100#Teks ayat|Hud 11:100]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/وإذا مس الإنسان - 10-12#Teks ayat|Yunus 10:12]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/شهد الله أنه - 3-18#Teks ayat|Ali 'Imran 3:18]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/فنادته الملائكة وهو - 3-39#Teks ayat|Ali 'Imran 3:39]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ومن أهل الكتاب - 3-75#Teks ayat|Ali 'Imran 3:75]"
 cssclasses:
   - arabic-note
 ---
@@ -79,6 +82,27 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine indefinite active participle ; اسم منصوب`
   - Sumber: [QAC 10:12:10](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A12%3A10%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/شهد الله أنه - 3-18#Teks ayat|Ali 'Imran 3:18]]
+  - Bentuk ayat: `قَائِمًا`
+  - Makna pada ayat: yang menegakkan
+  - Fungsi gramatikal: N – accusative masculine indefinite active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine indefinite active participle ; اسم منصوب`
+  - Sumber: [QAC 3:18:11](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A18%3A11%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فنادته الملائكة وهو - 3-39#Teks ayat|Ali 'Imran 3:39]]
+  - Bentuk ayat: `قَائِمٌ`
+  - Makna pada ayat: sedang berdiri
+  - Fungsi gramatikal: N – nominative masculine indefinite active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine indefinite active participle ; اسم مرفوع`
+  - Sumber: [QAC 3:39:4](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A39%3A4%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ومن أهل الكتاب - 3-75#Teks ayat|Ali 'Imran 3:75]]
+  - Bentuk ayat: `قَائِمًا ۗ`
+  - Makna pada ayat: berdiri
+  - Fungsi gramatikal: N – accusative masculine indefinite active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine indefinite active participle ; اسم منصوب`
+  - Sumber: [QAC 3:75:22](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A75%3A22%29)
 ## Pertanyaan terbuka
 
 

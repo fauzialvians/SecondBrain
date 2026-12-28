@@ -25,6 +25,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/أوعجبتم أن جاءكم - 7-69#Teks ayat|Al-A'raf 7:69]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ولو جعلناه ملكا - 6-9#Teks ayat|Al-An'am 6:9]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ولكم نصف ما - 4-12#Teks ayat|An-Nisa 4:12]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-282#Teks ayat|Al-Baqarah 2:282]"
 cssclasses:
   - arabic-note
 ---
@@ -239,6 +240,14 @@ cssclasses:
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 4:12:52](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A12%3A52%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-282#Teks ayat|Al-Baqarah 2:282]]
+  - Bentuk ayat: `فَرَجُلٌ`
+  - Makna pada ayat: maka seorang lelaki
+  - Fungsi gramatikal: REM – prefixed resumption particle ; N – nominative masculine indefinite noun ; الفاء استئنافية ; اسم مرفوع
+  - Imbuhan: `فَ` (partikel fa prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; N – nominative masculine indefinite noun ; الفاء استئنافية ; اسم مرفوع`
+  - Sumber: [QAC 2:282:60](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A282%3A60%29)
 ## Pertanyaan terbuka
 
 ## Tautan

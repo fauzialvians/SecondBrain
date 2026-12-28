@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وإن يمسسك الله - 6-17#Teks ayat|Al-An'am 6:17]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/إن يمسسكم قرح - 3-140#Teks ayat|Ali 'Imran 3:140]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/فانقلبوا بنعمة من - 3-174#Teks ayat|Ali 'Imran 3:174]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/قالت رب أنى - 3-47#Teks ayat|Ali 'Imran 3:47]"
 cssclasses:
   - arabic-note
 ---
@@ -92,6 +93,14 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, jussive mood ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع مجزوم و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 3:174:7](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A174%3A7%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قالت رب أنى - 3-47#Teks ayat|Ali 'Imran 3:47]]
+  - Bentuk ayat: `يَمْسَسْنِي`
+  - Makna pada ayat: aku disentuh
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, jussive mood ; PRON – 1st person singular object pronoun ; فعل مضارع مجزوم والياء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نِي` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, jussive mood ; PRON – 1st person singular object pronoun ; فعل مضارع مجزوم والياء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 3:47:8](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A47%3A8%29)
 ## Pertanyaan terbuka
 
 ## Tautan

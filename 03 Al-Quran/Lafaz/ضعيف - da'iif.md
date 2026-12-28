@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/قالوا يا شعيب ما - 11-91#Teks ayat|Hud 11:91]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يريد الله أن - 4-28#Teks ayat|An-Nisa 4:28]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/الذين آمنوا يقاتلون - 4-76#Teks ayat|An-Nisa 4:76]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-282#Teks ayat|Al-Baqarah 2:282]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,13 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
   - Sumber: [QAC 4:76:20](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A76%3A20%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-282#Teks ayat|Al-Baqarah 2:282]]
+  - Bentuk ayat: `ضَعِيفًا`
+  - Makna pada ayat: lemah (keadaannya)
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 2:282:42](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A282%3A42%29)
 ## Pertanyaan terbuka
 
 ## Tautan

@@ -7,6 +7,7 @@ meaning: "Maha Pemberi"
 occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/أم عندهم خزائن - 38-9#Teks ayat|Sad 38:9]]"
   - "[[03 Al-Quran/Ayat/038 Sad/قال رب اغفر - 38-35#Teks ayat|Sad 38:35]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ربنا لا تزغ - 3-8#Teks ayat|Ali 'Imran 3:8]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,13 @@ cssclasses:
   - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
   - Sumber: [QAC 38:35:15](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A35%3A15%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ربنا لا تزغ - 3-8#Teks ayat|Ali 'Imran 3:8]]
+  - Bentuk ayat: `الْوَهَّابُ`
+  - Makna pada ayat: Maha Pemberi
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 3:8:15](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A8%3A15%29)
 ## Pertanyaan terbuka
 
 ## Tautan

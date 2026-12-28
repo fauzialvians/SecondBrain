@@ -43,6 +43,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/فأما الذين آمنوا - 4-175#Teks ayat|An-Nisa 4:175]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/يوم تبيض وجوه - 3-106#Teks ayat|Ali 'Imran 3:106]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وأما الذين ابيضت - 3-107#Teks ayat|Ali 'Imran 3:107]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/هو الذي أنزل - 3-7#Teks ayat|Ali 'Imran 3:7]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/فأما الذين كفروا - 3-56#Teks ayat|Ali 'Imran 3:56]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/وأما الذين آمنوا - 3-57#Teks ayat|Ali 'Imran 3:57]"
 cssclasses:
   - arabic-note
 ---
@@ -382,6 +385,30 @@ cssclasses:
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; EXL – explanation particle ; الواو عاطفة ; حرف تفصيل`
   - Sumber: [QAC 3:107:1](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A107%3A1%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/هو الذي أنزل - 3-7#Teks ayat|Ali 'Imran 3:7]]
+  - Bentuk ayat: `فَأَمَّا`
+  - Makna pada ayat: maka adapun
+  - Fungsi gramatikal: REM – prefixed resumption particle ; EXL – explanation particle ; الفاء استئنافية ; حرف تفصيل
+  - Imbuhan: `فَ` (partikel fa prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; EXL – explanation particle ; الفاء استئنافية ; حرف تفصيل`
+  - Sumber: [QAC 3:7:14](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A7%3A14%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فأما الذين كفروا - 3-56#Teks ayat|Ali 'Imran 3:56]]
+  - Bentuk ayat: `فَأَمَّا`
+  - Makna pada ayat: maka adapun
+  - Fungsi gramatikal: REM – prefixed resumption particle ; EXL – explanation particle ; الفاء استئنافية ; حرف تفصيل
+  - Imbuhan: `فَ` (partikel fa prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; EXL – explanation particle ; الفاء استئنافية ; حرف تفصيل`
+  - Sumber: [QAC 3:56:1](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A56%3A1%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وأما الذين آمنوا - 3-57#Teks ayat|Ali 'Imran 3:57]]
+  - Bentuk ayat: `وَأَمَّا`
+  - Makna pada ayat: dan adapun
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; EXL – explanation particle ; الواو عاطفة ; حرف تفصيل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; EXL – explanation particle ; الواو عاطفة ; حرف تفصيل`
+  - Sumber: [QAC 3:57:1](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A57%3A1%29)
 ## Pertanyaan terbuka
 
 ## Tautan

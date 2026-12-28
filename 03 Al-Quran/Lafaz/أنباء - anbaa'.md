@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/وكلا نقص عليك - 11-120#Teks ayat|Hud 11:120]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/تلك القرى نقص - 7-101#Teks ayat|Al-A'raf 7:101]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/فقد كذبوا بالحق - 6-5#Teks ayat|Al-An'am 6:5]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ذلك من أنباء - 3-44#Teks ayat|Ali 'Imran 3:44]"
 cssclasses:
   - arabic-note
 ---
@@ -127,6 +128,13 @@ cssclasses:
   - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
   - Sumber: [QAC 6:5:8](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A5%3A8%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ذلك من أنباء - 3-44#Teks ayat|Ali 'Imran 3:44]]
+  - Bentuk ayat: `أَنبَاءِ`
+  - Makna pada ayat: berita-berita
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 3:44:3](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A44%3A3%29)
 ## Pertanyaan terbuka
 
 

@@ -29,6 +29,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قل يا أهل الكتاب - 5-77#Teks ayat|Al-Ma'idah 5:77]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ودوا لو تكفرون - 4-89#Teks ayat|An-Nisa 4:89]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ليسوا سواء من - 3-113#Teks ayat|Ali 'Imran 3:113]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/قل يا أهل الكتاب - 3-64#Teks ayat|Ali 'Imran 3:64]"
 cssclasses:
   - arabic-note
 ---
@@ -242,6 +243,13 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 3:113:2](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A113%3A2%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قل يا أهل الكتاب - 3-64#Teks ayat|Ali 'Imran 3:64]]
+  - Bentuk ayat: `سَوَاءٍ`
+  - Makna pada ayat: yang sama
+  - Fungsi gramatikal: ADJ – genitive masculine indefinite adjective ; صفة مجرورة
+  - Morfologi QAC: `ADJ – genitive masculine indefinite adjective ; صفة مجرورة`
+  - Sumber: [QAC 3:64:7](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A64%3A7%29)
 ## Pertanyaan terbuka
 
 

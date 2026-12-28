@@ -7,6 +7,7 @@ meaning: "kembali"
 occurrences:
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/والقمر قدرناه منازل - 36-39#Teks ayat|Ya-Sin 36:39]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-95#Teks ayat|Al-Ma'idah 5:95]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الذين يأكلون الربا - 2-275#Teks ayat|Al-Baqarah 2:275]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,13 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 5:95:43](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A95%3A43%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الذين يأكلون الربا - 2-275#Teks ayat|Al-Baqarah 2:275]]
+  - Bentuk ayat: `عَادَ`
+  - Makna pada ayat: (ia) mengulangi
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 2:275:39](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A275%3A39%29)
 ## Pertanyaan terbuka
 
 ## Tautan

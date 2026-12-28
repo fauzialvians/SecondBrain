@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/031 Luqman/يا بني إنها إن - 31-16#Teks ayat|Luqman 31:16]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ونضع الموازين القسط - 21-47#Teks ayat|Al-Anbiya 21:47]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وعنده مفاتح الغيب - 6-59#Teks ayat|Al-An'am 6:59]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/مثل الذين ينفقون - 2-261#Teks ayat|Al-Baqarah 2:261]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,20 @@ cssclasses:
   - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 6:59:20](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A59%3A20%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/مثل الذين ينفقون - 2-261#Teks ayat|Al-Baqarah 2:261]]
+  - Bentuk ayat: `حَبَّةٍ`
+  - Makna pada ayat: biji/benih
+  - Fungsi gramatikal: N – genitive feminine indefinite noun → Grain ; اسم مجرور
+  - Morfologi QAC: `N – genitive feminine indefinite noun → Grain ; اسم مجرور`
+  - Sumber: [QAC 2:261:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A261%3A9%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/مثل الذين ينفقون - 2-261#Teks ayat|Al-Baqarah 2:261]]
+  - Bentuk ayat: `حَبَّةٍ ۗ`
+  - Makna pada ayat: biji/benih
+  - Fungsi gramatikal: N – genitive feminine indefinite noun → Grain ; اسم مجرور
+  - Morfologi QAC: `N – genitive feminine indefinite noun → Grain ; اسم مجرور`
+  - Sumber: [QAC 2:261:17](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A261%3A17%29)
 ## Pertanyaan terbuka
 
 ## Tautan

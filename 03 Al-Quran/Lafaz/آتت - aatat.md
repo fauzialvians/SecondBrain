@@ -7,6 +7,7 @@ meaning: "menghasilkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/كلتا الجنتين آتت - 18-33#Teks ayat|Al-Kahf 18:33]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/فلما سمعت بمكرهن - 12-31#Teks ayat|Yusuf 12:31]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومثل الذين ينفقون - 2-265#Teks ayat|Al-Baqarah 2:265]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person feminine singular (form IV) perfect verb ; الواو عاطفة ; فعل ماض`
   - Sumber: [QAC 12:31:9](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A31%3A9%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومثل الذين ينفقون - 2-265#Teks ayat|Al-Baqarah 2:265]]
+  - Bentuk ayat: `فَآتَتْ`
+  - Makna pada ayat: maka mendatangkan/menghasilkan
+  - Fungsi gramatikal: CAUS – prefixed particle of cause ; V – 3rd person feminine singular (form IV) perfect verb ; الفاء سببية ; فعل ماض
+  - Imbuhan: `فَ` (partikel fa prefiks)
+  - Morfologi QAC: `CAUS – prefixed particle of cause ; V – 3rd person feminine singular (form IV) perfect verb ; الفاء سببية ; فعل ماض`
+  - Sumber: [QAC 2:265:16](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A265%3A16%29)
 ## Pertanyaan terbuka
 
 ## Tautan

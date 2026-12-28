@@ -23,6 +23,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وكذلك بعثناهم ليتساءلوا - 18-19#Teks ayat|Al-Kahf 18:19]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وكم من قرية - 7-4#Teks ayat|Al-A'raf 7:4]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ألم يروا كم - 6-6#Teks ayat|Al-An'am 6:6]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أو كالذي مر - 2-259#Teks ayat|Al-Baqarah 2:259]"
 cssclasses:
   - arabic-note
 ---
@@ -186,6 +187,13 @@ cssclasses:
   - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
   - Sumber: [QAC 6:6:3](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A6%3A3%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أو كالذي مر - 2-259#Teks ayat|Al-Baqarah 2:259]]
+  - Bentuk ayat: `كَمْ`
+  - Makna pada ayat: berapa (lama)
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 2:259:24](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A259%3A24%29)
 ## Pertanyaan terbuka
 
 ## Tautan

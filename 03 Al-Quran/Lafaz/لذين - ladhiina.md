@@ -18,6 +18,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/يوم يقول المنافقون - 57-13#Teks ayat|Al-Hadid 57:13]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/۞ ألم يأن للذين - 57-16#Teks ayat|Al-Hadid 57:16]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/سابقوا إلى مغفرة - 57-21#Teks ayat|Al-Hadid 57:21]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/قل للذين كفروا - 3-12#Teks ayat|Ali 'Imran 3:12]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/قل أؤنبئكم بخير - 3-15#Teks ayat|Ali 'Imran 3:15]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/فإن حاجوك فقل - 3-20#Teks ayat|Ali 'Imran 3:20]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن أولى الناس - 3-68#Teks ayat|Ali 'Imran 3:68]"
 cssclasses:
   - arabic-note
 ---
@@ -150,6 +154,38 @@ cssclasses:
   - Morfologi QAC: `P – prefixed preposition lām ; REL – masculine plural relative pronoun ; جار ومجرور`
   - Sumber: [QAC 57:21:12](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A21%3A12%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قل للذين كفروا - 3-12#Teks ayat|Ali 'Imran 3:12]]
+  - Bentuk ayat: `لِّلَّذِينَ`
+  - Makna pada ayat: kepada orang-orang yang
+  - Fungsi gramatikal: P – prefixed preposition lām ; REL – masculine plural relative pronoun ; جار ومجرور
+  - Imbuhan: `لِّ` (imbuhan prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; REL – masculine plural relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 3:12:2](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A12%3A2%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قل أؤنبئكم بخير - 3-15#Teks ayat|Ali 'Imran 3:15]]
+  - Bentuk ayat: `لِلَّذِينَ`
+  - Makna pada ayat: bagi orang-orang yang
+  - Fungsi gramatikal: P – prefixed preposition lām ; REL – masculine plural relative pronoun ; جار ومجرور
+  - Imbuhan: `لِ` (imbuhan prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; REL – masculine plural relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 3:15:6](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A15%3A6%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فإن حاجوك فقل - 3-20#Teks ayat|Ali 'Imran 3:20]]
+  - Bentuk ayat: `لِّلَّذِينَ`
+  - Makna pada ayat: kepada orang-orang yang
+  - Fungsi gramatikal: P – prefixed preposition lām ; REL – masculine plural relative pronoun ; جار ومجرور
+  - Imbuhan: `لِّ` (imbuhan prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; REL – masculine plural relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 3:20:10](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A20%3A10%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن أولى الناس - 3-68#Teks ayat|Ali 'Imran 3:68]]
+  - Bentuk ayat: `لَلَّذِينَ`
+  - Makna pada ayat: bagi orang-orang yang
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; REL – masculine plural relative pronoun ; اللام لام التوكيد ; اسم موصول
+  - Imbuhan: `لَ` (huruf taqlīd prefiks)
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; REL – masculine plural relative pronoun ; اللام لام التوكيد ; اسم موصول`
+  - Sumber: [QAC 3:68:5](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A68%3A5%29)
 ## Pertanyaan terbuka
 
 ## Tautan

@@ -11,6 +11,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/يحلفون بالله ما - 9-74#Teks ayat|At-Tawbah 9:74]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/فمن يرد الله - 6-125#Teks ayat|Al-An'am 6:125]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/حرمت عليكم الميتة - 5-3#Teks ayat|Al-Ma'idah 5:3]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن الدين عند - 3-19#Teks ayat|Ali 'Imran 3:19]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ومن يبتغ غير - 3-85#Teks ayat|Ali 'Imran 3:85]"
 cssclasses:
   - arabic-note
 ---
@@ -89,6 +91,20 @@ cssclasses:
   - Morfologi QAC: `PN – accusative masculine (form IV) verbal noun → Islam ; اسم علم منصوب`
   - Sumber: [QAC 5:3:49](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A3%3A49%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن الدين عند - 3-19#Teks ayat|Ali 'Imran 3:19]]
+  - Bentuk ayat: `الْإِسْلَامُ ۗ`
+  - Makna pada ayat: Islam
+  - Fungsi gramatikal: PN – nominative masculine (form IV) verbal noun → Islam ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative masculine (form IV) verbal noun → Islam ; اسم علم مرفوع`
+  - Sumber: [QAC 3:19:5](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A19%3A5%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ومن يبتغ غير - 3-85#Teks ayat|Ali 'Imran 3:85]]
+  - Bentuk ayat: `الْإِسْلَامِ`
+  - Makna pada ayat: Islam
+  - Fungsi gramatikal: PN – genitive masculine (form IV) verbal noun → Islam ; اسم علم مجرور
+  - Morfologi QAC: `PN – genitive masculine (form IV) verbal noun → Islam ; اسم علم مجرور`
+  - Sumber: [QAC 3:85:4](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A85%3A4%29)
 ## Pertanyaan terbuka
 
 

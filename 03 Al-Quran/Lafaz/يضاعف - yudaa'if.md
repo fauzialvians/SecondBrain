@@ -7,6 +7,7 @@ meaning: "Dia melipatgandakan"
 occurrences:
   - "[[03 Al-Quran/Ayat/064 At-Taghabun/إن تقرضوا الله - 64-17#Teks ayat|At-Taghabun 64:17]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/إن الله لا - 4-40#Teks ayat|An-Nisa 4:40]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/مثل الذين ينفقون - 2-261#Teks ayat|Al-Baqarah 2:261]"
 cssclasses:
   - arabic-note
 ---
@@ -53,6 +54,13 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine singular (form III) imperfect verb, jussive mood ; PRON – 3rd person feminine singular object pronoun ; فعل مضارع مجزوم و«ها» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 4:40:10](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A40%3A10%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/مثل الذين ينفقون - 2-261#Teks ayat|Al-Baqarah 2:261]]
+  - Bentuk ayat: `يُضَاعِفُ`
+  - Makna pada ayat: Dia melipat gandakan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form III) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form III) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 2:261:19](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A261%3A19%29)
 ## Pertanyaan terbuka
 
 ## Tautan

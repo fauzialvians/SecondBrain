@@ -33,6 +33,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/لا شريك له - 6-163#Teks ayat|Al-An'am 6:163]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذ أوحيت إلى - 5-111#Teks ayat|Al-Ma'idah 5:111]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/يا أيها الذين آمنوا - 3-102#Teks ayat|Ali 'Imran 3:102]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/فلما أحس عيسى - 3-52#Teks ayat|Ali 'Imran 3:52]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/قل يا أهل الكتاب - 3-64#Teks ayat|Ali 'Imran 3:64]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ولا يأمركم أن - 3-80#Teks ayat|Ali 'Imran 3:80]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/قل آمنا بالله - 3-84#Teks ayat|Ali 'Imran 3:84]"
 cssclasses:
   - arabic-note
 ---
@@ -270,6 +274,34 @@ cssclasses:
   - Morfologi QAC: `N – nominative masculine plural (form IV) active participle → Islam ; اسم مرفوع`
   - Sumber: [QAC 3:102:12](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A102%3A12%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فلما أحس عيسى - 3-52#Teks ayat|Ali 'Imran 3:52]]
+  - Bentuk ayat: `مُسْلِمُونَ`
+  - Makna pada ayat: orang-orang yang meyerahkan diri
+  - Fungsi gramatikal: N – nominative masculine plural (form IV) active participle → Islam ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural (form IV) active participle → Islam ; اسم مرفوع`
+  - Sumber: [QAC 3:52:20](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A52%3A20%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قل يا أهل الكتاب - 3-64#Teks ayat|Ali 'Imran 3:64]]
+  - Bentuk ayat: `مُسْلِمُونَ`
+  - Makna pada ayat: orang-orang yang menyerahkan diri
+  - Fungsi gramatikal: N – nominative masculine plural (form IV) active participle → Islam ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural (form IV) active participle → Islam ; اسم مرفوع`
+  - Sumber: [QAC 3:64:31](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A64%3A31%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ولا يأمركم أن - 3-80#Teks ayat|Ali 'Imran 3:80]]
+  - Bentuk ayat: `مُّسْلِمُونَ`
+  - Makna pada ayat: (beragama) Islam
+  - Fungsi gramatikal: N – nominative masculine plural (form IV) active participle → Islam ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural (form IV) active participle → Islam ; اسم مرفوع`
+  - Sumber: [QAC 3:80:13](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A80%3A13%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قل آمنا بالله - 3-84#Teks ayat|Ali 'Imran 3:84]]
+  - Bentuk ayat: `مُسْلِمُونَ`
+  - Makna pada ayat: orang-orang yang menyerahkan diri
+  - Fungsi gramatikal: N – nominative masculine plural (form IV) active participle → Islam ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural (form IV) active participle → Islam ; اسم مرفوع`
+  - Sumber: [QAC 3:84:29](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A84%3A29%29)
 ## Pertanyaan terbuka
 
 

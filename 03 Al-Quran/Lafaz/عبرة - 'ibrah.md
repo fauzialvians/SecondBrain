@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/يقلب الله الليل - 24-44#Teks ayat|An-Nur 24:44]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وإن لكم في - 16-66#Teks ayat|An-Nahl 16:66]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/لقد كان في - 12-111#Teks ayat|Yusuf 12:111]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/قد كان لكم - 3-13#Teks ayat|Ali 'Imran 3:13]"
 cssclasses:
   - arabic-note
 ---
@@ -82,6 +83,14 @@ cssclasses:
   - Morfologi QAC: `N – nominative feminine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 12:111:5](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A111%3A5%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قد كان لكم - 3-13#Teks ayat|Ali 'Imran 3:13]]
+  - Bentuk ayat: `لَعِبْرَةً`
+  - Makna pada ayat: (terdapat) pelajaran
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – accusative feminine indefinite noun ; اللام لام التوكيد ; اسم منصوب
+  - Imbuhan: `لَ` (huruf taqlīd prefiks)
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – accusative feminine indefinite noun ; اللام لام التوكيد ; اسم منصوب`
+  - Sumber: [QAC 3:13:27](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A13%3A27%29)
 ## Pertanyaan terbuka
 
 ## Tautan

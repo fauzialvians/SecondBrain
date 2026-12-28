@@ -22,6 +22,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها النبي جاهد - 9-73#Teks ayat|At-Tawbah 9:73]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-57#Teks ayat|Al-Ma'idah 5:57]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/وليست التوبة للذين - 4-18#Teks ayat|An-Nisa 4:18]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يمحق الله الربا - 2-276#Teks ayat|Al-Baqarah 2:276]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين كفروا - 3-91#Teks ayat|Ali 'Imran 3:91]"
 cssclasses:
   - arabic-note
 ---
@@ -195,6 +197,20 @@ cssclasses:
   - Morfologi QAC: `N – nominative masculine plural indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 4:18:19](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A18%3A19%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يمحق الله الربا - 2-276#Teks ayat|Al-Baqarah 2:276]]
+  - Bentuk ayat: `كَفَّارٍ`
+  - Makna pada ayat: orang yang tetap kafir
+  - Fungsi gramatikal: N – genitive masculine singular indefinite noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine singular indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 2:276:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A276%3A10%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين كفروا - 3-91#Teks ayat|Ali 'Imran 3:91]]
+  - Bentuk ayat: `كُفَّارٌ`
+  - Makna pada ayat: (dalam) kekafiran
+  - Fungsi gramatikal: N – nominative masculine plural indefinite noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 3:91:6](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A91%3A6%29)
 ## Pertanyaan terbuka
 
 ## Tautan

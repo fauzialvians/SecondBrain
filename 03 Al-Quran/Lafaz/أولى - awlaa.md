@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/019 Maryam/ثم لنحن أعلم - 19-70#Teks ayat|Maryam 19:70]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/والذين آمنوا من - 8-75#Teks ayat|Al-Anfal 8:75]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-135#Teks ayat|An-Nisa 4:135]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن أولى الناس - 3-68#Teks ayat|Ali 'Imran 3:68]"
 cssclasses:
   - arabic-note
 ---
@@ -113,6 +114,13 @@ cssclasses:
   - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
   - Sumber: [QAC 4:135:21](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A135%3A21%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن أولى الناس - 3-68#Teks ayat|Ali 'Imran 3:68]]
+  - Bentuk ayat: `أَوْلَى`
+  - Makna pada ayat: paling dekat
+  - Fungsi gramatikal: N – accusative masculine singular noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine singular noun ; اسم منصوب`
+  - Sumber: [QAC 3:68:2](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A68%3A2%29)
 ## Pertanyaan terbuka
 
 

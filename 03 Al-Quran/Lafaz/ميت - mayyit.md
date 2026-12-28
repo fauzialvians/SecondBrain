@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/قل من يرزقكم - 10-31#Teks ayat|Yunus 10:31]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وهو الذي يرسل - 7-57#Teks ayat|Al-A'raf 7:57]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/إن الله فالق - 6-95#Teks ayat|Al-An'am 6:95]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/تولج الليل في - 3-27#Teks ayat|Ali 'Imran 3:27]"
 cssclasses:
   - arabic-note
 ---
@@ -120,6 +121,20 @@ cssclasses:
   - Morfologi QAC: `N – genitive masculine singular noun ; اسم مجرور`
   - Sumber: [QAC 6:95:11](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A95%3A11%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/تولج الليل في - 3-27#Teks ayat|Ali 'Imran 3:27]]
+  - Bentuk ayat: `الْمَيِّتِ`
+  - Makna pada ayat: yang mati
+  - Fungsi gramatikal: N – genitive masculine singular noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine singular noun ; اسم مجرور`
+  - Sumber: [QAC 3:27:12](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A27%3A12%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/تولج الليل في - 3-27#Teks ayat|Ali 'Imran 3:27]]
+  - Bentuk ayat: `الْمَيِّتَ`
+  - Makna pada ayat: yang mati
+  - Fungsi gramatikal: N – accusative masculine singular noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine singular noun ; اسم منصوب`
+  - Sumber: [QAC 3:27:14](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A27%3A14%29)
 ## Pertanyaan terbuka
 
 ## Tautan

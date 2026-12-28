@@ -7,6 +7,7 @@ meaning: "bukan kamu"
 occurrences:
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/وجعلنا لكم فيها - 15-20#Teks ayat|Al-Hijr 15:20]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قل يا أهل الكتاب - 5-68#Teks ayat|Al-Ma'idah 5:68]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-267#Teks ayat|Al-Baqarah 2:267]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Morfologi QAC: `V – 2nd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض من اخوات «كان» والتاء ضمير متصل في محل رفع اسم «ليس»`
   - Sumber: [QAC 5:68:4](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A68%3A4%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-267#Teks ayat|Al-Baqarah 2:267]]
+  - Bentuk ayat: `وَلَسْتُم`
+  - Makna pada ayat: padahal kamu tidak
+  - Fungsi gramatikal: CIRC – prefixed circumstantial particle ; V – 2nd person masculine plural perfect verb ; PRON – subject pronoun ; الواو حالية ; فعل ماض من اخوات «كان» والتاء ضمير متصل في محل رفع اسم «ليس»
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CIRC – prefixed circumstantial particle ; V – 2nd person masculine plural perfect verb ; PRON – subject pronoun ; الواو حالية ; فعل ماض من اخوات «كان» والتاء ضمير متصل في محل رفع اسم «ليس»`
+  - Sumber: [QAC 2:267:19](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A267%3A19%29)
 ## Pertanyaan terbuka
 
 ## Tautan

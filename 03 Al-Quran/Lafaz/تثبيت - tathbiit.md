@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "penguatan"
 occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ولو أنا كتبنا - 4-66#Teks ayat|An-Nisa 4:66]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومثل الذين ينفقون - 2-265#Teks ayat|Al-Baqarah 2:265]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine indefinite (form II) verbal noun ; اسم منصوب`
   - Sumber: [QAC 4:66:27](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A66%3A27%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومثل الذين ينفقون - 2-265#Teks ayat|Al-Baqarah 2:265]]
+  - Bentuk ayat: `وَتَثْبِيتًا`
+  - Makna pada ayat: dan untuk keteguhan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite (form II) verbal noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite (form II) verbal noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 2:265:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A265%3A8%29)
 ## Pertanyaan terbuka
 
 ## Tautan

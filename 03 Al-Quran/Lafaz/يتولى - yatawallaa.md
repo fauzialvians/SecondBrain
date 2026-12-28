@@ -7,6 +7,7 @@ meaning: "berpaling; melindungi"
 occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/ويقولون آمنا بالله - 24-47#Teks ayat|An-Nur 24:47]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/إن وليي الله - 7-196#Teks ayat|Al-A'raf 7:196]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ألم تر إلى - 3-23#Teks ayat|Ali 'Imran 3:23]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,13 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine singular (form V) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 7:196:8](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A196%3A8%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ألم تر إلى - 3-23#Teks ayat|Ali 'Imran 3:23]]
+  - Bentuk ayat: `يَتَوَلَّىٰ`
+  - Makna pada ayat: berpaling
+  - Fungsi gramatikal: V – 3rd person masculine singular (form V) imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 3rd person masculine singular (form V) imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 3:23:16](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A23%3A16%29)
 ## Pertanyaan terbuka
 
 ## Tautan

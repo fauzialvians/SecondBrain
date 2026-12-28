@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ينبت لكم به - 16-11#Teks ayat|An-Nahl 16:11]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ومن ثمرات النخيل - 16-67#Teks ayat|An-Nahl 16:67]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/وفي الأرض قطع - 13-4#Teks ayat|Ar-Ra'd 13:4]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أيود أحدكم أن - 2-266#Teks ayat|Al-Baqarah 2:266]"
 cssclasses:
   - arabic-note
 ---
@@ -87,6 +88,13 @@ cssclasses:
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural indefinite noun → Date Palm ; الواو عاطفة ; اسم مرفوع`
   - Sumber: [QAC 13:4:9](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A4%3A9%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أيود أحدكم أن - 2-266#Teks ayat|Al-Baqarah 2:266]]
+  - Bentuk ayat: `نَّخِيلٍ`
+  - Makna pada ayat: kurma
+  - Fungsi gramatikal: N – genitive masculine plural indefinite noun → Date Palm ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural indefinite noun → Date Palm ; اسم مجرور`
+  - Sumber: [QAC 2:266:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A266%3A8%29)
 ## Pertanyaan terbuka
 
 ## Tautan

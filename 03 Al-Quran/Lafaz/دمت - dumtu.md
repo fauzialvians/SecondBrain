@@ -7,6 +7,7 @@ meaning: "aku senantiasa"
 occurrences:
   - "[[03 Al-Quran/Ayat/019 Maryam/وجعلني مباركا أين - 19-31#Teks ayat|Maryam 19:31]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ما قلت لهم - 5-117#Teks ayat|Al-Ma'idah 5:117]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ومن أهل الكتاب - 3-75#Teks ayat|Ali 'Imran 3:75]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,13 @@ cssclasses:
   - Morfologi QAC: `V – 1st person singular perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 5:117:17](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A117%3A17%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ومن أهل الكتاب - 3-75#Teks ayat|Ali 'Imran 3:75]]
+  - Bentuk ayat: `دُمْتَ`
+  - Makna pada ayat: selalu kamu
+  - Fungsi gramatikal: V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; فعل ماض من اخوات «كان» والتاء ضمير متصل في محل رفع اسم «دام»
+  - Morfologi QAC: `V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; فعل ماض من اخوات «كان» والتاء ضمير متصل في محل رفع اسم «دام»`
+  - Sumber: [QAC 3:75:20](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A75%3A20%29)
 ## Pertanyaan terbuka
 
 ## Tautan

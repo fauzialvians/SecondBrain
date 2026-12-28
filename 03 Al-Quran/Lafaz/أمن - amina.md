@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/أفأمن الذين مكروا - 16-45#Teks ayat|An-Nahl 16:45]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/أفأمن أهل القرى - 7-97#Teks ayat|Al-A'raf 7:97]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/أوأمن أهل القرى - 7-98#Teks ayat|Al-A'raf 7:98]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإن كنتم على - 2-283#Teks ayat|Al-Baqarah 2:283]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,13 @@ cssclasses:
   - Morfologi QAC: `INTG – prefixed interrogative alif ; CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الهمزة همزة استفهام ; الواو عاطفة ; فعل ماض`
   - Sumber: [QAC 7:98:1](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A98%3A1%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإن كنتم على - 2-283#Teks ayat|Al-Baqarah 2:283]]
+  - Bentuk ayat: `أَمِنَ`
+  - Makna pada ayat: mempercayai
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 2:283:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A283%3A11%29)
 ## Pertanyaan terbuka
 
 ## Tautan

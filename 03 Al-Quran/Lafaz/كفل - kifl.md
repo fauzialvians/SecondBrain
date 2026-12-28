@@ -7,6 +7,7 @@ meaning: "Kifli (bagian nama Zulkifli)"
 occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/واذكر إسماعيل واليسع - 38-48#Teks ayat|Sad 38:48]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وإسماعيل وإدريس وذا - 21-85#Teks ayat|Al-Anbiya 21:85]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/فتقبلها ربها بقبول - 3-37#Teks ayat|Ali 'Imran 3:37]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 21:85:4](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A85%3A4%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فتقبلها ربها بقبول - 3-37#Teks ayat|Ali 'Imran 3:37]]
+  - Bentuk ayat: `وَكَفَّلَهَا`
+  - Makna pada ayat: dan memeliharanya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form II) perfect verb ; PRON – 3rd person feminine singular object pronoun ; الواو عاطفة ; فعل ماض و«ها» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هَا` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form II) perfect verb ; PRON – 3rd person feminine singular object pronoun ; الواو عاطفة ; فعل ماض و«ها» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 3:37:8](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A37%3A8%29)
 ## Pertanyaan terbuka
 
 ## Tautan

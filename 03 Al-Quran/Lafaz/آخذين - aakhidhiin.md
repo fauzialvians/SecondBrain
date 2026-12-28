@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "mereka mengambil"
 occurrences:
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/آخذين ما آتاهم - 51-16#Teks ayat|Adh-Dhariyat 51:16]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-267#Teks ayat|Al-Baqarah 2:267]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
   - Sumber: [QAC 51:16:1](https://corpus.quran.com/wordmorphology.jsp?location=%2851%3A16%3A1%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-267#Teks ayat|Al-Baqarah 2:267]]
+  - Bentuk ayat: `بِآخِذِيهِ`
+  - Makna pada ayat: dengan mengambilnya
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine plural active participle ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِ` (huruf jar prefiks), `هِ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine plural active participle ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:267:20](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A267%3A20%29)
 ## Pertanyaan terbuka
 
 ## Tautan

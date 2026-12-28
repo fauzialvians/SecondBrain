@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "saksikanlah"
 occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذ أوحيت إلى - 5-111#Teks ayat|Al-Ma'idah 5:111]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/فلما أحس عيسى - 3-52#Teks ayat|Ali 'Imran 3:52]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,14 @@ cssclasses:
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular imperative verb ; الواو استئنافية ; فعل أمر`
   - Sumber: [QAC 5:111:11](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A111%3A11%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فلما أحس عيسى - 3-52#Teks ayat|Ali 'Imran 3:52]]
+  - Bentuk ayat: `وَاشْهَدْ`
+  - Makna pada ayat: dan saksikanlah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine singular imperative verb ; الواو استئنافية ; فعل أمر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular imperative verb ; الواو استئنافية ; فعل أمر`
+  - Sumber: [QAC 3:52:18](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A52%3A18%29)
 ## Pertanyaan terbuka
 
 ## Tautan

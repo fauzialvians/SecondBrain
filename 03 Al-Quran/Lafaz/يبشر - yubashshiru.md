@@ -9,6 +9,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/إن هذا القرآن - 17-9#Teks ayat|Al-Isra 17:9]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/قيما لينذر بأسا - 18-2#Teks ayat|Al-Kahf 18:2]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/يبشرهم ربهم برحمة - 9-21#Teks ayat|At-Tawbah 9:21]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/فنادته الملائكة وهو - 3-39#Teks ayat|Ali 'Imran 3:39]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/إذ قالت الملائكة - 3-45#Teks ayat|Ali 'Imran 3:45]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +70,22 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine singular (form II) imperfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 9:21:1](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A21%3A1%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فنادته الملائكة وهو - 3-39#Teks ayat|Ali 'Imran 3:39]]
+  - Bentuk ayat: `يُبَشِّرُكَ`
+  - Makna pada ayat: menyampaikan kabar gembira kepadamu
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) imperfect verb ; PRON – 2nd person masculine singular object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كَ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) imperfect verb ; PRON – 2nd person masculine singular object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 3:39:10](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A39%3A10%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إذ قالت الملائكة - 3-45#Teks ayat|Ali 'Imran 3:45]]
+  - Bentuk ayat: `يُبَشِّرُكِ`
+  - Makna pada ayat: menyampaikan kabar gembira kepadamu
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) imperfect verb ; PRON – 2nd person feminine singular object pronoun → Maryam ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كِ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) imperfect verb ; PRON – 2nd person feminine singular object pronoun → Maryam ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 3:45:7](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A45%3A7%29)
 ## Pertanyaan terbuka
 
 ## Tautan

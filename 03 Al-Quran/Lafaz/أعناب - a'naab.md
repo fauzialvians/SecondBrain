@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ومن ثمرات النخيل - 16-67#Teks ayat|An-Nahl 16:67]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/وفي الأرض قطع - 13-4#Teks ayat|Ar-Ra'd 13:4]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي أنزل - 6-99#Teks ayat|Al-An'am 6:99]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أيود أحدكم أن - 2-266#Teks ayat|Al-Baqarah 2:266]"
 cssclasses:
   - arabic-note
 ---
@@ -108,6 +109,14 @@ cssclasses:
   - Morfologi QAC: `N – genitive masculine plural indefinite noun → Grape ; اسم مجرور`
   - Sumber: [QAC 6:99:27](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A99%3A27%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أيود أحدكم أن - 2-266#Teks ayat|Al-Baqarah 2:266]]
+  - Bentuk ayat: `وَأَعْنَابٍ`
+  - Makna pada ayat: dan anggur
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural indefinite noun → Grape ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural indefinite noun → Grape ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 2:266:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A266%3A9%29)
 ## Pertanyaan terbuka
 
 ## Tautan

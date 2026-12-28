@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/ويل لكل أفاك - 45-7#Teks ayat|Al-Jathiyah 45:7]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/تنزل على كل - 26-222#Teks ayat|Ash-Shu'ara 26:222]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ولا تجادل عن - 4-107#Teks ayat|An-Nisa 4:107]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يمحق الله الربا - 2-276#Teks ayat|Al-Baqarah 2:276]"
 cssclasses:
   - arabic-note
 ---
@@ -87,6 +88,13 @@ cssclasses:
   - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
   - Sumber: [QAC 4:107:14](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A107%3A14%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يمحق الله الربا - 2-276#Teks ayat|Al-Baqarah 2:276]]
+  - Bentuk ayat: `أَثِيمٍ`
+  - Makna pada ayat: yang berbuat dosa
+  - Fungsi gramatikal: ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة
+  - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
+  - Sumber: [QAC 2:276:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A276%3A11%29)
 ## Pertanyaan terbuka
 
 ## Tautan

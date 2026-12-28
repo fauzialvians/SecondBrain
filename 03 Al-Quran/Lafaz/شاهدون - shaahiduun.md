@@ -12,6 +12,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/ما كان للمشركين - 9-17#Teks ayat|At-Tawbah 9:17]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذا سمعوا ما - 5-83#Teks ayat|Al-Ma'idah 5:83]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قالوا نريد أن - 5-113#Teks ayat|Al-Ma'idah 5:113]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ربنا آمنا بما - 3-53#Teks ayat|Ali 'Imran 3:53]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/وإذ أخذ الله - 3-81#Teks ayat|Ali 'Imran 3:81]"
 cssclasses:
   - arabic-note
 ---
@@ -93,6 +95,20 @@ cssclasses:
   - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
   - Sumber: [QAC 5:113:15](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A113%3A15%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ربنا آمنا بما - 3-53#Teks ayat|Ali 'Imran 3:53]]
+  - Bentuk ayat: `الشَّاهِدِينَ`
+  - Makna pada ayat: orang-orang yang menjadi saksi
+  - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 3:53:9](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A53%3A9%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وإذ أخذ الله - 3-81#Teks ayat|Ali 'Imran 3:81]]
+  - Bentuk ayat: `الشَّاهِدِينَ`
+  - Makna pada ayat: para saksi
+  - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 3:81:33](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A81%3A33%29)
 ## Pertanyaan terbuka
 
 ## Tautan

@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "orang Islam"
 occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/رب قد آتيتني - 12-101#Teks ayat|Yusuf 12:101]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ما كان إبراهيم - 3-67#Teks ayat|Ali 'Imran 3:67]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,13 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine singular indefinite (form IV) active participle → Islam ; اسم منصوب`
   - Sumber: [QAC 12:101:19](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A101%3A19%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ما كان إبراهيم - 3-67#Teks ayat|Ali 'Imran 3:67]]
+  - Bentuk ayat: `مُّسْلِمًا`
+  - Makna pada ayat: seorang yang menyerahkan diri
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite (form IV) active participle → Islam ; صفة منصوبة
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite (form IV) active participle → Islam ; صفة منصوبة`
+  - Sumber: [QAC 3:67:10](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A67%3A10%29)
 ## Pertanyaan terbuka
 
 ## Tautan

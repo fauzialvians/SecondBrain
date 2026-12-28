@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "yang menjadikan"
 occurrences:
   - "[[03 Al-Quran/Ayat/035 Fatir/الحمد لله فاطر - 35-1#Teks ayat|Fatir 35:1]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/إذ قال الله - 3-55#Teks ayat|Ali 'Imran 3:55]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Morfologi QAC: `N – genitive masculine active participle ; اسم مجرور`
   - Sumber: [QAC 35:1:6](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A1%3A6%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إذ قال الله - 3-55#Teks ayat|Ali 'Imran 3:55]]
+  - Bentuk ayat: `وَجَاعِلُ`
+  - Makna pada ayat: dan menjadikan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine active participle ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine active participle ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 3:55:13](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A55%3A13%29)
 ## Pertanyaan terbuka
 
 ## Tautan

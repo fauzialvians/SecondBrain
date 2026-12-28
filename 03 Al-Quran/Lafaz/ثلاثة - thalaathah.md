@@ -15,6 +15,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أهل الكتاب لا - 4-171#Teks ayat|An-Nisa 4:171]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لقد كفر الذين - 5-73#Teks ayat|Al-Ma'idah 5:73]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/إذ تقول للمؤمنين - 3-124#Teks ayat|Ali 'Imran 3:124]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/قال رب اجعل - 3-41#Teks ayat|Ali 'Imran 3:41]"
 cssclasses:
   - arabic-note
 ---
@@ -120,6 +121,13 @@ cssclasses:
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine noun ; جار ومجرور`
   - Sumber: [QAC 3:124:9](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A124%3A9%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قال رب اجعل - 3-41#Teks ayat|Ali 'Imran 3:41]]
+  - Bentuk ayat: `ثَلَاثَةَ`
+  - Makna pada ayat: tiga
+  - Fungsi gramatikal: T – accusative feminine time adverb ; ظرف زمان منصوب
+  - Morfologi QAC: `T – accusative feminine time adverb ; ظرف زمان منصوب`
+  - Sumber: [QAC 3:41:11](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A41%3A11%29)
 ## Pertanyaan terbuka
 
 

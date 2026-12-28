@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kamu mempelajari"
 occurrences:
   - "[[03 Al-Quran/Ayat/068 Al-Qalam/أم لكم كتاب - 68-37#Teks ayat|Al-Qalam 68:37]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ما كان لبشر - 3-79#Teks ayat|Ali 'Imran 3:79]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,13 @@ cssclasses:
   - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 68:37:5](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A37%3A5%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ما كان لبشر - 3-79#Teks ayat|Ali 'Imran 3:79]]
+  - Bentuk ayat: `تَدْرُسُونَ`
+  - Makna pada ayat: kamu mempelajari
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 3:79:28](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A79%3A28%29)
 ## Pertanyaan terbuka
 
 

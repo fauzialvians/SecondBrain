@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "aku membebaskan"
 occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/وما أبرئ نفسي - 12-53#Teks ayat|Yusuf 12:53]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ورسولا إلى بني - 3-49#Teks ayat|Ali 'Imran 3:49]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Morfologi QAC: `V – 1st person singular (form II) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 12:53:2](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A53%3A2%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ورسولا إلى بني - 3-49#Teks ayat|Ali 'Imran 3:49]]
+  - Bentuk ayat: `وَأُبْرِئُ`
+  - Makna pada ayat: dan aku menyembuhkan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person singular (form IV) imperfect verb ; الواو عاطفة ; فعل مضارع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person singular (form IV) imperfect verb ; الواو عاطفة ; فعل مضارع`
+  - Sumber: [QAC 3:49:24](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A49%3A24%29)
 ## Pertanyaan terbuka
 
 ## Tautan

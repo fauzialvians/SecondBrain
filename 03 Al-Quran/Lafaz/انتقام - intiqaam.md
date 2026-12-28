@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/ومن يهد الله - 39-37#Teks ayat|Az-Zumar 39:37]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/فلا تحسبن الله - 14-47#Teks ayat|Ibrahim 14:47]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-95#Teks ayat|Al-Ma'idah 5:95]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/من قبل هدى - 3-4#Teks ayat|Ali 'Imran 3:4]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,13 @@ cssclasses:
   - Morfologi QAC: `N – genitive masculine indefinite (form VIII) verbal noun ; اسم مجرور`
   - Sumber: [QAC 5:95:50](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A95%3A50%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/من قبل هدى - 3-4#Teks ayat|Ali 'Imran 3:4]]
+  - Bentuk ayat: `انتِقَامٍ`
+  - Makna pada ayat: pembalasan siksa
+  - Fungsi gramatikal: N – genitive masculine indefinite (form VIII) verbal noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine indefinite (form VIII) verbal noun ; اسم مجرور`
+  - Sumber: [QAC 3:4:18](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A4%3A18%29)
 ## Pertanyaan terbuka
 
 ## Tautan

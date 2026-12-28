@@ -30,6 +30,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/099 Az-Zalzalah/بأن ربك أوحى - 99-5#Teks ayat|Az-Zalzalah 99:5]]"
   - "[[03 Al-Quran/Ayat/109 Al-Kafirun/لكم دينكم ولي - 109-6#Teks ayat|Al-Kafirun 109:6]]"
   - "[[03 Al-Quran/Ayat/112 Al-Ikhlas/ولم يكن له - 112-4#Teks ayat|Al-Ikhlas 112:4]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الذين ينفقون أموالهم - 2-274#Teks ayat|Al-Baqarah 2:274]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/أفغير دين الله - 3-83#Teks ayat|Ali 'Imran 3:83]"
 cssclasses:
   - arabic-note
 ---
@@ -274,6 +276,22 @@ cssclasses:
   - Morfologi QAC: `P – prefixed preposition lām; PRON – 3rd person masculine singular personal pronoun; جار ومجرور`
   - Sumber: [QAC 112:4:3](https://corpus.quran.com/wordmorphology.jsp?location=%28112%3A4%3A3%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الذين ينفقون أموالهم - 2-274#Teks ayat|Al-Baqarah 2:274]]
+  - Bentuk ayat: `فَلَهُمْ`
+  - Makna pada ayat: maka bagi mereka
+  - Fungsi gramatikal: SUP – prefixed supplemental particle ; P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; الفاء زائدة ; جار ومجرور
+  - Imbuhan: `فَ` (partikel fa prefiks), `لَ` (huruf taqlīd prefiks)
+  - Morfologi QAC: `SUP – prefixed supplemental particle ; P – prefixed preposition lām ; PRON – 3rd person masculine plural personal pronoun ; الفاء زائدة ; جار ومجرور`
+  - Sumber: [QAC 2:274:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A274%3A8%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/أفغير دين الله - 3-83#Teks ayat|Ali 'Imran 3:83]]
+  - Bentuk ayat: `وَلَهُ`
+  - Makna pada ayat: dan kepadaNya
+  - Fungsi gramatikal: CIRC – prefixed circumstantial particle ; P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; الواو حالية ; جار ومجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `لَ` (huruf taqlīd prefiks)
+  - Morfologi QAC: `CIRC – prefixed circumstantial particle ; P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; الواو حالية ; جار ومجرور`
+  - Sumber: [QAC 3:83:5](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A83%3A5%29)
 ## Pertanyaan terbuka
 
 ## Tautan

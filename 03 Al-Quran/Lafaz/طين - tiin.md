@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال ما منعك - 7-12#Teks ayat|Al-A'raf 7:12]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إذ قال الله - 5-110#Teks ayat|Al-Ma'idah 5:110]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/هو الذي خلقكم - 6-2#Teks ayat|Al-An'am 6:2]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ورسولا إلى بني - 3-49#Teks ayat|Ali 'Imran 3:49]"
 cssclasses:
   - arabic-note
 ---
@@ -132,6 +133,13 @@ cssclasses:
   - Morfologi QAC: `N – genitive masculine indefinite noun → Clay ; اسم مجرور`
   - Sumber: [QAC 6:2:5](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A2%3A5%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ورسولا إلى بني - 3-49#Teks ayat|Ali 'Imran 3:49]]
+  - Bentuk ayat: `الطِّينِ`
+  - Makna pada ayat: tanah
+  - Fungsi gramatikal: N – genitive masculine noun → Clay ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun → Clay ; اسم مجرور`
+  - Sumber: [QAC 3:49:15](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A49%3A15%29)
 ## Pertanyaan terbuka
 
 

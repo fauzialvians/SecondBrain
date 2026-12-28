@@ -7,6 +7,7 @@ meaning: "kayu bakar"
 occurrences:
   - "[[03 Al-Quran/Ayat/085 Al-Buruj/النار ذات الوقود - 85-5#Teks ayat|Al-Buruj 85:5]]"
   - "[[03 Al-Quran/Ayat/066 At-Tahrim/يا أيها الذين آمنوا - 66-6#Teks ayat|At-Tahrim 66:6]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين كفروا - 3-10#Teks ayat|Ali 'Imran 3:10]"
 cssclasses:
   - arabic-note
 ---
@@ -52,6 +53,13 @@ cssclasses:
   - Morfologi QAC: `N – nominative masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مرفوع و«ها» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 66:6:8](https://corpus.quran.com/wordmorphology.jsp?location=%2866%3A6%3A8%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين كفروا - 3-10#Teks ayat|Ali 'Imran 3:10]]
+  - Bentuk ayat: `وَقُودُ`
+  - Makna pada ayat: bahan bakar
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 3:10:15](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A10%3A15%29)
 ## Pertanyaan terbuka
 
 ## Tautan

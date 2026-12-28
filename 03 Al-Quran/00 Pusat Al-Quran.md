@@ -9,6 +9,10 @@
 
 ## Peta
 
+### Juz 3
+
+- [[03 Al-Quran/Surah/002 Al-Baqarah|2 Al-Baqarah]] (ayat 253–286) · [[03 Al-Quran/Surah/003 Ali 'Imran|3 Ali 'Imran]] (ayat 1–92)
+
 ### Juz 4
 
 - [[03 Al-Quran/Surah/003 Ali 'Imran|3 Ali 'Imran]] (ayat 93–200) · [[03 Al-Quran/Surah/004 An-Nisa|4 An-Nisa]] (ayat 1–23)
@@ -100,6 +104,18 @@
 ### Juz 26
 
 - [[03 Al-Quran/Surah/046 Al-Ahqaf|46 Al-Ahqaf]] · [[03 Al-Quran/Surah/047 Muhammad|47 Muhammad]] · [[03 Al-Quran/Surah/048 Al-Fath|48 Al-Fath]] · [[03 Al-Quran/Surah/049 Al-Hujurat|49 Al-Hujurat]] · [[03 Al-Quran/Surah/050 Qaf|50 Qaf]] · [[03 Al-Quran/Surah/051 Adh-Dhariyat|51 Adh-Dhariyat]] (ayat 1–30)
+
+### Juz 27
+
+- [[03 Al-Quran/Surah/051 Adh-Dhariyat|51 Adh-Dhariyat]] (ayat 31–60) · [[03 Al-Quran/Surah/052 At-Tur|52 At-Tur]] · [[03 Al-Quran/Surah/053 An-Najm|53 An-Najm]] · [[03 Al-Quran/Surah/054 Al-Qamar|54 Al-Qamar]] · [[03 Al-Quran/Surah/055 Ar-Rahman|55 Ar-Rahman]] · [[03 Al-Quran/Surah/056 Al-Waqiah|56 Al-Waqi'ah]] · [[03 Al-Quran/Surah/057 Al-Hadid|57 Al-Hadid]] (ayat 1–29)
+
+### Juz 28
+
+- [[03 Al-Quran/Surah/058 Al-Mujadila|58 Al-Mujadila]] · [[03 Al-Quran/Surah/059 Al-Hashr|59 Al-Hashr]] · [[03 Al-Quran/Surah/060 Al-Mumtahanah|60 Al-Mumtahanah]] (ayat 1–13) · [[03 Al-Quran/Surah/061 As-Saf|61 As-Saf]] (ayat 1–14) · [[03 Al-Quran/Surah/062 Al-Jumuah|62 Al-Jumu'ah]] (ayat 1–11) · [[03 Al-Quran/Surah/063 Al-Munafiqun|63 Al-Munafiqun]] (ayat 1–11) · [[03 Al-Quran/Surah/064 At-Taghabun|64 At-Taghabun]] (ayat 1–18) · [[03 Al-Quran/Surah/065 At-Talaq|65 At-Talaq]] (ayat 1–12) · [[03 Al-Quran/Surah/066 At-Tahrim|66 At-Tahrim]] (ayat 1–12)
+
+### Juz 29
+
+- [[03 Al-Quran/Surah/067 Al-Mulk|67 Al-Mulk]] · [[03 Al-Quran/Surah/068 Al-Qalam|68 Al-Qalam]] · [[03 Al-Quran/Surah/069 Al-Haqqah|69 Al-Haqqah]] · [[03 Al-Quran/Surah/070 Al-Maarij|70 Al-Ma'arij]] · [[03 Al-Quran/Surah/071 Nuh|71 Nuh]] · [[03 Al-Quran/Surah/072 Al-Jinn|72 Al-Jinn]] · [[03 Al-Quran/Surah/073 Al-Muzzammil|73 Al-Muzzammil]] · [[03 Al-Quran/Surah/074 Al-Muddaththir|74 Al-Muddaththir]] · [[03 Al-Quran/Surah/075 Al-Qiyamah|75 Al-Qiyamah]] · [[03 Al-Quran/Surah/076 Al-Insan|76 Al-Insan]] · [[03 Al-Quran/Surah/077 Al-Mursalat|77 Al-Mursalat]]
 
 ### Juz 30
 

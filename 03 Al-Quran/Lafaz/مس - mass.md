@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "sentuhan"
 occurrences:
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/يوم يسحبون في - 54-48#Teks ayat|Al-Qamar 54:48]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الذين يأكلون الربا - 2-275#Teks ayat|Al-Baqarah 2:275]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,13 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 54:48:8](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A48%3A8%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الذين يأكلون الربا - 2-275#Teks ayat|Al-Baqarah 2:275]]
+  - Bentuk ayat: `الْمَسِّ ۚ`
+  - Makna pada ayat: sentuhan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 2:275:13](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A275%3A13%29)
 ## Pertanyaan terbuka
 
 

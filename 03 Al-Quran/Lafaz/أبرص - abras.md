@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "orang berpenyakit kusta"
 occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إذ قال الله - 5-110#Teks ayat|Al-Ma'idah 5:110]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/ورسولا إلى بني - 3-49#Teks ayat|Ali 'Imran 3:49]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun → Leprosy ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 5:110:41](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A110%3A41%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ورسولا إلى بني - 3-49#Teks ayat|Ali 'Imran 3:49]]
+  - Bentuk ayat: `وَالْأَبْرَصَ`
+  - Makna pada ayat: dan orang berpenyakit sopak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun → Leprosy ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun → Leprosy ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 3:49:26](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A49%3A26%29)
 ## Pertanyaan terbuka
 
 ## Tautan

@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "tali"
 occurrences:
   - "[[03 Al-Quran/Ayat/031 Luqman/ومن يسلم وجهه - 31-22#Teks ayat|Luqman 31:22]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/لا إكراه في - 2-256#Teks ayat|Al-Baqarah 2:256]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine noun ; جار ومجرور`
   - Sumber: [QAC 31:22:10](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A22%3A10%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/لا إكراه في - 2-256#Teks ayat|Al-Baqarah 2:256]]
+  - Bentuk ayat: `بِالْعُرْوَةِ`
+  - Makna pada ayat: dengan/kepada tali
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine noun ; جار ومجرور`
+  - Sumber: [QAC 2:256:17](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A256%3A17%29)
 ## Pertanyaan terbuka
 
 ## Tautan

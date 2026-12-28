@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "pendapat/pikiran"
 occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/فقال الملأ الذين - 11-27#Teks ayat|Hud 11:27]]"
+  - "[03 Al-Quran/Ayat/003 Ali 'Imran/قد كان لكم - 3-13#Teks ayat|Ali 'Imran 3:13]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,13 @@ cssclasses:
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 11:27:20](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A27%3A20%29)
 
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قد كان لكم - 3-13#Teks ayat|Ali 'Imran 3:13]]
+  - Bentuk ayat: `رَأْيَ`
+  - Makna pada ayat: pandangan
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 3:13:17](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A13%3A17%29)
 ## Pertanyaan terbuka
 
 ## Tautan
