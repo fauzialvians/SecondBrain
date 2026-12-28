@@ -7,6 +7,7 @@ meaning: "kabar gembira"
 occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/أمن يهديكم في - 27-63#Teks ayat|An-Naml 27:63]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/وهو الذي أرسل - 25-48#Teks ayat|Al-Furqan 25:48]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وهو الذي يرسل - 7-57#Teks ayat|Al-A'raf 7:57]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 25:48:5](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A48%3A5%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وهو الذي يرسل - 7-57#Teks ayat|Al-A'raf 7:57]]
+  - Bentuk ayat: `بُشْرًا`
+  - Makna pada ayat: berita gembira
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 7:57:5](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A57%3A5%29)
 
 ## Pertanyaan terbuka
 

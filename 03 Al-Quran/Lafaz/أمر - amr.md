@@ -128,6 +128,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/لقد ابتغوا الفتنة - 9-48#Teks ayat|At-Tawbah 9:48]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/إن تصبك حسنة - 9-50#Teks ayat|At-Tawbah 9:50]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولما رجع موسى - 7-150#Teks ayat|Al-A'raf 7:150]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/إن الذين فرقوا - 6-159#Teks ayat|Al-An'am 6:159]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/إن ربكم الله - 7-54#Teks ayat|Al-A'raf 7:54]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فعقروا الناقة وعتوا - 7-77#Teks ayat|Al-A'raf 7:77]]"
 cssclasses:
   - arabic-note
 ---
@@ -1219,6 +1222,39 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 7:150:14](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A150%3A14%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/إن الذين فرقوا - 6-159#Teks ayat|Al-An'am 6:159]]
+  - Bentuk ayat: `أَمْرُهُمْ`
+  - Makna pada ayat: urusan mereka
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 6:159:12](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A159%3A12%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/إن ربكم الله - 7-54#Teks ayat|Al-A'raf 7:54]]
+  - Bentuk ayat: `بِأَمْرِهِ ۗ`
+  - Makna pada ayat: dengan perintahNya
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِ` (huruf jar prefiks), `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 7:54:24](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A54%3A24%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/إن ربكم الله - 7-54#Teks ayat|Al-A'raf 7:54]]
+  - Bentuk ayat: `وَالْأَمْرُ ۗ`
+  - Makna pada ayat: dan perintah/pengurusan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 7:54:28](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A54%3A28%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فعقروا الناقة وعتوا - 7-77#Teks ayat|Al-A'raf 7:77]]
+  - Bentuk ayat: `أَمْرِ`
+  - Makna pada ayat: perintah
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 7:77:5](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A77%3A5%29)
 
 ## Pertanyaan terbuka
 

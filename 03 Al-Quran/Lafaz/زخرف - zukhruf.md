@@ -3,11 +3,12 @@ type: quran-lexeme
 lemma: "زُخْرُف"
 root: "[[03 Al-Quran/Akar Kata/Referensi/زخرف|زخرف]]"
 part_of_speech: "isim (QAC POS N)"
-meaning: "perhiasan"
+meaning: "perhiasan; yang indah-indah (perkataan)"
 occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وزخرفا وإن كل - 43-35#Teks ayat|Az-Zukhruf 43:35]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/أو يكون لك - 17-93#Teks ayat|Al-Isra 17:93]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/إنما مثل الحياة - 10-24#Teks ayat|Yunus 10:24]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وكذلك جعلنا لكل - 6-112#Teks ayat|Al-An'am 6:112]]"
 cssclasses:
   - arabic-note
 ---
@@ -18,7 +19,7 @@ cssclasses:
 > **Lafaz:** زُخْرُف
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/زخرف|زخرف]]
 > **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
-> **Arti ringkas:** perhiasan
+> **Arti ringkas:** perhiasan; yang indah-indah (perkataan)
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -60,6 +61,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم منصوب و«ها» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 10:24:21](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A24%3A21%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وكذلك جعلنا لكل - 6-112#Teks ayat|Al-An'am 6:112]]
+  - Bentuk ayat: `زُخْرُفَ`
+  - Makna pada ayat: palsu yang indah-indah
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 6:112:13](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A112%3A13%29)
 
 ## Pertanyaan terbuka
 

@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/وأوحي إلى نوح - 11-36#Teks ayat|Hud 11:36]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/وما يتبع أكثرهم - 10-36#Teks ayat|Yunus 10:36]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/وإما نرينك بعض - 10-46#Teks ayat|Yunus 10:46]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/إن الذين فرقوا - 6-159#Teks ayat|Al-An'am 6:159]]"
 cssclasses:
   - arabic-note
 ---
@@ -140,6 +141,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 10:46:15](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A46%3A15%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/إن الذين فرقوا - 6-159#Teks ayat|Al-An'am 6:159]]
+  - Bentuk ayat: `يَفْعَلُونَ`
+  - Makna pada ayat: mereka perbuat
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 6:159:19](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A159%3A19%29)
 
 ## Pertanyaan terbuka
 

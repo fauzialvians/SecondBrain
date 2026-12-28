@@ -87,6 +87,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/أوأمن أهل القرى - 7-98#Teks ayat|Al-A'raf 7:98]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/أولم يهد للذين - 7-100#Teks ayat|Al-A'raf 7:100]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال فرعون آمنتم - 7-123#Teks ayat|Al-A'raf 7:123]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ذلك أن لم - 6-131#Teks ayat|Al-An'am 6:131]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فأنجيناه وأهله إلا - 7-83#Teks ayat|Al-A'raf 7:83]]"
 cssclasses:
   - arabic-note
 ---
@@ -842,6 +844,24 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم منصوب و«ها» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 7:123:17](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A123%3A17%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ذلك أن لم - 6-131#Teks ayat|Al-An'am 6:131]]
+  - Bentuk ayat: `وَأَهْلُهَا`
+  - Makna pada ayat: dan penduduknya
+  - Fungsi gramatikal: CIRC – prefixed circumstantial particle ; N – nominative masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; الواو حالية ; اسم مرفوع و«ها» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (segmen QAC CIRC), `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CIRC – prefixed circumstantial particle ; N – nominative masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; الواو حالية ; اسم مرفوع و«ها» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 6:131:9](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A131%3A9%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فأنجيناه وأهله إلا - 7-83#Teks ayat|Al-A'raf 7:83]]
+  - Bentuk ayat: `وَأَهْلَهُ`
+  - Makna pada ayat: dan keluarganya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; الواو عاطفة ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; الواو عاطفة ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 7:83:2](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A83%3A2%29)
 
 ## Pertanyaan terbuka
 

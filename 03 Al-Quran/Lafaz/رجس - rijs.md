@@ -10,6 +10,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/سيحلفون بالله لكم - 9-95#Teks ayat|At-Tawbah 9:95]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/وأما الذين في - 9-125#Teks ayat|At-Tawbah 9:125]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/وما كان لنفس - 10-100#Teks ayat|Yunus 10:100]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/فمن يرد الله - 6-125#Teks ayat|Al-An'am 6:125]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل لا أجد - 6-145#Teks ayat|Al-An'am 6:145]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال قد وقع - 7-71#Teks ayat|Al-A'raf 7:71]]"
 cssclasses:
   - arabic-note
 ---
@@ -85,6 +88,30 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 10:100:10](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A100%3A10%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/فمن يرد الله - 6-125#Teks ayat|Al-An'am 6:125]]
+  - Bentuk ayat: `الرِّجْسَ`
+  - Makna pada ayat: kekejian
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 6:125:24](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A125%3A24%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل لا أجد - 6-145#Teks ayat|Al-An'am 6:145]]
+  - Bentuk ayat: `رِجْسٌ`
+  - Makna pada ayat: kotor
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 6:145:23](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A145%3A23%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قال قد وقع - 7-71#Teks ayat|Al-A'raf 7:71]]
+  - Bentuk ayat: `رِجْسٌ`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 7:71:7](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A71%3A7%29)
 
 ## Pertanyaan terbuka
 

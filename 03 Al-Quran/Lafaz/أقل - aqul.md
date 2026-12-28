@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال ألم أقل - 18-75#Teks ayat|Al-Kahf 18:75]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال ألم أقل - 18-72#Teks ayat|Al-Kahf 18:72]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/فلما أن جاء - 12-96#Teks ayat|Yusuf 12:96]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فدلاهما بغرور فلما - 7-22#Teks ayat|Al-A'raf 7:22]]"
 cssclasses:
   - arabic-note
 ---
@@ -64,6 +65,14 @@ cssclasses:
   - Fungsi gramatikal: V – 1st person singular imperfect verb, jussive mood ; فعل مضارع مجزوم
   - Morfologi QAC: `V – 1st person singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
   - Sumber: [QAC 12:96:12](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A96%3A12%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فدلاهما بغرور فلما - 7-22#Teks ayat|Al-A'raf 7:22]]
+  - Bentuk ayat: `وَأَقُل`
+  - Makna pada ayat: dan Aku telah katakan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person singular imperfect verb, jussive mood ; الواو عاطفة ; فعل مضارع مجزوم
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person singular imperfect verb, jussive mood ; الواو عاطفة ; فعل مضارع مجزوم`
+  - Sumber: [QAC 7:22:22](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A22%3A22%29)
 
 ## Pertanyaan terbuka
 

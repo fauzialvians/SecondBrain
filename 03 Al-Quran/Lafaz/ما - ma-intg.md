@@ -51,6 +51,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وما لنا ألا - 14-12#Teks ayat|Ibrahim 14:12]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/وما ظن الذين - 10-60#Teks ayat|Yunus 10:60]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/وما لهم ألا - 8-34#Teks ayat|Al-Anfal 8:34]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وما لكم ألا - 6-119#Teks ayat|Al-An'am 6:119]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال ما منعك - 7-12#Teks ayat|Al-A'raf 7:12]]"
 cssclasses:
   - arabic-note
 ---
@@ -520,6 +522,21 @@ cssclasses:
   - Imbuhan: `وَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; INTG – interrogative noun ; الواو استئنافية ; اسم استفهام`
   - Sumber: [QAC 8:34:1](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A34%3A1%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وما لكم ألا - 6-119#Teks ayat|Al-An'am 6:119]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan mengapa (Kemenag; gloss Quran.com pada token ini tidak sesuai)
+  - Fungsi gramatikal: REM – prefixed resumption particle ; INTG – interrogative noun ; الواو استئنافية ; اسم استفهام
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; INTG – interrogative noun ; الواو استئنافية ; اسم استفهام`
+  - Sumber: [QAC 6:119:1](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A119%3A1%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قال ما منعك - 7-12#Teks ayat|Al-A'raf 7:12]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 7:12:2](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A12%3A2%29)
 
 ## Pertanyaan terbuka
 

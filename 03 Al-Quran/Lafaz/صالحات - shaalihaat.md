@@ -54,6 +54,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/إن الذين آمنوا - 11-23#Teks ayat|Hud 11:23]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/إليه مرجعكم جميعا - 10-4#Teks ayat|Yunus 10:4]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/إن الذين آمنوا - 10-9#Teks ayat|Yunus 10:9]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/والذين آمنوا وعملوا - 7-42#Teks ayat|Al-A'raf 7:42]]"
 cssclasses:
   - arabic-note
 ---
@@ -472,6 +473,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – accusative feminine plural active participle ; اسم منصوب`
   - Sumber: [QAC 10:9:5](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A9%3A5%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/والذين آمنوا وعملوا - 7-42#Teks ayat|Al-A'raf 7:42]]
+  - Bentuk ayat: `الصَّالِحَاتِ`
+  - Makna pada ayat: kebajikan
+  - Fungsi gramatikal: N – accusative feminine plural active participle ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 7:42:4](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A42%3A4%29)
 
 ## Pertanyaan terbuka
 

@@ -157,6 +157,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قل يا أيها الناس - 7-158#Teks ayat|Al-A'raf 7:158]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/أولم ينظروا في - 7-185#Teks ayat|Al-A'raf 7:185]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/يسألونك عن الساعة - 7-187#Teks ayat|Al-A'raf 7:187]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/إن ربكم الله - 7-54#Teks ayat|Al-A'raf 7:54]]"
 cssclasses:
   - arabic-note
 ---
@@ -1400,6 +1401,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
   - Sumber: [QAC 7:187:18](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A187%3A18%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/إن ربكم الله - 7-54#Teks ayat|Al-A'raf 7:54]]
+  - Bentuk ayat: `السَّمَاوَاتِ`
+  - Makna pada ayat: langit(jamak)
+  - Fungsi gramatikal: N – accusative feminine plural noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine plural noun ; اسم منصوب`
+  - Sumber: [QAC 7:54:6](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A54%3A6%29)
 
 ## Pertanyaan terbuka
 

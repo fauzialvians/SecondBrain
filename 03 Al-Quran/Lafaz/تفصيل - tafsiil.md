@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/لقد كان في - 12-111#Teks ayat|Yusuf 12:111]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/وما كان هذا - 10-37#Teks ayat|Yunus 10:37]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وكتبنا له في - 7-145#Teks ayat|Al-A'raf 7:145]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ثم آتينا موسى - 6-154#Teks ayat|Al-An'am 6:154]]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +69,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite (form II) verbal noun ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 7:145:9](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A145%3A9%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ثم آتينا موسى - 6-154#Teks ayat|Al-An'am 6:154]]
+  - Bentuk ayat: `وَتَفْصِيلًا`
+  - Makna pada ayat: dan penjelasan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite (form II) verbal noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite (form II) verbal noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 6:154:9](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A154%3A9%29)
 
 ## Pertanyaan terbuka
 

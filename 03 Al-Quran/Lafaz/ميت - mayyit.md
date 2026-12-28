@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/يخرج الحي من - 30-19#Teks ayat|Ar-Rum 30:19]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/يتجرعه ولا يكاد - 14-17#Teks ayat|Ibrahim 14:17]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/قل من يرزقكم - 10-31#Teks ayat|Yunus 10:31]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وهو الذي يرسل - 7-57#Teks ayat|Al-A'raf 7:57]]"
 cssclasses:
   - arabic-note
 ---
@@ -93,6 +94,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine singular noun ; اسم منصوب`
   - Sumber: [QAC 10:31:17](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A31%3A17%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وهو الذي يرسل - 7-57#Teks ayat|Al-A'raf 7:57]]
+  - Bentuk ayat: `مَّيِّتٍ`
+  - Makna pada ayat: mati/tandus
+  - Fungsi gramatikal: ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
+  - Sumber: [QAC 7:57:16](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A57%3A16%29)
 
 ## Pertanyaan terbuka
 

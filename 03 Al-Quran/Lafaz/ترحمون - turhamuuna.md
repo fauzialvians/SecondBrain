@@ -10,6 +10,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/قال يا قوم لم - 27-46#Teks ayat|An-Naml 27:46]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/وأقيموا الصلاة وآتوا - 24-56#Teks ayat|An-Nur 24:56]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإذا قرئ القرآن - 7-204#Teks ayat|Al-A'raf 7:204]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وهذا كتاب أنزلناه - 6-155#Teks ayat|Al-An'am 6:155]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/أوعجبتم أن جاءكم - 7-63#Teks ayat|Al-A'raf 7:63]]"
 cssclasses:
   - arabic-note
 ---
@@ -76,6 +78,22 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
   - Sumber: [QAC 7:204:8](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A204%3A8%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وهذا كتاب أنزلناه - 6-155#Teks ayat|Al-An'am 6:155]]
+  - Bentuk ayat: `تُرْحَمُونَ`
+  - Makna pada ayat: kamu diberi rahmat
+  - Fungsi gramatikal: V – 2nd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
+  - Sumber: [QAC 6:155:8](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A155%3A8%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/أوعجبتم أن جاءكم - 7-63#Teks ayat|Al-A'raf 7:63]]
+  - Bentuk ayat: `تُرْحَمُونَ`
+  - Makna pada ayat: kamu dirahmati
+  - Fungsi gramatikal: V – 2nd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
+  - Sumber: [QAC 7:63:13](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A63%3A13%29)
 
 ## Pertanyaan terbuka
 

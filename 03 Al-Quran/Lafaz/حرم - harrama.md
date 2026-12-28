@@ -11,6 +11,14 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/إنما حرم عليكم - 16-115#Teks ayat|An-Nahl 16:115]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/قاتلوا الذين لا - 9-29#Teks ayat|At-Tawbah 9:29]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/إنما النسيء زيادة - 9-37#Teks ayat|At-Tawbah 9:37]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وما لكم ألا - 6-119#Teks ayat|Al-An'am 6:119]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ثمانية أزواج من - 6-143#Teks ayat|Al-An'am 6:143]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ومن الإبل اثنين - 6-144#Teks ayat|Al-An'am 6:144]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل هلم شهداءكم - 6-150#Teks ayat|Al-An'am 6:150]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل تعالوا أتل - 6-151#Teks ayat|Al-An'am 6:151]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قل من حرم - 7-32#Teks ayat|Al-A'raf 7:32]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قل إنما حرم - 7-33#Teks ayat|Al-A'raf 7:33]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ونادى أصحاب النار - 7-50#Teks ayat|Al-A'raf 7:50]]"
 cssclasses:
   - arabic-note
 ---
@@ -88,6 +96,71 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form II) perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular (form II) perfect verb ; فعل ماض`
   - Sumber: [QAC 9:37:21](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A37%3A21%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وما لكم ألا - 6-119#Teks ayat|Al-An'am 6:119]]
+  - Bentuk ayat: `حَرَّمَ`
+  - Makna pada ayat: Dia haramkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) perfect verb ; فعل ماض`
+  - Sumber: [QAC 6:119:14](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A119%3A14%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ثمانية أزواج من - 6-143#Teks ayat|Al-An'am 6:143]]
+  - Bentuk ayat: `حَرَّمَ`
+  - Makna pada ayat: (Allah) mengharamkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) perfect verb ; فعل ماض`
+  - Sumber: [QAC 6:143:11](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A143%3A11%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ومن الإبل اثنين - 6-144#Teks ayat|Al-An'am 6:144]]
+  - Bentuk ayat: `حَرَّمَ`
+  - Makna pada ayat: (Allah) mengharamkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) perfect verb ; فعل ماض`
+  - Sumber: [QAC 6:144:9](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A144%3A9%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل هلم شهداءكم - 6-150#Teks ayat|Al-An'am 6:150]]
+  - Bentuk ayat: `حَرَّمَ`
+  - Makna pada ayat: mengharamkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) perfect verb ; فعل ماض`
+  - Sumber: [QAC 6:150:8](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A150%3A8%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل تعالوا أتل - 6-151#Teks ayat|Al-An'am 6:151]]
+  - Bentuk ayat: `حَرَّمَ`
+  - Makna pada ayat: mengharamkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) perfect verb ; فعل ماض`
+  - Sumber: [QAC 6:151:5](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A151%3A5%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل تعالوا أتل - 6-151#Teks ayat|Al-An'am 6:151]]
+  - Bentuk ayat: `حَرَّمَ`
+  - Makna pada ayat: mengharamkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) perfect verb ; فعل ماض`
+  - Sumber: [QAC 6:151:34](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A151%3A34%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قل من حرم - 7-32#Teks ayat|Al-A'raf 7:32]]
+  - Bentuk ayat: `حَرَّمَ`
+  - Makna pada ayat: mengharamkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) perfect verb ; فعل ماض`
+  - Sumber: [QAC 7:32:3](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A32%3A3%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قل إنما حرم - 7-33#Teks ayat|Al-A'raf 7:33]]
+  - Bentuk ayat: `حَرَّمَ`
+  - Makna pada ayat: mengharamkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) perfect verb ; فعل ماض`
+  - Sumber: [QAC 7:33:3](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A33%3A3%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ونادى أصحاب النار - 7-50#Teks ayat|Al-A'raf 7:50]]
+  - Bentuk ayat: `حَرَّمَهُمَا`
+  - Makna pada ayat: mengharamkan keduanya
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) perfect verb ; PRON – 3rd person dual object pronoun ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُمَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) perfect verb ; PRON – 3rd person dual object pronoun ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 7:50:18](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A50%3A18%29)
 
 ## Pertanyaan terbuka
 

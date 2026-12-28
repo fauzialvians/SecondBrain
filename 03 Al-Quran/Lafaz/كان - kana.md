@@ -289,6 +289,17 @@ occurrences:
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/وإذ قالوا اللهم - 8-32#Teks ayat|Al-Anfal 8:32]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/وما كان الله - 8-33#Teks ayat|Al-Anfal 8:33]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/وما كان صلاتهم - 8-35#Teks ayat|Al-Anfal 8:35]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/أومن كان ميتا - 6-122#Teks ayat|Al-An'am 6:122]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وجعلوا لله مما - 6-136#Teks ayat|Al-An'am 6:136]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ولا تقربوا مال - 6-152#Teks ayat|Al-An'am 6:152]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل إنني هداني - 6-161#Teks ayat|Al-An'am 6:161]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فما كان دعواهم - 7-5#Teks ayat|Al-A'raf 7:5]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وقالت أولاهم لأخراهم - 7-39#Teks ayat|Al-A'raf 7:39]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قالوا أجئتنا لنعبد - 7-70#Teks ayat|Al-A'raf 7:70]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وما كان جواب - 7-82#Teks ayat|Al-A'raf 7:82]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وأمطرنا عليهم مطرا - 7-84#Teks ayat|Al-A'raf 7:84]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولا تقعدوا بكل - 7-86#Teks ayat|Al-A'raf 7:86]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإن كان طائفة - 7-87#Teks ayat|Al-A'raf 7:87]]"
 cssclasses:
   - arabic-note
 ---
@@ -2531,6 +2542,90 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 8:35:2](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A35%3A2%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/أومن كان ميتا - 6-122#Teks ayat|Al-An'am 6:122]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah dia
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 6:122:2](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A122%3A2%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وجعلوا لله مما - 6-136#Teks ayat|Al-An'am 6:136]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: ada
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 6:136:16](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A136%3A16%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وجعلوا لله مما - 6-136#Teks ayat|Al-An'am 6:136]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: ada
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 6:136:23](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A136%3A23%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ولا تقربوا مال - 6-152#Teks ayat|Al-An'am 6:152]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 6:152:25](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A152%3A25%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل إنني هداني - 6-161#Teks ayat|Al-An'am 6:161]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: dia adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 6:161:14](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A161%3A14%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فما كان دعواهم - 7-5#Teks ayat|Al-A'raf 7:5]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: ada
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 7:5:2](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A5%3A2%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وقالت أولاهم لأخراهم - 7-39#Teks ayat|Al-A'raf 7:39]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: ada
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 7:39:5](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A39%3A5%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قالوا أجئتنا لنعبد - 7-70#Teks ayat|Al-A'raf 7:70]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 7:70:8](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A70%3A8%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وما كان جواب - 7-82#Teks ayat|Al-A'raf 7:82]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: ada
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 7:82:2](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A82%3A2%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وأمطرنا عليهم مطرا - 7-84#Teks ayat|Al-A'raf 7:84]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 7:84:6](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A84%3A6%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولا تقعدوا بكل - 7-86#Teks ayat|Al-A'raf 7:86]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 7:86:22](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A86%3A22%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإن كان طائفة - 7-87#Teks ayat|Al-A'raf 7:87]]
+  - Bentuk ayat: `كَانَ`
+  - Makna pada ayat: ada
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 7:87:2](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A87%3A2%29)
 
 ## Pertanyaan terbuka
 

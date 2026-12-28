@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وقل رب أدخلني - 17-80#Teks ayat|Al-Isra 17:80]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/أكان للناس عجبا - 10-2#Teks ayat|Yunus 10:2]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/ولقد بوأنا بني - 10-93#Teks ayat|Yunus 10:93]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وتمت كلمت ربك - 6-115#Teks ayat|Al-An'am 6:115]]"
 cssclasses:
   - arabic-note
 ---
@@ -141,6 +142,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 10:93:6](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A93%3A6%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وتمت كلمت ربك - 6-115#Teks ayat|Al-An'am 6:115]]
+  - Bentuk ayat: `صِدْقًا`
+  - Makna pada ayat: dengan kebenaran
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 6:115:4](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A115%3A4%29)
 
 ## Pertanyaan terbuka
 

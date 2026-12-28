@@ -44,6 +44,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وواعدنا موسى ثلاثين - 7-142#Teks ayat|Al-A'raf 7:142]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولما رجع موسى - 7-150#Teks ayat|Al-A'raf 7:150]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال رب اغفر - 7-151#Teks ayat|Al-A'raf 7:151]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإلى عاد أخاهم - 7-65#Teks ayat|Al-A'raf 7:65]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإلى ثمود أخاهم - 7-73#Teks ayat|Al-A'raf 7:73]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإلى مدين أخاهم - 7-85#Teks ayat|Al-A'raf 7:85]]"
 cssclasses:
   - arabic-note
 ---
@@ -446,6 +449,33 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – prefixed preposition lām ; N – genitive masculine singular noun ; PRON – 1st person singular possessive pronoun ; الواو عاطفة ; جار ومجرور والياء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 7:151:5](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A151%3A5%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإلى عاد أخاهم - 7-65#Teks ayat|Al-A'raf 7:65]]
+  - Bentuk ayat: `أَخَاهُمْ`
+  - Makna pada ayat: saudara mereka
+  - Fungsi gramatikal: N – accusative masculine singular noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine singular noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 7:65:3](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A65%3A3%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإلى ثمود أخاهم - 7-73#Teks ayat|Al-A'raf 7:73]]
+  - Bentuk ayat: `أَخَاهُمْ`
+  - Makna pada ayat: saudara mereka
+  - Fungsi gramatikal: N – accusative masculine singular noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine singular noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 7:73:3](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A73%3A3%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإلى مدين أخاهم - 7-85#Teks ayat|Al-A'raf 7:85]]
+  - Bentuk ayat: `أَخَاهُمْ`
+  - Makna pada ayat: saudara mereka
+  - Fungsi gramatikal: N – accusative masculine singular noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine singular noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 7:85:3](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A85%3A3%29)
 
 ## Pertanyaan terbuka
 

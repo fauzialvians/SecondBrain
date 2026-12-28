@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وما منع الناس - 18-55#Teks ayat|Al-Kahf 18:55]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/هل ينظرون إلا - 16-33#Teks ayat|An-Nahl 16:33]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/أفأمنوا أن تأتيهم - 12-107#Teks ayat|Yusuf 12:107]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/هل ينظرون إلا - 6-158#Teks ayat|Al-An'am 6:158]]"
 cssclasses:
   - arabic-note
 ---
@@ -111,6 +112,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person feminine singular imperfect verb, subjunctive mood ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع منصوب و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 12:107:9](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A107%3A9%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/هل ينظرون إلا - 6-158#Teks ayat|Al-An'am 6:158]]
+  - Bentuk ayat: `تَأْتِيَهُمُ`
+  - Makna pada ayat: datang kepadamu
+  - Fungsi gramatikal: V – 3rd person feminine singular imperfect verb, subjunctive mood ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع منصوب و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُمُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person feminine singular imperfect verb, subjunctive mood ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع منصوب و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 6:158:5](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A158%3A5%29)
 
 ## Pertanyaan terbuka
 

@@ -21,6 +21,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وما لنا ألا - 14-12#Teks ayat|Ibrahim 14:12]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وبرزوا لله جميعا - 14-21#Teks ayat|Ibrahim 14:21]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/وما كان الله - 9-115#Teks ayat|At-Tawbah 9:115]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل فلله الحجة - 6-149#Teks ayat|Al-An'am 6:149]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل إنني هداني - 6-161#Teks ayat|Al-An'am 6:161]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فريقا هدى وفريقا - 7-30#Teks ayat|Al-A'raf 7:30]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ونزعنا ما في - 7-43#Teks ayat|Al-A'raf 7:43]]"
 cssclasses:
   - arabic-note
 ---
@@ -182,6 +186,49 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 9:115:8](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A115%3A8%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل فلله الحجة - 6-149#Teks ayat|Al-An'am 6:149]]
+  - Bentuk ayat: `لَهَدَاكُمْ`
+  - Makna pada ayat: pasti Dia memberi petunjuk kepadamu
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; V – 3rd person masculine singular perfect verb ; PRON – 2nd person masculine plural object pronoun ; اللام لام التوكيد ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `لَ` (penanda taukid), `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 3rd person masculine singular perfect verb ; PRON – 2nd person masculine plural object pronoun ; اللام لام التوكيد ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 6:149:7](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A149%3A7%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل إنني هداني - 6-161#Teks ayat|Al-An'am 6:161]]
+  - Bentuk ayat: `هَدَانِي`
+  - Makna pada ayat: telah memimpin aku
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; PRON – 1st person singular object pronoun ; فعل ماض والياء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نِي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 1st person singular object pronoun ; فعل ماض والياء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 6:161:3](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A161%3A3%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فريقا هدى وفريقا - 7-30#Teks ayat|Al-A'raf 7:30]]
+  - Bentuk ayat: `هَدَىٰ`
+  - Makna pada ayat: Dia beri petunjuk
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 7:30:2](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A30%3A2%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ونزعنا ما في - 7-43#Teks ayat|Al-A'raf 7:43]]
+  - Bentuk ayat: `هَدَانَا`
+  - Makna pada ayat: telah menunjuki kami
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; PRON – 1st person plural object pronoun ; فعل ماض و«نا» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 1st person plural object pronoun ; فعل ماض و«نا» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 7:43:15](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A43%3A15%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ونزعنا ما في - 7-43#Teks ayat|Al-A'raf 7:43]]
+  - Bentuk ayat: `هَدَانَا`
+  - Makna pada ayat: memberi kami petunjuk
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; PRON – 1st person plural object pronoun ; فعل ماض و«نا» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 1st person plural object pronoun ; فعل ماض و«نا» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 7:43:22](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A43%3A22%29)
 
 ## Pertanyaan terbuka
 

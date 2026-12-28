@@ -31,6 +31,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/للذين أحسنوا الحسنى - 10-26#Teks ayat|Yunus 10:26]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/والذين كسبوا السيئات - 10-27#Teks ayat|Yunus 10:27]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/ولو ترى إذ - 8-50#Teks ayat|Al-Anfal 8:50]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قل أمر ربي - 7-29#Teks ayat|Al-A'raf 7:29]]"
 cssclasses:
   - arabic-note
 ---
@@ -282,6 +283,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 8:50:9](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A50%3A9%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قل أمر ربي - 7-29#Teks ayat|Al-A'raf 7:29]]
+  - Bentuk ayat: `وُجُوهَكُمْ`
+  - Makna pada ayat: wajahmu
+  - Fungsi gramatikal: N – accusative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 7:29:6](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A29%3A6%29)
 
 ## Pertanyaan terbuka
 

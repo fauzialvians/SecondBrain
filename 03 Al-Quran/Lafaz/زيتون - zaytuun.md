@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/080 Abasa/وزيتونا ونخلا - 80-29#Teks ayat|'Abasa 80:29]]"
   - "[[03 Al-Quran/Ayat/095 At-Tin/والتين والزيتون - 95-1#Teks ayat|At-Tin 95:1]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ينبت لكم به - 16-11#Teks ayat|An-Nahl 16:11]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي أنشأ - 6-141#Teks ayat|Al-An'am 6:141]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun → Olive ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 16:11:5](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A11%3A5%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي أنشأ - 6-141#Teks ayat|Al-An'am 6:141]]
+  - Bentuk ayat: `وَالزَّيْتُونَ`
+  - Makna pada ayat: dan zaitun
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun → Olive ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun → Olive ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 6:141:12](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A141%3A12%29)
 
 ## Pertanyaan terbuka
 

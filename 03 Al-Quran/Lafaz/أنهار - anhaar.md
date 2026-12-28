@@ -38,6 +38,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/إن الذين آمنوا - 10-9#Teks ayat|Yunus 10:9]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/وعد الله المؤمنين - 9-72#Teks ayat|At-Tawbah 9:72]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/أعد الله لهم - 9-89#Teks ayat|At-Tawbah 9:89]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ونزعنا ما في - 7-43#Teks ayat|Al-A'raf 7:43]]"
 cssclasses:
   - arabic-note
 ---
@@ -358,6 +359,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
   - Sumber: [QAC 9:89:8](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A89%3A8%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ونزعنا ما في - 7-43#Teks ayat|Al-A'raf 7:43]]
+  - Bentuk ayat: `الْأَنْهَارُ ۖ`
+  - Makna pada ayat: sungai-sungai
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 7:43:10](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A43%3A10%29)
 
 ## Pertanyaan terbuka
 

@@ -10,6 +10,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وأوفوا الكيل إذا - 17-35#Teks ayat|Al-Isra 17:35]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وأوفوا بعهد الله - 16-91#Teks ayat|An-Nahl 16:91]]"
   - "[[03 Al-Quran/Ayat/011 Hud/ويا قوم أوفوا المكيال - 11-85#Teks ayat|Hud 11:85]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ولا تقربوا مال - 6-152#Teks ayat|Al-An'am 6:152]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإلى مدين أخاهم - 7-85#Teks ayat|Al-A'raf 7:85]]"
 cssclasses:
   - arabic-note
 ---
@@ -76,6 +78,30 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 11:85:2](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A85%3A2%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ولا تقربوا مال - 6-152#Teks ayat|Al-An'am 6:152]]
+  - Bentuk ayat: `وَأَوْفُوا`
+  - Makna pada ayat: dan penuhilah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 6:152:12](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A152%3A12%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ولا تقربوا مال - 6-152#Teks ayat|Al-An'am 6:152]]
+  - Bentuk ayat: `أَوْفُوا ۚ`
+  - Makna pada ayat: penuhilah
+  - Fungsi gramatikal: V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 6:152:30](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A152%3A30%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإلى مدين أخاهم - 7-85#Teks ayat|Al-A'raf 7:85]]
+  - Bentuk ayat: `فَأَوْفُوا`
+  - Makna pada ayat: maka sempurnakanlah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `فَ` (segmen QAC REM), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 7:85:19](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A85%3A19%29)
 
 ## Pertanyaan terbuka
 

@@ -51,6 +51,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/قالوا يا لوط إنا - 11-81#Teks ayat|Hud 11:81]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/ذلك بما قدمت - 8-51#Teks ayat|Al-Anfal 8:51]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/ليس على الضعفاء - 9-91#Teks ayat|At-Tawbah 9:91]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/أومن كان ميتا - 6-122#Teks ayat|Al-An'am 6:122]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال يا قوم ليس - 7-61#Teks ayat|Al-A'raf 7:61]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال يا قوم ليس - 7-67#Teks ayat|Al-A'raf 7:67]]"
 cssclasses:
   - arabic-note
 ---
@@ -440,6 +443,27 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض من اخوات «كان»
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض من اخوات «كان»`
   - Sumber: [QAC 9:91:1](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A91%3A1%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/أومن كان ميتا - 6-122#Teks ayat|Al-An'am 6:122]]
+  - Bentuk ayat: `لَيْسَ`
+  - Makna pada ayat: tidak dapat
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض من اخوات «كان»
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض من اخوات «كان»`
+  - Sumber: [QAC 6:122:16](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A122%3A16%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قال يا قوم ليس - 7-61#Teks ayat|Al-A'raf 7:61]]
+  - Bentuk ayat: `لَيْسَ`
+  - Makna pada ayat: tidaklah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض من اخوات «كان»
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض من اخوات «كان»`
+  - Sumber: [QAC 7:61:3](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A61%3A3%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قال يا قوم ليس - 7-67#Teks ayat|Al-A'raf 7:67]]
+  - Bentuk ayat: `لَيْسَ`
+  - Makna pada ayat: bukanlah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض من اخوات «كان»
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض من اخوات «كان»`
+  - Sumber: [QAC 7:67:3](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A67%3A3%29)
 
 ## Pertanyaan terbuka
 

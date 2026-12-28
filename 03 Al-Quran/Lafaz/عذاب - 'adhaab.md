@@ -245,6 +245,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/ذلكم فذوقوه وأن - 8-14#Teks ayat|Al-Anfal 8:14]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/وإذ قالوا اللهم - 8-32#Teks ayat|Al-Anfal 8:32]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/وما كان صلاتهم - 8-35#Teks ayat|Al-Anfal 8:35]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وإذا جاءتهم آية - 6-124#Teks ayat|Al-An'am 6:124]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/أو تقولوا لو - 6-157#Teks ayat|Al-An'am 6:157]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال ادخلوا في - 7-38#Teks ayat|Al-A'raf 7:38]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وقالت أولاهم لأخراهم - 7-39#Teks ayat|Al-A'raf 7:39]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/لقد أرسلنا نوحا - 7-59#Teks ayat|Al-A'raf 7:59]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإلى ثمود أخاهم - 7-73#Teks ayat|Al-A'raf 7:73]]"
 cssclasses:
   - arabic-note
 ---
@@ -2285,6 +2291,54 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 8:35:10](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A35%3A10%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وإذا جاءتهم آية - 6-124#Teks ayat|Al-An'am 6:124]]
+  - Bentuk ayat: `وَعَذَابٌ`
+  - Makna pada ayat: dan siksa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine indefinite noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine indefinite noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 6:124:25](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A124%3A25%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/أو تقولوا لو - 6-157#Teks ayat|Al-An'am 6:157]]
+  - Bentuk ayat: `الْعَذَابِ`
+  - Makna pada ayat: siksaan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 6:157:32](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A157%3A32%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قال ادخلوا في - 7-38#Teks ayat|Al-A'raf 7:38]]
+  - Bentuk ayat: `عَذَابًا`
+  - Makna pada ayat: siksaan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 7:38:31](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A38%3A31%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وقالت أولاهم لأخراهم - 7-39#Teks ayat|Al-A'raf 7:39]]
+  - Bentuk ayat: `الْعَذَابَ`
+  - Makna pada ayat: siksaan
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 7:39:11](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A39%3A11%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/لقد أرسلنا نوحا - 7-59#Teks ayat|Al-A'raf 7:59]]
+  - Bentuk ayat: `عَذَابَ`
+  - Makna pada ayat: siksaan
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 7:59:18](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A59%3A18%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإلى ثمود أخاهم - 7-73#Teks ayat|Al-A'raf 7:73]]
+  - Bentuk ayat: `عَذَابٌ`
+  - Makna pada ayat: siksaan
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 7:73:33](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A73%3A33%29)
 
 ## Pertanyaan terbuka
 

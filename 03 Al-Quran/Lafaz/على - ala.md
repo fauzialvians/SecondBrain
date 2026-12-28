@@ -857,6 +857,46 @@ occurrences:
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/وإذ قالوا اللهم - 8-32#Teks ayat|Al-Anfal 8:32]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/إن الذين كفروا - 8-36#Teks ayat|Al-Anfal 8:36]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/ليميز الله الخبيث - 8-37#Teks ayat|Al-Anfal 8:37]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ولو أننا نزلنا - 6-111#Teks ayat|Al-An'am 6:111]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/فكلوا مما ذكر - 6-118#Teks ayat|Al-An'am 6:118]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وما لكم ألا - 6-119#Teks ayat|Al-An'am 6:119]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ولا تأكلوا مما - 6-121#Teks ayat|Al-An'am 6:121]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/فمن يرد الله - 6-125#Teks ayat|Al-An'am 6:125]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/يا معشر الجن والإنس - 6-130#Teks ayat|Al-An'am 6:130]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل يا قوم اعملوا - 6-135#Teks ayat|Al-An'am 6:135]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وكذلك زين لكثير - 6-137#Teks ayat|Al-An'am 6:137]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وقالوا هذه أنعام - 6-138#Teks ayat|Al-An'am 6:138]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وقالوا ما في - 6-139#Teks ayat|Al-An'am 6:139]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قد خسر الذين - 6-140#Teks ayat|Al-An'am 6:140]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ثمانية أزواج من - 6-143#Teks ayat|Al-An'am 6:143]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ومن الإبل اثنين - 6-144#Teks ayat|Al-An'am 6:144]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل لا أجد - 6-145#Teks ayat|Al-An'am 6:145]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وعلى الذين هادوا - 6-146#Teks ayat|Al-An'am 6:146]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل تعالوا أتل - 6-151#Teks ayat|Al-An'am 6:151]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ثم آتينا موسى - 6-154#Teks ayat|Al-An'am 6:154]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/أن تقولوا إنما - 6-156#Teks ayat|Al-An'am 6:156]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/أو تقولوا لو - 6-157#Teks ayat|Al-An'am 6:157]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل أغير الله - 6-164#Teks ayat|Al-An'am 6:164]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فلنقصن عليهم بعلم - 7-7#Teks ayat|Al-A'raf 7:7]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فدلاهما بغرور فلما - 7-22#Teks ayat|Al-A'raf 7:22]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/يا بني آدم قد - 7-26#Teks ayat|Al-A'raf 7:26]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإذا فعلوا فاحشة - 7-28#Teks ayat|Al-A'raf 7:28]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فريقا هدى وفريقا - 7-30#Teks ayat|Al-A'raf 7:30]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قل إنما حرم - 7-33#Teks ayat|Al-A'raf 7:33]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/يا بني آدم إما - 7-35#Teks ayat|Al-A'raf 7:35]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فمن أظلم ممن - 7-37#Teks ayat|Al-A'raf 7:37]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وقالت أولاهم لأخراهم - 7-39#Teks ayat|Al-A'raf 7:39]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ونادى أصحاب الجنة - 7-44#Teks ayat|Al-A'raf 7:44]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وبينهما حجاب وعلى - 7-46#Teks ayat|Al-A'raf 7:46]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/أهؤلاء الذين أقسمتم - 7-49#Teks ayat|Al-A'raf 7:49]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ونادى أصحاب النار - 7-50#Teks ayat|Al-A'raf 7:50]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولقد جئناهم بكتاب - 7-52#Teks ayat|Al-A'raf 7:52]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/إن ربكم الله - 7-54#Teks ayat|Al-A'raf 7:54]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/لقد أرسلنا نوحا - 7-59#Teks ayat|Al-A'raf 7:59]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/أوعجبتم أن جاءكم - 7-63#Teks ayat|Al-A'raf 7:63]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/أوعجبتم أن جاءكم - 7-69#Teks ayat|Al-A'raf 7:69]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال قد وقع - 7-71#Teks ayat|Al-A'raf 7:71]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وأمطرنا عليهم مطرا - 7-84#Teks ayat|Al-A'raf 7:84]]"
 cssclasses:
   - arabic-note
 ---
@@ -8998,6 +9038,423 @@ cssclasses:
   - Fungsi gramatikal: P – preposition ; حرف جر
   - Morfologi QAC: `P – preposition ; حرف جر`
   - Sumber: [QAC 8:37:9](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A37%3A9%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ولو أننا نزلنا - 6-111#Teks ayat|Al-An'am 6:111]]
+  - Bentuk ayat: `عَلَيْهِمْ`
+  - Makna pada ayat: atas mereka
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 6:111:9](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A111%3A9%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/فكلوا مما ذكر - 6-118#Teks ayat|Al-An'am 6:118]]
+  - Bentuk ayat: `عَلَيْهِ`
+  - Makna pada ayat: atasnya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 6:118:6](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A118%3A6%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وما لكم ألا - 6-119#Teks ayat|Al-An'am 6:119]]
+  - Bentuk ayat: `عَلَيْهِ`
+  - Makna pada ayat: atasnya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 6:119:9](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A119%3A9%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وما لكم ألا - 6-119#Teks ayat|Al-An'am 6:119]]
+  - Bentuk ayat: `عَلَيْكُمْ`
+  - Makna pada ayat: atas kalian
+  - Fungsi gramatikal: P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 6:119:15](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A119%3A15%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ولا تأكلوا مما - 6-121#Teks ayat|Al-An'am 6:121]]
+  - Bentuk ayat: `عَلَيْهِ`
+  - Makna pada ayat: atasnya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 6:121:8](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A121%3A8%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/فمن يرد الله - 6-125#Teks ayat|Al-An'am 6:125]]
+  - Bentuk ayat: `عَلَى`
+  - Makna pada ayat: atas
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 6:125:25](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A125%3A25%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/يا معشر الجن والإنس - 6-130#Teks ayat|Al-An'am 6:130]]
+  - Bentuk ayat: `عَلَيْكُمْ`
+  - Makna pada ayat: atas kalian
+  - Fungsi gramatikal: P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 6:130:9](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A130%3A9%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/يا معشر الجن والإنس - 6-130#Teks ayat|Al-An'am 6:130]]
+  - Bentuk ayat: `عَلَىٰ`
+  - Makna pada ayat: atas
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 6:130:17](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A130%3A17%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/يا معشر الجن والإنس - 6-130#Teks ayat|Al-An'am 6:130]]
+  - Bentuk ayat: `عَلَىٰ`
+  - Makna pada ayat: atas
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 6:130:23](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A130%3A23%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل يا قوم اعملوا - 6-135#Teks ayat|Al-An'am 6:135]]
+  - Bentuk ayat: `عَلَىٰ`
+  - Makna pada ayat: atas/menurut
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 6:135:4](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A135%3A4%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وكذلك زين لكثير - 6-137#Teks ayat|Al-An'am 6:137]]
+  - Bentuk ayat: `عَلَيْهِمْ`
+  - Makna pada ayat: atas mereka
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 6:137:11](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A137%3A11%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وقالوا هذه أنعام - 6-138#Teks ayat|Al-An'am 6:138]]
+  - Bentuk ayat: `عَلَيْهَا`
+  - Makna pada ayat: atasnya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 6:138:20](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A138%3A20%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وقالوا هذه أنعام - 6-138#Teks ayat|Al-An'am 6:138]]
+  - Bentuk ayat: `عَلَيْهِ ۚ`
+  - Makna pada ayat: atasNya/terhadap Allah
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 6:138:22](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A138%3A22%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وقالوا ما في - 6-139#Teks ayat|Al-An'am 6:139]]
+  - Bentuk ayat: `عَلَىٰ`
+  - Makna pada ayat: atas
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 6:139:10](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A139%3A10%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قد خسر الذين - 6-140#Teks ayat|Al-An'am 6:140]]
+  - Bentuk ayat: `عَلَى`
+  - Makna pada ayat: atas/terhadap
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 6:140:14](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A140%3A14%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ثمانية أزواج من - 6-143#Teks ayat|Al-An'am 6:143]]
+  - Bentuk ayat: `عَلَيْهِ`
+  - Makna pada ayat: atasnya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 6:143:16](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A143%3A16%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ومن الإبل اثنين - 6-144#Teks ayat|Al-An'am 6:144]]
+  - Bentuk ayat: `عَلَيْهِ`
+  - Makna pada ayat: atasnya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 6:144:14](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A144%3A14%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ومن الإبل اثنين - 6-144#Teks ayat|Al-An'am 6:144]]
+  - Bentuk ayat: `عَلَى`
+  - Makna pada ayat: atas/terhadap
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 6:144:28](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A144%3A28%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل لا أجد - 6-145#Teks ayat|Al-An'am 6:145]]
+  - Bentuk ayat: `عَلَىٰ`
+  - Makna pada ayat: atas
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 6:145:9](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A145%3A9%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وعلى الذين هادوا - 6-146#Teks ayat|Al-An'am 6:146]]
+  - Bentuk ayat: `وَعَلَى`
+  - Makna pada ayat: dan atas
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; P – preposition ; الواو عاطفة ; حرف جر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – preposition ; الواو عاطفة ; حرف جر`
+  - Sumber: [QAC 6:146:1](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A146%3A1%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وعلى الذين هادوا - 6-146#Teks ayat|Al-An'am 6:146]]
+  - Bentuk ayat: `عَلَيْهِمْ`
+  - Makna pada ayat: atas mereka
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 6:146:12](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A146%3A12%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل تعالوا أتل - 6-151#Teks ayat|Al-An'am 6:151]]
+  - Bentuk ayat: `عَلَيْكُمْ ۖ`
+  - Makna pada ayat: atas kalian
+  - Fungsi gramatikal: P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 6:151:7](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A151%3A7%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ثم آتينا موسى - 6-154#Teks ayat|Al-An'am 6:154]]
+  - Bentuk ayat: `عَلَى`
+  - Makna pada ayat: atas
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 6:154:6](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A154%3A6%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/أن تقولوا إنما - 6-156#Teks ayat|Al-An'am 6:156]]
+  - Bentuk ayat: `عَلَىٰ`
+  - Makna pada ayat: atas
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 6:156:6](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A156%3A6%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/أو تقولوا لو - 6-157#Teks ayat|Al-An'am 6:157]]
+  - Bentuk ayat: `عَلَيْنَا`
+  - Makna pada ayat: atas kami
+  - Fungsi gramatikal: P – preposition ; PRON – 1st person plural object pronoun ; جار ومجرور
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 1st person plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 6:157:6](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A157%3A6%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل أغير الله - 6-164#Teks ayat|Al-An'am 6:164]]
+  - Bentuk ayat: `عَلَيْهَا ۚ`
+  - Makna pada ayat: atasnya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 6:164:15](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A164%3A15%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فلنقصن عليهم بعلم - 7-7#Teks ayat|Al-A'raf 7:7]]
+  - Bentuk ayat: `عَلَيْهِم`
+  - Makna pada ayat: atas mereka
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `هِم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 7:7:2](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A7%3A2%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فدلاهما بغرور فلما - 7-22#Teks ayat|Al-A'raf 7:22]]
+  - Bentuk ayat: `عَلَيْهِمَا`
+  - Makna pada ayat: atas keduanya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person dual object pronoun ; جار ومجرور
+  - Imbuhan: `هِمَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person dual object pronoun ; جار ومجرور`
+  - Sumber: [QAC 7:22:11](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A22%3A11%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/يا بني آدم قد - 7-26#Teks ayat|Al-A'raf 7:26]]
+  - Bentuk ayat: `عَلَيْكُمْ`
+  - Makna pada ayat: atas kalian
+  - Fungsi gramatikal: P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 7:26:5](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A26%3A5%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإذا فعلوا فاحشة - 7-28#Teks ayat|Al-A'raf 7:28]]
+  - Bentuk ayat: `عَلَيْهَا`
+  - Makna pada ayat: atasnya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 7:28:6](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A28%3A6%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإذا فعلوا فاحشة - 7-28#Teks ayat|Al-A'raf 7:28]]
+  - Bentuk ayat: `عَلَى`
+  - Makna pada ayat: atas/terhadap
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 7:28:18](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A28%3A18%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فريقا هدى وفريقا - 7-30#Teks ayat|Al-A'raf 7:30]]
+  - Bentuk ayat: `عَلَيْهِمُ`
+  - Makna pada ayat: atas mereka
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `هِمُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 7:30:5](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A30%3A5%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قل إنما حرم - 7-33#Teks ayat|Al-A'raf 7:33]]
+  - Bentuk ayat: `عَلَى`
+  - Makna pada ayat: atas/terhadap
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 7:33:25](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A33%3A25%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/يا بني آدم إما - 7-35#Teks ayat|Al-A'raf 7:35]]
+  - Bentuk ayat: `عَلَيْكُمْ`
+  - Makna pada ayat: atas kalian
+  - Fungsi gramatikal: P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 7:35:8](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A35%3A8%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/يا بني آدم إما - 7-35#Teks ayat|Al-A'raf 7:35]]
+  - Bentuk ayat: `عَلَيْهِمْ`
+  - Makna pada ayat: atas mereka
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 7:35:15](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A35%3A15%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فمن أظلم ممن - 7-37#Teks ayat|Al-A'raf 7:37]]
+  - Bentuk ayat: `عَلَى`
+  - Makna pada ayat: atas/terhadap
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 7:37:5](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A37%3A5%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فمن أظلم ممن - 7-37#Teks ayat|Al-A'raf 7:37]]
+  - Bentuk ayat: `عَلَىٰ`
+  - Makna pada ayat: atas
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 7:37:33](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A37%3A33%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وقالت أولاهم لأخراهم - 7-39#Teks ayat|Al-A'raf 7:39]]
+  - Bentuk ayat: `عَلَيْنَا`
+  - Makna pada ayat: atas kami
+  - Fungsi gramatikal: P – preposition ; PRON – 1st person plural object pronoun ; جار ومجرور
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 1st person plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 7:39:7](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A39%3A7%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ونادى أصحاب الجنة - 7-44#Teks ayat|Al-A'raf 7:44]]
+  - Bentuk ayat: `عَلَى`
+  - Makna pada ayat: atas
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 7:44:27](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A44%3A27%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وبينهما حجاب وعلى - 7-46#Teks ayat|Al-A'raf 7:46]]
+  - Bentuk ayat: `وَعَلَى`
+  - Makna pada ayat: dan diatas
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; P – preposition ; الواو عاطفة ; حرف جر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – preposition ; الواو عاطفة ; حرف جر`
+  - Sumber: [QAC 7:46:3](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A46%3A3%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وبينهما حجاب وعلى - 7-46#Teks ayat|Al-A'raf 7:46]]
+  - Bentuk ayat: `عَلَيْكُمْ ۚ`
+  - Makna pada ayat: atas kalian
+  - Fungsi gramatikal: P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 7:46:14](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A46%3A14%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/أهؤلاء الذين أقسمتم - 7-49#Teks ayat|Al-A'raf 7:49]]
+  - Bentuk ayat: `عَلَيْكُمْ`
+  - Makna pada ayat: atas kalian
+  - Fungsi gramatikal: P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 7:49:12](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A49%3A12%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ونادى أصحاب النار - 7-50#Teks ayat|Al-A'raf 7:50]]
+  - Bentuk ayat: `عَلَيْنَا`
+  - Makna pada ayat: atas kami
+  - Fungsi gramatikal: P – preposition ; PRON – 1st person plural object pronoun ; جار ومجرور
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 1st person plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 7:50:8](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A50%3A8%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ونادى أصحاب النار - 7-50#Teks ayat|Al-A'raf 7:50]]
+  - Bentuk ayat: `عَلَى`
+  - Makna pada ayat: atas
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 7:50:19](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A50%3A19%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولقد جئناهم بكتاب - 7-52#Teks ayat|Al-A'raf 7:52]]
+  - Bentuk ayat: `عَلَىٰ`
+  - Makna pada ayat: atas
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 7:52:5](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A52%3A5%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/إن ربكم الله - 7-54#Teks ayat|Al-A'raf 7:54]]
+  - Bentuk ayat: `عَلَى`
+  - Makna pada ayat: diatas
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 7:54:13](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A54%3A13%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/لقد أرسلنا نوحا - 7-59#Teks ayat|Al-A'raf 7:59]]
+  - Bentuk ayat: `عَلَيْكُمْ`
+  - Makna pada ayat: atas kalian
+  - Fungsi gramatikal: P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 7:59:17](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A59%3A17%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/أوعجبتم أن جاءكم - 7-63#Teks ayat|Al-A'raf 7:63]]
+  - Bentuk ayat: `عَلَىٰ`
+  - Makna pada ayat: atas
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 7:63:7](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A63%3A7%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/أوعجبتم أن جاءكم - 7-69#Teks ayat|Al-A'raf 7:69]]
+  - Bentuk ayat: `عَلَىٰ`
+  - Makna pada ayat: atas
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 7:69:7](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A69%3A7%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قال قد وقع - 7-71#Teks ayat|Al-A'raf 7:71]]
+  - Bentuk ayat: `عَلَيْكُم`
+  - Makna pada ayat: atas kalian
+  - Fungsi gramatikal: P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `كُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 7:71:4](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A71%3A4%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وأمطرنا عليهم مطرا - 7-84#Teks ayat|Al-A'raf 7:84]]
+  - Bentuk ayat: `عَلَيْهِم`
+  - Makna pada ayat: atas mereka
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `هِم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 7:84:2](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A84%3A2%29)
 
 ## Pertanyaan terbuka
 

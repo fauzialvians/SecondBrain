@@ -97,6 +97,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/أم حسبتم أن - 9-16#Teks ayat|At-Tawbah 9:16]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإن تدعوهم إلى - 7-193#Teks ayat|Al-A'raf 7:193]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ألهم أرجل يمشون - 7-195#Teks ayat|Al-A'raf 7:195]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ثمانية أزواج من - 6-143#Teks ayat|Al-An'am 6:143]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ومن الإبل اثنين - 6-144#Teks ayat|Al-An'am 6:144]]"
 cssclasses:
   - arabic-note
 ---
@@ -831,6 +833,27 @@ cssclasses:
   - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
   - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
   - Sumber: [QAC 7:195:15](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A195%3A15%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ثمانية أزواج من - 6-143#Teks ayat|Al-An'am 6:143]]
+  - Bentuk ayat: `أَمَّا`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; REL – relative pronoun ; حرف عطف ; اسم موصول
+  - Morfologi QAC: `CONJ – coordinating conjunction ; REL – relative pronoun ; حرف عطف ; اسم موصول`
+  - Sumber: [QAC 6:143:14](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A143%3A14%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ومن الإبل اثنين - 6-144#Teks ayat|Al-An'am 6:144]]
+  - Bentuk ayat: `أَمَّا`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; REL – relative pronoun ; حرف عطف ; اسم موصول
+  - Morfologi QAC: `CONJ – coordinating conjunction ; REL – relative pronoun ; حرف عطف ; اسم موصول`
+  - Sumber: [QAC 6:144:12](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A144%3A12%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ومن الإبل اثنين - 6-144#Teks ayat|Al-An'am 6:144]]
+  - Bentuk ayat: `أَمْ`
+  - Makna pada ayat: ataukah
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 6:144:17](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A144%3A17%29)
 
 ## Pertanyaan terbuka
 

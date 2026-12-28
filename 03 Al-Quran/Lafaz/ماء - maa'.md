@@ -57,6 +57,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/وقيل يا أرض ابلعي - 11-44#Teks ayat|Hud 11:44]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/إنما مثل الحياة - 10-24#Teks ayat|Yunus 10:24]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/إذ يغشيكم النعاس - 8-11#Teks ayat|Al-Anfal 8:11]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ونادى أصحاب النار - 7-50#Teks ayat|Al-A'raf 7:50]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وهو الذي يرسل - 7-57#Teks ayat|Al-A'raf 7:57]]"
 cssclasses:
   - arabic-note
 ---
@@ -534,6 +536,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 8:11:10](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A11%3A10%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ونادى أصحاب النار - 7-50#Teks ayat|Al-A'raf 7:50]]
+  - Bentuk ayat: `الْمَاءِ`
+  - Makna pada ayat: air
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 7:50:10](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A50%3A10%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وهو الذي يرسل - 7-57#Teks ayat|Al-A'raf 7:57]]
+  - Bentuk ayat: `الْمَاءَ`
+  - Makna pada ayat: air/hujan
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 7:57:19](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A57%3A19%29)
 
 ## Pertanyaan terbuka
 

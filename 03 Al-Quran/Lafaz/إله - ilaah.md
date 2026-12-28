@@ -79,6 +79,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وجاوزنا ببني إسرائيل - 7-138#Teks ayat|Al-A'raf 7:138]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال أغير الله - 7-140#Teks ayat|Al-A'raf 7:140]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قل يا أيها الناس - 7-158#Teks ayat|Al-A'raf 7:158]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/لقد أرسلنا نوحا - 7-59#Teks ayat|Al-A'raf 7:59]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإلى عاد أخاهم - 7-65#Teks ayat|Al-A'raf 7:65]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإلى ثمود أخاهم - 7-73#Teks ayat|Al-A'raf 7:73]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإلى مدين أخاهم - 7-85#Teks ayat|Al-A'raf 7:85]]"
 cssclasses:
   - arabic-note
 ---
@@ -788,6 +792,38 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine singular noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine singular noun ; اسم منصوب`
   - Sumber: [QAC 7:158:15](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A158%3A15%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/لقد أرسلنا نوحا - 7-59#Teks ayat|Al-A'raf 7:59]]
+  - Bentuk ayat: `إِلَٰهٍ`
+  - Makna pada ayat: Tuhan
+  - Fungsi gramatikal: N – genitive masculine singular indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine singular indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 7:59:13](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A59%3A13%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإلى عاد أخاهم - 7-65#Teks ayat|Al-A'raf 7:65]]
+  - Bentuk ayat: `إِلَٰهٍ`
+  - Makna pada ayat: Tuhan
+  - Fungsi gramatikal: N – genitive masculine singular indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine singular indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 7:65:12](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A65%3A12%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإلى ثمود أخاهم - 7-73#Teks ayat|Al-A'raf 7:73]]
+  - Bentuk ayat: `إِلَٰهٍ`
+  - Makna pada ayat: Tuhan
+  - Fungsi gramatikal: N – genitive masculine singular indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine singular indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 7:73:12](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A73%3A12%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإلى مدين أخاهم - 7-85#Teks ayat|Al-A'raf 7:85]]
+  - Bentuk ayat: `إِلَٰهٍ`
+  - Makna pada ayat: Tuhan
+  - Fungsi gramatikal: N – genitive masculine singular indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine singular indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 7:85:12](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A85%3A12%29)
 
 ## Pertanyaan terbuka
 

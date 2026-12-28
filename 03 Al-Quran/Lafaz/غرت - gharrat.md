@@ -7,6 +7,8 @@ meaning: "ia menipu"
 occurrences:
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/ينادونهم ألم نكن - 57-14#Teks ayat|Al-Hadid 57:14]]"
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/ذلكم بأنكم اتخذتم - 45-35#Teks ayat|Al-Jathiyah 45:35]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/يا معشر الجن والإنس - 6-130#Teks ayat|Al-An'am 6:130]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/الذين اتخذوا دينهم - 7-51#Teks ayat|Al-A'raf 7:51]]"
 cssclasses:
   - arabic-note
 ---
@@ -52,6 +54,24 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person feminine singular perfect verb ; PRON – 2nd person masculine plural object pronoun ; الواو عاطفة ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 45:35:7](https://corpus.quran.com/wordmorphology.jsp?location=%2845%3A35%3A7%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/يا معشر الجن والإنس - 6-130#Teks ayat|Al-An'am 6:130]]
+  - Bentuk ayat: `وَغَرَّتْهُمُ`
+  - Makna pada ayat: dan telah menipu mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person feminine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; الواو عاطفة ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هُمُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person feminine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; الواو عاطفة ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 6:130:19](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A130%3A19%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/الذين اتخذوا دينهم - 7-51#Teks ayat|Al-A'raf 7:51]]
+  - Bentuk ayat: `وَغَرَّتْهُمُ`
+  - Makna pada ayat: dan telah menipu mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person feminine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; الواو عاطفة ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هُمُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person feminine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; الواو عاطفة ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 7:51:6](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A51%3A6%29)
 
 ## Pertanyaan terbuka
 

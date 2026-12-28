@@ -74,6 +74,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فإذا جاءتهم الحسنة - 7-131#Teks ayat|Al-A'raf 7:131]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/يسألونك عن الساعة - 7-187#Teks ayat|Al-A'raf 7:187]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/وما لهم ألا - 8-34#Teks ayat|Al-Anfal 8:34]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ولو أننا نزلنا - 6-111#Teks ayat|Al-An'am 6:111]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وإن تطع أكثر - 6-116#Teks ayat|Al-An'am 6:116]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ثم لآتينهم من - 7-17#Teks ayat|Al-A'raf 7:17]]"
 cssclasses:
   - arabic-note
 ---
@@ -673,6 +676,31 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative masculine singular noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 8:34:19](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A34%3A19%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ولو أننا نزلنا - 6-111#Teks ayat|Al-An'am 6:111]]
+  - Bentuk ayat: `أَكْثَرَهُمْ`
+  - Makna pada ayat: kebanyakan mereka
+  - Fungsi gramatikal: N – accusative masculine singular noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine singular noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 6:111:21](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A111%3A21%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وإن تطع أكثر - 6-116#Teks ayat|Al-An'am 6:116]]
+  - Bentuk ayat: `أَكْثَرَ`
+  - Makna pada ayat: kebanyakan
+  - Fungsi gramatikal: N – accusative masculine singular noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine singular noun ; اسم منصوب`
+  - Sumber: [QAC 6:116:3](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A116%3A3%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ثم لآتينهم من - 7-17#Teks ayat|Al-A'raf 7:17]]
+  - Bentuk ayat: `أَكْثَرَهُمْ`
+  - Makna pada ayat: kebanyakan mereka
+  - Fungsi gramatikal: N – accusative masculine singular noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine singular noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 7:17:14](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A17%3A14%29)
 
 ## Pertanyaan terbuka
 

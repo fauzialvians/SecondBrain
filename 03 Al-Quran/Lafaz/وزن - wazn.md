@@ -7,6 +7,7 @@ meaning: "neraca/timbangan"
 occurrences:
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/وأقيموا الوزن بالقسط - 55-9#Teks ayat|Ar-Rahman 55:9]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/أولئك الذين كفروا - 18-105#Teks ayat|Al-Kahf 18:105]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/والوزن يومئذ الحق - 7-8#Teks ayat|Al-A'raf 7:8]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 18:105:14](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A105%3A14%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/والوزن يومئذ الحق - 7-8#Teks ayat|Al-A'raf 7:8]]
+  - Bentuk ayat: `وَالْوَزْنُ`
+  - Makna pada ayat: dan timbangan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 7:8:1](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A8%3A1%29)
 
 ## Pertanyaan terbuka
 

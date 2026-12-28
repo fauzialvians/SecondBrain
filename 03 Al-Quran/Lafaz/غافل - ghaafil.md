@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/وقل الحمد لله - 27-93#Teks ayat|An-Naml 27:93]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/ولا تحسبن الله - 14-42#Teks ayat|Ibrahim 14:42]]"
   - "[[03 Al-Quran/Ayat/011 Hud/ولله غيب السماوات - 11-123#Teks ayat|Hud 11:123]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ولكل درجات مما - 6-132#Teks ayat|Al-An'am 6:132]]"
 cssclasses:
   - arabic-note
 ---
@@ -60,6 +61,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine indefinite active participle ; جار ومجرور`
   - Sumber: [QAC 11:123:14](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A123%3A14%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ولكل درجات مما - 6-132#Teks ayat|Al-An'am 6:132]]
+  - Bentuk ayat: `بِغَافِلٍ`
+  - Makna pada ayat: dengan lengah
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine indefinite active participle ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine indefinite active participle ; جار ومجرور`
+  - Sumber: [QAC 6:132:7](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A132%3A7%29)
 
 ## Pertanyaan terbuka
 

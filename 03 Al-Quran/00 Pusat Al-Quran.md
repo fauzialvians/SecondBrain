@@ -9,6 +9,10 @@
 
 ## Peta
 
+### Juz 8
+
+- [[03 Al-Quran/Surah/006 Al-An'am|6 Al-An'am]] (ayat 111–165) · [[03 Al-Quran/Surah/007 Al-A'raf|7 Al-A'raf]] (ayat 1–87)
+
 ### Juz 9
 
 - [[03 Al-Quran/Surah/007 Al-A'raf|7 Al-A'raf]] (ayat 88–206) · [[03 Al-Quran/Surah/008 Al-Anfal|8 Al-Anfal]] (ayat 1–40)

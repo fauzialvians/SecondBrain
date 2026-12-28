@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/قال الذي عنده - 27-40#Teks ayat|An-Naml 27:40]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ولا تكونوا كالتي - 16-92#Teks ayat|An-Nahl 16:92]]"
   - "[[03 Al-Quran/Ayat/011 Hud/وهو الذي خلق - 11-7#Teks ayat|Hud 11:7]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي جعلكم - 6-165#Teks ayat|Al-An'am 6:165]]"
 cssclasses:
   - arabic-note
 ---
@@ -81,6 +82,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 3rd person masculine singular imperfect verb, subjunctive mood ; PRON – 2nd person masculine plural object pronoun ; اللام لام التعليل ; فعل مضارع منصوب والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 11:7:13](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A7%3A13%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي جعلكم - 6-165#Teks ayat|Al-An'am 6:165]]
+  - Bentuk ayat: `لِّيَبْلُوَكُمْ`
+  - Makna pada ayat: karena Dia hendak mengujimu
+  - Fungsi gramatikal: PRP – prefixed particle of purpose lām ; V – 3rd person masculine singular imperfect verb, subjunctive mood ; PRON – 2nd person masculine plural object pronoun ; اللام لام التعليل ; فعل مضارع منصوب والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `لِّ` (segmen QAC PRP), `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 3rd person masculine singular imperfect verb, subjunctive mood ; PRON – 2nd person masculine plural object pronoun ; اللام لام التعليل ; فعل مضارع منصوب والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 6:165:11](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A165%3A11%29)
 
 ## Pertanyaan terbuka
 

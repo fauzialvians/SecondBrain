@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "yang diutus (rasul)"
 occurrences:
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/ويقول الذين كفروا - 13-43#Teks ayat|Ar-Ra'd 13:43]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال الملأ الذين - 7-75#Teks ayat|Al-A'raf 7:75]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite (form IV) passive participle ; اسم منصوب`
   - Sumber: [QAC 13:43:5](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A43%3A5%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قال الملأ الذين - 7-75#Teks ayat|Al-A'raf 7:75]]
+  - Bentuk ayat: `مُّرْسَلٌ`
+  - Makna pada ayat: menjadi Rasul
+  - Fungsi gramatikal: N – nominative masculine indefinite (form IV) passive participle ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite (form IV) passive participle ; اسم مرفوع`
+  - Sumber: [QAC 7:75:15](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A75%3A15%29)
 
 ## Pertanyaan terbuka
 

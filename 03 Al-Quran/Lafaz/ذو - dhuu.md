@@ -40,6 +40,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/وما ظن الذين - 10-60#Teks ayat|Yunus 10:60]]"
   - "[[03 Al-Quran/Ayat/011 Hud/وأن استغفروا ربكم - 11-3#Teks ayat|Hud 11:3]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/يا أيها الذين آمنوا - 8-29#Teks ayat|Al-Anfal 8:29]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وربك الغني ذو - 6-133#Teks ayat|Al-An'am 6:133]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وعلى الذين هادوا - 6-146#Teks ayat|Al-An'am 6:146]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/فإن كذبوك فقل - 6-147#Teks ayat|Al-An'am 6:147]]"
 cssclasses:
   - arabic-note
 ---
@@ -345,6 +348,27 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
   - Sumber: [QAC 8:29:16](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A29%3A16%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وربك الغني ذو - 6-133#Teks ayat|Al-An'am 6:133]]
+  - Bentuk ayat: `ذُو`
+  - Makna pada ayat: mempunyai
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 6:133:3](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A133%3A3%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وعلى الذين هادوا - 6-146#Teks ayat|Al-An'am 6:146]]
+  - Bentuk ayat: `ذِي`
+  - Makna pada ayat: memiliki
+  - Fungsi gramatikal: N – genitive masculine singular noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine singular noun ; اسم مجرور`
+  - Sumber: [QAC 6:146:6](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A146%3A6%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/فإن كذبوك فقل - 6-147#Teks ayat|Al-An'am 6:147]]
+  - Bentuk ayat: `ذُو`
+  - Makna pada ayat: mempunyai
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 6:147:5](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A147%3A5%29)
 
 ## Pertanyaan terbuka
 

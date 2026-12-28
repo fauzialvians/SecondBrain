@@ -25,6 +25,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/وما ظن الذين - 10-60#Teks ayat|Yunus 10:60]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/قل إن الذين - 10-69#Teks ayat|Yunus 10:69]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قد افترينا على - 7-89#Teks ayat|Al-A'raf 7:89]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ومن الإبل اثنين - 6-144#Teks ayat|Al-An'am 6:144]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فمن أظلم ممن - 7-37#Teks ayat|Al-A'raf 7:37]]"
 cssclasses:
   - arabic-note
 ---
@@ -229,6 +231,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 7:89:5](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A89%3A5%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ومن الإبل اثنين - 6-144#Teks ayat|Al-An'am 6:144]]
+  - Bentuk ayat: `كَذِبًا`
+  - Makna pada ayat: dusta
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 6:144:30](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A144%3A30%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فمن أظلم ممن - 7-37#Teks ayat|Al-A'raf 7:37]]
+  - Bentuk ayat: `كَذِبًا`
+  - Makna pada ayat: kedustaan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 7:37:7](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A37%3A7%29)
 
 ## Pertanyaan terbuka
 

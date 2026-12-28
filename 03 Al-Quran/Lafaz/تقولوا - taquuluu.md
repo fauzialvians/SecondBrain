@@ -10,6 +10,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ولا تقولوا لما - 16-116#Teks ayat|An-Nahl 16:116]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإذ أخذ ربك - 7-172#Teks ayat|Al-A'raf 7:172]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/أو تقولوا إنما - 7-173#Teks ayat|Al-A'raf 7:173]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/أن تقولوا إنما - 6-156#Teks ayat|Al-An'am 6:156]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/أو تقولوا لو - 6-157#Teks ayat|Al-An'am 6:157]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قل إنما حرم - 7-33#Teks ayat|Al-A'raf 7:33]]"
 cssclasses:
   - arabic-note
 ---
@@ -77,6 +80,30 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 7:173:2](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A173%3A2%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/أن تقولوا إنما - 6-156#Teks ayat|Al-An'am 6:156]]
+  - Bentuk ayat: `تَقُولُوا`
+  - Makna pada ayat: kamu mengatakan
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 6:156:2](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A156%3A2%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/أو تقولوا لو - 6-157#Teks ayat|Al-An'am 6:157]]
+  - Bentuk ayat: `تَقُولُوا`
+  - Makna pada ayat: kamu mengatakan
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 6:157:2](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A157%3A2%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قل إنما حرم - 7-33#Teks ayat|Al-A'raf 7:33]]
+  - Bentuk ayat: `تَقُولُوا`
+  - Makna pada ayat: kamu mengatakan
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 7:33:24](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A33%3A24%29)
 
 ## Pertanyaan terbuka
 

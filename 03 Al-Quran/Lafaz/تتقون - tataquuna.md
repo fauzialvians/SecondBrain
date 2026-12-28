@@ -18,6 +18,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وله ما في - 16-52#Teks ayat|An-Nahl 16:52]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/قل من يرزقكم - 10-31#Teks ayat|Yunus 10:31]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإذ نتقنا الجبل - 7-171#Teks ayat|Al-A'raf 7:171]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وأن هذا صراطي - 6-153#Teks ayat|Al-An'am 6:153]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإلى عاد أخاهم - 7-65#Teks ayat|Al-A'raf 7:65]]"
 cssclasses:
   - arabic-note
 ---
@@ -149,6 +151,22 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 7:171:19](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A171%3A19%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وأن هذا صراطي - 6-153#Teks ayat|Al-An'am 6:153]]
+  - Bentuk ayat: `تَتَّقُونَ`
+  - Makna pada ayat: kamu bertakwa
+  - Fungsi gramatikal: V – 2nd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 6:153:17](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A153%3A17%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإلى عاد أخاهم - 7-65#Teks ayat|Al-A'raf 7:65]]
+  - Bentuk ayat: `تَتَّقُونَ`
+  - Makna pada ayat: kamu bertakwa
+  - Fungsi gramatikal: V – 2nd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 7:65:15](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A65%3A15%29)
 
 ## Pertanyaan terbuka
 

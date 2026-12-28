@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/062 Al-Jumuah/قل يا أيها الذين - 62-6#Teks ayat|Al-Jumu'ah 62:6]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/إن الذين آمنوا - 22-17#Teks ayat|Al-Hajj 22:17]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وعلى الذين هادوا - 16-118#Teks ayat|An-Nahl 16:118]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وعلى الذين هادوا - 6-146#Teks ayat|Al-An'am 6:146]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,14 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural perfect verb → Judaism ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 16:118:3](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A118%3A3%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وعلى الذين هادوا - 6-146#Teks ayat|Al-An'am 6:146]]
+  - Bentuk ayat: `هَادُوا`
+  - Makna pada ayat: (mereka) Yahudi
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb → Judaism ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb → Judaism ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 6:146:3](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A146%3A3%29)
 
 ## Pertanyaan terbuka
 

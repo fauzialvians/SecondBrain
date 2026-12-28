@@ -9,6 +9,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/فاعبدوا ما شئتم - 39-15#Teks ayat|Az-Zumar 39:15]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ومن خفت موازينه - 23-103#Teks ayat|Al-Mu'minun 23:103]]"
   - "[[03 Al-Quran/Ayat/011 Hud/أولئك الذين خسروا - 11-21#Teks ayat|Hud 11:21]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ومن خفت موازينه - 7-9#Teks ayat|Al-A'raf 7:9]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/هل ينظرون إلا - 7-53#Teks ayat|Al-A'raf 7:53]]"
 cssclasses:
   - arabic-note
 ---
@@ -67,6 +69,22 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 11:21:3](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A21%3A3%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ومن خفت موازينه - 7-9#Teks ayat|Al-A'raf 7:9]]
+  - Bentuk ayat: `خَسِرُوا`
+  - Makna pada ayat: (mereka) merugikan
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 7:9:6](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A9%3A6%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/هل ينظرون إلا - 7-53#Teks ayat|Al-A'raf 7:53]]
+  - Bentuk ayat: `خَسِرُوا`
+  - Makna pada ayat: mereka merugikan
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 7:53:32](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A53%3A32%29)
 
 ## Pertanyaan terbuka
 

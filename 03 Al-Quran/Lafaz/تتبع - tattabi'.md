@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/يا داوود إنا جعلناك - 38-26#Teks ayat|Sad 38:26]]"
   - "[[03 Al-Quran/Ayat/020 Taha/ألا تتبعن أفعصيت - 20-93#Teks ayat|Taha 20:93]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وواعدنا موسى ثلاثين - 7-142#Teks ayat|Al-A'raf 7:142]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل هلم شهداءكم - 6-150#Teks ayat|Al-An'am 6:150]]"
 cssclasses:
   - arabic-note
 ---
@@ -73,6 +74,13 @@ cssclasses:
   - Fungsi gramatikal: V – 2nd person masculine singular (form VIII) imperfect verb, jussive mood ; فعل مضارع مجزوم
   - Morfologi QAC: `V – 2nd person masculine singular (form VIII) imperfect verb, jussive mood ; فعل مضارع مجزوم`
   - Sumber: [QAC 7:142:21](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A142%3A21%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل هلم شهداءكم - 6-150#Teks ayat|Al-An'am 6:150]]
+  - Bentuk ayat: `تَتَّبِعْ`
+  - Makna pada ayat: kamu mengikuti
+  - Fungsi gramatikal: V – 2nd person masculine singular (form VIII) imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 2nd person masculine singular (form VIII) imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 6:150:16](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A150%3A16%29)
 
 ## Pertanyaan terbuka
 

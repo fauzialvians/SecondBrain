@@ -18,6 +18,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/وقال الذين كفروا - 25-4#Teks ayat|Al-Furqan 25:4]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وكم قصمنا من - 21-11#Teks ayat|Al-Anbiya 21:11]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/وأعدوا لهم ما - 8-60#Teks ayat|Al-Anfal 8:60]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وربك الغني ذو - 6-133#Teks ayat|Al-An'am 6:133]]"
 cssclasses:
   - arabic-note
 ---
@@ -144,6 +145,13 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural noun ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 8:60:15](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A60%3A15%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وربك الغني ذو - 6-133#Teks ayat|Al-An'am 6:133]]
+  - Bentuk ayat: `آخَرِينَ`
+  - Makna pada ayat: yang lain
+  - Fungsi gramatikal: ADJ – genitive masculine plural adjective ; صفة مجرورة
+  - Morfologi QAC: `ADJ – genitive masculine plural adjective ; صفة مجرورة`
+  - Sumber: [QAC 6:133:18](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A133%3A18%29)
 
 ## Pertanyaan terbuka
 

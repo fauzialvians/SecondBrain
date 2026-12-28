@@ -112,6 +112,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/إن تستفتحوا فقد - 8-19#Teks ayat|Al-Anfal 8:19]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/ولو علم الله - 8-23#Teks ayat|Al-Anfal 8:23]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/وإذ يمكر بك - 8-30#Teks ayat|Al-Anfal 8:30]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/هل ينظرون إلا - 6-158#Teks ayat|Al-An'am 6:158]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال ما منعك - 7-12#Teks ayat|Al-A'raf 7:12]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/يا بني آدم قد - 7-26#Teks ayat|Al-A'raf 7:26]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإلى مدين أخاهم - 7-85#Teks ayat|Al-A'raf 7:85]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإن كان طائفة - 7-87#Teks ayat|Al-A'raf 7:87]]"
 cssclasses:
   - arabic-note
 ---
@@ -1056,6 +1061,45 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
   - Sumber: [QAC 8:30:15](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A30%3A15%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/هل ينظرون إلا - 6-158#Teks ayat|Al-An'am 6:158]]
+  - Bentuk ayat: `خَيْرًا ۗ`
+  - Makna pada ayat: kebaikan
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 6:158:33](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A158%3A33%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قال ما منعك - 7-12#Teks ayat|Al-A'raf 7:12]]
+  - Bentuk ayat: `خَيْرٌ`
+  - Makna pada ayat: lebih baik
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 7:12:10](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A12%3A10%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/يا بني آدم قد - 7-26#Teks ayat|Al-A'raf 7:26]]
+  - Bentuk ayat: `خَيْرٌ ۚ`
+  - Makna pada ayat: lebih baik
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 7:26:13](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A26%3A13%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإلى مدين أخاهم - 7-85#Teks ayat|Al-A'raf 7:85]]
+  - Bentuk ayat: `خَيْرٌ`
+  - Makna pada ayat: lebih baik
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 7:85:33](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A85%3A33%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإن كان طائفة - 7-87#Teks ayat|Al-A'raf 7:87]]
+  - Bentuk ayat: `خَيْرُ`
+  - Makna pada ayat: sebaik-baik
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 7:87:18](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A87%3A18%29)
 
 ## Pertanyaan terbuka
 

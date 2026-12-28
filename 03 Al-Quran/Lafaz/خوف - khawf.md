@@ -16,6 +16,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/هو الذي يريكم - 13-12#Teks ayat|Ar-Ra'd 13:12]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/ألا إن أولياء - 10-62#Teks ayat|Yunus 10:62]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/فما آمن لموسى - 10-83#Teks ayat|Yunus 10:83]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/يا بني آدم إما - 7-35#Teks ayat|Al-A'raf 7:35]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/أهؤلاء الذين أقسمتم - 7-49#Teks ayat|Al-A'raf 7:49]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولا تفسدوا في - 7-56#Teks ayat|Al-A'raf 7:56]]"
 cssclasses:
   - arabic-note
 ---
@@ -138,6 +141,30 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 10:83:9](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A83%3A9%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/يا بني آدم إما - 7-35#Teks ayat|Al-A'raf 7:35]]
+  - Bentuk ayat: `خَوْفٌ`
+  - Makna pada ayat: rasa takut
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 7:35:14](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A35%3A14%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/أهؤلاء الذين أقسمتم - 7-49#Teks ayat|Al-A'raf 7:49]]
+  - Bentuk ayat: `خَوْفٌ`
+  - Makna pada ayat: rasa takut
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 7:49:11](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A49%3A11%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولا تفسدوا في - 7-56#Teks ayat|Al-A'raf 7:56]]
+  - Bentuk ayat: `خَوْفًا`
+  - Makna pada ayat: perasaan takut
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 7:56:8](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A56%3A8%29)
 
 ## Pertanyaan terbuka
 

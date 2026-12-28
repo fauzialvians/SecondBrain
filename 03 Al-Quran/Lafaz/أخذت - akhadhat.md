@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/إنما مثل الحياة - 10-24#Teks ayat|Yunus 10:24]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فأخذتهم الرجفة فأصبحوا - 7-91#Teks ayat|Al-A'raf 7:91]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/واختار موسى قومه - 7-155#Teks ayat|Al-A'raf 7:155]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فأخذتهم الرجفة فأصبحوا - 7-78#Teks ayat|Al-A'raf 7:78]]"
 cssclasses:
   - arabic-note
 ---
@@ -139,6 +140,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 7:155:8](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A155%3A8%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فأخذتهم الرجفة فأصبحوا - 7-78#Teks ayat|Al-A'raf 7:78]]
+  - Bentuk ayat: `فَأَخَذَتْهُمُ`
+  - Makna pada ayat: maka menimpa mereka
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person feminine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; الفاء استئنافية ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (segmen QAC REM), `هُمُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person feminine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; الفاء استئنافية ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 7:78:1](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A78%3A1%29)
 
 ## Pertanyaan terbuka
 

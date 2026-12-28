@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/إن تكفروا فإن - 39-7#Teks ayat|Az-Zumar 39:7]]"
   - "[[03 Al-Quran/Ayat/035 Fatir/ولا تزر وازرة - 35-18#Teks ayat|Fatir 35:18]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/من اهتدى فإنما - 17-15#Teks ayat|Al-Isra 17:15]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل أغير الله - 6-164#Teks ayat|Al-An'am 6:164]]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +69,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative feminine indefinite active participle ; اسم مرفوع`
   - Sumber: [QAC 17:15:13](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A15%3A13%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل أغير الله - 6-164#Teks ayat|Al-An'am 6:164]]
+  - Bentuk ayat: `وَازِرَةٌ`
+  - Makna pada ayat: orang yang berdosa
+  - Fungsi gramatikal: N – nominative feminine indefinite active participle ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative feminine indefinite active participle ; اسم مرفوع`
+  - Sumber: [QAC 6:164:18](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A164%3A18%29)
 
 ## Pertanyaan terbuka
 

@@ -3,11 +3,12 @@ type: quran-lexeme
 lemma: "حِجْر"
 root: "[[03 Al-Quran/Akar Kata/Referensi/حجر|حجر]]"
 part_of_speech: "isim (QAC POS N)"
-meaning: "akal"
+meaning: "akal; larangan/penghalang"
 occurrences:
   - "[[03 Al-Quran/Ayat/089 Al-Fajr/هل في ذلك - 89-5#Teks ayat|Al-Fajr 89:5]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/يوم يرون الملائكة - 25-22#Teks ayat|Al-Furqan 25:22]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/وهو الذي مرج - 25-53#Teks ayat|Al-Furqan 25:53]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وقالوا هذه أنعام - 6-138#Teks ayat|Al-An'am 6:138]]"
 cssclasses:
   - arabic-note
 ---
@@ -18,7 +19,7 @@ cssclasses:
 > **Lafaz:** حِجْر
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/حجر|حجر]]
 > **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
-> **Arti ringkas:** akal
+> **Arti ringkas:** akal; larangan/penghalang
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -60,6 +61,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 25:53:14](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A53%3A14%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وقالوا هذه أنعام - 6-138#Teks ayat|Al-An'am 6:138]]
+  - Bentuk ayat: `حِجْرٌ`
+  - Makna pada ayat: larangan
+  - Fungsi gramatikal: ADJ – nominative masculine indefinite adjective ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 6:138:5](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A138%3A5%29)
 
 ## Pertanyaan terbuka
 

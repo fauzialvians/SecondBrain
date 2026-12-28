@@ -58,6 +58,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/يبشرهم ربهم برحمة - 9-21#Teks ayat|At-Tawbah 9:21]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/وعد الله المؤمنين - 9-72#Teks ayat|At-Tawbah 9:72]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/أعد الله لهم - 9-89#Teks ayat|At-Tawbah 9:89]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي أنشأ - 6-141#Teks ayat|Al-An'am 6:141]]"
 cssclasses:
   - arabic-note
 ---
@@ -510,6 +511,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive feminine plural indefinite noun ; اسم مجرور`
   - Sumber: [QAC 9:89:4](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A89%3A4%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي أنشأ - 6-141#Teks ayat|Al-An'am 6:141]]
+  - Bentuk ayat: `جَنَّاتٍ`
+  - Makna pada ayat: kebun-kebun
+  - Fungsi gramatikal: N – accusative feminine plural indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine plural indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 6:141:4](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A141%3A4%29)
 
 ## Pertanyaan terbuka
 

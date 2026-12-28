@@ -15,6 +15,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/فلما استيأسوا منه - 12-80#Teks ayat|Yusuf 12:80]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/أولم يروا أنا - 13-41#Teks ayat|Ar-Ra'd 13:41]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/واتبع ما يوحى - 10-109#Teks ayat|Yunus 10:109]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإن كان طائفة - 7-87#Teks ayat|Al-A'raf 7:87]]"
 cssclasses:
   - arabic-note
 ---
@@ -116,6 +117,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
   - Sumber: [QAC 10:109:7](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A109%3A7%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإن كان طائفة - 7-87#Teks ayat|Al-A'raf 7:87]]
+  - Bentuk ayat: `يَحْكُمَ`
+  - Makna pada ayat: menetapkan hukum
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 7:87:14](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A87%3A14%29)
 
 ## Pertanyaan terbuka
 

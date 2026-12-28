@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/يا أيها الذين آمنوا - 24-21#Teks ayat|An-Nur 24:21]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/إن الله يأمر - 16-90#Teks ayat|An-Nahl 16:90]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/ولقد همت به - 12-24#Teks ayat|Yusuf 12:24]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإذا فعلوا فاحشة - 7-28#Teks ayat|Al-A'raf 7:28]]"
 cssclasses:
   - arabic-note
 ---
@@ -67,6 +68,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative feminine singular noun ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 12:24:15](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A24%3A15%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإذا فعلوا فاحشة - 7-28#Teks ayat|Al-A'raf 7:28]]
+  - Bentuk ayat: `بِالْفَحْشَاءِ ۖ`
+  - Makna pada ayat: dengan perbuatan keji
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine singular noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine singular noun ; جار ومجرور`
+  - Sumber: [QAC 7:28:16](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A28%3A16%29)
 
 ## Pertanyaan terbuka
 

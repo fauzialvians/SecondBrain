@@ -125,6 +125,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولقد ذرأنا لجهنم - 7-179#Teks ayat|Al-A'raf 7:179]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/أولئك هم المؤمنون - 8-4#Teks ayat|Al-Anfal 8:4]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/ليميز الله الخبيث - 8-37#Teks ayat|Al-Anfal 8:37]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/والوزن يومئذ الحق - 7-8#Teks ayat|Al-A'raf 7:8]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ومن خفت موازينه - 7-9#Teks ayat|Al-A'raf 7:9]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/والذين كذبوا بآياتنا - 7-36#Teks ayat|Al-A'raf 7:36]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فمن أظلم ممن - 7-37#Teks ayat|Al-A'raf 7:37]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/والذين آمنوا وعملوا - 7-42#Teks ayat|Al-A'raf 7:42]]"
 cssclasses:
   - arabic-note
 ---
@@ -1111,6 +1116,43 @@ cssclasses:
   - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
   - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
   - Sumber: [QAC 8:37:16](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A37%3A16%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/والوزن يومئذ الحق - 7-8#Teks ayat|Al-A'raf 7:8]]
+  - Bentuk ayat: `فَأُولَٰئِكَ`
+  - Makna pada ayat: maka mereka itu
+  - Fungsi gramatikal: RSLT – prefixed result particle ; DEM – plural demonstrative pronoun ; الفاء واقعة في جواب الشرط ; اسم اشارة
+  - Imbuhan: `فَ` (segmen QAC RSLT)
+  - Morfologi QAC: `RSLT – prefixed result particle ; DEM – plural demonstrative pronoun ; الفاء واقعة في جواب الشرط ; اسم اشارة`
+  - Sumber: [QAC 7:8:7](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A8%3A7%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ومن خفت موازينه - 7-9#Teks ayat|Al-A'raf 7:9]]
+  - Bentuk ayat: `فَأُولَٰئِكَ`
+  - Makna pada ayat: maka mereka itu
+  - Fungsi gramatikal: RSLT – prefixed result particle ; DEM – plural demonstrative pronoun ; الفاء واقعة في جواب الشرط ; اسم اشارة
+  - Imbuhan: `فَ` (segmen QAC RSLT)
+  - Morfologi QAC: `RSLT – prefixed result particle ; DEM – plural demonstrative pronoun ; الفاء واقعة في جواب الشرط ; اسم اشارة`
+  - Sumber: [QAC 7:9:4](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A9%3A4%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/والذين كذبوا بآياتنا - 7-36#Teks ayat|Al-A'raf 7:36]]
+  - Bentuk ayat: `أُولَٰئِكَ`
+  - Makna pada ayat: mereka itulah
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 7:36:6](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A36%3A6%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فمن أظلم ممن - 7-37#Teks ayat|Al-A'raf 7:37]]
+  - Bentuk ayat: `أُولَٰئِكَ`
+  - Makna pada ayat: mereka itu
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 7:37:11](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A37%3A11%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/والذين آمنوا وعملوا - 7-42#Teks ayat|Al-A'raf 7:42]]
+  - Bentuk ayat: `أُولَٰئِكَ`
+  - Makna pada ayat: mereka itu
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 7:42:10](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A42%3A10%29)
 
 ## Pertanyaan terbuka
 

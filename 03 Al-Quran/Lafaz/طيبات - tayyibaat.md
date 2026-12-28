@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/الذين يتبعون الرسول - 7-157#Teks ayat|Al-A'raf 7:157]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وقطعناهم اثنتي عشرة - 7-160#Teks ayat|Al-A'raf 7:160]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/واذكروا إذ أنتم - 8-26#Teks ayat|Al-Anfal 8:26]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قل من حرم - 7-32#Teks ayat|Al-A'raf 7:32]]"
 cssclasses:
   - arabic-note
 ---
@@ -146,6 +147,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
   - Sumber: [QAC 8:26:17](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A26%3A17%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قل من حرم - 7-32#Teks ayat|Al-A'raf 7:32]]
+  - Bentuk ayat: `وَالطَّيِّبَاتِ`
+  - Makna pada ayat: dan yang baik-baik
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative feminine plural noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative feminine plural noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 7:32:9](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A32%3A9%29)
 
 ## Pertanyaan terbuka
 

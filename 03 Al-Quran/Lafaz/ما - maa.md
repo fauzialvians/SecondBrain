@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/089 Al-Fajr/فأما الإنسان إذا - 89-15#Teks ayat|Al-Fajr 89:15]]"
   - "[[03 Al-Quran/Ayat/089 Al-Fajr/وأما إذا ما - 89-16#Teks ayat|Al-Fajr 89:16]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/وإن ما نرينك - 13-40#Teks ayat|Ar-Ra'd 13:40]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/اتبعوا ما أنزل - 7-3#Teks ayat|Al-A'raf 7:3]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولقد مكناكم في - 7-10#Teks ayat|Al-A'raf 7:10]]"
 cssclasses:
   - arabic-note
 ---
@@ -56,6 +58,20 @@ cssclasses:
   - Fungsi gramatikal: SUP – supplemental particle ; حرف زائد
   - Morfologi QAC: `SUP – supplemental particle ; حرف زائد`
   - Sumber: [QAC 13:40:2](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A40%3A2%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/اتبعوا ما أنزل - 7-3#Teks ayat|Al-A'raf 7:3]]
+  - Bentuk ayat: `مَّا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: SUP – supplemental particle ; حرف زائد
+  - Morfologi QAC: `SUP – supplemental particle ; حرف زائد`
+  - Sumber: [QAC 7:3:13](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A3%3A13%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولقد مكناكم في - 7-10#Teks ayat|Al-A'raf 7:10]]
+  - Bentuk ayat: `مَّا`
+  - Makna pada ayat: sekali
+  - Fungsi gramatikal: SUP – supplemental particle ; حرف زائد
+  - Morfologi QAC: `SUP – supplemental particle ; حرف زائد`
+  - Sumber: [QAC 7:10:10](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A10%3A10%29)
 
 ## Pertanyaan terbuka
 

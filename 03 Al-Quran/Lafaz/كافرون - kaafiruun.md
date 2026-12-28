@@ -36,6 +36,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/يريدون أن يطفئوا - 9-32#Teks ayat|At-Tawbah 9:32]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/فلا تعجبك أموالهم - 9-55#Teks ayat|At-Tawbah 9:55]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/ولا تعجبك أموالهم - 9-85#Teks ayat|At-Tawbah 9:85]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/الذين يصدون عن - 7-45#Teks ayat|Al-A'raf 7:45]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال الذين استكبروا - 7-76#Teks ayat|Al-A'raf 7:76]]"
 cssclasses:
   - arabic-note
 ---
@@ -298,6 +300,20 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
   - Sumber: [QAC 9:85:16](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A85%3A16%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/الذين يصدون عن - 7-45#Teks ayat|Al-A'raf 7:45]]
+  - Bentuk ayat: `كَافِرُونَ`
+  - Makna pada ayat: mereka ingkar
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 7:45:10](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A45%3A10%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قال الذين استكبروا - 7-76#Teks ayat|Al-A'raf 7:76]]
+  - Bentuk ayat: `كَافِرُونَ`
+  - Makna pada ayat: ingkar/tidak percaya
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 7:76:8](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A76%3A8%29)
 
 ## Pertanyaan terbuka
 

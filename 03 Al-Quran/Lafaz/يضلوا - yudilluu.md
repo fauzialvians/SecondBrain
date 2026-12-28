@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/071 Nuh/إنك إن تذرهم - 71-27#Teks ayat|Nuh 71:27]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وجعلوا لله أندادا - 14-30#Teks ayat|Ibrahim 14:30]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/وقال موسى ربنا - 10-88#Teks ayat|Yunus 10:88]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وإن تطع أكثر - 6-116#Teks ayat|Al-An'am 6:116]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,15 @@ cssclasses:
   - Imbuhan: `لِ` (segmen QAC PRP), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 3rd person masculine plural (form IV) imperfect verb, subjunctive mood ; PRON – subject pronoun ; اللام لام التعليل ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 10:88:14](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A88%3A14%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وإن تطع أكثر - 6-116#Teks ayat|Al-An'am 6:116]]
+  - Bentuk ayat: `يُضِلُّوكَ`
+  - Makna pada ayat: ia menyesatkan kamu
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) imperfect verb, jussive mood ; PRON – subject pronoun ; PRON – 2nd person masculine singular object pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `و` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) imperfect verb, jussive mood ; PRON – subject pronoun ; PRON – 2nd person masculine singular object pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 6:116:7](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A116%3A7%29)
 
 ## Pertanyaan terbuka
 

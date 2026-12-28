@@ -299,6 +299,15 @@ occurrences:
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/يا أيها الذين آمنوا - 8-15#Teks ayat|Al-Anfal 8:15]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/يا أيها الذين آمنوا - 8-24#Teks ayat|Al-Anfal 8:24]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/وإذا تتلى عليهم - 8-31#Teks ayat|Al-Anfal 8:31]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وإذا جاءتهم آية - 6-124#Teks ayat|Al-An'am 6:124]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي أنشأ - 6-141#Teks ayat|Al-An'am 6:141]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ولا تقربوا مال - 6-152#Teks ayat|Al-An'am 6:152]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإذا فعلوا فاحشة - 7-28#Teks ayat|Al-A'raf 7:28]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولكل أمة أجل - 7-34#Teks ayat|Al-A'raf 7:34]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فمن أظلم ممن - 7-37#Teks ayat|Al-A'raf 7:37]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال ادخلوا في - 7-38#Teks ayat|Al-A'raf 7:38]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإذا صرفت أبصارهم - 7-47#Teks ayat|Al-A'raf 7:47]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وهو الذي يرسل - 7-57#Teks ayat|Al-A'raf 7:57]]"
 cssclasses:
   - arabic-note
 ---
@@ -2713,6 +2722,74 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان`
   - Sumber: [QAC 8:31:1](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A31%3A1%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وإذا جاءتهم آية - 6-124#Teks ayat|Al-An'am 6:124]]
+  - Bentuk ayat: `وَإِذَا`
+  - Makna pada ayat: dan apabila
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان`
+  - Sumber: [QAC 6:124:1](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A124%3A1%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي أنشأ - 6-141#Teks ayat|Al-An'am 6:141]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: apabila
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 6:141:20](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A141%3A20%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ولا تقربوا مال - 6-152#Teks ayat|Al-An'am 6:152]]
+  - Bentuk ayat: `وَإِذَا`
+  - Makna pada ayat: dan apabila
+  - Fungsi gramatikal: REM – prefixed resumption particle ; T – time adverb ; الواو استئنافية ; ظرف زمان
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; T – time adverb ; الواو استئنافية ; ظرف زمان`
+  - Sumber: [QAC 6:152:21](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A152%3A21%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإذا فعلوا فاحشة - 7-28#Teks ayat|Al-A'raf 7:28]]
+  - Bentuk ayat: `وَإِذَا`
+  - Makna pada ayat: dan apabila
+  - Fungsi gramatikal: REM – prefixed resumption particle ; T – time adverb ; الواو استئنافية ; ظرف زمان
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; T – time adverb ; الواو استئنافية ; ظرف زمان`
+  - Sumber: [QAC 7:28:1](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A28%3A1%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولكل أمة أجل - 7-34#Teks ayat|Al-A'raf 7:34]]
+  - Bentuk ayat: `فَإِذَا`
+  - Makna pada ayat: maka jika
+  - Fungsi gramatikal: REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان`
+  - Sumber: [QAC 7:34:4](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A34%3A4%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فمن أظلم ممن - 7-37#Teks ayat|Al-A'raf 7:37]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: apabila
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 7:37:17](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A37%3A17%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قال ادخلوا في - 7-38#Teks ayat|Al-A'raf 7:38]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: apabila
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 7:38:20](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A38%3A20%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإذا صرفت أبصارهم - 7-47#Teks ayat|Al-A'raf 7:47]]
+  - Bentuk ayat: `۞ وَإِذَا`
+  - Makna pada ayat: dan apabila
+  - Fungsi gramatikal: REM – prefixed resumption particle ; T – time adverb ; الواو استئنافية ; ظرف زمان
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; T – time adverb ; الواو استئنافية ; ظرف زمان`
+  - Sumber: [QAC 7:47:1](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A47%3A1%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وهو الذي يرسل - 7-57#Teks ayat|Al-A'raf 7:57]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: apabila
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 7:57:10](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A57%3A10%29)
 
 ## Pertanyaan terbuka
 

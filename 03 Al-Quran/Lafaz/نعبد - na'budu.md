@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قالوا نعبد أصناما - 26-71#Teks ayat|Ash-Shu'ara 26:71]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وإذ قال إبراهيم - 14-35#Teks ayat|Ibrahim 14:35]]"
   - "[[03 Al-Quran/Ayat/011 Hud/قالوا يا صالح قد - 11-62#Teks ayat|Hud 11:62]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قالوا أجئتنا لنعبد - 7-70#Teks ayat|Al-A'raf 7:70]]"
 cssclasses:
   - arabic-note
 ---
@@ -65,6 +66,14 @@ cssclasses:
   - Fungsi gramatikal: V – 1st person plural imperfect verb, subjunctive mood ; فعل مضارع منصوب
   - Morfologi QAC: `V – 1st person plural imperfect verb, subjunctive mood ; فعل مضارع منصوب`
   - Sumber: [QAC 11:62:11](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A62%3A11%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قالوا أجئتنا لنعبد - 7-70#Teks ayat|Al-A'raf 7:70]]
+  - Bentuk ayat: `لِنَعْبُدَ`
+  - Makna pada ayat: agar kami menyembah
+  - Fungsi gramatikal: PRP – prefixed particle of purpose lām ; V – 1st person plural imperfect verb, subjunctive mood ; اللام لام التعليل ; فعل مضارع منصوب
+  - Imbuhan: `لِ` (segmen QAC PRP)
+  - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 1st person plural imperfect verb, subjunctive mood ; اللام لام التعليل ; فعل مضارع منصوب`
+  - Sumber: [QAC 7:70:3](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A70%3A3%29)
 
 ## Pertanyaan terbuka
 

@@ -21,6 +21,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/حتى إذا جاء - 11-40#Teks ayat|Hud 11:40]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فلما عتوا عن - 7-166#Teks ayat|Al-A'raf 7:166]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/وإذا تتلى عليهم - 8-31#Teks ayat|Al-Anfal 8:31]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولقد خلقناكم ثم - 7-11#Teks ayat|Al-A'raf 7:11]]"
 cssclasses:
   - arabic-note
 ---
@@ -177,6 +178,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 1st person plural perfect verb ; PRON – subject pronoun ; اللام لام التوكيد ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 8:31:10](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A31%3A10%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولقد خلقناكم ثم - 7-11#Teks ayat|Al-A'raf 7:11]]
+  - Bentuk ayat: `قُلْنَا`
+  - Makna pada ayat: Kami katakan
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 7:11:6](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A11%3A6%29)
 
 ## Pertanyaan terbuka
 

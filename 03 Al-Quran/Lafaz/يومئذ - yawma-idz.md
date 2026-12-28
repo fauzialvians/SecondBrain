@@ -70,6 +70,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وترى المجرمين يومئذ - 14-49#Teks ayat|Ibrahim 14:49]]"
   - "[[03 Al-Quran/Ayat/011 Hud/فلما جاء أمرنا - 11-66#Teks ayat|Hud 11:66]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/ومن يولهم يومئذ - 8-16#Teks ayat|Al-Anfal 8:16]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/والوزن يومئذ الحق - 7-8#Teks ayat|Al-A'raf 7:8]]"
 cssclasses:
   - arabic-note
 ---
@@ -592,6 +593,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `T – time adverb ; ظرف زمان`
   - Sumber: [QAC 8:16:3](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A16%3A3%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/والوزن يومئذ الحق - 7-8#Teks ayat|Al-A'raf 7:8]]
+  - Bentuk ayat: `يَوْمَئِذٍ`
+  - Makna pada ayat: pada hari itu
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 7:8:2](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A8%3A2%29)
 
 ## Pertanyaan terbuka
 

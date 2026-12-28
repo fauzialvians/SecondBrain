@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/فما كان جواب - 27-56#Teks ayat|An-Naml 27:56]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/يوم ندعو كل - 17-71#Teks ayat|Al-Isra 17:71]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وقطعناهم اثنتي عشرة - 7-160#Teks ayat|Al-A'raf 7:160]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وما كان جواب - 7-82#Teks ayat|Al-A'raf 7:82]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine plural indefinite noun ; اسم مجرور`
   - Sumber: [QAC 7:160:24](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A160%3A24%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وما كان جواب - 7-82#Teks ayat|Al-A'raf 7:82]]
+  - Bentuk ayat: `أُنَاسٌ`
+  - Makna pada ayat: manusia
+  - Fungsi gramatikal: N – nominative masculine plural indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine plural indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 7:82:12](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A82%3A12%29)
 
 ## Pertanyaan terbuka
 

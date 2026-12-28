@@ -7,6 +7,8 @@ meaning: "yang murni/suci"
 occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/إنا أخلصناهم بخالصة - 38-46#Teks ayat|Sad 38:46]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي إنا - 33-50#Teks ayat|Al-Ahzab 33:50]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وقالوا ما في - 6-139#Teks ayat|Al-An'am 6:139]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قل من حرم - 7-32#Teks ayat|Al-A'raf 7:32]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +52,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative feminine indefinite active participle ; اسم منصوب`
   - Sumber: [QAC 33:50:39](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A50%3A39%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وقالوا ما في - 6-139#Teks ayat|Al-An'am 6:139]]
+  - Bentuk ayat: `خَالِصَةٌ`
+  - Makna pada ayat: khusus
+  - Fungsi gramatikal: N – nominative feminine indefinite active participle ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative feminine indefinite active participle ; اسم مرفوع`
+  - Sumber: [QAC 6:139:7](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A139%3A7%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قل من حرم - 7-32#Teks ayat|Al-A'raf 7:32]]
+  - Bentuk ayat: `خَالِصَةً`
+  - Makna pada ayat: khusus
+  - Fungsi gramatikal: N – accusative feminine indefinite active participle ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine indefinite active participle ; اسم منصوب`
+  - Sumber: [QAC 7:32:19](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A32%3A19%29)
 
 ## Pertanyaan terbuka
 

@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/034 Saba/قال الذين استكبروا - 34-32#Teks ayat|Saba 34:32]]"
   - "[[03 Al-Quran/Ayat/034 Saba/وقال الذين استضعفوا - 34-33#Teks ayat|Saba 34:33]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/ونريد أن نمن - 28-5#Teks ayat|Al-Qasas 28:5]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال الملأ الذين - 7-75#Teks ayat|Al-A'raf 7:75]]"
 cssclasses:
   - arabic-note
 ---
@@ -67,6 +68,14 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form X) passive perfect verb ; PRON – subject pronoun ; فعل ماض مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
   - Sumber: [QAC 28:5:6](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A5%3A6%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قال الملأ الذين - 7-75#Teks ayat|Al-A'raf 7:75]]
+  - Bentuk ayat: `اسْتُضْعِفُوا`
+  - Makna pada ayat: (mereka) dianggap lemah
+  - Fungsi gramatikal: V – 3rd person masculine plural (form X) passive perfect verb ; PRON – subject pronoun ; فعل ماض مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form X) passive perfect verb ; PRON – subject pronoun ; فعل ماض مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
+  - Sumber: [QAC 7:75:8](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A75%3A8%29)
 
 ## Pertanyaan terbuka
 

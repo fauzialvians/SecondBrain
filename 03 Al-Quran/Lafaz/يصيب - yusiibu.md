@@ -15,6 +15,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/قل لن يصيبنا - 9-51#Teks ayat|At-Tawbah 9:51]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/قل هل تربصون - 9-52#Teks ayat|At-Tawbah 9:52]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/وجاء المعذرون من - 9-90#Teks ayat|At-Tawbah 9:90]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وإذا جاءتهم آية - 6-124#Teks ayat|Al-An'am 6:124]]"
 cssclasses:
   - arabic-note
 ---
@@ -126,6 +127,14 @@ cssclasses:
   - Imbuhan: `سَ` (segmen QAC FUT)
   - Morfologi QAC: `FUT – prefixed future particle sa ; V – 3rd person masculine singular (form IV) imperfect verb ; حرف استقبال ; فعل مضارع`
   - Sumber: [QAC 9:90:12](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A90%3A12%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وإذا جاءتهم آية - 6-124#Teks ayat|Al-An'am 6:124]]
+  - Bentuk ayat: `سَيُصِيبُ`
+  - Makna pada ayat: akan menimpa
+  - Fungsi gramatikal: FUT – prefixed future particle sa ; V – 3rd person masculine singular (form IV) imperfect verb ; حرف استقبال ; فعل مضارع
+  - Imbuhan: `سَ` (segmen QAC FUT)
+  - Morfologi QAC: `FUT – prefixed future particle sa ; V – 3rd person masculine singular (form IV) imperfect verb ; حرف استقبال ; فعل مضارع`
+  - Sumber: [QAC 6:124:19](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A124%3A19%29)
 
 ## Pertanyaan terbuka
 

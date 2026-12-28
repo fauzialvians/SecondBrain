@@ -55,6 +55,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإن تدعوهم إلى - 7-193#Teks ayat|Al-A'raf 7:193]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإن تدعوهم إلى - 7-198#Teks ayat|Al-A'raf 7:198]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإذا لم تأتهم - 7-203#Teks ayat|Al-A'raf 7:203]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ثم آتينا موسى - 6-154#Teks ayat|Al-An'am 6:154]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/أو تقولوا لو - 6-157#Teks ayat|Al-An'am 6:157]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولقد جئناهم بكتاب - 7-52#Teks ayat|Al-A'raf 7:52]]"
 cssclasses:
   - arabic-note
 ---
@@ -501,6 +504,32 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine indefinite noun ; الواو عاطفة ; اسم مرفوع`
   - Sumber: [QAC 7:203:20](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A203%3A20%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ثم آتينا موسى - 6-154#Teks ayat|Al-An'am 6:154]]
+  - Bentuk ayat: `وَهُدًى`
+  - Makna pada ayat: dan petunjuk
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 6:154:12](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A154%3A12%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/أو تقولوا لو - 6-157#Teks ayat|Al-An'am 6:157]]
+  - Bentuk ayat: `وَهُدًى`
+  - Makna pada ayat: dan petunjuk
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine indefinite noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine indefinite noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 6:157:16](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A157%3A16%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولقد جئناهم بكتاب - 7-52#Teks ayat|Al-A'raf 7:52]]
+  - Bentuk ayat: `هُدًى`
+  - Makna pada ayat: petunjuk
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 7:52:7](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A52%3A7%29)
 
 ## Pertanyaan terbuka
 

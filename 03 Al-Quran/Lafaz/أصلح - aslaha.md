@@ -7,6 +7,7 @@ meaning: "memperbaiki"
 occurrences:
   - "[[03 Al-Quran/Ayat/047 Muhammad/والذين آمنوا وعملوا - 47-2#Teks ayat|Muhammad 47:2]]"
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وجزاء سيئة سيئة - 42-40#Teks ayat|Ash-Shuraa 42:40]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/يا بني آدم إما - 7-35#Teks ayat|Al-A'raf 7:35]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form IV) perfect verb ; الواو عاطفة ; فعل ماض`
   - Sumber: [QAC 42:40:7](https://corpus.quran.com/wordmorphology.jsp?location=%2842%3A40%3A7%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/يا بني آدم إما - 7-35#Teks ayat|Al-A'raf 7:35]]
+  - Bentuk ayat: `وَأَصْلَحَ`
+  - Makna pada ayat: dan mengadakan perbaikan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form IV) perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form IV) perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 7:35:12](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A35%3A12%29)
 
 ## Pertanyaan terbuka
 

@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/069 Al-Haqqah/سخرها عليهم سبع - 69-7#Teks ayat|Al-Haqqah 69:7]]"
   - "[[03 Al-Quran/Ayat/069 Al-Haqqah/والملك على أرجائها - 69-17#Teks ayat|Al-Haqqah 69:17]]"
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/خلقكم من نفس - 39-6#Teks ayat|Az-Zumar 39:6]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ثمانية أزواج من - 6-143#Teks ayat|Al-An'am 6:143]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
   - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
   - Sumber: [QAC 39:6:13](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A6%3A13%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ثمانية أزواج من - 6-143#Teks ayat|Al-An'am 6:143]]
+  - Bentuk ayat: `ثَمَانِيَةَ`
+  - Makna pada ayat: delapan (binatang)
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 6:143:1](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A143%3A1%29)
 
 ## Pertanyaan terbuka
 

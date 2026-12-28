@@ -21,6 +21,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/قالوا أجئتنا لتلفتنا - 10-78#Teks ayat|Yunus 10:78]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/فاليوم ننجيك ببدنك - 10-92#Teks ayat|Yunus 10:92]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/ولا تكونن من - 10-95#Teks ayat|Yunus 10:95]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/أفغير الله أبتغي - 6-114#Teks ayat|Al-An'am 6:114]]"
 cssclasses:
   - arabic-note
 ---
@@ -186,6 +187,15 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC CAUS)
   - Morfologi QAC: `CAUS – prefixed particle of cause ; V – 2nd person masculine singular imperfect verb, subjunctive mood ; الفاء سببية ; فعل مضارع منصوب`
   - Sumber: [QAC 10:95:8](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A95%3A8%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/أفغير الله أبتغي - 6-114#Teks ayat|Al-An'am 6:114]]
+  - Bentuk ayat: `تَكُونَنَّ`
+  - Makna pada ayat: kamu menjadi
+  - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb ; EMPH – emphatic suffix nūn ; فعل مضارع والنون للتوكيد
+  - Imbuhan: `نَّ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `V – 2nd person masculine singular imperfect verb ; EMPH – emphatic suffix nūn ; فعل مضارع والنون للتوكيد`
+  - Sumber: [QAC 6:114:21](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A114%3A21%29)
 
 ## Pertanyaan terbuka
 

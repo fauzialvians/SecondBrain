@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/فادخلوا أبواب جهنم - 16-29#Teks ayat|An-Nahl 16:29]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/وقال يا بني لا - 12-67#Teks ayat|Yusuf 12:67]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/وراودته التي هو - 12-23#Teks ayat|Yusuf 12:23]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/إن الذين كذبوا - 7-40#Teks ayat|Al-A'raf 7:40]]"
 cssclasses:
   - arabic-note
 ---
@@ -138,6 +139,13 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
   - Sumber: [QAC 12:23:9](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A23%3A9%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/إن الذين كذبوا - 7-40#Teks ayat|Al-A'raf 7:40]]
+  - Bentuk ayat: `أَبْوَابُ`
+  - Makna pada ayat: pintu-pintu
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 7:40:10](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A40%3A10%29)
 
 ## Pertanyaan terbuka
 

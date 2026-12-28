@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "orang yang menyeru"
 occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/فلما جهزهم بجهازهم - 12-70#Teks ayat|Yusuf 12:70]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ونادى أصحاب الجنة - 7-44#Teks ayat|Al-A'raf 7:44]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite (form II) active participle ; اسم مرفوع`
   - Sumber: [QAC 12:70:11](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A70%3A11%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ونادى أصحاب الجنة - 7-44#Teks ayat|Al-A'raf 7:44]]
+  - Bentuk ayat: `مُؤَذِّنٌ`
+  - Makna pada ayat: seorang penyeru
+  - Fungsi gramatikal: N – nominative masculine indefinite (form II) active participle ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite (form II) active participle ; اسم مرفوع`
+  - Sumber: [QAC 7:44:22](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A44%3A22%29)
 
 ## Pertanyaan terbuka
 

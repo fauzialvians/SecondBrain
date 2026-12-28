@@ -22,6 +22,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/فإلم يستجيبوا لكم - 11-14#Teks ayat|Hud 11:14]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/ويقولون لولا أنزل - 10-20#Teks ayat|Yunus 10:20]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/الذين يتبعون الرسول - 7-157#Teks ayat|Al-A'raf 7:157]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/أن تقولوا إنما - 6-156#Teks ayat|Al-An'am 6:156]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/أو تقولوا لو - 6-157#Teks ayat|Al-An'am 6:157]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/كتاب أنزل إليك - 7-2#Teks ayat|Al-A'raf 7:2]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/اتبعوا ما أنزل - 7-3#Teks ayat|Al-A'raf 7:3]]"
 cssclasses:
   - arabic-note
 ---
@@ -176,6 +180,34 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form IV) passive perfect verb ; فعل ماض مبني للمجهول
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) passive perfect verb ; فعل ماض مبني للمجهول`
   - Sumber: [QAC 7:157:39](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A157%3A39%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/أن تقولوا إنما - 6-156#Teks ayat|Al-An'am 6:156]]
+  - Bentuk ayat: `أُنزِلَ`
+  - Makna pada ayat: diturunkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) passive perfect verb ; فعل ماض مبني للمجهول
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) passive perfect verb ; فعل ماض مبني للمجهول`
+  - Sumber: [QAC 6:156:4](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A156%3A4%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/أو تقولوا لو - 6-157#Teks ayat|Al-An'am 6:157]]
+  - Bentuk ayat: `أُنزِلَ`
+  - Makna pada ayat: diturunkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) passive perfect verb ; فعل ماض مبني للمجهول
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) passive perfect verb ; فعل ماض مبني للمجهول`
+  - Sumber: [QAC 6:157:5](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A157%3A5%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/كتاب أنزل إليك - 7-2#Teks ayat|Al-A'raf 7:2]]
+  - Bentuk ayat: `أُنزِلَ`
+  - Makna pada ayat: diturunkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) passive perfect verb ; فعل ماض مبني للمجهول
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) passive perfect verb ; فعل ماض مبني للمجهول`
+  - Sumber: [QAC 7:2:2](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A2%3A2%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/اتبعوا ما أنزل - 7-3#Teks ayat|Al-A'raf 7:3]]
+  - Bentuk ayat: `أُنزِلَ`
+  - Makna pada ayat: diturunkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) passive perfect verb ; فعل ماض مبني للمجهول
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) passive perfect verb ; فعل ماض مبني للمجهول`
+  - Sumber: [QAC 7:3:3](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A3%3A3%29)
 
 ## Pertanyaan terbuka
 

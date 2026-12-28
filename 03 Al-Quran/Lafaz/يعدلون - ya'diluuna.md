@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/أمن خلق السماوات - 27-60#Teks ayat|An-Naml 27:60]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ومن قوم موسى - 7-159#Teks ayat|Al-A'raf 7:159]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وممن خلقنا أمة - 7-181#Teks ayat|Al-A'raf 7:181]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل هلم شهداءكم - 6-150#Teks ayat|Al-An'am 6:150]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 7:181:7](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A181%3A7%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل هلم شهداءكم - 6-150#Teks ayat|Al-An'am 6:150]]
+  - Bentuk ayat: `يَعْدِلُونَ`
+  - Makna pada ayat: mereka mempersekutukan
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 6:150:27](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A150%3A27%29)
 
 ## Pertanyaan terbuka
 

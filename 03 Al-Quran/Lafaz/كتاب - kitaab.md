@@ -141,6 +141,14 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فخلف من بعدهم - 7-169#Teks ayat|Al-A'raf 7:169]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/والذين يمسكون بالكتاب - 7-170#Teks ayat|Al-A'raf 7:170]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/إن وليي الله - 7-196#Teks ayat|Al-A'raf 7:196]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/أفغير الله أبتغي - 6-114#Teks ayat|Al-An'am 6:114]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ثم آتينا موسى - 6-154#Teks ayat|Al-An'am 6:154]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وهذا كتاب أنزلناه - 6-155#Teks ayat|Al-An'am 6:155]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/أن تقولوا إنما - 6-156#Teks ayat|Al-An'am 6:156]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/أو تقولوا لو - 6-157#Teks ayat|Al-An'am 6:157]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/كتاب أنزل إليك - 7-2#Teks ayat|Al-A'raf 7:2]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فمن أظلم ممن - 7-37#Teks ayat|Al-A'raf 7:37]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولقد جئناهم بكتاب - 7-52#Teks ayat|Al-A'raf 7:52]]"
 cssclasses:
   - arabic-note
 ---
@@ -1326,6 +1334,79 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 7:196:6](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A196%3A6%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/أفغير الله أبتغي - 6-114#Teks ayat|Al-An'am 6:114]]
+  - Bentuk ayat: `الْكِتَابَ`
+  - Makna pada ayat: Kitab
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 6:114:9](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A114%3A9%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/أفغير الله أبتغي - 6-114#Teks ayat|Al-An'am 6:114]]
+  - Bentuk ayat: `الْكِتَابَ`
+  - Makna pada ayat: Kitab
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 6:114:13](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A114%3A13%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ثم آتينا موسى - 6-154#Teks ayat|Al-An'am 6:154]]
+  - Bentuk ayat: `الْكِتَابَ`
+  - Makna pada ayat: Al Kitab
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 6:154:4](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A154%3A4%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وهذا كتاب أنزلناه - 6-155#Teks ayat|Al-An'am 6:155]]
+  - Bentuk ayat: `كِتَابٌ`
+  - Makna pada ayat: kitab
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 6:155:2](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A155%3A2%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/أن تقولوا إنما - 6-156#Teks ayat|Al-An'am 6:156]]
+  - Bentuk ayat: `الْكِتَابُ`
+  - Makna pada ayat: kitab
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 6:156:5](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A156%3A5%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/أو تقولوا لو - 6-157#Teks ayat|Al-An'am 6:157]]
+  - Bentuk ayat: `الْكِتَابُ`
+  - Makna pada ayat: kitab
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 6:157:7](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A157%3A7%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/كتاب أنزل إليك - 7-2#Teks ayat|Al-A'raf 7:2]]
+  - Bentuk ayat: `كِتَابٌ`
+  - Makna pada ayat: Kitab
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 7:2:1](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A2%3A1%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فمن أظلم ممن - 7-37#Teks ayat|Al-A'raf 7:37]]
+  - Bentuk ayat: `الْكِتَابِ ۖ`
+  - Makna pada ayat: Kitab
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 7:37:15](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A37%3A15%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولقد جئناهم بكتاب - 7-52#Teks ayat|Al-A'raf 7:52]]
+  - Bentuk ayat: `بِكِتَابٍ`
+  - Makna pada ayat: dengan sebuah kitab
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 7:52:3](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A52%3A3%29)
 
 ## Pertanyaan terbuka
 

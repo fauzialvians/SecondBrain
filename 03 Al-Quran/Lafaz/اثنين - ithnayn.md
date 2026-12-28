@@ -12,6 +12,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/حتى إذا جاء - 11-40#Teks ayat|Hud 11:40]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/إن عدة الشهور - 9-36#Teks ayat|At-Tawbah 9:36]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/إلا تنصروه فقد - 9-40#Teks ayat|At-Tawbah 9:40]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ثمانية أزواج من - 6-143#Teks ayat|Al-An'am 6:143]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ومن الإبل اثنين - 6-144#Teks ayat|Al-An'am 6:144]]"
 cssclasses:
   - arabic-note
 ---
@@ -87,6 +89,34 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine dual noun ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine dual noun ; اسم مجرور`
   - Sumber: [QAC 9:40:11](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A40%3A11%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ثمانية أزواج من - 6-143#Teks ayat|Al-An'am 6:143]]
+  - Bentuk ayat: `اثْنَيْنِ`
+  - Makna pada ayat: dua (sepasang)
+  - Fungsi gramatikal: N – accusative masculine dual noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine dual noun ; اسم منصوب`
+  - Sumber: [QAC 6:143:5](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A143%3A5%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ثمانية أزواج من - 6-143#Teks ayat|Al-An'am 6:143]]
+  - Bentuk ayat: `اثْنَيْنِ ۗ`
+  - Makna pada ayat: dua (sepasang)
+  - Fungsi gramatikal: N – accusative masculine dual noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine dual noun ; اسم منصوب`
+  - Sumber: [QAC 6:143:8](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A143%3A8%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ومن الإبل اثنين - 6-144#Teks ayat|Al-An'am 6:144]]
+  - Bentuk ayat: `اثْنَيْنِ`
+  - Makna pada ayat: dua (sepasang)
+  - Fungsi gramatikal: N – accusative masculine dual noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine dual noun ; اسم منصوب`
+  - Sumber: [QAC 6:144:3](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A144%3A3%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ومن الإبل اثنين - 6-144#Teks ayat|Al-An'am 6:144]]
+  - Bentuk ayat: `اثْنَيْنِ ۗ`
+  - Makna pada ayat: dua (sepasang)
+  - Fungsi gramatikal: N – accusative masculine dual noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine dual noun ; اسم منصوب`
+  - Sumber: [QAC 6:144:6](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A144%3A6%29)
 
 ## Pertanyaan terbuka
 

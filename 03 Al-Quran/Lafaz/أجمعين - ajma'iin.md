@@ -27,6 +27,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/اذهبوا بقميصي هذا - 12-93#Teks ayat|Yusuf 12:93]]"
   - "[[03 Al-Quran/Ayat/011 Hud/إلا من رحم - 11-119#Teks ayat|Hud 11:119]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/لأقطعن أيديكم وأرجلكم - 7-124#Teks ayat|Al-A'raf 7:124]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/قل فلله الحجة - 6-149#Teks ayat|Al-An'am 6:149]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال اخرج منها - 7-18#Teks ayat|Al-A'raf 7:18]]"
 cssclasses:
   - arabic-note
 ---
@@ -207,6 +209,20 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
   - Sumber: [QAC 7:124:8](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A124%3A8%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/قل فلله الحجة - 6-149#Teks ayat|Al-An'am 6:149]]
+  - Bentuk ayat: `أَجْمَعِينَ`
+  - Makna pada ayat: semuanya
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 6:149:8](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A149%3A8%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قال اخرج منها - 7-18#Teks ayat|Al-A'raf 7:18]]
+  - Bentuk ayat: `أَجْمَعِينَ`
+  - Makna pada ayat: semuanya
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 7:18:12](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A18%3A12%29)
 
 ## Pertanyaan terbuka
 

@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/قل لن ينفعكم - 33-16#Teks ayat|Al-Ahzab 33:16]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/ولا تقتلوا أولادكم - 17-31#Teks ayat|Al-Isra 17:31]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/ولا تقتلوا النفس - 17-33#Teks ayat|Al-Isra 17:33]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وكذلك زين لكثير - 6-137#Teks ayat|Al-An'am 6:137]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,13 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine verbal noun ; اسم مجرور`
   - Sumber: [QAC 17:33:19](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A33%3A19%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وكذلك زين لكثير - 6-137#Teks ayat|Al-An'am 6:137]]
+  - Bentuk ayat: `قَتْلَ`
+  - Makna pada ayat: membunuh
+  - Fungsi gramatikal: N – accusative masculine verbal noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine verbal noun ; اسم منصوب`
+  - Sumber: [QAC 6:137:6](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A137%3A6%29)
 
 ## Pertanyaan terbuka
 

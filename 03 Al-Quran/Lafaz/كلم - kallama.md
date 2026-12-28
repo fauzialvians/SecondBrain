@@ -7,6 +7,7 @@ meaning: "bercakap-cakap dengan"
 occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/وقال الملك ائتوني - 12-54#Teks ayat|Yusuf 12:54]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولما جاء موسى - 7-143#Teks ayat|Al-A'raf 7:143]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ولو أننا نزلنا - 6-111#Teks ayat|Al-An'am 6:111]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form II) perfect verb ; PRON – 3rd person masculine singular object pronoun ; الواو عاطفة ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 7:143:5](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A143%3A5%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ولو أننا نزلنا - 6-111#Teks ayat|Al-An'am 6:111]]
+  - Bentuk ayat: `وَكَلَّمَهُمُ`
+  - Makna pada ayat: dan berbicara dengan mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form II) perfect verb ; PRON – 3rd person masculine plural object pronoun ; الواو عاطفة ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هُمُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form II) perfect verb ; PRON – 3rd person masculine plural object pronoun ; الواو عاطفة ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 6:111:6](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A111%3A6%29)
 
 ## Pertanyaan terbuka
 

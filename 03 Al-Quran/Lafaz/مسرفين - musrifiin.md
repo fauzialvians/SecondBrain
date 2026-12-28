@@ -14,6 +14,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ثم صدقناهم الوعد - 21-9#Teks ayat|Al-Anbiya 21:9]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/وإذا مس الإنسان - 10-12#Teks ayat|Yunus 10:12]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/فما آمن لموسى - 10-83#Teks ayat|Yunus 10:83]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي أنشأ - 6-141#Teks ayat|Al-An'am 6:141]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/يا بني آدم خذوا - 7-31#Teks ayat|Al-A'raf 7:31]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/إنكم لتأتون الرجال - 7-81#Teks ayat|Al-A'raf 7:81]]"
 cssclasses:
   - arabic-note
 ---
@@ -111,6 +114,29 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural (form IV) active participle ; اسم مجرور`
   - Sumber: [QAC 10:83:22](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A83%3A22%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي أنشأ - 6-141#Teks ayat|Al-An'am 6:141]]
+  - Bentuk ayat: `الْمُسْرِفِينَ`
+  - Makna pada ayat: orang-orang yang berlebihan
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
+  - Sumber: [QAC 6:141:31](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A141%3A31%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/يا بني آدم خذوا - 7-31#Teks ayat|Al-A'raf 7:31]]
+  - Bentuk ayat: `الْمُسْرِفِينَ`
+  - Makna pada ayat: orang-orang yang berlebih-lebihan
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
+  - Sumber: [QAC 7:31:15](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A31%3A15%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/إنكم لتأتون الرجال - 7-81#Teks ayat|Al-A'raf 7:81]]
+  - Bentuk ayat: `مُّسْرِفُونَ`
+  - Makna pada ayat: orang-orang yang melampaui batas
+  - Fungsi gramatikal: ADJ – nominative masculine plural (form IV) active participle ; صفة مرفوعة
+  - Morfologi QAC: `ADJ – nominative masculine plural (form IV) active participle ; صفة مرفوعة`
+  - Sumber: [QAC 7:81:11](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A81%3A11%29)
 
 ## Pertanyaan terbuka
 

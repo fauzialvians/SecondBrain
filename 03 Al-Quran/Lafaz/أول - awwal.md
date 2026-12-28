@@ -22,6 +22,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/ألا تقاتلون قوما - 9-13#Teks ayat|At-Tawbah 9:13]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/فإن رجعك الله - 9-83#Teks ayat|At-Tawbah 9:83]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولما جاء موسى - 7-143#Teks ayat|Al-A'raf 7:143]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/لا شريك له - 6-163#Teks ayat|Al-An'am 6:163]]"
 cssclasses:
   - arabic-note
 ---
@@ -171,6 +172,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
   - Sumber: [QAC 7:143:40](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A143%3A40%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/لا شريك له - 6-163#Teks ayat|Al-An'am 6:163]]
+  - Bentuk ayat: `أَوَّلُ`
+  - Makna pada ayat: pertama
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 6:163:7](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A163%3A7%29)
 
 ## Pertanyaan terbuka
 

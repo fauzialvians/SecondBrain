@@ -6,6 +6,8 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "khalifah-khalifah"
 occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/أمن يجيب المضطر - 27-62#Teks ayat|An-Naml 27:62]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/أوعجبتم أن جاءكم - 7-69#Teks ayat|Al-A'raf 7:69]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/واذكروا إذ جعلكم - 7-74#Teks ayat|Al-A'raf 7:74]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +42,20 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
   - Sumber: [QAC 27:62:9](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A62%3A9%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/أوعجبتم أن جاءكم - 7-69#Teks ayat|Al-A'raf 7:69]]
+  - Bentuk ayat: `خُلَفَاءَ`
+  - Makna pada ayat: pengganti-pengganti
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 7:69:14](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A69%3A14%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/واذكروا إذ جعلكم - 7-74#Teks ayat|Al-A'raf 7:74]]
+  - Bentuk ayat: `خُلَفَاءَ`
+  - Makna pada ayat: pengganti-pengganti
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 7:74:4](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A74%3A4%29)
 
 ## Pertanyaan terbuka
 

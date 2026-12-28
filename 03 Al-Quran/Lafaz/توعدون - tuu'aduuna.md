@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/هيهات هيهات لما - 23-36#Teks ayat|Al-Mu'minun 23:36]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/لا يحزنهم الفزع - 21-103#Teks ayat|Al-Anbiya 21:103]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/فإن تولوا فقل - 21-109#Teks ayat|Al-Anbiya 21:109]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/إن ما توعدون - 6-134#Teks ayat|Al-An'am 6:134]]"
 cssclasses:
   - arabic-note
 ---
@@ -131,6 +132,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
   - Sumber: [QAC 21:109:13](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A109%3A13%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/إن ما توعدون - 6-134#Teks ayat|Al-An'am 6:134]]
+  - Bentuk ayat: `تُوعَدُونَ`
+  - Makna pada ayat: dijanjikan kepadamu
+  - Fungsi gramatikal: V – 2nd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
+  - Sumber: [QAC 6:134:3](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A134%3A3%29)
 
 ## Pertanyaan terbuka
 

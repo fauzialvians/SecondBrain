@@ -7,6 +7,7 @@ meaning: "Kami membiarkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/019 Maryam/ثم ننجي الذين - 19-72#Teks ayat|Maryam 19:72]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/ولو يعجل الله - 10-11#Teks ayat|Yunus 10:11]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قالوا أجئتنا لنعبد - 7-70#Teks ayat|Al-A'raf 7:70]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 1st person plural imperfect verb ; الفاء استئنافية ; فعل مضارع`
   - Sumber: [QAC 10:11:11](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A11%3A11%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قالوا أجئتنا لنعبد - 7-70#Teks ayat|Al-A'raf 7:70]]
+  - Bentuk ayat: `وَنَذَرَ`
+  - Makna pada ayat: dan kami meninggalkan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person plural imperfect verb, subjunctive mood ; الواو عاطفة ; فعل مضارع منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural imperfect verb, subjunctive mood ; الواو عاطفة ; فعل مضارع منصوب`
+  - Sumber: [QAC 7:70:6](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A70%3A6%29)
 
 ## Pertanyaan terbuka
 

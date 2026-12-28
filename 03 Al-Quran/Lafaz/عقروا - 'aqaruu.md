@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/091 Ash-Shams/فكذبوه فعقروها فدمدم - 91-14#Teks ayat|Ash-Shams 91:14]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فعقروها فأصبحوا نادمين - 26-157#Teks ayat|Ash-Shu'ara 26:157]]"
   - "[[03 Al-Quran/Ayat/011 Hud/فعقروها فقال تمتعوا - 11-65#Teks ayat|Hud 11:65]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فعقروا الناقة وعتوا - 7-77#Teks ayat|Al-A'raf 7:77]]"
 cssclasses:
   - arabic-note
 ---
@@ -62,6 +63,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; PRON – 3rd person feminine singular object pronoun ; الفاء استئنافية ; فعل ماض والواو ضمير متصل في محل رفع فاعل و«ها» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 11:65:1](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A65%3A1%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فعقروا الناقة وعتوا - 7-77#Teks ayat|Al-A'raf 7:77]]
+  - Bentuk ayat: `فَعَقَرُوا`
+  - Makna pada ayat: maka mereka menyembelih
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `فَ` (segmen QAC REM), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 7:77:1](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A77%3A1%29)
 
 ## Pertanyaan terbuka
 

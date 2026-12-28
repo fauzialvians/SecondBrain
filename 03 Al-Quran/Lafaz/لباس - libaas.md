@@ -10,6 +10,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/وهو الذي جعل - 25-47#Teks ayat|Al-Furqan 25:47]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/إن الله يدخل - 22-23#Teks ayat|Al-Hajj 22:23]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وضرب الله مثلا - 16-112#Teks ayat|An-Nahl 16:112]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/يا بني آدم قد - 7-26#Teks ayat|Al-A'raf 7:26]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/يا بني آدم لا - 7-27#Teks ayat|Al-A'raf 7:27]]"
 cssclasses:
   - arabic-note
 ---
@@ -78,6 +80,31 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 16:112:19](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A112%3A19%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/يا بني آدم قد - 7-26#Teks ayat|Al-A'raf 7:26]]
+  - Bentuk ayat: `لِبَاسًا`
+  - Makna pada ayat: pakaian
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 7:26:6](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A26%3A6%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/يا بني آدم قد - 7-26#Teks ayat|Al-A'raf 7:26]]
+  - Bentuk ayat: `وَلِبَاسُ`
+  - Makna pada ayat: dan pakaian
+  - Fungsi gramatikal: REM – prefixed resumption particle ; N – nominative masculine noun ; الواو استئنافية ; اسم مرفوع
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; N – nominative masculine noun ; الواو استئنافية ; اسم مرفوع`
+  - Sumber: [QAC 7:26:10](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A26%3A10%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/يا بني آدم لا - 7-27#Teks ayat|Al-A'raf 7:27]]
+  - Bentuk ayat: `لِبَاسَهُمَا`
+  - Makna pada ayat: pakaian keduanya
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 3rd person masculine dual possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person masculine dual possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 7:27:13](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A27%3A13%29)
 
 ## Pertanyaan terbuka
 

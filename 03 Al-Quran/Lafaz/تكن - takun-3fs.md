@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ألم تكن آياتي - 23-105#Teks ayat|Al-Mu'minun 23:105]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/ولم تكن له - 18-43#Teks ayat|Al-Kahf 18:43]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/والذين كفروا بعضهم - 8-73#Teks ayat|Al-Anfal 8:73]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/هل ينظرون إلا - 6-158#Teks ayat|Al-An'am 6:158]]"
 cssclasses:
   - arabic-note
 ---
@@ -64,6 +65,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person feminine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
   - Morfologi QAC: `V – 3rd person feminine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
   - Sumber: [QAC 8:73:8](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A73%3A8%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/هل ينظرون إلا - 6-158#Teks ayat|Al-An'am 6:158]]
+  - Bentuk ayat: `تَكُنْ`
+  - Makna pada ayat: adalah/ada
+  - Fungsi gramatikal: V – 3rd person feminine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 3rd person feminine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 6:158:25](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A158%3A25%29)
 
 ## Pertanyaan terbuka
 

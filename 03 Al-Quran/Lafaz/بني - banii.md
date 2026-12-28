@@ -39,6 +39,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وأورثنا القوم الذين - 7-137#Teks ayat|Al-A'raf 7:137]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وجاوزنا ببني إسرائيل - 7-138#Teks ayat|Al-A'raf 7:138]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإذ أخذ ربك - 7-172#Teks ayat|Al-A'raf 7:172]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/يا بني آدم قد - 7-26#Teks ayat|Al-A'raf 7:26]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/يا بني آدم لا - 7-27#Teks ayat|Al-A'raf 7:27]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/يا بني آدم خذوا - 7-31#Teks ayat|Al-A'raf 7:31]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/يا بني آدم إما - 7-35#Teks ayat|Al-A'raf 7:35]]"
 cssclasses:
   - arabic-note
 ---
@@ -335,6 +339,38 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine plural noun → Children of Adam ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine plural noun → Children of Adam ; اسم مجرور`
   - Sumber: [QAC 7:172:5](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A172%3A5%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/يا بني آدم قد - 7-26#Teks ayat|Al-A'raf 7:26]]
+  - Bentuk ayat: `يَا بَنِي`
+  - Makna pada ayat: Wahai keturunan
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – accusative masculine plural noun → Children of Adam ; أداة نداء ; اسم منصوب
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – accusative masculine plural noun → Children of Adam ; أداة نداء ; اسم منصوب`
+  - Sumber: [QAC 7:26:1](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A26%3A1%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/يا بني آدم لا - 7-27#Teks ayat|Al-A'raf 7:27]]
+  - Bentuk ayat: `يَا بَنِي`
+  - Makna pada ayat: Wahai keturunan
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – accusative masculine plural noun → Children of Adam ; أداة نداء ; اسم منصوب
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – accusative masculine plural noun → Children of Adam ; أداة نداء ; اسم منصوب`
+  - Sumber: [QAC 7:27:1](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A27%3A1%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/يا بني آدم خذوا - 7-31#Teks ayat|Al-A'raf 7:31]]
+  - Bentuk ayat: `۞ يَا بَنِي`
+  - Makna pada ayat: Wahai keturunan
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – accusative masculine plural noun → Children of Adam ; أداة نداء ; اسم منصوب
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – accusative masculine plural noun → Children of Adam ; أداة نداء ; اسم منصوب`
+  - Sumber: [QAC 7:31:1](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A31%3A1%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/يا بني آدم إما - 7-35#Teks ayat|Al-A'raf 7:35]]
+  - Bentuk ayat: `يَا بَنِي`
+  - Makna pada ayat: Wahai keturunan
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – accusative masculine plural noun → Children of Adam ; أداة نداء ; اسم منصوب
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – accusative masculine plural noun → Children of Adam ; أداة نداء ; اسم منصوب`
+  - Sumber: [QAC 7:35:1](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A35%3A1%29)
 
 ## Pertanyaan terbuka
 

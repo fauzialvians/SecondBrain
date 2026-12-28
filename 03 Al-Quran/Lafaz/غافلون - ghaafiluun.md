@@ -20,6 +20,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإذ أخذ ربك - 7-172#Teks ayat|Al-A'raf 7:172]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولقد ذرأنا لجهنم - 7-179#Teks ayat|Al-A'raf 7:179]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/واذكر ربك في - 7-205#Teks ayat|Al-A'raf 7:205]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ذلك أن لم - 6-131#Teks ayat|Al-An'am 6:131]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/أن تقولوا إنما - 6-156#Teks ayat|Al-An'am 6:156]]"
 cssclasses:
   - arabic-note
 ---
@@ -159,6 +161,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
   - Sumber: [QAC 7:205:16](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A205%3A16%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ذلك أن لم - 6-131#Teks ayat|Al-An'am 6:131]]
+  - Bentuk ayat: `غَافِلُونَ`
+  - Makna pada ayat: orang-orang yang lengah
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 6:131:10](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A131%3A10%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/أن تقولوا إنما - 6-156#Teks ayat|Al-An'am 6:156]]
+  - Bentuk ayat: `لَغَافِلِينَ`
+  - Makna pada ayat: sungguh orang-orang yang lalai/tidak memperhatikan
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – accusative masculine plural active participle ; اللام لام التوكيد ; اسم منصوب
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – accusative masculine plural active participle ; اللام لام التوكيد ; اسم منصوب`
+  - Sumber: [QAC 6:156:14](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A156%3A14%29)
 
 ## Pertanyaan terbuka
 

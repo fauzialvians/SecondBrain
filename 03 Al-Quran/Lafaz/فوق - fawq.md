@@ -31,6 +31,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وقال الملأ من - 7-127#Teks ayat|Al-A'raf 7:127]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإذ نتقنا الجبل - 7-171#Teks ayat|Al-A'raf 7:171]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/إذ يوحي ربك - 8-12#Teks ayat|Al-Anfal 8:12]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي جعلكم - 6-165#Teks ayat|Al-An'am 6:165]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/لهم من جهنم - 7-41#Teks ayat|Al-A'raf 7:41]]"
 cssclasses:
   - arabic-note
 ---
@@ -289,6 +291,22 @@ cssclasses:
   - Fungsi gramatikal: LOC – accusative masculine location adverb ; ظرف مكان منصوب
   - Morfologi QAC: `LOC – accusative masculine location adverb ; ظرف مكان منصوب`
   - Sumber: [QAC 8:12:18](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A12%3A18%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي جعلكم - 6-165#Teks ayat|Al-An'am 6:165]]
+  - Bentuk ayat: `فَوْقَ`
+  - Makna pada ayat: diatas
+  - Fungsi gramatikal: LOC – accusative masculine location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative masculine location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 6:165:8](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A165%3A8%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/لهم من جهنم - 7-41#Teks ayat|Al-A'raf 7:41]]
+  - Bentuk ayat: `فَوْقِهِمْ`
+  - Makna pada ayat: atas mereka
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 7:41:6](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A41%3A6%29)
 
 ## Pertanyaan terbuka
 

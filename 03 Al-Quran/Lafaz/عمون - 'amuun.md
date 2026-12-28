@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "orang-orang yang buta"
 occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/بل ادارك علمهم - 27-66#Teks ayat|An-Naml 27:66]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فكذبوه فأنجيناه والذين - 7-64#Teks ayat|Al-A'raf 7:64]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
   - Sumber: [QAC 27:66:14](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A66%3A14%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فكذبوه فأنجيناه والذين - 7-64#Teks ayat|Al-A'raf 7:64]]
+  - Bentuk ayat: `عَمِينَ`
+  - Makna pada ayat: buta
+  - Fungsi gramatikal: ADJ – accusative masculine plural adjective ; صفة منصوبة
+  - Morfologi QAC: `ADJ – accusative masculine plural adjective ; صفة منصوبة`
+  - Sumber: [QAC 7:64:14](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A64%3A14%29)
 
 ## Pertanyaan terbuka
 

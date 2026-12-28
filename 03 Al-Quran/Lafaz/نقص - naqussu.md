@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/وكلا نقص عليك - 11-120#Teks ayat|Hud 11:120]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/نحن نقص عليك - 12-3#Teks ayat|Yusuf 12:3]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/تلك القرى نقص - 7-101#Teks ayat|Al-A'raf 7:101]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فلنقصن عليهم بعلم - 7-7#Teks ayat|Al-A'raf 7:7]]"
 cssclasses:
   - arabic-note
 ---
@@ -81,6 +82,15 @@ cssclasses:
   - Fungsi gramatikal: V – 1st person plural imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 1st person plural imperfect verb ; فعل مضارع`
   - Sumber: [QAC 7:101:3](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A101%3A3%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فلنقصن عليهم بعلم - 7-7#Teks ayat|Al-A'raf 7:7]]
+  - Bentuk ayat: `فَلَنَقُصَّنَّ`
+  - Makna pada ayat: maka pasti akan Kami kabarkan (Kemenag; gloss Quran.com pada token ini tidak sesuai)
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; EMPH – emphatic prefix lām ; V – 1st person plural imperfect verb ; EMPH – emphatic suffix nūn ; الفاء عاطفة ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد
+  - Imbuhan: `فَ` (partikel penghubung prefiks), `لَ` (penanda taukid), `نَّ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; EMPH – emphatic prefix lām ; V – 1st person plural imperfect verb ; EMPH – emphatic suffix nūn ; الفاء عاطفة ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد`
+  - Sumber: [QAC 7:7:1](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A7%3A1%29)
 
 ## Pertanyaan terbuka
 

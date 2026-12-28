@@ -15,6 +15,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/إذ قال يوسف - 12-4#Teks ayat|Yusuf 12:4]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/التائبون العابدون الحامدون - 9-112#Teks ayat|At-Tawbah 9:112]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وألقي السحرة ساجدين - 7-120#Teks ayat|Al-A'raf 7:120]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولقد خلقناكم ثم - 7-11#Teks ayat|Al-A'raf 7:11]]"
 cssclasses:
   - arabic-note
 ---
@@ -116,6 +117,14 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
   - Sumber: [QAC 7:120:3](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A120%3A3%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولقد خلقناكم ثم - 7-11#Teks ayat|Al-A'raf 7:11]]
+  - Bentuk ayat: `السَّاجِدِينَ`
+  - Makna pada ayat: orang-orang yang bersujud
+  - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 7:11:16](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A11%3A16%29)
 
 ## Pertanyaan terbuka
 

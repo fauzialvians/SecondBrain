@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/وما يؤمن أكثرهم - 12-106#Teks ayat|Yusuf 12:106]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-28#Teks ayat|At-Tawbah 9:28]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/هو الذي أرسل - 9-33#Teks ayat|At-Tawbah 9:33]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ولا تأكلوا مما - 6-121#Teks ayat|Al-An'am 6:121]]"
 cssclasses:
   - arabic-note
 ---
@@ -75,6 +76,15 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine plural (form IV) active participle ; اسم مرفوع`
   - Sumber: [QAC 9:33:14](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A33%3A14%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ولا تأكلوا مما - 6-121#Teks ayat|Al-An'am 6:121]]
+  - Bentuk ayat: `لَمُشْرِكُونَ`
+  - Makna pada ayat: tentu orang-orang musyrik
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – nominative masculine plural (form IV) active participle ; اللام لام التوكيد ; اسم مرفوع
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine plural (form IV) active participle ; اللام لام التوكيد ; اسم مرفوع`
+  - Sumber: [QAC 6:121:20](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A121%3A20%29)
 
 ## Pertanyaan terbuka
 

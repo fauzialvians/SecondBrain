@@ -7,6 +7,7 @@ meaning: "mereka merasakan"
 occurrences:
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/كمثل الذين من - 59-15#Teks ayat|Al-Hashr 59:15]]"
   - "[[03 Al-Quran/Ayat/064 At-Taghabun/ألم يأتكم نبأ - 64-5#Teks ayat|At-Taghabun 64:5]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/سيقول الذين أشركوا - 6-148#Teks ayat|Al-An'am 6:148]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC CAUS), `وا۟` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CAUS – prefixed particle of cause ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الفاء سببية ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 64:5:8](https://corpus.quran.com/wordmorphology.jsp?location=%2864%3A5%3A8%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/سيقول الذين أشركوا - 6-148#Teks ayat|Al-An'am 6:148]]
+  - Bentuk ayat: `ذَاقُوا`
+  - Makna pada ayat: mereka merasakan
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 6:148:21](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A148%3A21%29)
 
 ## Pertanyaan terbuka
 

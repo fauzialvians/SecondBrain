@@ -10,6 +10,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال هذه ناقة - 26-155#Teks ayat|Ash-Shu'ara 26:155]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وما منعنا أن - 17-59#Teks ayat|Al-Isra 17:59]]"
   - "[[03 Al-Quran/Ayat/011 Hud/ويا قوم هذه ناقة - 11-64#Teks ayat|Hud 11:64]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإلى ثمود أخاهم - 7-73#Teks ayat|Al-A'raf 7:73]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فعقروا الناقة وعتوا - 7-77#Teks ayat|Al-A'raf 7:77]]"
 cssclasses:
   - arabic-note
 ---
@@ -75,6 +77,21 @@ cssclasses:
   - Fungsi gramatikal: N – nominative feminine noun → Camel ; اسم مرفوع
   - Morfologi QAC: `N – nominative feminine noun → Camel ; اسم مرفوع`
   - Sumber: [QAC 11:64:3](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A64%3A3%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإلى ثمود أخاهم - 7-73#Teks ayat|Al-A'raf 7:73]]
+  - Bentuk ayat: `نَاقَةُ`
+  - Makna pada ayat: unta betina
+  - Fungsi gramatikal: N – nominative feminine noun → Camel ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine noun → Camel ; اسم مرفوع`
+  - Sumber: [QAC 7:73:20](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A73%3A20%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فعقروا الناقة وعتوا - 7-77#Teks ayat|Al-A'raf 7:77]]
+  - Bentuk ayat: `النَّاقَةَ`
+  - Makna pada ayat: unta betina
+  - Fungsi gramatikal: N – accusative feminine noun → Camel ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine noun → Camel ; اسم منصوب`
+  - Sumber: [QAC 7:77:2](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A77%3A2%29)
 
 ## Pertanyaan terbuka
 

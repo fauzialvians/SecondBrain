@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "keduanya menutupi"
 occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/فأكلا منها فبدت - 20-121#Teks ayat|Taha 20:121]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فدلاهما بغرور فلما - 7-22#Teks ayat|Al-A'raf 7:22]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `انِ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine dual imperfect verb ; PRON – subject pronoun ; فعل مضارع والألف ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 20:121:7](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A121%3A7%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فدلاهما بغرور فلما - 7-22#Teks ayat|Al-A'raf 7:22]]
+  - Bentuk ayat: `يَخْصِفَانِ`
+  - Makna pada ayat: keduanya menutupi
+  - Fungsi gramatikal: V – 3rd person masculine dual imperfect verb ; PRON – subject pronoun ; فعل مضارع والألف ضمير متصل في محل رفع فاعل
+  - Imbuhan: `انِ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine dual imperfect verb ; PRON – subject pronoun ; فعل مضارع والألف ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 7:22:10](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A22%3A10%29)
 
 ## Pertanyaan terbuka
 

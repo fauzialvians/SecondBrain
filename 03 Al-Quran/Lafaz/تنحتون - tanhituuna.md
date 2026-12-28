@@ -7,6 +7,7 @@ meaning: "kamu pahat"
 occurrences:
   - "[[03 Al-Quran/Ayat/037 As-Saffat/قال أتعبدون ما - 37-95#Teks ayat|As-Saffat 37:95]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وتنحتون من الجبال - 26-149#Teks ayat|Ash-Shu'ara 26:149]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/واذكروا إذ جعلكم - 7-74#Teks ayat|Al-A'raf 7:74]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 26:149:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A149%3A1%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/واذكروا إذ جعلكم - 7-74#Teks ayat|Al-A'raf 7:74]]
+  - Bentuk ayat: `وَتَنْحِتُونَ`
+  - Makna pada ayat: dan kamu pahat
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 7:74:15](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A74%3A15%29)
 
 ## Pertanyaan terbuka
 

@@ -40,6 +40,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/وما كان هذا - 10-37#Teks ayat|Yunus 10:37]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/قاتلوا الذين لا - 9-29#Teks ayat|At-Tawbah 9:29]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ونزع يده فإذا - 7-108#Teks ayat|Al-A'raf 7:108]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وهو الذي يرسل - 7-57#Teks ayat|Al-A'raf 7:57]]"
 cssclasses:
   - arabic-note
 ---
@@ -365,6 +366,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative feminine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 7:108:2](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A108%3A2%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وهو الذي يرسل - 7-57#Teks ayat|Al-A'raf 7:57]]
+  - Bentuk ayat: `يَدَيْ`
+  - Makna pada ayat: hadapan
+  - Fungsi gramatikal: N – genitive feminine dual noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive feminine dual noun ; اسم مجرور`
+  - Sumber: [QAC 7:57:7](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A57%3A7%29)
 
 ## Pertanyaan terbuka
 

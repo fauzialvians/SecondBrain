@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/أثم إذا ما - 10-51#Teks ayat|Yunus 10:51]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فوقع الحق وبطل - 7-118#Teks ayat|Al-A'raf 7:118]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولما وقع عليهم - 7-134#Teks ayat|Al-A'raf 7:134]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال قد وقع - 7-71#Teks ayat|Al-A'raf 7:71]]"
 cssclasses:
   - arabic-note
 ---
@@ -73,6 +74,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 7:134:2](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A134%3A2%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قال قد وقع - 7-71#Teks ayat|Al-A'raf 7:71]]
+  - Bentuk ayat: `وَقَعَ`
+  - Makna pada ayat: akan menimpa
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 7:71:3](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A71%3A3%29)
 
 ## Pertanyaan terbuka
 

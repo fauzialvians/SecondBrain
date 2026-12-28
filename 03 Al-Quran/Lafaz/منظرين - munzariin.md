@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فيقولوا هل نحن - 26-203#Teks ayat|Ash-Shu'ara 26:203]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/ما ننزل الملائكة - 15-8#Teks ayat|Al-Hijr 15:8]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/قال فإنك من - 15-37#Teks ayat|Al-Hijr 15:37]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال إنك من - 7-15#Teks ayat|Al-A'raf 7:15]]"
 cssclasses:
   - arabic-note
 ---
@@ -73,6 +74,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural (form IV) passive participle ; اسم مجرور`
   - Sumber: [QAC 15:37:4](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A37%3A4%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قال إنك من - 7-15#Teks ayat|Al-A'raf 7:15]]
+  - Bentuk ayat: `الْمُنظَرِينَ`
+  - Makna pada ayat: orang-orang yang diberi tangguh
+  - Fungsi gramatikal: N – genitive masculine plural (form IV) passive participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural (form IV) passive participle ; اسم مجرور`
+  - Sumber: [QAC 7:15:4](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A15%3A4%29)
 
 ## Pertanyaan terbuka
 

@@ -19,6 +19,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وإذ قلنا لك - 17-60#Teks ayat|Al-Isra 17:60]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/ألم تر كيف - 14-24#Teks ayat|Ibrahim 14:24]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/ومثل كلمة خبيثة - 14-26#Teks ayat|Ibrahim 14:26]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ويا آدم اسكن أنت - 7-19#Teks ayat|Al-A'raf 7:19]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فوسوس لهما الشيطان - 7-20#Teks ayat|Al-A'raf 7:20]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فدلاهما بغرور فلما - 7-22#Teks ayat|Al-A'raf 7:22]]"
 cssclasses:
   - arabic-note
 ---
@@ -159,6 +162,38 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `P – prefixed preposition ka ; N – genitive feminine indefinite noun → Tree ; جار ومجرور`
   - Sumber: [QAC 14:26:4](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A26%3A4%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ويا آدم اسكن أنت - 7-19#Teks ayat|Al-A'raf 7:19]]
+  - Bentuk ayat: `الشَّجَرَةَ`
+  - Makna pada ayat: pohon
+  - Fungsi gramatikal: N – accusative feminine noun → Tree ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine noun → Tree ; اسم منصوب`
+  - Sumber: [QAC 7:19:13](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A19%3A13%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فوسوس لهما الشيطان - 7-20#Teks ayat|Al-A'raf 7:20]]
+  - Bentuk ayat: `الشَّجَرَةِ`
+  - Makna pada ayat: pohon
+  - Fungsi gramatikal: N – genitive feminine noun → Tree ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun → Tree ; اسم مجرور`
+  - Sumber: [QAC 7:20:17](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A20%3A17%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فدلاهما بغرور فلما - 7-22#Teks ayat|Al-A'raf 7:22]]
+  - Bentuk ayat: `الشَّجَرَةَ`
+  - Makna pada ayat: pohon
+  - Fungsi gramatikal: N – accusative feminine noun → Tree ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine noun → Tree ; اسم منصوب`
+  - Sumber: [QAC 7:22:5](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A22%3A5%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فدلاهما بغرور فلما - 7-22#Teks ayat|Al-A'raf 7:22]]
+  - Bentuk ayat: `الشَّجَرَةِ`
+  - Makna pada ayat: pohon
+  - Fungsi gramatikal: N – genitive feminine noun → Tree ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun → Tree ; اسم مجرور`
+  - Sumber: [QAC 7:22:21](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A22%3A21%29)
 
 ## Pertanyaan terbuka
 

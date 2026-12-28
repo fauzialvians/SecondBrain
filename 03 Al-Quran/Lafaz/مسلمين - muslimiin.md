@@ -30,6 +30,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/وقال موسى يا قوم - 10-84#Teks ayat|Yunus 10:84]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/وجاوزنا ببني إسرائيل - 10-90#Teks ayat|Yunus 10:90]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وما تنقم منا - 7-126#Teks ayat|Al-A'raf 7:126]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/لا شريك له - 6-163#Teks ayat|Al-An'am 6:163]]"
 cssclasses:
   - arabic-note
 ---
@@ -244,6 +245,14 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle → Islam ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural (form IV) active participle → Islam ; اسم منصوب`
   - Sumber: [QAC 7:126:16](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A126%3A16%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/لا شريك له - 6-163#Teks ayat|Al-An'am 6:163]]
+  - Bentuk ayat: `الْمُسْلِمِينَ`
+  - Makna pada ayat: orang-orang yang menyerahkan diri
+  - Fungsi gramatikal: PN – genitive masculine plural (form IV) active participle → Islam ; اسم علم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `PN – genitive masculine plural (form IV) active participle → Islam ; اسم علم مجرور`
+  - Sumber: [QAC 6:163:8](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A163%3A8%29)
 
 ## Pertanyaan terbuka
 

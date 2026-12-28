@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "kerendahan diri"
 occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/واذكر ربك في - 7-205#Teks ayat|Al-A'raf 7:205]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ادعوا ربكم تضرعا - 7-55#Teks ayat|Al-A'raf 7:55]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite (form V) verbal noun ; اسم منصوب`
   - Sumber: [QAC 7:205:5](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A205%3A5%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ادعوا ربكم تضرعا - 7-55#Teks ayat|Al-A'raf 7:55]]
+  - Bentuk ayat: `تَضَرُّعًا`
+  - Makna pada ayat: merendahkan diri
+  - Fungsi gramatikal: N – accusative masculine indefinite (form V) verbal noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite (form V) verbal noun ; اسم منصوب`
+  - Sumber: [QAC 7:55:3](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A55%3A3%29)
 
 ## Pertanyaan terbuka
 

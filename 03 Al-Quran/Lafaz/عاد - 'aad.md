@@ -23,6 +23,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/وتلك عاد جحدوا - 11-59#Teks ayat|Hud 11:59]]"
   - "[[03 Al-Quran/Ayat/011 Hud/وأتبعوا في هذه - 11-60#Teks ayat|Hud 11:60]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/ألم يأتهم نبأ - 9-70#Teks ayat|At-Tawbah 9:70]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإلى عاد أخاهم - 7-65#Teks ayat|Al-A'raf 7:65]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/واذكروا إذ جعلكم - 7-74#Teks ayat|Al-A'raf 7:74]]"
 cssclasses:
   - arabic-note
 ---
@@ -207,6 +209,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – genitive indefinite proper noun → Aad ; الواو عاطفة ; اسم علم مجرور`
   - Sumber: [QAC 9:70:9](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A70%3A9%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإلى عاد أخاهم - 7-65#Teks ayat|Al-A'raf 7:65]]
+  - Bentuk ayat: `عَادٍ`
+  - Makna pada ayat: kaum 'Ad
+  - Fungsi gramatikal: PN – genitive indefinite proper noun → Aad ; اسم علم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `PN – genitive indefinite proper noun → Aad ; اسم علم مجرور`
+  - Sumber: [QAC 7:65:2](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A65%3A2%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/واذكروا إذ جعلكم - 7-74#Teks ayat|Al-A'raf 7:74]]
+  - Bentuk ayat: `عَادٍ`
+  - Makna pada ayat: kaum 'Ad
+  - Fungsi gramatikal: PN – genitive indefinite proper noun → Aad ; اسم علم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `PN – genitive indefinite proper noun → Aad ; اسم علم مجرور`
+  - Sumber: [QAC 7:74:7](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A74%3A7%29)
 
 ## Pertanyaan terbuka
 

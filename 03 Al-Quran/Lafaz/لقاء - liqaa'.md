@@ -25,6 +25,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/وإذا تتلى عليهم - 10-15#Teks ayat|Yunus 10:15]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/ويوم يحشرهم كأن - 10-45#Teks ayat|Yunus 10:45]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/والذين كذبوا بآياتنا - 7-147#Teks ayat|Al-A'raf 7:147]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/يا معشر الجن والإنس - 6-130#Teks ayat|Al-An'am 6:130]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ثم آتينا موسى - 6-154#Teks ayat|Al-An'am 6:154]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/الذين اتخذوا دينهم - 7-51#Teks ayat|Al-A'raf 7:51]]"
 cssclasses:
   - arabic-note
 ---
@@ -212,6 +215,28 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine (form III) verbal noun ; الواو عاطفة ; اسم مجرور`
   - Sumber: [QAC 7:147:4](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A147%3A4%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/يا معشر الجن والإنس - 6-130#Teks ayat|Al-An'am 6:130]]
+  - Bentuk ayat: `لِقَاءَ`
+  - Makna pada ayat: pertemuan
+  - Fungsi gramatikal: N – accusative masculine (form III) verbal noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine (form III) verbal noun ; اسم منصوب`
+  - Sumber: [QAC 6:130:12](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A130%3A12%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ثم آتينا موسى - 6-154#Teks ayat|Al-An'am 6:154]]
+  - Bentuk ayat: `بِلِقَاءِ`
+  - Makna pada ayat: dengan perjumpaan
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine (form III) verbal noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine (form III) verbal noun ; جار ومجرور`
+  - Sumber: [QAC 6:154:15](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A154%3A15%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/الذين اتخذوا دينهم - 7-51#Teks ayat|Al-A'raf 7:51]]
+  - Bentuk ayat: `لِقَاءَ`
+  - Makna pada ayat: pertemuan
+  - Fungsi gramatikal: N – accusative masculine (form III) verbal noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine (form III) verbal noun ; اسم منصوب`
+  - Sumber: [QAC 7:51:13](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A51%3A13%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "Engkau belas kasihan"
 occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/قال رب إني - 11-47#Teks ayat|Hud 11:47]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قالا ربنا ظلمنا - 7-23#Teks ayat|Al-A'raf 7:23]]"
 cssclasses:
   - arabic-note
 ---
@@ -43,7 +44,18 @@ cssclasses:
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperfect verb, jussive mood ; PRON – 1st person singular object pronoun ; الواو عاطفة ; فعل مضارع مجزوم والياء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 11:47:16](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A47%3A16%29)
 
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قالا ربنا ظلمنا - 7-23#Teks ayat|Al-A'raf 7:23]]
+  - Bentuk ayat: `وَتَرْحَمْنَا`
+  - Makna pada ayat: dan Engkau memberi rahmat
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person feminine singular imperfect verb, jussive mood ; PRON – 1st person plural object pronoun ; الواو عاطفة ; فعل مضارع مجزوم و«نا» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person feminine singular imperfect verb, jussive mood ; PRON – 1st person plural object pronoun ; الواو عاطفة ; فعل مضارع مجزوم و«نا» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 7:23:9](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A23%3A9%29)
+
 ## Pertanyaan terbuka
+
+- QAC menandai `وَتَرْحَمْنَا` (7:23:9) sebagai orang ketiga feminin, sedangkan gloss dan terjemahan Kemenag memaknainya orang kedua. Perlu dibandingkan dengan rujukan i‘rab.
 
 ## Tautan
 

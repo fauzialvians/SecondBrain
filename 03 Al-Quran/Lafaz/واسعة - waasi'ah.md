@@ -7,6 +7,7 @@ meaning: "luas"
 occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/قل يا عباد الذين - 39-10#Teks ayat|Az-Zumar 39:10]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/يا عبادي الذين آمنوا - 29-56#Teks ayat|Al-Ankabut 29:56]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/فإن كذبوك فقل - 6-147#Teks ayat|Al-An'am 6:147]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative feminine indefinite active participle ; اسم مرفوع`
   - Sumber: [QAC 29:56:6](https://corpus.quran.com/wordmorphology.jsp?location=%2829%3A56%3A6%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/فإن كذبوك فقل - 6-147#Teks ayat|Al-An'am 6:147]]
+  - Bentuk ayat: `وَاسِعَةٍ`
+  - Makna pada ayat: yang luas
+  - Fungsi gramatikal: ADJ – genitive feminine indefinite active participle ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive feminine indefinite active participle ; صفة مجرورة`
+  - Sumber: [QAC 6:147:7](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A147%3A7%29)
 
 ## Pertanyaan terbuka
 

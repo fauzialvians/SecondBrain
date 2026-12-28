@@ -11,6 +11,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/قالوا يا صالح قد - 11-62#Teks ayat|Hud 11:62]]"
   - "[[03 Al-Quran/Ayat/011 Hud/فلما جاء أمرنا - 11-66#Teks ayat|Hud 11:66]]"
   - "[[03 Al-Quran/Ayat/011 Hud/ويا قوم لا يجرمنكم - 11-89#Teks ayat|Hud 11:89]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإلى ثمود أخاهم - 7-73#Teks ayat|Al-A'raf 7:73]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال الملأ الذين - 7-75#Teks ayat|Al-A'raf 7:75]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فعقروا الناقة وعتوا - 7-77#Teks ayat|Al-A'raf 7:77]]"
 cssclasses:
   - arabic-note
 ---
@@ -86,6 +89,30 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `PN – genitive proper noun → Salih ; اسم علم مجرور`
   - Sumber: [QAC 11:89:17](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A89%3A17%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإلى ثمود أخاهم - 7-73#Teks ayat|Al-A'raf 7:73]]
+  - Bentuk ayat: `صَالِحًا ۗ`
+  - Makna pada ayat: saleh
+  - Fungsi gramatikal: PN – accusative proper noun → Salih ; اسم علم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `PN – accusative proper noun → Salih ; اسم علم منصوب`
+  - Sumber: [QAC 7:73:4](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A73%3A4%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قال الملأ الذين - 7-75#Teks ayat|Al-A'raf 7:75]]
+  - Bentuk ayat: `صَالِحًا`
+  - Makna pada ayat: Saleh
+  - Fungsi gramatikal: PN – accusative proper noun → Salih ; اسم علم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `PN – accusative proper noun → Salih ; اسم علم منصوب`
+  - Sumber: [QAC 7:75:14](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A75%3A14%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فعقروا الناقة وعتوا - 7-77#Teks ayat|Al-A'raf 7:77]]
+  - Bentuk ayat: `يَا صَالِحُ`
+  - Makna pada ayat: Hai shaleh
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; PN – accusative proper noun → Salih ; أداة نداء ; اسم علم منصوب
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; PN – accusative proper noun → Salih ; أداة نداء ; اسم علم منصوب`
+  - Sumber: [QAC 7:77:8](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A77%3A8%29)
 
 ## Pertanyaan terbuka
 

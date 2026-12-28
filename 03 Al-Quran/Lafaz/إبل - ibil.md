@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "unta"
 occurrences:
   - "[[03 Al-Quran/Ayat/088 Al-Ghashiyah/أفلا ينظرون إلى - 88-17#Teks ayat|Al-Ghashiyah 88:17]]"
+  - "[[03 Al-Quran/Ayat/006 Al-An'am/ومن الإبل اثنين - 6-144#Teks ayat|Al-An'am 6:144]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun → Camel ; اسم مجرور`
   - Sumber: [QAC 88:17:4](https://corpus.quran.com/wordmorphology.jsp?location=%2888%3A17%3A4%29)
+
+- [[03 Al-Quran/Ayat/006 Al-An'am/ومن الإبل اثنين - 6-144#Teks ayat|Al-An'am 6:144]]
+  - Bentuk ayat: `الْإِبِلِ`
+  - Makna pada ayat: unta
+  - Fungsi gramatikal: N – genitive masculine noun → Camel ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun → Camel ; اسم مجرور`
+  - Sumber: [QAC 6:144:2](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A144%3A2%29)
 
 ## Pertanyaan terbuka
 
