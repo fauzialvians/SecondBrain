@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "marah"
 occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/فرجع موسى إلى - 20-86#Teks ayat|Taha 20:86]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولما رجع موسى - 7-150#Teks ayat|Al-A'raf 7:150]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 20:86:5](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A86%3A5%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولما رجع موسى - 7-150#Teks ayat|Al-A'raf 7:150]]
+  - Bentuk ayat: `غَضْبَانَ`
+  - Makna pada ayat: dalam keadaan marah
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 7:150:6](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A150%3A6%29)
 
 ## Pertanyaan terbuka
 

@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/فاستجبنا له فكشفنا - 21-84#Teks ayat|Al-Anbiya 21:84]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/وإذا مس الإنسان - 10-12#Teks ayat|Yunus 10:12]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/فلولا كانت قرية - 10-98#Teks ayat|Yunus 10:98]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فلما كشفنا عنهم - 7-135#Teks ayat|Al-A'raf 7:135]]"
 cssclasses:
   - arabic-note
 ---
@@ -85,6 +86,14 @@ cssclasses:
   - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 10:98:12](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A98%3A12%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فلما كشفنا عنهم - 7-135#Teks ayat|Al-A'raf 7:135]]
+  - Bentuk ayat: `كَشَفْنَا`
+  - Makna pada ayat: Kami hilangkan
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 7:135:2](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A135%3A2%29)
 
 ## Pertanyaan terbuka
 

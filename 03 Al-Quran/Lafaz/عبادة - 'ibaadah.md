@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/019 Maryam/رب السماوات والأرض - 19-65#Teks ayat|Maryam 19:65]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/كلا سيكفرون بعبادتهم - 19-82#Teks ayat|Maryam 19:82]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/فكفى بالله شهيدا - 10-29#Teks ayat|Yunus 10:29]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/إن الذين عند - 7-206#Teks ayat|Al-A'raf 7:206]]"
 cssclasses:
   - arabic-note
 ---
@@ -101,6 +102,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive feminine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 10:29:9](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A29%3A9%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/إن الذين عند - 7-206#Teks ayat|Al-A'raf 7:206]]
+  - Bentuk ayat: `عِبَادَتِهِ`
+  - Makna pada ayat: beribadah kepadaNya
+  - Fungsi gramatikal: N – genitive feminine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 7:206:8](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A206%3A8%29)
 
 ## Pertanyaan terbuka
 

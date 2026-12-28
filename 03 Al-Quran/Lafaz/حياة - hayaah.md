@@ -59,6 +59,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/فلولا كانت قرية - 10-98#Teks ayat|Yunus 10:98]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-38#Teks ayat|At-Tawbah 9:38]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/فلا تعجبك أموالهم - 9-55#Teks ayat|At-Tawbah 9:55]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/إن الذين اتخذوا - 7-152#Teks ayat|Al-A'raf 7:152]]"
 cssclasses:
   - arabic-note
 ---
@@ -547,6 +548,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
   - Sumber: [QAC 9:55:12](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A55%3A12%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/إن الذين اتخذوا - 7-152#Teks ayat|Al-A'raf 7:152]]
+  - Bentuk ayat: `الْحَيَاةِ`
+  - Makna pada ayat: kehidupan
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 7:152:11](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A152%3A11%29)
 
 ## Pertanyaan terbuka
 

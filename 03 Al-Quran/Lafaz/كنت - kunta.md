@@ -31,6 +31,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/نحن نقص عليك - 12-3#Teks ayat|Yusuf 12:3]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/آلآن وقد عصيت - 10-91#Teks ayat|Yunus 10:91]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/فإن كنت في - 10-94#Teks ayat|Yunus 10:94]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال إن كنت - 7-106#Teks ayat|Al-A'raf 7:106]]"
 cssclasses:
   - arabic-note
 ---
@@ -273,6 +274,22 @@ cssclasses:
   - Imbuhan: `تَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع اسم «كان»`
   - Sumber: [QAC 10:94:2](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A94%3A2%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قال إن كنت - 7-106#Teks ayat|Al-A'raf 7:106]]
+  - Bentuk ayat: `كُنتَ`
+  - Makna pada ayat: kamu adalah
+  - Fungsi gramatikal: V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع اسم «كان»
+  - Imbuhan: `تَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 7:106:3](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A106%3A3%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قال إن كنت - 7-106#Teks ayat|Al-A'raf 7:106]]
+  - Bentuk ayat: `كُنتَ`
+  - Makna pada ayat: kamu adalah
+  - Fungsi gramatikal: V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع اسم «كان»
+  - Imbuhan: `تَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 7:106:9](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A106%3A9%29)
 
 ## Pertanyaan terbuka
 

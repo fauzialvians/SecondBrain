@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وأيوب إذ نادى - 21-83#Teks ayat|Al-Anbiya 21:83]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/قال هل آمنكم - 12-64#Teks ayat|Yusuf 12:64]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/قال لا تثريب - 12-92#Teks ayat|Yusuf 12:92]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال رب اغفر - 7-151#Teks ayat|Al-A'raf 7:151]]"
 cssclasses:
   - arabic-note
 ---
@@ -55,6 +56,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
   - Sumber: [QAC 12:92:10](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A92%3A10%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قال رب اغفر - 7-151#Teks ayat|Al-A'raf 7:151]]
+  - Bentuk ayat: `أَرْحَمُ`
+  - Makna pada ayat: Maha Penyayang
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 7:151:10](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A151%3A10%29)
 
 ## Pertanyaan terbuka
 

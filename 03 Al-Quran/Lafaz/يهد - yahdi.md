@@ -11,6 +11,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/أفلم يهد لهم - 20-128#Teks ayat|Taha 20:128]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/ومن يهد الله - 17-97#Teks ayat|Al-Isra 17:97]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وترى الشمس إذا - 18-17#Teks ayat|Al-Kahf 18:17]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/أولم يهد للذين - 7-100#Teks ayat|Al-A'raf 7:100]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/من يهد الله - 7-178#Teks ayat|Al-A'raf 7:178]]"
 cssclasses:
   - arabic-note
 ---
@@ -80,6 +82,20 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
   - Sumber: [QAC 18:17:24](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A17%3A24%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/أولم يهد للذين - 7-100#Teks ayat|Al-A'raf 7:100]]
+  - Bentuk ayat: `يَهْدِ`
+  - Makna pada ayat: Dia memberi petunjuk
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 7:100:2](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A100%3A2%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/من يهد الله - 7-178#Teks ayat|Al-A'raf 7:178]]
+  - Bentuk ayat: `يَهْدِ`
+  - Makna pada ayat: memberi petunjuk
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 7:178:2](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A178%3A2%29)
 
 ## Pertanyaan terbuka
 

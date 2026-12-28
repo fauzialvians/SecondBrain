@@ -51,6 +51,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/لقد كان في - 12-111#Teks ayat|Yusuf 12:111]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/يا أيها الناس قد - 10-57#Teks ayat|Yunus 10:57]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/هو الذي أرسل - 9-33#Teks ayat|At-Tawbah 9:33]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولما سكت عن - 7-154#Teks ayat|Al-A'raf 7:154]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإن تدعوهم إلى - 7-193#Teks ayat|Al-A'raf 7:193]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإن تدعوهم إلى - 7-198#Teks ayat|Al-A'raf 7:198]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإذا لم تأتهم - 7-203#Teks ayat|Al-A'raf 7:203]]"
 cssclasses:
   - arabic-note
 ---
@@ -464,6 +468,39 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
   - Sumber: [QAC 9:33:5](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A33%3A5%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولما سكت عن - 7-154#Teks ayat|Al-A'raf 7:154]]
+  - Bentuk ayat: `هُدًى`
+  - Makna pada ayat: petunjuk
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 7:154:10](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A154%3A10%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإن تدعوهم إلى - 7-193#Teks ayat|Al-A'raf 7:193]]
+  - Bentuk ayat: `الْهُدَىٰ`
+  - Makna pada ayat: petunjuk
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 7:193:4](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A193%3A4%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإن تدعوهم إلى - 7-198#Teks ayat|Al-A'raf 7:198]]
+  - Bentuk ayat: `الْهُدَىٰ`
+  - Makna pada ayat: petunjuk
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 7:198:4](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A198%3A4%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإذا لم تأتهم - 7-203#Teks ayat|Al-A'raf 7:203]]
+  - Bentuk ayat: `وَهُدًى`
+  - Makna pada ayat: dan petunjuk
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine indefinite noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine indefinite noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 7:203:20](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A203%3A20%29)
 
 ## Pertanyaan terbuka
 

@@ -21,6 +21,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/إلا الذين عاهدتم - 9-4#Teks ayat|At-Tawbah 9:4]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/كيف يكون للمشركين - 9-7#Teks ayat|At-Tawbah 9:7]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/وإن نكثوا أيمانهم - 9-12#Teks ayat|At-Tawbah 9:12]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وما وجدنا لأكثرهم - 7-102#Teks ayat|Al-A'raf 7:102]]"
 cssclasses:
   - arabic-note
 ---
@@ -188,6 +189,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 9:12:6](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A12%3A6%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وما وجدنا لأكثرهم - 7-102#Teks ayat|Al-A'raf 7:102]]
+  - Bentuk ayat: `عَهْدٍ ۖ`
+  - Makna pada ayat: janji
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 7:102:5](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A102%3A5%29)
 
 ## Pertanyaan terbuka
 

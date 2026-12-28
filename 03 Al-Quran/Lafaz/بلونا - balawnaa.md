@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "Kami telah menguji"
 occurrences:
   - "[[03 Al-Quran/Ayat/068 Al-Qalam/إنا بلوناهم كما - 68-17#Teks ayat|Al-Qalam 68:17]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وقطعناهم في الأرض - 7-168#Teks ayat|Al-A'raf 7:168]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,15 @@ cssclasses:
   - Imbuhan: `نَآ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 68:17:4](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A17%3A4%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وقطعناهم في الأرض - 7-168#Teks ayat|Al-A'raf 7:168]]
+  - Bentuk ayat: `وَبَلَوْنَاهُم`
+  - Makna pada ayat: dan Kami coba mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person plural perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 7:168:10](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A168%3A10%29)
 
 ## Pertanyaan terbuka
 

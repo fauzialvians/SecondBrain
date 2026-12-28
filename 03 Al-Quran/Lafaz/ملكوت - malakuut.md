@@ -3,10 +3,11 @@ type: quran-lexeme
 lemma: "مَلَكُوت"
 root: "[[03 Al-Quran/Akar Kata/Referensi/ملك|ملك]]"
 part_of_speech: "isim (QAC POS N)"
-meaning: "kekuasaan"
+meaning: "kekuasaan; kerajaan"
 occurrences:
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/فسبحان الذي بيده - 36-83#Teks ayat|Ya-Sin 36:83]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/قل من بيده - 23-88#Teks ayat|Al-Mu'minun 23:88]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/أولم ينظروا في - 7-185#Teks ayat|Al-A'raf 7:185]]"
 cssclasses:
   - arabic-note
 ---
@@ -17,7 +18,7 @@ cssclasses:
 > **Lafaz:** مَلَكُوت
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/ملك|ملك]]
 > **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
-> **Arti ringkas:** kekuasaan
+> **Arti ringkas:** kekuasaan; kerajaan
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -47,6 +48,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 23:88:4](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A88%3A4%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/أولم ينظروا في - 7-185#Teks ayat|Al-A'raf 7:185]]
+  - Bentuk ayat: `مَلَكُوتِ`
+  - Makna pada ayat: kerajaan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 7:185:4](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A185%3A4%29)
 
 ## Pertanyaan terbuka
 

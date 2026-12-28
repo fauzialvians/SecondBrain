@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "perlihatkanlah"
 occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/وقال الذين كفروا - 41-29#Teks ayat|Fussilat 41:29]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولما جاء موسى - 7-143#Teks ayat|Al-A'raf 7:143]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 2nd person masculine singular (form IV) imperative verb ; PRON – 1st person plural object pronoun ; فعل أمر و«نا» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 41:29:5](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A29%3A5%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولما جاء موسى - 7-143#Teks ayat|Al-A'raf 7:143]]
+  - Bentuk ayat: `أَرِنِي`
+  - Makna pada ayat: tampakkanlah kepadaku (Kemenag; gloss Quran.com pada token ini tidak sesuai)
+  - Fungsi gramatikal: V – 2nd person masculine singular (form IV) imperative verb ; PRON – 1st person singular object pronoun ; فعل أمر والياء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نِي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 2nd person masculine singular (form IV) imperative verb ; PRON – 1st person singular object pronoun ; فعل أمر والياء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 7:143:9](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A143%3A9%29)
 
 ## Pertanyaan terbuka
 

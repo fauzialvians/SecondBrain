@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ثم كلي من - 16-69#Teks ayat|An-Nahl 16:69]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/وهو الذي مد - 13-3#Teks ayat|Ar-Ra'd 13:3]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/إنما مثل الحياة - 10-24#Teks ayat|Yunus 10:24]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولو شئنا لرفعناه - 7-176#Teks ayat|Al-A'raf 7:176]]"
 cssclasses:
   - arabic-note
 ---
@@ -113,6 +114,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form V) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 10:24:43](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A24%3A43%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولو شئنا لرفعناه - 7-176#Teks ayat|Al-A'raf 7:176]]
+  - Bentuk ayat: `يَتَفَكَّرُونَ`
+  - Makna pada ayat: mereka berfikir
+  - Fungsi gramatikal: V – 3rd person masculine plural (form V) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form V) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 7:176:30](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A176%3A30%29)
 
 ## Pertanyaan terbuka
 

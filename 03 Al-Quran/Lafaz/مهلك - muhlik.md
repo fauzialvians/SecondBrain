@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "yang membinasakan"
 occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وما كان ربك - 28-59#Teks ayat|Al-Qasas 28:59]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإذ قالت أمة - 7-164#Teks ayat|Al-A'raf 7:164]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,15 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine (form IV) active participle ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine (form IV) active participle ; اسم منصوب`
   - Sumber: [QAC 28:59:4](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A59%3A4%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإذ قالت أمة - 7-164#Teks ayat|Al-A'raf 7:164]]
+  - Bentuk ayat: `مُهْلِكُهُمْ`
+  - Makna pada ayat: membinasakan mereka
+  - Fungsi gramatikal: N – nominative masculine (form IV) active participle ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine (form IV) active participle ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 7:164:9](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A164%3A9%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,7 @@ meaning: "firman"
 occurrences:
   - "[[03 Al-Quran/Ayat/048 Al-Fath/سيقول المخلفون إذا - 48-15#Teks ayat|Al-Fath 48:15]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/وإن أحد من - 9-6#Teks ayat|At-Tawbah 9:6]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال يا موسى إني - 7-144#Teks ayat|Al-A'raf 7:144]]"
 cssclasses:
   - arabic-note
 ---
@@ -47,6 +48,15 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 9:6:9](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A6%3A9%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قال يا موسى إني - 7-144#Teks ayat|Al-A'raf 7:144]]
+  - Bentuk ayat: `وَبِكَلَامِي`
+  - Makna pada ayat: dan perkataanKu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; P – prefixed preposition bi ; N – genitive masculine noun ; PRON – 1st person singular possessive pronoun ; الواو عاطفة ; جار ومجرور والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `بِ` (huruf jar prefiks), `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – prefixed preposition bi ; N – genitive masculine noun ; PRON – 1st person singular possessive pronoun ; الواو عاطفة ; جار ومجرور والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 7:144:8](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A144%3A8%29)
 
 ## Pertanyaan terbuka
 

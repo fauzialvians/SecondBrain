@@ -28,6 +28,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وتحسبهم أيقاظا وهم - 18-18#Teks ayat|Al-Kahf 18:18]]"
   - "[[03 Al-Quran/Ayat/011 Hud/ألا إنهم يثنون - 11-5#Teks ayat|Hud 11:5]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/إذ يريكهم الله - 8-43#Teks ayat|Al-Anfal 8:43]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/يسألونك عن الأنفال - 8-1#Teks ayat|Al-Anfal 8:1]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/وإذ يعدكم الله - 8-7#Teks ayat|Al-Anfal 8:7]]"
 cssclasses:
   - arabic-note
 ---
@@ -243,6 +245,20 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine singular noun ; جار ومجرور`
   - Sumber: [QAC 8:43:19](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A43%3A19%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/يسألونك عن الأنفال - 8-1#Teks ayat|Al-Anfal 8:1]]
+  - Bentuk ayat: `ذَاتَ`
+  - Makna pada ayat: perhubungan
+  - Fungsi gramatikal: N – accusative feminine singular noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine singular noun ; اسم منصوب`
+  - Sumber: [QAC 8:1:11](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A1%3A11%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/وإذ يعدكم الله - 8-7#Teks ayat|Al-Anfal 8:7]]
+  - Bentuk ayat: `ذَاتِ`
+  - Makna pada ayat: mempunyai
+  - Fungsi gramatikal: N – genitive feminine singular noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive feminine singular noun ; اسم مجرور`
+  - Sumber: [QAC 8:7:11](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A7%3A11%29)
 
 ## Pertanyaan terbuka
 

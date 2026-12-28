@@ -26,6 +26,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/فاستجاب له ربه - 12-34#Teks ayat|Yusuf 12:34]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/وقال الملك ائتوني - 12-50#Teks ayat|Yusuf 12:50]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/ذلك ليعلم أني - 12-52#Teks ayat|Yusuf 12:52]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وأملي لهم إن - 7-183#Teks ayat|Al-A'raf 7:183]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/ذلكم وأن الله - 8-18#Teks ayat|Al-Anfal 8:18]]"
 cssclasses:
   - arabic-note
 ---
@@ -233,6 +235,22 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 12:52:11](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A52%3A11%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وأملي لهم إن - 7-183#Teks ayat|Al-A'raf 7:183]]
+  - Bentuk ayat: `كَيْدِي`
+  - Makna pada ayat: rencanaKu
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم منصوب والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم منصوب والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 7:183:4](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A183%3A4%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/ذلكم وأن الله - 8-18#Teks ayat|Al-Anfal 8:18]]
+  - Bentuk ayat: `كَيْدِ`
+  - Makna pada ayat: tipu daya
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 8:18:5](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A18%3A5%29)
 
 ## Pertanyaan terbuka
 

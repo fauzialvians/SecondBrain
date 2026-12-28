@@ -1,0 +1,49 @@
+---
+type: quran-lexeme
+lemma: "بَأْسَاء"
+root: "[[03 Al-Quran/Akar Kata/Referensi/بأس|بأس]]"
+part_of_speech: "isim (QAC POS N)"
+meaning: "kesempitan"
+occurrences:
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وما أرسلنا في - 7-94#Teks ayat|Al-A'raf 7:94]]"
+cssclasses:
+  - arabic-note
+---
+
+# بَأْسَاء — ba'saa'
+
+> [!lafaz] Ringkasan lafaz
+> **Lafaz:** بَأْسَاء
+> **Akar:** [[03 Al-Quran/Akar Kata/Referensi/بأس|بأس]]
+> **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
+> **Arti ringkas:** kesempitan
+> **Bentuk pada ayat:** lihat kemunculan di bawah
+
+## Identitas lafaz
+
+**Lafaz:** بَأْسَاء  
+**Transliterasi:** ba'saa'  
+**Akar:** [[03 Al-Quran/Akar Kata/Referensi/بأس|بأس]]  
+
+## Analisis bersumber
+
+- Bentuk canonical disusun dari token Quran.com dan segmentasi QAC; imbuhan non-inti dicatat pada setiap kemunculan.
+- Arti ringkas berangkat dari gloss Indonesia Quran.com, tanpa makna imbuhan menurut segmentasi QAC.
+- Morfologi dan fungsi mengikuti uraian QAC per lokasi kata.
+
+## Kemunculan dalam ayat
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وما أرسلنا في - 7-94#Teks ayat|Al-A'raf 7:94]]
+  - Bentuk ayat: `بِالْبَأْسَاءِ`
+  - Makna pada ayat: dengan kesempitan
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine noun ; جار ومجرور`
+  - Sumber: [QAC 7:94:10](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A94%3A10%29)
+
+## Pertanyaan terbuka
+
+## Tautan
+
+- Akar: [[03 Al-Quran/Akar Kata/Referensi/بأس|بأس]]
+- Pusat: [[03 Al-Quran/00 Pusat Al-Quran]]

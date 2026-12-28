@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/058 Al-Mujadila/يوم يبعثهم الله - 58-18#Teks ayat|Al-Mujadila 58:18]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وأن الساعة آتية - 22-7#Teks ayat|Al-Hajj 22:7]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وأقسموا بالله جهد - 16-38#Teks ayat|An-Nahl 16:38]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإذ تأذن ربك - 7-167#Teks ayat|Al-A'raf 7:167]]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +69,15 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 16:38:6](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A38%3A6%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإذ تأذن ربك - 7-167#Teks ayat|Al-A'raf 7:167]]
+  - Bentuk ayat: `لَيَبْعَثَنَّ`
+  - Makna pada ayat: sungguh Dia akan mengirim
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; V – 3rd person masculine singular imperfect verb ; EMPH – emphatic suffix nūn ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد
+  - Imbuhan: `لَ` (penanda taukid), `نَّ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 3rd person masculine singular imperfect verb ; EMPH – emphatic suffix nūn ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد`
+  - Sumber: [QAC 7:167:4](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A167%3A4%29)
 
 ## Pertanyaan terbuka
 

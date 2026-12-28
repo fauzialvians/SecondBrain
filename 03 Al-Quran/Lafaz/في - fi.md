@@ -1001,6 +1001,45 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/فرح المخلفون بمقعدهم - 9-81#Teks ayat|At-Tawbah 9:81]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/ولا تعجبك أموالهم - 9-85#Teks ayat|At-Tawbah 9:85]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/أعد الله لهم - 9-89#Teks ayat|At-Tawbah 9:89]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال الملأ الذين - 7-88#Teks ayat|Al-A'raf 7:88]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قد افترينا على - 7-89#Teks ayat|Al-A'raf 7:89]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فأخذتهم الرجفة فأصبحوا - 7-91#Teks ayat|Al-A'raf 7:91]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/الذين كذبوا شعيبا - 7-92#Teks ayat|Al-A'raf 7:92]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وما أرسلنا في - 7-94#Teks ayat|Al-A'raf 7:94]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قالوا أرجه وأخاه - 7-111#Teks ayat|Al-A'raf 7:111]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال فرعون آمنتم - 7-123#Teks ayat|Al-A'raf 7:123]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وقال الملأ من - 7-127#Teks ayat|Al-A'raf 7:127]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قالوا أوذينا من - 7-129#Teks ayat|Al-A'raf 7:129]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فانتقمنا منهم فأغرقناهم - 7-136#Teks ayat|Al-A'raf 7:136]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وأورثنا القوم الذين - 7-137#Teks ayat|Al-A'raf 7:137]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/إن هؤلاء متبر - 7-139#Teks ayat|Al-A'raf 7:139]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإذ أنجيناكم من - 7-141#Teks ayat|Al-A'raf 7:141]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وواعدنا موسى ثلاثين - 7-142#Teks ayat|Al-A'raf 7:142]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وكتبنا له في - 7-145#Teks ayat|Al-A'raf 7:145]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/سأصرف عن آياتي - 7-146#Teks ayat|Al-A'raf 7:146]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولما سقط في - 7-149#Teks ayat|Al-A'raf 7:149]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال رب اغفر - 7-151#Teks ayat|Al-A'raf 7:151]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/إن الذين اتخذوا - 7-152#Teks ayat|Al-A'raf 7:152]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولما سكت عن - 7-154#Teks ayat|Al-A'raf 7:154]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/واكتب لنا في - 7-156#Teks ayat|Al-A'raf 7:156]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/الذين يتبعون الرسول - 7-157#Teks ayat|Al-A'raf 7:157]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/واسألهم عن القرية - 7-163#Teks ayat|Al-A'raf 7:163]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وقطعناهم في الأرض - 7-168#Teks ayat|Al-A'raf 7:168]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فخلف من بعدهم - 7-169#Teks ayat|Al-A'raf 7:169]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإذ نتقنا الجبل - 7-171#Teks ayat|Al-A'raf 7:171]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولله الأسماء الحسنى - 7-180#Teks ayat|Al-A'raf 7:180]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/أولم ينظروا في - 7-185#Teks ayat|Al-A'raf 7:185]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/من يضلل الله - 7-186#Teks ayat|Al-A'raf 7:186]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/يسألونك عن الساعة - 7-187#Teks ayat|Al-A'raf 7:187]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فلما آتاهما صالحا - 7-190#Teks ayat|Al-A'raf 7:190]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإخوانهم يمدونهم في - 7-202#Teks ayat|Al-A'raf 7:202]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/واذكر ربك في - 7-205#Teks ayat|Al-A'raf 7:205]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/يجادلونك في الحق - 8-6#Teks ayat|Al-Anfal 8:6]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/إذ يوحي ربك - 8-12#Teks ayat|Al-Anfal 8:12]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/ولو علم الله - 8-23#Teks ayat|Al-Anfal 8:23]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/واذكروا إذ أنتم - 8-26#Teks ayat|Al-Anfal 8:26]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/وما كان الله - 8-33#Teks ayat|Al-Anfal 8:33]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/ليميز الله الخبيث - 8-37#Teks ayat|Al-Anfal 8:37]]"
 cssclasses:
   - arabic-note
 ---
@@ -10173,6 +10212,312 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور`
   - Sumber: [QAC 9:89:10](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A89%3A10%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قال الملأ الذين - 7-88#Teks ayat|Al-A'raf 7:88]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 7:88:16](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A88%3A16%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قد افترينا على - 7-89#Teks ayat|Al-A'raf 7:89]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 7:89:8](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A89%3A8%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قد افترينا على - 7-89#Teks ayat|Al-A'raf 7:89]]
+  - Bentuk ayat: `فِيهَا`
+  - Makna pada ayat: didalamnya/kepadanya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 7:89:20](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A89%3A20%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فأخذتهم الرجفة فأصبحوا - 7-91#Teks ayat|Al-A'raf 7:91]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 7:91:4](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A91%3A4%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/الذين كذبوا شعيبا - 7-92#Teks ayat|Al-A'raf 7:92]]
+  - Bentuk ayat: `فِيهَا ۚ`
+  - Makna pada ayat: di dalamnya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 7:92:7](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A92%3A7%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وما أرسلنا في - 7-94#Teks ayat|Al-A'raf 7:94]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 7:94:3](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A94%3A3%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قالوا أرجه وأخاه - 7-111#Teks ayat|Al-A'raf 7:111]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di/ke
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 7:111:5](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A111%3A5%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قال فرعون آمنتم - 7-123#Teks ayat|Al-A'raf 7:123]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 7:123:13](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A123%3A13%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وقال الملأ من - 7-127#Teks ayat|Al-A'raf 7:127]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 7:127:10](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A127%3A10%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قالوا أوذينا من - 7-129#Teks ayat|Al-A'raf 7:129]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 7:129:18](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A129%3A18%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فانتقمنا منهم فأغرقناهم - 7-136#Teks ayat|Al-A'raf 7:136]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 7:136:4](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A136%3A4%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وأورثنا القوم الذين - 7-137#Teks ayat|Al-A'raf 7:137]]
+  - Bentuk ayat: `فِيهَا ۖ`
+  - Makna pada ayat: padanya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 7:137:11](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A137%3A11%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/إن هؤلاء متبر - 7-139#Teks ayat|Al-A'raf 7:139]]
+  - Bentuk ayat: `فِيهِ`
+  - Makna pada ayat: didalamnya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 7:139:6](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A139%3A6%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإذ أنجيناكم من - 7-141#Teks ayat|Al-A'raf 7:141]]
+  - Bentuk ayat: `وَفِي`
+  - Makna pada ayat: dan pada
+  - Fungsi gramatikal: REM – prefixed resumption particle ; P – preposition ; الواو استئنافية ; حرف جر
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; P – preposition ; الواو استئنافية ; حرف جر`
+  - Sumber: [QAC 7:141:13](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A141%3A13%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وواعدنا موسى ثلاثين - 7-142#Teks ayat|Al-A'raf 7:142]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 7:142:17](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A142%3A17%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وكتبنا له في - 7-145#Teks ayat|Al-A'raf 7:145]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 7:145:3](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A145%3A3%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/سأصرف عن آياتي - 7-146#Teks ayat|Al-A'raf 7:146]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 7:146:6](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A146%3A6%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولما سقط في - 7-149#Teks ayat|Al-A'raf 7:149]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 7:149:3](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A149%3A3%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قال رب اغفر - 7-151#Teks ayat|Al-A'raf 7:151]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 7:151:7](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A151%3A7%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/إن الذين اتخذوا - 7-152#Teks ayat|Al-A'raf 7:152]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 7:152:10](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A152%3A10%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولما سكت عن - 7-154#Teks ayat|Al-A'raf 7:154]]
+  - Bentuk ayat: `وَفِي`
+  - Makna pada ayat: dan dalam
+  - Fungsi gramatikal: CIRC – prefixed circumstantial particle ; P – preposition ; الواو حالية ; حرف جر
+  - Imbuhan: `وَ` (segmen QAC CIRC)
+  - Morfologi QAC: `CIRC – prefixed circumstantial particle ; P – preposition ; الواو حالية ; حرف جر`
+  - Sumber: [QAC 7:154:8](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A154%3A8%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/واكتب لنا في - 7-156#Teks ayat|Al-A'raf 7:156]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 7:156:3](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A156%3A3%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/واكتب لنا في - 7-156#Teks ayat|Al-A'raf 7:156]]
+  - Bentuk ayat: `وَفِي`
+  - Makna pada ayat: dan di
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; P – preposition ; الواو عاطفة ; حرف جر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – preposition ; الواو عاطفة ; حرف جر`
+  - Sumber: [QAC 7:156:7](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A156%3A7%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/الذين يتبعون الرسول - 7-157#Teks ayat|Al-A'raf 7:157]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 7:157:10](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A157%3A10%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/واسألهم عن القرية - 7-163#Teks ayat|Al-A'raf 7:163]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: pada
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 7:163:10](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A163%3A10%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وقطعناهم في الأرض - 7-168#Teks ayat|Al-A'raf 7:168]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 7:168:2](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A168%3A2%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فخلف من بعدهم - 7-169#Teks ayat|Al-A'raf 7:169]]
+  - Bentuk ayat: `فِيهِ ۗ`
+  - Makna pada ayat: didalamnya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 7:169:33](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A169%3A33%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإذ نتقنا الجبل - 7-171#Teks ayat|Al-A'raf 7:171]]
+  - Bentuk ayat: `فِيهِ`
+  - Makna pada ayat: didalamnya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 7:171:17](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A171%3A17%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولله الأسماء الحسنى - 7-180#Teks ayat|Al-A'raf 7:180]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam/tentang
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 7:180:9](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A180%3A9%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/أولم ينظروا في - 7-185#Teks ayat|Al-A'raf 7:185]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 7:185:3](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A185%3A3%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/من يضلل الله - 7-186#Teks ayat|Al-A'raf 7:186]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 7:186:8](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A186%3A8%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/يسألونك عن الساعة - 7-187#Teks ayat|Al-A'raf 7:187]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 7:187:17](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A187%3A17%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فلما آتاهما صالحا - 7-190#Teks ayat|Al-A'raf 7:190]]
+  - Bentuk ayat: `فِيمَا`
+  - Makna pada ayat: terhadap apa
+  - Fungsi gramatikal: P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول
+  - Morfologi QAC: `P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول`
+  - Sumber: [QAC 7:190:7](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A190%3A7%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإخوانهم يمدونهم في - 7-202#Teks ayat|Al-A'raf 7:202]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 7:202:3](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A202%3A3%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/واذكر ربك في - 7-205#Teks ayat|Al-A'raf 7:205]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 7:205:3](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A205%3A3%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/يجادلونك في الحق - 8-6#Teks ayat|Al-Anfal 8:6]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: tentang
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 8:6:2](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A6%3A2%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/إذ يوحي ربك - 8-12#Teks ayat|Al-Anfal 8:12]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 8:12:12](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A12%3A12%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/ولو علم الله - 8-23#Teks ayat|Al-Anfal 8:23]]
+  - Bentuk ayat: `فِيهِمْ`
+  - Makna pada ayat: pada mereka
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 8:23:4](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A23%3A4%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/واذكروا إذ أنتم - 8-26#Teks ayat|Al-Anfal 8:26]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 8:26:6](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A26%3A6%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/وما كان الله - 8-33#Teks ayat|Al-Anfal 8:33]]
+  - Bentuk ayat: `فِيهِمْ ۚ`
+  - Makna pada ayat: diantara mereka
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 8:33:6](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A33%3A6%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/ليميز الله الخبيث - 8-37#Teks ayat|Al-Anfal 8:37]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 8:37:14](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A37%3A14%29)
 
 ## Pertanyaan terbuka
 

@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/061 As-Saf/كبر مقتا عند - 61-3#Teks ayat|As-Saf 61:3]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/لتستووا على ظهوره - 43-13#Teks ayat|Az-Zukhruf 43:13]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ولا تقولوا لما - 16-116#Teks ayat|An-Nahl 16:116]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإذ أخذ ربك - 7-172#Teks ayat|Al-A'raf 7:172]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/أو تقولوا إنما - 7-173#Teks ayat|Al-A'raf 7:173]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +61,22 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 16:116:2](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A116%3A2%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإذ أخذ ربك - 7-172#Teks ayat|Al-A'raf 7:172]]
+  - Bentuk ayat: `تَقُولُوا`
+  - Makna pada ayat: kamu mengatakan
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 7:172:19](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A172%3A19%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/أو تقولوا إنما - 7-173#Teks ayat|Al-A'raf 7:173]]
+  - Bentuk ayat: `تَقُولُوا`
+  - Makna pada ayat: kamu mengatakan
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 7:173:2](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A173%3A2%29)
 
 ## Pertanyaan terbuka
 

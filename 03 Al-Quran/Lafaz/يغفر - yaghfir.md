@@ -15,6 +15,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يصلح لكم أعمالكم - 33-71#Teks ayat|Al-Ahzab 33:71]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/قال لا تثريب - 12-92#Teks ayat|Yusuf 12:92]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/يا أيها النبي قل - 8-70#Teks ayat|Al-Anfal 8:70]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولما سقط في - 7-149#Teks ayat|Al-A'raf 7:149]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/يا أيها الذين آمنوا - 8-29#Teks ayat|Al-Anfal 8:29]]"
 cssclasses:
   - arabic-note
 ---
@@ -116,6 +118,22 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb, jussive mood ; الواو عاطفة ; فعل مضارع مجزوم`
   - Sumber: [QAC 8:70:20](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A70%3A20%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولما سقط في - 7-149#Teks ayat|Al-A'raf 7:149]]
+  - Bentuk ayat: `وَيَغْفِرْ`
+  - Makna pada ayat: dan mengampuni
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb, jussive mood ; الواو عاطفة ; فعل مضارع مجزوم
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb, jussive mood ; الواو عاطفة ; فعل مضارع مجزوم`
+  - Sumber: [QAC 7:149:14](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A149%3A14%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/يا أيها الذين آمنوا - 8-29#Teks ayat|Al-Anfal 8:29]]
+  - Bentuk ayat: `وَيَغْفِرْ`
+  - Makna pada ayat: dan Dia mengampuni
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb, jussive mood ; الواو عاطفة ; فعل مضارع مجزوم
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb, jussive mood ; الواو عاطفة ; فعل مضارع مجزوم`
+  - Sumber: [QAC 8:29:13](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A29%3A13%29)
 
 ## Pertanyaan terbuka
 

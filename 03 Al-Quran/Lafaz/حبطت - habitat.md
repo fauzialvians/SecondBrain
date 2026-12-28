@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/أولئك الذين كفروا - 18-105#Teks ayat|Al-Kahf 18:105]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/ما كان للمشركين - 9-17#Teks ayat|At-Tawbah 9:17]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/كالذين من قبلكم - 9-69#Teks ayat|At-Tawbah 9:69]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/والذين كذبوا بآياتنا - 7-147#Teks ayat|Al-A'raf 7:147]]"
 cssclasses:
   - arabic-note
 ---
@@ -56,6 +57,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 9:69:25](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A69%3A25%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/والذين كذبوا بآياتنا - 7-147#Teks ayat|Al-A'raf 7:147]]
+  - Bentuk ayat: `حَبِطَتْ`
+  - Makna pada ayat: sia-sia
+  - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 7:147:6](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A147%3A6%29)
 
 ## Pertanyaan terbuka
 

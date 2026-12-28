@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ويستعجلونك بالعذاب ولن - 22-47#Teks ayat|Al-Hajj 22:47]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/يا أيها النبي حرض - 8-65#Teks ayat|Al-Anfal 8:65]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/الآن خفف الله - 8-66#Teks ayat|Al-Anfal 8:66]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/إذ تستغيثون ربكم - 8-9#Teks ayat|Al-Anfal 8:9]]"
 cssclasses:
   - arabic-note
 ---
@@ -99,6 +100,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 8:66:19](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A66%3A19%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/إذ تستغيثون ربكم - 8-9#Teks ayat|Al-Anfal 8:9]]
+  - Bentuk ayat: `بِأَلْفٍ`
+  - Makna pada ayat: dengan seribu
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 8:9:8](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A9%3A8%29)
 
 ## Pertanyaan terbuka
 

@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/ولقد فتنا سليمان - 38-34#Teks ayat|Sad 38:34]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وما جعلناهم جسدا - 21-8#Teks ayat|Al-Anbiya 21:8]]"
   - "[[03 Al-Quran/Ayat/020 Taha/فأخرج لهم عجلا - 20-88#Teks ayat|Taha 20:88]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/واتخذ قوم موسى - 7-148#Teks ayat|Al-A'raf 7:148]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – accusative masculine indefinite adjective ; صفة منصوبة`
   - Sumber: [QAC 20:88:4](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A88%3A4%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/واتخذ قوم موسى - 7-148#Teks ayat|Al-A'raf 7:148]]
+  - Bentuk ayat: `جَسَدًا`
+  - Makna pada ayat: tubuh
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 7:148:9](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A148%3A9%29)
 
 ## Pertanyaan terbuka
 

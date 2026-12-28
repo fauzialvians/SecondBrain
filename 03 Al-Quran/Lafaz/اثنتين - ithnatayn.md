@@ -3,9 +3,10 @@ type: quran-lexeme
 lemma: "اثْنَتَيْن"
 root: "[[03 Al-Quran/Akar Kata/Referensi/ثني|ثني]]"
 part_of_speech: "isim (QAC POS N)"
-meaning: "dua kali"
+meaning: "dua kali; dua"
 occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/قالوا ربنا أمتنا - 40-11#Teks ayat|Ghafir 40:11]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وقطعناهم اثنتي عشرة - 7-160#Teks ayat|Al-A'raf 7:160]]"
 cssclasses:
   - arabic-note
 ---
@@ -16,7 +17,7 @@ cssclasses:
 > **Lafaz:** اثْنَتَيْن
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/ثني|ثني]]
 > **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
-> **Arti ringkas:** dua kali
+> **Arti ringkas:** dua kali; dua
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -46,6 +47,20 @@ cssclasses:
   - Fungsi gramatikal: N – nominative feminine dual noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative feminine dual noun ; اسم مرفوع`
   - Sumber: [QAC 40:11:6](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A11%3A6%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وقطعناهم اثنتي عشرة - 7-160#Teks ayat|Al-A'raf 7:160]]
+  - Bentuk ayat: `اثْنَتَيْ`
+  - Makna pada ayat: dua
+  - Fungsi gramatikal: N – accusative feminine dual noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine dual noun ; اسم منصوب`
+  - Sumber: [QAC 7:160:2](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A160%3A2%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وقطعناهم اثنتي عشرة - 7-160#Teks ayat|Al-A'raf 7:160]]
+  - Bentuk ayat: `اثْنَتَا`
+  - Makna pada ayat: dua
+  - Fungsi gramatikal: N – accusative feminine dual noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine dual noun ; اسم منصوب`
+  - Sumber: [QAC 7:160:18](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A160%3A18%29)
 
 ## Pertanyaan terbuka
 

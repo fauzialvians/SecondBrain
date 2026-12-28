@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/052 At-Tur/اصلوها فاصبروا أو - 52-16#Teks ayat|At-Tur 52:16]]"
   - "[[03 Al-Quran/Ayat/038 Sad/وانطلق الملأ منهم - 38-6#Teks ayat|Sad 38:6]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/وأطيعوا الله ورسوله - 8-46#Teks ayat|Al-Anfal 8:46]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال موسى لقومه - 7-128#Teks ayat|Al-A'raf 7:128]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 8:46:9](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A46%3A9%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قال موسى لقومه - 7-128#Teks ayat|Al-A'raf 7:128]]
+  - Bentuk ayat: `وَاصْبِرُوا ۖ`
+  - Makna pada ayat: dan bersabarlah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 7:128:6](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A128%3A6%29)
 
 ## Pertanyaan terbuka
 

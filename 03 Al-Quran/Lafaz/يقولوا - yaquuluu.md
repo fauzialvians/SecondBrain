@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وقل لعبادي يقولوا - 17-53#Teks ayat|Al-Isra 17:53]]"
   - "[[03 Al-Quran/Ayat/011 Hud/فلعلك تارك بعض - 11-12#Teks ayat|Hud 11:12]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/إن تصبك حسنة - 9-50#Teks ayat|At-Tawbah 9:50]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فخلف من بعدهم - 7-169#Teks ayat|Al-A'raf 7:169]]"
 cssclasses:
   - arabic-note
 ---
@@ -131,6 +132,14 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 9:50:8](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A50%3A8%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فخلف من بعدهم - 7-169#Teks ayat|Al-A'raf 7:169]]
+  - Bentuk ayat: `يَقُولُوا`
+  - Makna pada ayat: mereka mengatakan
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 7:169:26](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A169%3A26%29)
 
 ## Pertanyaan terbuka
 

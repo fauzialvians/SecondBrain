@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "mereka memikirkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/أولم يتفكروا في - 30-8#Teks ayat|Ar-Rum 30:8]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/أولم يتفكروا ما - 7-184#Teks ayat|Al-A'raf 7:184]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form V) imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 30:8:2](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A8%3A2%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/أولم يتفكروا ما - 7-184#Teks ayat|Al-A'raf 7:184]]
+  - Bentuk ayat: `يَتَفَكَّرُوا ۗ`
+  - Makna pada ayat: mereka berfikir
+  - Fungsi gramatikal: V – 3rd person masculine plural (form V) imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form V) imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 7:184:2](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A184%3A2%29)
 
 ## Pertanyaan terbuka
 

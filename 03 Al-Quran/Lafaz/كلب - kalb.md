@@ -7,6 +7,7 @@ meaning: "anjing"
 occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وتحسبهم أيقاظا وهم - 18-18#Teks ayat|Al-Kahf 18:18]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/سيقولون ثلاثة رابعهم - 18-22#Teks ayat|Al-Kahf 18:22]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولو شئنا لرفعناه - 7-176#Teks ayat|Al-A'raf 7:176]]"
 cssclasses:
   - arabic-note
 ---
@@ -69,6 +70,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative masculine noun → Dog ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 18:22:14](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A22%3A14%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولو شئنا لرفعناه - 7-176#Teks ayat|Al-A'raf 7:176]]
+  - Bentuk ayat: `الْكَلْبِ`
+  - Makna pada ayat: anjing
+  - Fungsi gramatikal: N – genitive masculine noun → Dog ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun → Dog ; اسم مجرور`
+  - Sumber: [QAC 7:176:13](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A176%3A13%29)
 
 ## Pertanyaan terbuka
 

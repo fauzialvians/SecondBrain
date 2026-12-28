@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "orang-orang bisu"
 occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/ومن يهد الله - 17-97#Teks ayat|Al-Isra 17:97]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/إن شر الدواب - 8-22#Teks ayat|Al-Anfal 8:22]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative plural indefinite noun ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 17:97:20](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A97%3A20%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/إن شر الدواب - 8-22#Teks ayat|Al-Anfal 8:22]]
+  - Bentuk ayat: `الْبُكْمُ`
+  - Makna pada ayat: bisu
+  - Fungsi gramatikal: N – nominative plural noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative plural noun ; اسم مرفوع`
+  - Sumber: [QAC 8:22:7](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A22%3A7%29)
 
 ## Pertanyaan terbuka
 

@@ -29,6 +29,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/014 Ibrahim/الله الذي خلق - 14-32#Teks ayat|Ibrahim 14:32]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/هو الذي يسيركم - 10-22#Teks ayat|Yunus 10:22]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/وجاوزنا ببني إسرائيل - 10-90#Teks ayat|Yunus 10:90]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وجاوزنا ببني إسرائيل - 7-138#Teks ayat|Al-A'raf 7:138]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/واسألهم عن القرية - 7-163#Teks ayat|Al-A'raf 7:163]]"
 cssclasses:
   - arabic-note
 ---
@@ -256,6 +258,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 10:90:4](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A90%3A4%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وجاوزنا ببني إسرائيل - 7-138#Teks ayat|Al-A'raf 7:138]]
+  - Bentuk ayat: `الْبَحْرَ`
+  - Makna pada ayat: lautan
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 7:138:4](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A138%3A4%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/واسألهم عن القرية - 7-163#Teks ayat|Al-A'raf 7:163]]
+  - Bentuk ayat: `الْبَحْرِ`
+  - Makna pada ayat: laut
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 7:163:7](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A163%3A7%29)
 
 ## Pertanyaan terbuka
 

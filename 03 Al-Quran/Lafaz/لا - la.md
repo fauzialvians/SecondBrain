@@ -748,6 +748,35 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/رضوا بأن يكونوا - 9-87#Teks ayat|At-Tawbah 9:87]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/ليس على الضعفاء - 9-91#Teks ayat|At-Tawbah 9:91]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/ولا على الذين - 9-92#Teks ayat|At-Tawbah 9:92]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ثم بدلنا مكان - 7-95#Teks ayat|Al-A'raf 7:95]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/أفأمنوا مكر الله - 7-99#Teks ayat|Al-A'raf 7:99]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/أولم يهد للذين - 7-100#Teks ayat|Al-A'raf 7:100]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/حقيق على أن - 7-105#Teks ayat|Al-A'raf 7:105]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فإذا جاءتهم الحسنة - 7-131#Teks ayat|Al-A'raf 7:131]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/سأصرف عن آياتي - 7-146#Teks ayat|Al-A'raf 7:146]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/واتخذ قوم موسى - 7-148#Teks ayat|Al-A'raf 7:148]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولما رجع موسى - 7-150#Teks ayat|Al-A'raf 7:150]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قل يا أيها الناس - 7-158#Teks ayat|Al-A'raf 7:158]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/واسألهم عن القرية - 7-163#Teks ayat|Al-A'raf 7:163]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فخلف من بعدهم - 7-169#Teks ayat|Al-A'raf 7:169]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/والذين يمسكون بالكتاب - 7-170#Teks ayat|Al-A'raf 7:170]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولقد ذرأنا لجهنم - 7-179#Teks ayat|Al-A'raf 7:179]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/والذين كذبوا بآياتنا - 7-182#Teks ayat|Al-A'raf 7:182]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/من يضلل الله - 7-186#Teks ayat|Al-A'raf 7:186]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/يسألونك عن الساعة - 7-187#Teks ayat|Al-A'raf 7:187]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قل لا أملك - 7-188#Teks ayat|Al-A'raf 7:188]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/أيشركون ما لا - 7-191#Teks ayat|Al-A'raf 7:191]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولا يستطيعون لهم - 7-192#Teks ayat|Al-A'raf 7:192]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإن تدعوهم إلى - 7-193#Teks ayat|Al-A'raf 7:193]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/والذين تدعون من - 7-197#Teks ayat|Al-A'raf 7:197]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإن تدعوهم إلى - 7-198#Teks ayat|Al-A'raf 7:198]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإخوانهم يمدونهم في - 7-202#Teks ayat|Al-A'raf 7:202]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/إن الذين عند - 7-206#Teks ayat|Al-A'raf 7:206]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/ولا تكونوا كالذين - 8-21#Teks ayat|Al-Anfal 8:21]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/إن شر الدواب - 8-22#Teks ayat|Al-Anfal 8:22]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/واتقوا فتنة لا - 8-25#Teks ayat|Al-Anfal 8:25]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/وما لهم ألا - 8-34#Teks ayat|Al-Anfal 8:34]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/وقاتلوهم حتى لا - 8-39#Teks ayat|Al-Anfal 8:39]]"
 cssclasses:
   - arabic-note
 ---
@@ -7877,6 +7906,302 @@ cssclasses:
   - Fungsi gramatikal: NEG – negative particle ; حرف نفي
   - Morfologi QAC: `NEG – negative particle ; حرف نفي`
   - Sumber: [QAC 9:92:9](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A92%3A9%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ثم بدلنا مكان - 7-95#Teks ayat|Al-A'raf 7:95]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 7:95:17](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A95%3A17%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/أفأمنوا مكر الله - 7-99#Teks ayat|Al-A'raf 7:99]]
+  - Bentuk ayat: `فَلَا`
+  - Makna pada ayat: maka tidak
+  - Fungsi gramatikal: REM – prefixed resumption particle ; NEG – negative particle ; الفاء استئنافية ; حرف نفي
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; NEG – negative particle ; الفاء استئنافية ; حرف نفي`
+  - Sumber: [QAC 7:99:4](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A99%3A4%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/أولم يهد للذين - 7-100#Teks ayat|Al-A'raf 7:100]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 7:100:18](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A100%3A18%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/حقيق على أن - 7-105#Teks ayat|Al-A'raf 7:105]]
+  - Bentuk ayat: `لَّا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 7:105:4](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A105%3A4%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فإذا جاءتهم الحسنة - 7-131#Teks ayat|Al-A'raf 7:131]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 7:131:21](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A131%3A21%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/سأصرف عن آياتي - 7-146#Teks ayat|Al-A'raf 7:146]]
+  - Bentuk ayat: `لَّا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 7:146:14](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A146%3A14%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/سأصرف عن آياتي - 7-146#Teks ayat|Al-A'raf 7:146]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 7:146:21](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A146%3A21%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/واتخذ قوم موسى - 7-148#Teks ayat|Al-A'raf 7:148]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 7:148:15](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A148%3A15%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/واتخذ قوم موسى - 7-148#Teks ayat|Al-A'raf 7:148]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 7:148:17](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A148%3A17%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولما رجع موسى - 7-150#Teks ayat|Al-A'raf 7:150]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan jangan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 7:150:35](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A150%3A35%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قل يا أيها الناس - 7-158#Teks ayat|Al-A'raf 7:158]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak ada
+  - Fungsi gramatikal: NEG – negative particle ; نافية تعمل عمل «أن»
+  - Morfologi QAC: `NEG – negative particle ; نافية تعمل عمل «أن»`
+  - Sumber: [QAC 7:158:14](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A158%3A14%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/واسألهم عن القرية - 7-163#Teks ayat|Al-A'raf 7:163]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 7:163:19](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A163%3A19%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/واسألهم عن القرية - 7-163#Teks ayat|Al-A'raf 7:163]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 7:163:21](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A163%3A21%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فخلف من بعدهم - 7-169#Teks ayat|Al-A'raf 7:169]]
+  - Bentuk ayat: `لَّا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 7:169:25](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A169%3A25%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فخلف من بعدهم - 7-169#Teks ayat|Al-A'raf 7:169]]
+  - Bentuk ayat: `أَفَلَا`
+  - Makna pada ayat: maka apakah tidak
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; NEG – negative particle ; الهمزة همزة استفهام ; الفاء زائدة ; حرف نفي
+  - Imbuhan: `أَ` (segmen QAC INTG), `فَ` (segmen QAC SUP)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; NEG – negative particle ; الهمزة همزة استفهام ; الفاء زائدة ; حرف نفي`
+  - Sumber: [QAC 7:169:39](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A169%3A39%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/والذين يمسكون بالكتاب - 7-170#Teks ayat|Al-A'raf 7:170]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 7:170:7](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A170%3A7%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولقد ذرأنا لجهنم - 7-179#Teks ayat|Al-A'raf 7:179]]
+  - Bentuk ayat: `لَّا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 7:179:10](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A179%3A10%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولقد ذرأنا لجهنم - 7-179#Teks ayat|Al-A'raf 7:179]]
+  - Bentuk ayat: `لَّا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 7:179:15](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A179%3A15%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولقد ذرأنا لجهنم - 7-179#Teks ayat|Al-A'raf 7:179]]
+  - Bentuk ayat: `لَّا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 7:179:20](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A179%3A20%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/والذين كذبوا بآياتنا - 7-182#Teks ayat|Al-A'raf 7:182]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 7:182:7](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A182%3A7%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/من يضلل الله - 7-186#Teks ayat|Al-A'raf 7:186]]
+  - Bentuk ayat: `فَلَا`
+  - Makna pada ayat: maka tidak
+  - Fungsi gramatikal: RSLT – prefixed result particle ; NEG – negative particle ; الفاء واقعة في جواب الشرط ; نافية تعمل عمل «أن»
+  - Imbuhan: `فَ` (segmen QAC RSLT)
+  - Morfologi QAC: `RSLT – prefixed result particle ; NEG – negative particle ; الفاء واقعة في جواب الشرط ; نافية تعمل عمل «أن»`
+  - Sumber: [QAC 7:186:4](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A186%3A4%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/يسألونك عن الساعة - 7-187#Teks ayat|Al-A'raf 7:187]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 7:187:11](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A187%3A11%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/يسألونك عن الساعة - 7-187#Teks ayat|Al-A'raf 7:187]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 7:187:20](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A187%3A20%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/يسألونك عن الساعة - 7-187#Teks ayat|Al-A'raf 7:187]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 7:187:36](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A187%3A36%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قل لا أملك - 7-188#Teks ayat|Al-A'raf 7:188]]
+  - Bentuk ayat: `لَّا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 7:188:2](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A188%3A2%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قل لا أملك - 7-188#Teks ayat|Al-A'raf 7:188]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 7:188:6](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A188%3A6%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/أيشركون ما لا - 7-191#Teks ayat|Al-A'raf 7:191]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 7:191:3](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A191%3A3%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولا يستطيعون لهم - 7-192#Teks ayat|Al-A'raf 7:192]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 7:192:1](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A192%3A1%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولا يستطيعون لهم - 7-192#Teks ayat|Al-A'raf 7:192]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 7:192:5](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A192%3A5%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإن تدعوهم إلى - 7-193#Teks ayat|Al-A'raf 7:193]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 7:193:5](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A193%3A5%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/والذين تدعون من - 7-197#Teks ayat|Al-A'raf 7:197]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 7:197:5](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A197%3A5%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/والذين تدعون من - 7-197#Teks ayat|Al-A'raf 7:197]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 7:197:8](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A197%3A8%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإن تدعوهم إلى - 7-198#Teks ayat|Al-A'raf 7:198]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 7:198:5](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A198%3A5%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإن تدعوهم إلى - 7-198#Teks ayat|Al-A'raf 7:198]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 7:198:11](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A198%3A11%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإخوانهم يمدونهم في - 7-202#Teks ayat|Al-A'raf 7:202]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 7:202:6](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A202%3A6%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/إن الذين عند - 7-206#Teks ayat|Al-A'raf 7:206]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 7:206:5](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A206%3A5%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/ولا تكونوا كالذين - 8-21#Teks ayat|Al-Anfal 8:21]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 8:21:7](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A21%3A7%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/إن شر الدواب - 8-22#Teks ayat|Al-Anfal 8:22]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 8:22:9](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A22%3A9%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/واتقوا فتنة لا - 8-25#Teks ayat|Al-Anfal 8:25]]
+  - Bentuk ayat: `لَّا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 8:25:3](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A25%3A3%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/وما لهم ألا - 8-34#Teks ayat|Al-Anfal 8:34]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 8:34:20](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A34%3A20%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/وقاتلوهم حتى لا - 8-39#Teks ayat|Al-Anfal 8:39]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 8:39:3](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A39%3A3%29)
 
 ## Pertanyaan terbuka
 

@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/لئن أخرجوا لا - 59-12#Teks ayat|Al-Hashr 59:12]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/إن الذين آمنوا - 8-72#Teks ayat|Al-Anfal 8:72]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/والذين آمنوا وهاجروا - 8-74#Teks ayat|Al-Anfal 8:74]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/الذين يتبعون الرسول - 7-157#Teks ayat|Al-A'raf 7:157]]"
 cssclasses:
   - arabic-note
 ---
@@ -60,6 +61,15 @@ cssclasses:
   - Imbuhan: `وَّ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 8:74:10](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A74%3A10%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/الذين يتبعون الرسول - 7-157#Teks ayat|Al-A'raf 7:157]]
+  - Bentuk ayat: `وَنَصَرُوهُ`
+  - Makna pada ayat: dan mereka menolongnya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `و` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 7:157:35](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A157%3A35%29)
 
 ## Pertanyaan terbuka
 

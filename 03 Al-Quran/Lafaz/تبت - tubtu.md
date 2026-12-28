@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "aku bertobat"
 occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ووصينا الإنسان بوالديه - 46-15#Teks ayat|Al-Ahqaf 46:15]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولما جاء موسى - 7-143#Teks ayat|Al-A'raf 7:143]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `تُ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 1st person singular perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 46:15:41](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A15%3A41%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولما جاء موسى - 7-143#Teks ayat|Al-A'raf 7:143]]
+  - Bentuk ayat: `تُبْتُ`
+  - Makna pada ayat: aku bertaubat
+  - Fungsi gramatikal: V – 1st person singular perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل
+  - Imbuhan: `تُ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person singular perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 7:143:37](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A143%3A37%29)
 
 ## Pertanyaan terbuka
 

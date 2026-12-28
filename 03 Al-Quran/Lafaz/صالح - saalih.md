@@ -36,6 +36,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/قال يا نوح إنه - 11-46#Teks ayat|Hud 11:46]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/وآخرون اعترفوا بذنوبهم - 9-102#Teks ayat|At-Tawbah 9:102]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/ما كان لأهل - 9-120#Teks ayat|At-Tawbah 9:120]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/هو الذي خلقكم - 7-189#Teks ayat|Al-A'raf 7:189]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فلما آتاهما صالحا - 7-190#Teks ayat|Al-A'raf 7:190]]"
 cssclasses:
   - arabic-note
 ---
@@ -311,6 +313,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – nominative masculine indefinite active participle ; صفة مرفوعة`
   - Sumber: [QAC 9:120:46](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A120%3A46%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/هو الذي خلقكم - 7-189#Teks ayat|Al-A'raf 7:189]]
+  - Bentuk ayat: `صَالِحًا`
+  - Makna pada ayat: anak yang saleh
+  - Fungsi gramatikal: N – accusative masculine indefinite active participle ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite active participle ; اسم منصوب`
+  - Sumber: [QAC 7:189:26](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A189%3A26%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فلما آتاهما صالحا - 7-190#Teks ayat|Al-A'raf 7:190]]
+  - Bentuk ayat: `صَالِحًا`
+  - Makna pada ayat: anak saleh
+  - Fungsi gramatikal: N – accusative masculine indefinite active participle ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite active participle ; اسم منصوب`
+  - Sumber: [QAC 7:190:3](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A190%3A3%29)
 
 ## Pertanyaan terbuka
 

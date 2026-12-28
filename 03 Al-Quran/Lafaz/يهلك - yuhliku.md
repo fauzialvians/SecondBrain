@@ -7,6 +7,7 @@ meaning: "membinasakan"
 occurrences:
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وقالوا ما هي - 45-24#Teks ayat|Al-Jathiyah 45:24]]"
   - "[[03 Al-Quran/Ayat/011 Hud/وما كان ربك - 11-117#Teks ayat|Hud 11:117]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قالوا أوذينا من - 7-129#Teks ayat|Al-A'raf 7:129]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,13 @@ cssclasses:
   - Imbuhan: `لِ` (segmen QAC PRP)
   - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 3rd person masculine singular (form IV) imperfect verb, subjunctive mood ; اللام لام التعليل ; فعل مضارع منصوب`
   - Sumber: [QAC 11:117:4](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A117%3A4%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قالوا أوذينا من - 7-129#Teks ayat|Al-A'raf 7:129]]
+  - Bentuk ayat: `يُهْلِكَ`
+  - Makna pada ayat: membinasakan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 7:129:15](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A129%3A15%29)
 
 ## Pertanyaan terbuka
 

@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/ولقد أوحينا إلى - 20-77#Teks ayat|Taha 20:77]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/واضرب لهم مثلا - 18-32#Teks ayat|Al-Kahf 18:32]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/واضرب لهم مثل - 18-45#Teks ayat|Al-Kahf 18:45]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وقطعناهم اثنتي عشرة - 7-160#Teks ayat|Al-A'raf 7:160]]"
 cssclasses:
   - arabic-note
 ---
@@ -84,6 +85,13 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; الواو عاطفة ; فعل أمر`
   - Sumber: [QAC 18:45:1](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A45%3A1%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وقطعناهم اثنتي عشرة - 7-160#Teks ayat|Al-A'raf 7:160]]
+  - Bentuk ayat: `اضْرِب`
+  - Makna pada ayat: memukul
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 7:160:13](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A160%3A13%29)
 
 ## Pertanyaan terbuka
 

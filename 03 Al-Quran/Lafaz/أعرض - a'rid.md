@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/فاصدع بما تؤمر - 15-94#Teks ayat|Al-Hijr 15:94]]"
   - "[[03 Al-Quran/Ayat/011 Hud/يا إبراهيم أعرض عن - 11-76#Teks ayat|Hud 11:76]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/يوسف أعرض عن - 12-29#Teks ayat|Yusuf 12:29]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/خذ العفو وأمر - 7-199#Teks ayat|Al-A'raf 7:199]]"
 cssclasses:
   - arabic-note
 ---
@@ -75,6 +76,14 @@ cssclasses:
   - Fungsi gramatikal: V – 2nd person masculine singular (form IV) imperative verb ; فعل أمر
   - Morfologi QAC: `V – 2nd person masculine singular (form IV) imperative verb ; فعل أمر`
   - Sumber: [QAC 12:29:2](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A29%3A2%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/خذ العفو وأمر - 7-199#Teks ayat|Al-A'raf 7:199]]
+  - Bentuk ayat: `وَأَعْرِضْ`
+  - Makna pada ayat: dan berpalinglah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form IV) imperative verb ; الواو عاطفة ; فعل أمر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form IV) imperative verb ; الواو عاطفة ; فعل أمر`
+  - Sumber: [QAC 7:199:5](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A199%3A5%29)
 
 ## Pertanyaan terbuka
 

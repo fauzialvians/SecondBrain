@@ -73,6 +73,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/فكفى بالله شهيدا - 10-29#Teks ayat|Yunus 10:29]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/وما تكون في - 10-61#Teks ayat|Yunus 10:61]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/ولئن سألتهم ليقولن - 9-65#Teks ayat|At-Tawbah 9:65]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال الملأ الذين - 7-88#Teks ayat|Al-A'raf 7:88]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وجاء السحرة فرعون - 7-113#Teks ayat|Al-A'raf 7:113]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإذ أخذ ربك - 7-172#Teks ayat|Al-A'raf 7:172]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/أو تقولوا إنما - 7-173#Teks ayat|Al-A'raf 7:173]]"
 cssclasses:
   - arabic-note
 ---
@@ -662,6 +666,38 @@ cssclasses:
   - Imbuhan: `نَّا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع اسم «كان»`
   - Sumber: [QAC 9:65:5](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A65%3A5%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قال الملأ الذين - 7-88#Teks ayat|Al-A'raf 7:88]]
+  - Bentuk ayat: `كُنَّا`
+  - Makna pada ayat: adalah kami
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع اسم «كان»
+  - Imbuhan: `نَّا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 7:88:20](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A88%3A20%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وجاء السحرة فرعون - 7-113#Teks ayat|Al-A'raf 7:113]]
+  - Bentuk ayat: `كُنَّا`
+  - Makna pada ayat: kami adalah
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع اسم «كان»
+  - Imbuhan: `نَّا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 7:113:9](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A113%3A9%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإذ أخذ ربك - 7-172#Teks ayat|Al-A'raf 7:172]]
+  - Bentuk ayat: `كُنَّا`
+  - Makna pada ayat: adalah kami
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع اسم «كان»
+  - Imbuhan: `نَّا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 7:172:23](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A172%3A23%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/أو تقولوا إنما - 7-173#Teks ayat|Al-A'raf 7:173]]
+  - Bentuk ayat: `وَكُنَّا`
+  - Makna pada ayat: dan kami adalah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع اسم «كان»
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `نَّا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 7:173:8](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A173%3A8%29)
 
 ## Pertanyaan terbuka
 

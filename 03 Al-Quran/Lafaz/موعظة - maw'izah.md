@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ادع إلى سبيل - 16-125#Teks ayat|An-Nahl 16:125]]"
   - "[[03 Al-Quran/Ayat/011 Hud/وكلا نقص عليك - 11-120#Teks ayat|Hud 11:120]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/يا أيها الناس قد - 10-57#Teks ayat|Yunus 10:57]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وكتبنا له في - 7-145#Teks ayat|Al-A'raf 7:145]]"
 cssclasses:
   - arabic-note
 ---
@@ -69,6 +70,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative feminine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 10:57:5](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A57%3A5%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وكتبنا له في - 7-145#Teks ayat|Al-A'raf 7:145]]
+  - Bentuk ayat: `مَّوْعِظَةً`
+  - Makna pada ayat: pelajaran
+  - Fungsi gramatikal: N – accusative feminine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 7:145:8](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A145%3A8%29)
 
 ## Pertanyaan terbuka
 

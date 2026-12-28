@@ -102,6 +102,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/إنما مثل الحياة - 10-24#Teks ayat|Yunus 10:24]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/قل من يرزقكم - 10-31#Teks ayat|Yunus 10:31]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/وما تكون في - 10-61#Teks ayat|Yunus 10:61]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولو أن أهل - 7-96#Teks ayat|Al-A'raf 7:96]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فبدل الذين ظلموا - 7-162#Teks ayat|Al-A'raf 7:162]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/إذ يغشيكم النعاس - 8-11#Teks ayat|Al-Anfal 8:11]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/وإذ قالوا اللهم - 8-32#Teks ayat|Al-Anfal 8:32]]"
 cssclasses:
   - arabic-note
 ---
@@ -921,6 +925,38 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
   - Sumber: [QAC 10:61:32](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A61%3A32%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولو أن أهل - 7-96#Teks ayat|Al-A'raf 7:96]]
+  - Bentuk ayat: `السَّمَاءِ`
+  - Makna pada ayat: langit
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 7:96:11](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A96%3A11%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فبدل الذين ظلموا - 7-162#Teks ayat|Al-A'raf 7:162]]
+  - Bentuk ayat: `السَّمَاءِ`
+  - Makna pada ayat: langit
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 7:162:14](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A162%3A14%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/إذ يغشيكم النعاس - 8-11#Teks ayat|Al-Anfal 8:11]]
+  - Bentuk ayat: `السَّمَاءِ`
+  - Makna pada ayat: langit
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 8:11:9](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A11%3A9%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/وإذ قالوا اللهم - 8-32#Teks ayat|Al-Anfal 8:32]]
+  - Bentuk ayat: `السَّمَاءِ`
+  - Makna pada ayat: langit
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 8:32:15](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A32%3A15%29)
 
 ## Pertanyaan terbuka
 

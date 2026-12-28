@@ -24,6 +24,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/فذلكم الله ربكم - 10-32#Teks ayat|Yunus 10:32]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/قل أرأيتم إن - 10-50#Teks ayat|Yunus 10:50]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/قل انظروا ماذا - 10-101#Teks ayat|Yunus 10:101]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/يريد أن يخرجكم - 7-110#Teks ayat|Al-A'raf 7:110]]"
 cssclasses:
   - arabic-note
 ---
@@ -186,6 +187,14 @@ cssclasses:
   - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
   - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
   - Sumber: [QAC 10:101:3](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A101%3A3%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/يريد أن يخرجكم - 7-110#Teks ayat|Al-A'raf 7:110]]
+  - Bentuk ayat: `فَمَاذَا`
+  - Makna pada ayat: maka apa yang
+  - Fungsi gramatikal: REM – prefixed resumption particle ; INTG – interrogative noun ; الفاء استئنافية ; اسم استفهام
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; INTG – interrogative noun ; الفاء استئنافية ; اسم استفهام`
+  - Sumber: [QAC 7:110:6](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A110%3A6%29)
 
 ## Pertanyaan terbuka
 

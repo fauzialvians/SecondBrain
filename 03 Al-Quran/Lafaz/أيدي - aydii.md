@@ -45,6 +45,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/قاتلوهم يعذبهم الله - 9-14#Teks ayat|At-Tawbah 9:14]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/قل هل تربصون - 9-52#Teks ayat|At-Tawbah 9:52]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/المنافقون والمنافقات بعضهم - 9-67#Teks ayat|At-Tawbah 9:67]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/لأقطعن أيديكم وأرجلكم - 7-124#Teks ayat|Al-A'raf 7:124]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولما سقط في - 7-149#Teks ayat|Al-A'raf 7:149]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ألهم أرجل يمشون - 7-195#Teks ayat|Al-A'raf 7:195]]"
 cssclasses:
   - arabic-note
 ---
@@ -443,6 +446,32 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative feminine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 9:67:12](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A67%3A12%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/لأقطعن أيديكم وأرجلكم - 7-124#Teks ayat|Al-A'raf 7:124]]
+  - Bentuk ayat: `أَيْدِيَكُمْ`
+  - Makna pada ayat: tanganmu
+  - Fungsi gramatikal: N – accusative feminine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative feminine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 7:124:2](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A124%3A2%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولما سقط في - 7-149#Teks ayat|Al-A'raf 7:149]]
+  - Bentuk ayat: `أَيْدِيهِمْ`
+  - Makna pada ayat: perbuatan mereka
+  - Fungsi gramatikal: N – genitive feminine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 7:149:4](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A149%3A4%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ألهم أرجل يمشون - 7-195#Teks ayat|Al-A'raf 7:195]]
+  - Bentuk ayat: `أَيْدٍ`
+  - Makna pada ayat: tangan
+  - Fungsi gramatikal: N – nominative feminine plural indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative feminine plural indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 7:195:7](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A195%3A7%29)
 
 ## Pertanyaan terbuka
 

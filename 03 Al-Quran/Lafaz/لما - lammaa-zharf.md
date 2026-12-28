@@ -116,6 +116,19 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/فلولا كانت قرية - 10-98#Teks ayat|Yunus 10:98]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/وإذ زين لهم - 8-48#Teks ayat|Al-Anfal 8:48]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/فلما آتاهم من - 9-76#Teks ayat|At-Tawbah 9:76]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال ألقوا فلما - 7-116#Teks ayat|Al-A'raf 7:116]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وما تنقم منا - 7-126#Teks ayat|Al-A'raf 7:126]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولما وقع عليهم - 7-134#Teks ayat|Al-A'raf 7:134]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فلما كشفنا عنهم - 7-135#Teks ayat|Al-A'raf 7:135]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولما جاء موسى - 7-143#Teks ayat|Al-A'raf 7:143]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولما سقط في - 7-149#Teks ayat|Al-A'raf 7:149]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولما رجع موسى - 7-150#Teks ayat|Al-A'raf 7:150]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولما سكت عن - 7-154#Teks ayat|Al-A'raf 7:154]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/واختار موسى قومه - 7-155#Teks ayat|Al-A'raf 7:155]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فلما نسوا ما - 7-165#Teks ayat|Al-A'raf 7:165]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فلما عتوا عن - 7-166#Teks ayat|Al-A'raf 7:166]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/هو الذي خلقكم - 7-189#Teks ayat|Al-A'raf 7:189]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فلما آتاهما صالحا - 7-190#Teks ayat|Al-A'raf 7:190]]"
 cssclasses:
   - arabic-note
 ---
@@ -1038,6 +1051,133 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان`
   - Sumber: [QAC 9:76:1](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A76%3A1%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قال ألقوا فلما - 7-116#Teks ayat|Al-A'raf 7:116]]
+  - Bentuk ayat: `فَلَمَّا`
+  - Makna pada ayat: maka setelah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان`
+  - Sumber: [QAC 7:116:3](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A116%3A3%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وما تنقم منا - 7-126#Teks ayat|Al-A'raf 7:126]]
+  - Bentuk ayat: `لَمَّا`
+  - Makna pada ayat: setelah/ketika
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 7:126:9](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A126%3A9%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولما وقع عليهم - 7-134#Teks ayat|Al-A'raf 7:134]]
+  - Bentuk ayat: `وَلَمَّا`
+  - Makna pada ayat: dan ketika
+  - Fungsi gramatikal: REM – prefixed resumption particle ; T – time adverb ; الواو استئنافية ; ظرف زمان
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; T – time adverb ; الواو استئنافية ; ظرف زمان`
+  - Sumber: [QAC 7:134:1](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A134%3A1%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فلما كشفنا عنهم - 7-135#Teks ayat|Al-A'raf 7:135]]
+  - Bentuk ayat: `فَلَمَّا`
+  - Makna pada ayat: maka setelah
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; T – time adverb ; الفاء عاطفة ; ظرف زمان
+  - Imbuhan: `فَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; T – time adverb ; الفاء عاطفة ; ظرف زمان`
+  - Sumber: [QAC 7:135:1](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A135%3A1%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولما جاء موسى - 7-143#Teks ayat|Al-A'raf 7:143]]
+  - Bentuk ayat: `وَلَمَّا`
+  - Makna pada ayat: dan tatkala
+  - Fungsi gramatikal: REM – prefixed resumption particle ; T – time adverb ; الواو استئنافية ; ظرف زمان
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; T – time adverb ; الواو استئنافية ; ظرف زمان`
+  - Sumber: [QAC 7:143:1](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A143%3A1%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولما جاء موسى - 7-143#Teks ayat|Al-A'raf 7:143]]
+  - Bentuk ayat: `فَلَمَّا`
+  - Makna pada ayat: maka ketika
+  - Fungsi gramatikal: REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان`
+  - Sumber: [QAC 7:143:24](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A143%3A24%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولما جاء موسى - 7-143#Teks ayat|Al-A'raf 7:143]]
+  - Bentuk ayat: `فَلَمَّا`
+  - Makna pada ayat: maka setelah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان`
+  - Sumber: [QAC 7:143:33](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A143%3A33%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولما سقط في - 7-149#Teks ayat|Al-A'raf 7:149]]
+  - Bentuk ayat: `وَلَمَّا`
+  - Makna pada ayat: dan setelah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; T – time adverb ; الواو استئنافية ; ظرف زمان
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; T – time adverb ; الواو استئنافية ; ظرف زمان`
+  - Sumber: [QAC 7:149:1](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A149%3A1%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولما رجع موسى - 7-150#Teks ayat|Al-A'raf 7:150]]
+  - Bentuk ayat: `وَلَمَّا`
+  - Makna pada ayat: dan setelah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; T – time adverb ; الواو عاطفة ; ظرف زمان`
+  - Sumber: [QAC 7:150:1](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A150%3A1%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولما سكت عن - 7-154#Teks ayat|Al-A'raf 7:154]]
+  - Bentuk ayat: `وَلَمَّا`
+  - Makna pada ayat: dan setelah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; T – time adverb ; الواو استئنافية ; ظرف زمان
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; T – time adverb ; الواو استئنافية ; ظرف زمان`
+  - Sumber: [QAC 7:154:1](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A154%3A1%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/واختار موسى قومه - 7-155#Teks ayat|Al-A'raf 7:155]]
+  - Bentuk ayat: `فَلَمَّا`
+  - Makna pada ayat: maka ketika
+  - Fungsi gramatikal: REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان`
+  - Sumber: [QAC 7:155:7](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A155%3A7%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فلما نسوا ما - 7-165#Teks ayat|Al-A'raf 7:165]]
+  - Bentuk ayat: `فَلَمَّا`
+  - Makna pada ayat: maka setelah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان`
+  - Sumber: [QAC 7:165:1](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A165%3A1%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فلما عتوا عن - 7-166#Teks ayat|Al-A'raf 7:166]]
+  - Bentuk ayat: `فَلَمَّا`
+  - Makna pada ayat: maka setelah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان`
+  - Sumber: [QAC 7:166:1](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A166%3A1%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/هو الذي خلقكم - 7-189#Teks ayat|Al-A'raf 7:189]]
+  - Bentuk ayat: `فَلَمَّا`
+  - Makna pada ayat: maka setelah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان`
+  - Sumber: [QAC 7:189:12](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A189%3A12%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/هو الذي خلقكم - 7-189#Teks ayat|Al-A'raf 7:189]]
+  - Bentuk ayat: `فَلَمَّا`
+  - Makna pada ayat: maka setelah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان`
+  - Sumber: [QAC 7:189:19](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A189%3A19%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فلما آتاهما صالحا - 7-190#Teks ayat|Al-A'raf 7:190]]
+  - Bentuk ayat: `فَلَمَّا`
+  - Makna pada ayat: maka setelah
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; T – time adverb ; الفاء عاطفة ; ظرف زمان
+  - Imbuhan: `فَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; T – time adverb ; الفاء عاطفة ; ظرف زمان`
+  - Sumber: [QAC 7:190:1](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A190%3A1%29)
 
 ## Pertanyaan terbuka
 

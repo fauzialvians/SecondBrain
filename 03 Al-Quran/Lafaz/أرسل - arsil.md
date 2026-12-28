@@ -3,7 +3,7 @@ type: quran-lexeme
 lemma: "أَرْسِلْ"
 root: "[[03 Al-Quran/Akar Kata/Referensi/رسل|رسل]]"
 part_of_speech: "fiil (QAC POS V)"
-meaning: "utuslah"
+meaning: "utuslah; lepaskanlah"
 occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/وأخي هارون هو - 28-34#Teks ayat|Al-Qasas 28:34]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/ويضيق صدري ولا - 26-13#Teks ayat|Ash-Shu'ara 26:13]]"
@@ -11,6 +11,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/فأتياه فقولا إنا - 20-47#Teks ayat|Taha 20:47]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/فلما رجعوا إلى - 12-63#Teks ayat|Yusuf 12:63]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/أرسله معنا غدا - 12-12#Teks ayat|Yusuf 12:12]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/حقيق على أن - 7-105#Teks ayat|Al-A'raf 7:105]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قالوا أرجه وأخاه - 7-111#Teks ayat|Al-A'raf 7:111]]"
 cssclasses:
   - arabic-note
 ---
@@ -21,7 +23,7 @@ cssclasses:
 > **Lafaz:** أَرْسِلْ
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/رسل|رسل]]
 > **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
-> **Arti ringkas:** utuslah
+> **Arti ringkas:** utuslah; lepaskanlah
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -86,6 +88,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 2nd person masculine singular (form IV) imperative verb ; PRON – 3rd person masculine singular object pronoun ; فعل أمر والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 12:12:1](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A12%3A1%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/حقيق على أن - 7-105#Teks ayat|Al-A'raf 7:105]]
+  - Bentuk ayat: `فَأَرْسِلْ`
+  - Makna pada ayat: maka lepaskanlah
+  - Fungsi gramatikal: CAUS – prefixed particle of cause ; V – 2nd person masculine singular (form IV) imperative verb ; الفاء سببية ; فعل أمر
+  - Imbuhan: `فَ` (segmen QAC CAUS)
+  - Morfologi QAC: `CAUS – prefixed particle of cause ; V – 2nd person masculine singular (form IV) imperative verb ; الفاء سببية ; فعل أمر`
+  - Sumber: [QAC 7:105:15](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A105%3A15%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قالوا أرجه وأخاه - 7-111#Teks ayat|Al-A'raf 7:111]]
+  - Bentuk ayat: `وَأَرْسِلْ`
+  - Makna pada ayat: dan kirimlah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form IV) imperative verb ; الواو عاطفة ; فعل أمر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form IV) imperative verb ; الواو عاطفة ; فعل أمر`
+  - Sumber: [QAC 7:111:4](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A111%3A4%29)
 
 ## Pertanyaan terbuka
 

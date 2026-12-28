@@ -19,6 +19,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/انظر كيف ضربوا - 17-48#Teks ayat|Al-Isra 17:48]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/بل كذبوا بما - 10-39#Teks ayat|Yunus 10:39]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/فكذبوه فنجيناه ومن - 10-73#Teks ayat|Yunus 10:73]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ثم بعثنا من - 7-103#Teks ayat|Al-A'raf 7:103]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولما جاء موسى - 7-143#Teks ayat|Al-A'raf 7:143]]"
 cssclasses:
   - arabic-note
 ---
@@ -154,6 +156,21 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular imperative verb ; الفاء استئنافية ; فعل أمر`
   - Sumber: [QAC 10:73:13](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A73%3A13%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ثم بعثنا من - 7-103#Teks ayat|Al-A'raf 7:103]]
+  - Bentuk ayat: `فَانظُرْ`
+  - Makna pada ayat: maka perhatikanlah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine singular imperative verb ; الفاء استئنافية ; فعل أمر
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular imperative verb ; الفاء استئنافية ; فعل أمر`
+  - Sumber: [QAC 7:103:12](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A103%3A12%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولما جاء موسى - 7-143#Teks ayat|Al-A'raf 7:143]]
+  - Bentuk ayat: `انظُرْ`
+  - Makna pada ayat: lihatlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 7:143:16](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A143%3A16%29)
 
 ## Pertanyaan terbuka
 

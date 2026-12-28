@@ -242,6 +242,15 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/ألم يأتهم نبأ - 9-70#Teks ayat|At-Tawbah 9:70]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/يحلفون بالله ما - 9-74#Teks ayat|At-Tawbah 9:74]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/ألم يعلموا أن - 9-78#Teks ayat|At-Tawbah 9:78]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/الذين كذبوا شعيبا - 7-92#Teks ayat|Al-A'raf 7:92]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/أولم يهد للذين - 7-100#Teks ayat|Al-A'raf 7:100]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/واتخذ قوم موسى - 7-148#Teks ayat|Al-A'raf 7:148]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولما سقط في - 7-149#Teks ayat|Al-A'raf 7:149]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فخلف من بعدهم - 7-169#Teks ayat|Al-A'raf 7:169]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/أولم يتفكروا ما - 7-184#Teks ayat|Al-A'raf 7:184]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/أولم ينظروا في - 7-185#Teks ayat|Al-A'raf 7:185]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإذا لم تأتهم - 7-203#Teks ayat|Al-A'raf 7:203]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/فلم تقتلوهم ولكن - 8-17#Teks ayat|Al-Anfal 8:17]]"
 cssclasses:
   - arabic-note
 ---
@@ -2158,6 +2167,75 @@ cssclasses:
   - Imbuhan: `أَ` (segmen QAC INTG)
   - Morfologi QAC: `INTG – prefixed interrogative alif ; NEG – negative particle ; الهمزة همزة استفهام ; حرف نفي`
   - Sumber: [QAC 9:78:1](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A78%3A1%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/الذين كذبوا شعيبا - 7-92#Teks ayat|Al-A'raf 7:92]]
+  - Bentuk ayat: `لَّمْ`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 7:92:5](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A92%3A5%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/أولم يهد للذين - 7-100#Teks ayat|Al-A'raf 7:100]]
+  - Bentuk ayat: `أَوَلَمْ`
+  - Makna pada ayat: apakah tidak
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الهمزة همزة استفهام ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `أَ` (segmen QAC INTG), `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الهمزة همزة استفهام ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 7:100:1](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A100%3A1%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/واتخذ قوم موسى - 7-148#Teks ayat|Al-A'raf 7:148]]
+  - Bentuk ayat: `أَلَمْ`
+  - Makna pada ayat: apakah tidak
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; NEG – negative particle ; الهمزة همزة استفهام ; حرف نفي
+  - Imbuhan: `أَ` (segmen QAC INTG)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; NEG – negative particle ; الهمزة همزة استفهام ; حرف نفي`
+  - Sumber: [QAC 7:148:12](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A148%3A12%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولما سقط في - 7-149#Teks ayat|Al-A'raf 7:149]]
+  - Bentuk ayat: `لَّمْ`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 7:149:11](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A149%3A11%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فخلف من بعدهم - 7-169#Teks ayat|Al-A'raf 7:169]]
+  - Bentuk ayat: `أَلَمْ`
+  - Makna pada ayat: bukankah
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; NEG – negative particle ; الهمزة همزة استفهام ; حرف نفي
+  - Imbuhan: `أَ` (segmen QAC INTG)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; NEG – negative particle ; الهمزة همزة استفهام ; حرف نفي`
+  - Sumber: [QAC 7:169:19](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A169%3A19%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/أولم يتفكروا ما - 7-184#Teks ayat|Al-A'raf 7:184]]
+  - Bentuk ayat: `أَوَلَمْ`
+  - Makna pada ayat: apakah tidak
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; NEG – negative particle ; الهمزة همزة استفهام ; الواو زائدة ; حرف نفي
+  - Imbuhan: `أَ` (segmen QAC INTG), `وَ` (segmen QAC SUP)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; NEG – negative particle ; الهمزة همزة استفهام ; الواو زائدة ; حرف نفي`
+  - Sumber: [QAC 7:184:1](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A184%3A1%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/أولم ينظروا في - 7-185#Teks ayat|Al-A'raf 7:185]]
+  - Bentuk ayat: `أَوَلَمْ`
+  - Makna pada ayat: tidakkah
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; NEG – negative particle ; الهمزة همزة استفهام ; الواو زائدة ; حرف نفي
+  - Imbuhan: `أَ` (segmen QAC INTG), `وَ` (segmen QAC SUP)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; NEG – negative particle ; الهمزة همزة استفهام ; الواو زائدة ; حرف نفي`
+  - Sumber: [QAC 7:185:1](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A185%3A1%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإذا لم تأتهم - 7-203#Teks ayat|Al-A'raf 7:203]]
+  - Bentuk ayat: `لَمْ`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 7:203:2](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A203%3A2%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/فلم تقتلوهم ولكن - 8-17#Teks ayat|Al-Anfal 8:17]]
+  - Bentuk ayat: `فَلَمْ`
+  - Makna pada ayat: maka bukan
+  - Fungsi gramatikal: REM – prefixed resumption particle ; NEG – negative particle ; الفاء استئنافية ; حرف نفي
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; NEG – negative particle ; الفاء استئنافية ; حرف نفي`
+  - Sumber: [QAC 8:17:1](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A17%3A1%29)
 
 ## Pertanyaan terbuka
 

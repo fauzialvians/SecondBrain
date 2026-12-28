@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "salwa"
 occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/يا بني إسرائيل قد - 20-80#Teks ayat|Taha 20:80]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وقطعناهم اثنتي عشرة - 7-160#Teks ayat|Al-A'raf 7:160]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun → Quail ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 20:80:14](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A80%3A14%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وقطعناهم اثنتي عشرة - 7-160#Teks ayat|Al-A'raf 7:160]]
+  - Bentuk ayat: `وَالسَّلْوَىٰ ۖ`
+  - Makna pada ayat: salwa (sebangsa burung puyuh)
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun → Quail ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun → Quail ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 7:160:32](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A160%3A32%29)
 
 ## Pertanyaan terbuka
 

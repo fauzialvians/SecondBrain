@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/أولم يروا أن - 17-99#Teks ayat|Al-Isra 17:99]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/والخيل والبغال والحمير - 16-8#Teks ayat|An-Nahl 16:8]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/أفمن يخلق كمن - 16-17#Teks ayat|An-Nahl 16:17]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/أيشركون ما لا - 7-191#Teks ayat|Al-A'raf 7:191]]"
 cssclasses:
   - arabic-note
 ---
@@ -129,6 +130,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 16:17:5](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A17%3A5%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/أيشركون ما لا - 7-191#Teks ayat|Al-A'raf 7:191]]
+  - Bentuk ayat: `يَخْلُقُ`
+  - Makna pada ayat: menciptakan
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 7:191:4](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A191%3A4%29)
 
 ## Pertanyaan terbuka
 

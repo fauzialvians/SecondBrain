@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/072 Al-Jinn/قل إني لا - 72-21#Teks ayat|Al-Jinn 72:21]]"
   - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/قد كانت لكم - 60-4#Teks ayat|Al-Mumtahanah 60:4]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/قل لا أملك - 10-49#Teks ayat|Yunus 10:49]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قل لا أملك - 7-188#Teks ayat|Al-A'raf 7:188]]"
 cssclasses:
   - arabic-note
 ---
@@ -56,6 +57,13 @@ cssclasses:
   - Fungsi gramatikal: V – 1st person singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 1st person singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 10:49:3](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A49%3A3%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قل لا أملك - 7-188#Teks ayat|Al-A'raf 7:188]]
+  - Bentuk ayat: `أَمْلِكُ`
+  - Makna pada ayat: aku berkuasa
+  - Fungsi gramatikal: V – 1st person singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 1st person singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 7:188:3](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A188%3A3%29)
 
 ## Pertanyaan terbuka
 

@@ -22,6 +22,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/وقل للمؤمنات يغضضن - 24-31#Teks ayat|An-Nur 24:31]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/والقواعد من النساء - 24-60#Teks ayat|An-Nur 24:60]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وإذ قال موسى - 14-6#Teks ayat|Ibrahim 14:6]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وقال الملأ من - 7-127#Teks ayat|Al-A'raf 7:127]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإذ أنجيناكم من - 7-141#Teks ayat|Al-A'raf 7:141]]"
 cssclasses:
   - arabic-note
 ---
@@ -218,6 +220,24 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative feminine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 14:6:20](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A6%3A20%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وقال الملأ من - 7-127#Teks ayat|Al-A'raf 7:127]]
+  - Bentuk ayat: `نِسَاءَهُمْ`
+  - Makna pada ayat: perempuan-perempuan mereka
+  - Fungsi gramatikal: N – accusative feminine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative feminine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 7:127:18](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A127%3A18%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإذ أنجيناكم من - 7-141#Teks ayat|Al-A'raf 7:141]]
+  - Bentuk ayat: `نِسَاءَكُمْ ۚ`
+  - Makna pada ayat: wanita-wanitamu
+  - Fungsi gramatikal: N – accusative feminine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative feminine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 7:141:12](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A141%3A12%29)
 
 ## Pertanyaan terbuka
 

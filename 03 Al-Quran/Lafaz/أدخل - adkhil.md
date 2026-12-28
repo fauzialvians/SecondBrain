@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/وأدخل يدك في - 27-12#Teks ayat|An-Naml 27:12]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/فتبسم ضاحكا من - 27-19#Teks ayat|An-Naml 27:19]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وقل رب أدخلني - 17-80#Teks ayat|Al-Isra 17:80]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال رب اغفر - 7-151#Teks ayat|Al-A'raf 7:151]]"
 cssclasses:
   - arabic-note
 ---
@@ -70,6 +71,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 2nd person masculine singular (form IV) imperative verb ; PRON – 1st person singular object pronoun ; فعل أمر والياء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 17:80:3](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A80%3A3%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قال رب اغفر - 7-151#Teks ayat|Al-A'raf 7:151]]
+  - Bentuk ayat: `وَأَدْخِلْنَا`
+  - Makna pada ayat: dan masukkanlah kami
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form IV) imperative verb ; PRON – 1st person plural object pronoun ; الواو عاطفة ; فعل أمر و«نا» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form IV) imperative verb ; PRON – 1st person plural object pronoun ; الواو عاطفة ; فعل أمر و«نا» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 7:151:6](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A151%3A6%29)
 
 ## Pertanyaan terbuka
 

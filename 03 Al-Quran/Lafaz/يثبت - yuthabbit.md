@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/047 Muhammad/يا أيها الذين آمنوا - 47-7#Teks ayat|Muhammad 47:7]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/قل نزله روح - 16-102#Teks ayat|An-Nahl 16:102]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/يثبت الله الذين - 14-27#Teks ayat|Ibrahim 14:27]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/إذ يغشيكم النعاس - 8-11#Teks ayat|Al-Anfal 8:11]]"
 cssclasses:
   - arabic-note
 ---
@@ -57,6 +58,14 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form II) imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular (form II) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 14:27:1](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A27%3A1%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/إذ يغشيكم النعاس - 8-11#Teks ayat|Al-Anfal 8:11]]
+  - Bentuk ayat: `وَيُثَبِّتَ`
+  - Makna pada ayat: dan Dia memperteguh
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form II) imperfect verb, subjunctive mood ; الواو عاطفة ; فعل مضارع منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form II) imperfect verb, subjunctive mood ; الواو عاطفة ; فعل مضارع منصوب`
+  - Sumber: [QAC 8:11:20](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A11%3A20%29)
 
 ## Pertanyaan terbuka
 

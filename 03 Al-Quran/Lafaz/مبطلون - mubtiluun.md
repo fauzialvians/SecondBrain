@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/ولقد أرسلنا رسلا - 40-78#Teks ayat|Ghafir 40:78]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وما كنت تتلو - 29-48#Teks ayat|Al-Ankabut 29:48]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/ولقد ضربنا للناس - 30-58#Teks ayat|Ar-Rum 30:58]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/أو تقولوا إنما - 7-173#Teks ayat|Al-A'raf 7:173]]"
 cssclasses:
   - arabic-note
 ---
@@ -66,6 +67,14 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural (form IV) active participle ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural (form IV) active participle ; اسم مرفوع`
   - Sumber: [QAC 30:58:19](https://corpus.quran.com/wordmorphology.jsp?location=%2830%3A58%3A19%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/أو تقولوا إنما - 7-173#Teks ayat|Al-A'raf 7:173]]
+  - Bentuk ayat: `الْمُبْطِلُونَ`
+  - Makna pada ayat: orang-orang yang sesat
+  - Fungsi gramatikal: N – nominative masculine plural (form IV) active participle ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural (form IV) active participle ; اسم مرفوع`
+  - Sumber: [QAC 7:173:15](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A173%3A15%29)
 
 ## Pertanyaan terbuka
 

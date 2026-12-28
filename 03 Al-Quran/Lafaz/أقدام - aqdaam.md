@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/يعرف المجرمون بسيماهم - 55-41#Teks ayat|Ar-Rahman 55:41]]"
   - "[[03 Al-Quran/Ayat/047 Muhammad/يا أيها الذين آمنوا - 47-7#Teks ayat|Muhammad 47:7]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/وقال الذين كفروا - 41-29#Teks ayat|Fussilat 41:29]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/إذ يغشيكم النعاس - 8-11#Teks ayat|Al-Anfal 8:11]]"
 cssclasses:
   - arabic-note
 ---
@@ -61,6 +62,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 1st person plural possessive pronoun ; اسم مجرور و«نا» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 41:29:13](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A29%3A13%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/إذ يغشيكم النعاس - 8-11#Teks ayat|Al-Anfal 8:11]]
+  - Bentuk ayat: `الْأَقْدَامَ`
+  - Makna pada ayat: telapak kaki
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 8:11:22](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A11%3A22%29)
 
 ## Pertanyaan terbuka
 

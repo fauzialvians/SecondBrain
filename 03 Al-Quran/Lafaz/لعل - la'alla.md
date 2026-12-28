@@ -80,6 +80,16 @@ occurrences:
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/يا أيها الذين آمنوا - 8-45#Teks ayat|Al-Anfal 8:45]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/فإما تثقفنهم في - 8-57#Teks ayat|Al-Anfal 8:57]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/وإن نكثوا أيمانهم - 9-12#Teks ayat|At-Tawbah 9:12]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وما أرسلنا في - 7-94#Teks ayat|Al-A'raf 7:94]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولقد أخذنا آل - 7-130#Teks ayat|Al-A'raf 7:130]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قل يا أيها الناس - 7-158#Teks ayat|Al-A'raf 7:158]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإذ قالت أمة - 7-164#Teks ayat|Al-A'raf 7:164]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وقطعناهم في الأرض - 7-168#Teks ayat|Al-A'raf 7:168]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإذ نتقنا الجبل - 7-171#Teks ayat|Al-A'raf 7:171]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وكذلك نفصل الآيات - 7-174#Teks ayat|Al-A'raf 7:174]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولو شئنا لرفعناه - 7-176#Teks ayat|Al-A'raf 7:176]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإذا قرئ القرآن - 7-204#Teks ayat|Al-A'raf 7:204]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/واذكروا إذ أنتم - 8-26#Teks ayat|Al-Anfal 8:26]]"
 cssclasses:
   - arabic-note
 ---
@@ -803,6 +813,96 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; حرف نصب من اخوات «ان» و«هم» ضمير متصل في محل نصب اسم «لعل»`
   - Sumber: [QAC 9:12:17](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A12%3A17%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وما أرسلنا في - 7-94#Teks ayat|Al-A'raf 7:94]]
+  - Bentuk ayat: `لَعَلَّهُمْ`
+  - Makna pada ayat: supaya mereka
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; حرف نصب من اخوات «ان» و«هم» ضمير متصل في محل نصب اسم «لعل»
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; حرف نصب من اخوات «ان» و«هم» ضمير متصل في محل نصب اسم «لعل»`
+  - Sumber: [QAC 7:94:12](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A94%3A12%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولقد أخذنا آل - 7-130#Teks ayat|Al-A'raf 7:130]]
+  - Bentuk ayat: `لَعَلَّهُمْ`
+  - Makna pada ayat: supaya mereka
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; حرف نصب من اخوات «ان» و«هم» ضمير متصل في محل نصب اسم «لعل»
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; حرف نصب من اخوات «ان» و«هم» ضمير متصل في محل نصب اسم «لعل»`
+  - Sumber: [QAC 7:130:9](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A130%3A9%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قل يا أيها الناس - 7-158#Teks ayat|Al-A'raf 7:158]]
+  - Bentuk ayat: `لَعَلَّكُمْ`
+  - Makna pada ayat: agar kalian
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 2nd person masculine plural object pronoun ; حرف نصب من اخوات «ان» والكاف ضمير متصل في محل نصب اسم «لعل»
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 2nd person masculine plural object pronoun ; حرف نصب من اخوات «ان» والكاف ضمير متصل في محل نصب اسم «لعل»`
+  - Sumber: [QAC 7:158:30](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A158%3A30%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإذ قالت أمة - 7-164#Teks ayat|Al-A'raf 7:164]]
+  - Bentuk ayat: `وَلَعَلَّهُمْ`
+  - Makna pada ayat: dan agar mereka
+  - Fungsi gramatikal: REM – prefixed resumption particle ; ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; الواو استئنافية ; حرف نصب من اخوات «ان» و«هم» ضمير متصل في محل نصب اسم «لعل»
+  - Imbuhan: `وَ` (segmen QAC REM), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; الواو استئنافية ; حرف نصب من اخوات «ان» و«هم» ضمير متصل في محل نصب اسم «لعل»`
+  - Sumber: [QAC 7:164:18](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A164%3A18%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وقطعناهم في الأرض - 7-168#Teks ayat|Al-A'raf 7:168]]
+  - Bentuk ayat: `لَعَلَّهُمْ`
+  - Makna pada ayat: supaya mereka
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; حرف نصب من اخوات «ان» و«هم» ضمير متصل في محل نصب اسم «لعل»
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; حرف نصب من اخوات «ان» و«هم» ضمير متصل في محل نصب اسم «لعل»`
+  - Sumber: [QAC 7:168:13](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A168%3A13%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإذ نتقنا الجبل - 7-171#Teks ayat|Al-A'raf 7:171]]
+  - Bentuk ayat: `لَعَلَّكُمْ`
+  - Makna pada ayat: agar kalian
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 2nd person masculine plural object pronoun ; حرف نصب من اخوات «ان» والكاف ضمير متصل في محل نصب اسم «لعل»
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 2nd person masculine plural object pronoun ; حرف نصب من اخوات «ان» والكاف ضمير متصل في محل نصب اسم «لعل»`
+  - Sumber: [QAC 7:171:18](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A171%3A18%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وكذلك نفصل الآيات - 7-174#Teks ayat|Al-A'raf 7:174]]
+  - Bentuk ayat: `وَلَعَلَّهُمْ`
+  - Makna pada ayat: dan agar mereka
+  - Fungsi gramatikal: REM – prefixed resumption particle ; ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; الواو استئنافية ; حرف نصب من اخوات «ان» و«هم» ضمير متصل في محل نصب اسم «لعل»
+  - Imbuhan: `وَ` (segmen QAC REM), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; الواو استئنافية ; حرف نصب من اخوات «ان» و«هم» ضمير متصل في محل نصب اسم «لعل»`
+  - Sumber: [QAC 7:174:4](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A174%3A4%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولو شئنا لرفعناه - 7-176#Teks ayat|Al-A'raf 7:176]]
+  - Bentuk ayat: `لَعَلَّهُمْ`
+  - Makna pada ayat: agar mereka
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; حرف نصب من اخوات «ان» و«هم» ضمير متصل في محل نصب اسم «لعل»
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; حرف نصب من اخوات «ان» و«هم» ضمير متصل في محل نصب اسم «لعل»`
+  - Sumber: [QAC 7:176:29](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A176%3A29%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإذا قرئ القرآن - 7-204#Teks ayat|Al-A'raf 7:204]]
+  - Bentuk ayat: `لَعَلَّكُمْ`
+  - Makna pada ayat: agar kalian
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 2nd person masculine plural object pronoun ; حرف نصب من اخوات «ان» والكاف ضمير متصل في محل نصب اسم «لعل»
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 2nd person masculine plural object pronoun ; حرف نصب من اخوات «ان» والكاف ضمير متصل في محل نصب اسم «لعل»`
+  - Sumber: [QAC 7:204:7](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A204%3A7%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/واذكروا إذ أنتم - 8-26#Teks ayat|Al-Anfal 8:26]]
+  - Bentuk ayat: `لَعَلَّكُمْ`
+  - Makna pada ayat: agar kalian
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 2nd person masculine plural object pronoun ; حرف نصب من اخوات «ان» والكاف ضمير متصل في محل نصب اسم «لعل»
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 2nd person masculine plural object pronoun ; حرف نصب من اخوات «ان» والكاف ضمير متصل في محل نصب اسم «لعل»`
+  - Sumber: [QAC 8:26:18](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A26%3A18%29)
 
 ## Pertanyaan terbuka
 

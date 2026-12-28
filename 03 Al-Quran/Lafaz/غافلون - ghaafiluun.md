@@ -15,6 +15,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/إن الذين لا - 10-7#Teks ayat|Yunus 10:7]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/فكفى بالله شهيدا - 10-29#Teks ayat|Yunus 10:29]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/فاليوم ننجيك ببدنك - 10-92#Teks ayat|Yunus 10:92]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فانتقمنا منهم فأغرقناهم - 7-136#Teks ayat|Al-A'raf 7:136]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/سأصرف عن آياتي - 7-146#Teks ayat|Al-A'raf 7:146]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإذ أخذ ربك - 7-172#Teks ayat|Al-A'raf 7:172]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولقد ذرأنا لجهنم - 7-179#Teks ayat|Al-A'raf 7:179]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/واذكر ربك في - 7-205#Teks ayat|Al-A'raf 7:205]]"
 cssclasses:
   - arabic-note
 ---
@@ -117,6 +122,43 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine plural active participle ; اللام لام التوكيد ; اسم مرفوع`
   - Sumber: [QAC 10:92:14](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A92%3A14%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فانتقمنا منهم فأغرقناهم - 7-136#Teks ayat|Al-A'raf 7:136]]
+  - Bentuk ayat: `غَافِلِينَ`
+  - Makna pada ayat: orang-orang yang lalai
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 7:136:11](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A136%3A11%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/سأصرف عن آياتي - 7-146#Teks ayat|Al-A'raf 7:146]]
+  - Bentuk ayat: `غَافِلِينَ`
+  - Makna pada ayat: orang-orang yang lalai
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 7:146:36](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A146%3A36%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإذ أخذ ربك - 7-172#Teks ayat|Al-A'raf 7:172]]
+  - Bentuk ayat: `غَافِلِينَ`
+  - Makna pada ayat: orang-orang yang lalai
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 7:172:26](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A172%3A26%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولقد ذرأنا لجهنم - 7-179#Teks ayat|Al-A'raf 7:179]]
+  - Bentuk ayat: `الْغَافِلُونَ`
+  - Makna pada ayat: orang-orang yang lalai
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 7:179:30](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A179%3A30%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/واذكر ربك في - 7-205#Teks ayat|Al-A'raf 7:205]]
+  - Bentuk ayat: `الْغَافِلِينَ`
+  - Makna pada ayat: orang-orang yang lalai
+  - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 7:205:16](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A205%3A16%29)
 
 ## Pertanyaan terbuka
 

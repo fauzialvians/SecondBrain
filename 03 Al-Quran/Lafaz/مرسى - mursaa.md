@@ -7,6 +7,7 @@ meaning: "kedatangan; waktu berlabuh"
 occurrences:
   - "[[03 Al-Quran/Ayat/079 An-Naziat/يسألونك عن الساعة - 79-42#Teks ayat|An-Nazi'at 79:42]]"
   - "[[03 Al-Quran/Ayat/011 Hud/وقال اركبوا فيها - 11-41#Teks ayat|Hud 11:41]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/يسألونك عن الساعة - 7-187#Teks ayat|Al-A'raf 7:187]]"
 cssclasses:
   - arabic-note
 ---
@@ -52,6 +53,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine (form IV) passive participle ; PRON – 3rd person feminine singular possessive pronoun ; الواو عاطفة ; اسم مجرور و«ها» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 11:41:7](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A41%3A7%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/يسألونك عن الساعة - 7-187#Teks ayat|Al-A'raf 7:187]]
+  - Bentuk ayat: `مُرْسَاهَا ۖ`
+  - Makna pada ayat: terjadinya
+  - Fungsi gramatikal: N – nominative masculine (form IV) passive participle ; PRON – 3rd person feminine singular possessive pronoun ; اسم مرفوع و«ها» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine (form IV) passive participle ; PRON – 3rd person feminine singular possessive pronoun ; اسم مرفوع و«ها» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 7:187:5](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A187%3A5%29)
 
 ## Pertanyaan terbuka
 

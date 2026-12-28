@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "dua golongan"
 occurrences:
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/وإن طائفتان من - 49-9#Teks ayat|Al-Hujurat 49:9]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/وإذ يعدكم الله - 8-7#Teks ayat|Al-Anfal 8:7]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,14 @@ cssclasses:
   - Fungsi gramatikal: N – genitive feminine dual noun ; اسم مجرور
   - Morfologi QAC: `N – genitive feminine dual noun ; اسم مجرور`
   - Sumber: [QAC 49:9:2](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A9%3A2%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/وإذ يعدكم الله - 8-7#Teks ayat|Al-Anfal 8:7]]
+  - Bentuk ayat: `الطَّائِفَتَيْنِ`
+  - Makna pada ayat: dua golongan itu
+  - Fungsi gramatikal: N – genitive feminine dual noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine dual noun ; اسم مجرور`
+  - Sumber: [QAC 8:7:5](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A7%3A5%29)
 
 ## Pertanyaan terbuka
 

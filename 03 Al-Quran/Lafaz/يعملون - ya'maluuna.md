@@ -39,6 +39,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/وإذا مس الإنسان - 10-12#Teks ayat|Yunus 10:12]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/ولا تكونوا كالذين - 8-47#Teks ayat|Al-Anfal 8:47]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/اشتروا بآيات الله - 9-9#Teks ayat|At-Tawbah 9:9]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فوقع الحق وبطل - 7-118#Teks ayat|Al-A'raf 7:118]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/إن هؤلاء متبر - 7-139#Teks ayat|Al-A'raf 7:139]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/والذين كذبوا بآياتنا - 7-147#Teks ayat|Al-A'raf 7:147]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولله الأسماء الحسنى - 7-180#Teks ayat|Al-A'raf 7:180]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/وقاتلوهم حتى لا - 8-39#Teks ayat|Al-Anfal 8:39]]"
 cssclasses:
   - arabic-note
 ---
@@ -338,6 +343,46 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 9:9:13](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A9%3A13%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فوقع الحق وبطل - 7-118#Teks ayat|Al-A'raf 7:118]]
+  - Bentuk ayat: `يَعْمَلُونَ`
+  - Makna pada ayat: mereka kerjakan
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 7:118:6](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A118%3A6%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/إن هؤلاء متبر - 7-139#Teks ayat|Al-A'raf 7:139]]
+  - Bentuk ayat: `يَعْمَلُونَ`
+  - Makna pada ayat: mereka kerjakan
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 7:139:10](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A139%3A10%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/والذين كذبوا بآياتنا - 7-147#Teks ayat|Al-A'raf 7:147]]
+  - Bentuk ayat: `يَعْمَلُونَ`
+  - Makna pada ayat: mereka kerjakan
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 7:147:13](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A147%3A13%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولله الأسماء الحسنى - 7-180#Teks ayat|Al-A'raf 7:180]]
+  - Bentuk ayat: `يَعْمَلُونَ`
+  - Makna pada ayat: mereka kerjakan
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 7:180:14](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A180%3A14%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/وقاتلوهم حتى لا - 8-39#Teks ayat|Al-Anfal 8:39]]
+  - Bentuk ayat: `يَعْمَلُونَ`
+  - Makna pada ayat: mereka kerjakan
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 8:39:15](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A39%3A15%29)
 
 ## Pertanyaan terbuka
 

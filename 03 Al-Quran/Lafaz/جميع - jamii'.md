@@ -36,6 +36,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/ولا يحزنك قولهم - 10-65#Teks ayat|Yunus 10:65]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/ولو شاء ربك - 10-99#Teks ayat|Yunus 10:99]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/وألف بين قلوبهم - 8-63#Teks ayat|Al-Anfal 8:63]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قل يا أيها الناس - 7-158#Teks ayat|Al-A'raf 7:158]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/ليميز الله الخبيث - 8-37#Teks ayat|Al-Anfal 8:37]]"
 cssclasses:
   - arabic-note
 ---
@@ -328,6 +330,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 8:63:9](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A63%3A9%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قل يا أيها الناس - 7-158#Teks ayat|Al-A'raf 7:158]]
+  - Bentuk ayat: `جَمِيعًا`
+  - Makna pada ayat: semuanya
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 7:158:8](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A158%3A8%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/ليميز الله الخبيث - 8-37#Teks ayat|Al-Anfal 8:37]]
+  - Bentuk ayat: `جَمِيعًا`
+  - Makna pada ayat: semuanya
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 8:37:12](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A37%3A12%29)
 
 ## Pertanyaan terbuka
 

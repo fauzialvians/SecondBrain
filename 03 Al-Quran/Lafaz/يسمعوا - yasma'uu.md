@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "mereka mendengar"
 occurrences:
   - "[[03 Al-Quran/Ayat/035 Fatir/إن تدعوهم لا - 35-14#Teks ayat|Fatir 35:14]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإن تدعوهم إلى - 7-198#Teks ayat|Al-A'raf 7:198]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 35:14:4](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A14%3A4%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإن تدعوهم إلى - 7-198#Teks ayat|Al-A'raf 7:198]]
+  - Bentuk ayat: `يَسْمَعُوا ۖ`
+  - Makna pada ayat: mereka mendengar
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 7:198:6](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A198%3A6%29)
 
 ## Pertanyaan terbuka
 

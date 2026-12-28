@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وقالوا لن نؤمن - 17-90#Teks ayat|Al-Isra 17:90]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/أو يكون لك - 17-93#Teks ayat|Al-Isra 17:93]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/يعتذرون إليكم إذا - 9-94#Teks ayat|At-Tawbah 9:94]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولما وقع عليهم - 7-134#Teks ayat|Al-A'raf 7:134]]"
 cssclasses:
   - arabic-note
 ---
@@ -81,6 +82,15 @@ cssclasses:
   - Fungsi gramatikal: V – 1st person plural (form IV) imperfect verb, subjunctive mood ; فعل مضارع منصوب
   - Morfologi QAC: `V – 1st person plural (form IV) imperfect verb, subjunctive mood ; فعل مضارع منصوب`
   - Sumber: [QAC 9:94:10](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A94%3A10%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولما وقع عليهم - 7-134#Teks ayat|Al-A'raf 7:134]]
+  - Bentuk ayat: `لَنُؤْمِنَنَّ`
+  - Makna pada ayat: sungguh kami akan beriman
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; V – 1st person plural (form IV) imperfect verb ; EMPH – emphatic suffix nūn ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد
+  - Imbuhan: `لَ` (penanda taukid), `نَّ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 1st person plural (form IV) imperfect verb ; EMPH – emphatic suffix nūn ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد`
+  - Sumber: [QAC 7:134:17](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A134%3A17%29)
 
 ## Pertanyaan terbuka
 

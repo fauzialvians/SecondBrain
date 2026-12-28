@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "mereka memungkiri"
 occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/فلما كشفنا عنهم - 43-50#Teks ayat|Az-Zukhruf 43:50]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فلما كشفنا عنهم - 7-135#Teks ayat|Al-A'raf 7:135]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 43:50:7](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A50%3A7%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فلما كشفنا عنهم - 7-135#Teks ayat|Al-A'raf 7:135]]
+  - Bentuk ayat: `يَنكُثُونَ`
+  - Makna pada ayat: mereka ingkari
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 7:135:11](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A135%3A11%29)
 
 ## Pertanyaan terbuka
 

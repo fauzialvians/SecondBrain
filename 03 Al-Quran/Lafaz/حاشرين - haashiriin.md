@@ -7,6 +7,7 @@ meaning: "orang-orang yang mengumpulkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قالوا أرجه وأخاه - 26-36#Teks ayat|Ash-Shu'ara 26:36]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فأرسل فرعون في - 26-53#Teks ayat|Ash-Shu'ara 26:53]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قالوا أرجه وأخاه - 7-111#Teks ayat|Al-A'raf 7:111]]"
 cssclasses:
   - arabic-note
 ---
@@ -47,6 +48,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
   - Sumber: [QAC 26:53:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A53%3A5%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قالوا أرجه وأخاه - 7-111#Teks ayat|Al-A'raf 7:111]]
+  - Bentuk ayat: `حَاشِرِينَ`
+  - Makna pada ayat: orang-orang yang berkumpul
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 7:111:7](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A111%3A7%29)
 
 ## Pertanyaan terbuka
 

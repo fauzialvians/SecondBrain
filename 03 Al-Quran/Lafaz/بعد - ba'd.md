@@ -116,6 +116,17 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-28#Teks ayat|At-Tawbah 9:28]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/لا تعتذروا قد - 9-66#Teks ayat|At-Tawbah 9:66]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/يحلفون بالله ما - 9-74#Teks ayat|At-Tawbah 9:74]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قد افترينا على - 7-89#Teks ayat|Al-A'raf 7:89]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/أولم يهد للذين - 7-100#Teks ayat|Al-A'raf 7:100]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ثم بعثنا من - 7-103#Teks ayat|Al-A'raf 7:103]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قالوا أوذينا من - 7-129#Teks ayat|Al-A'raf 7:129]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/واتخذ قوم موسى - 7-148#Teks ayat|Al-A'raf 7:148]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولما رجع موسى - 7-150#Teks ayat|Al-A'raf 7:150]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/والذين عملوا السيئات - 7-153#Teks ayat|Al-A'raf 7:153]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فخلف من بعدهم - 7-169#Teks ayat|Al-A'raf 7:169]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/أو تقولوا إنما - 7-173#Teks ayat|Al-A'raf 7:173]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/أولم ينظروا في - 7-185#Teks ayat|Al-A'raf 7:185]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/يجادلونك في الحق - 8-6#Teks ayat|Al-Anfal 8:6]]"
 cssclasses:
   - arabic-note
 ---
@@ -1027,9 +1038,110 @@ cssclasses:
   - Morfologi QAC: `T – accusative time adverb ; ظرف زمان منصوب`
   - Sumber: [QAC 9:74:10](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A74%3A10%29)
 
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قد افترينا على - 7-89#Teks ayat|Al-A'raf 7:89]]
+  - Bentuk ayat: `بَعْدَ`
+  - Makna pada ayat: sesudah
+  - Fungsi gramatikal: T – accusative time adverb ; ظرف زمان منصوب
+  - Morfologi QAC: `T – accusative time adverb ; ظرف زمان منصوب`
+  - Sumber: [QAC 7:89:10](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A89%3A10%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/أولم يهد للذين - 7-100#Teks ayat|Al-A'raf 7:100]]
+  - Bentuk ayat: `بَعْدِ`
+  - Makna pada ayat: sesudah
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 7:100:7](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A100%3A7%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ثم بعثنا من - 7-103#Teks ayat|Al-A'raf 7:103]]
+  - Bentuk ayat: `بَعْدِهِم`
+  - Makna pada ayat: sesudah mereka (rasul-rasul)
+  - Fungsi gramatikal: N – genitive noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 7:103:4](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A103%3A4%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قالوا أوذينا من - 7-129#Teks ayat|Al-A'raf 7:129]]
+  - Bentuk ayat: `بَعْدِ`
+  - Makna pada ayat: sesudah
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 7:129:8](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A129%3A8%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/واتخذ قوم موسى - 7-148#Teks ayat|Al-A'raf 7:148]]
+  - Bentuk ayat: `بَعْدِهِ`
+  - Makna pada ayat: sesudahnya
+  - Fungsi gramatikal: N – genitive noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 7:148:5](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A148%3A5%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولما رجع موسى - 7-150#Teks ayat|Al-A'raf 7:150]]
+  - Bentuk ayat: `بَعْدِي ۖ`
+  - Makna pada ayat: sesudahku
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مجرور والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مجرور والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 7:150:12](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A150%3A12%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/والذين عملوا السيئات - 7-153#Teks ayat|Al-A'raf 7:153]]
+  - Bentuk ayat: `بَعْدِهَا`
+  - Makna pada ayat: sesudahnya
+  - Fungsi gramatikal: N – genitive noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مجرور و«ها» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مجرور و«ها» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 7:153:7](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A153%3A7%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/والذين عملوا السيئات - 7-153#Teks ayat|Al-A'raf 7:153]]
+  - Bentuk ayat: `بَعْدِهَا`
+  - Makna pada ayat: sesudahnya
+  - Fungsi gramatikal: N – genitive noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مجرور و«ها» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مجرور و«ها» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 7:153:12](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A153%3A12%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فخلف من بعدهم - 7-169#Teks ayat|Al-A'raf 7:169]]
+  - Bentuk ayat: `بَعْدِهِمْ`
+  - Makna pada ayat: sesudah mereka
+  - Fungsi gramatikal: N – genitive noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 7:169:3](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A169%3A3%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/أو تقولوا إنما - 7-173#Teks ayat|Al-A'raf 7:173]]
+  - Bentuk ayat: `بَعْدِهِمْ ۖ`
+  - Makna pada ayat: sesudahnya
+  - Fungsi gramatikal: N – genitive noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 7:173:11](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A173%3A11%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/أولم ينظروا في - 7-185#Teks ayat|Al-A'raf 7:185]]
+  - Bentuk ayat: `بَعْدَهُ`
+  - Makna pada ayat: sesudahnya (Al Quran)
+  - Fungsi gramatikal: T – accusative time adverb ; PRON – 3rd person masculine singular possessive pronoun ; ظرف زمان منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `T – accusative time adverb ; PRON – 3rd person masculine singular possessive pronoun ; ظرف زمان منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 7:185:21](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A185%3A21%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/يجادلونك في الحق - 8-6#Teks ayat|Al-Anfal 8:6]]
+  - Bentuk ayat: `بَعْدَ مَا`
+  - Makna pada ayat: sesudah
+  - Fungsi gramatikal: T – time adverb ; REL – relative pronoun ; ظرف زمان ; اسم موصول
+  - Morfologi QAC: `T – time adverb ; REL – relative pronoun ; ظرف زمان ; اسم موصول`
+  - Sumber: [QAC 8:6:4](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A6%3A4%29)
+
 ## Pertanyaan terbuka
 
 - Teks ayat 13:37 di Quran.com menulis `بَعْدَمَا` bersambung, sedangkan token katanya `بَعْدَ مَا` memakai spasi. Keduanya disalin apa adanya; perlu dibandingkan dengan mushaf.
+- Teks ayat 8:6 di Quran.com menulis `بَعْدَمَا` bersambung, sedangkan token katanya `بَعْدَ مَا` memakai spasi. Keduanya disalin apa adanya; perlu dibandingkan dengan mushaf.
 
 ## Tautan
 

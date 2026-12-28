@@ -3,7 +3,7 @@ type: quran-lexeme
 lemma: "أَوْلِيَاء"
 root: "[[03 Al-Quran/Akar Kata/Referensi/ولي|ولي]]"
 part_of_speech: "isim (QAC POS N)"
-meaning: "penolong/sahabat; pelindung"
+meaning: "penolong/sahabat; pelindung; penguasa/pengurus"
 occurrences:
   - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها الذين آمنوا - 60-1#Teks ayat|Al-Mumtahanah 60:1]]"
   - "[[03 Al-Quran/Ayat/062 Al-Jumuah/قل يا أيها الذين - 62-6#Teks ayat|Al-Jumu'ah 62:6]]"
@@ -29,6 +29,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/والذين كفروا بعضهم - 8-73#Teks ayat|Al-Anfal 8:73]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-23#Teks ayat|At-Tawbah 9:23]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/والمؤمنون والمؤمنات بعضهم - 9-71#Teks ayat|At-Tawbah 9:71]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/وما لهم ألا - 8-34#Teks ayat|Al-Anfal 8:34]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,7 +40,7 @@ cssclasses:
 > **Lafaz:** أَوْلِيَاء
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/ولي|ولي]]
 > **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
-> **Arti ringkas:** penolong/sahabat; pelindung
+> **Arti ringkas:** penolong/sahabat; pelindung; penguasa/pengurus
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -228,6 +229,24 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
   - Sumber: [QAC 9:71:4](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A71%3A4%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/وما لهم ألا - 8-34#Teks ayat|Al-Anfal 8:34]]
+  - Bentuk ayat: `أَوْلِيَاءَهُ ۚ`
+  - Makna pada ayat: penguasa-penguasanya
+  - Fungsi gramatikal: N – accusative masculine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 8:34:13](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A34%3A13%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/وما لهم ألا - 8-34#Teks ayat|Al-Anfal 8:34]]
+  - Bentuk ayat: `أَوْلِيَاؤُهُ`
+  - Makna pada ayat: penguasanya
+  - Fungsi gramatikal: N – nominative masculine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 8:34:15](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A34%3A15%29)
 
 ## Pertanyaan terbuka
 

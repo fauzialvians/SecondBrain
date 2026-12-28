@@ -19,6 +19,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/وكذلك مكنا ليوسف - 12-56#Teks ayat|Yusuf 12:56]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/ولما دخلوا من - 12-68#Teks ayat|Yusuf 12:68]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/فإذا انسلخ الأشهر - 9-5#Teks ayat|At-Tawbah 9:5]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإذ قيل لهم - 7-161#Teks ayat|Al-A'raf 7:161]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/والذين كذبوا بآياتنا - 7-182#Teks ayat|Al-A'raf 7:182]]"
 cssclasses:
   - arabic-note
 ---
@@ -144,6 +146,20 @@ cssclasses:
   - Fungsi gramatikal: LOC – location adverb ; ظرف مكان
   - Morfologi QAC: `LOC – location adverb ; ظرف مكان`
   - Sumber: [QAC 9:5:7](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A5%3A7%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإذ قيل لهم - 7-161#Teks ayat|Al-A'raf 7:161]]
+  - Bentuk ayat: `حَيْثُ`
+  - Makna pada ayat: dimana saja
+  - Fungsi gramatikal: LOC – location adverb ; ظرف مكان
+  - Morfologi QAC: `LOC – location adverb ; ظرف مكان`
+  - Sumber: [QAC 7:161:9](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A161%3A9%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/والذين كذبوا بآياتنا - 7-182#Teks ayat|Al-A'raf 7:182]]
+  - Bentuk ayat: `حَيْثُ`
+  - Makna pada ayat: arah
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 7:182:6](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A182%3A6%29)
 
 ## Pertanyaan terbuka
 

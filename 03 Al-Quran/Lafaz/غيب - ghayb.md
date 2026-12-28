@@ -43,6 +43,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/يعتذرون إليكم إذا - 9-94#Teks ayat|At-Tawbah 9:94]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/وقل اعملوا فسيرى - 9-105#Teks ayat|At-Tawbah 9:105]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/ويقولون لولا أنزل - 10-20#Teks ayat|Yunus 10:20]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قل لا أملك - 7-188#Teks ayat|Al-A'raf 7:188]]"
 cssclasses:
   - arabic-note
 ---
@@ -378,6 +379,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 10:20:10](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A20%3A10%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قل لا أملك - 7-188#Teks ayat|Al-A'raf 7:188]]
+  - Bentuk ayat: `الْغَيْبَ`
+  - Makna pada ayat: yang gaib
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 7:188:15](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A188%3A15%29)
 
 ## Pertanyaan terbuka
 

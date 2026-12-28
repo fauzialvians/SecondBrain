@@ -31,6 +31,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وضرب الله مثلا - 16-112#Teks ayat|An-Nahl 16:112]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/واسأل القرية التي - 12-82#Teks ayat|Yusuf 12:82]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/فلولا كانت قرية - 10-98#Teks ayat|Yunus 10:98]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال الملأ الذين - 7-88#Teks ayat|Al-A'raf 7:88]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وما أرسلنا في - 7-94#Teks ayat|Al-A'raf 7:94]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإذ قيل لهم - 7-161#Teks ayat|Al-A'raf 7:161]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/واسألهم عن القرية - 7-163#Teks ayat|Al-A'raf 7:163]]"
 cssclasses:
   - arabic-note
 ---
@@ -276,6 +280,39 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative feminine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 10:98:3](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A98%3A3%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قال الملأ الذين - 7-88#Teks ayat|Al-A'raf 7:88]]
+  - Bentuk ayat: `قَرْيَتِنَا`
+  - Makna pada ayat: negeri kami
+  - Fungsi gramatikal: N – genitive feminine noun ; PRON – 1st person plural possessive pronoun ; اسم مجرور و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine noun ; PRON – 1st person plural possessive pronoun ; اسم مجرور و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 7:88:13](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A88%3A13%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وما أرسلنا في - 7-94#Teks ayat|Al-A'raf 7:94]]
+  - Bentuk ayat: `قَرْيَةٍ`
+  - Makna pada ayat: sebuah negeri
+  - Fungsi gramatikal: N – genitive feminine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 7:94:4](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A94%3A4%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإذ قيل لهم - 7-161#Teks ayat|Al-A'raf 7:161]]
+  - Bentuk ayat: `الْقَرْيَةَ`
+  - Makna pada ayat: negeri
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 7:161:6](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A161%3A6%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/واسألهم عن القرية - 7-163#Teks ayat|Al-A'raf 7:163]]
+  - Bentuk ayat: `الْقَرْيَةِ`
+  - Makna pada ayat: negeri
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 7:163:3](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A163%3A3%29)
 
 ## Pertanyaan terbuka
 

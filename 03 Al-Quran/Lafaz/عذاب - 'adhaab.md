@@ -237,6 +237,14 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/يحلفون بالله ما - 9-74#Teks ayat|At-Tawbah 9:74]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/الذين يلمزون المطوعين - 9-79#Teks ayat|At-Tawbah 9:79]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/وجاء المعذرون من - 9-90#Teks ayat|At-Tawbah 9:90]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإذ أنجيناكم من - 7-141#Teks ayat|Al-A'raf 7:141]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/واكتب لنا في - 7-156#Teks ayat|Al-A'raf 7:156]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإذ قالت أمة - 7-164#Teks ayat|Al-A'raf 7:164]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فلما نسوا ما - 7-165#Teks ayat|Al-A'raf 7:165]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإذ تأذن ربك - 7-167#Teks ayat|Al-A'raf 7:167]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/ذلكم فذوقوه وأن - 8-14#Teks ayat|Al-Anfal 8:14]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/وإذ قالوا اللهم - 8-32#Teks ayat|Al-Anfal 8:32]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/وما كان صلاتهم - 8-35#Teks ayat|Al-Anfal 8:35]]"
 cssclasses:
   - arabic-note
 ---
@@ -2211,6 +2219,72 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 9:90:16](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A90%3A16%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإذ أنجيناكم من - 7-141#Teks ayat|Al-A'raf 7:141]]
+  - Bentuk ayat: `الْعَذَابِ ۖ`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 7:141:8](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A141%3A8%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/واكتب لنا في - 7-156#Teks ayat|Al-A'raf 7:156]]
+  - Bentuk ayat: `عَذَابِي`
+  - Makna pada ayat: azabKu
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 7:156:13](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A156%3A13%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإذ قالت أمة - 7-164#Teks ayat|Al-A'raf 7:164]]
+  - Bentuk ayat: `عَذَابًا`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 7:164:12](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A164%3A12%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فلما نسوا ما - 7-165#Teks ayat|Al-A'raf 7:165]]
+  - Bentuk ayat: `بِعَذَابٍ`
+  - Makna pada ayat: dengan siksaan
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 7:165:14](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A165%3A14%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإذ تأذن ربك - 7-167#Teks ayat|Al-A'raf 7:167]]
+  - Bentuk ayat: `الْعَذَابِ ۗ`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 7:167:12](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A167%3A12%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/ذلكم فذوقوه وأن - 8-14#Teks ayat|Al-Anfal 8:14]]
+  - Bentuk ayat: `عَذَابَ`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 8:14:5](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A14%3A5%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/وإذ قالوا اللهم - 8-32#Teks ayat|Al-Anfal 8:32]]
+  - Bentuk ayat: `بِعَذَابٍ`
+  - Makna pada ayat: dengan azab
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 8:32:18](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A32%3A18%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/وما كان صلاتهم - 8-35#Teks ayat|Al-Anfal 8:35]]
+  - Bentuk ayat: `الْعَذَابَ`
+  - Makna pada ayat: azab
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 8:35:10](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A35%3A10%29)
 
 ## Pertanyaan terbuka
 

@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/قال يا قوم أرأيتم - 11-63#Teks ayat|Hud 11:63]]"
   - "[[03 Al-Quran/Ayat/011 Hud/قال يا قوم أرأيتم - 11-88#Teks ayat|Hud 11:88]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/إذ أنتم بالعدوة - 8-42#Teks ayat|Al-Anfal 8:42]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/حقيق على أن - 7-105#Teks ayat|Al-A'raf 7:105]]"
 cssclasses:
   - arabic-note
 ---
@@ -147,6 +148,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive feminine singular indefinite noun ; اسم مجرور`
   - Sumber: [QAC 8:42:31](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A42%3A31%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/حقيق على أن - 7-105#Teks ayat|Al-A'raf 7:105]]
+  - Bentuk ayat: `بِبَيِّنَةٍ`
+  - Makna pada ayat: dengan bukti-bukti nyata
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine singular indefinite noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine singular indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 7:105:12](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A105%3A12%29)
 
 ## Pertanyaan terbuka
 

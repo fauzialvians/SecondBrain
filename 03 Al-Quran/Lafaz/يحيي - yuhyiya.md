@@ -25,6 +25,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وهو الذي أحياكم - 22-66#Teks ayat|Al-Hajj 22:66]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/إن الله له - 9-116#Teks ayat|At-Tawbah 9:116]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/هو يحيي ويميت - 10-56#Teks ayat|Yunus 10:56]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قل يا أيها الناس - 7-158#Teks ayat|Al-A'raf 7:158]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/يا أيها الذين آمنوا - 8-24#Teks ayat|Al-Anfal 8:24]]"
 cssclasses:
   - arabic-note
 ---
@@ -204,6 +206,22 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 10:56:2](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A56%3A2%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قل يا أيها الناس - 7-158#Teks ayat|Al-A'raf 7:158]]
+  - Bentuk ayat: `يُحْيِي`
+  - Makna pada ayat: yang menghidupkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 7:158:18](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A158%3A18%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/يا أيها الذين آمنوا - 8-24#Teks ayat|Al-Anfal 8:24]]
+  - Bentuk ayat: `يُحْيِيكُمْ ۖ`
+  - Makna pada ayat: Dia menghidupkan kalian
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 8:24:10](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A24%3A10%29)
 
 ## Pertanyaan terbuka
 

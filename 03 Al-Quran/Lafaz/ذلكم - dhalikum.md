@@ -31,6 +31,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/إن ربكم الله - 10-3#Teks ayat|Yunus 10:3]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/فذلكم الله ربكم - 10-32#Teks ayat|Yunus 10:32]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/انفروا خفافا وثقالا - 9-41#Teks ayat|At-Tawbah 9:41]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإذ أنجيناكم من - 7-141#Teks ayat|Al-A'raf 7:141]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/ذلكم فذوقوه وأن - 8-14#Teks ayat|Al-Anfal 8:14]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/ذلكم وأن الله - 8-18#Teks ayat|Al-Anfal 8:18]]"
 cssclasses:
   - arabic-note
 ---
@@ -257,6 +260,27 @@ cssclasses:
   - Fungsi gramatikal: DEM – 2nd person masculine plural demonstrative pronoun ; اسم اشارة
   - Morfologi QAC: `DEM – 2nd person masculine plural demonstrative pronoun ; اسم اشارة`
   - Sumber: [QAC 9:41:10](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A41%3A10%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإذ أنجيناكم من - 7-141#Teks ayat|Al-A'raf 7:141]]
+  - Bentuk ayat: `ذَٰلِكُم`
+  - Makna pada ayat: yang demikian
+  - Fungsi gramatikal: DEM – 2nd person masculine plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – 2nd person masculine plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 7:141:14](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A141%3A14%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/ذلكم فذوقوه وأن - 8-14#Teks ayat|Al-Anfal 8:14]]
+  - Bentuk ayat: `ذَٰلِكُمْ`
+  - Makna pada ayat: demikian itulah
+  - Fungsi gramatikal: DEM – 2nd person masculine plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – 2nd person masculine plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 8:14:1](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A14%3A1%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/ذلكم وأن الله - 8-18#Teks ayat|Al-Anfal 8:18]]
+  - Bentuk ayat: `ذَٰلِكُمْ`
+  - Makna pada ayat: demikianlah
+  - Fungsi gramatikal: DEM – 2nd person masculine plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – 2nd person masculine plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 8:18:1](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A18%3A1%29)
 
 ## Pertanyaan terbuka
 

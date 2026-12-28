@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فكبكبوا فيها هم - 26-94#Teks ayat|Ash-Shu'ara 26:94]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/والشعراء يتبعهم الغاوون - 26-224#Teks ayat|Ash-Shu'ara 26:224]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/إن عبادي ليس - 15-42#Teks ayat|Al-Hijr 15:42]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/واتل عليهم نبأ - 7-175#Teks ayat|Al-A'raf 7:175]]"
 cssclasses:
   - arabic-note
 ---
@@ -75,6 +76,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
   - Sumber: [QAC 15:42:11](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A42%3A11%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/واتل عليهم نبأ - 7-175#Teks ayat|Al-A'raf 7:175]]
+  - Bentuk ayat: `الْغَاوِينَ`
+  - Makna pada ayat: orang-orang yang sesat
+  - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 7:175:13](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A175%3A13%29)
 
 ## Pertanyaan terbuka
 

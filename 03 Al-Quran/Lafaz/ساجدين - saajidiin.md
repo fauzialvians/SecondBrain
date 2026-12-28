@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/فسبح بحمد ربك - 15-98#Teks ayat|Al-Hijr 15:98]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/إذ قال يوسف - 12-4#Teks ayat|Yusuf 12:4]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/التائبون العابدون الحامدون - 9-112#Teks ayat|At-Tawbah 9:112]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وألقي السحرة ساجدين - 7-120#Teks ayat|Al-A'raf 7:120]]"
 cssclasses:
   - arabic-note
 ---
@@ -108,6 +109,13 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
   - Sumber: [QAC 9:112:6](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A112%3A6%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وألقي السحرة ساجدين - 7-120#Teks ayat|Al-A'raf 7:120]]
+  - Bentuk ayat: `سَاجِدِينَ`
+  - Makna pada ayat: bersujud
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 7:120:3](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A120%3A3%29)
 
 ## Pertanyaan terbuka
 

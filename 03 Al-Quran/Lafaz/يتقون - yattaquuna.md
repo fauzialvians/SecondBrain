@@ -15,6 +15,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/إن في اختلاف - 10-6#Teks ayat|Yunus 10:6]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/الذين آمنوا وكانوا - 10-63#Teks ayat|Yunus 10:63]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/الذين عاهدت منهم - 8-56#Teks ayat|Al-Anfal 8:56]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/واكتب لنا في - 7-156#Teks ayat|Al-A'raf 7:156]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإذ قالت أمة - 7-164#Teks ayat|Al-A'raf 7:164]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فخلف من بعدهم - 7-169#Teks ayat|Al-A'raf 7:169]]"
 cssclasses:
   - arabic-note
 ---
@@ -121,6 +124,30 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 8:56:12](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A56%3A12%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/واكتب لنا في - 7-156#Teks ayat|Al-A'raf 7:156]]
+  - Bentuk ayat: `يَتَّقُونَ`
+  - Makna pada ayat: mereka bertakwa
+  - Fungsi gramatikal: V – 3rd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 7:156:24](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A156%3A24%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإذ قالت أمة - 7-164#Teks ayat|Al-A'raf 7:164]]
+  - Bentuk ayat: `يَتَّقُونَ`
+  - Makna pada ayat: mereka bertakwa
+  - Fungsi gramatikal: V – 3rd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 7:164:19](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A164%3A19%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فخلف من بعدهم - 7-169#Teks ayat|Al-A'raf 7:169]]
+  - Bentuk ayat: `يَتَّقُونَ ۗ`
+  - Makna pada ayat: (mereka) bertakwa
+  - Fungsi gramatikal: V – 3rd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 7:169:38](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A169%3A38%29)
 
 ## Pertanyaan terbuka
 

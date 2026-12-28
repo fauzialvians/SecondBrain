@@ -7,6 +7,7 @@ meaning: "timur"
 occurrences:
   - "[[03 Al-Quran/Ayat/070 Al-Maarij/فلا أقسم برب - 70-40#Teks ayat|Al-Ma'arij 70:40]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/رب السماوات والأرض - 37-5#Teks ayat|As-Saffat 37:5]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وأورثنا القوم الذين - 7-137#Teks ayat|Al-A'raf 7:137]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,13 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
   - Sumber: [QAC 37:5:7](https://corpus.quran.com/wordmorphology.jsp?location=%2837%3A5%3A7%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وأورثنا القوم الذين - 7-137#Teks ayat|Al-A'raf 7:137]]
+  - Bentuk ayat: `مَشَارِقَ`
+  - Makna pada ayat: bagian timur
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 7:137:6](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A137%3A6%29)
 
 ## Pertanyaan terbuka
 

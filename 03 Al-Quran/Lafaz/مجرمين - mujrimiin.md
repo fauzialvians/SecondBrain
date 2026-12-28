@@ -34,6 +34,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/ولقد أهلكنا القرون - 10-13#Teks ayat|Yunus 10:13]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/ثم بعثنا من - 10-75#Teks ayat|Yunus 10:75]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/لا تعتذروا قد - 9-66#Teks ayat|At-Tawbah 9:66]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فأرسلنا عليهم الطوفان - 7-133#Teks ayat|Al-A'raf 7:133]]"
 cssclasses:
   - arabic-note
 ---
@@ -284,6 +285,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
   - Sumber: [QAC 9:66:16](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A66%3A16%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فأرسلنا عليهم الطوفان - 7-133#Teks ayat|Al-A'raf 7:133]]
+  - Bentuk ayat: `مُّجْرِمِينَ`
+  - Makna pada ayat: orang-orang yang berdosa
+  - Fungsi gramatikal: ADJ – accusative masculine plural (form IV) active participle ; صفة منصوبة
+  - Morfologi QAC: `ADJ – accusative masculine plural (form IV) active participle ; صفة منصوبة`
+  - Sumber: [QAC 7:133:13](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A133%3A13%29)
 
 ## Pertanyaan terbuka
 

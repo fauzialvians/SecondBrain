@@ -3,7 +3,7 @@ type: quran-lexeme
 lemma: "بَأْس"
 root: "[[03 Al-Quran/Akar Kata/Referensi/بأس|بأس]]"
 part_of_speech: "isim (QAC POS N)"
-meaning: "kekuatan/permusuhan"
+meaning: "kekuatan/permusuhan; siksaan"
 occurrences:
   - "[[03 Al-Quran/Ayat/059 Al-Hashr/لا يقاتلونكم جميعا - 59-14#Teks ayat|Al-Hashr 59:14]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/لقد أرسلنا رسلنا - 57-25#Teks ayat|Al-Hadid 57:25]]"
@@ -19,6 +19,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/قيما لينذر بأسا - 18-2#Teks ayat|Al-Kahf 18:2]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/والله جعل لكم - 16-81#Teks ayat|An-Nahl 16:81]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/حتى إذا استيأس - 12-110#Teks ayat|Yusuf 12:110]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/أفأمن أهل القرى - 7-97#Teks ayat|Al-A'raf 7:97]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/أوأمن أهل القرى - 7-98#Teks ayat|Al-A'raf 7:98]]"
 cssclasses:
   - arabic-note
 ---
@@ -29,7 +31,7 @@ cssclasses:
 > **Lafaz:** بَأْس
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/بأس|بأس]]
 > **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
-> **Arti ringkas:** kekuatan/permusuhan
+> **Arti ringkas:** kekuatan/permusuhan; siksaan
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -164,6 +166,24 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative masculine noun ; PRON – 1st person plural possessive pronoun ; اسم مرفوع و«نا» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 12:110:16](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A110%3A16%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/أفأمن أهل القرى - 7-97#Teks ayat|Al-A'raf 7:97]]
+  - Bentuk ayat: `بَأْسُنَا`
+  - Makna pada ayat: siksaan Kami
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 1st person plural possessive pronoun ; اسم مرفوع و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 1st person plural possessive pronoun ; اسم مرفوع و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 7:97:6](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A97%3A6%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/أوأمن أهل القرى - 7-98#Teks ayat|Al-A'raf 7:98]]
+  - Bentuk ayat: `بَأْسُنَا`
+  - Makna pada ayat: siksaan Kami
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 1st person plural possessive pronoun ; اسم مرفوع و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 1st person plural possessive pronoun ; اسم مرفوع و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 7:98:6](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A98%3A6%29)
 
 ## Pertanyaan terbuka
 

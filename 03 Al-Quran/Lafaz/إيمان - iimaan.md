@@ -29,6 +29,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/فلولا كانت قرية - 10-98#Teks ayat|Yunus 10:98]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-23#Teks ayat|At-Tawbah 9:23]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/لا تعتذروا قد - 9-66#Teks ayat|At-Tawbah 9:66]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/إنما المؤمنون الذين - 8-2#Teks ayat|Al-Anfal 8:2]]"
 cssclasses:
   - arabic-note
 ---
@@ -282,6 +283,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive masculine (form IV) verbal noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 9:66:6](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A66%3A6%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/إنما المؤمنون الذين - 8-2#Teks ayat|Al-Anfal 8:2]]
+  - Bentuk ayat: `إِيمَانًا`
+  - Makna pada ayat: keimanan mereka
+  - Fungsi gramatikal: N – accusative masculine indefinite (form IV) verbal noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite (form IV) verbal noun ; اسم منصوب`
+  - Sumber: [QAC 8:2:14](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A2%3A14%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,7 @@ meaning: "kota-kota ini"
 occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قالوا أرجه وأخاه - 26-36#Teks ayat|Ash-Shu'ara 26:36]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فأرسل فرعون في - 26-53#Teks ayat|Ash-Shu'ara 26:53]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قالوا أرجه وأخاه - 7-111#Teks ayat|Al-A'raf 7:111]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
   - Sumber: [QAC 26:53:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A53%3A4%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قالوا أرجه وأخاه - 7-111#Teks ayat|Al-A'raf 7:111]]
+  - Bentuk ayat: `الْمَدَائِنِ`
+  - Makna pada ayat: kota-kota
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 7:111:6](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A111%3A6%29)
 
 ## Pertanyaan terbuka
 

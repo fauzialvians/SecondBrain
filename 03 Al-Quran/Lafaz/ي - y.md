@@ -61,6 +61,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/وإذا تتلى عليهم - 10-15#Teks ayat|Yunus 10:15]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/وإن كذبوك فقل - 10-41#Teks ayat|Yunus 10:41]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/ومنهم من يقول - 9-49#Teks ayat|At-Tawbah 9:49]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولما رجع موسى - 7-150#Teks ayat|Al-A'raf 7:150]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال رب اغفر - 7-151#Teks ayat|Al-A'raf 7:151]]"
 cssclasses:
   - arabic-note
 ---
@@ -584,6 +586,22 @@ cssclasses:
   - Imbuhan: `لِّ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition lām ; PRON – 1st person singular personal pronoun ; جار ومجرور`
   - Sumber: [QAC 9:49:5](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A49%3A5%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولما رجع موسى - 7-150#Teks ayat|Al-A'raf 7:150]]
+  - Bentuk ayat: `بِيَ`
+  - Makna pada ayat: denganku
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 1st person singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 1st person singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 7:150:33](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A150%3A33%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قال رب اغفر - 7-151#Teks ayat|Al-A'raf 7:151]]
+  - Bentuk ayat: `لِي`
+  - Makna pada ayat: aku
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 1st person singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 1st person singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 7:151:4](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A151%3A4%29)
 
 ## Pertanyaan terbuka
 

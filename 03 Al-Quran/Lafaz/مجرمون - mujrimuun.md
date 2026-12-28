@@ -19,6 +19,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/فمن أظلم ممن - 10-17#Teks ayat|Yunus 10:17]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/قل أرأيتم إن - 10-50#Teks ayat|Yunus 10:50]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/ويحق الله الحق - 10-82#Teks ayat|Yunus 10:82]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/ليحق الحق ويبطل - 8-8#Teks ayat|Al-Anfal 8:8]]"
 cssclasses:
   - arabic-note
 ---
@@ -156,6 +157,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine plural (form IV) active participle ; اسم مرفوع`
   - Sumber: [QAC 10:82:7](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A82%3A7%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/ليحق الحق ويبطل - 8-8#Teks ayat|Al-Anfal 8:8]]
+  - Bentuk ayat: `الْمُجْرِمُونَ`
+  - Makna pada ayat: orang-orang yang berdosa
+  - Fungsi gramatikal: N – nominative masculine plural (form IV) active participle ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural (form IV) active participle ; اسم مرفوع`
+  - Sumber: [QAC 8:8:7](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A8%3A7%29)
 
 ## Pertanyaan terbuka
 

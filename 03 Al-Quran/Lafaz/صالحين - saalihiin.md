@@ -23,6 +23,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/رب قد آتيتني - 12-101#Teks ayat|Yusuf 12:101]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/اقتلوا يوسف أو - 12-9#Teks ayat|Yusuf 12:9]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/ومنهم من عاهد - 9-75#Teks ayat|At-Tawbah 9:75]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/إن وليي الله - 7-196#Teks ayat|Al-A'raf 7:196]]"
 cssclasses:
   - arabic-note
 ---
@@ -191,6 +192,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
   - Sumber: [QAC 9:75:12](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A75%3A12%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/إن وليي الله - 7-196#Teks ayat|Al-A'raf 7:196]]
+  - Bentuk ayat: `الصَّالِحِينَ`
+  - Makna pada ayat: orang-orang yang saleh
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 7:196:9](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A196%3A9%29)
 
 ## Pertanyaan terbuka
 

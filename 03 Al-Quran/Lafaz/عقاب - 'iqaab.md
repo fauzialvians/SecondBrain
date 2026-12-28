@@ -16,6 +16,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/ولقد استهزئ برسل - 13-32#Teks ayat|Ar-Ra'd 13:32]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/وإذ زين لهم - 8-48#Teks ayat|Al-Anfal 8:48]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/كدأب آل فرعون - 8-52#Teks ayat|Al-Anfal 8:52]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإذ تأذن ربك - 7-167#Teks ayat|Al-A'raf 7:167]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/ذلك بأنهم شاقوا - 8-13#Teks ayat|Al-Anfal 8:13]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/واتقوا فتنة لا - 8-25#Teks ayat|Al-Anfal 8:25]]"
 cssclasses:
   - arabic-note
 ---
@@ -134,6 +137,30 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 8:52:17](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A52%3A17%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإذ تأذن ربك - 7-167#Teks ayat|Al-A'raf 7:167]]
+  - Bentuk ayat: `الْعِقَابِ ۖ`
+  - Makna pada ayat: siksa(Nya)
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 7:167:16](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A167%3A16%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/ذلك بأنهم شاقوا - 8-13#Teks ayat|Al-Anfal 8:13]]
+  - Bentuk ayat: `الْعِقَابِ`
+  - Makna pada ayat: siksa
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 8:13:13](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A13%3A13%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/واتقوا فتنة لا - 8-25#Teks ayat|Al-Anfal 8:25]]
+  - Bentuk ayat: `الْعِقَابِ`
+  - Makna pada ayat: siksa(Nya)
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 8:25:13](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A25%3A13%29)
 
 ## Pertanyaan terbuka
 

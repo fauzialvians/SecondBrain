@@ -3,7 +3,7 @@ type: quran-lexeme
 lemma: "جِنَّة"
 root: "[[03 Al-Quran/Akar Kata/Referensi/جنن]]"
 part_of_speech: "isim"
-meaning: "golongan jin"
+meaning: "golongan jin; gila/kegilaan"
 occurrences:
   - "[[03 Al-Quran/Ayat/114 An-Nas/من الجنة والناس - 114-6#Teks ayat|An-Nas 114:6]]"
   - "[[03 Al-Quran/Ayat/037 As-Saffat/وجعلوا بينه وبين - 37-158#Teks ayat|As-Saffat 37:158]]"
@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/إن هو إلا - 23-25#Teks ayat|Al-Mu'minun 23:25]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/أم يقولون به - 23-70#Teks ayat|Al-Mu'minun 23:70]]"
   - "[[03 Al-Quran/Ayat/011 Hud/إلا من رحم - 11-119#Teks ayat|Hud 11:119]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/أولم يتفكروا ما - 7-184#Teks ayat|Al-A'raf 7:184]]"
 cssclasses:
   - arabic-note
 ---
@@ -23,7 +24,7 @@ cssclasses:
 > **Lafaz:** جِنَّة
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/جنن|جنن]]
 > **Kedudukan:** <span class="pos-isim">isim</span>
-> **Arti ringkas:** golongan jin
+> **Arti ringkas:** golongan jin; gila/kegilaan
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -110,6 +111,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive feminine noun → Jinn ; اسم مجرور`
   - Sumber: [QAC 11:119:13](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A119%3A13%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/أولم يتفكروا ما - 7-184#Teks ayat|Al-A'raf 7:184]]
+  - Bentuk ayat: `جِنَّةٍ ۚ`
+  - Makna pada ayat: orang gila
+  - Fungsi gramatikal: N – genitive feminine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 7:184:6](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A184%3A6%29)
 
 ## Pertanyaan terbuka
 

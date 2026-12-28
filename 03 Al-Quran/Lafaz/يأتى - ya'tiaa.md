@@ -41,6 +41,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/فسوف تعلمون من - 11-39#Teks ayat|Hud 11:39]]"
   - "[[03 Al-Quran/Ayat/011 Hud/ويا قوم اعملوا على - 11-93#Teks ayat|Hud 11:93]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/قال لا يأتيكما - 12-37#Teks ayat|Yusuf 12:37]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/أفأمن أهل القرى - 7-97#Teks ayat|Al-A'raf 7:97]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/أوأمن أهل القرى - 7-98#Teks ayat|Al-A'raf 7:98]]"
 cssclasses:
   - arabic-note
 ---
@@ -398,6 +400,24 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, subjunctive mood ; PRON – 2nd person dual object pronoun ; فعل مضارع منصوب والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 12:37:11](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A37%3A11%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/أفأمن أهل القرى - 7-97#Teks ayat|Al-A'raf 7:97]]
+  - Bentuk ayat: `يَأْتِيَهُم`
+  - Makna pada ayat: akan datang kepada mereka
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, subjunctive mood ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع منصوب و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, subjunctive mood ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع منصوب و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 7:97:5](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A97%3A5%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/أوأمن أهل القرى - 7-98#Teks ayat|Al-A'raf 7:98]]
+  - Bentuk ayat: `يَأْتِيَهُم`
+  - Makna pada ayat: akan datang kepada mereka
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, subjunctive mood ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع منصوب و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, subjunctive mood ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع منصوب و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 7:98:5](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A98%3A5%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "berilah keputusan"
 occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فافتح بيني وبينهم - 26-118#Teks ayat|Ash-Shu'ara 26:118]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قد افترينا على - 7-89#Teks ayat|Al-A'raf 7:89]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular imperative verb ; الفاء استئنافية ; فعل أمر`
   - Sumber: [QAC 26:118:1](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A118%3A1%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قد افترينا على - 7-89#Teks ayat|Al-A'raf 7:89]]
+  - Bentuk ayat: `افْتَحْ`
+  - Makna pada ayat: berilah keputusan
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 7:89:35](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A89%3A35%29)
 
 ## Pertanyaan terbuka
 

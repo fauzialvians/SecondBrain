@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/لقد وعدنا نحن - 23-83#Teks ayat|Al-Mu'minun 23:83]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/وقالوا أساطير الأولين - 25-5#Teks ayat|Al-Furqan 25:5]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وإذا قيل لهم - 16-24#Teks ayat|An-Nahl 16:24]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/وإذا تتلى عليهم - 8-31#Teks ayat|Al-Anfal 8:31]]"
 cssclasses:
   - arabic-note
 ---
@@ -88,6 +89,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
   - Sumber: [QAC 16:24:8](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A24%3A8%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/وإذا تتلى عليهم - 8-31#Teks ayat|Al-Anfal 8:31]]
+  - Bentuk ayat: `أَسَاطِيرُ`
+  - Makna pada ayat: dongeng-dongeng
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 8:31:16](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A31%3A16%29)
 
 ## Pertanyaan terbuka
 

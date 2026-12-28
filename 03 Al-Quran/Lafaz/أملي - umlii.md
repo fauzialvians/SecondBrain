@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "Aku memberi tenggang waktu"
 occurrences:
   - "[[03 Al-Quran/Ayat/068 Al-Qalam/وأملي لهم إن - 68-45#Teks ayat|Al-Qalam 68:45]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وأملي لهم إن - 7-183#Teks ayat|Al-A'raf 7:183]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person singular (form IV) imperfect verb ; الواو عاطفة ; فعل مضارع`
   - Sumber: [QAC 68:45:1](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A45%3A1%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وأملي لهم إن - 7-183#Teks ayat|Al-A'raf 7:183]]
+  - Bentuk ayat: `وَأُمْلِي`
+  - Makna pada ayat: dan Aku memberi tangguh
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person singular (form IV) imperfect verb ; الواو عاطفة ; فعل مضارع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person singular (form IV) imperfect verb ; الواو عاطفة ; فعل مضارع`
+  - Sumber: [QAC 7:183:1](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A183%3A1%29)
 
 ## Pertanyaan terbuka
 

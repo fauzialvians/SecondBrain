@@ -35,6 +35,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/أكان للناس عجبا - 10-2#Teks ayat|Yunus 10:2]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/وأن أقم وجهك - 10-105#Teks ayat|Yunus 10:105]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/وإذا أنزلت سورة - 9-86#Teks ayat|At-Tawbah 9:86]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وأوحينا إلى موسى - 7-117#Teks ayat|Al-A'raf 7:117]]"
 cssclasses:
   - arabic-note
 ---
@@ -275,6 +276,13 @@ cssclasses:
   - Fungsi gramatikal: INT – particle of interpretation ; حرف تفسير
   - Morfologi QAC: `INT – particle of interpretation ; حرف تفسير`
   - Sumber: [QAC 9:86:4](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A86%3A4%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وأوحينا إلى موسى - 7-117#Teks ayat|Al-A'raf 7:117]]
+  - Bentuk ayat: `أَنْ`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: INT – particle of interpretation ; حرف تفسير
+  - Morfologi QAC: `INT – particle of interpretation ; حرف تفسير`
+  - Sumber: [QAC 7:117:4](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A117%3A4%29)
 
 ## Pertanyaan terbuka
 

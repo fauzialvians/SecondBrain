@@ -7,6 +7,7 @@ meaning: "sujud"
 occurrences:
   - "[[03 Al-Quran/Ayat/084 Al-Inshiqaq/وإذا قرئ عليهم - 84-21#Teks ayat|Al-Inshiqaq 84:21]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/وجدتها وقومها يسجدون - 27-24#Teks ayat|An-Naml 27:24]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/إن الذين عند - 7-206#Teks ayat|Al-A'raf 7:206]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 27:24:3](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A24%3A3%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/إن الذين عند - 7-206#Teks ayat|Al-A'raf 7:206]]
+  - Bentuk ayat: `يَسْجُدُونَ ۩`
+  - Makna pada ayat: mereka bersujud
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 7:206:11](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A206%3A11%29)
 
 ## Pertanyaan terbuka
 

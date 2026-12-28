@@ -32,6 +32,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/وما كان الناس - 10-19#Teks ayat|Yunus 10:19]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/ولكل أمة رسول - 10-47#Teks ayat|Yunus 10:47]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/قل لا أملك - 10-49#Teks ayat|Yunus 10:49]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ومن قوم موسى - 7-159#Teks ayat|Al-A'raf 7:159]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإذ قالت أمة - 7-164#Teks ayat|Al-A'raf 7:164]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وممن خلقنا أمة - 7-181#Teks ayat|Al-A'raf 7:181]]"
 cssclasses:
   - arabic-note
 ---
@@ -308,6 +311,30 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive feminine singular indefinite noun ; اسم مجرور`
   - Sumber: [QAC 10:49:13](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A49%3A13%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ومن قوم موسى - 7-159#Teks ayat|Al-A'raf 7:159]]
+  - Bentuk ayat: `أُمَّةٌ`
+  - Makna pada ayat: umat
+  - Fungsi gramatikal: N – nominative feminine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative feminine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 7:159:4](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A159%3A4%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإذ قالت أمة - 7-164#Teks ayat|Al-A'raf 7:164]]
+  - Bentuk ayat: `أُمَّةٌ`
+  - Makna pada ayat: suatu umat
+  - Fungsi gramatikal: N – nominative feminine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative feminine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 7:164:3](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A164%3A3%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وممن خلقنا أمة - 7-181#Teks ayat|Al-A'raf 7:181]]
+  - Bentuk ayat: `أُمَّةٌ`
+  - Makna pada ayat: umat
+  - Fungsi gramatikal: N – nominative feminine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative feminine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 7:181:3](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A181%3A3%29)
 
 ## Pertanyaan terbuka
 

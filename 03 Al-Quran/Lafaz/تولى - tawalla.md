@@ -20,6 +20,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/إنا قد أوحي - 20-48#Teks ayat|Taha 20:48]]"
   - "[[03 Al-Quran/Ayat/020 Taha/فتولى فرعون فجمع - 20-60#Teks ayat|Taha 20:60]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/وتولى عنهم وقال - 12-84#Teks ayat|Yusuf 12:84]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فتولى عنهم وقال - 7-93#Teks ayat|Al-A'raf 7:93]]"
 cssclasses:
   - arabic-note
 ---
@@ -163,6 +164,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form V) perfect verb ; الواو عاطفة ; فعل ماض`
   - Sumber: [QAC 12:84:1](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A84%3A1%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فتولى عنهم وقال - 7-93#Teks ayat|Al-A'raf 7:93]]
+  - Bentuk ayat: `فَتَوَلَّىٰ`
+  - Makna pada ayat: maka dia berpaling/meninggalkan
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular (form V) perfect verb ; الفاء استئنافية ; فعل ماض
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular (form V) perfect verb ; الفاء استئنافية ; فعل ماض`
+  - Sumber: [QAC 7:93:1](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A93%3A1%29)
 
 ## Pertanyaan terbuka
 

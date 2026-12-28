@@ -24,6 +24,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/ولو يعجل الله - 10-11#Teks ayat|Yunus 10:11]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/وإذا تتلى عليهم - 10-15#Teks ayat|Yunus 10:15]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/ويوم يحشرهم كأن - 10-45#Teks ayat|Yunus 10:45]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/والذين كذبوا بآياتنا - 7-147#Teks ayat|Al-A'raf 7:147]]"
 cssclasses:
   - arabic-note
 ---
@@ -203,6 +204,14 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine (form III) verbal noun ; جار ومجرور`
   - Sumber: [QAC 10:45:16](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A45%3A16%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/والذين كذبوا بآياتنا - 7-147#Teks ayat|Al-A'raf 7:147]]
+  - Bentuk ayat: `وَلِقَاءِ`
+  - Makna pada ayat: dan pertemuan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine (form III) verbal noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine (form III) verbal noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 7:147:4](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A147%3A4%29)
 
 ## Pertanyaan terbuka
 

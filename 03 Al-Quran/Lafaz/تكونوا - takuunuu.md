@@ -19,6 +19,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وأنذر الناس يوم - 14-44#Teks ayat|Ibrahim 14:44]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/اقتلوا يوسف أو - 12-9#Teks ayat|Yusuf 12:9]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/ولا تكونوا كالذين - 8-47#Teks ayat|Al-Anfal 8:47]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/ولا تكونوا كالذين - 8-21#Teks ayat|Al-Anfal 8:21]]"
 cssclasses:
   - arabic-note
 ---
@@ -158,6 +159,14 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع اسم «كان»`
   - Sumber: [QAC 8:47:2](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A47%3A2%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/ولا تكونوا كالذين - 8-21#Teks ayat|Al-Anfal 8:21]]
+  - Bentuk ayat: `تَكُونُوا`
+  - Makna pada ayat: kalian menjadi
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع اسم «كان»
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 8:21:2](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A21%3A2%29)
 
 ## Pertanyaan terbuka
 

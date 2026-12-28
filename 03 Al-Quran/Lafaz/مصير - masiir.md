@@ -25,6 +25,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وإذا تتلى عليهم - 22-72#Teks ayat|Al-Hajj 22:72]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وجعلوا لله أندادا - 14-30#Teks ayat|Ibrahim 14:30]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها النبي جاهد - 9-73#Teks ayat|At-Tawbah 9:73]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/ومن يولهم يومئذ - 8-16#Teks ayat|Al-Anfal 8:16]]"
 cssclasses:
   - arabic-note
 ---
@@ -214,6 +215,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative noun ; اسم مرفوع`
   - Sumber: [QAC 9:73:11](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A73%3A11%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/ومن يولهم يومئذ - 8-16#Teks ayat|Al-Anfal 8:16]]
+  - Bentuk ayat: `الْمَصِيرُ`
+  - Makna pada ayat: tempat kembali
+  - Fungsi gramatikal: N – nominative noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative noun ; اسم مرفوع`
+  - Sumber: [QAC 8:16:20](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A16%3A20%29)
 
 ## Pertanyaan terbuka
 

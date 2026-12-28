@@ -34,6 +34,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/واتبعت ملة آبائي - 12-38#Teks ayat|Yusuf 12:38]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/قالوا أجئتنا لتلفتنا - 10-78#Teks ayat|Yunus 10:78]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-23#Teks ayat|At-Tawbah 9:23]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ثم بدلنا مكان - 7-95#Teks ayat|Al-A'raf 7:95]]"
 cssclasses:
   - arabic-note
 ---
@@ -338,6 +339,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 9:23:6](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A23%3A6%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ثم بدلنا مكان - 7-95#Teks ayat|Al-A'raf 7:95]]
+  - Bentuk ayat: `آبَاءَنَا`
+  - Makna pada ayat: bapak-bapak/nenek moyang kami
+  - Fungsi gramatikal: N – accusative masculine plural noun ; PRON – 1st person plural possessive pronoun ; اسم منصوب و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 1st person plural possessive pronoun ; اسم منصوب و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 7:95:11](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A95%3A11%29)
 
 ## Pertanyaan terbuka
 

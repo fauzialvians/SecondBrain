@@ -3,9 +3,10 @@ type: quran-lexeme
 lemma: "يَتَوَلَّىٰ"
 root: "[[03 Al-Quran/Akar Kata/Referensi/ولي|ولي]]"
 part_of_speech: "fiil (QAC POS V)"
-meaning: "berpaling"
+meaning: "berpaling; melindungi"
 occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/ويقولون آمنا بالله - 24-47#Teks ayat|An-Nur 24:47]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/إن وليي الله - 7-196#Teks ayat|Al-A'raf 7:196]]"
 cssclasses:
   - arabic-note
 ---
@@ -16,7 +17,7 @@ cssclasses:
 > **Lafaz:** يَتَوَلَّىٰ
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/ولي|ولي]]
 > **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
-> **Arti ringkas:** berpaling
+> **Arti ringkas:** berpaling; melindungi
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -40,6 +41,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form V) imperfect verb, subjunctive mood ; فعل مضارع منصوب
   - Morfologi QAC: `V – 3rd person masculine singular (form V) imperfect verb, subjunctive mood ; فعل مضارع منصوب`
   - Sumber: [QAC 24:47:7](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A47%3A7%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/إن وليي الله - 7-196#Teks ayat|Al-A'raf 7:196]]
+  - Bentuk ayat: `يَتَوَلَّى`
+  - Makna pada ayat: melindungi
+  - Fungsi gramatikal: V – 3rd person masculine singular (form V) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form V) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 7:196:8](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A196%3A8%29)
 
 ## Pertanyaan terbuka
 

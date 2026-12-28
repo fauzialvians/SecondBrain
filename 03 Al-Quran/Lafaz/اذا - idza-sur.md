@@ -15,6 +15,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/قال بل ألقوا - 20-66#Teks ayat|Taha 20:66]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/وإذا أذقنا الناس - 10-21#Teks ayat|Yunus 10:21]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/فلما أنجاهم إذا - 10-23#Teks ayat|Yunus 10:23]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فألقى عصاه فإذا - 7-107#Teks ayat|Al-A'raf 7:107]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ونزع يده فإذا - 7-108#Teks ayat|Al-A'raf 7:108]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وأوحينا إلى موسى - 7-117#Teks ayat|Al-A'raf 7:117]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فلما كشفنا عنهم - 7-135#Teks ayat|Al-A'raf 7:135]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/إن الذين اتقوا - 7-201#Teks ayat|Al-A'raf 7:201]]"
 cssclasses:
   - arabic-note
 ---
@@ -117,6 +122,45 @@ cssclasses:
   - Fungsi gramatikal: SUR – surprise particle ; حرف فجاءة
   - Morfologi QAC: `SUR – surprise particle ; حرف فجاءة`
   - Sumber: [QAC 10:23:3](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A23%3A3%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فألقى عصاه فإذا - 7-107#Teks ayat|Al-A'raf 7:107]]
+  - Bentuk ayat: `فَإِذَا`
+  - Makna pada ayat: maka tiba-tiba
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; SUR – surprise particle ; الفاء عاطفة ; حرف فجاءة
+  - Imbuhan: `فَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; SUR – surprise particle ; الفاء عاطفة ; حرف فجاءة`
+  - Sumber: [QAC 7:107:3](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A107%3A3%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ونزع يده فإذا - 7-108#Teks ayat|Al-A'raf 7:108]]
+  - Bentuk ayat: `فَإِذَا`
+  - Makna pada ayat: maka tiba-tiba
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; SUR – surprise particle ; الفاء عاطفة ; حرف فجاءة
+  - Imbuhan: `فَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; SUR – surprise particle ; الفاء عاطفة ; حرف فجاءة`
+  - Sumber: [QAC 7:108:3](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A108%3A3%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وأوحينا إلى موسى - 7-117#Teks ayat|Al-A'raf 7:117]]
+  - Bentuk ayat: `فَإِذَا`
+  - Makna pada ayat: maka tiba-tiba
+  - Fungsi gramatikal: REM – prefixed resumption particle ; SUR – surprise particle ; الفاء استئنافية ; حرف فجاءة
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; SUR – surprise particle ; الفاء استئنافية ; حرف فجاءة`
+  - Sumber: [QAC 7:117:7](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A117%3A7%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فلما كشفنا عنهم - 7-135#Teks ayat|Al-A'raf 7:135]]
+  - Bentuk ayat: `إِذَا`
+  - Makna pada ayat: tiba-tiba
+  - Fungsi gramatikal: SUR – surprise particle ; حرف فجاءة
+  - Morfologi QAC: `SUR – surprise particle ; حرف فجاءة`
+  - Sumber: [QAC 7:135:9](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A135%3A9%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/إن الذين اتقوا - 7-201#Teks ayat|Al-A'raf 7:201]]
+  - Bentuk ayat: `فَإِذَا`
+  - Makna pada ayat: maka tiba-tiba
+  - Fungsi gramatikal: REM – prefixed resumption particle ; SUR – surprise particle ; الفاء استئنافية ; حرف فجاءة
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; SUR – surprise particle ; الفاء استئنافية ; حرف فجاءة`
+  - Sumber: [QAC 7:201:10](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A201%3A10%29)
 
 ## Pertanyaan terbuka
 

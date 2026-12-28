@@ -30,6 +30,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/تلك من أنباء - 11-49#Teks ayat|Hud 11:49]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/بل كذبوا بما - 10-39#Teks ayat|Yunus 10:39]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/فكذبوه فنجيناه ومن - 10-73#Teks ayat|Yunus 10:73]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ثم بعثنا من - 7-103#Teks ayat|Al-A'raf 7:103]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال موسى لقومه - 7-128#Teks ayat|Al-A'raf 7:128]]"
 cssclasses:
   - arabic-note
 ---
@@ -237,6 +239,21 @@ cssclasses:
   - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
   - Sumber: [QAC 10:73:16](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A73%3A16%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ثم بعثنا من - 7-103#Teks ayat|Al-A'raf 7:103]]
+  - Bentuk ayat: `عَاقِبَةُ`
+  - Makna pada ayat: akibat
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 7:103:15](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A103%3A15%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قال موسى لقومه - 7-128#Teks ayat|Al-A'raf 7:128]]
+  - Bentuk ayat: `وَالْعَاقِبَةُ`
+  - Makna pada ayat: dan akibatnya
+  - Fungsi gramatikal: REM – prefixed resumption particle ; N – nominative feminine noun ; الواو استئنافية ; اسم مرفوع
+  - Imbuhan: `وَ` (segmen QAC REM), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `REM – prefixed resumption particle ; N – nominative feminine noun ; الواو استئنافية ; اسم مرفوع`
+  - Sumber: [QAC 7:128:15](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A128%3A15%29)
 
 ## Pertanyaan terbuka
 

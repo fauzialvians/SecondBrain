@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "datang mengganti"
 occurrences:
   - "[[03 Al-Quran/Ayat/019 Maryam/فخلف من بعدهم - 19-59#Teks ayat|Maryam 19:59]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فخلف من بعدهم - 7-169#Teks ayat|Al-A'raf 7:169]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الفاء استئنافية ; فعل ماض`
   - Sumber: [QAC 19:59:1](https://corpus.quran.com/wordmorphology.jsp?location=%2819%3A59%3A1%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فخلف من بعدهم - 7-169#Teks ayat|Al-A'raf 7:169]]
+  - Bentuk ayat: `فَخَلَفَ`
+  - Makna pada ayat: maka datang
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الفاء استئنافية ; فعل ماض
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الفاء استئنافية ; فعل ماض`
+  - Sumber: [QAC 7:169:1](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A169%3A1%29)
 
 ## Pertanyaan terbuka
 

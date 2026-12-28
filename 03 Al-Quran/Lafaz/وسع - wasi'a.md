@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "luas/meliputi"
 occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/إنما إلهكم الله - 20-98#Teks ayat|Taha 20:98]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قد افترينا على - 7-89#Teks ayat|Al-A'raf 7:89]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 20:98:9](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A98%3A9%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قد افترينا على - 7-89#Teks ayat|Al-A'raf 7:89]]
+  - Bentuk ayat: `وَسِعَ`
+  - Makna pada ayat: luas/meliputi
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 7:89:26](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A89%3A26%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "dibacakan"
 occurrences:
   - "[[03 Al-Quran/Ayat/084 Al-Inshiqaq/وإذا قرئ عليهم - 84-21#Teks ayat|Al-Inshiqaq 84:21]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإذا قرئ القرآن - 7-204#Teks ayat|Al-A'raf 7:204]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular passive perfect verb ; فعل ماض مبني للمجهول
   - Morfologi QAC: `V – 3rd person masculine singular passive perfect verb ; فعل ماض مبني للمجهول`
   - Sumber: [QAC 84:21:2](https://corpus.quran.com/wordmorphology.jsp?location=%2884%3A21%3A2%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإذا قرئ القرآن - 7-204#Teks ayat|Al-A'raf 7:204]]
+  - Bentuk ayat: `قُرِئَ`
+  - Makna pada ayat: dibacakan
+  - Fungsi gramatikal: V – 3rd person masculine singular passive perfect verb ; فعل ماض مبني للمجهول
+  - Morfologi QAC: `V – 3rd person masculine singular passive perfect verb ; فعل ماض مبني للمجهول`
+  - Sumber: [QAC 7:204:2](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A204%3A2%29)
 
 ## Pertanyaan terbuka
 

@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/فلما ذهب عن - 11-74#Teks ayat|Hud 11:74]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/وجاءت سيارة فأرسلوا - 12-19#Teks ayat|Yusuf 12:19]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/لهم البشرى في - 10-64#Teks ayat|Yunus 10:64]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/وما جعله الله - 8-10#Teks ayat|Al-Anfal 8:10]]"
 cssclasses:
   - arabic-note
 ---
@@ -140,6 +141,13 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
   - Sumber: [QAC 10:64:2](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A64%3A2%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/وما جعله الله - 8-10#Teks ayat|Al-Anfal 8:10]]
+  - Bentuk ayat: `بُشْرَىٰ`
+  - Makna pada ayat: kabar gembira
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 8:10:5](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A10%3A5%29)
 
 ## Pertanyaan terbuka
 

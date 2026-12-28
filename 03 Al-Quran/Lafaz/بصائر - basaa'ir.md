@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/هذا بصائر للناس - 45-20#Teks ayat|Al-Jathiyah 45:20]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/ولقد آتينا موسى - 28-43#Teks ayat|Al-Qasas 28:43]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/قال لقد علمت - 17-102#Teks ayat|Al-Isra 17:102]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإذا لم تأتهم - 7-203#Teks ayat|Al-A'raf 7:203]]"
 cssclasses:
   - arabic-note
 ---
@@ -55,6 +56,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
   - Sumber: [QAC 17:102:11](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A102%3A11%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإذا لم تأتهم - 7-203#Teks ayat|Al-A'raf 7:203]]
+  - Bentuk ayat: `بَصَائِرُ`
+  - Makna pada ayat: pandangan/bukti nyata
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 7:203:17](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A203%3A17%29)
 
 ## Pertanyaan terbuka
 

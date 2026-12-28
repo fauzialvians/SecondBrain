@@ -7,6 +7,7 @@ meaning: "waktu"
 occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/إلى يوم الوقت - 38-81#Teks ayat|Sad 38:81]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/إلى يوم الوقت - 15-38#Teks ayat|Al-Hijr 15:38]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/يسألونك عن الساعة - 7-187#Teks ayat|Al-A'raf 7:187]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,15 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 15:38:3](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A38%3A3%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/يسألونك عن الساعة - 7-187#Teks ayat|Al-A'raf 7:187]]
+  - Bentuk ayat: `لِوَقْتِهَا`
+  - Makna pada ayat: bagi waktunya
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; جار ومجرور و«ها» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `لِ` (huruf jar prefiks), `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; جار ومجرور و«ها» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 7:187:13](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A187%3A13%29)
 
 ## Pertanyaan terbuka
 

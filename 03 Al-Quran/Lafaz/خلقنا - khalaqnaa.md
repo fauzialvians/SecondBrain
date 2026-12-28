@@ -40,6 +40,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/ولقد خلقنا الإنسان - 15-26#Teks ayat|Al-Hijr 15:26]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/والجان خلقناه من - 15-27#Teks ayat|Al-Hijr 15:27]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/وما خلقنا السماوات - 15-85#Teks ayat|Al-Hijr 15:85]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وممن خلقنا أمة - 7-181#Teks ayat|Al-A'raf 7:181]]"
 cssclasses:
   - arabic-note
 ---
@@ -386,6 +387,14 @@ cssclasses:
   - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 15:85:2](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A85%3A2%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وممن خلقنا أمة - 7-181#Teks ayat|Al-A'raf 7:181]]
+  - Bentuk ayat: `خَلَقْنَا`
+  - Makna pada ayat: Kami ciptakan
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 7:181:2](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A181%3A2%29)
 
 ## Pertanyaan terbuka
 

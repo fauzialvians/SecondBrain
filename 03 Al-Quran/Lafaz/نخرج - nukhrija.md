@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/منها خلقناكم وفيها - 20-55#Teks ayat|Taha 20:55]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وكل إنسان ألزمناه - 17-13#Teks ayat|Al-Isra 17:13]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وقال الذين كفروا - 14-13#Teks ayat|Ibrahim 14:13]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال الملأ الذين - 7-88#Teks ayat|Al-A'raf 7:88]]"
 cssclasses:
   - arabic-note
 ---
@@ -99,6 +100,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 1st person plural (form IV) imperfect verb ; EMPH – emphatic suffix nūn ; PRON – 2nd person masculine plural object pronoun ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 14:13:5](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A13%3A5%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قال الملأ الذين - 7-88#Teks ayat|Al-A'raf 7:88]]
+  - Bentuk ayat: `لَنُخْرِجَنَّكَ`
+  - Makna pada ayat: untuk mengusir kamu
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; V – 1st person plural (form IV) imperfect verb ; EMPH – emphatic suffix nūn ; PRON – 2nd person masculine singular object pronoun ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `لَ` (penanda taukid), `نَّ` (penanda taukid), `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 1st person plural (form IV) imperfect verb ; EMPH – emphatic suffix nūn ; PRON – 2nd person masculine singular object pronoun ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 7:88:7](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A88%3A7%29)
 
 ## Pertanyaan terbuka
 

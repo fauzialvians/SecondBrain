@@ -7,6 +7,7 @@ meaning: "orang yang didekatkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/فأما إن كان - 56-88#Teks ayat|Al-Waqi'ah 56:88]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قال نعم وإنكم - 26-42#Teks ayat|Ash-Shu'ara 26:42]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال نعم وإنكم - 7-114#Teks ayat|Al-A'raf 7:114]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural (form II) passive participle ; اسم مجرور`
   - Sumber: [QAC 26:42:6](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A42%3A6%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قال نعم وإنكم - 7-114#Teks ayat|Al-A'raf 7:114]]
+  - Bentuk ayat: `الْمُقَرَّبِينَ`
+  - Makna pada ayat: orang-orang yang dekat
+  - Fungsi gramatikal: N – genitive masculine plural (form II) passive participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural (form II) passive participle ; اسم مجرور`
+  - Sumber: [QAC 7:114:5](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A114%3A5%29)
 
 ## Pertanyaan terbuka
 

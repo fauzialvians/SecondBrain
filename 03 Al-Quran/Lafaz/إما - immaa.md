@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/قالوا يا موسى إما - 20-65#Teks ayat|Taha 20:65]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/وآخرون مرجون لأمر - 9-106#Teks ayat|At-Tawbah 9:106]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/وإما نرينك بعض - 10-46#Teks ayat|Yunus 10:46]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قالوا يا موسى إما - 7-115#Teks ayat|Al-A'raf 7:115]]"
 cssclasses:
   - arabic-note
 ---
@@ -146,6 +147,21 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; EXL – explanation particle ; الواو عاطفة ; حرف تفصيل`
   - Sumber: [QAC 10:46:1](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A46%3A1%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قالوا يا موسى إما - 7-115#Teks ayat|Al-A'raf 7:115]]
+  - Bentuk ayat: `إِمَّا`
+  - Makna pada ayat: apakah/ataukah
+  - Fungsi gramatikal: EXL – explanation particle ; حرف تفصيل
+  - Morfologi QAC: `EXL – explanation particle ; حرف تفصيل`
+  - Sumber: [QAC 7:115:3](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A115%3A3%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قالوا يا موسى إما - 7-115#Teks ayat|Al-A'raf 7:115]]
+  - Bentuk ayat: `وَإِمَّا`
+  - Makna pada ayat: dan apakah/ataukah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; EXL – explanation particle ; الواو عاطفة ; حرف تفصيل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; EXL – explanation particle ; الواو عاطفة ; حرف تفصيل`
+  - Sumber: [QAC 7:115:6](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A115%3A6%29)
 
 ## Pertanyaan terbuka
 

@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/يريدون أن يطفئوا - 9-32#Teks ayat|At-Tawbah 9:32]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/هو الذي أرسل - 9-33#Teks ayat|At-Tawbah 9:33]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/ولو أرادوا الخروج - 9-46#Teks ayat|At-Tawbah 9:46]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/ليحق الحق ويبطل - 8-8#Teks ayat|Al-Anfal 8:8]]"
 cssclasses:
   - arabic-note
 ---
@@ -88,6 +89,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 9:46:8](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A46%3A8%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/ليحق الحق ويبطل - 8-8#Teks ayat|Al-Anfal 8:8]]
+  - Bentuk ayat: `كَرِهَ`
+  - Makna pada ayat: tidak menyukai
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 8:8:6](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A8%3A6%29)
 
 ## Pertanyaan terbuka
 

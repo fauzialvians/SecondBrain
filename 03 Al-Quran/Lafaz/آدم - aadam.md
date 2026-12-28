@@ -15,6 +15,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وإذ قلنا للملائكة - 17-61#Teks ayat|Al-Isra 17:61]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/ولقد كرمنا بني - 17-70#Teks ayat|Al-Isra 17:70]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وإذ قلنا للملائكة - 18-50#Teks ayat|Al-Kahf 18:50]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإذ أخذ ربك - 7-172#Teks ayat|Al-A'raf 7:172]]"
 cssclasses:
   - arabic-note
 ---
@@ -116,6 +117,13 @@ cssclasses:
   - Imbuhan: `لِ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition lām ; PN – genitive masculine proper noun → Adam ; جار ومجرور`
   - Sumber: [QAC 18:50:5](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A50%3A5%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإذ أخذ ربك - 7-172#Teks ayat|Al-A'raf 7:172]]
+  - Bentuk ayat: `آدَمَ`
+  - Makna pada ayat: Adam
+  - Fungsi gramatikal: PN – genitive masculine proper noun → Adam ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive masculine proper noun → Adam ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 7:172:6](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A172%3A6%29)
 
 ## Pertanyaan terbuka
 

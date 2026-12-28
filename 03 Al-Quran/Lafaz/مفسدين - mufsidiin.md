@@ -17,6 +17,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/ومنهم من يؤمن - 10-40#Teks ayat|Yunus 10:40]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/فلما ألقوا قال - 10-81#Teks ayat|Yunus 10:81]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/آلآن وقد عصيت - 10-91#Teks ayat|Yunus 10:91]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ثم بعثنا من - 7-103#Teks ayat|Al-A'raf 7:103]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وواعدنا موسى ثلاثين - 7-142#Teks ayat|Al-A'raf 7:142]]"
 cssclasses:
   - arabic-note
 ---
@@ -135,6 +137,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural (form IV) active participle ; اسم مجرور`
   - Sumber: [QAC 10:91:7](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A91%3A7%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ثم بعثنا من - 7-103#Teks ayat|Al-A'raf 7:103]]
+  - Bentuk ayat: `الْمُفْسِدِينَ`
+  - Makna pada ayat: orang-orang yang membuat kerusakan
+  - Fungsi gramatikal: N – genitive masculine plural (form IV) active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural (form IV) active participle ; اسم مجرور`
+  - Sumber: [QAC 7:103:16](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A103%3A16%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وواعدنا موسى ثلاثين - 7-142#Teks ayat|Al-A'raf 7:142]]
+  - Bentuk ayat: `الْمُفْسِدِينَ`
+  - Makna pada ayat: orang-orang yang berbuat kerusakan
+  - Fungsi gramatikal: N – genitive masculine plural (form IV) active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural (form IV) active participle ; اسم مجرور`
+  - Sumber: [QAC 7:142:23](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A142%3A23%29)
 
 ## Pertanyaan terbuka
 

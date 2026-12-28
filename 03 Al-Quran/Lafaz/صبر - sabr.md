@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/واصبر وما صبرك - 16-127#Teks ayat|An-Nahl 16:127]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/قال بل سولت - 12-83#Teks ayat|Yusuf 12:83]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/وجاءوا على قميصه - 12-18#Teks ayat|Yusuf 12:18]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وما تنقم منا - 7-126#Teks ayat|Al-A'raf 7:126]]"
 cssclasses:
   - arabic-note
 ---
@@ -132,6 +133,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `REM – prefixed resumption particle ; N – nominative masculine indefinite noun ; الفاء استئنافية ; اسم مرفوع`
   - Sumber: [QAC 12:18:12](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A18%3A12%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وما تنقم منا - 7-126#Teks ayat|Al-A'raf 7:126]]
+  - Bentuk ayat: `صَبْرًا`
+  - Makna pada ayat: kesabaran
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 7:126:14](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A126%3A14%29)
 
 ## Pertanyaan terbuka
 

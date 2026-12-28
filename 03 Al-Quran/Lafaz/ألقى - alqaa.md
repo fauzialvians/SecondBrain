@@ -16,6 +16,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/قالوا ما أخلفنا - 20-87#Teks ayat|Taha 20:87]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وألقى في الأرض - 16-15#Teks ayat|An-Nahl 16:15]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/فلما أن جاء - 12-96#Teks ayat|Yusuf 12:96]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فألقى عصاه فإذا - 7-107#Teks ayat|Al-A'raf 7:107]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولما رجع موسى - 7-150#Teks ayat|Al-A'raf 7:150]]"
 cssclasses:
   - arabic-note
 ---
@@ -128,6 +130,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 12:96:5](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A96%3A5%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فألقى عصاه فإذا - 7-107#Teks ayat|Al-A'raf 7:107]]
+  - Bentuk ayat: `فَأَلْقَىٰ`
+  - Makna pada ayat: maka ia menjatuhkan
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular (form IV) perfect verb ; الفاء استئنافية ; فعل ماض
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular (form IV) perfect verb ; الفاء استئنافية ; فعل ماض`
+  - Sumber: [QAC 7:107:1](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A107%3A1%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولما رجع موسى - 7-150#Teks ayat|Al-A'raf 7:150]]
+  - Bentuk ayat: `وَأَلْقَى`
+  - Makna pada ayat: dan dia melemparkan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form IV) perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form IV) perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 7:150:16](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A150%3A16%29)
 
 ## Pertanyaan terbuka
 

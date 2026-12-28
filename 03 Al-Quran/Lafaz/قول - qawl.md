@@ -73,6 +73,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/قالوا يا هود ما - 11-53#Teks ayat|Hud 11:53]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/ولا يحزنك قولهم - 10-65#Teks ayat|Yunus 10:65]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/وقالت اليهود عزير - 9-30#Teks ayat|At-Tawbah 9:30]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فبدل الذين ظلموا - 7-162#Teks ayat|Al-A'raf 7:162]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/واذكر ربك في - 7-205#Teks ayat|Al-A'raf 7:205]]"
 cssclasses:
   - arabic-note
 ---
@@ -668,6 +670,22 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine verbal noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine verbal noun ; اسم منصوب`
   - Sumber: [QAC 9:30:15](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A30%3A15%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فبدل الذين ظلموا - 7-162#Teks ayat|Al-A'raf 7:162]]
+  - Bentuk ayat: `قَوْلًا`
+  - Makna pada ayat: perkataan
+  - Fungsi gramatikal: N – accusative masculine indefinite verbal noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite verbal noun ; اسم منصوب`
+  - Sumber: [QAC 7:162:5](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A162%3A5%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/واذكر ربك في - 7-205#Teks ayat|Al-A'raf 7:205]]
+  - Bentuk ayat: `الْقَوْلِ`
+  - Makna pada ayat: perkataan/suara
+  - Fungsi gramatikal: N – genitive masculine verbal noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine verbal noun ; اسم مجرور`
+  - Sumber: [QAC 7:205:10](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A205%3A10%29)
 
 ## Pertanyaan terbuka
 

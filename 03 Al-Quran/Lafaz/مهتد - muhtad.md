@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/ولقد أرسلنا نوحا - 57-26#Teks ayat|Al-Hadid 57:26]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/ومن يهد الله - 17-97#Teks ayat|Al-Isra 17:97]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وترى الشمس إذا - 18-17#Teks ayat|Al-Kahf 18:17]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/من يهد الله - 7-178#Teks ayat|Al-A'raf 7:178]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine (form VIII) active participle ; اسم مرفوع`
   - Sumber: [QAC 18:17:27](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A17%3A27%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/من يهد الله - 7-178#Teks ayat|Al-A'raf 7:178]]
+  - Bentuk ayat: `الْمُهْتَدِي ۖ`
+  - Makna pada ayat: orang yang mendapat petunjuk
+  - Fungsi gramatikal: N – nominative masculine (form VIII) active participle ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine (form VIII) active participle ; اسم مرفوع`
+  - Sumber: [QAC 7:178:5](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A178%3A5%29)
 
 ## Pertanyaan terbuka
 

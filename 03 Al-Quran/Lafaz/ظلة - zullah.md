@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "naungan/awan gelap"
 occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فكذبوه فأخذهم عذاب - 26-189#Teks ayat|Ash-Shu'ara 26:189]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإذ نتقنا الجبل - 7-171#Teks ayat|Al-A'raf 7:171]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
   - Sumber: [QAC 26:189:5](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A189%3A5%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإذ نتقنا الجبل - 7-171#Teks ayat|Al-A'raf 7:171]]
+  - Bentuk ayat: `ظُلَّةٌ`
+  - Makna pada ayat: naungan
+  - Fungsi gramatikal: N – nominative feminine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative feminine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 7:171:6](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A171%3A6%29)
 
 ## Pertanyaan terbuka
 

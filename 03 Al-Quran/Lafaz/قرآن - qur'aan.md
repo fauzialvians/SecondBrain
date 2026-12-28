@@ -69,6 +69,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/وإذا تتلى عليهم - 10-15#Teks ayat|Yunus 10:15]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/وما كان هذا - 10-37#Teks ayat|Yunus 10:37]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/وما تكون في - 10-61#Teks ayat|Yunus 10:61]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإذا قرئ القرآن - 7-204#Teks ayat|Al-A'raf 7:204]]"
 cssclasses:
   - arabic-note
 ---
@@ -622,6 +623,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `PN – genitive masculine indefinite proper noun → Quran ; اسم علم مجرور`
   - Sumber: [QAC 10:61:9](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A61%3A9%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/وإذا قرئ القرآن - 7-204#Teks ayat|Al-A'raf 7:204]]
+  - Bentuk ayat: `الْقُرْآنُ`
+  - Makna pada ayat: Al Quran
+  - Fungsi gramatikal: PN – nominative masculine proper noun → Quran ; اسم علم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `PN – nominative masculine proper noun → Quran ; اسم علم مرفوع`
+  - Sumber: [QAC 7:204:3](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A204%3A3%29)
 
 ## Pertanyaan terbuka
 

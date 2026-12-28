@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/091 Ash-Shams/والشمس وضحاها - 91-1#Teks ayat|Ash-Shams 91:1]]"
   - "[[03 Al-Quran/Ayat/093 Ad-Duhaa/والضحى - 93-1#Teks ayat|Ad-Duhaa 93:1]]"
   - "[[03 Al-Quran/Ayat/020 Taha/قال موعدكم يوم - 20-59#Teks ayat|Taha 20:59]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/أوأمن أهل القرى - 7-98#Teks ayat|Al-A'raf 7:98]]"
 cssclasses:
   - arabic-note
 ---
@@ -77,6 +78,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `T – accusative masculine indefinite time adverb ; ظرف زمان منصوب`
   - Sumber: [QAC 20:59:8](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A59%3A8%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/أوأمن أهل القرى - 7-98#Teks ayat|Al-A'raf 7:98]]
+  - Bentuk ayat: `ضُحًى`
+  - Makna pada ayat: pada waktu pagi
+  - Fungsi gramatikal: T – accusative masculine indefinite time adverb ; ظرف زمان منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `T – accusative masculine indefinite time adverb ; ظرف زمان منصوب`
+  - Sumber: [QAC 7:98:7](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A98%3A7%29)
 
 ## Pertanyaan terbuka
 

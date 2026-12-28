@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/الذين يوفون بعهد - 13-20#Teks ayat|Ar-Ra'd 13:20]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/والذين ينقضون عهد - 13-25#Teks ayat|Ar-Ra'd 13:25]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/إن الذين آمنوا - 8-72#Teks ayat|Al-Anfal 8:72]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فخلف من بعدهم - 7-169#Teks ayat|Al-A'raf 7:169]]"
 cssclasses:
   - arabic-note
 ---
@@ -88,6 +89,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 8:72:41](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A72%3A41%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فخلف من بعدهم - 7-169#Teks ayat|Al-A'raf 7:169]]
+  - Bentuk ayat: `مِّيثَاقُ`
+  - Makna pada ayat: perjanjian
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 7:169:22](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A169%3A22%29)
 
 ## Pertanyaan terbuka
 

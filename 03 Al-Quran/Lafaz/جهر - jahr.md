@@ -3,12 +3,13 @@ type: quran-lexeme
 lemma: "جَهْر"
 root: "[[03 Al-Quran/Akar Kata/Referensi/جهر|جهر]]"
 part_of_speech: "isim (QAC POS N)"
-meaning: "terang"
+meaning: "terang; keras (suara)"
 occurrences:
   - "[[03 Al-Quran/Ayat/087 Al-Ala/إلا ما شاء - 87-7#Teks ayat|Al-A'la 87:7]]"
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/يا أيها الذين آمنوا - 49-2#Teks ayat|Al-Hujurat 49:2]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/إنه يعلم الجهر - 21-110#Teks ayat|Al-Anbiya 21:110]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ضرب الله مثلا - 16-75#Teks ayat|An-Nahl 16:75]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/واذكر ربك في - 7-205#Teks ayat|Al-A'raf 7:205]]"
 cssclasses:
   - arabic-note
 ---
@@ -19,7 +20,7 @@ cssclasses:
 > **Lafaz:** جَهْر
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/جهر|جهر]]
 > **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
-> **Arti ringkas:** terang
+> **Arti ringkas:** terang; keras (suara)
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -69,6 +70,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 16:75:19](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A75%3A19%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/واذكر ربك في - 7-205#Teks ayat|Al-A'raf 7:205]]
+  - Bentuk ayat: `الْجَهْرِ`
+  - Makna pada ayat: keras
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 7:205:8](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A205%3A8%29)
 
 ## Pertanyaan terbuka
 

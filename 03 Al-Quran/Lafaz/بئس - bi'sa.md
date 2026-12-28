@@ -28,6 +28,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/يقدم قومه يوم - 11-98#Teks ayat|Hud 11:98]]"
   - "[[03 Al-Quran/Ayat/011 Hud/وأتبعوا في هذه - 11-99#Teks ayat|Hud 11:99]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها النبي جاهد - 9-73#Teks ayat|At-Tawbah 9:73]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولما رجع موسى - 7-150#Teks ayat|Al-A'raf 7:150]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/ومن يولهم يومئذ - 8-16#Teks ayat|Al-Anfal 8:16]]"
 cssclasses:
   - arabic-note
 ---
@@ -246,6 +248,21 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
   - Sumber: [QAC 9:73:10](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A73%3A10%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولما رجع موسى - 7-150#Teks ayat|Al-A'raf 7:150]]
+  - Bentuk ayat: `بِئْسَمَا`
+  - Makna pada ayat: alangkah buruknya
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; REL – relative pronoun ; فعل ماض ; اسم موصول
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; REL – relative pronoun ; فعل ماض ; اسم موصول`
+  - Sumber: [QAC 7:150:9](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A150%3A9%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/ومن يولهم يومئذ - 8-16#Teks ayat|Al-Anfal 8:16]]
+  - Bentuk ayat: `وَبِئْسَ`
+  - Makna pada ayat: dan amat buruk
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الواو استئنافية ; فعل ماض
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الواو استئنافية ; فعل ماض`
+  - Sumber: [QAC 8:16:19](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A16%3A19%29)
 
 ## Pertanyaan terbuka
 

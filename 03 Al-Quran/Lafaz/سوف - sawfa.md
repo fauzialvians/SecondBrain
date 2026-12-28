@@ -34,6 +34,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/فسوف تعلمون من - 11-39#Teks ayat|Hud 11:39]]"
   - "[[03 Al-Quran/Ayat/011 Hud/ويا قوم اعملوا على - 11-93#Teks ayat|Hud 11:93]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-28#Teks ayat|At-Tawbah 9:28]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال فرعون آمنتم - 7-123#Teks ayat|Al-A'raf 7:123]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولما جاء موسى - 7-143#Teks ayat|Al-A'raf 7:143]]"
 cssclasses:
   - arabic-note
 ---
@@ -293,6 +295,22 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; FUT – future particle ; الفاء استئنافية ; حرف استقبال`
   - Sumber: [QAC 9:28:17](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A28%3A17%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قال فرعون آمنتم - 7-123#Teks ayat|Al-A'raf 7:123]]
+  - Bentuk ayat: `فَسَوْفَ`
+  - Makna pada ayat: maka kelak
+  - Fungsi gramatikal: REM – prefixed resumption particle ; FUT – future particle ; الفاء استئنافية ; حرف استقبال
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; FUT – future particle ; الفاء استئنافية ; حرف استقبال`
+  - Sumber: [QAC 7:123:18](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A123%3A18%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/ولما جاء موسى - 7-143#Teks ayat|Al-A'raf 7:143]]
+  - Bentuk ayat: `فَسَوْفَ`
+  - Makna pada ayat: maka akan
+  - Fungsi gramatikal: RSLT – prefixed result particle ; FUT – future particle ; الفاء واقعة في جواب الشرط ; حرف استقبال
+  - Imbuhan: `فَ` (segmen QAC RSLT)
+  - Morfologi QAC: `RSLT – prefixed result particle ; FUT – future particle ; الفاء واقعة في جواب الشرط ; حرف استقبال`
+  - Sumber: [QAC 7:143:22](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A143%3A22%29)
 
 ## Pertanyaan terbuka
 

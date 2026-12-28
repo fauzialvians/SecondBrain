@@ -25,6 +25,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/تلك آيات الله - 45-6#Teks ayat|Al-Jathiyah 45:6]]"
   - "[[03 Al-Quran/Ayat/031 Luqman/إن الله عنده - 31-34#Teks ayat|Luqman 31:34]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/قل ادعوا الله - 17-110#Teks ayat|Al-Isra 17:110]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/أولم ينظروا في - 7-185#Teks ayat|Al-A'raf 7:185]]"
 cssclasses:
   - arabic-note
 ---
@@ -212,6 +213,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative indefinite noun ; اسم منصوب`
   - Sumber: [QAC 17:110:7](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A110%3A7%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/أولم ينظروا في - 7-185#Teks ayat|Al-A'raf 7:185]]
+  - Bentuk ayat: `فَبِأَيِّ`
+  - Makna pada ayat: maka yang mana
+  - Fungsi gramatikal: REM – prefixed resumption particle ; P – prefixed preposition bi ; N – genitive noun ; الفاء استئنافية ; جار ومجرور
+  - Imbuhan: `فَ` (segmen QAC REM), `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; P – prefixed preposition bi ; N – genitive noun ; الفاء استئنافية ; جار ومجرور`
+  - Sumber: [QAC 7:185:19](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A185%3A19%29)
 
 ## Pertanyaan terbuka
 

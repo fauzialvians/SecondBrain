@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/ارجع إليهم فلنأتينهم - 27-37#Teks ayat|An-Naml 27:37]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/قالت فذلكن الذي - 12-32#Teks ayat|Yusuf 12:32]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/قاتلوا الذين لا - 9-29#Teks ayat|At-Tawbah 9:29]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/فغلبوا هنالك وانقلبوا - 7-119#Teks ayat|Al-A'raf 7:119]]"
 cssclasses:
   - arabic-note
 ---
@@ -56,6 +57,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
   - Sumber: [QAC 9:29:29](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A29%3A29%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/فغلبوا هنالك وانقلبوا - 7-119#Teks ayat|Al-A'raf 7:119]]
+  - Bentuk ayat: `صَاغِرِينَ`
+  - Makna pada ayat: menjadi kecil (kehinaan)
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 7:119:4](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A119%3A4%29)
 
 ## Pertanyaan terbuka
 

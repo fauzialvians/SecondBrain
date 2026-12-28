@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "menjadi tenteram"
 occurrences:
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/الذين آمنوا وتطمئن - 13-28#Teks ayat|Ar-Ra'd 13:28]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/وما جعله الله - 8-10#Teks ayat|Al-Anfal 8:10]]"
 cssclasses:
   - arabic-note
 ---
@@ -47,6 +48,14 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person feminine singular (form XII) imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person feminine singular (form XII) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 13:28:10](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A28%3A10%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/وما جعله الله - 8-10#Teks ayat|Al-Anfal 8:10]]
+  - Bentuk ayat: `وَلِتَطْمَئِنَّ`
+  - Makna pada ayat: dan agar menetapkan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRP – prefixed particle of purpose lām ; V – 3rd person feminine singular (form XII) imperfect verb, subjunctive mood ; الواو عاطفة ; اللام لام التعليل ; فعل مضارع منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `لِ` (segmen QAC PRP)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRP – prefixed particle of purpose lām ; V – 3rd person feminine singular (form XII) imperfect verb, subjunctive mood ; الواو عاطفة ; اللام لام التعليل ; فعل مضارع منصوب`
+  - Sumber: [QAC 8:10:6](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A10%3A6%29)
 
 ## Pertanyaan terbuka
 

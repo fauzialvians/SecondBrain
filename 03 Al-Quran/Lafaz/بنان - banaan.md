@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "jari-jemari"
 occurrences:
   - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/بلى قادرين على - 75-4#Teks ayat|Al-Qiyamah 75:4]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/إذ يوحي ربك - 8-12#Teks ayat|Al-Anfal 8:12]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative masculine noun → Finger ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 75:4:6](https://corpus.quran.com/wordmorphology.jsp?location=%2875%3A4%3A6%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/إذ يوحي ربك - 8-12#Teks ayat|Al-Anfal 8:12]]
+  - Bentuk ayat: `بَنَانٍ`
+  - Makna pada ayat: ujung jari
+  - Fungsi gramatikal: N – genitive masculine indefinite noun → Finger ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun → Finger ; اسم مجرور`
+  - Sumber: [QAC 8:12:23](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A12%3A23%29)
 
 ## Pertanyaan terbuka
 

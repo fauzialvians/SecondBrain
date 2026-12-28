@@ -16,6 +16,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وقد مكروا مكرهم - 14-46#Teks ayat|Ibrahim 14:46]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/فلما سمعت بمكرهن - 12-31#Teks ayat|Yusuf 12:31]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/وإذا أذقنا الناس - 10-21#Teks ayat|Yunus 10:21]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/أفأمنوا مكر الله - 7-99#Teks ayat|Al-A'raf 7:99]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال فرعون آمنتم - 7-123#Teks ayat|Al-A'raf 7:123]]"
 cssclasses:
   - arabic-note
 ---
@@ -176,6 +178,29 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 10:21:17](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A21%3A17%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/أفأمنوا مكر الله - 7-99#Teks ayat|Al-A'raf 7:99]]
+  - Bentuk ayat: `مَكْرَ`
+  - Makna pada ayat: rencana/azab
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 7:99:2](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A99%3A2%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/أفأمنوا مكر الله - 7-99#Teks ayat|Al-A'raf 7:99]]
+  - Bentuk ayat: `مَكْرَ`
+  - Makna pada ayat: rencana/azab
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 7:99:6](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A99%3A6%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قال فرعون آمنتم - 7-123#Teks ayat|Al-A'raf 7:123]]
+  - Bentuk ayat: `لَمَكْرٌ`
+  - Makna pada ayat: suatu muslihat
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – nominative masculine indefinite noun ; اللام لام التوكيد ; اسم مرفوع
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine indefinite noun ; اللام لام التوكيد ; اسم مرفوع`
+  - Sumber: [QAC 7:123:11](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A123%3A11%29)
 
 ## Pertanyaan terbuka
 

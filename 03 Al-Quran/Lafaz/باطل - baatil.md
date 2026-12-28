@@ -22,6 +22,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/أنزل من السماء - 13-17#Teks ayat|Ar-Ra'd 13:17]]"
   - "[[03 Al-Quran/Ayat/011 Hud/أولئك الذين ليس - 11-16#Teks ayat|Hud 11:16]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-34#Teks ayat|At-Tawbah 9:34]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/إن هؤلاء متبر - 7-139#Teks ayat|Al-A'raf 7:139]]"
+  - "[[03 Al-Quran/Ayat/008 Al-Anfal/ليحق الحق ويبطل - 8-8#Teks ayat|Al-Anfal 8:8]]"
 cssclasses:
   - arabic-note
 ---
@@ -193,6 +195,23 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine active participle ; جار ومجرور`
   - Sumber: [QAC 9:34:12](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A34%3A12%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/إن هؤلاء متبر - 7-139#Teks ayat|Al-A'raf 7:139]]
+  - Bentuk ayat: `وَبَاطِلٌ`
+  - Makna pada ayat: dan sia-sia
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine indefinite active participle ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine indefinite active participle ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 7:139:7](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A139%3A7%29)
+
+- [[03 Al-Quran/Ayat/008 Al-Anfal/ليحق الحق ويبطل - 8-8#Teks ayat|Al-Anfal 8:8]]
+  - Bentuk ayat: `الْبَاطِلَ`
+  - Makna pada ayat: yang batil
+  - Fungsi gramatikal: N – accusative masculine active participle ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine active participle ; اسم منصوب`
+  - Sumber: [QAC 8:8:4](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A8%3A4%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,7 @@ meaning: "orang-orang yang kembali"
 occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وإنا إلى ربنا - 43-14#Teks ayat|Az-Zukhruf 43:14]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قالوا لا ضير - 26-50#Teks ayat|Ash-Shu'ara 26:50]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/قالوا إنا إلى - 7-125#Teks ayat|Al-A'raf 7:125]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural (form VII) active participle ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural (form VII) active participle ; اسم مرفوع`
   - Sumber: [QAC 26:50:7](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A50%3A7%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/قالوا إنا إلى - 7-125#Teks ayat|Al-A'raf 7:125]]
+  - Bentuk ayat: `مُنقَلِبُونَ`
+  - Makna pada ayat: dikembalikan
+  - Fungsi gramatikal: N – nominative masculine plural (form VII) active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural (form VII) active participle ; اسم مرفوع`
+  - Sumber: [QAC 7:125:5](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A125%3A5%29)
 
 ## Pertanyaan terbuka
 

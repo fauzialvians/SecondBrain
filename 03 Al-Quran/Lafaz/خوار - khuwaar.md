@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "suara"
 occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/فأخرج لهم عجلا - 20-88#Teks ayat|Taha 20:88]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/واتخذ قوم موسى - 7-148#Teks ayat|Al-A'raf 7:148]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite verbal noun ; اسم مرفوع`
   - Sumber: [QAC 20:88:6](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A88%3A6%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/واتخذ قوم موسى - 7-148#Teks ayat|Al-A'raf 7:148]]
+  - Bentuk ayat: `خُوَارٌ ۚ`
+  - Makna pada ayat: suara
+  - Fungsi gramatikal: N – nominative masculine indefinite verbal noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite verbal noun ; اسم مرفوع`
+  - Sumber: [QAC 7:148:11](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A148%3A11%29)
 
 ## Pertanyaan terbuka
 

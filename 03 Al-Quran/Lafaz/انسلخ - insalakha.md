@@ -3,9 +3,10 @@ type: quran-lexeme
 lemma: "انسَلَخَ"
 root: "[[03 Al-Quran/Akar Kata/Referensi/سلخ|سلخ]]"
 part_of_speech: "fiil (QAC POS V)"
-meaning: "habis/berlalu"
+meaning: "habis/berlalu; melepaskan diri"
 occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/فإذا انسلخ الأشهر - 9-5#Teks ayat|At-Tawbah 9:5]]"
+  - "[[03 Al-Quran/Ayat/007 Al-A'raf/واتل عليهم نبأ - 7-175#Teks ayat|Al-A'raf 7:175]]"
 cssclasses:
   - arabic-note
 ---
@@ -16,7 +17,7 @@ cssclasses:
 > **Lafaz:** انسَلَخَ
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/سلخ|سلخ]]
 > **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
-> **Arti ringkas:** habis/berlalu
+> **Arti ringkas:** habis/berlalu; melepaskan diri
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -39,6 +40,14 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form VII) perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular (form VII) perfect verb ; فعل ماض`
   - Sumber: [QAC 9:5:2](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A5%3A2%29)
+
+- [[03 Al-Quran/Ayat/007 Al-A'raf/واتل عليهم نبأ - 7-175#Teks ayat|Al-A'raf 7:175]]
+  - Bentuk ayat: `فَانسَلَخَ`
+  - Makna pada ayat: maka dia melepaskan diri
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular (form VII) perfect verb ; الفاء استئنافية ; فعل ماض
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular (form VII) perfect verb ; الفاء استئنافية ; فعل ماض`
+  - Sumber: [QAC 7:175:7](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A175%3A7%29)
 
 ## Pertanyaan terbuka
 
