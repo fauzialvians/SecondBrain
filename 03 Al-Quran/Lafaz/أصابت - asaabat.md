@@ -9,6 +9,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-106#Teks ayat|Al-Ma'idah 5:106]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/فكيف إذا أصابتهم - 4-62#Teks ayat|An-Nisa 4:62]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/وإن منكم لمن - 4-72#Teks ayat|An-Nisa 4:72]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/مثل ما ينفقون - 3-117#Teks ayat|Ali 'Imran 3:117]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/أولما أصابتكم مصيبة - 3-165#Teks ayat|Ali 'Imran 3:165]]"
 cssclasses:
   - arabic-note
 ---
@@ -71,6 +73,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person feminine singular (form IV) perfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 4:72:6](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A72%3A6%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/مثل ما ينفقون - 3-117#Teks ayat|Ali 'Imran 3:117]]
+  - Bentuk ayat: `أَصَابَتْ`
+  - Makna pada ayat: ia menimpa
+  - Fungsi gramatikal: V – 3rd person feminine singular (form IV) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular (form IV) perfect verb ; فعل ماض`
+  - Sumber: [QAC 3:117:12](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A117%3A12%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/أولما أصابتكم مصيبة - 3-165#Teks ayat|Ali 'Imran 3:165]]
+  - Bentuk ayat: `أَصَابَتْكُم`
+  - Makna pada ayat: menimpa kepadamu
+  - Fungsi gramatikal: V – 3rd person feminine singular (form IV) perfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person feminine singular (form IV) perfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 3:165:2](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A165%3A2%29)
 
 ## Pertanyaan terbuka
 

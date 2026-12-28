@@ -34,6 +34,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/الذين آمنوا ولم - 6-82#Teks ayat|Al-An'am 6:82]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/اليوم أحل لكم - 5-5#Teks ayat|Al-Ma'idah 5:5]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن لم يستطع - 4-25#Teks ayat|An-Nisa 4:25]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/يا أيها الذين آمنوا - 3-100#Teks ayat|Ali 'Imran 3:100]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/يوم تبيض وجوه - 3-106#Teks ayat|Ali 'Imran 3:106]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وليعلم الذين نافقوا - 3-167#Teks ayat|Ali 'Imran 3:167]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/الذين قال لهم - 3-173#Teks ayat|Ali 'Imran 3:173]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين اشتروا - 3-177#Teks ayat|Ali 'Imran 3:177]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ربنا إننا سمعنا - 3-193#Teks ayat|Ali 'Imran 3:193]]"
 cssclasses:
   - arabic-note
 ---
@@ -339,6 +345,56 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine (form IV) verbal noun ; PRON – 2nd person masculine plural possessive pronoun ; جار ومجرور والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 4:25:19](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A25%3A19%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/يا أيها الذين آمنوا - 3-100#Teks ayat|Ali 'Imran 3:100]]
+  - Bentuk ayat: `إِيمَانِكُمْ`
+  - Makna pada ayat: iman kamu
+  - Fungsi gramatikal: N – genitive masculine (form IV) verbal noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine (form IV) verbal noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 3:100:13](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A100%3A13%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/يوم تبيض وجوه - 3-106#Teks ayat|Ali 'Imran 3:106]]
+  - Bentuk ayat: `إِيمَانِكُمْ`
+  - Makna pada ayat: iman kamu (kamu beriman)
+  - Fungsi gramatikal: N – genitive masculine (form IV) verbal noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine (form IV) verbal noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 3:106:12](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A106%3A12%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وليعلم الذين نافقوا - 3-167#Teks ayat|Ali 'Imran 3:167]]
+  - Bentuk ayat: `لِلْإِيمَانِ ۚ`
+  - Makna pada ayat: bagi/daripada iman
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine (form IV) verbal noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks), `لْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine (form IV) verbal noun ; جار ومجرور`
+  - Sumber: [QAC 3:167:23](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A167%3A23%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/الذين قال لهم - 3-173#Teks ayat|Ali 'Imran 3:173]]
+  - Bentuk ayat: `إِيمَانًا`
+  - Makna pada ayat: keimanan
+  - Fungsi gramatikal: N – accusative masculine indefinite (form IV) verbal noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite (form IV) verbal noun ; اسم منصوب`
+  - Sumber: [QAC 3:173:12](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A173%3A12%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين اشتروا - 3-177#Teks ayat|Ali 'Imran 3:177]]
+  - Bentuk ayat: `بِالْإِيمَانِ`
+  - Makna pada ayat: dengan iman
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine (form IV) verbal noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine (form IV) verbal noun ; جار ومجرور`
+  - Sumber: [QAC 3:177:5](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A177%3A5%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ربنا إننا سمعنا - 3-193#Teks ayat|Ali 'Imran 3:193]]
+  - Bentuk ayat: `لِلْإِيمَانِ`
+  - Makna pada ayat: kepada iman
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine (form IV) verbal noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks), `لْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine (form IV) verbal noun ; جار ومجرور`
+  - Sumber: [QAC 3:193:6](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A193%3A6%29)
 
 ## Pertanyaan terbuka
 

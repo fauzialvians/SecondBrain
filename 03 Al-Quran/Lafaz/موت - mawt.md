@@ -39,6 +39,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/وإن من أهل - 4-159#Teks ayat|An-Nisa 4:159]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/أينما تكونوا يدرككم - 4-78#Teks ayat|An-Nisa 4:78]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن يهاجر في - 4-100#Teks ayat|An-Nisa 4:100]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ولقد كنتم تمنون - 3-143#Teks ayat|Ali 'Imran 3:143]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/الذين قالوا لإخوانهم - 3-168#Teks ayat|Ali 'Imran 3:168]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/كل نفس ذائقة - 3-185#Teks ayat|Ali 'Imran 3:185]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/واللاتي يأتين الفاحشة - 4-15#Teks ayat|An-Nisa 4:15]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وليست التوبة للذين - 4-18#Teks ayat|An-Nisa 4:18]]"
 cssclasses:
   - arabic-note
 ---
@@ -373,6 +378,46 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 4:100:22](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A100%3A22%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ولقد كنتم تمنون - 3-143#Teks ayat|Ali 'Imran 3:143]]
+  - Bentuk ayat: `الْمَوْتَ`
+  - Makna pada ayat: mati
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 3:143:4](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A143%3A4%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/الذين قالوا لإخوانهم - 3-168#Teks ayat|Ali 'Imran 3:168]]
+  - Bentuk ayat: `الْمَوْتَ`
+  - Makna pada ayat: kematian
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 3:168:13](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A168%3A13%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/كل نفس ذائقة - 3-185#Teks ayat|Ali 'Imran 3:185]]
+  - Bentuk ayat: `الْمَوْتِ ۗ`
+  - Makna pada ayat: mati
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 3:185:4](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A185%3A4%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/واللاتي يأتين الفاحشة - 4-15#Teks ayat|An-Nisa 4:15]]
+  - Bentuk ayat: `الْمَوْتُ`
+  - Makna pada ayat: mati/kematian
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 4:15:17](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A15%3A17%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وليست التوبة للذين - 4-18#Teks ayat|An-Nisa 4:18]]
+  - Bentuk ayat: `الْمَوْتُ`
+  - Makna pada ayat: kematian
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 4:18:10](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A18%3A10%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,7 @@ meaning: "kamu berbantah-bantahan"
 occurrences:
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/إذ يريكهم الله - 8-43#Teks ayat|Al-Anfal 8:43]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-59#Teks ayat|An-Nisa 4:59]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ولقد صدقكم الله - 3-152#Teks ayat|Ali 'Imran 3:152]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Imbuhan: `تُمْ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural (form VI) perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 4:59:12](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A59%3A12%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ولقد صدقكم الله - 3-152#Teks ayat|Ali 'Imran 3:152]]
+  - Bentuk ayat: `وَتَنَازَعْتُمْ`
+  - Makna pada ayat: dan kamu berselisih
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form VI) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والتاء ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `تُمْ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form VI) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 3:152:11](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A152%3A11%29)
 
 ## Pertanyaan terbuka
 

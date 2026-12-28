@@ -36,6 +36,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وأمطرنا عليهم مطرا - 7-84#Teks ayat|Al-A'raf 7:84]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولا تقعدوا بكل - 7-86#Teks ayat|Al-A'raf 7:86]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قل سيروا في - 6-11#Teks ayat|Al-An'am 6:11]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/قد خلت من - 3-137#Teks ayat|Ali 'Imran 3:137]]"
 cssclasses:
   - arabic-note
 ---
@@ -286,6 +287,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
   - Sumber: [QAC 6:11:9](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A11%3A9%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قد خلت من - 3-137#Teks ayat|Ali 'Imran 3:137]]
+  - Bentuk ayat: `عَاقِبَةُ`
+  - Makna pada ayat: akibat
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 3:137:12](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A137%3A12%29)
 
 ## Pertanyaan terbuka
 

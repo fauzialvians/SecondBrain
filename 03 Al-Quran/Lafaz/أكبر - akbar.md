@@ -23,6 +23,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قل أي شيء - 6-19#Teks ayat|Al-An'am 6:19]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/فلما رأى الشمس - 6-78#Teks ayat|Al-An'am 6:78]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يسألك أهل الكتاب - 4-153#Teks ayat|An-Nisa 4:153]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/يا أيها الذين آمنوا - 3-118#Teks ayat|Ali 'Imran 3:118]]"
 cssclasses:
   - arabic-note
 ---
@@ -188,6 +189,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine singular noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine singular noun ; اسم منصوب`
   - Sumber: [QAC 4:153:13](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A153%3A13%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/يا أيها الذين آمنوا - 3-118#Teks ayat|Ali 'Imran 3:118]]
+  - Bentuk ayat: `أَكْبَرُ ۚ`
+  - Makna pada ayat: lebih besar
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 3:118:23](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A118%3A23%29)
 
 ## Pertanyaan terbuka
 

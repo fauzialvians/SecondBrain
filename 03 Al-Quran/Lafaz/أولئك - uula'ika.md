@@ -153,6 +153,15 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/أولئك مأواهم جهنم - 4-121#Teks ayat|An-Nisa 4:121]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن يعمل من - 4-124#Teks ayat|An-Nisa 4:124]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/إلا الذين تابوا - 4-146#Teks ayat|An-Nisa 4:146]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/فمن افترى على - 3-94#Teks ayat|Ali 'Imran 3:94]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ولتكن منكم أمة - 3-104#Teks ayat|Ali 'Imran 3:104]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ولا تكونوا كالذين - 3-105#Teks ayat|Ali 'Imran 3:105]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/يؤمنون بالله واليوم - 3-114#Teks ayat|Ali 'Imran 3:114]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين كفروا - 3-116#Teks ayat|Ali 'Imran 3:116]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/أولئك جزاؤهم مغفرة - 3-136#Teks ayat|Ali 'Imran 3:136]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وإن من أهل - 3-199#Teks ayat|Ali 'Imran 3:199]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إنما التوبة على - 4-17#Teks ayat|An-Nisa 4:17]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وليست التوبة للذين - 4-18#Teks ayat|An-Nisa 4:18]]"
 cssclasses:
   - arabic-note
 ---
@@ -1352,6 +1361,75 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; DEM – plural demonstrative pronoun ; الفاء استئنافية ; اسم اشارة`
   - Sumber: [QAC 4:146:10](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A146%3A10%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فمن افترى على - 3-94#Teks ayat|Ali 'Imran 3:94]]
+  - Bentuk ayat: `فَأُولَٰئِكَ`
+  - Makna pada ayat: maka mereka itu
+  - Fungsi gramatikal: RSLT – prefixed result particle ; DEM – plural demonstrative pronoun ; الفاء واقعة في جواب الشرط ; اسم اشارة
+  - Imbuhan: `فَ` (segmen QAC RSLT)
+  - Morfologi QAC: `RSLT – prefixed result particle ; DEM – plural demonstrative pronoun ; الفاء واقعة في جواب الشرط ; اسم اشارة`
+  - Sumber: [QAC 3:94:9](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A94%3A9%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ولتكن منكم أمة - 3-104#Teks ayat|Ali 'Imran 3:104]]
+  - Bentuk ayat: `وَأُولَٰئِكَ`
+  - Makna pada ayat: dan mereka itulah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; DEM – plural demonstrative pronoun ; الواو استئنافية ; اسم اشارة
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; DEM – plural demonstrative pronoun ; الواو استئنافية ; اسم اشارة`
+  - Sumber: [QAC 3:104:12](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A104%3A12%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ولا تكونوا كالذين - 3-105#Teks ayat|Ali 'Imran 3:105]]
+  - Bentuk ayat: `وَأُولَٰئِكَ`
+  - Makna pada ayat: dan mereka itu
+  - Fungsi gramatikal: REM – prefixed resumption particle ; DEM – plural demonstrative pronoun ; الواو استئنافية ; اسم اشارة
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; DEM – plural demonstrative pronoun ; الواو استئنافية ; اسم اشارة`
+  - Sumber: [QAC 3:105:11](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A105%3A11%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/يؤمنون بالله واليوم - 3-114#Teks ayat|Ali 'Imran 3:114]]
+  - Bentuk ayat: `وَأُولَٰئِكَ`
+  - Makna pada ayat: dan mereka itu
+  - Fungsi gramatikal: REM – prefixed resumption particle ; DEM – plural demonstrative pronoun ; الواو استئنافية ; اسم اشارة
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; DEM – plural demonstrative pronoun ; الواو استئنافية ; اسم اشارة`
+  - Sumber: [QAC 3:114:13](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A114%3A13%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين كفروا - 3-116#Teks ayat|Ali 'Imran 3:116]]
+  - Bentuk ayat: `وَأُولَٰئِكَ`
+  - Makna pada ayat: dan mereka itu
+  - Fungsi gramatikal: REM – prefixed resumption particle ; DEM – plural demonstrative pronoun ; الواو استئنافية ; اسم اشارة
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; DEM – plural demonstrative pronoun ; الواو استئنافية ; اسم اشارة`
+  - Sumber: [QAC 3:116:13](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A116%3A13%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/أولئك جزاؤهم مغفرة - 3-136#Teks ayat|Ali 'Imran 3:136]]
+  - Bentuk ayat: `أُولَٰئِكَ`
+  - Makna pada ayat: mereka itu
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 3:136:1](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A136%3A1%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وإن من أهل - 3-199#Teks ayat|Ali 'Imran 3:199]]
+  - Bentuk ayat: `أُولَٰئِكَ`
+  - Makna pada ayat: mereka itu
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 3:199:22](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A199%3A22%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إنما التوبة على - 4-17#Teks ayat|An-Nisa 4:17]]
+  - Bentuk ayat: `فَأُولَٰئِكَ`
+  - Makna pada ayat: maka mereka itu
+  - Fungsi gramatikal: REM – prefixed resumption particle ; DEM – plural demonstrative pronoun ; الفاء استئنافية ; اسم اشارة
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; DEM – plural demonstrative pronoun ; الفاء استئنافية ; اسم اشارة`
+  - Sumber: [QAC 4:17:13](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A17%3A13%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وليست التوبة للذين - 4-18#Teks ayat|An-Nisa 4:18]]
+  - Bentuk ayat: `أُولَٰئِكَ`
+  - Makna pada ayat: mereka itulah
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 4:18:20](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A18%3A20%29)
 
 ## Pertanyaan terbuka
 

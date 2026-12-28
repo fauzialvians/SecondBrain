@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/قال إني أريد - 28-27#Teks ayat|Al-Qasas 28:27]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/قل هل تربصون - 9-52#Teks ayat|At-Tawbah 9:52]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/وإذ يعدكم الله - 8-7#Teks ayat|Al-Anfal 8:7]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وإن أردتم استبدال - 4-20#Teks ayat|An-Nisa 4:20]]"
 cssclasses:
   - arabic-note
 ---
@@ -104,6 +105,15 @@ cssclasses:
   - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
   - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
   - Sumber: [QAC 8:7:4](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A7%3A4%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وإن أردتم استبدال - 4-20#Teks ayat|An-Nisa 4:20]]
+  - Bentuk ayat: `إِحْدَاهُنَّ`
+  - Makna pada ayat: seorang diantara mereka
+  - Fungsi gramatikal: N – accusative feminine noun ; PRON – 3rd person feminine plural possessive pronoun ; اسم منصوب و«هن» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُنَّ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative feminine noun ; PRON – 3rd person feminine plural possessive pronoun ; اسم منصوب و«هن» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 4:20:8](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A20%3A8%29)
 
 ## Pertanyaan terbuka
 

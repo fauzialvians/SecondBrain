@@ -7,6 +7,7 @@ meaning: "kamu masuk"
 occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/ليس على الأعمى - 24-61#Teks ayat|An-Nur 24:61]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قال رجلان من - 5-23#Teks ayat|Al-Ma'idah 5:23]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/حرمت عليكم أمهاتكم - 4-23#Teks ayat|An-Nisa 4:23]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 2nd person masculine plural perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 5:23:13](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A23%3A13%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/حرمت عليكم أمهاتكم - 4-23#Teks ayat|An-Nisa 4:23]]
+  - Bentuk ayat: `دَخَلْتُم`
+  - Makna pada ayat: kamu masuki/campuri
+  - Fungsi gramatikal: V – 2nd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل
+  - Imbuhan: `تُم` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 4:23:27](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A23%3A27%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/حرمت عليكم أمهاتكم - 4-23#Teks ayat|An-Nisa 4:23]]
+  - Bentuk ayat: `دَخَلْتُم`
+  - Makna pada ayat: kamu masuki/campuri
+  - Fungsi gramatikal: V – 2nd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل
+  - Imbuhan: `تُم` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 4:23:32](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A23%3A32%29)
 
 ## Pertanyaan terbuka
 

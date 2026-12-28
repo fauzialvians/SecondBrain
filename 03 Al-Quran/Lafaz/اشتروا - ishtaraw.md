@@ -6,6 +6,8 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "mereka membeli/menukar"
 occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/اشتروا بآيات الله - 9-9#Teks ayat|At-Tawbah 9:9]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين اشتروا - 3-177#Teks ayat|Ali 'Imran 3:177]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وإذ أخذ الله - 3-187#Teks ayat|Ali 'Imran 3:187]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +42,22 @@ cssclasses:
   - Imbuhan: `وْا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 9:9:1](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A9%3A1%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين اشتروا - 3-177#Teks ayat|Ali 'Imran 3:177]]
+  - Bentuk ayat: `اشْتَرَوُا`
+  - Makna pada ayat: (mereka) membeli/menukar
+  - Fungsi gramatikal: V – 3rd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وُا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 3:177:3](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A177%3A3%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وإذ أخذ الله - 3-187#Teks ayat|Ali 'Imran 3:187]]
+  - Bentuk ayat: `وَاشْتَرَوْا`
+  - Makna pada ayat: dan mereka menukar/membeli
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وْا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 3:187:15](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A187%3A15%29)
 
 ## Pertanyaan terbuka
 

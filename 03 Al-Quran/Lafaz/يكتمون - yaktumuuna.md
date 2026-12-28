@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذا جاءوكم قالوا - 5-61#Teks ayat|Al-Ma'idah 5:61]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/الذين يبخلون ويأمرون - 4-37#Teks ayat|An-Nisa 4:37]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يومئذ يود الذين - 4-42#Teks ayat|An-Nisa 4:42]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وليعلم الذين نافقوا - 3-167#Teks ayat|Ali 'Imran 3:167]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 4:42:12](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A42%3A12%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وليعلم الذين نافقوا - 3-167#Teks ayat|Ali 'Imran 3:167]]
+  - Bentuk ayat: `يَكْتُمُونَ`
+  - Makna pada ayat: mereka sembunyikan
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 3:167:33](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A167%3A33%29)
 
 ## Pertanyaan terbuka
 

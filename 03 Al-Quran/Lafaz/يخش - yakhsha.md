@@ -7,6 +7,7 @@ meaning: "takut"
 occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/ومن يطع الله - 24-52#Teks ayat|An-Nur 24:52]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/إنما يعمر مساجد - 9-18#Teks ayat|At-Tawbah 9:18]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وليخش الذين لو - 4-9#Teks ayat|An-Nisa 4:9]]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,14 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
   - Sumber: [QAC 9:18:15](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A18%3A15%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وليخش الذين لو - 4-9#Teks ayat|An-Nisa 4:9]]
+  - Bentuk ayat: `وَلْيَخْشَ`
+  - Makna pada ayat: dan hendaklah takut
+  - Fungsi gramatikal: REM – prefixed resumption particle ; IMPV – prefixed imperative particle lām ; V – 3rd person masculine singular imperfect verb, jussive mood ; الواو استئنافية ; اللام لام الامر ; فعل مضارع مجزوم
+  - Imbuhan: `وَ` (segmen QAC REM), `لْ` (segmen QAC IMPV)
+  - Morfologi QAC: `REM – prefixed resumption particle ; IMPV – prefixed imperative particle lām ; V – 3rd person masculine singular imperfect verb, jussive mood ; الواو استئنافية ; اللام لام الامر ; فعل مضارع مجزوم`
+  - Sumber: [QAC 4:9:1](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A9%3A1%29)
 
 ## Pertanyaan terbuka
 

@@ -10,6 +10,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/وما لكم لا - 57-8#Teks ayat|Al-Hadid 57:8]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/الزانية والزاني فاجلدوا - 24-2#Teks ayat|An-Nur 24:2]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-59#Teks ayat|An-Nisa 4:59]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/كنتم خير أمة - 3-110#Teks ayat|Ali 'Imran 3:110]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ها أنتم أولاء تحبونهم - 3-119#Teks ayat|Ali 'Imran 3:119]]"
 cssclasses:
   - arabic-note
 ---
@@ -77,6 +79,22 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 4:59:21](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A59%3A21%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/كنتم خير أمة - 3-110#Teks ayat|Ali 'Imran 3:110]]
+  - Bentuk ayat: `وَتُؤْمِنُونَ`
+  - Makna pada ayat: dan kamu beriman
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 3:110:11](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A110%3A11%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ها أنتم أولاء تحبونهم - 3-119#Teks ayat|Ali 'Imran 3:119]]
+  - Bentuk ayat: `وَتُؤْمِنُونَ`
+  - Makna pada ayat: dan kamu beriman
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 3:119:6](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A119%3A6%29)
 
 ## Pertanyaan terbuka
 

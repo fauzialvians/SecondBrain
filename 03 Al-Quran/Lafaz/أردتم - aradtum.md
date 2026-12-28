@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kamu menghendaki"
 occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/فرجع موسى إلى - 20-86#Teks ayat|Taha 20:86]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وإن أردتم استبدال - 4-20#Teks ayat|An-Nisa 4:20]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `تُّمْ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 20:86:18](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A86%3A18%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وإن أردتم استبدال - 4-20#Teks ayat|An-Nisa 4:20]]
+  - Bentuk ayat: `أَرَدتُّمُ`
+  - Makna pada ayat: kamu ingin
+  - Fungsi gramatikal: V – 2nd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل
+  - Imbuhan: `تُّمُ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 4:20:2](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A20%3A2%29)
 
 ## Pertanyaan terbuka
 

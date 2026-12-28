@@ -16,6 +16,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/فقلنا يا آدم إن - 20-117#Teks ayat|Taha 20:117]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/هو الذي خلقكم - 7-189#Teks ayat|Al-A'raf 7:189]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ويا آدم اسكن أنت - 7-19#Teks ayat|Al-A'raf 7:19]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الناس اتقوا - 4-1#Teks ayat|An-Nisa 4:1]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وإن أردتم استبدال - 4-20#Teks ayat|An-Nisa 4:20]]"
 cssclasses:
   - arabic-note
 ---
@@ -138,6 +140,31 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; الواو عاطفة ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 7:19:4](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A19%3A4%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الناس اتقوا - 4-1#Teks ayat|An-Nisa 4:1]]
+  - Bentuk ayat: `زَوْجَهَا`
+  - Makna pada ayat: isterinya/jodohnya
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم منصوب و«ها» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم منصوب و«ها» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 4:1:12](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A1%3A12%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وإن أردتم استبدال - 4-20#Teks ayat|An-Nisa 4:20]]
+  - Bentuk ayat: `زَوْجٍ`
+  - Makna pada ayat: isteri
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 4:20:4](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A20%3A4%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وإن أردتم استبدال - 4-20#Teks ayat|An-Nisa 4:20]]
+  - Bentuk ayat: `زَوْجٍ`
+  - Makna pada ayat: isteri (yang lain)
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 4:20:6](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A20%3A6%29)
 
 ## Pertanyaan terbuka
 

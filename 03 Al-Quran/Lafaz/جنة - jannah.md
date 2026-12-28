@@ -63,6 +63,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ونادى أصحاب النار - 7-50#Teks ayat|Al-A'raf 7:50]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لقد كفر الذين - 5-72#Teks ayat|Al-Ma'idah 5:72]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن يعمل من - 4-124#Teks ayat|An-Nisa 4:124]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وسارعوا إلى مغفرة - 3-133#Teks ayat|Ali 'Imran 3:133]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/أم حسبتم أن - 3-142#Teks ayat|Ali 'Imran 3:142]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/كل نفس ذائقة - 3-185#Teks ayat|Ali 'Imran 3:185]]"
 cssclasses:
   - arabic-note
 ---
@@ -563,6 +566,31 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `PN – accusative feminine proper noun → Paradise ; اسم علم منصوب`
   - Sumber: [QAC 4:124:13](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A124%3A13%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وسارعوا إلى مغفرة - 3-133#Teks ayat|Ali 'Imran 3:133]]
+  - Bentuk ayat: `وَجَنَّةٍ`
+  - Makna pada ayat: dan surga
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive feminine indefinite noun → Paradise ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive feminine indefinite noun → Paradise ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 3:133:6](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A133%3A6%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/أم حسبتم أن - 3-142#Teks ayat|Ali 'Imran 3:142]]
+  - Bentuk ayat: `الْجَنَّةَ`
+  - Makna pada ayat: surga
+  - Fungsi gramatikal: PN – accusative feminine proper noun → Paradise ; اسم علم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `PN – accusative feminine proper noun → Paradise ; اسم علم منصوب`
+  - Sumber: [QAC 3:142:5](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A142%3A5%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/كل نفس ذائقة - 3-185#Teks ayat|Ali 'Imran 3:185]]
+  - Bentuk ayat: `الْجَنَّةَ`
+  - Makna pada ayat: surga
+  - Fungsi gramatikal: PN – accusative feminine proper noun → Paradise ; اسم علم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `PN – accusative feminine proper noun → Paradise ; اسم علم منصوب`
+  - Sumber: [QAC 3:185:15](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A185%3A15%29)
 
 ## Pertanyaan terbuka
 

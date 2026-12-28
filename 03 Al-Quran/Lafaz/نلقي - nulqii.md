@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "Kami menurunkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/073 Al-Muzzammil/إنا سنلقي عليك - 73-5#Teks ayat|Al-Muzzammil 73:5]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/سنلقي في قلوب - 3-151#Teks ayat|Ali 'Imran 3:151]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `سَ` (segmen QAC FUT)
   - Morfologi QAC: `FUT – prefixed future particle sa ; V – 1st person plural (form IV) imperfect verb ; حرف استقبال ; فعل مضارع`
   - Sumber: [QAC 73:5:2](https://corpus.quran.com/wordmorphology.jsp?location=%2873%3A5%3A2%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/سنلقي في قلوب - 3-151#Teks ayat|Ali 'Imran 3:151]]
+  - Bentuk ayat: `سَنُلْقِي`
+  - Makna pada ayat: Kami akan memasukkan
+  - Fungsi gramatikal: FUT – prefixed future particle sa ; V – 1st person plural (form IV) imperfect verb ; حرف استقبال ; فعل مضارع
+  - Imbuhan: `سَ` (segmen QAC FUT)
+  - Morfologi QAC: `FUT – prefixed future particle sa ; V – 1st person plural (form IV) imperfect verb ; حرف استقبال ; فعل مضارع`
+  - Sumber: [QAC 3:151:1](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A151%3A1%29)
 
 ## Pertanyaan terbuka
 

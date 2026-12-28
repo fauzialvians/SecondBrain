@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/وقال الذي اشتراه - 12-21#Teks ayat|Yusuf 12:21]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/وراودته التي هو - 12-23#Teks ayat|Yusuf 12:23]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ويوم يحشرهم جميعا - 6-128#Teks ayat|Al-An'am 6:128]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/سنلقي في قلوب - 3-151#Teks ayat|Ali 'Imran 3:151]]"
 cssclasses:
   - arabic-note
 ---
@@ -140,6 +141,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 6:128:25](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A128%3A25%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/سنلقي في قلوب - 3-151#Teks ayat|Ali 'Imran 3:151]]
+  - Bentuk ayat: `مَثْوَى`
+  - Makna pada ayat: tempat tinggal
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 3:151:18](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A151%3A18%29)
 
 ## Pertanyaan terbuka
 

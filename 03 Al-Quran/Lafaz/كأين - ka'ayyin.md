@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/فكأين من قرية - 22-45#Teks ayat|Al-Hajj 22:45]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وكأين من قرية - 22-48#Teks ayat|Al-Hajj 22:48]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/وكأين من آية - 12-105#Teks ayat|Yusuf 12:105]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وكأين من نبي - 3-146#Teks ayat|Ali 'Imran 3:146]]"
 cssclasses:
   - arabic-note
 ---
@@ -86,6 +87,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative noun ; الواو عاطفة ; اسم مرفوع`
   - Sumber: [QAC 12:105:1](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A105%3A1%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وكأين من نبي - 3-146#Teks ayat|Ali 'Imran 3:146]]
+  - Bentuk ayat: `وَكَأَيِّن`
+  - Makna pada ayat: dan berapa banyak
+  - Fungsi gramatikal: REM – prefixed resumption particle ; N – nominative noun ; الواو استئنافية ; اسم مرفوع
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; N – nominative noun ; الواو استئنافية ; اسم مرفوع`
+  - Sumber: [QAC 3:146:1](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A146%3A1%29)
 
 ## Pertanyaan terbuka
 

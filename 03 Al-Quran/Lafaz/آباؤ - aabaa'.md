@@ -28,6 +28,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال قد وقع - 7-71#Teks ayat|Al-A'raf 7:71]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذا قيل لهم - 5-104#Teks ayat|Al-Ma'idah 5:104]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وما قدروا الله - 6-91#Teks ayat|Al-An'am 6:91]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يوصيكم الله في - 4-11#Teks ayat|An-Nisa 4:11]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ولا تنكحوا ما - 4-22#Teks ayat|An-Nisa 4:22]]"
 cssclasses:
   - arabic-note
 ---
@@ -262,6 +264,24 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 6:91:37](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A91%3A37%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يوصيكم الله في - 4-11#Teks ayat|An-Nisa 4:11]]
+  - Bentuk ayat: `آبَاؤُكُمْ`
+  - Makna pada ayat: ibu-bapakmu/orang tuamu
+  - Fungsi gramatikal: N – nominative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 4:11:56](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A11%3A56%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ولا تنكحوا ما - 4-22#Teks ayat|An-Nisa 4:22]]
+  - Bentuk ayat: `آبَاؤُكُم`
+  - Makna pada ayat: bapak-bapakmu
+  - Fungsi gramatikal: N – nominative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 4:22:5](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A22%3A5%29)
 
 ## Pertanyaan terbuka
 

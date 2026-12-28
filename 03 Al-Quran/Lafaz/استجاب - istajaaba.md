@@ -7,6 +7,7 @@ meaning: "memperkenankan"
 occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/فاستجاب له ربه - 12-34#Teks ayat|Yusuf 12:34]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/إذ تستغيثون ربكم - 8-9#Teks ayat|Al-Anfal 8:9]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/فاستجاب لهم ربهم - 3-195#Teks ayat|Ali 'Imran 3:195]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC CAUS)
   - Morfologi QAC: `CAUS – prefixed particle of cause ; V – 3rd person masculine singular (form X) perfect verb ; الفاء سببية ; فعل ماض`
   - Sumber: [QAC 8:9:4](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A9%3A4%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فاستجاب لهم ربهم - 3-195#Teks ayat|Ali 'Imran 3:195]]
+  - Bentuk ayat: `فَاسْتَجَابَ`
+  - Makna pada ayat: maka memperkenankan (Kemenag; gloss Quran.com pada token ini tidak sesuai)
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular (form X) perfect verb ; الفاء استئنافية ; فعل ماض
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular (form X) perfect verb ; الفاء استئنافية ; فعل ماض`
+  - Sumber: [QAC 3:195:1](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A195%3A1%29)
 
 ## Pertanyaan terbuka
 

@@ -68,6 +68,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/أولئك الذين هدى - 6-90#Teks ayat|Al-An'am 6:90]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذ قال موسى - 5-20#Teks ayat|Al-Ma'idah 5:20]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لئن بسطت إلي - 5-28#Teks ayat|Al-Ma'idah 5:28]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/إن أول بيت - 3-96#Teks ayat|Ali 'Imran 3:96]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/فيه آيات بينات - 3-97#Teks ayat|Ali 'Imran 3:97]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/تلك آيات الله - 3-108#Teks ayat|Ali 'Imran 3:108]]"
 cssclasses:
   - arabic-note
 ---
@@ -599,6 +602,30 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
   - Sumber: [QAC 5:28:16](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A28%3A16%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن أول بيت - 3-96#Teks ayat|Ali 'Imran 3:96]]
+  - Bentuk ayat: `لِّلْعَالَمِينَ`
+  - Makna pada ayat: bagi semesta alam
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور
+  - Imbuhan: `لِّ` (huruf jar prefiks), `لْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور`
+  - Sumber: [QAC 3:96:10](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A96%3A10%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فيه آيات بينات - 3-97#Teks ayat|Ali 'Imran 3:97]]
+  - Bentuk ayat: `الْعَالَمِينَ`
+  - Makna pada ayat: semesta alam
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 3:97:25](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A97%3A25%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/تلك آيات الله - 3-108#Teks ayat|Ali 'Imran 3:108]]
+  - Bentuk ayat: `لِّلْعَالَمِينَ`
+  - Makna pada ayat: bagi semesta alam (hamba-hambaNya)
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور
+  - Imbuhan: `لِّ` (huruf jar prefiks), `لْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور`
+  - Sumber: [QAC 3:108:11](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A108%3A11%29)
 
 ## Pertanyaan terbuka
 

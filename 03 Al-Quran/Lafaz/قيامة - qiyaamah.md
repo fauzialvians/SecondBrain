@@ -65,6 +65,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/الله لا إله - 4-87#Teks ayat|An-Nisa 4:87]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ها أنتم هؤلاء جادلتم - 4-109#Teks ayat|An-Nisa 4:109]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/الذين يتربصون بكم - 4-141#Teks ayat|An-Nisa 4:141]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وما كان لنبي - 3-161#Teks ayat|Ali 'Imran 3:161]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ولا يحسبن الذين - 3-180#Teks ayat|Ali 'Imran 3:180]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/كل نفس ذائقة - 3-185#Teks ayat|Ali 'Imran 3:185]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ربنا وآتنا ما - 3-194#Teks ayat|Ali 'Imran 3:194]]"
 cssclasses:
   - arabic-note
 ---
@@ -572,6 +576,38 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
   - Sumber: [QAC 4:141:29](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A141%3A29%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وما كان لنبي - 3-161#Teks ayat|Ali 'Imran 3:161]]
+  - Bentuk ayat: `الْقِيَامَةِ ۚ`
+  - Makna pada ayat: kiamat
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 3:161:12](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A161%3A12%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ولا يحسبن الذين - 3-180#Teks ayat|Ali 'Imran 3:180]]
+  - Bentuk ayat: `الْقِيَامَةِ ۗ`
+  - Makna pada ayat: kiamat
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 3:180:22](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A180%3A22%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/كل نفس ذائقة - 3-185#Teks ayat|Ali 'Imran 3:185]]
+  - Bentuk ayat: `الْقِيَامَةِ ۖ`
+  - Makna pada ayat: kiamat
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 3:185:9](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A185%3A9%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ربنا وآتنا ما - 3-194#Teks ayat|Ali 'Imran 3:194]]
+  - Bentuk ayat: `الْقِيَامَةِ ۗ`
+  - Makna pada ayat: kiamat
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 3:194:10](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A194%3A10%29)
 
 ## Pertanyaan terbuka
 

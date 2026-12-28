@@ -22,6 +22,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وأقسموا بالله جهد - 16-38#Teks ayat|An-Nahl 16:38]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإذ أخذ ربك - 7-172#Teks ayat|Al-A'raf 7:172]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ولو ترى إذ - 6-30#Teks ayat|Al-An'am 6:30]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/بلى إن تصبروا - 3-125#Teks ayat|Ali 'Imran 3:125]]"
 cssclasses:
   - arabic-note
 ---
@@ -169,6 +170,13 @@ cssclasses:
   - Fungsi gramatikal: ANS – answer particle ; حرف جواب
   - Morfologi QAC: `ANS – answer particle ; حرف جواب`
   - Sumber: [QAC 6:30:12](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A30%3A12%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/بلى إن تصبروا - 3-125#Teks ayat|Ali 'Imran 3:125]]
+  - Bentuk ayat: `بَلَىٰ ۚ`
+  - Makna pada ayat: yang benar
+  - Fungsi gramatikal: ANS – answer particle ; حرف جواب
+  - Morfologi QAC: `ANS – answer particle ; حرف جواب`
+  - Sumber: [QAC 3:125:1](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A125%3A1%29)
 
 ## Pertanyaan terbuka
 

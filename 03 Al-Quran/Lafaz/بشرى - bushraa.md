@@ -18,6 +18,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/وجاءت سيارة فأرسلوا - 12-19#Teks ayat|Yusuf 12:19]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/لهم البشرى في - 10-64#Teks ayat|Yunus 10:64]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/وما جعله الله - 8-10#Teks ayat|Al-Anfal 8:10]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وما جعله الله - 3-126#Teks ayat|Ali 'Imran 3:126]]"
 cssclasses:
   - arabic-note
 ---
@@ -148,6 +149,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
   - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
   - Sumber: [QAC 8:10:5](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A10%3A5%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وما جعله الله - 3-126#Teks ayat|Ali 'Imran 3:126]]
+  - Bentuk ayat: `بُشْرَىٰ`
+  - Makna pada ayat: kabar gembira
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 3:126:5](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A126%3A5%29)
 
 ## Pertanyaan terbuka
 

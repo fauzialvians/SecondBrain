@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/الذي جعل لكم - 43-10#Teks ayat|Az-Zukhruf 43:10]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وألقى في الأرض - 16-15#Teks ayat|An-Nahl 16:15]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قل يا أيها الناس - 7-158#Teks ayat|Al-A'raf 7:158]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/واعتصموا بحبل الله - 3-103#Teks ayat|Ali 'Imran 3:103]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 7:158:31](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A158%3A31%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/واعتصموا بحبل الله - 3-103#Teks ayat|Ali 'Imran 3:103]]
+  - Bentuk ayat: `تَهْتَدُونَ`
+  - Makna pada ayat: kalian mendapat petunjuk
+  - Fungsi gramatikal: V – 2nd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 3:103:34](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A103%3A34%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "tempat-tempat duduk"
 occurrences:
   - "[[03 Al-Quran/Ayat/072 Al-Jinn/وأنا كنا نقعد - 72-9#Teks ayat|Al-Jinn 72:9]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وإذ غدوت من - 3-121#Teks ayat|Ali 'Imran 3:121]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
   - Sumber: [QAC 72:9:5](https://corpus.quran.com/wordmorphology.jsp?location=%2872%3A9%3A5%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وإذ غدوت من - 3-121#Teks ayat|Ali 'Imran 3:121]]
+  - Bentuk ayat: `مَقَاعِدَ`
+  - Makna pada ayat: beberapa tempat
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 3:121:7](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A121%3A7%29)
 
 ## Pertanyaan terbuka
 

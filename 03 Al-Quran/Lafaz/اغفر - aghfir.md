@@ -18,6 +18,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/014 Ibrahim/ربنا اغفر لي - 14-41#Teks ayat|Ibrahim 14:41]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال رب اغفر - 7-151#Teks ayat|Al-A'raf 7:151]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/واختار موسى قومه - 7-155#Teks ayat|Al-A'raf 7:155]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وما كان قولهم - 3-147#Teks ayat|Ali 'Imran 3:147]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ربنا إننا سمعنا - 3-193#Teks ayat|Ali 'Imran 3:193]]"
 cssclasses:
   - arabic-note
 ---
@@ -143,6 +145,21 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular imperative verb ; الفاء استئنافية ; فعل أمر`
   - Sumber: [QAC 7:155:36](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A155%3A36%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وما كان قولهم - 3-147#Teks ayat|Ali 'Imran 3:147]]
+  - Bentuk ayat: `اغْفِرْ`
+  - Makna pada ayat: ampunilah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 3:147:8](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A147%3A8%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ربنا إننا سمعنا - 3-193#Teks ayat|Ali 'Imran 3:193]]
+  - Bentuk ayat: `فَاغْفِرْ`
+  - Makna pada ayat: ampunilah
+  - Fungsi gramatikal: SUP – prefixed supplemental particle ; V – 2nd person masculine singular imperative verb ; الفاء زائدة ; فعل أمر
+  - Imbuhan: `فَ` (segmen QAC SUP)
+  - Morfologi QAC: `SUP – prefixed supplemental particle ; V – 2nd person masculine singular imperative verb ; الفاء زائدة ; فعل أمر`
+  - Sumber: [QAC 3:193:12](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A193%3A12%29)
 
 ## Pertanyaan terbuka
 

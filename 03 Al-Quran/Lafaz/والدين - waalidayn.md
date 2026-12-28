@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ولكل جعلنا موالي - 4-33#Teks ayat|An-Nisa 4:33]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/واعبدوا الله ولا - 4-36#Teks ayat|An-Nisa 4:36]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-135#Teks ayat|An-Nisa 4:135]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/للرجال نصيب مما - 4-7#Teks ayat|An-Nisa 4:7]]"
 cssclasses:
   - arabic-note
 ---
@@ -76,6 +77,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine dual noun ; اسم مجرور`
   - Sumber: [QAC 4:135:13](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A135%3A13%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/للرجال نصيب مما - 4-7#Teks ayat|An-Nisa 4:7]]
+  - Bentuk ayat: `الْوَالِدَانِ`
+  - Makna pada ayat: kedua orang tua
+  - Fungsi gramatikal: N – nominative masculine dual noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine dual noun ; اسم مرفوع`
+  - Sumber: [QAC 4:7:5](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A7%3A5%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/للرجال نصيب مما - 4-7#Teks ayat|An-Nisa 4:7]]
+  - Bentuk ayat: `الْوَالِدَانِ`
+  - Makna pada ayat: kedua orang tua
+  - Fungsi gramatikal: N – nominative masculine dual noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine dual noun ; اسم مرفوع`
+  - Sumber: [QAC 4:7:11](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A7%3A11%29)
 
 ## Pertanyaan terbuka
 

@@ -48,6 +48,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/إن ربكم الله - 7-54#Teks ayat|Al-A'raf 7:54]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/أوعجبتم أن جاءكم - 7-69#Teks ayat|Al-A'raf 7:69]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ولأضلنهم ولأمنينهم ولآمرنهم - 4-119#Teks ayat|An-Nisa 4:119]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/إن في خلق - 3-190#Teks ayat|Ali 'Imran 3:190]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/الذين يذكرون الله - 3-191#Teks ayat|Ali 'Imran 3:191]]"
 cssclasses:
   - arabic-note
 ---
@@ -468,6 +470,20 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 4:119:9](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A119%3A9%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن في خلق - 3-190#Teks ayat|Ali 'Imran 3:190]]
+  - Bentuk ayat: `خَلْقِ`
+  - Makna pada ayat: penciptaan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 3:190:3](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A190%3A3%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/الذين يذكرون الله - 3-191#Teks ayat|Ali 'Imran 3:191]]
+  - Bentuk ayat: `خَلْقِ`
+  - Makna pada ayat: penciptaan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 3:191:10](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A191%3A10%29)
 
 ## Pertanyaan terbuka
 

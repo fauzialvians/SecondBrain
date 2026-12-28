@@ -7,6 +7,8 @@ meaning: "kedua kumpulan/golongan"
 occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فلما تراءى الجمعان - 26-61#Teks ayat|Ash-Shu'ara 26:61]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/واعلموا أنما غنمتم - 8-41#Teks ayat|Al-Anfal 8:41]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين تولوا - 3-155#Teks ayat|Ali 'Imran 3:155]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وما أصابكم يوم - 3-166#Teks ayat|Ali 'Imran 3:166]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +51,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine dual noun ; اسم مرفوع`
   - Sumber: [QAC 8:41:28](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A41%3A28%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين تولوا - 3-155#Teks ayat|Ali 'Imran 3:155]]
+  - Bentuk ayat: `الْجَمْعَانِ`
+  - Makna pada ayat: dua kumpulan/pasukan
+  - Fungsi gramatikal: N – nominative masculine dual noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine dual noun ; اسم مرفوع`
+  - Sumber: [QAC 3:155:7](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A155%3A7%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وما أصابكم يوم - 3-166#Teks ayat|Ali 'Imran 3:166]]
+  - Bentuk ayat: `الْجَمْعَانِ`
+  - Makna pada ayat: dua golongan/pasukan
+  - Fungsi gramatikal: N – nominative masculine dual noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine dual noun ; اسم مرفوع`
+  - Sumber: [QAC 3:166:5](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A166%3A5%29)
 
 ## Pertanyaan terbuka
 

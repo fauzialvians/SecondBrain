@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "mewarisi"
 occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/وورث سليمان داوود - 27-16#Teks ayat|An-Naml 27:16]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يوصيكم الله في - 4-11#Teks ayat|An-Nisa 4:11]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,15 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
   - Sumber: [QAC 27:16:1](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A16%3A1%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يوصيكم الله في - 4-11#Teks ayat|An-Nisa 4:11]]
+  - Bentuk ayat: `وَوَرِثَهُ`
+  - Makna pada ayat: dan mewarisinya
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine singular object pronoun ; الواو استئنافية ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (segmen QAC REM), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine singular object pronoun ; الواو استئنافية ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 4:11:39](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A11%3A39%29)
 
 ## Pertanyaan terbuka
 

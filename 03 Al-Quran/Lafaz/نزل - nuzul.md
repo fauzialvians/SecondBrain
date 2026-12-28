@@ -3,7 +3,7 @@ type: quran-lexeme
 lemma: "نُزُل"
 root: "[[03 Al-Quran/Akar Kata/Referensi/نزل|نزل]]"
 part_of_speech: "isim (QAC POS N)"
-meaning: "hidangan atau jamuan yang disediakan"
+meaning: "hidangan atau jamuan yang disediakan; anugerah"
 occurrences:
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/هذا نزلهم يوم - 56-56#Teks ayat|Al-Waqi'ah 56:56]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/فنزل من حميم - 56-93#Teks ayat|Al-Waqi'ah 56:93]]"
@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/أما الذين آمنوا - 32-19#Teks ayat|As-Sajdah 32:19]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/أفحسب الذين كفروا - 18-102#Teks ayat|Al-Kahf 18:102]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/إن الذين آمنوا - 18-107#Teks ayat|Al-Kahf 18:107]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/لكن الذين اتقوا - 3-198#Teks ayat|Ali 'Imran 3:198]]"
 cssclasses:
   - arabic-note
 ---
@@ -22,7 +23,7 @@ cssclasses:
 > **Lafaz:** نُزُل
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/نزل|نزل]]
 > **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
-> **Arti ringkas:** hidangan atau jamuan yang disediakan
+> **Arti ringkas:** hidangan atau jamuan yang disediakan; anugerah
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -97,6 +98,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative indefinite noun ; اسم منصوب`
   - Sumber: [QAC 18:107:10](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A107%3A10%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/لكن الذين اتقوا - 3-198#Teks ayat|Ali 'Imran 3:198]]
+  - Bentuk ayat: `نُزُلًا`
+  - Makna pada ayat: anugerah
+  - Fungsi gramatikal: N – accusative indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 3:198:13](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A198%3A13%29)
 
 ## Pertanyaan terbuka
 

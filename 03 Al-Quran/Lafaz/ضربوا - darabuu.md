@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وقالوا أآلهتنا خير - 43-58#Teks ayat|Az-Zukhruf 43:58]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/انظر كيف ضربوا - 25-9#Teks ayat|Al-Furqan 25:9]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/انظر كيف ضربوا - 17-48#Teks ayat|Al-Isra 17:48]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/يا أيها الذين آمنوا - 3-156#Teks ayat|Ali 'Imran 3:156]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,14 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 17:48:3](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A48%3A3%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/يا أيها الذين آمنوا - 3-156#Teks ayat|Ali 'Imran 3:156]]
+  - Bentuk ayat: `ضَرَبُوا`
+  - Makna pada ayat: mereka mengadakan perjalanan
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 3:156:11](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A156%3A11%29)
 
 ## Pertanyaan terbuka
 

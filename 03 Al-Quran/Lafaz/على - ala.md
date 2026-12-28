@@ -1037,6 +1037,39 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/وقد نزل عليكم - 4-140#Teks ayat|An-Nisa 4:140]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/الذين يتربصون بكم - 4-141#Teks ayat|An-Nisa 4:141]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-144#Teks ayat|An-Nisa 4:144]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/كل الطعام كان - 3-93#Teks ayat|Ali 'Imran 3:93]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/فمن افترى على - 3-94#Teks ayat|Ali 'Imran 3:94]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/فيه آيات بينات - 3-97#Teks ayat|Ali 'Imran 3:97]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/قل يا أهل الكتاب - 3-98#Teks ayat|Ali 'Imran 3:98]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وكيف تكفرون وأنتم - 3-101#Teks ayat|Ali 'Imran 3:101]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/واعتصموا بحبل الله - 3-103#Teks ayat|Ali 'Imran 3:103]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/تلك آيات الله - 3-108#Teks ayat|Ali 'Imran 3:108]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ضربت عليهم الذلة - 3-112#Teks ayat|Ali 'Imran 3:112]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ها أنتم أولاء تحبونهم - 3-119#Teks ayat|Ali 'Imran 3:119]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/إذ همت طائفتان - 3-122#Teks ayat|Ali 'Imran 3:122]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ليس لك من - 3-128#Teks ayat|Ali 'Imran 3:128]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/والذين إذا فعلوا - 3-135#Teks ayat|Ali 'Imran 3:135]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وما محمد إلا - 3-144#Teks ayat|Ali 'Imran 3:144]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وما كان قولهم - 3-147#Teks ayat|Ali 'Imran 3:147]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/يا أيها الذين آمنوا - 3-149#Teks ayat|Ali 'Imran 3:149]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ولقد صدقكم الله - 3-152#Teks ayat|Ali 'Imran 3:152]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/إذ تصعدون ولا - 3-153#Teks ayat|Ali 'Imran 3:153]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ثم أنزل عليكم - 3-154#Teks ayat|Ali 'Imran 3:154]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/فبما رحمة من - 3-159#Teks ayat|Ali 'Imran 3:159]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/إن ينصركم الله - 3-160#Teks ayat|Ali 'Imran 3:160]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/لقد من الله - 3-164#Teks ayat|Ali 'Imran 3:164]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/أولما أصابتكم مصيبة - 3-165#Teks ayat|Ali 'Imran 3:165]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/فرحين بما آتاهم - 3-170#Teks ayat|Ali 'Imran 3:170]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ما كان الله - 3-179#Teks ayat|Ali 'Imran 3:179]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ولله ملك السماوات - 3-189#Teks ayat|Ali 'Imran 3:189]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/الذين يذكرون الله - 3-191#Teks ayat|Ali 'Imran 3:191]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ربنا وآتنا ما - 3-194#Teks ayat|Ali 'Imran 3:194]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الناس اتقوا - 4-1#Teks ayat|An-Nisa 4:1]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وابتلوا اليتامى حتى - 4-6#Teks ayat|An-Nisa 4:6]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وليخش الذين لو - 4-9#Teks ayat|An-Nisa 4:9]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/واللاتي يأتين الفاحشة - 4-15#Teks ayat|An-Nisa 4:15]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إنما التوبة على - 4-17#Teks ayat|An-Nisa 4:17]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/حرمت عليكم أمهاتكم - 4-23#Teks ayat|An-Nisa 4:23]]"
 cssclasses:
   - arabic-note
 ---
@@ -11040,6 +11073,348 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور`
   - Sumber: [QAC 4:144:15](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A144%3A15%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/كل الطعام كان - 3-93#Teks ayat|Ali 'Imran 3:93]]
+  - Bentuk ayat: `عَلَىٰ`
+  - Makna pada ayat: atas
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 3:93:11](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A93%3A11%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فمن افترى على - 3-94#Teks ayat|Ali 'Imran 3:94]]
+  - Bentuk ayat: `عَلَى`
+  - Makna pada ayat: atas/terhadap
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 3:94:3](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A94%3A3%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فيه آيات بينات - 3-97#Teks ayat|Ali 'Imran 3:97]]
+  - Bentuk ayat: `عَلَى`
+  - Makna pada ayat: atas
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 3:97:11](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A97%3A11%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قل يا أهل الكتاب - 3-98#Teks ayat|Ali 'Imran 3:98]]
+  - Bentuk ayat: `عَلَىٰ`
+  - Makna pada ayat: atas
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 3:98:10](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A98%3A10%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وكيف تكفرون وأنتم - 3-101#Teks ayat|Ali 'Imran 3:101]]
+  - Bentuk ayat: `عَلَيْكُمْ`
+  - Makna pada ayat: atas kalian
+  - Fungsi gramatikal: P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 3:101:5](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A101%3A5%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/واعتصموا بحبل الله - 3-103#Teks ayat|Ali 'Imran 3:103]]
+  - Bentuk ayat: `عَلَيْكُمْ`
+  - Makna pada ayat: atas kalian
+  - Fungsi gramatikal: P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 3:103:10](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A103%3A10%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/واعتصموا بحبل الله - 3-103#Teks ayat|Ali 'Imran 3:103]]
+  - Bentuk ayat: `عَلَىٰ`
+  - Makna pada ayat: atas
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 3:103:21](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A103%3A21%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/تلك آيات الله - 3-108#Teks ayat|Ali 'Imran 3:108]]
+  - Bentuk ayat: `عَلَيْكَ`
+  - Makna pada ayat: atasmu/kepadamu
+  - Fungsi gramatikal: P – preposition ; PRON – 2nd person masculine singular object pronoun ; جار ومجرور
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 2nd person masculine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 3:108:5](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A108%3A5%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ضربت عليهم الذلة - 3-112#Teks ayat|Ali 'Imran 3:112]]
+  - Bentuk ayat: `عَلَيْهِمُ`
+  - Makna pada ayat: atas mereka
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `هِمُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 3:112:2](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A112%3A2%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ضربت عليهم الذلة - 3-112#Teks ayat|Ali 'Imran 3:112]]
+  - Bentuk ayat: `عَلَيْهِمُ`
+  - Makna pada ayat: atas mereka
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `هِمُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 3:112:19](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A112%3A19%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ها أنتم أولاء تحبونهم - 3-119#Teks ayat|Ali 'Imran 3:119]]
+  - Bentuk ayat: `عَلَيْكُمُ`
+  - Makna pada ayat: atas kalian
+  - Fungsi gramatikal: P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `كُمُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 3:119:16](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A119%3A16%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إذ همت طائفتان - 3-122#Teks ayat|Ali 'Imran 3:122]]
+  - Bentuk ayat: `وَعَلَى`
+  - Makna pada ayat: dan atas/kepada
+  - Fungsi gramatikal: REM – prefixed resumption particle ; P – preposition ; الواو استئنافية ; حرف جر
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; P – preposition ; الواو استئنافية ; حرف جر`
+  - Sumber: [QAC 3:122:9](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A122%3A9%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ليس لك من - 3-128#Teks ayat|Ali 'Imran 3:128]]
+  - Bentuk ayat: `عَلَيْهِمْ`
+  - Makna pada ayat: atas mereka
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 3:128:8](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A128%3A8%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/والذين إذا فعلوا - 3-135#Teks ayat|Ali 'Imran 3:135]]
+  - Bentuk ayat: `عَلَىٰ`
+  - Makna pada ayat: atas/terhadap
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 3:135:19](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A135%3A19%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وما محمد إلا - 3-144#Teks ayat|Ali 'Imran 3:144]]
+  - Bentuk ayat: `عَلَىٰ`
+  - Makna pada ayat: atas
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 3:144:15](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A144%3A15%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وما محمد إلا - 3-144#Teks ayat|Ali 'Imran 3:144]]
+  - Bentuk ayat: `عَلَىٰ`
+  - Makna pada ayat: atas
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 3:144:19](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A144%3A19%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وما كان قولهم - 3-147#Teks ayat|Ali 'Imran 3:147]]
+  - Bentuk ayat: `عَلَى`
+  - Makna pada ayat: atas/terhadap
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 3:147:17](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A147%3A17%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/يا أيها الذين آمنوا - 3-149#Teks ayat|Ali 'Imran 3:149]]
+  - Bentuk ayat: `عَلَىٰ`
+  - Makna pada ayat: atas
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 3:149:9](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A149%3A9%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ولقد صدقكم الله - 3-152#Teks ayat|Ali 'Imran 3:152]]
+  - Bentuk ayat: `عَلَى`
+  - Makna pada ayat: atas
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 3:152:39](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A152%3A39%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إذ تصعدون ولا - 3-153#Teks ayat|Ali 'Imran 3:153]]
+  - Bentuk ayat: `عَلَىٰ`
+  - Makna pada ayat: atas/kepada
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 3:153:5](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A153%3A5%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إذ تصعدون ولا - 3-153#Teks ayat|Ali 'Imran 3:153]]
+  - Bentuk ayat: `عَلَىٰ`
+  - Makna pada ayat: atas/terhadap
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 3:153:16](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A153%3A16%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ثم أنزل عليكم - 3-154#Teks ayat|Ali 'Imran 3:154]]
+  - Bentuk ayat: `عَلَيْكُم`
+  - Makna pada ayat: atas kalian
+  - Fungsi gramatikal: P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `كُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 3:154:3](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A154%3A3%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ثم أنزل عليكم - 3-154#Teks ayat|Ali 'Imran 3:154]]
+  - Bentuk ayat: `عَلَيْهِمُ`
+  - Makna pada ayat: atas mereka
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `هِمُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 3:154:59](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A154%3A59%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فبما رحمة من - 3-159#Teks ayat|Ali 'Imran 3:159]]
+  - Bentuk ayat: `عَلَى`
+  - Makna pada ayat: atas/kepada
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 3:159:25](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A159%3A25%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن ينصركم الله - 3-160#Teks ayat|Ali 'Imran 3:160]]
+  - Bentuk ayat: `وَعَلَى`
+  - Makna pada ayat: dan atas/kepada
+  - Fungsi gramatikal: REM – prefixed resumption particle ; P – preposition ; الواو استئنافية ; حرف جر
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; P – preposition ; الواو استئنافية ; حرف جر`
+  - Sumber: [QAC 3:160:15](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A160%3A15%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/لقد من الله - 3-164#Teks ayat|Ali 'Imran 3:164]]
+  - Bentuk ayat: `عَلَى`
+  - Makna pada ayat: atas/kepada
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 3:164:4](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A164%3A4%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/لقد من الله - 3-164#Teks ayat|Ali 'Imran 3:164]]
+  - Bentuk ayat: `عَلَيْهِمْ`
+  - Makna pada ayat: atas/kepada mereka
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 3:164:13](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A164%3A13%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/أولما أصابتكم مصيبة - 3-165#Teks ayat|Ali 'Imran 3:165]]
+  - Bentuk ayat: `عَلَىٰ`
+  - Makna pada ayat: atas/terhadap
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 3:165:17](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A165%3A17%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فرحين بما آتاهم - 3-170#Teks ayat|Ali 'Imran 3:170]]
+  - Bentuk ayat: `عَلَيْهِمْ`
+  - Makna pada ayat: atas mereka
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 3:170:16](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A170%3A16%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ما كان الله - 3-179#Teks ayat|Ali 'Imran 3:179]]
+  - Bentuk ayat: `عَلَىٰ`
+  - Makna pada ayat: atas
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 3:179:6](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A179%3A6%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ما كان الله - 3-179#Teks ayat|Ali 'Imran 3:179]]
+  - Bentuk ayat: `عَلَيْهِ`
+  - Makna pada ayat: atasnya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 3:179:9](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A179%3A9%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ما كان الله - 3-179#Teks ayat|Ali 'Imran 3:179]]
+  - Bentuk ayat: `عَلَى`
+  - Makna pada ayat: atas
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 3:179:19](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A179%3A19%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ولله ملك السماوات - 3-189#Teks ayat|Ali 'Imran 3:189]]
+  - Bentuk ayat: `عَلَىٰ`
+  - Makna pada ayat: atas
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 3:189:6](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A189%3A6%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/الذين يذكرون الله - 3-191#Teks ayat|Ali 'Imran 3:191]]
+  - Bentuk ayat: `وَعَلَىٰ`
+  - Makna pada ayat: dan atas
+  - Fungsi gramatikal: REM – prefixed resumption particle ; P – preposition ; الواو استئنافية ; حرف جر
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; P – preposition ; الواو استئنافية ; حرف جر`
+  - Sumber: [QAC 3:191:6](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A191%3A6%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ربنا وآتنا ما - 3-194#Teks ayat|Ali 'Imran 3:194]]
+  - Bentuk ayat: `عَلَىٰ`
+  - Makna pada ayat: atas
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 3:194:5](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A194%3A5%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الناس اتقوا - 4-1#Teks ayat|An-Nisa 4:1]]
+  - Bentuk ayat: `عَلَيْكُمْ`
+  - Makna pada ayat: atas kalian
+  - Fungsi gramatikal: P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 4:1:27](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A1%3A27%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وابتلوا اليتامى حتى - 4-6#Teks ayat|An-Nisa 4:6]]
+  - Bentuk ayat: `عَلَيْهِمْ ۚ`
+  - Makna pada ayat: atas mereka
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 4:6:34](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A6%3A34%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وليخش الذين لو - 4-9#Teks ayat|An-Nisa 4:9]]
+  - Bentuk ayat: `عَلَيْهِمْ`
+  - Makna pada ayat: atas mereka
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 4:9:10](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A9%3A10%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/واللاتي يأتين الفاحشة - 4-15#Teks ayat|An-Nisa 4:15]]
+  - Bentuk ayat: `عَلَيْهِنَّ`
+  - Makna pada ayat: atas mereka
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine plural object pronoun ; جار ومجرور
+  - Imbuhan: `هِنَّ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 4:15:7](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A15%3A7%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إنما التوبة على - 4-17#Teks ayat|An-Nisa 4:17]]
+  - Bentuk ayat: `عَلَى`
+  - Makna pada ayat: atas/di sisi
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 4:17:3](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A17%3A3%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إنما التوبة على - 4-17#Teks ayat|An-Nisa 4:17]]
+  - Bentuk ayat: `عَلَيْهِمْ ۗ`
+  - Makna pada ayat: atas mereka
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 4:17:16](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A17%3A16%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/حرمت عليكم أمهاتكم - 4-23#Teks ayat|An-Nisa 4:23]]
+  - Bentuk ayat: `عَلَيْكُمْ`
+  - Makna pada ayat: atas kalian
+  - Fungsi gramatikal: P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 4:23:2](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A23%3A2%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/حرمت عليكم أمهاتكم - 4-23#Teks ayat|An-Nisa 4:23]]
+  - Bentuk ayat: `عَلَيْكُمْ`
+  - Makna pada ayat: atas kalian
+  - Fungsi gramatikal: P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 4:23:36](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A23%3A36%29)
 
 ## Pertanyaan terbuka
 

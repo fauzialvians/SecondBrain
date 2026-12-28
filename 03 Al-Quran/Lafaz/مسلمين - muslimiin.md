@@ -32,6 +32,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وما تنقم منا - 7-126#Teks ayat|Al-A'raf 7:126]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/لا شريك له - 6-163#Teks ayat|Al-An'am 6:163]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذ أوحيت إلى - 5-111#Teks ayat|Al-Ma'idah 5:111]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/يا أيها الذين آمنوا - 3-102#Teks ayat|Ali 'Imran 3:102]]"
 cssclasses:
   - arabic-note
 ---
@@ -261,6 +262,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural (form IV) active participle → Islam ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural (form IV) active participle → Islam ; اسم مرفوع`
   - Sumber: [QAC 5:111:13](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A111%3A13%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/يا أيها الذين آمنوا - 3-102#Teks ayat|Ali 'Imran 3:102]]
+  - Bentuk ayat: `مُّسْلِمُونَ`
+  - Makna pada ayat: orang-orang yang beragama muslim
+  - Fungsi gramatikal: N – nominative masculine plural (form IV) active participle → Islam ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural (form IV) active participle → Islam ; اسم مرفوع`
+  - Sumber: [QAC 3:102:12](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A102%3A12%29)
 
 ## Pertanyaan terbuka
 

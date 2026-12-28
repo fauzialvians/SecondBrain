@@ -43,6 +43,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذ قال الله - 5-116#Teks ayat|Al-Ma'idah 5:116]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وجعلوا لله شركاء - 6-100#Teks ayat|Al-An'am 6:100]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أهل الكتاب لا - 4-171#Teks ayat|An-Nisa 4:171]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/الذين يذكرون الله - 3-191#Teks ayat|Ali 'Imran 3:191]]"
 cssclasses:
   - arabic-note
 ---
@@ -381,6 +382,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 4:171:39](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A171%3A39%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/الذين يذكرون الله - 3-191#Teks ayat|Ali 'Imran 3:191]]
+  - Bentuk ayat: `سُبْحَانَكَ`
+  - Makna pada ayat: Maha Suci Engkau
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 3:191:18](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A191%3A18%29)
 
 ## Pertanyaan terbuka
 

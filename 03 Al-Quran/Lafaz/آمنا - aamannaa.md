@@ -27,6 +27,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الرسول لا - 5-41#Teks ayat|Al-Ma'idah 5:41]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قل يا أهل الكتاب - 5-59#Teks ayat|Al-Ma'idah 5:59]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذا جاءوكم قالوا - 5-61#Teks ayat|Al-Ma'idah 5:61]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ها أنتم أولاء تحبونهم - 3-119#Teks ayat|Ali 'Imran 3:119]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ربنا إننا سمعنا - 3-193#Teks ayat|Ali 'Imran 3:193]]"
 cssclasses:
   - arabic-note
 ---
@@ -230,6 +232,22 @@ cssclasses:
   - Imbuhan: `نَّا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 5:61:4](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A61%3A4%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ها أنتم أولاء تحبونهم - 3-119#Teks ayat|Ali 'Imran 3:119]]
+  - Bentuk ayat: `آمَنَّا`
+  - Makna pada ayat: kami beriman
+  - Fungsi gramatikal: V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَّا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 3:119:12](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A119%3A12%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ربنا إننا سمعنا - 3-193#Teks ayat|Ali 'Imran 3:193]]
+  - Bentuk ayat: `فَآمَنَّا ۚ`
+  - Makna pada ayat: maka kami beriman
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; الفاء عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `فَ` (partikel penghubung prefiks), `نَّا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; الفاء عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 3:193:10](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A193%3A10%29)
 
 ## Pertanyaan terbuka
 

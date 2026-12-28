@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "memisahkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/ليميز الله الخبيث - 8-37#Teks ayat|Al-Anfal 8:37]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ما كان الله - 3-179#Teks ayat|Ali 'Imran 3:179]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Imbuhan: `لِ` (segmen QAC PRP)
   - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 3rd person masculine singular imperfect verb, subjunctive mood ; اللام لام التعليل ; فعل مضارع منصوب`
   - Sumber: [QAC 8:37:1](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A37%3A1%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ما كان الله - 3-179#Teks ayat|Ali 'Imran 3:179]]
+  - Bentuk ayat: `يَمِيزَ`
+  - Makna pada ayat: Dia membedakan
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 3:179:11](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A179%3A11%29)
 
 ## Pertanyaan terbuka
 

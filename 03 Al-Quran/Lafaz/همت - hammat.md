@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/كذبت قبلهم قوم - 40-5#Teks ayat|Ghafir 40:5]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/ولقد همت به - 12-24#Teks ayat|Yusuf 12:24]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ولولا فضل الله - 4-113#Teks ayat|An-Nisa 4:113]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/إذ همت طائفتان - 3-122#Teks ayat|Ali 'Imran 3:122]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 3rd person feminine singular perfect verb ; اللام لام التوكيد ; فعل ماض`
   - Sumber: [QAC 4:113:6](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A113%3A6%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إذ همت طائفتان - 3-122#Teks ayat|Ali 'Imran 3:122]]
+  - Bentuk ayat: `هَمَّت`
+  - Makna pada ayat: ingin
+  - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 3:122:2](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A122%3A2%29)
 
 ## Pertanyaan terbuka
 

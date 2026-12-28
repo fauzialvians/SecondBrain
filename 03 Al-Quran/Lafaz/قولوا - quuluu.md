@@ -10,6 +10,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/ولا تجادلوا أهل - 29-46#Teks ayat|Al-Ankabut 29:46]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/ارجعوا إلى أبيكم - 12-81#Teks ayat|Yusuf 12:81]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإذ قيل لهم - 7-161#Teks ayat|Al-A'raf 7:161]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ولا تؤتوا السفهاء - 4-5#Teks ayat|An-Nisa 4:5]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وإذا حضر القسمة - 4-8#Teks ayat|An-Nisa 4:8]]"
 cssclasses:
   - arabic-note
 ---
@@ -76,6 +78,22 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 7:161:11](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A161%3A11%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ولا تؤتوا السفهاء - 4-5#Teks ayat|An-Nisa 4:5]]
+  - Bentuk ayat: `وَقُولُوا`
+  - Makna pada ayat: dan katakanlah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 4:5:13](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A5%3A13%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وإذا حضر القسمة - 4-8#Teks ayat|An-Nisa 4:8]]
+  - Bentuk ayat: `وَقُولُوا`
+  - Makna pada ayat: dan katakanlah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 4:8:10](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A8%3A10%29)
 
 ## Pertanyaan terbuka
 

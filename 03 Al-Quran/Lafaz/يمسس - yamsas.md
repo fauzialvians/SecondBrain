@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/019 Maryam/قالت أنى يكون - 19-20#Teks ayat|Maryam 19:20]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/وإن يمسسك الله - 10-107#Teks ayat|Yunus 10:107]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وإن يمسسك الله - 6-17#Teks ayat|Al-An'am 6:17]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/إن يمسسكم قرح - 3-140#Teks ayat|Ali 'Imran 3:140]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/فانقلبوا بنعمة من - 3-174#Teks ayat|Ali 'Imran 3:174]]"
 cssclasses:
   - arabic-note
 ---
@@ -71,6 +73,24 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, jussive mood ; PRON – 2nd person masculine singular object pronoun ; فعل مضارع مجزوم والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 6:17:11](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A17%3A11%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن يمسسكم قرح - 3-140#Teks ayat|Ali 'Imran 3:140]]
+  - Bentuk ayat: `يَمْسَسْكُمْ`
+  - Makna pada ayat: menyentuh kamu/kamu mendapat
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, jussive mood ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع مجزوم والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, jussive mood ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع مجزوم والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 3:140:2](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A140%3A2%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فانقلبوا بنعمة من - 3-174#Teks ayat|Ali 'Imran 3:174]]
+  - Bentuk ayat: `يَمْسَسْهُمْ`
+  - Makna pada ayat: menyentuh mereka/mereka mendapat
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, jussive mood ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع مجزوم و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, jussive mood ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع مجزوم و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 3:174:7](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A174%3A7%29)
 
 ## Pertanyaan terbuka
 

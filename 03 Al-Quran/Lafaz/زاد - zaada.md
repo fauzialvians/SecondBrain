@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ولما رأى المؤمنون - 33-22#Teks ayat|Al-Ahzab 33:22]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/وإذا قيل لهم - 25-60#Teks ayat|Al-Furqan 25:60]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/أوعجبتم أن جاءكم - 7-69#Teks ayat|Al-A'raf 7:69]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/الذين قال لهم - 3-173#Teks ayat|Ali 'Imran 3:173]]"
 cssclasses:
   - arabic-note
 ---
@@ -81,6 +82,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; PRON – 2nd person masculine plural object pronoun ; الواو عاطفة ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 7:69:19](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A69%3A19%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/الذين قال لهم - 3-173#Teks ayat|Ali 'Imran 3:173]]
+  - Bentuk ayat: `فَزَادَهُمْ`
+  - Makna pada ayat: maka ia menambah mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; الفاء عاطفة ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (partikel penghubung prefiks), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; الفاء عاطفة ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 3:173:11](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A173%3A11%29)
 
 ## Pertanyaan terbuka
 

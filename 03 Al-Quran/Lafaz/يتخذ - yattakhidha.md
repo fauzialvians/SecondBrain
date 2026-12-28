@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/ومن الأعراب من - 9-98#Teks ayat|At-Tawbah 9:98]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/ومن الأعراب من - 9-99#Teks ayat|At-Tawbah 9:99]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ولأضلنهم ولأمنينهم ولآمرنهم - 4-119#Teks ayat|An-Nisa 4:119]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/إن يمسسكم قرح - 3-140#Teks ayat|Ali 'Imran 3:140]]"
 cssclasses:
   - arabic-note
 ---
@@ -123,6 +124,14 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form VIII) imperfect verb, jussive mood ; فعل مضارع مجزوم
   - Morfologi QAC: `V – 3rd person masculine singular (form VIII) imperfect verb, jussive mood ; فعل مضارع مجزوم`
   - Sumber: [QAC 4:119:12](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A119%3A12%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن يمسسكم قرح - 3-140#Teks ayat|Ali 'Imran 3:140]]
+  - Bentuk ayat: `وَيَتَّخِذَ`
+  - Makna pada ayat: dan Dia mengambil/menjadikan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form VIII) imperfect verb, subjunctive mood ; الواو عاطفة ; فعل مضارع منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form VIII) imperfect verb, subjunctive mood ; الواو عاطفة ; فعل مضارع منصوب`
+  - Sumber: [QAC 3:140:18](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A140%3A18%29)
 
 ## Pertanyaan terbuka
 

@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/وقالوا الحمد لله - 39-74#Teks ayat|Az-Zumar 39:74]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/والذين آمنوا وعملوا - 29-58#Teks ayat|Al-Ankabut 29:58]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/إنما الصدقات للفقراء - 9-60#Teks ayat|At-Tawbah 9:60]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/أولئك جزاؤهم مغفرة - 3-136#Teks ayat|Ali 'Imran 3:136]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural active participle ; الواو عاطفة ; اسم مجرور`
   - Sumber: [QAC 9:60:5](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A60%3A5%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/أولئك جزاؤهم مغفرة - 3-136#Teks ayat|Ali 'Imran 3:136]]
+  - Bentuk ayat: `الْعَامِلِينَ`
+  - Makna pada ayat: orang-orang yang beramal
+  - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 3:136:15](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A136%3A15%29)
 
 ## Pertanyaan terbuka
 

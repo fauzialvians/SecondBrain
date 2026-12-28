@@ -912,6 +912,30 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/إن الذين آمنوا - 4-137#Teks ayat|An-Nisa 4:137]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/إن المنافقين يخادعون - 4-142#Teks ayat|An-Nisa 4:142]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/مذبذبين بين ذلك - 4-143#Teks ayat|An-Nisa 4:143]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/يا أيها الذين آمنوا - 3-102#Teks ayat|Ali 'Imran 3:102]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/لن يضروكم إلا - 3-111#Teks ayat|Ali 'Imran 3:111]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين كفروا - 3-116#Teks ayat|Ali 'Imran 3:116]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/يا أيها الذين آمنوا - 3-118#Teks ayat|Ali 'Imran 3:118]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ها أنتم أولاء تحبونهم - 3-119#Teks ayat|Ali 'Imran 3:119]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/إن تمسسكم حسنة - 3-120#Teks ayat|Ali 'Imran 3:120]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/إن يمسسكم قرح - 3-140#Teks ayat|Ali 'Imran 3:140]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/إذ تصعدون ولا - 3-153#Teks ayat|Ali 'Imran 3:153]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ثم أنزل عليكم - 3-154#Teks ayat|Ali 'Imran 3:154]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/إن ينصركم الله - 3-160#Teks ayat|Ali 'Imran 3:160]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وما كان لنبي - 3-161#Teks ayat|Ali 'Imran 3:161]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/فرحين بما آتاهم - 3-170#Teks ayat|Ali 'Imran 3:170]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/يستبشرون بنعمة من - 3-171#Teks ayat|Ali 'Imran 3:171]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ولا يحزنك الذين - 3-176#Teks ayat|Ali 'Imran 3:176]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ولا يحسبن الذين - 3-180#Teks ayat|Ali 'Imran 3:180]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وإذ أخذ الله - 3-187#Teks ayat|Ali 'Imran 3:187]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/لا تحسبن الذين - 3-188#Teks ayat|Ali 'Imran 3:188]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ربنا وآتنا ما - 3-194#Teks ayat|Ali 'Imran 3:194]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/فاستجاب لهم ربهم - 3-195#Teks ayat|Ali 'Imran 3:195]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وإن من أهل - 3-199#Teks ayat|Ali 'Imran 3:199]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يوصيكم الله في - 4-11#Teks ayat|An-Nisa 4:11]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وليست التوبة للذين - 4-18#Teks ayat|An-Nisa 4:18]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-19#Teks ayat|An-Nisa 4:19]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/حرمت عليكم أمهاتكم - 4-23#Teks ayat|An-Nisa 4:23]]"
 cssclasses:
   - arabic-note
 ---
@@ -9692,6 +9716,201 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
   - Sumber: [QAC 4:143:7](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A143%3A7%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/يا أيها الذين آمنوا - 3-102#Teks ayat|Ali 'Imran 3:102]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan jangan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 3:102:8](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A102%3A8%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/لن يضروكم إلا - 3-111#Teks ayat|Ali 'Imran 3:111]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 3:111:10](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A111%3A10%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين كفروا - 3-116#Teks ayat|Ali 'Imran 3:116]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 3:116:8](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A116%3A8%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/يا أيها الذين آمنوا - 3-118#Teks ayat|Ali 'Imran 3:118]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 3:118:9](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A118%3A9%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ها أنتم أولاء تحبونهم - 3-119#Teks ayat|Ali 'Imran 3:119]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 3:119:4](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A119%3A4%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن تمسسكم حسنة - 3-120#Teks ayat|Ali 'Imran 3:120]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 3:120:13](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A120%3A13%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن يمسسكم قرح - 3-140#Teks ayat|Ali 'Imran 3:140]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 3:140:22](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A140%3A22%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إذ تصعدون ولا - 3-153#Teks ayat|Ali 'Imran 3:153]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CIRC – prefixed circumstantial particle ; NEG – negative particle ; الواو حالية ; حرف نفي
+  - Imbuhan: `وَ` (segmen QAC CIRC)
+  - Morfologi QAC: `CIRC – prefixed circumstantial particle ; NEG – negative particle ; الواو حالية ; حرف نفي`
+  - Sumber: [QAC 3:153:3](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A153%3A3%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إذ تصعدون ولا - 3-153#Teks ayat|Ali 'Imran 3:153]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 3:153:19](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A153%3A19%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ثم أنزل عليكم - 3-154#Teks ayat|Ali 'Imran 3:154]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 3:154:38](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A154%3A38%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن ينصركم الله - 3-160#Teks ayat|Ali 'Imran 3:160]]
+  - Bentuk ayat: `فَلَا`
+  - Makna pada ayat: maka tidak ada
+  - Fungsi gramatikal: RSLT – prefixed result particle ; NEG – negative particle ; الفاء واقعة في جواب الشرط ; نافية تعمل عمل «أن»
+  - Imbuhan: `فَ` (segmen QAC RSLT)
+  - Morfologi QAC: `RSLT – prefixed result particle ; NEG – negative particle ; الفاء واقعة في جواب الشرط ; نافية تعمل عمل «أن»`
+  - Sumber: [QAC 3:160:4](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A160%3A4%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وما كان لنبي - 3-161#Teks ayat|Ali 'Imran 3:161]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 3:161:20](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A161%3A20%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فرحين بما آتاهم - 3-170#Teks ayat|Ali 'Imran 3:170]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidak
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 3:170:17](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A170%3A17%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/يستبشرون بنعمة من - 3-171#Teks ayat|Ali 'Imran 3:171]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 3:171:8](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A171%3A8%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ولا يحزنك الذين - 3-176#Teks ayat|Ali 'Imran 3:176]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan janganlah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; NEG – negative particle ; الواو استئنافية ; حرف نفي
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; NEG – negative particle ; الواو استئنافية ; حرف نفي`
+  - Sumber: [QAC 3:176:1](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A176%3A1%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ولا يحسبن الذين - 3-180#Teks ayat|Ali 'Imran 3:180]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan janganlah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; NEG – negative particle ; الواو استئنافية ; حرف نفي
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; NEG – negative particle ; الواو استئنافية ; حرف نفي`
+  - Sumber: [QAC 3:180:1](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A180%3A1%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وإذ أخذ الله - 3-187#Teks ayat|Ali 'Imran 3:187]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan jangan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 3:187:10](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A187%3A10%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/لا تحسبن الذين - 3-188#Teks ayat|Ali 'Imran 3:188]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: jangan
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 3:188:1](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A188%3A1%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/لا تحسبن الذين - 3-188#Teks ayat|Ali 'Imran 3:188]]
+  - Bentuk ayat: `فَلَا`
+  - Makna pada ayat: maka jangan
+  - Fungsi gramatikal: REM – prefixed resumption particle ; NEG – negative particle ; الفاء استئنافية ; حرف نفي
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; NEG – negative particle ; الفاء استئنافية ; حرف نفي`
+  - Sumber: [QAC 3:188:13](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A188%3A13%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ربنا وآتنا ما - 3-194#Teks ayat|Ali 'Imran 3:194]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 3:194:12](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A194%3A12%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فاستجاب لهم ربهم - 3-195#Teks ayat|Ali 'Imran 3:195]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 3:195:5](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A195%3A5%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وإن من أهل - 3-199#Teks ayat|Ali 'Imran 3:199]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 3:199:16](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A199%3A16%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يوصيكم الله في - 4-11#Teks ayat|An-Nisa 4:11]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 4:11:58](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A11%3A58%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وليست التوبة للذين - 4-18#Teks ayat|An-Nisa 4:18]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan tidaklah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; NEG – negative particle ; الواو عاطفة ; حرف نفي`
+  - Sumber: [QAC 4:18:15](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A18%3A15%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-19#Teks ayat|An-Nisa 4:19]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: tidak
+  - Fungsi gramatikal: NEG – negative particle ; حرف نفي
+  - Morfologi QAC: `NEG – negative particle ; حرف نفي`
+  - Sumber: [QAC 4:19:4](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A19%3A4%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/حرمت عليكم أمهاتكم - 4-23#Teks ayat|An-Nisa 4:23]]
+  - Bentuk ayat: `فَلَا`
+  - Makna pada ayat: maka tidak
+  - Fungsi gramatikal: RSLT – prefixed result particle ; NEG – negative particle ; الفاء واقعة في جواب الشرط ; نافية تعمل عمل «أن»
+  - Imbuhan: `فَ` (segmen QAC RSLT)
+  - Morfologi QAC: `RSLT – prefixed result particle ; NEG – negative particle ; الفاء واقعة في جواب الشرط ; نافية تعمل عمل «أن»`
+  - Sumber: [QAC 4:23:34](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A23%3A34%29)
 
 ## Pertanyaan terbuka
 

@@ -49,6 +49,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لقد أخذنا ميثاق - 5-70#Teks ayat|Al-Ma'idah 5:70]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لقد كفر الذين - 5-72#Teks ayat|Al-Ma'idah 5:72]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لعن الذين كفروا - 5-78#Teks ayat|Al-Ma'idah 5:78]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/كل الطعام كان - 3-93#Teks ayat|Ali 'Imran 3:93]]"
 cssclasses:
   - arabic-note
 ---
@@ -420,6 +421,14 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine plural noun → Children of Israel ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine plural noun → Children of Israel ; اسم مجرور`
   - Sumber: [QAC 5:78:5](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A78%3A5%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/كل الطعام كان - 3-93#Teks ayat|Ali 'Imran 3:93]]
+  - Bentuk ayat: `لِّبَنِي`
+  - Makna pada ayat: bagi Bani
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural noun → Children of Israel ; جار ومجرور
+  - Imbuhan: `لِّ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural noun → Children of Israel ; جار ومجرور`
+  - Sumber: [QAC 3:93:5](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A93%3A5%29)
 
 ## Pertanyaan terbuka
 

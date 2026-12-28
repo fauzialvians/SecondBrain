@@ -21,6 +21,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/وعد الله المنافقين - 9-68#Teks ayat|At-Tawbah 9:68]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها النبي جاهد - 9-73#Teks ayat|At-Tawbah 9:73]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-57#Teks ayat|Al-Ma'idah 5:57]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وليست التوبة للذين - 4-18#Teks ayat|An-Nisa 4:18]]"
 cssclasses:
   - arabic-note
 ---
@@ -185,6 +186,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural noun ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 5:57:17](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A57%3A17%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وليست التوبة للذين - 4-18#Teks ayat|An-Nisa 4:18]]
+  - Bentuk ayat: `كُفَّارٌ ۚ`
+  - Makna pada ayat: kekafiran
+  - Fungsi gramatikal: N – nominative masculine plural indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine plural indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 4:18:19](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A18%3A19%29)
 
 ## Pertanyaan terbuka
 

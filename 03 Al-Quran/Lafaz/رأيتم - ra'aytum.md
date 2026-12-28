@@ -19,6 +19,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/قل أرأيتم إن - 10-50#Teks ayat|Yunus 10:50]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/قل أرأيتم ما - 10-59#Teks ayat|Yunus 10:59]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قل أرأيتم إن - 6-46#Teks ayat|Al-An'am 6:46]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ولقد كنتم تمنون - 3-143#Teks ayat|Ali 'Imran 3:143]]"
 cssclasses:
   - arabic-note
 ---
@@ -158,6 +159,15 @@ cssclasses:
   - Imbuhan: `أَ` (segmen QAC INTG), `تُمْ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `INTG – prefixed interrogative alif ; V – 2nd person masculine plural perfect verb ; PRON – subject pronoun ; الهمزة همزة استفهام ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 6:46:2](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A46%3A2%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ولقد كنتم تمنون - 3-143#Teks ayat|Ali 'Imran 3:143]]
+  - Bentuk ayat: `رَأَيْتُمُوهُ`
+  - Makna pada ayat: kamu telah melihatnya
+  - Fungsi gramatikal: V – 2nd person masculine plural perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `تُمُو` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 2nd person masculine plural perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 3:143:10](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A143%3A10%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "mereka bergembira"
 occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/قل بفضل الله - 10-58#Teks ayat|Yunus 10:58]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/إن تمسسكم حسنة - 3-120#Teks ayat|Ali 'Imran 3:120]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM), `لْ` (segmen QAC IMPV), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `REM – prefixed resumption particle ; IMPV – prefixed imperative particle lām ; V – 3rd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; الفاء استئنافية ; اللام لام الامر ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 10:58:6](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A58%3A6%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن تمسسكم حسنة - 3-120#Teks ayat|Ali 'Imran 3:120]]
+  - Bentuk ayat: `يَفْرَحُوا`
+  - Makna pada ayat: mereka gembira
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 3:120:8](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A120%3A8%29)
 
 ## Pertanyaan terbuka
 

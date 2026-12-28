@@ -6,6 +6,8 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "wasiat"
 occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-106#Teks ayat|Al-Ma'idah 5:106]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يوصيكم الله في - 4-11#Teks ayat|An-Nisa 4:11]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ولكم نصف ما - 4-12#Teks ayat|An-Nisa 4:12]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +42,46 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
   - Sumber: [QAC 5:106:11](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A106%3A11%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يوصيكم الله في - 4-11#Teks ayat|An-Nisa 4:11]]
+  - Bentuk ayat: `وَصِيَّةٍ`
+  - Makna pada ayat: berwasiat
+  - Fungsi gramatikal: N – genitive feminine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 4:11:51](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A11%3A51%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ولكم نصف ما - 4-12#Teks ayat|An-Nisa 4:12]]
+  - Bentuk ayat: `وَصِيَّةٍ`
+  - Makna pada ayat: (dipenuhi) wasiat
+  - Fungsi gramatikal: N – genitive feminine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 4:12:21](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A12%3A21%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ولكم نصف ما - 4-12#Teks ayat|An-Nisa 4:12]]
+  - Bentuk ayat: `وَصِيَّةٍ`
+  - Makna pada ayat: (dipenuhi) wasiat
+  - Fungsi gramatikal: N – genitive feminine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 4:12:45](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A12%3A45%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ولكم نصف ما - 4-12#Teks ayat|An-Nisa 4:12]]
+  - Bentuk ayat: `وَصِيَّةٍ`
+  - Makna pada ayat: (dipenuhi) wasiat
+  - Fungsi gramatikal: N – genitive feminine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 4:12:76](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A12%3A76%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ولكم نصف ما - 4-12#Teks ayat|An-Nisa 4:12]]
+  - Bentuk ayat: `وَصِيَّةً`
+  - Makna pada ayat: wasiat/ketetapan
+  - Fungsi gramatikal: N – accusative feminine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 4:12:83](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A12%3A83%29)
 
 ## Pertanyaan terbuka
 

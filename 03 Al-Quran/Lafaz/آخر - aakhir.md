@@ -26,6 +26,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/وماذا عليهم لو - 4-39#Teks ayat|An-Nisa 4:39]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-59#Teks ayat|An-Nisa 4:59]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-136#Teks ayat|An-Nisa 4:136]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/يؤمنون بالله واليوم - 3-114#Teks ayat|Ali 'Imran 3:114]]"
 cssclasses:
   - arabic-note
 ---
@@ -222,6 +223,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `ADJ – genitive masculine singular adjective ; صفة مجرورة`
   - Sumber: [QAC 4:136:24](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A136%3A24%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/يؤمنون بالله واليوم - 3-114#Teks ayat|Ali 'Imran 3:114]]
+  - Bentuk ayat: `الْآخِرِ`
+  - Makna pada ayat: akhirat
+  - Fungsi gramatikal: ADJ – genitive masculine singular adjective ; صفة مجرورة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine singular adjective ; صفة مجرورة`
+  - Sumber: [QAC 3:114:4](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A114%3A4%29)
 
 ## Pertanyaan terbuka
 

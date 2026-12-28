@@ -43,6 +43,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/إلا طريق جهنم - 4-169#Teks ayat|An-Nisa 4:169]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/والذين آمنوا وعملوا - 4-57#Teks ayat|An-Nisa 4:57]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/والذين آمنوا وعملوا - 4-122#Teks ayat|An-Nisa 4:122]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/أولئك جزاؤهم مغفرة - 3-136#Teks ayat|Ali 'Imran 3:136]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/لكن الذين اتقوا - 3-198#Teks ayat|Ali 'Imran 3:198]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/تلك حدود الله - 4-13#Teks ayat|An-Nisa 4:13]]"
 cssclasses:
   - arabic-note
 ---
@@ -337,6 +340,27 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
   - Sumber: [QAC 4:122:11](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A122%3A11%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/أولئك جزاؤهم مغفرة - 3-136#Teks ayat|Ali 'Imran 3:136]]
+  - Bentuk ayat: `خَالِدِينَ`
+  - Makna pada ayat: mereka kekal
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 3:136:11](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A136%3A11%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/لكن الذين اتقوا - 3-198#Teks ayat|Ali 'Imran 3:198]]
+  - Bentuk ayat: `خَالِدِينَ`
+  - Makna pada ayat: mereka kekal
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 3:198:11](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A198%3A11%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/تلك حدود الله - 4-13#Teks ayat|An-Nisa 4:13]]
+  - Bentuk ayat: `خَالِدِينَ`
+  - Makna pada ayat: mereka kekal
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 4:13:14](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A13%3A14%29)
 
 ## Pertanyaan terbuka
 

@@ -9,6 +9,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/وهو الذي يقبل - 42-25#Teks ayat|Ash-Shuraa 42:25]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/ألم يعلموا أن - 9-104#Teks ayat|At-Tawbah 9:104]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/وما كان لمؤمن - 4-92#Teks ayat|An-Nisa 4:92]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إنما التوبة على - 4-17#Teks ayat|An-Nisa 4:17]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وليست التوبة للذين - 4-18#Teks ayat|An-Nisa 4:18]]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +70,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 4:92:54](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A92%3A54%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إنما التوبة على - 4-17#Teks ayat|An-Nisa 4:17]]
+  - Bentuk ayat: `التَّوْبَةُ`
+  - Makna pada ayat: taubat itu
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 4:17:2](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A17%3A2%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وليست التوبة للذين - 4-18#Teks ayat|An-Nisa 4:18]]
+  - Bentuk ayat: `التَّوْبَةُ`
+  - Makna pada ayat: taubat itu
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 4:18:2](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A18%3A2%29)
 
 ## Pertanyaan terbuka
 

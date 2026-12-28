@@ -93,6 +93,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/رسلا مبشرين ومنذرين - 4-165#Teks ayat|An-Nisa 4:165]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/والسارق والسارقة فاقطعوا - 5-38#Teks ayat|Al-Ma'idah 5:38]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/إن الذين كفروا - 4-56#Teks ayat|An-Nisa 4:56]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وما جعله الله - 3-126#Teks ayat|Ali 'Imran 3:126]]"
 cssclasses:
   - arabic-note
 ---
@@ -828,6 +829,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
   - Sumber: [QAC 4:56:19](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A56%3A19%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وما جعله الله - 3-126#Teks ayat|Ali 'Imran 3:126]]
+  - Bentuk ayat: `الْعَزِيزِ`
+  - Makna pada ayat: Maha Perkasa
+  - Fungsi gramatikal: ADJ – genitive masculine singular adjective ; صفة مجرورة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine singular adjective ; صفة مجرورة`
+  - Sumber: [QAC 3:126:16](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A126%3A16%29)
 
 ## Pertanyaan terbuka
 

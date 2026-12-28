@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/ويا قوم من ينصرني - 11-30#Teks ayat|Hud 11:30]]"
   - "[[03 Al-Quran/Ayat/011 Hud/قال يا قوم أرأيتم - 11-63#Teks ayat|Hud 11:63]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/قاتلوهم يعذبهم الله - 9-14#Teks ayat|At-Tawbah 9:14]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/إن ينصركم الله - 3-160#Teks ayat|Ali 'Imran 3:160]]"
 cssclasses:
   - arabic-note
 ---
@@ -159,6 +160,24 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb, jussive mood ; PRON – 2nd person masculine plural object pronoun ; الواو عاطفة ; فعل مضارع مجزوم والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 9:14:6](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A14%3A6%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن ينصركم الله - 3-160#Teks ayat|Ali 'Imran 3:160]]
+  - Bentuk ayat: `يَنصُرْكُمُ`
+  - Makna pada ayat: menolong kamu
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, jussive mood ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع مجزوم والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كُمُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, jussive mood ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع مجزوم والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 3:160:2](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A160%3A2%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن ينصركم الله - 3-160#Teks ayat|Ali 'Imran 3:160]]
+  - Bentuk ayat: `يَنصُرُكُم`
+  - Makna pada ayat: (ia) menolong kamu
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 3:160:12](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A160%3A12%29)
 
 ## Pertanyaan terbuka
 

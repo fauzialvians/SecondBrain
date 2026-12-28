@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/أم أمنتم أن - 17-69#Teks ayat|Al-Isra 17:69]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وإذ تأذن ربكم - 14-7#Teks ayat|Ibrahim 14:7]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/لا تعتذروا قد - 9-66#Teks ayat|At-Tawbah 9:66]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/يوم تبيض وجوه - 3-106#Teks ayat|Ali 'Imran 3:106]]"
 cssclasses:
   - arabic-note
 ---
@@ -95,6 +96,14 @@ cssclasses:
   - Imbuhan: `تُم` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 9:66:4](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A66%3A4%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/يوم تبيض وجوه - 3-106#Teks ayat|Ali 'Imran 3:106]]
+  - Bentuk ayat: `أَكَفَرْتُم`
+  - Makna pada ayat: kenapa kamu kafir
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; V – 2nd person masculine plural perfect verb ; PRON – subject pronoun ; الهمزة همزة استفهام ; فعل ماض والتاء ضمير متصل في محل رفع فاعل
+  - Imbuhan: `أَ` (segmen QAC INTG), `تُم` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; V – 2nd person masculine plural perfect verb ; PRON – subject pronoun ; الهمزة همزة استفهام ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 3:106:10](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A106%3A10%29)
 
 ## Pertanyaan terbuka
 

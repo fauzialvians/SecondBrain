@@ -36,6 +36,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يريد الله أن - 4-28#Teks ayat|An-Nisa 4:28]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-60#Teks ayat|An-Nisa 4:60]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/من كان يريد - 4-134#Teks ayat|An-Nisa 4:134]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/تلك آيات الله - 3-108#Teks ayat|Ali 'Imran 3:108]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ولقد صدقكم الله - 3-152#Teks ayat|Ali 'Imran 3:152]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ولا يحزنك الذين - 3-176#Teks ayat|Ali 'Imran 3:176]]"
 cssclasses:
   - arabic-note
 ---
@@ -304,6 +307,34 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 4:134:3](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A134%3A3%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/تلك آيات الله - 3-108#Teks ayat|Ali 'Imran 3:108]]
+  - Bentuk ayat: `يُرِيدُ`
+  - Makna pada ayat: Dia berkehendak
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 3:108:9](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A108%3A9%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ولقد صدقكم الله - 3-152#Teks ayat|Ali 'Imran 3:152]]
+  - Bentuk ayat: `يُرِيدُ`
+  - Makna pada ayat: (ia) menghendaki
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 3:152:23](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A152%3A23%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ولقد صدقكم الله - 3-152#Teks ayat|Ali 'Imran 3:152]]
+  - Bentuk ayat: `يُرِيدُ`
+  - Makna pada ayat: (ia) menyukai
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 3:152:27](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A152%3A27%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ولا يحزنك الذين - 3-176#Teks ayat|Ali 'Imran 3:176]]
+  - Bentuk ayat: `يُرِيدُ`
+  - Makna pada ayat: menghendaki
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 3:176:12](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A176%3A12%29)
 
 ## Pertanyaan terbuka
 

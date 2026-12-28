@@ -67,6 +67,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يوم يجمع الله - 5-109#Teks ayat|Al-Ma'idah 5:109]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قال عيسى ابن - 5-114#Teks ayat|Al-Ma'idah 5:114]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/وما لكم لا - 4-75#Teks ayat|An-Nisa 4:75]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وما كان قولهم - 3-147#Teks ayat|Ali 'Imran 3:147]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ثم أنزل عليكم - 3-154#Teks ayat|Ali 'Imran 3:154]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ربنا إننا سمعنا - 3-193#Teks ayat|Ali 'Imran 3:193]]"
 cssclasses:
   - arabic-note
 ---
@@ -614,6 +617,38 @@ cssclasses:
   - Imbuhan: `لَّ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition lām ; PRON – 1st person plural personal pronoun ; جار ومجرور`
   - Sumber: [QAC 4:75:28](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A75%3A28%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وما كان قولهم - 3-147#Teks ayat|Ali 'Imran 3:147]]
+  - Bentuk ayat: `لَنَا`
+  - Makna pada ayat: untuk kami
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 1st person plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 1st person plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 3:147:9](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A147%3A9%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ثم أنزل عليكم - 3-154#Teks ayat|Ali 'Imran 3:154]]
+  - Bentuk ayat: `لَّنَا`
+  - Makna pada ayat: bagi kami
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 1st person plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَّ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 1st person plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 3:154:24](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A154%3A24%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ثم أنزل عليكم - 3-154#Teks ayat|Ali 'Imran 3:154]]
+  - Bentuk ayat: `لَنَا`
+  - Makna pada ayat: bagi kami
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 1st person plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 1st person plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 3:154:44](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A154%3A44%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ربنا إننا سمعنا - 3-193#Teks ayat|Ali 'Imran 3:193]]
+  - Bentuk ayat: `لَنَا`
+  - Makna pada ayat: bagi/untuk kami
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 1st person plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 1st person plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 3:193:13](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A193%3A13%29)
 
 ## Pertanyaan terbuka
 

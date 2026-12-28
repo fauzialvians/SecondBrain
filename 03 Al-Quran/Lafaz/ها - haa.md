@@ -98,6 +98,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يستفتونك قل الله - 4-176#Teks ayat|An-Nisa 4:176]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إنا أنزلنا التوراة - 5-44#Teks ayat|Al-Ma'idah 5:44]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/وقد نزل عليكم - 4-140#Teks ayat|An-Nisa 4:140]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/إن تمسسكم حسنة - 3-120#Teks ayat|Ali 'Imran 3:120]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يوصيكم الله في - 4-11#Teks ayat|An-Nisa 4:11]]"
 cssclasses:
   - arabic-note
 ---
@@ -925,6 +927,22 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person feminine singular personal pronoun ; جار ومجرور`
   - Sumber: [QAC 4:140:14](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A140%3A14%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن تمسسكم حسنة - 3-120#Teks ayat|Ali 'Imran 3:120]]
+  - Bentuk ayat: `بِهَا ۖ`
+  - Makna pada ayat: dengannya/karenanya
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person feminine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person feminine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 3:120:9](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A120%3A9%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يوصيكم الله في - 4-11#Teks ayat|An-Nisa 4:11]]
+  - Bentuk ayat: `فَلَهَا`
+  - Makna pada ayat: maka baginya
+  - Fungsi gramatikal: RSLT – prefixed result particle ; P – prefixed preposition lām ; PRON – 3rd person feminine singular personal pronoun ; الفاء واقعة في جواب الشرط ; جار ومجرور
+  - Imbuhan: `فَ` (segmen QAC RSLT), `لَ` (huruf jar prefiks)
+  - Morfologi QAC: `RSLT – prefixed result particle ; P – prefixed preposition lām ; PRON – 3rd person feminine singular personal pronoun ; الفاء واقعة في جواب الشرط ; جار ومجرور`
+  - Sumber: [QAC 4:11:21](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A11%3A21%29)
 
 ## Pertanyaan terbuka
 

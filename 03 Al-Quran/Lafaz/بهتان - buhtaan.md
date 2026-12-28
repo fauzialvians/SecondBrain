@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/ولولا إذ سمعتموه - 24-16#Teks ayat|An-Nur 24:16]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/وبكفرهم وقولهم على - 4-156#Teks ayat|An-Nisa 4:156]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن يكسب خطيئة - 4-112#Teks ayat|An-Nisa 4:112]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وإن أردتم استبدال - 4-20#Teks ayat|An-Nisa 4:20]]"
 cssclasses:
   - arabic-note
 ---
@@ -78,6 +79,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 4:112:12](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A112%3A12%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وإن أردتم استبدال - 4-20#Teks ayat|An-Nisa 4:20]]
+  - Bentuk ayat: `بُهْتَانًا`
+  - Makna pada ayat: dengan cara dusta
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 4:20:15](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A20%3A15%29)
 
 ## Pertanyaan terbuka
 

@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/حتى إذا أتوا - 27-18#Teks ayat|An-Naml 27:18]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/ولا على الذين - 9-92#Teks ayat|At-Tawbah 9:92]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وجاوزنا ببني إسرائيل - 7-138#Teks ayat|Al-A'raf 7:138]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/لا تحسبن الذين - 3-188#Teks ayat|Ali 'Imran 3:188]]"
 cssclasses:
   - arabic-note
 ---
@@ -78,6 +79,14 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM), `وْا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 7:138:5](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A138%3A5%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/لا تحسبن الذين - 3-188#Teks ayat|Ali 'Imran 3:188]]
+  - Bentuk ayat: `أَتَوا`
+  - Makna pada ayat: mereka datangkan/kerjakan
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 3:188:6](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A188%3A6%29)
 
 ## Pertanyaan terbuka
 

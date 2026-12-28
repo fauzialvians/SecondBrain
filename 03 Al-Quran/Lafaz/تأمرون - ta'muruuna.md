@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/034 Saba/وقال الذين استضعفوا - 34-33#Teks ayat|Saba 34:33]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/يريد أن يخرجكم - 26-35#Teks ayat|Ash-Shu'ara 26:35]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/يريد أن يخرجكم - 7-110#Teks ayat|Al-A'raf 7:110]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/كنتم خير أمة - 3-110#Teks ayat|Ali 'Imran 3:110]]"
 cssclasses:
   - arabic-note
 ---
@@ -70,6 +71,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 7:110:7](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A110%3A7%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/كنتم خير أمة - 3-110#Teks ayat|Ali 'Imran 3:110]]
+  - Bentuk ayat: `تَأْمُرُونَ`
+  - Makna pada ayat: kamu menyuruh
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 3:110:6](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A110%3A6%29)
 
 ## Pertanyaan terbuka
 

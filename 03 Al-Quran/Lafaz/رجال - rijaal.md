@@ -26,6 +26,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/الرجال قوامون على - 4-34#Teks ayat|An-Nisa 4:34]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/وما لكم لا - 4-75#Teks ayat|An-Nisa 4:75]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/إلا المستضعفين من - 4-98#Teks ayat|An-Nisa 4:98]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الناس اتقوا - 4-1#Teks ayat|An-Nisa 4:1]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/للرجال نصيب مما - 4-7#Teks ayat|An-Nisa 4:7]]"
 cssclasses:
   - arabic-note
 ---
@@ -231,6 +233,22 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
   - Sumber: [QAC 4:98:4](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A98%3A4%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الناس اتقوا - 4-1#Teks ayat|An-Nisa 4:1]]
+  - Bentuk ayat: `رِجَالًا`
+  - Makna pada ayat: laki-laki
+  - Fungsi gramatikal: N – accusative masculine plural indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine plural indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 4:1:15](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A1%3A15%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/للرجال نصيب مما - 4-7#Teks ayat|An-Nisa 4:7]]
+  - Bentuk ayat: `لِّلرِّجَالِ`
+  - Makna pada ayat: bagi orang laki-laki
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور
+  - Imbuhan: `لِّ` (huruf jar prefiks), `ل` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور`
+  - Sumber: [QAC 4:7:1](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A7%3A1%29)
 
 ## Pertanyaan terbuka
 

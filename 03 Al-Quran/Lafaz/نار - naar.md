@@ -115,6 +115,16 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن يفعل ذلك - 4-30#Teks ayat|An-Nisa 4:30]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/إن الذين كفروا - 4-56#Teks ayat|An-Nisa 4:56]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/إن المنافقين في - 4-145#Teks ayat|An-Nisa 4:145]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/واعتصموا بحبل الله - 3-103#Teks ayat|Ali 'Imran 3:103]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين كفروا - 3-116#Teks ayat|Ali 'Imran 3:116]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/واتقوا النار التي - 3-131#Teks ayat|Ali 'Imran 3:131]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/سنلقي في قلوب - 3-151#Teks ayat|Ali 'Imran 3:151]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/الذين قالوا إن - 3-183#Teks ayat|Ali 'Imran 3:183]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/كل نفس ذائقة - 3-185#Teks ayat|Ali 'Imran 3:185]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/الذين يذكرون الله - 3-191#Teks ayat|Ali 'Imran 3:191]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ربنا إنك من - 3-192#Teks ayat|Ali 'Imran 3:192]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إن الذين يأكلون - 4-10#Teks ayat|An-Nisa 4:10]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن يعص الله - 4-14#Teks ayat|An-Nisa 4:14]]"
 cssclasses:
   - arabic-note
 ---
@@ -1068,6 +1078,86 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
   - Sumber: [QAC 4:145:7](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A145%3A7%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/واعتصموا بحبل الله - 3-103#Teks ayat|Ali 'Imran 3:103]]
+  - Bentuk ayat: `النَّارِ`
+  - Makna pada ayat: neraka
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 3:103:25](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A103%3A25%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين كفروا - 3-116#Teks ayat|Ali 'Imran 3:116]]
+  - Bentuk ayat: `النَّارِ ۚ`
+  - Makna pada ayat: neraka
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 3:116:15](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A116%3A15%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/واتقوا النار التي - 3-131#Teks ayat|Ali 'Imran 3:131]]
+  - Bentuk ayat: `النَّارَ`
+  - Makna pada ayat: api neraka
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 3:131:2](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A131%3A2%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/سنلقي في قلوب - 3-151#Teks ayat|Ali 'Imran 3:151]]
+  - Bentuk ayat: `النَّارُ ۚ`
+  - Makna pada ayat: neraka
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 3:151:16](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A151%3A16%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/الذين قالوا إن - 3-183#Teks ayat|Ali 'Imran 3:183]]
+  - Bentuk ayat: `النَّارُ ۗ`
+  - Makna pada ayat: api
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 3:183:14](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A183%3A14%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/كل نفس ذائقة - 3-185#Teks ayat|Ali 'Imran 3:185]]
+  - Bentuk ayat: `النَّارِ`
+  - Makna pada ayat: neraka
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 3:185:13](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A185%3A13%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/الذين يذكرون الله - 3-191#Teks ayat|Ali 'Imran 3:191]]
+  - Bentuk ayat: `النَّارِ`
+  - Makna pada ayat: neraka
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 3:191:21](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A191%3A21%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ربنا إنك من - 3-192#Teks ayat|Ali 'Imran 3:192]]
+  - Bentuk ayat: `النَّارَ`
+  - Makna pada ayat: neraka
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 3:192:5](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A192%3A5%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إن الذين يأكلون - 4-10#Teks ayat|An-Nisa 4:10]]
+  - Bentuk ayat: `نَارًا ۖ`
+  - Makna pada ayat: api
+  - Fungsi gramatikal: N – accusative feminine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 4:10:11](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A10%3A11%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ومن يعص الله - 4-14#Teks ayat|An-Nisa 4:14]]
+  - Bentuk ayat: `نَارًا`
+  - Makna pada ayat: neraka/api
+  - Fungsi gramatikal: N – accusative feminine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 4:14:8](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A14%3A8%29)
 
 ## Pertanyaan terbuka
 

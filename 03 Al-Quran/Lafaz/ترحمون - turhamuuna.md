@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإذا قرئ القرآن - 7-204#Teks ayat|Al-A'raf 7:204]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وهذا كتاب أنزلناه - 6-155#Teks ayat|Al-An'am 6:155]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/أوعجبتم أن جاءكم - 7-63#Teks ayat|Al-A'raf 7:63]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وأطيعوا الله والرسول - 3-132#Teks ayat|Ali 'Imran 3:132]]"
 cssclasses:
   - arabic-note
 ---
@@ -94,6 +95,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
   - Sumber: [QAC 7:63:13](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A63%3A13%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وأطيعوا الله والرسول - 3-132#Teks ayat|Ali 'Imran 3:132]]
+  - Bentuk ayat: `تُرْحَمُونَ`
+  - Makna pada ayat: (kamu) diberi rahmat
+  - Fungsi gramatikal: V – 2nd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
+  - Sumber: [QAC 3:132:5](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A132%3A5%29)
 
 ## Pertanyaan terbuka
 

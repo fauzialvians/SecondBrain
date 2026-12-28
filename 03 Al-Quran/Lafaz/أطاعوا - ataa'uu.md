@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "mereka patuh"
 occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/فاستخف قومه فأطاعوه - 43-54#Teks ayat|Az-Zukhruf 43:54]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/الذين قالوا لإخوانهم - 3-168#Teks ayat|Ali 'Imran 3:168]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; الفاء عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 43:54:3](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A54%3A3%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/الذين قالوا لإخوانهم - 3-168#Teks ayat|Ali 'Imran 3:168]]
+  - Bentuk ayat: `أَطَاعُونَا`
+  - Makna pada ayat: mereka mengikuti kita
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; PRON – 1st person plural object pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل و«نا» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `و` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `نَا` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; PRON – 1st person plural object pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل و«نا» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 3:168:6](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A168%3A6%29)
 
 ## Pertanyaan terbuka
 

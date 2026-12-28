@@ -217,6 +217,14 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-94#Teks ayat|An-Nisa 4:94]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ولله ما في - 4-131#Teks ayat|An-Nisa 4:131]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-136#Teks ayat|An-Nisa 4:136]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/كل الطعام كان - 3-93#Teks ayat|Ali 'Imran 3:93]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/قد خلت من - 3-137#Teks ayat|Ali 'Imran 3:137]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ولقد كنتم تمنون - 3-143#Teks ayat|Ali 'Imran 3:143]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وما محمد إلا - 3-144#Teks ayat|Ali 'Imran 3:144]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/لقد من الله - 3-164#Teks ayat|Ali 'Imran 3:164]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/الذين قالوا إن - 3-183#Teks ayat|Ali 'Imran 3:183]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/فإن كذبوك فقد - 3-184#Teks ayat|Ali 'Imran 3:184]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/لتبلون في أموالكم - 3-186#Teks ayat|Ali 'Imran 3:186]]"
 cssclasses:
   - arabic-note
 ---
@@ -2003,6 +2011,72 @@ cssclasses:
   - Fungsi gramatikal: N – genitive noun ; اسم مجرور
   - Morfologi QAC: `N – genitive noun ; اسم مجرور`
   - Sumber: [QAC 4:136:16](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A136%3A16%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/كل الطعام كان - 3-93#Teks ayat|Ali 'Imran 3:93]]
+  - Bentuk ayat: `قَبْلِ`
+  - Makna pada ayat: sebelum
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 3:93:14](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A93%3A14%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قد خلت من - 3-137#Teks ayat|Ali 'Imran 3:137]]
+  - Bentuk ayat: `قَبْلِكُمْ`
+  - Makna pada ayat: sebelum kalian
+  - Fungsi gramatikal: N – genitive noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 3:137:4](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A137%3A4%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ولقد كنتم تمنون - 3-143#Teks ayat|Ali 'Imran 3:143]]
+  - Bentuk ayat: `قَبْلِ`
+  - Makna pada ayat: sebelum
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 3:143:6](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A143%3A6%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وما محمد إلا - 3-144#Teks ayat|Ali 'Imran 3:144]]
+  - Bentuk ayat: `قَبْلِهِ`
+  - Makna pada ayat: sebelumnya
+  - Fungsi gramatikal: N – genitive noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 3:144:8](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A144%3A8%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/لقد من الله - 3-164#Teks ayat|Ali 'Imran 3:164]]
+  - Bentuk ayat: `قَبْلُ`
+  - Makna pada ayat: sebelum itu
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 3:164:22](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A164%3A22%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/الذين قالوا إن - 3-183#Teks ayat|Ali 'Imran 3:183]]
+  - Bentuk ayat: `قَبْلِي`
+  - Makna pada ayat: sebelumku
+  - Fungsi gramatikal: N – genitive noun ; PRON – 1st person singular possessive pronoun ; اسم مجرور والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 1st person singular possessive pronoun ; اسم مجرور والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 3:183:20](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A183%3A20%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فإن كذبوك فقد - 3-184#Teks ayat|Ali 'Imran 3:184]]
+  - Bentuk ayat: `قَبْلِكَ`
+  - Makna pada ayat: sebelum kamu
+  - Fungsi gramatikal: N – genitive noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 3:184:7](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A184%3A7%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/لتبلون في أموالكم - 3-186#Teks ayat|Ali 'Imran 3:186]]
+  - Bentuk ayat: `قَبْلِكُمْ`
+  - Makna pada ayat: sebelum kalian
+  - Fungsi gramatikal: N – genitive noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 3:186:11](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A186%3A11%29)
 
 ## Pertanyaan terbuka
 

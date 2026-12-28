@@ -97,6 +97,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-94#Teks ayat|An-Nisa 4:94]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ها أنتم هؤلاء جادلتم - 4-109#Teks ayat|An-Nisa 4:109]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/من كان يريد - 4-134#Teks ayat|An-Nisa 4:134]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/مثل ما ينفقون - 3-117#Teks ayat|Ali 'Imran 3:117]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وما كان لنفس - 3-145#Teks ayat|Ali 'Imran 3:145]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/فآتاهم الله ثواب - 3-148#Teks ayat|Ali 'Imran 3:148]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ولقد صدقكم الله - 3-152#Teks ayat|Ali 'Imran 3:152]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/كل نفس ذائقة - 3-185#Teks ayat|Ali 'Imran 3:185]]"
 cssclasses:
   - arabic-note
 ---
@@ -892,6 +897,46 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive feminine singular noun ; اسم مجرور`
   - Sumber: [QAC 4:134:9](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A134%3A9%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/مثل ما ينفقون - 3-117#Teks ayat|Ali 'Imran 3:117]]
+  - Bentuk ayat: `الدُّنْيَا`
+  - Makna pada ayat: dunia
+  - Fungsi gramatikal: ADJ – genitive feminine singular adjective ; صفة مجرورة
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive feminine singular adjective ; صفة مجرورة`
+  - Sumber: [QAC 3:117:7](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A117%3A7%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وما كان لنفس - 3-145#Teks ayat|Ali 'Imran 3:145]]
+  - Bentuk ayat: `الدُّنْيَا`
+  - Makna pada ayat: dunia
+  - Fungsi gramatikal: N – genitive feminine singular noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine singular noun ; اسم مجرور`
+  - Sumber: [QAC 3:145:14](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A145%3A14%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فآتاهم الله ثواب - 3-148#Teks ayat|Ali 'Imran 3:148]]
+  - Bentuk ayat: `الدُّنْيَا`
+  - Makna pada ayat: dunia
+  - Fungsi gramatikal: N – genitive feminine singular noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine singular noun ; اسم مجرور`
+  - Sumber: [QAC 3:148:4](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A148%3A4%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ولقد صدقكم الله - 3-152#Teks ayat|Ali 'Imran 3:152]]
+  - Bentuk ayat: `الدُّنْيَا`
+  - Makna pada ayat: dunia
+  - Fungsi gramatikal: N – nominative feminine singular noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative feminine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 3:152:24](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A152%3A24%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/كل نفس ذائقة - 3-185#Teks ayat|Ali 'Imran 3:185]]
+  - Bentuk ayat: `الدُّنْيَا`
+  - Makna pada ayat: dunia
+  - Fungsi gramatikal: ADJ – nominative feminine singular adjective ; صفة مرفوعة
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – nominative feminine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 3:185:20](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A185%3A20%29)
 
 ## Pertanyaan terbuka
 

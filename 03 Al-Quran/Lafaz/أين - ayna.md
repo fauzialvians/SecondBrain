@@ -3,7 +3,7 @@ type: quran-lexeme
 lemma: "أَيْنَ"
 root: null
 part_of_speech: "partikel tanya (QAC POS INTG)"
-meaning: "kemana"
+meaning: "kemana; di mana"
 occurrences:
   - "[[03 Al-Quran/Ayat/081 At-Takwir/فأين تذهبون - 81-26#Teks ayat|At-Takwir 81:26]]"
   - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/يقول الإنسان يومئذ - 75-10#Teks ayat|Al-Qiyamah 75:10]]"
@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ثم يوم القيامة - 16-27#Teks ayat|An-Nahl 16:27]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فمن أظلم ممن - 7-37#Teks ayat|Al-A'raf 7:37]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ويوم نحشرهم جميعا - 6-22#Teks ayat|Al-An'am 6:22]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ضربت عليهم الذلة - 3-112#Teks ayat|Ali 'Imran 3:112]]"
 cssclasses:
   - arabic-note
 ---
@@ -27,7 +28,7 @@ cssclasses:
 > **Lafaz:** أَيْنَ
 > **Akar:** tidak berlaku / tidak ditetapkan
 > **Kedudukan:** <span class="pos-harf">partikel tanya (QAC POS INTG)</span>
-> **Arti ringkas:** kemana
+> **Arti ringkas:** kemana; di mana
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -129,6 +130,13 @@ cssclasses:
   - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
   - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
   - Sumber: [QAC 6:22:8](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A22%3A8%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ضربت عليهم الذلة - 3-112#Teks ayat|Ali 'Imran 3:112]]
+  - Bentuk ayat: `أَيْنَ`
+  - Makna pada ayat: dimana
+  - Fungsi gramatikal: LOC – location adverb ; ظرف مكان
+  - Morfologi QAC: `LOC – location adverb ; ظرف مكان`
+  - Sumber: [QAC 3:112:4](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A112%3A4%29)
 
 ## Pertanyaan terbuka
 

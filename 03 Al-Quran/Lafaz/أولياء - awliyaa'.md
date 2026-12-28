@@ -42,6 +42,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ودوا لو تكفرون - 4-89#Teks ayat|An-Nisa 4:89]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/الذين يتخذون الكافرين - 4-139#Teks ayat|An-Nisa 4:139]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-144#Teks ayat|An-Nisa 4:144]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/إنما ذلكم الشيطان - 3-175#Teks ayat|Ali 'Imran 3:175]]"
 cssclasses:
   - arabic-note
 ---
@@ -354,6 +355,15 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
   - Sumber: [QAC 4:144:7](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A144%3A7%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إنما ذلكم الشيطان - 3-175#Teks ayat|Ali 'Imran 3:175]]
+  - Bentuk ayat: `أَوْلِيَاءَهُ`
+  - Makna pada ayat: pengikut-pengikutnya
+  - Fungsi gramatikal: N – accusative masculine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 3:175:5](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A175%3A5%29)
 
 ## Pertanyaan terbuka
 

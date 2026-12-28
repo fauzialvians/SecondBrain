@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/إن المسلمين والمسلمات - 33-35#Teks ayat|Al-Ahzab 33:35]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/الذين هم في - 23-2#Teks ayat|Al-Mu'minun 23:2]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/فاستجبنا له ووهبنا - 21-90#Teks ayat|Al-Anbiya 21:90]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وإن من أهل - 3-199#Teks ayat|Ali 'Imran 3:199]]"
 cssclasses:
   - arabic-note
 ---
@@ -65,6 +66,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
   - Sumber: [QAC 21:90:19](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A90%3A19%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وإن من أهل - 3-199#Teks ayat|Ali 'Imran 3:199]]
+  - Bentuk ayat: `خَاشِعِينَ`
+  - Makna pada ayat: mereka khusyu' (tunduk)
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 3:199:14](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A199%3A14%29)
 
 ## Pertanyaan terbuka
 

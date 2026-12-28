@@ -16,6 +16,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/أولئك هم الكافرون - 4-151#Teks ayat|An-Nisa 4:151]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/الذين يبخلون ويأمرون - 4-37#Teks ayat|An-Nisa 4:37]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/وإذا كنت فيهم - 4-102#Teks ayat|An-Nisa 4:102]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ولا يحسبن الذين - 3-178#Teks ayat|Ali 'Imran 3:178]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن يعص الله - 4-14#Teks ayat|An-Nisa 4:14]]"
 cssclasses:
   - arabic-note
 ---
@@ -131,6 +133,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – accusative masculine indefinite (form IV) active participle ; صفة منصوبة`
   - Sumber: [QAC 4:102:62](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A102%3A62%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ولا يحسبن الذين - 3-178#Teks ayat|Ali 'Imran 3:178]]
+  - Bentuk ayat: `مُّهِينٌ`
+  - Makna pada ayat: yang menghinakan
+  - Fungsi gramatikal: ADJ – nominative masculine indefinite (form IV) active participle ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine indefinite (form IV) active participle ; صفة مرفوعة`
+  - Sumber: [QAC 3:178:17](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A178%3A17%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ومن يعص الله - 4-14#Teks ayat|An-Nisa 4:14]]
+  - Bentuk ayat: `مُّهِينٌ`
+  - Makna pada ayat: menghinakan
+  - Fungsi gramatikal: ADJ – nominative masculine indefinite (form IV) active participle ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine indefinite (form IV) active participle ; صفة مرفوعة`
+  - Sumber: [QAC 4:14:13](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A14%3A13%29)
 
 ## Pertanyaan terbuka
 

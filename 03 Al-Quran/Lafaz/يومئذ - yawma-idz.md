@@ -73,6 +73,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/والوزن يومئذ الحق - 7-8#Teks ayat|Al-A'raf 7:8]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/من يصرف عنه - 6-16#Teks ayat|Al-An'am 6:16]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يومئذ يود الذين - 4-42#Teks ayat|An-Nisa 4:42]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وليعلم الذين نافقوا - 3-167#Teks ayat|Ali 'Imran 3:167]]"
 cssclasses:
   - arabic-note
 ---
@@ -619,6 +620,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `T – time adverb ; ظرف زمان`
   - Sumber: [QAC 4:42:1](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A42%3A1%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وليعلم الذين نافقوا - 3-167#Teks ayat|Ali 'Imran 3:167]]
+  - Bentuk ayat: `يَوْمَئِذٍ`
+  - Makna pada ayat: pada hari itu
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 3:167:20](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A167%3A20%29)
 
 ## Pertanyaan terbuka
 

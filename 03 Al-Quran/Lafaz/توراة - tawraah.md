@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وقفينا على آثارهم - 5-46#Teks ayat|Al-Ma'idah 5:46]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ولو أنهم أقاموا - 5-66#Teks ayat|Al-Ma'idah 5:66]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قل يا أهل الكتاب - 5-68#Teks ayat|Al-Ma'idah 5:68]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/كل الطعام كان - 3-93#Teks ayat|Ali 'Imran 3:93]]"
 cssclasses:
   - arabic-note
 ---
@@ -139,6 +140,22 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `PN – accusative proper noun → Torah ; اسم علم منصوب`
   - Sumber: [QAC 5:68:9](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A68%3A9%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/كل الطعام كان - 3-93#Teks ayat|Ali 'Imran 3:93]]
+  - Bentuk ayat: `التَّوْرَاةُ ۗ`
+  - Makna pada ayat: Taurat
+  - Fungsi gramatikal: PN – nominative proper noun → Torah ; اسم علم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `PN – nominative proper noun → Torah ; اسم علم مرفوع`
+  - Sumber: [QAC 3:93:17](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A93%3A17%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/كل الطعام كان - 3-93#Teks ayat|Ali 'Imran 3:93]]
+  - Bentuk ayat: `بِالتَّوْرَاةِ`
+  - Makna pada ayat: dengan Taurat itu
+  - Fungsi gramatikal: P – prefixed preposition bi ; PN – genitive proper noun → Torah ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; PN – genitive proper noun → Torah ; جار ومجرور`
+  - Sumber: [QAC 3:93:20](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A93%3A20%29)
 
 ## Pertanyaan terbuka
 

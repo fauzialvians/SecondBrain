@@ -61,6 +61,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/فكيف إذا أصابتهم - 4-62#Teks ayat|An-Nisa 4:62]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-77#Teks ayat|An-Nisa 4:77]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ستجدون آخرين يريدون - 4-91#Teks ayat|An-Nisa 4:91]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ذلك بما قدمت - 3-182#Teks ayat|Ali 'Imran 3:182]]"
 cssclasses:
   - arabic-note
 ---
@@ -620,6 +621,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative feminine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 4:91:22](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A91%3A22%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ذلك بما قدمت - 3-182#Teks ayat|Ali 'Imran 3:182]]
+  - Bentuk ayat: `أَيْدِيكُمْ`
+  - Makna pada ayat: tangan-tanganmu
+  - Fungsi gramatikal: N – nominative feminine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative feminine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 3:182:4](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A182%3A4%29)
 
 ## Pertanyaan terbuka
 

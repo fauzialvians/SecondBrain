@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kalian melihat"
 occurrences:
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/وأنتم حينئذ تنظرون - 56-84#Teks ayat|Al-Waqi'ah 56:84]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ولقد كنتم تمنون - 3-143#Teks ayat|Ali 'Imran 3:143]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 56:84:3](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A84%3A3%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ولقد كنتم تمنون - 3-143#Teks ayat|Ali 'Imran 3:143]]
+  - Bentuk ayat: `تَنظُرُونَ`
+  - Makna pada ayat: kalian melihat
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 3:143:12](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A143%3A12%29)
 
 ## Pertanyaan terbuka
 

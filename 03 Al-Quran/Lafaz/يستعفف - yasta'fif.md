@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "menjaga kehormatan"
 occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/وليستعفف الذين لا - 24-33#Teks ayat|An-Nur 24:33]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وابتلوا اليتامى حتى - 4-6#Teks ayat|An-Nisa 4:6]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `لْ` (segmen QAC IMPV)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; IMPV – prefixed imperative particle lām ; V – 3rd person masculine singular (form X) imperfect verb, jussive mood ; الواو عاطفة ; اللام لام الامر ; فعل مضارع مجزوم`
   - Sumber: [QAC 24:33:1](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A33%3A1%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وابتلوا اليتامى حتى - 4-6#Teks ayat|An-Nisa 4:6]]
+  - Bentuk ayat: `فَلْيَسْتَعْفِفْ ۖ`
+  - Makna pada ayat: maka hendaklah ia menahan diri
+  - Fungsi gramatikal: RSLT – prefixed result particle ; IMPV – prefixed imperative particle lām ; V – 3rd person masculine singular (form X) imperfect verb, jussive mood ; الفاء واقعة في جواب الشرط ; اللام لام الامر ; فعل مضارع مجزوم
+  - Imbuhan: `فَ` (segmen QAC RSLT), `لْ` (segmen QAC IMPV)
+  - Morfologi QAC: `RSLT – prefixed result particle ; IMPV – prefixed imperative particle lām ; V – 3rd person masculine singular (form X) imperfect verb, jussive mood ; الفاء واقعة في جواب الشرط ; اللام لام الامر ; فعل مضارع مجزوم`
+  - Sumber: [QAC 4:6:23](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A6%3A23%29)
 
 ## Pertanyaan terbuka
 

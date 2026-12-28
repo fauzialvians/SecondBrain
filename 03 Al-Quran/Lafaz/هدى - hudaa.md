@@ -66,6 +66,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إنا أنزلنا التوراة - 5-44#Teks ayat|Al-Ma'idah 5:44]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وقفينا على آثارهم - 5-46#Teks ayat|Al-Ma'idah 5:46]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن يشاقق الرسول - 4-115#Teks ayat|An-Nisa 4:115]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/إن أول بيت - 3-96#Teks ayat|Ali 'Imran 3:96]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/هذا بيان للناس - 3-138#Teks ayat|Ali 'Imran 3:138]]"
 cssclasses:
   - arabic-note
 ---
@@ -627,6 +629,24 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 4:115:9](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A115%3A9%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن أول بيت - 3-96#Teks ayat|Ali 'Imran 3:96]]
+  - Bentuk ayat: `وَهُدًى`
+  - Makna pada ayat: dan menjadi petunjuk
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 3:96:9](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A96%3A9%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/هذا بيان للناس - 3-138#Teks ayat|Ali 'Imran 3:138]]
+  - Bentuk ayat: `وَهُدًى`
+  - Makna pada ayat: dan petunjuk
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine indefinite noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine indefinite noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 3:138:4](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A138%3A4%29)
 
 ## Pertanyaan terbuka
 

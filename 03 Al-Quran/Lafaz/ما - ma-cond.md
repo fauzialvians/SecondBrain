@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/والمحصنات من النساء - 4-24#Teks ayat|An-Nisa 4:24]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ما أصابك من - 4-79#Teks ayat|An-Nisa 4:79]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ويستفتونك في النساء - 4-127#Teks ayat|An-Nisa 4:127]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وما يفعلوا من - 3-115#Teks ayat|Ali 'Imran 3:115]]"
 cssclasses:
   - arabic-note
 ---
@@ -133,6 +134,14 @@ cssclasses:
   - Imbuhan: `وَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional noun ; الواو استئنافية ; اسم شرط`
   - Sumber: [QAC 4:127:32](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A127%3A32%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وما يفعلوا من - 3-115#Teks ayat|Ali 'Imran 3:115]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan apa
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional noun ; الواو استئنافية ; اسم شرط
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional noun ; الواو استئنافية ; اسم شرط`
+  - Sumber: [QAC 3:115:1](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A115%3A1%29)
 
 ## Pertanyaan terbuka
 

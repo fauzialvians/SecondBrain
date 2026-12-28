@@ -6,6 +6,7 @@ part_of_speech: "kata sambung (isim maushul) (QAC POS REL)"
 meaning: "itulah mereka"
 occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/قال هم أولاء - 20-84#Teks ayat|Taha 20:84]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ها أنتم أولاء تحبونهم - 3-119#Teks ayat|Ali 'Imran 3:119]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,13 @@ cssclasses:
   - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
   - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
   - Sumber: [QAC 20:84:3](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A84%3A3%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ها أنتم أولاء تحبونهم - 3-119#Teks ayat|Ali 'Imran 3:119]]
+  - Bentuk ayat: `أُولَاءِ`
+  - Makna pada ayat: beginilah
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 3:119:2](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A119%3A2%29)
 
 ## Pertanyaan terbuka
 

@@ -29,6 +29,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/إن الذين كذبوا - 7-40#Teks ayat|Al-A'raf 7:40]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/لهم من جهنم - 7-41#Teks ayat|Al-A'raf 7:41]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ووهبنا له إسحاق - 6-84#Teks ayat|Al-An'am 6:84]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وما كان لنفس - 3-145#Teks ayat|Ali 'Imran 3:145]]"
 cssclasses:
   - arabic-note
 ---
@@ -242,6 +243,14 @@ cssclasses:
   - Fungsi gramatikal: V – 1st person plural imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 1st person plural imperfect verb ; فعل مضارع`
   - Sumber: [QAC 6:84:20](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A84%3A20%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وما كان لنفس - 3-145#Teks ayat|Ali 'Imran 3:145]]
+  - Bentuk ayat: `وَسَنَجْزِي`
+  - Makna pada ayat: dan Kami akan memberi balasan
+  - Fungsi gramatikal: REM – prefixed resumption particle ; FUT – prefixed future particle sa ; V – 1st person plural imperfect verb ; الواو استئنافية ; حرف استقبال ; فعل مضارع
+  - Imbuhan: `وَ` (segmen QAC REM), `سَ` (segmen QAC FUT)
+  - Morfologi QAC: `REM – prefixed resumption particle ; FUT – prefixed future particle sa ; V – 1st person plural imperfect verb ; الواو استئنافية ; حرف استقبال ; فعل مضارع`
+  - Sumber: [QAC 3:145:23](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A145%3A23%29)
 
 ## Pertanyaan terbuka
 

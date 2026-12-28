@@ -7,6 +7,7 @@ meaning: "menjadikan tidak senang"
 occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/إن تصبك حسنة - 9-50#Teks ayat|At-Tawbah 9:50]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-101#Teks ayat|Al-Ma'idah 5:101]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/إن تمسسكم حسنة - 3-120#Teks ayat|Ali 'Imran 3:120]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person feminine singular imperfect verb, jussive mood ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع مجزوم والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 5:101:11](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A101%3A11%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن تمسسكم حسنة - 3-120#Teks ayat|Ali 'Imran 3:120]]
+  - Bentuk ayat: `تَسُؤْهُمْ`
+  - Makna pada ayat: menyusahkan mereka/bersedih hati
+  - Fungsi gramatikal: V – 3rd person feminine singular imperfect verb, jussive mood ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع مجزوم و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person feminine singular imperfect verb, jussive mood ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع مجزوم و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 3:120:4](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A120%3A4%29)
 
 ## Pertanyaan terbuka
 

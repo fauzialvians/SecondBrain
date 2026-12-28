@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/من عمل صالحا - 41-46#Teks ayat|Fussilat 41:46]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ذلك بما قدمت - 22-10#Teks ayat|Al-Hajj 22:10]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/ذلك بما قدمت - 8-51#Teks ayat|Al-Anfal 8:51]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ذلك بما قدمت - 3-182#Teks ayat|Ali 'Imran 3:182]]"
 cssclasses:
   - arabic-note
 ---
@@ -71,6 +72,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine singular indefinite noun ; جار ومجرور`
   - Sumber: [QAC 8:51:8](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A51%3A8%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ذلك بما قدمت - 3-182#Teks ayat|Ali 'Imran 3:182]]
+  - Bentuk ayat: `بِظَلَّامٍ`
+  - Makna pada ayat: dengan aniaya
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine singular indefinite noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine singular indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 3:182:8](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A182%3A8%29)
 
 ## Pertanyaan terbuka
 

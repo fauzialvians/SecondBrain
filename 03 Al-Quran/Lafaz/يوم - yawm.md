@@ -323,6 +323,14 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ها أنتم هؤلاء جادلتم - 4-109#Teks ayat|An-Nisa 4:109]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-136#Teks ayat|An-Nisa 4:136]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/الذين يتربصون بكم - 4-141#Teks ayat|An-Nisa 4:141]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/يوم تبيض وجوه - 3-106#Teks ayat|Ali 'Imran 3:106]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/يؤمنون بالله واليوم - 3-114#Teks ayat|Ali 'Imran 3:114]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين تولوا - 3-155#Teks ayat|Ali 'Imran 3:155]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وما كان لنبي - 3-161#Teks ayat|Ali 'Imran 3:161]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وما أصابكم يوم - 3-166#Teks ayat|Ali 'Imran 3:166]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ولا يحسبن الذين - 3-180#Teks ayat|Ali 'Imran 3:180]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/كل نفس ذائقة - 3-185#Teks ayat|Ali 'Imran 3:185]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ربنا وآتنا ما - 3-194#Teks ayat|Ali 'Imran 3:194]]"
 cssclasses:
   - arabic-note
 ---
@@ -2940,6 +2948,63 @@ cssclasses:
   - Fungsi gramatikal: T – accusative masculine time adverb → Day of Resurrection ; ظرف زمان منصوب
   - Morfologi QAC: `T – accusative masculine time adverb → Day of Resurrection ; ظرف زمان منصوب`
   - Sumber: [QAC 4:141:28](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A141%3A28%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/يوم تبيض وجوه - 3-106#Teks ayat|Ali 'Imran 3:106]]
+  - Bentuk ayat: `يَوْمَ`
+  - Makna pada ayat: hari
+  - Fungsi gramatikal: T – accusative masculine time adverb ; ظرف زمان منصوب
+  - Morfologi QAC: `T – accusative masculine time adverb ; ظرف زمان منصوب`
+  - Sumber: [QAC 3:106:1](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A106%3A1%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/يؤمنون بالله واليوم - 3-114#Teks ayat|Ali 'Imran 3:114]]
+  - Bentuk ayat: `وَالْيَوْمِ`
+  - Makna pada ayat: dan hari
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun → Last Day ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun → Last Day ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 3:114:3](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A114%3A3%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين تولوا - 3-155#Teks ayat|Ali 'Imran 3:155]]
+  - Bentuk ayat: `يَوْمَ`
+  - Makna pada ayat: pada hari
+  - Fungsi gramatikal: T – accusative masculine time adverb ; ظرف زمان منصوب
+  - Morfologi QAC: `T – accusative masculine time adverb ; ظرف زمان منصوب`
+  - Sumber: [QAC 3:155:5](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A155%3A5%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وما كان لنبي - 3-161#Teks ayat|Ali 'Imran 3:161]]
+  - Bentuk ayat: `يَوْمَ`
+  - Makna pada ayat: pada hari
+  - Fungsi gramatikal: N – accusative masculine noun → Day of Resurrection ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun → Day of Resurrection ; اسم منصوب`
+  - Sumber: [QAC 3:161:11](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A161%3A11%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وما أصابكم يوم - 3-166#Teks ayat|Ali 'Imran 3:166]]
+  - Bentuk ayat: `يَوْمَ`
+  - Makna pada ayat: pada hari
+  - Fungsi gramatikal: T – accusative masculine time adverb ; ظرف زمان منصوب
+  - Morfologi QAC: `T – accusative masculine time adverb ; ظرف زمان منصوب`
+  - Sumber: [QAC 3:166:3](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A166%3A3%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ولا يحسبن الذين - 3-180#Teks ayat|Ali 'Imran 3:180]]
+  - Bentuk ayat: `يَوْمَ`
+  - Makna pada ayat: pada hari
+  - Fungsi gramatikal: T – accusative masculine time adverb → Day of Resurrection ; ظرف زمان منصوب
+  - Morfologi QAC: `T – accusative masculine time adverb → Day of Resurrection ; ظرف زمان منصوب`
+  - Sumber: [QAC 3:180:21](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A180%3A21%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/كل نفس ذائقة - 3-185#Teks ayat|Ali 'Imran 3:185]]
+  - Bentuk ayat: `يَوْمَ`
+  - Makna pada ayat: pada hari
+  - Fungsi gramatikal: T – accusative masculine time adverb → Day of Resurrection ; ظرف زمان منصوب
+  - Morfologi QAC: `T – accusative masculine time adverb → Day of Resurrection ; ظرف زمان منصوب`
+  - Sumber: [QAC 3:185:8](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A185%3A8%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ربنا وآتنا ما - 3-194#Teks ayat|Ali 'Imran 3:194]]
+  - Bentuk ayat: `يَوْمَ`
+  - Makna pada ayat: (pada) hari
+  - Fungsi gramatikal: T – accusative masculine time adverb → Day of Resurrection ; ظرف زمان منصوب
+  - Morfologi QAC: `T – accusative masculine time adverb → Day of Resurrection ; ظرف زمان منصوب`
+  - Sumber: [QAC 3:194:9](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A194%3A9%29)
 
 ## Pertanyaan terbuka
 

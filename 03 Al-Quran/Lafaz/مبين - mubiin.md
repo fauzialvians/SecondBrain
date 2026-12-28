@@ -120,6 +120,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن يكسب خطيئة - 4-112#Teks ayat|An-Nisa 4:112]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ولأضلنهم ولأمنينهم ولآمرنهم - 4-119#Teks ayat|An-Nisa 4:119]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-144#Teks ayat|An-Nisa 4:144]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/لقد من الله - 3-164#Teks ayat|Ali 'Imran 3:164]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وإن أردتم استبدال - 4-20#Teks ayat|An-Nisa 4:20]]"
 cssclasses:
   - arabic-note
 ---
@@ -1067,6 +1069,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – accusative masculine indefinite (form IV) active participle ; صفة منصوبة`
   - Sumber: [QAC 4:144:17](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A144%3A17%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/لقد من الله - 3-164#Teks ayat|Ali 'Imran 3:164]]
+  - Bentuk ayat: `مُّبِينٍ`
+  - Makna pada ayat: yang nyata
+  - Fungsi gramatikal: ADJ – genitive masculine indefinite (form IV) active participle ; صفة مجرورة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – genitive masculine indefinite (form IV) active participle ; صفة مجرورة`
+  - Sumber: [QAC 3:164:25](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A164%3A25%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وإن أردتم استبدال - 4-20#Teks ayat|An-Nisa 4:20]]
+  - Bentuk ayat: `مُّبِينًا`
+  - Makna pada ayat: yang nyata
+  - Fungsi gramatikal: ADJ – accusative masculine indefinite (form IV) active participle ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine indefinite (form IV) active participle ; صفة منصوبة`
+  - Sumber: [QAC 4:20:17](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A20%3A17%29)
 
 ## Pertanyaan terbuka
 

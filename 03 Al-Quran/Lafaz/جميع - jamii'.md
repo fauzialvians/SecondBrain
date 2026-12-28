@@ -50,6 +50,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-71#Teks ayat|An-Nisa 4:71]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/الذين يتخذون الكافرين - 4-139#Teks ayat|An-Nisa 4:139]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/وقد نزل عليكم - 4-140#Teks ayat|An-Nisa 4:140]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/واعتصموا بحبل الله - 3-103#Teks ayat|Ali 'Imran 3:103]]"
 cssclasses:
   - arabic-note
 ---
@@ -462,6 +463,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 4:140:33](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A140%3A33%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/واعتصموا بحبل الله - 3-103#Teks ayat|Ali 'Imran 3:103]]
+  - Bentuk ayat: `جَمِيعًا`
+  - Makna pada ayat: semuanya
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 3:103:4](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A103%3A4%29)
 
 ## Pertanyaan terbuka
 

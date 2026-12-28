@@ -20,6 +20,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/كتب عليه أنه - 22-4#Teks ayat|Al-Hajj 22:4]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/ومن يهد الله - 17-97#Teks ayat|Al-Isra 17:97]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/فمنهم من آمن - 4-55#Teks ayat|An-Nisa 4:55]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إن الذين يأكلون - 4-10#Teks ayat|An-Nisa 4:10]]"
 cssclasses:
   - arabic-note
 ---
@@ -168,6 +169,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 4:55:11](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A55%3A11%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إن الذين يأكلون - 4-10#Teks ayat|An-Nisa 4:10]]
+  - Bentuk ayat: `سَعِيرًا`
+  - Makna pada ayat: neraka yang menyala-nyala
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 4:10:13](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A10%3A13%29)
 
 ## Pertanyaan terbuka
 

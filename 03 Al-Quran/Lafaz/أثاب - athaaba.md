@@ -3,10 +3,11 @@ type: quran-lexeme
 lemma: "أَثَابَ"
 root: "[[03 Al-Quran/Akar Kata/Referensi/ثوب|ثوب]]"
 part_of_speech: "fiil (QAC POS V)"
-meaning: "memberi balasan"
+meaning: "memberi balasan; menimpakan (balasan)"
 occurrences:
   - "[[03 Al-Quran/Ayat/048 Al-Fath/لقد رضي الله - 48-18#Teks ayat|Al-Fath 48:18]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/فأثابهم الله بما - 5-85#Teks ayat|Al-Ma'idah 5:85]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/إذ تصعدون ولا - 3-153#Teks ayat|Ali 'Imran 3:153]]"
 cssclasses:
   - arabic-note
 ---
@@ -17,7 +18,7 @@ cssclasses:
 > **Lafaz:** أَثَابَ
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/ثوب|ثوب]]
 > **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
-> **Arti ringkas:** memberi balasan
+> **Arti ringkas:** memberi balasan; menimpakan (balasan)
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -51,6 +52,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CAUS – prefixed particle of cause ; V – 3rd person masculine singular (form IV) perfect verb ; PRON – 3rd person masculine plural object pronoun ; الفاء سببية ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 5:85:1](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A85%3A1%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إذ تصعدون ولا - 3-153#Teks ayat|Ali 'Imran 3:153]]
+  - Bentuk ayat: `فَأَثَابَكُمْ`
+  - Makna pada ayat: maka Dia menimpakan padamu
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular (form IV) perfect verb ; PRON – 2nd person masculine plural object pronoun ; الفاء استئنافية ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (segmen QAC REM), `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular (form IV) perfect verb ; PRON – 2nd person masculine plural object pronoun ; الفاء استئنافية ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 3:153:11](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A153%3A11%29)
 
 ## Pertanyaan terbuka
 

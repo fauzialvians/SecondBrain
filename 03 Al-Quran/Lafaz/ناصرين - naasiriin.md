@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/بل اتبع الذين - 30-29#Teks ayat|Ar-Rum 30:29]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/وقال إنما اتخذتم - 29-25#Teks ayat|Al-Ankabut 29:25]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/إن تحرص على - 16-37#Teks ayat|An-Nahl 16:37]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/بل الله مولاكم - 3-150#Teks ayat|Ali 'Imran 3:150]]"
 cssclasses:
   - arabic-note
 ---
@@ -63,6 +64,14 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
   - Sumber: [QAC 16:37:14](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A37%3A14%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/بل الله مولاكم - 3-150#Teks ayat|Ali 'Imran 3:150]]
+  - Bentuk ayat: `النَّاصِرِينَ`
+  - Makna pada ayat: penolong
+  - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 3:150:6](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A150%3A6%29)
 
 ## Pertanyaan terbuka
 

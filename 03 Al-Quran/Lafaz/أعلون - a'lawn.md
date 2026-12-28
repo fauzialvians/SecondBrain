@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "yang paling tinggi/unggul"
 occurrences:
   - "[[03 Al-Quran/Ayat/047 Muhammad/فلا تهنوا وتدعوا - 47-35#Teks ayat|Muhammad 47:35]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ولا تهنوا ولا - 3-139#Teks ayat|Ali 'Imran 3:139]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
   - Sumber: [QAC 47:35:7](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A35%3A7%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ولا تهنوا ولا - 3-139#Teks ayat|Ali 'Imran 3:139]]
+  - Bentuk ayat: `الْأَعْلَوْنَ`
+  - Makna pada ayat: lebih tinggi
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 3:139:6](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A139%3A6%29)
 
 ## Pertanyaan terbuka
 

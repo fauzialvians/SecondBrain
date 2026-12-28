@@ -30,6 +30,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ما أصابك من - 4-79#Teks ayat|An-Nisa 4:79]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ويقولون طاعة فإذا - 4-81#Teks ayat|An-Nisa 4:81]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ولله ما في - 4-132#Teks ayat|An-Nisa 4:132]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وابتلوا اليتامى حتى - 4-6#Teks ayat|An-Nisa 4:6]]"
 cssclasses:
   - arabic-note
 ---
@@ -259,6 +260,14 @@ cssclasses:
   - Imbuhan: `وَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الواو استئنافية ; فعل ماض`
   - Sumber: [QAC 4:132:8](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A132%3A8%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وابتلوا اليتامى حتى - 4-6#Teks ayat|An-Nisa 4:6]]
+  - Bentuk ayat: `وَكَفَىٰ`
+  - Makna pada ayat: dan cukuplah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الواو استئنافية ; فعل ماض
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الواو استئنافية ; فعل ماض`
+  - Sumber: [QAC 4:6:35](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A6%3A35%29)
 
 ## Pertanyaan terbuka
 

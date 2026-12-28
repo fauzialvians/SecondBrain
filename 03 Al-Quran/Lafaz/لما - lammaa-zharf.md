@@ -137,6 +137,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/فلما رأى القمر - 6-77#Teks ayat|Al-An'am 6:77]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/فلما رأى الشمس - 6-78#Teks ayat|Al-An'am 6:78]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-77#Teks ayat|An-Nisa 4:77]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/أولما أصابتكم مصيبة - 3-165#Teks ayat|Ali 'Imran 3:165]]"
 cssclasses:
   - arabic-note
 ---
@@ -1273,6 +1274,14 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; T – time adverb ; الفاء استئنافية ; ظرف زمان`
   - Sumber: [QAC 4:77:13](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A77%3A13%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/أولما أصابتكم مصيبة - 3-165#Teks ayat|Ali 'Imran 3:165]]
+  - Bentuk ayat: `أَوَلَمَّا`
+  - Makna pada ayat: dan mengapa ketika
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; T – time adverb ; الهمزة همزة استفهام ; الواو زائدة ; ظرف زمان
+  - Imbuhan: `أَ` (segmen QAC INTG), `وَ` (segmen QAC SUP)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; T – time adverb ; الهمزة همزة استفهام ; الواو زائدة ; ظرف زمان`
+  - Sumber: [QAC 3:165:1](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A165%3A1%29)
 
 ## Pertanyaan terbuka
 

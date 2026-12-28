@@ -16,6 +16,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/والله خلقكم ثم - 16-70#Teks ayat|An-Nahl 16:70]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/ذلك ليعلم أني - 12-52#Teks ayat|Yusuf 12:52]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-94#Teks ayat|Al-Ma'idah 5:94]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/إن يمسسكم قرح - 3-140#Teks ayat|Ali 'Imran 3:140]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/أم حسبتم أن - 3-142#Teks ayat|Ali 'Imran 3:142]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وما أصابكم يوم - 3-166#Teks ayat|Ali 'Imran 3:166]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وليعلم الذين نافقوا - 3-167#Teks ayat|Ali 'Imran 3:167]]"
 cssclasses:
   - arabic-note
 ---
@@ -129,6 +133,38 @@ cssclasses:
   - Imbuhan: `لِ` (segmen QAC PRP)
   - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 3rd person masculine singular imperfect verb, subjunctive mood ; اللام لام التعليل ; فعل مضارع منصوب`
   - Sumber: [QAC 5:94:12](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A94%3A12%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إن يمسسكم قرح - 3-140#Teks ayat|Ali 'Imran 3:140]]
+  - Bentuk ayat: `وَلِيَعْلَمَ`
+  - Makna pada ayat: dan karena hendak mengetahui
+  - Fungsi gramatikal: SUP – prefixed supplemental particle ; PRP – prefixed particle of purpose lām ; V – 3rd person masculine singular imperfect verb, subjunctive mood ; الواو زائدة ; اللام لام التعليل ; فعل مضارع منصوب
+  - Imbuhan: `وَ` (segmen QAC SUP), `لِ` (segmen QAC PRP)
+  - Morfologi QAC: `SUP – prefixed supplemental particle ; PRP – prefixed particle of purpose lām ; V – 3rd person masculine singular imperfect verb, subjunctive mood ; الواو زائدة ; اللام لام التعليل ; فعل مضارع منصوب`
+  - Sumber: [QAC 3:140:14](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A140%3A14%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/أم حسبتم أن - 3-142#Teks ayat|Ali 'Imran 3:142]]
+  - Bentuk ayat: `وَيَعْلَمَ`
+  - Makna pada ayat: dan Dia mengetahui/membuktikan
+  - Fungsi gramatikal: COM – prefixed comitative particle ; V – 3rd person masculine singular imperfect verb, subjunctive mood ; الواو واو المعية ; فعل مضارع منصوب
+  - Imbuhan: `وَ` (segmen QAC COM)
+  - Morfologi QAC: `COM – prefixed comitative particle ; V – 3rd person masculine singular imperfect verb, subjunctive mood ; الواو واو المعية ; فعل مضارع منصوب`
+  - Sumber: [QAC 3:142:12](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A142%3A12%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وما أصابكم يوم - 3-166#Teks ayat|Ali 'Imran 3:166]]
+  - Bentuk ayat: `وَلِيَعْلَمَ`
+  - Makna pada ayat: dan karena Dia hendak mengetahui
+  - Fungsi gramatikal: REM – prefixed resumption particle ; PRP – prefixed particle of purpose lām ; V – 3rd person masculine singular imperfect verb, subjunctive mood ; الواو استئنافية ; اللام لام التعليل ; فعل مضارع منصوب
+  - Imbuhan: `وَ` (segmen QAC REM), `لِ` (segmen QAC PRP)
+  - Morfologi QAC: `REM – prefixed resumption particle ; PRP – prefixed particle of purpose lām ; V – 3rd person masculine singular imperfect verb, subjunctive mood ; الواو استئنافية ; اللام لام التعليل ; فعل مضارع منصوب`
+  - Sumber: [QAC 3:166:8](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A166%3A8%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وليعلم الذين نافقوا - 3-167#Teks ayat|Ali 'Imran 3:167]]
+  - Bentuk ayat: `وَلِيَعْلَمَ`
+  - Makna pada ayat: dan karena (Allah) hendak mengetahui
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRP – prefixed particle of purpose lām ; V – 3rd person masculine singular imperfect verb, subjunctive mood ; الواو عاطفة ; اللام لام التعليل ; فعل مضارع منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `لِ` (segmen QAC PRP)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRP – prefixed particle of purpose lām ; V – 3rd person masculine singular imperfect verb, subjunctive mood ; الواو عاطفة ; اللام لام التعليل ; فعل مضارع منصوب`
+  - Sumber: [QAC 3:167:1](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A167%3A1%29)
 
 ## Pertanyaan terbuka
 

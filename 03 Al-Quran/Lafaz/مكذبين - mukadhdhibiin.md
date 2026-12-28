@@ -24,6 +24,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/فانتقمنا منهم فانظر - 43-25#Teks ayat|Az-Zukhruf 43:25]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ولقد بعثنا في - 16-36#Teks ayat|An-Nahl 16:36]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قل سيروا في - 6-11#Teks ayat|Al-An'am 6:11]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/قد خلت من - 3-137#Teks ayat|Ali 'Imran 3:137]]"
 cssclasses:
   - arabic-note
 ---
@@ -202,6 +203,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural (form II) active participle ; اسم مجرور`
   - Sumber: [QAC 6:11:10](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A11%3A10%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/قد خلت من - 3-137#Teks ayat|Ali 'Imran 3:137]]
+  - Bentuk ayat: `الْمُكَذِّبِينَ`
+  - Makna pada ayat: orang-orang yang mendustakan
+  - Fungsi gramatikal: N – genitive masculine plural (form II) active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural (form II) active participle ; اسم مجرور`
+  - Sumber: [QAC 3:137:13](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A137%3A13%29)
 
 ## Pertanyaan terbuka
 

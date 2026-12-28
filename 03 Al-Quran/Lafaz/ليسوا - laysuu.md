@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "mereka tidak/bukan"
 occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/أولئك الذين آتيناهم - 6-89#Teks ayat|Al-An'am 6:89]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ليسوا سواء من - 3-113#Teks ayat|Ali 'Imran 3:113]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض من اخوات «كان» والواو ضمير متصل في محل رفع اسم «ليس»`
   - Sumber: [QAC 6:89:15](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A89%3A15%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/ليسوا سواء من - 3-113#Teks ayat|Ali 'Imran 3:113]]
+  - Bentuk ayat: `۞ لَيْسُوا`
+  - Makna pada ayat: tidaklah mereka
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض من اخوات «كان» والواو ضمير متصل في محل رفع اسم «ليس»
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض من اخوات «كان» والواو ضمير متصل في محل رفع اسم «ليس»`
+  - Sumber: [QAC 3:113:1](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A113%3A1%29)
 
 ## Pertanyaan terbuka
 

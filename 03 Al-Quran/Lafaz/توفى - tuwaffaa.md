@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "disempurnakan"
 occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/يوم تأتي كل - 16-111#Teks ayat|An-Nahl 16:111]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وما كان لنبي - 3-161#Teks ayat|Ali 'Imran 3:161]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person feminine singular (form II) passive imperfect verb ; الواو عاطفة ; فعل مضارع مبني للمجهول`
   - Sumber: [QAC 16:111:8](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A111%3A8%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وما كان لنبي - 3-161#Teks ayat|Ali 'Imran 3:161]]
+  - Bentuk ayat: `تُوَفَّىٰ`
+  - Makna pada ayat: diberi balasan yang sempurna
+  - Fungsi gramatikal: V – 3rd person feminine singular (form II) passive imperfect verb ; فعل مضارع مبني للمجهول
+  - Morfologi QAC: `V – 3rd person feminine singular (form II) passive imperfect verb ; فعل مضارع مبني للمجهول`
+  - Sumber: [QAC 3:161:14](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A161%3A14%29)
 
 ## Pertanyaan terbuka
 

@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/من جاء بالحسنة - 6-160#Teks ayat|Al-An'am 6:160]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-49#Teks ayat|An-Nisa 4:49]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن يعمل من - 4-124#Teks ayat|An-Nisa 4:124]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وما كان لنبي - 3-161#Teks ayat|Ali 'Imran 3:161]]"
 cssclasses:
   - arabic-note
 ---
@@ -139,6 +140,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural passive imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مبني للمجهول مجزوم والواو ضمير متصل في محل رفع نائب فاعل`
   - Sumber: [QAC 4:124:15](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A124%3A15%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/وما كان لنبي - 3-161#Teks ayat|Ali 'Imran 3:161]]
+  - Bentuk ayat: `يُظْلَمُونَ`
+  - Makna pada ayat: mereka dianiaya
+  - Fungsi gramatikal: V – 3rd person masculine plural passive imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مبني للمجهول مجزوم والواو ضمير متصل في محل رفع نائب فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural passive imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مبني للمجهول مجزوم والواو ضمير متصل في محل رفع نائب فاعل`
+  - Sumber: [QAC 3:161:21](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A161%3A21%29)
 
 ## Pertanyaan terbuka
 

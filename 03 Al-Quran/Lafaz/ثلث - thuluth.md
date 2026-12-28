@@ -6,6 +6,8 @@ part_of_speech: "nomina bilangan pecahan (dapat berfungsi zharf)"
 meaning: "sepertiga"
 occurrences:
   - "[[03 Al-Quran/Ayat/073 Al-Muzzammil/۞ إن ربك يعلم - 73-20#Teks ayat|Al-Muzzammil 73:20]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يوصيكم الله في - 4-11#Teks ayat|An-Nisa 4:11]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ولكم نصف ما - 4-12#Teks ayat|An-Nisa 4:12]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +51,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; T – accusative masculine time adverb ; PRON – 3rd person masculine singular possessive pronoun ; الواو عاطفة ; ظرف زمان منصوب والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 73:20:11](https://corpus.quran.com/wordmorphology.jsp?location=%2873%3A20%3A11%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يوصيكم الله في - 4-11#Teks ayat|An-Nisa 4:11]]
+  - Bentuk ayat: `الثُّلُثُ ۚ`
+  - Makna pada ayat: sepertiga
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 4:11:42](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A11%3A42%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ولكم نصف ما - 4-12#Teks ayat|An-Nisa 4:12]]
+  - Bentuk ayat: `الثُّلُثِ ۚ`
+  - Makna pada ayat: dalam sepertiga
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 4:12:73](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A12%3A73%29)
 
 ## Pertanyaan terbuka
 

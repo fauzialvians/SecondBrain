@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/كي نسبحك كثيرا - 20-33#Teks ayat|Taha 20:33]]"
   - "[[03 Al-Quran/Ayat/020 Taha/إذ تمشي أختك - 20-40#Teks ayat|Taha 20:40]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/والله خلقكم ثم - 16-70#Teks ayat|An-Nahl 16:70]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/إذ تصعدون ولا - 3-153#Teks ayat|Ali 'Imran 3:153]]"
 cssclasses:
   - arabic-note
 ---
@@ -82,6 +83,14 @@ cssclasses:
   - Imbuhan: `لِ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition lām ; SUB – subordinating conjunction ; جار ومجرور`
   - Sumber: [QAC 16:70:11](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A70%3A11%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إذ تصعدون ولا - 3-153#Teks ayat|Ali 'Imran 3:153]]
+  - Bentuk ayat: `لِّكَيْلَا`
+  - Makna pada ayat: agar tidak (Kemenag; gloss Quran.com pada token ini tidak sesuai)
+  - Fungsi gramatikal: P – prefixed preposition lām ; SUB – subordinating conjunction ; جار ومجرور
+  - Imbuhan: `لِّ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; SUB – subordinating conjunction ; جار ومجرور`
+  - Sumber: [QAC 3:153:14](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A153%3A14%29)
 
 ## Pertanyaan terbuka
 

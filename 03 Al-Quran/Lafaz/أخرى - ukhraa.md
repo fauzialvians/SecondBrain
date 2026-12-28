@@ -28,6 +28,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وقالت أولاهم لأخراهم - 7-39#Teks ayat|Al-A'raf 7:39]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قل أي شيء - 6-19#Teks ayat|Al-An'am 6:19]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/وإذا كنت فيهم - 4-102#Teks ayat|An-Nisa 4:102]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/إذ تصعدون ولا - 3-153#Teks ayat|Ali 'Imran 3:153]]"
 cssclasses:
   - arabic-note
 ---
@@ -227,9 +228,18 @@ cssclasses:
   - Morfologi QAC: `ADJ – nominative feminine singular adjective ; صفة مرفوعة`
   - Sumber: [QAC 4:102:20](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A102%3A20%29)
 
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/إذ تصعدون ولا - 3-153#Teks ayat|Ali 'Imran 3:153]]
+  - Bentuk ayat: `أُخْرَاكُمْ`
+  - Makna pada ayat: yang lain di antara kamu
+  - Fungsi gramatikal: N – genitive feminine singular noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive feminine singular noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 3:153:10](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A153%3A10%29)
+
 ## Pertanyaan terbuka
 
-
+- Gloss Quran.com untuk `أُخْرَاكُمْ` (3:153:10) adalah “yang lain di antara kamu”, sedangkan terjemahan Kemenag memakai “belakang”. Perlu dibandingkan dengan rujukan leksikal.
 
 ## Tautan
 

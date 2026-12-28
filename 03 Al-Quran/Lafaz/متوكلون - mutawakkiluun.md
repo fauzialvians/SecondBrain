@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/ولئن سألتهم من - 39-38#Teks ayat|Az-Zumar 39:38]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/وقال يا بني لا - 12-67#Teks ayat|Yusuf 12:67]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وما لنا ألا - 14-12#Teks ayat|Ibrahim 14:12]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/فبما رحمة من - 3-159#Teks ayat|Ali 'Imran 3:159]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine plural (form V) active participle ; اسم مرفوع`
   - Sumber: [QAC 14:12:17](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A12%3A17%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/فبما رحمة من - 3-159#Teks ayat|Ali 'Imran 3:159]]
+  - Bentuk ayat: `الْمُتَوَكِّلِينَ`
+  - Makna pada ayat: orang-orang yang bertawakkal
+  - Fungsi gramatikal: N – accusative masculine plural (form V) active participle ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine plural (form V) active participle ; اسم منصوب`
+  - Sumber: [QAC 3:159:30](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A159%3A30%29)
 
 ## Pertanyaan terbuka
 

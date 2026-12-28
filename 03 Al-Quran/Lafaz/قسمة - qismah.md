@@ -7,6 +7,7 @@ meaning: "pembagian"
 occurrences:
   - "[[03 Al-Quran/Ayat/053 An-Najm/تلك إذا قسمة - 53-22#Teks ayat|An-Najm 53:22]]"
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/ونبئهم أن الماء - 54-28#Teks ayat|Al-Qamar 54:28]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وإذا حضر القسمة - 4-8#Teks ayat|An-Nisa 4:8]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative feminine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 54:28:4](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A28%3A4%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وإذا حضر القسمة - 4-8#Teks ayat|An-Nisa 4:8]]
+  - Bentuk ayat: `الْقِسْمَةَ`
+  - Makna pada ayat: pembagian itu
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 4:8:3](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A8%3A3%29)
 
 ## Pertanyaan terbuka
 

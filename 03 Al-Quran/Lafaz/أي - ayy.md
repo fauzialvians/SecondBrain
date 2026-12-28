@@ -3,7 +3,7 @@ type: quran-lexeme
 lemma: "أَيِّ"
 root: null
 part_of_speech: "nomina/penentu selektif non-tanya (QAC POS N)"
-meaning: "apa saja/mana pun"
+meaning: "apa saja/mana pun; siapa"
 occurrences:
   - "[[03 Al-Quran/Ayat/082 Al-Infitar/في أي صورة - 82-8#Teks ayat|Al-Infitar 82:8]]"
   - "[[03 Al-Quran/Ayat/077 Al-Mursalat/فبأي حديث بعده - 77-50#Teks ayat|Al-Mursalat 77:50]]"
@@ -28,6 +28,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/ثم بعثناهم لنعلم - 18-12#Teks ayat|Al-Kahf 18:12]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قل أي شيء - 6-19#Teks ayat|Al-An'am 6:19]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وكيف أخاف ما - 6-81#Teks ayat|Al-An'am 6:81]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يوصيكم الله في - 4-11#Teks ayat|An-Nisa 4:11]]"
 cssclasses:
   - arabic-note
 ---
@@ -38,7 +39,7 @@ cssclasses:
 > **Lafaz:** أَيّ
 > **Akar:** tidak berlaku (fungsi gramatikal)
 > **Kedudukan:** <span class="pos-isim">nomina/penentu selektif non-tanya (QAC POS N)</span>
-> **Arti ringkas:** apa saja/mana pun
+> **Arti ringkas:** apa saja/mana pun; siapa
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -235,6 +236,15 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; INTG – nominative interrogative noun ; الفاء استئنافية ; اسم استفهام مرفوع`
   - Sumber: [QAC 6:81:16](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A81%3A16%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يوصيكم الله في - 4-11#Teks ayat|An-Nisa 4:11]]
+  - Bentuk ayat: `أَيُّهُمْ`
+  - Makna pada ayat: siapa diantara mereka
+  - Fungsi gramatikal: INTG – nominative interrogative noun ; PRON – 3rd person masculine plural object pronoun ; اسم استفهام مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `INTG – nominative interrogative noun ; PRON – 3rd person masculine plural object pronoun ; اسم استفهام مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 4:11:60](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A11%3A60%29)
 
 ## Pertanyaan terbuka
 

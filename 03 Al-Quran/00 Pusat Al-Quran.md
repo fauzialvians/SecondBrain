@@ -9,6 +9,10 @@
 
 ## Peta
 
+### Juz 4
+
+- [[03 Al-Quran/Surah/003 Ali 'Imran|3 Ali 'Imran]] (ayat 93–200) · [[03 Al-Quran/Surah/004 An-Nisa|4 An-Nisa]] (ayat 1–23)
+
 ### Juz 5
 
 - [[03 Al-Quran/Surah/004 An-Nisa|4 An-Nisa]] (ayat 24–147)

@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "disembunyikan"
 occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/يعلم خائنة الأعين - 40-19#Teks ayat|Ghafir 40:19]]"
+  - "[[03 Al-Quran/Ayat/003 Ali 'Imran/يا أيها الذين آمنوا - 3-118#Teks ayat|Ali 'Imran 3:118]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person feminine singular (form IV) imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person feminine singular (form IV) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 40:19:5](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A19%3A5%29)
+
+- [[03 Al-Quran/Ayat/003 Ali 'Imran/يا أيها الذين آمنوا - 3-118#Teks ayat|Ali 'Imran 3:118]]
+  - Bentuk ayat: `تُخْفِي`
+  - Makna pada ayat: disembunyikan
+  - Fungsi gramatikal: V – 3rd person feminine singular (form IV) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person feminine singular (form IV) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 3:118:21](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A118%3A21%29)
 
 ## Pertanyaan terbuka
 
