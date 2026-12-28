@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/وإذا مس الإنسان - 39-8#Teks ayat|Az-Zumar 39:8]]"
   - "[[03 Al-Quran/Ayat/034 Saba/وقال الذين استضعفوا - 34-33#Teks ayat|Saba 34:33]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وجعلوا لله أندادا - 14-30#Teks ayat|Ibrahim 14:30]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومن الناس من - 2-165#Teks ayat|Al-Baqarah 2:165]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +69,13 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine plural indefinite noun ; اسم منصوب`
   - Sumber: [QAC 14:30:3](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A30%3A3%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومن الناس من - 2-165#Teks ayat|Al-Baqarah 2:165]]
+  - Bentuk ayat: `أَندَادًا`
+  - Makna pada ayat: sekutu-sekutu/tandingan
+  - Fungsi gramatikal: N – accusative masculine plural indefinite noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 2:165:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A165%3A8%29)
 ## Pertanyaan terbuka
 
 ## Tautan

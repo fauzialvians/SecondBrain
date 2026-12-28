@@ -20,6 +20,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وأنزلنا إليك الكتاب - 5-48#Teks ayat|Al-Ma'idah 5:48]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وأن احكم بينهم - 5-49#Teks ayat|Al-Ma'idah 5:49]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قل يا أهل الكتاب - 5-77#Teks ayat|Al-Ma'idah 5:77]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولئن أتيت الذين - 2-145#Teks ayat|Al-Baqarah 2:145]"
 cssclasses:
   - arabic-note
 ---
@@ -177,6 +178,14 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
   - Sumber: [QAC 5:77:12](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A77%3A12%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولئن أتيت الذين - 2-145#Teks ayat|Al-Baqarah 2:145]]
+  - Bentuk ayat: `أَهْوَاءَهُم`
+  - Makna pada ayat: keinginan mereka
+  - Fungsi gramatikal: N – accusative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُم` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:145:22](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A145%3A22%29)
 ## Pertanyaan terbuka
 
 ## Tautan

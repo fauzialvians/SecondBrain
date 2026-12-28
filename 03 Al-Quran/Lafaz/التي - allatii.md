@@ -64,6 +64,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا قوم ادخلوا الأرض - 5-21#Teks ayat|Al-Ma'idah 5:21]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/واتقوا النار التي - 3-131#Teks ayat|Ali 'Imran 3:131]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ولا تؤتوا السفهاء - 4-5#Teks ayat|An-Nisa 4:5]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/سيقول السفهاء من - 2-142#Teks ayat|Al-Baqarah 2:142]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وكذلك جعلناكم أمة - 2-143#Teks ayat|Al-Baqarah 2:143]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن في خلق السماوات - 2-164#Teks ayat|Al-Baqarah 2:164]"
 cssclasses:
   - arabic-note
 ---
@@ -530,6 +533,27 @@ cssclasses:
   - Morfologi QAC: `REL – feminine singular relative pronoun ; اسم موصول`
   - Sumber: [QAC 4:5:5](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A5%3A5%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/سيقول السفهاء من - 2-142#Teks ayat|Al-Baqarah 2:142]]
+  - Bentuk ayat: `الَّتِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – feminine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – feminine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 2:142:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A142%3A9%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وكذلك جعلناكم أمة - 2-143#Teks ayat|Al-Baqarah 2:143]]
+  - Bentuk ayat: `الَّتِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – feminine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – feminine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 2:143:16](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A143%3A16%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إن في خلق السماوات - 2-164#Teks ayat|Al-Baqarah 2:164]]
+  - Bentuk ayat: `الَّتِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – feminine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – feminine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 2:164:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A164%3A10%29)
 ## Pertanyaan terbuka
 
 ## Tautan

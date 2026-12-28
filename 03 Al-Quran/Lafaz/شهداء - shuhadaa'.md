@@ -20,6 +20,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/قل يا أهل الكتاب - 3-99#Teks ayat|Ali 'Imran 3:99]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/إن يمسسكم قرح - 3-140#Teks ayat|Ali 'Imran 3:140]]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-282#Teks ayat|Al-Baqarah 2:282]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وكذلك جعلناكم أمة - 2-143#Teks ayat|Al-Baqarah 2:143]"
 cssclasses:
   - arabic-note
 ---
@@ -173,6 +174,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
   - Sumber: [QAC 2:282:74](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A282%3A74%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وكذلك جعلناكم أمة - 2-143#Teks ayat|Al-Baqarah 2:143]]
+  - Bentuk ayat: `شُهَدَاءَ`
+  - Makna pada ayat: saksi-saksi
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 2:143:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A143%3A6%29)
 ## Pertanyaan terbuka
 
 ## Tautan

@@ -73,6 +73,9 @@ occurrences:
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/لا يكلف الله - 2-286#Teks ayat|Al-Baqarah 2:286]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/ربنا لا تزغ - 3-8#Teks ayat|Ali 'Imran 3:8]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/الذين يقولون ربنا - 3-16#Teks ayat|Ali 'Imran 3:16]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقال الذين اتبعوا - 2-167#Teks ayat|Al-Baqarah 2:167]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تر إلى - 2-246#Teks ayat|Al-Baqarah 2:246]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فلما فصل طالوت - 2-249#Teks ayat|Al-Baqarah 2:249]"
 cssclasses:
   - arabic-note
 ---
@@ -685,6 +688,38 @@ cssclasses:
   - Imbuhan: `لَ` (huruf taqlīd prefiks)
   - Morfologi QAC: `P – prefixed preposition lām ; PRON – 1st person plural personal pronoun ; جار ومجرور`
   - Sumber: [QAC 3:16:7](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A16%3A7%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقال الذين اتبعوا - 2-167#Teks ayat|Al-Baqarah 2:167]]
+  - Bentuk ayat: `لَنَا`
+  - Makna pada ayat: bagi kami
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 1st person plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf taqlīd prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 1st person plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:167:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A167%3A6%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تر إلى - 2-246#Teks ayat|Al-Baqarah 2:246]]
+  - Bentuk ayat: `لَنَا`
+  - Makna pada ayat: untuk kami
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 1st person plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf taqlīd prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 1st person plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:246:16](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A246%3A16%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تر إلى - 2-246#Teks ayat|Al-Baqarah 2:246]]
+  - Bentuk ayat: `لَنَا`
+  - Makna pada ayat: bagi kami
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 1st person plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf taqlīd prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 1st person plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:246:33](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A246%3A33%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فلما فصل طالوت - 2-249#Teks ayat|Al-Baqarah 2:249]]
+  - Bentuk ayat: `لَنَا`
+  - Makna pada ayat: bagi kami
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 1st person plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf taqlīd prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 1st person plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:249:39](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A249%3A39%29)
 ## Pertanyaan terbuka
 
 ## Tautan

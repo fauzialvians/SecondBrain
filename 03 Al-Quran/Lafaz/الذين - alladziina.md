@@ -858,6 +858,39 @@ occurrences:
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/إلا الذين تابوا - 3-89#Teks ayat|Ali 'Imran 3:89]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين كفروا - 3-90#Teks ayat|Ali 'Imran 3:90]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين كفروا - 3-91#Teks ayat|Ali 'Imran 3:91]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وكذلك جعلناكم أمة - 2-143#Teks ayat|Al-Baqarah 2:143]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قد نرى تقلب - 2-144#Teks ayat|Al-Baqarah 2:144]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولئن أتيت الذين - 2-145#Teks ayat|Al-Baqarah 2:145]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الذين آتيناهم الكتاب - 2-146#Teks ayat|Al-Baqarah 2:146]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومن حيث خرجت - 2-150#Teks ayat|Al-Baqarah 2:150]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-153#Teks ayat|Al-Baqarah 2:153]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الذين إذا أصابتهم - 2-156#Teks ayat|Al-Baqarah 2:156]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين يكتمون - 2-159#Teks ayat|Al-Baqarah 2:159]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إلا الذين تابوا - 2-160#Teks ayat|Al-Baqarah 2:160]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين كفروا - 2-161#Teks ayat|Al-Baqarah 2:161]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومن الناس من - 2-165#Teks ayat|Al-Baqarah 2:165]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إذ تبرأ الذين - 2-166#Teks ayat|Al-Baqarah 2:166]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقال الذين اتبعوا - 2-167#Teks ayat|Al-Baqarah 2:167]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومثل الذين كفروا - 2-171#Teks ayat|Al-Baqarah 2:171]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-172#Teks ayat|Al-Baqarah 2:172]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين يكتمون - 2-174#Teks ayat|Al-Baqarah 2:174]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أولئك الذين اشتروا - 2-175#Teks ayat|Al-Baqarah 2:175]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ذلك بأن الله - 2-176#Teks ayat|Al-Baqarah 2:176]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ليس البر أن - 2-177#Teks ayat|Al-Baqarah 2:177]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-178#Teks ayat|Al-Baqarah 2:178]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فمن بدله بعد ما - 2-181#Teks ayat|Al-Baqarah 2:181]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-183#Teks ayat|Al-Baqarah 2:183]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أياما معدودات فمن - 2-184#Teks ayat|Al-Baqarah 2:184]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقاتلوا في سبيل - 2-190#Teks ayat|Al-Baqarah 2:190]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-208#Teks ayat|Al-Baqarah 2:208]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/زين للذين كفروا - 2-212#Teks ayat|Al-Baqarah 2:212]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/كان الناس أمة - 2-213#Teks ayat|Al-Baqarah 2:213]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أم حسبتم أن - 2-214#Teks ayat|Al-Baqarah 2:214]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين آمنوا - 2-218#Teks ayat|Al-Baqarah 2:218]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/والذين يتوفون منكم - 2-234#Teks ayat|Al-Baqarah 2:234]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/والذين يتوفون منكم - 2-240#Teks ayat|Al-Baqarah 2:240]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تر إلى - 2-243#Teks ayat|Al-Baqarah 2:243]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فلما فصل طالوت - 2-249#Teks ayat|Al-Baqarah 2:249]"
 cssclasses:
   - arabic-note
 ---
@@ -8040,6 +8073,300 @@ cssclasses:
   - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
   - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
   - Sumber: [QAC 3:91:2](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A91%3A2%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وكذلك جعلناكم أمة - 2-143#Teks ayat|Al-Baqarah 2:143]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 2:143:33](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A143%3A33%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قد نرى تقلب - 2-144#Teks ayat|Al-Baqarah 2:144]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 2:144:22](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A144%3A22%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولئن أتيت الذين - 2-145#Teks ayat|Al-Baqarah 2:145]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 2:145:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A145%3A3%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الذين آتيناهم الكتاب - 2-146#Teks ayat|Al-Baqarah 2:146]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 2:146:1](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A146%3A1%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومن حيث خرجت - 2-150#Teks ayat|Al-Baqarah 2:150]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 2:150:21](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A150%3A21%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-153#Teks ayat|Al-Baqarah 2:153]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 2:153:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A153%3A2%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الذين إذا أصابتهم - 2-156#Teks ayat|Al-Baqarah 2:156]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 2:156:1](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A156%3A1%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين يكتمون - 2-159#Teks ayat|Al-Baqarah 2:159]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 2:159:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A159%3A2%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إلا الذين تابوا - 2-160#Teks ayat|Al-Baqarah 2:160]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 2:160:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A160%3A2%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين كفروا - 2-161#Teks ayat|Al-Baqarah 2:161]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 2:161:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A161%3A2%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومن الناس من - 2-165#Teks ayat|Al-Baqarah 2:165]]
+  - Bentuk ayat: `وَالَّذِينَ`
+  - Makna pada ayat: dan orang-orang yang
+  - Fungsi gramatikal: REM – prefixed resumption particle ; REL – masculine plural relative pronoun ; الواو استئنافية ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; REL – masculine plural relative pronoun ; الواو استئنافية ; اسم موصول`
+  - Sumber: [QAC 2:165:12](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A165%3A12%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومن الناس من - 2-165#Teks ayat|Al-Baqarah 2:165]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 2:165:19](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A165%3A19%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إذ تبرأ الذين - 2-166#Teks ayat|Al-Baqarah 2:166]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 2:166:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A166%3A3%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إذ تبرأ الذين - 2-166#Teks ayat|Al-Baqarah 2:166]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 2:166:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A166%3A6%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقال الذين اتبعوا - 2-167#Teks ayat|Al-Baqarah 2:167]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 2:167:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A167%3A2%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومثل الذين كفروا - 2-171#Teks ayat|Al-Baqarah 2:171]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 2:171:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A171%3A2%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-172#Teks ayat|Al-Baqarah 2:172]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 2:172:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A172%3A2%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين يكتمون - 2-174#Teks ayat|Al-Baqarah 2:174]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 2:174:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A174%3A2%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أولئك الذين اشتروا - 2-175#Teks ayat|Al-Baqarah 2:175]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 2:175:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A175%3A2%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ذلك بأن الله - 2-176#Teks ayat|Al-Baqarah 2:176]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 2:176:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A176%3A8%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ليس البر أن - 2-177#Teks ayat|Al-Baqarah 2:177]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 2:177:47](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A177%3A47%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-178#Teks ayat|Al-Baqarah 2:178]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 2:178:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A178%3A2%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فمن بدله بعد ما - 2-181#Teks ayat|Al-Baqarah 2:181]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: atas
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 2:181:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A181%3A8%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-183#Teks ayat|Al-Baqarah 2:183]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 2:183:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A183%3A2%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-183#Teks ayat|Al-Baqarah 2:183]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 2:183:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A183%3A10%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أياما معدودات فمن - 2-184#Teks ayat|Al-Baqarah 2:184]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 2:184:15](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A184%3A15%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقاتلوا في سبيل - 2-190#Teks ayat|Al-Baqarah 2:190]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 2:190:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A190%3A5%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-208#Teks ayat|Al-Baqarah 2:208]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 2:208:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A208%3A2%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/زين للذين كفروا - 2-212#Teks ayat|Al-Baqarah 2:212]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 2:212:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A212%3A8%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/زين للذين كفروا - 2-212#Teks ayat|Al-Baqarah 2:212]]
+  - Bentuk ayat: `وَالَّذِينَ`
+  - Makna pada ayat: dan orang-orang yang
+  - Fungsi gramatikal: REM – prefixed resumption particle ; REL – masculine plural relative pronoun ; الواو استئنافية ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; REL – masculine plural relative pronoun ; الواو استئنافية ; اسم موصول`
+  - Sumber: [QAC 2:212:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A212%3A10%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/كان الناس أمة - 2-213#Teks ayat|Al-Baqarah 2:213]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 2:213:24](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A213%3A24%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/كان الناس أمة - 2-213#Teks ayat|Al-Baqarah 2:213]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 2:213:35](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A213%3A35%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أم حسبتم أن - 2-214#Teks ayat|Al-Baqarah 2:214]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 2:214:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A214%3A9%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أم حسبتم أن - 2-214#Teks ayat|Al-Baqarah 2:214]]
+  - Bentuk ayat: `وَالَّذِينَ`
+  - Makna pada ayat: dan orang-orang yang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – masculine plural relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – masculine plural relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 2:214:20](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A214%3A20%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين آمنوا - 2-218#Teks ayat|Al-Baqarah 2:218]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 2:218:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A218%3A2%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين آمنوا - 2-218#Teks ayat|Al-Baqarah 2:218]]
+  - Bentuk ayat: `وَالَّذِينَ`
+  - Makna pada ayat: dan orang-orang yang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – masculine plural relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – masculine plural relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 2:218:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A218%3A4%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/والذين يتوفون منكم - 2-234#Teks ayat|Al-Baqarah 2:234]]
+  - Bentuk ayat: `وَالَّذِينَ`
+  - Makna pada ayat: dan orang-orang yang
+  - Fungsi gramatikal: REM – prefixed resumption particle ; REL – masculine plural relative pronoun ; الواو استئنافية ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; REL – masculine plural relative pronoun ; الواو استئنافية ; اسم موصول`
+  - Sumber: [QAC 2:234:1](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A234%3A1%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/والذين يتوفون منكم - 2-240#Teks ayat|Al-Baqarah 2:240]]
+  - Bentuk ayat: `وَالَّذِينَ`
+  - Makna pada ayat: dan orang-orang yang
+  - Fungsi gramatikal: REM – prefixed resumption particle ; REL – masculine plural relative pronoun ; الواو استئنافية ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; REL – masculine plural relative pronoun ; الواو استئنافية ; اسم موصول`
+  - Sumber: [QAC 2:240:1](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A240%3A1%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تر إلى - 2-243#Teks ayat|Al-Baqarah 2:243]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 2:243:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A243%3A4%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فلما فصل طالوت - 2-249#Teks ayat|Al-Baqarah 2:249]]
+  - Bentuk ayat: `وَالَّذِينَ`
+  - Makna pada ayat: dan orang-orang yang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – masculine plural relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – masculine plural relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 2:249:33](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A249%3A33%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فلما فصل طالوت - 2-249#Teks ayat|Al-Baqarah 2:249]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 2:249:44](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A249%3A44%29)
 ## Pertanyaan terbuka
 
 ## Tautan

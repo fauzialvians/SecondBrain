@@ -270,6 +270,14 @@ occurrences:
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين يكفرون - 3-21#Teks ayat|Ali 'Imran 3:21]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/ذلك نتلوه عليك - 3-58#Teks ayat|Ali 'Imran 3:58]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/يا أهل الكتاب لم - 3-70#Teks ayat|Ali 'Imran 3:70]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/كما أرسلنا فيكم - 2-151#Teks ayat|Al-Baqarah 2:151]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن في خلق السماوات - 2-164#Teks ayat|Al-Baqarah 2:164]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أحل لكم ليلة - 2-187#Teks ayat|Al-Baqarah 2:187]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يسألونك عن الخمر - 2-219#Teks ayat|Al-Baqarah 2:219]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولا تنكحوا المشركات - 2-221#Teks ayat|Al-Baqarah 2:221]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا طلقتم النساء - 2-231#Teks ayat|Al-Baqarah 2:231]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/كذلك يبين الله - 2-242#Teks ayat|Al-Baqarah 2:242]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/تلك آيات الله - 2-252#Teks ayat|Al-Baqarah 2:252]"
 cssclasses:
   - arabic-note
 ---
@@ -2669,6 +2677,67 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine plural noun ; جار ومجرور`
   - Sumber: [QAC 3:70:5](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A70%3A5%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/كما أرسلنا فيكم - 2-151#Teks ayat|Al-Baqarah 2:151]]
+  - Bentuk ayat: `آيَاتِنَا`
+  - Makna pada ayat: ayat-ayat Kami
+  - Fungsi gramatikal: N – accusative feminine plural noun ; PRON – 1st person plural possessive pronoun ; اسم منصوب و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – accusative feminine plural noun ; PRON – 1st person plural possessive pronoun ; اسم منصوب و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:151:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A151%3A8%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إن في خلق السماوات - 2-164#Teks ayat|Al-Baqarah 2:164]]
+  - Bentuk ayat: `لَآيَاتٍ`
+  - Makna pada ayat: sungguh tanda-tanda
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – accusative feminine plural indefinite noun ; اللام لام التوكيد ; اسم منصوب
+  - Imbuhan: `لَ` (huruf taqlīd prefiks)
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – accusative feminine plural indefinite noun ; اللام لام التوكيد ; اسم منصوب`
+  - Sumber: [QAC 2:164:41](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A164%3A41%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أحل لكم ليلة - 2-187#Teks ayat|Al-Baqarah 2:187]]
+  - Bentuk ayat: `آيَاتِهِ`
+  - Makna pada ayat: ayat-ayatNya
+  - Fungsi gramatikal: N – accusative feminine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – accusative feminine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:187:62](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A187%3A62%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يسألونك عن الخمر - 2-219#Teks ayat|Al-Baqarah 2:219]]
+  - Bentuk ayat: `الْآيَاتِ`
+  - Makna pada ayat: ayat-ayat
+  - Fungsi gramatikal: N – accusative feminine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine plural noun ; اسم منصوب`
+  - Sumber: [QAC 2:219:24](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A219%3A24%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولا تنكحوا المشركات - 2-221#Teks ayat|Al-Baqarah 2:221]]
+  - Bentuk ayat: `آيَاتِهِ`
+  - Makna pada ayat: ayat-ayatNya
+  - Fungsi gramatikal: N – accusative feminine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – accusative feminine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:221:36](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A221%3A36%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا طلقتم النساء - 2-231#Teks ayat|Al-Baqarah 2:231]]
+  - Bentuk ayat: `آيَاتِ`
+  - Makna pada ayat: ayat-ayat
+  - Fungsi gramatikal: N – accusative feminine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine plural noun ; اسم منصوب`
+  - Sumber: [QAC 2:231:23](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A231%3A23%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/كذلك يبين الله - 2-242#Teks ayat|Al-Baqarah 2:242]]
+  - Bentuk ayat: `آيَاتِهِ`
+  - Makna pada ayat: ayat-ayatNya
+  - Fungsi gramatikal: N – accusative feminine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – accusative feminine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:242:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A242%3A5%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/تلك آيات الله - 2-252#Teks ayat|Al-Baqarah 2:252]]
+  - Bentuk ayat: `آيَاتُ`
+  - Makna pada ayat: ayat-ayat
+  - Fungsi gramatikal: N – nominative feminine plural noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 2:252:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A252%3A2%29)
 ## Pertanyaan terbuka
 
 ## Tautan

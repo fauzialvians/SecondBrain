@@ -23,6 +23,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن يقتل مؤمنا - 4-93#Teks ayat|An-Nisa 4:93]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-94#Teks ayat|An-Nisa 4:94]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن يعمل من - 4-124#Teks ayat|An-Nisa 4:124]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولا تنكحوا المشركات - 2-221#Teks ayat|Al-Baqarah 2:221]"
 cssclasses:
   - arabic-note
 ---
@@ -222,6 +223,13 @@ cssclasses:
   - Morfologi QAC: `N – nominative masculine indefinite (form IV) active participle ; اسم مرفوع`
   - Sumber: [QAC 4:124:10](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A124%3A10%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولا تنكحوا المشركات - 2-221#Teks ayat|Al-Baqarah 2:221]]
+  - Bentuk ayat: `مُّؤْمِنٌ`
+  - Makna pada ayat: beriman
+  - Fungsi gramatikal: ADJ – nominative masculine indefinite (form IV) active participle ; صفة مرفوعة
+  - Morfologi QAC: `ADJ – nominative masculine indefinite (form IV) active participle ; صفة مرفوعة`
+  - Sumber: [QAC 2:221:19](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A221%3A19%29)
 ## Pertanyaan terbuka
 
 

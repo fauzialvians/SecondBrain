@@ -30,6 +30,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وما قدروا الله - 6-91#Teks ayat|Al-An'am 6:91]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يوصيكم الله في - 4-11#Teks ayat|An-Nisa 4:11]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ولا تنكحوا ما - 4-22#Teks ayat|An-Nisa 4:22]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا قيل لهم - 2-170#Teks ayat|Al-Baqarah 2:170]"
 cssclasses:
   - arabic-note
 ---
@@ -283,6 +284,14 @@ cssclasses:
   - Morfologi QAC: `N – nominative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 4:22:5](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A22%3A5%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا قيل لهم - 2-170#Teks ayat|Al-Baqarah 2:170]]
+  - Bentuk ayat: `آبَاؤُهُمْ`
+  - Makna pada ayat: bapak-bapak mereka
+  - Fungsi gramatikal: N – nominative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – nominative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:170:17](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A170%3A17%29)
 ## Pertanyaan terbuka
 
 ## Tautan

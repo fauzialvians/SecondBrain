@@ -28,6 +28,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/فلولا إذ جاءهم - 6-43#Teks ayat|Al-An'am 6:43]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قل هو القادر - 6-65#Teks ayat|Al-An'am 6:65]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/فقاتل في سبيل - 4-84#Teks ayat|An-Nisa 4:84]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ليس البر أن - 2-177#Teks ayat|Al-Baqarah 2:177]"
 cssclasses:
   - arabic-note
 ---
@@ -259,6 +260,13 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 4:84:20](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A84%3A20%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ليس البر أن - 2-177#Teks ayat|Al-Baqarah 2:177]]
+  - Bentuk ayat: `الْبَأْسِ ۗ`
+  - Makna pada ayat: perang
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 2:177:45](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A177%3A45%29)
 ## Pertanyaan terbuka
 
 ## Tautan

@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "lipat ganda"
 occurrences:
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/يا أيها الذين آمنوا - 3-130#Teks ayat|Ali 'Imran 3:130]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/من ذا الذي - 2-245#Teks ayat|Al-Baqarah 2:245]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,13 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine plural indefinite noun ; اسم منصوب`
   - Sumber: [QAC 3:130:7](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A130%3A7%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/من ذا الذي - 2-245#Teks ayat|Al-Baqarah 2:245]]
+  - Bentuk ayat: `أَضْعَافًا`
+  - Makna pada ayat: lipat ganda
+  - Fungsi gramatikal: N – accusative masculine plural indefinite noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 2:245:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A245%3A10%29)
 ## Pertanyaan terbuka
 
 ## Tautan

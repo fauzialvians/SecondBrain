@@ -7,6 +7,7 @@ meaning: "dua masa/hari"
 occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/قل أئنكم لتكفرون - 41-9#Teks ayat|Fussilat 41:9]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/فقضاهن سبع سماوات - 41-12#Teks ayat|Fussilat 41:12]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/واذكروا الله في - 2-203#Teks ayat|Al-Baqarah 2:203]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,13 @@ cssclasses:
   - Morfologi QAC: `N – genitive masculine dual noun ; اسم مجرور`
   - Sumber: [QAC 41:12:5](https://corpus.quran.com/wordmorphology.jsp?location=%2841%3A12%3A5%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/واذكروا الله في - 2-203#Teks ayat|Al-Baqarah 2:203]]
+  - Bentuk ayat: `يَوْمَيْنِ`
+  - Makna pada ayat: dua hari
+  - Fungsi gramatikal: N – genitive masculine dual noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine dual noun ; اسم مجرور`
+  - Sumber: [QAC 2:203:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A203%3A9%29)
 ## Pertanyaan terbuka
 
 ## Tautan

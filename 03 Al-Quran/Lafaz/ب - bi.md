@@ -24,6 +24,17 @@ occurrences:
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/وإذ أخذ الله - 3-81#Teks ayat|Ali 'Imran 3:81]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين كفروا - 3-91#Teks ayat|Ali 'Imran 3:91]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/لن تنالوا البر - 3-92#Teks ayat|Ali 'Imran 3:92]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن في خلق السماوات - 2-164#Teks ayat|Al-Baqarah 2:164]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إنما حرم عليكم - 2-173#Teks ayat|Al-Baqarah 2:173]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين يكتمون - 2-174#Teks ayat|Al-Baqarah 2:174]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولا تأكلوا أموالكم - 2-188#Teks ayat|Al-Baqarah 2:188]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وأتموا الحج والعمرة - 2-196#Teks ayat|Al-Baqarah 2:196]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يسألونك ماذا ينفقون - 2-215#Teks ayat|Al-Baqarah 2:215]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يسألونك عن الشهر - 2-217#Teks ayat|Al-Baqarah 2:217]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الطلاق مرتان فإمساك - 2-229#Teks ayat|Al-Baqarah 2:229]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا طلقتم النساء - 2-231#Teks ayat|Al-Baqarah 2:231]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا طلقتم النساء - 2-232#Teks ayat|Al-Baqarah 2:232]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولا جناح عليكم - 2-235#Teks ayat|Al-Baqarah 2:235]"
 cssclasses:
   - arabic-note
 ---
@@ -212,6 +223,94 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
   - Sumber: [QAC 3:92:14](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A92%3A14%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إن في خلق السماوات - 2-164#Teks ayat|Al-Baqarah 2:164]]
+  - Bentuk ayat: `بِهِ`
+  - Makna pada ayat: dengannya
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:164:25](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A164%3A25%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إنما حرم عليكم - 2-173#Teks ayat|Al-Baqarah 2:173]]
+  - Bentuk ayat: `بِهِ`
+  - Makna pada ayat: dengannya
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:173:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A173%3A10%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين يكتمون - 2-174#Teks ayat|Al-Baqarah 2:174]]
+  - Bentuk ayat: `بِهِ`
+  - Makna pada ayat: dengannya
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:174:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A174%3A10%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولا تأكلوا أموالكم - 2-188#Teks ayat|Al-Baqarah 2:188]]
+  - Bentuk ayat: `بِهَا`
+  - Makna pada ayat: dengannya (harta)
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person feminine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person feminine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:188:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A188%3A7%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وأتموا الحج والعمرة - 2-196#Teks ayat|Al-Baqarah 2:196]]
+  - Bentuk ayat: `بِهِ`
+  - Makna pada ayat: dengannya/padanya
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:196:23](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A196%3A23%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يسألونك ماذا ينفقون - 2-215#Teks ayat|Al-Baqarah 2:215]]
+  - Bentuk ayat: `بِهِ`
+  - Makna pada ayat: dengannya
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:215:21](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A215%3A21%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يسألونك عن الشهر - 2-217#Teks ayat|Al-Baqarah 2:217]]
+  - Bentuk ayat: `بِهِ`
+  - Makna pada ayat: kepadaNya
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:217:16](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A217%3A16%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الطلاق مرتان فإمساك - 2-229#Teks ayat|Al-Baqarah 2:229]]
+  - Bentuk ayat: `بِهِ ۗ`
+  - Makna pada ayat: dengannya
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:229:34](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A229%3A34%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا طلقتم النساء - 2-231#Teks ayat|Al-Baqarah 2:231]]
+  - Bentuk ayat: `بِهِ ۚ`
+  - Makna pada ayat: dengannya
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:231:37](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A231%3A37%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا طلقتم النساء - 2-232#Teks ayat|Al-Baqarah 2:232]]
+  - Bentuk ayat: `بِهِ`
+  - Makna pada ayat: dengannya
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:232:17](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A232%3A17%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولا جناح عليكم - 2-235#Teks ayat|Al-Baqarah 2:235]]
+  - Bentuk ayat: `بِهِ`
+  - Makna pada ayat: dengannya
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:235:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A235%3A6%29)
 ## Pertanyaan terbuka
 
 ## Tautan

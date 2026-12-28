@@ -20,6 +20,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن يعمل من - 4-124#Teks ayat|An-Nisa 4:124]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/فاستجاب لهم ربهم - 3-195#Teks ayat|Ali 'Imran 3:195]]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/فلما وضعتها قالت - 3-36#Teks ayat|Ali 'Imran 3:36]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-178#Teks ayat|Al-Baqarah 2:178]"
 cssclasses:
   - arabic-note
 ---
@@ -168,6 +169,22 @@ cssclasses:
   - Imbuhan: `كَ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition ka ; N – genitive feminine noun ; جار ومجرور`
   - Sumber: [QAC 3:36:14](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A36%3A14%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-178#Teks ayat|Al-Baqarah 2:178]]
+  - Bentuk ayat: `وَالْأُنثَىٰ`
+  - Makna pada ayat: dan wanita
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative feminine noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative feminine noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 2:178:13](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A178%3A13%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-178#Teks ayat|Al-Baqarah 2:178]]
+  - Bentuk ayat: `بِالْأُنثَىٰ ۚ`
+  - Makna pada ayat: dengan wanita
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine noun ; جار ومجرور`
+  - Sumber: [QAC 2:178:14](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A178%3A14%29)
 ## Pertanyaan terbuka
 
 ## Tautan

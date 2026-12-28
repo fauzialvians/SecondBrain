@@ -484,6 +484,24 @@ occurrences:
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/يختص برحمته من - 3-74#Teks ayat|Ali 'Imran 3:74]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/ومن أهل الكتاب - 3-75#Teks ayat|Ali 'Imran 3:75]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/أفغير دين الله - 3-83#Teks ayat|Ali 'Imran 3:83]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/سيقول السفهاء من - 2-142#Teks ayat|Al-Baqarah 2:142]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وكذلك جعلناكم أمة - 2-143#Teks ayat|Al-Baqarah 2:143]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولا تقولوا لمن - 2-154#Teks ayat|Al-Baqarah 2:154]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومن الناس من - 2-165#Teks ayat|Al-Baqarah 2:165]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ليس البر أن - 2-177#Teks ayat|Al-Baqarah 2:177]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يسألونك عن الأهلة - 2-189#Teks ayat|Al-Baqarah 2:189]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وأتموا الحج والعمرة - 2-196#Teks ayat|Al-Baqarah 2:196]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فإذا قضيتم مناسككم - 2-200#Teks ayat|Al-Baqarah 2:200]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومنهم من يقول - 2-201#Teks ayat|Al-Baqarah 2:201]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/واذكروا الله في - 2-203#Teks ayat|Al-Baqarah 2:203]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومن الناس من - 2-204#Teks ayat|Al-Baqarah 2:204]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومن الناس من - 2-207#Teks ayat|Al-Baqarah 2:207]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/زين للذين كفروا - 2-212#Teks ayat|Al-Baqarah 2:212]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/كان الناس أمة - 2-213#Teks ayat|Al-Baqarah 2:213]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا طلقتم النساء - 2-232#Teks ayat|Al-Baqarah 2:232]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/والوالدات يرضعن أولادهن - 2-233#Teks ayat|Al-Baqarah 2:233]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقال لهم نبيهم - 2-247#Teks ayat|Al-Baqarah 2:247]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فلما فصل طالوت - 2-249#Teks ayat|Al-Baqarah 2:249]"
 cssclasses:
   - arabic-note
 ---
@@ -4844,6 +4862,136 @@ cssclasses:
   - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
   - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
   - Sumber: [QAC 3:83:7](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A83%3A7%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/سيقول السفهاء من - 2-142#Teks ayat|Al-Baqarah 2:142]]
+  - Bentuk ayat: `مَن`
+  - Makna pada ayat: orang/siapa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 2:142:17](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A142%3A17%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وكذلك جعلناكم أمة - 2-143#Teks ayat|Al-Baqarah 2:143]]
+  - Bentuk ayat: `مَن`
+  - Makna pada ayat: orang/siapa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 2:143:21](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A143%3A21%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولا تقولوا لمن - 2-154#Teks ayat|Al-Baqarah 2:154]]
+  - Bentuk ayat: `لِمَن`
+  - Makna pada ayat: bagi/terhadap orang
+  - Fungsi gramatikal: P – prefixed preposition lām ; REL – relative pronoun ; جار ومجرور
+  - Imbuhan: `لِ` (imbuhan prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; REL – relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:154:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A154%3A3%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومن الناس من - 2-165#Teks ayat|Al-Baqarah 2:165]]
+  - Bentuk ayat: `مَن`
+  - Makna pada ayat: orang
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 2:165:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A165%3A3%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ليس البر أن - 2-177#Teks ayat|Al-Baqarah 2:177]]
+  - Bentuk ayat: `مَنْ`
+  - Makna pada ayat: orang
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 2:177:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A177%3A11%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يسألونك عن الأهلة - 2-189#Teks ayat|Al-Baqarah 2:189]]
+  - Bentuk ayat: `مَنِ`
+  - Makna pada ayat: siapa/orang
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 2:189:18](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A189%3A18%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وأتموا الحج والعمرة - 2-196#Teks ayat|Al-Baqarah 2:196]]
+  - Bentuk ayat: `لِمَن`
+  - Makna pada ayat: bagi orang
+  - Fungsi gramatikal: P – prefixed preposition lām ; REL – relative pronoun ; جار ومجرور
+  - Imbuhan: `لِ` (imbuhan prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; REL – relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:196:60](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A196%3A60%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فإذا قضيتم مناسككم - 2-200#Teks ayat|Al-Baqarah 2:200]]
+  - Bentuk ayat: `مَن`
+  - Makna pada ayat: orang
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 2:200:13](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A200%3A13%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومنهم من يقول - 2-201#Teks ayat|Al-Baqarah 2:201]]
+  - Bentuk ayat: `مَّن`
+  - Makna pada ayat: orang
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 2:201:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A201%3A2%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/واذكروا الله في - 2-203#Teks ayat|Al-Baqarah 2:203]]
+  - Bentuk ayat: `لِمَنِ`
+  - Makna pada ayat: bagi orang
+  - Fungsi gramatikal: P – prefixed preposition lām ; REL – relative pronoun ; جار ومجرور
+  - Imbuhan: `لِ` (imbuhan prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; REL – relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:203:18](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A203%3A18%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومن الناس من - 2-204#Teks ayat|Al-Baqarah 2:204]]
+  - Bentuk ayat: `مَن`
+  - Makna pada ayat: orang
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 2:204:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A204%3A3%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومن الناس من - 2-207#Teks ayat|Al-Baqarah 2:207]]
+  - Bentuk ayat: `مَن`
+  - Makna pada ayat: orang
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 2:207:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A207%3A3%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/زين للذين كفروا - 2-212#Teks ayat|Al-Baqarah 2:212]]
+  - Bentuk ayat: `مَن`
+  - Makna pada ayat: orang
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 2:212:17](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A212%3A17%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/كان الناس أمة - 2-213#Teks ayat|Al-Baqarah 2:213]]
+  - Bentuk ayat: `مَن`
+  - Makna pada ayat: orang/siapa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 2:213:45](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A213%3A45%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا طلقتم النساء - 2-232#Teks ayat|Al-Baqarah 2:232]]
+  - Bentuk ayat: `مَن`
+  - Makna pada ayat: orang
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 2:232:18](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A232%3A18%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/والوالدات يرضعن أولادهن - 2-233#Teks ayat|Al-Baqarah 2:233]]
+  - Bentuk ayat: `لِمَنْ`
+  - Makna pada ayat: bagi orang
+  - Fungsi gramatikal: P – prefixed preposition lām ; REL – relative pronoun ; جار ومجرور
+  - Imbuhan: `لِ` (imbuhan prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; REL – relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:233:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A233%3A6%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقال لهم نبيهم - 2-247#Teks ayat|Al-Baqarah 2:247]]
+  - Bentuk ayat: `مَن`
+  - Makna pada ayat: orang/siapa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 2:247:39](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A247%3A39%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فلما فصل طالوت - 2-249#Teks ayat|Al-Baqarah 2:249]]
+  - Bentuk ayat: `مَنِ`
+  - Makna pada ayat: orang
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 2:249:21](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A249%3A21%29)
 ## Pertanyaan terbuka
 
 - QAC menandai `لِّمَنِ` (23:84:2) sebagai REL (mawshul), sedangkan gloss Quran.com dan terjemahan Kemenag memaknainya pertanyaan “siapakah”. Perlu dibandingkan dengan rujukan i‘rab.

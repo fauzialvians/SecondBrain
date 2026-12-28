@@ -6,6 +6,8 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "mereka mewafatkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فمن أظلم ممن - 7-37#Teks ayat|Al-A'raf 7:37]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/والذين يتوفون منكم - 2-234#Teks ayat|Al-Baqarah 2:234]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/والذين يتوفون منكم - 2-240#Teks ayat|Al-Baqarah 2:240]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +44,20 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine plural (form V) imperfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 7:37:20](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A37%3A20%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/والذين يتوفون منكم - 2-234#Teks ayat|Al-Baqarah 2:234]]
+  - Bentuk ayat: `يُتَوَفَّوْنَ`
+  - Makna pada ayat: (mereka) diwafatkan/meninggal dunia
+  - Fungsi gramatikal: V – 3rd person masculine plural (form V) passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل
+  - Morfologi QAC: `V – 3rd person masculine plural (form V) passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
+  - Sumber: [QAC 2:234:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A234%3A2%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/والذين يتوفون منكم - 2-240#Teks ayat|Al-Baqarah 2:240]]
+  - Bentuk ayat: `يُتَوَفَّوْنَ`
+  - Makna pada ayat: (mereka) diwafatkan/meninggal
+  - Fungsi gramatikal: V – 3rd person masculine plural (form V) passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل
+  - Morfologi QAC: `V – 3rd person masculine plural (form V) passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
+  - Sumber: [QAC 2:240:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A240%3A2%29)
 ## Pertanyaan terbuka
 
 ## Tautan

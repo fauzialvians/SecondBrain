@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/وإن منكم لمن - 4-72#Teks ayat|An-Nisa 4:72]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/مثل ما ينفقون - 3-117#Teks ayat|Ali 'Imran 3:117]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/أولما أصابتكم مصيبة - 3-165#Teks ayat|Ali 'Imran 3:165]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الذين إذا أصابتهم - 2-156#Teks ayat|Al-Baqarah 2:156]"
 cssclasses:
   - arabic-note
 ---
@@ -90,6 +91,14 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person feminine singular (form IV) perfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 3:165:2](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A165%3A2%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الذين إذا أصابتهم - 2-156#Teks ayat|Al-Baqarah 2:156]]
+  - Bentuk ayat: `أَصَابَتْهُم`
+  - Makna pada ayat: menimpa mereka
+  - Fungsi gramatikal: V – 3rd person feminine singular (form IV) perfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُم` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `V – 3rd person feminine singular (form IV) perfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 2:156:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A156%3A3%29)
 ## Pertanyaan terbuka
 
 ## Tautan

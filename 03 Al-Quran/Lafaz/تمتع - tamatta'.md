@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "bersenang-senanglah"
 occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/وإذا مس الإنسان - 39-8#Teks ayat|Az-Zumar 39:8]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وأتموا الحج والعمرة - 2-196#Teks ayat|Al-Baqarah 2:196]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Morfologi QAC: `V – 2nd person masculine singular (form V) imperative verb ; فعل أمر`
   - Sumber: [QAC 39:8:28](https://corpus.quran.com/wordmorphology.jsp?location=%2839%3A8%3A28%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وأتموا الحج والعمرة - 2-196#Teks ayat|Al-Baqarah 2:196]]
+  - Bentuk ayat: `تَمَتَّعَ`
+  - Makna pada ayat: tamattu'/ingin
+  - Fungsi gramatikal: V – 3rd person masculine singular (form V) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form V) perfect verb ; فعل ماض`
+  - Sumber: [QAC 2:196:37](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A196%3A37%29)
 ## Pertanyaan terbuka
 
 ## Tautan

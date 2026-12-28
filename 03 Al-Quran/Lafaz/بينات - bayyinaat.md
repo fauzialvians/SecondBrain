@@ -49,6 +49,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/فإن كذبوك فقد - 3-184#Teks ayat|Ali 'Imran 3:184]]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/تلك الرسل فضلنا - 2-253#Teks ayat|Al-Baqarah 2:253]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/كيف يهدي الله - 3-86#Teks ayat|Ali 'Imran 3:86]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين يكتمون - 2-159#Teks ayat|Al-Baqarah 2:159]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/شهر رمضان الذي - 2-185#Teks ayat|Al-Baqarah 2:185]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فإن زللتم من - 2-209#Teks ayat|Al-Baqarah 2:209]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/كان الناس أمة - 2-213#Teks ayat|Al-Baqarah 2:213]"
 cssclasses:
   - arabic-note
 ---
@@ -434,6 +438,35 @@ cssclasses:
   - Fungsi gramatikal: N – nominative feminine plural noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative feminine plural noun ; اسم مرفوع`
   - Sumber: [QAC 3:86:13](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A86%3A13%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين يكتمون - 2-159#Teks ayat|Al-Baqarah 2:159]]
+  - Bentuk ayat: `الْبَيِّنَاتِ`
+  - Makna pada ayat: keterangan/keterangan
+  - Fungsi gramatikal: N – genitive feminine plural noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
+  - Sumber: [QAC 2:159:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A159%3A7%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/شهر رمضان الذي - 2-185#Teks ayat|Al-Baqarah 2:185]]
+  - Bentuk ayat: `وَبَيِّنَاتٍ`
+  - Makna pada ayat: dan penjelasan-penjelasan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative feminine plural indefinite noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative feminine plural indefinite noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 2:185:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A185%3A9%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فإن زللتم من - 2-209#Teks ayat|Al-Baqarah 2:209]]
+  - Bentuk ayat: `الْبَيِّنَاتُ`
+  - Makna pada ayat: bukti-bukti (kebenaran)
+  - Fungsi gramatikal: N – nominative feminine plural noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 2:209:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A209%3A7%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/كان الناس أمة - 2-213#Teks ayat|Al-Baqarah 2:213]]
+  - Bentuk ayat: `الْبَيِّنَاتُ`
+  - Makna pada ayat: keterangan-keterangan
+  - Fungsi gramatikal: N – nominative feminine plural noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 2:213:30](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A213%3A30%29)
 ## Pertanyaan terbuka
 
 

@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قد خسر الذين - 6-31#Teks ayat|Al-An'am 6:31]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ولقد جئتمونا فرادى - 6-94#Teks ayat|Al-An'am 6:94]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وإذ أخذ الله - 3-187#Teks ayat|Ali 'Imran 3:187]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يسألونك عن الأهلة - 2-189#Teks ayat|Al-Baqarah 2:189]"
 cssclasses:
   - arabic-note
 ---
@@ -122,6 +123,14 @@ cssclasses:
   - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 3:187:14](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A187%3A14%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يسألونك عن الأهلة - 2-189#Teks ayat|Al-Baqarah 2:189]]
+  - Bentuk ayat: `ظُهُورِهَا`
+  - Makna pada ayat: belakangnya
+  - Fungsi gramatikal: N – genitive masculine plural noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مجرور و«ها» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هَا` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مجرور و«ها» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:189:15](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A189%3A15%29)
 ## Pertanyaan terbuka
 
 ## Tautan

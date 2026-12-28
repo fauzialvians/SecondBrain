@@ -1100,6 +1100,52 @@ occurrences:
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/وإذ أخذ الله - 3-81#Teks ayat|Ali 'Imran 3:81]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/قل آمنا بالله - 3-84#Teks ayat|Ali 'Imran 3:84]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/أولئك جزاؤهم أن - 3-87#Teks ayat|Ali 'Imran 3:87]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/سيقول السفهاء من - 2-142#Teks ayat|Al-Baqarah 2:142]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وكذلك جعلناكم أمة - 2-143#Teks ayat|Al-Baqarah 2:143]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولكل وجهة هو - 2-148#Teks ayat|Al-Baqarah 2:148]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومن حيث خرجت - 2-150#Teks ayat|Al-Baqarah 2:150]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/كما أرسلنا فيكم - 2-151#Teks ayat|Al-Baqarah 2:151]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أولئك عليهم صلوات - 2-157#Teks ayat|Al-Baqarah 2:157]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن الصفا والمروة - 2-158#Teks ayat|Al-Baqarah 2:158]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إلا الذين تابوا - 2-160#Teks ayat|Al-Baqarah 2:160]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين كفروا - 2-161#Teks ayat|Al-Baqarah 2:161]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقال الذين اتبعوا - 2-167#Teks ayat|Al-Baqarah 2:167]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إنما يأمركم بالسوء - 2-169#Teks ayat|Al-Baqarah 2:169]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا قيل لهم - 2-170#Teks ayat|Al-Baqarah 2:170]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إنما حرم عليكم - 2-173#Teks ayat|Al-Baqarah 2:173]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أولئك الذين اشتروا - 2-175#Teks ayat|Al-Baqarah 2:175]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ليس البر أن - 2-177#Teks ayat|Al-Baqarah 2:177]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-178#Teks ayat|Al-Baqarah 2:178]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/كتب عليكم إذا - 2-180#Teks ayat|Al-Baqarah 2:180]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فمن بدله بعد ما - 2-181#Teks ayat|Al-Baqarah 2:181]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فمن خاف من - 2-182#Teks ayat|Al-Baqarah 2:182]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-183#Teks ayat|Al-Baqarah 2:183]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أياما معدودات فمن - 2-184#Teks ayat|Al-Baqarah 2:184]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/شهر رمضان الذي - 2-185#Teks ayat|Al-Baqarah 2:185]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أحل لكم ليلة - 2-187#Teks ayat|Al-Baqarah 2:187]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقاتلوهم حتى لا - 2-193#Teks ayat|Al-Baqarah 2:193]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الشهر الحرام بالشهر - 2-194#Teks ayat|Al-Baqarah 2:194]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ليس عليكم جناح - 2-198#Teks ayat|Al-Baqarah 2:198]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/واذكروا الله في - 2-203#Teks ayat|Al-Baqarah 2:203]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومن الناس من - 2-204#Teks ayat|Al-Baqarah 2:204]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/كتب عليكم القتال - 2-216#Teks ayat|Al-Baqarah 2:216]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/والمطلقات يتربصن بأنفسهن - 2-228#Teks ayat|Al-Baqarah 2:228]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الطلاق مرتان فإمساك - 2-229#Teks ayat|Al-Baqarah 2:229]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فإن طلقها فلا - 2-230#Teks ayat|Al-Baqarah 2:230]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا طلقتم النساء - 2-231#Teks ayat|Al-Baqarah 2:231]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/والوالدات يرضعن أولادهن - 2-233#Teks ayat|Al-Baqarah 2:233]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/والذين يتوفون منكم - 2-234#Teks ayat|Al-Baqarah 2:234]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولا جناح عليكم - 2-235#Teks ayat|Al-Baqarah 2:235]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/لا جناح عليكم - 2-236#Teks ayat|Al-Baqarah 2:236]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/حافظوا على الصلوات - 2-238#Teks ayat|Al-Baqarah 2:238]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/والذين يتوفون منكم - 2-240#Teks ayat|Al-Baqarah 2:240]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وللمطلقات متاع بالمعروف - 2-241#Teks ayat|Al-Baqarah 2:241]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تر إلى - 2-243#Teks ayat|Al-Baqarah 2:243]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تر إلى - 2-246#Teks ayat|Al-Baqarah 2:246]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقال لهم نبيهم - 2-247#Teks ayat|Al-Baqarah 2:247]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولما برزوا لجالوت - 2-250#Teks ayat|Al-Baqarah 2:250]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فهزموهم بإذن الله - 2-251#Teks ayat|Al-Baqarah 2:251]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/تلك آيات الله - 2-252#Teks ayat|Al-Baqarah 2:252]"
 cssclasses:
   - arabic-note
 ---
@@ -11754,6 +11800,541 @@ cssclasses:
   - Imbuhan: `هِمْ` (imbuhan/akhiran terlepas dari identitas canonical)
   - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور`
   - Sumber: [QAC 3:87:4](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A87%3A4%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/سيقول السفهاء من - 2-142#Teks ayat|Al-Baqarah 2:142]]
+  - Bentuk ayat: `عَلَيْهَا ۚ`
+  - Makna pada ayat: atasnya/kepadanya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هَا` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:142:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A142%3A11%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وكذلك جعلناكم أمة - 2-143#Teks ayat|Al-Baqarah 2:143]]
+  - Bentuk ayat: `عَلَى`
+  - Makna pada ayat: atas
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:143:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A143%3A7%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وكذلك جعلناكم أمة - 2-143#Teks ayat|Al-Baqarah 2:143]]
+  - Bentuk ayat: `عَلَيْكُمْ`
+  - Makna pada ayat: atas kalian
+  - Fungsi gramatikal: P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `كُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:143:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A143%3A11%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وكذلك جعلناكم أمة - 2-143#Teks ayat|Al-Baqarah 2:143]]
+  - Bentuk ayat: `عَلَيْهَا`
+  - Makna pada ayat: kepadanya (Baitul Maqdis)
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هَا` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:143:18](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A143%3A18%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وكذلك جعلناكم أمة - 2-143#Teks ayat|Al-Baqarah 2:143]]
+  - Bentuk ayat: `عَلَىٰ`
+  - Makna pada ayat: atas
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:143:26](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A143%3A26%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وكذلك جعلناكم أمة - 2-143#Teks ayat|Al-Baqarah 2:143]]
+  - Bentuk ayat: `عَلَى`
+  - Makna pada ayat: atas
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:143:32](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A143%3A32%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولكل وجهة هو - 2-148#Teks ayat|Al-Baqarah 2:148]]
+  - Bentuk ayat: `عَلَىٰ`
+  - Makna pada ayat: atas
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:148:16](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A148%3A16%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومن حيث خرجت - 2-150#Teks ayat|Al-Baqarah 2:150]]
+  - Bentuk ayat: `عَلَيْكُمْ`
+  - Makna pada ayat: atas kalian
+  - Fungsi gramatikal: P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `كُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:150:18](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A150%3A18%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومن حيث خرجت - 2-150#Teks ayat|Al-Baqarah 2:150]]
+  - Bentuk ayat: `عَلَيْكُمْ`
+  - Makna pada ayat: atas kalian
+  - Fungsi gramatikal: P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `كُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:150:29](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A150%3A29%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/كما أرسلنا فيكم - 2-151#Teks ayat|Al-Baqarah 2:151]]
+  - Bentuk ayat: `عَلَيْكُمْ`
+  - Makna pada ayat: atas kalian
+  - Fungsi gramatikal: P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `كُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:151:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A151%3A7%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أولئك عليهم صلوات - 2-157#Teks ayat|Al-Baqarah 2:157]]
+  - Bentuk ayat: `عَلَيْهِمْ`
+  - Makna pada ayat: atas mereka
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `هِمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:157:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A157%3A2%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إن الصفا والمروة - 2-158#Teks ayat|Al-Baqarah 2:158]]
+  - Bentuk ayat: `عَلَيْهِ`
+  - Makna pada ayat: atasnya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هِ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:158:14](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A158%3A14%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إلا الذين تابوا - 2-160#Teks ayat|Al-Baqarah 2:160]]
+  - Bentuk ayat: `عَلَيْهِمْ ۚ`
+  - Makna pada ayat: atas mereka
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `هِمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:160:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A160%3A8%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين كفروا - 2-161#Teks ayat|Al-Baqarah 2:161]]
+  - Bentuk ayat: `عَلَيْهِمْ`
+  - Makna pada ayat: atas mereka
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `هِمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:161:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A161%3A8%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقال الذين اتبعوا - 2-167#Teks ayat|Al-Baqarah 2:167]]
+  - Bentuk ayat: `عَلَيْهِمْ ۖ`
+  - Makna pada ayat: atas mereka
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `هِمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:167:18](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A167%3A18%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إنما يأمركم بالسوء - 2-169#Teks ayat|Al-Baqarah 2:169]]
+  - Bentuk ayat: `عَلَى`
+  - Makna pada ayat: atas/terhadap
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:169:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A169%3A7%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا قيل لهم - 2-170#Teks ayat|Al-Baqarah 2:170]]
+  - Bentuk ayat: `عَلَيْهِ`
+  - Makna pada ayat: atasnya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هِ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:170:13](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A170%3A13%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إنما حرم عليكم - 2-173#Teks ayat|Al-Baqarah 2:173]]
+  - Bentuk ayat: `عَلَيْكُمُ`
+  - Makna pada ayat: atas kalian
+  - Fungsi gramatikal: P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `كُمُ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:173:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A173%3A3%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إنما حرم عليكم - 2-173#Teks ayat|Al-Baqarah 2:173]]
+  - Bentuk ayat: `عَلَيْهِ ۚ`
+  - Makna pada ayat: atas/terhadapnya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هِ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:173:21](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A173%3A21%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أولئك الذين اشتروا - 2-175#Teks ayat|Al-Baqarah 2:175]]
+  - Bentuk ayat: `عَلَى`
+  - Makna pada ayat: diatas
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:175:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A175%3A10%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ليس البر أن - 2-177#Teks ayat|Al-Baqarah 2:177]]
+  - Bentuk ayat: `عَلَىٰ`
+  - Makna pada ayat: atas
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:177:21](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A177%3A21%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-178#Teks ayat|Al-Baqarah 2:178]]
+  - Bentuk ayat: `عَلَيْكُمُ`
+  - Makna pada ayat: atas kalian
+  - Fungsi gramatikal: P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `كُمُ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:178:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A178%3A5%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/كتب عليكم إذا - 2-180#Teks ayat|Al-Baqarah 2:180]]
+  - Bentuk ayat: `عَلَيْكُمْ`
+  - Makna pada ayat: atas kalian
+  - Fungsi gramatikal: P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `كُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:180:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A180%3A2%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/كتب عليكم إذا - 2-180#Teks ayat|Al-Baqarah 2:180]]
+  - Bentuk ayat: `عَلَى`
+  - Makna pada ayat: atas
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:180:15](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A180%3A15%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فمن بدله بعد ما - 2-181#Teks ayat|Al-Baqarah 2:181]]
+  - Bentuk ayat: `عَلَى`
+  - Makna pada ayat: dosanya
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:181:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A181%3A7%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فمن خاف من - 2-182#Teks ayat|Al-Baqarah 2:182]]
+  - Bentuk ayat: `عَلَيْهِ ۚ`
+  - Makna pada ayat: atasnya/baginya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هِ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:182:12](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A182%3A12%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-183#Teks ayat|Al-Baqarah 2:183]]
+  - Bentuk ayat: `عَلَيْكُمُ`
+  - Makna pada ayat: atas kalian
+  - Fungsi gramatikal: P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `كُمُ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:183:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A183%3A5%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-183#Teks ayat|Al-Baqarah 2:183]]
+  - Bentuk ayat: `عَلَى`
+  - Makna pada ayat: atas/terhadap
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:183:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A183%3A9%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أياما معدودات فمن - 2-184#Teks ayat|Al-Baqarah 2:184]]
+  - Bentuk ayat: `عَلَىٰ`
+  - Makna pada ayat: atas
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:184:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A184%3A8%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أياما معدودات فمن - 2-184#Teks ayat|Al-Baqarah 2:184]]
+  - Bentuk ayat: `وَعَلَى`
+  - Makna pada ayat: dan atas
+  - Fungsi gramatikal: REM – prefixed resumption particle ; P – preposition ; الواو استئنافية ; حرف جر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; P – preposition ; الواو استئنافية ; حرف جر`
+  - Sumber: [QAC 2:184:14](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A184%3A14%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/شهر رمضان الذي - 2-185#Teks ayat|Al-Baqarah 2:185]]
+  - Bentuk ayat: `عَلَىٰ`
+  - Makna pada ayat: atas/dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:185:22](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A185%3A22%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/شهر رمضان الذي - 2-185#Teks ayat|Al-Baqarah 2:185]]
+  - Bentuk ayat: `عَلَىٰ`
+  - Makna pada ayat: atas
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:185:40](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A185%3A40%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أحل لكم ليلة - 2-187#Teks ayat|Al-Baqarah 2:187]]
+  - Bentuk ayat: `عَلَيْكُمْ`
+  - Makna pada ayat: atas kalian
+  - Fungsi gramatikal: P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `كُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:187:21](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A187%3A21%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقاتلوهم حتى لا - 2-193#Teks ayat|Al-Baqarah 2:193]]
+  - Bentuk ayat: `عَلَى`
+  - Makna pada ayat: atas
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:193:14](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A193%3A14%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الشهر الحرام بالشهر - 2-194#Teks ayat|Al-Baqarah 2:194]]
+  - Bentuk ayat: `عَلَيْكُمْ`
+  - Makna pada ayat: atas kalian
+  - Fungsi gramatikal: P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `كُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:194:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A194%3A9%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الشهر الحرام بالشهر - 2-194#Teks ayat|Al-Baqarah 2:194]]
+  - Bentuk ayat: `عَلَيْهِ`
+  - Makna pada ayat: atasnya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هِ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:194:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A194%3A11%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الشهر الحرام بالشهر - 2-194#Teks ayat|Al-Baqarah 2:194]]
+  - Bentuk ayat: `عَلَيْكُمْ ۚ`
+  - Makna pada ayat: atas kalian
+  - Fungsi gramatikal: P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `كُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:194:15](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A194%3A15%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ليس عليكم جناح - 2-198#Teks ayat|Al-Baqarah 2:198]]
+  - Bentuk ayat: `عَلَيْكُمْ`
+  - Makna pada ayat: atas kalian
+  - Fungsi gramatikal: P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `كُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:198:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A198%3A2%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/واذكروا الله في - 2-203#Teks ayat|Al-Baqarah 2:203]]
+  - Bentuk ayat: `عَلَيْهِ`
+  - Makna pada ayat: atasnya/baginya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هِ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:203:12](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A203%3A12%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/واذكروا الله في - 2-203#Teks ayat|Al-Baqarah 2:203]]
+  - Bentuk ayat: `عَلَيْهِ ۚ`
+  - Makna pada ayat: atas/baginya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هِ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:203:17](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A203%3A17%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومن الناس من - 2-204#Teks ayat|Al-Baqarah 2:204]]
+  - Bentuk ayat: `عَلَىٰ`
+  - Makna pada ayat: atas
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:204:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A204%3A11%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/كتب عليكم القتال - 2-216#Teks ayat|Al-Baqarah 2:216]]
+  - Bentuk ayat: `عَلَيْكُمُ`
+  - Makna pada ayat: atas kalian
+  - Fungsi gramatikal: P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `كُمُ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:216:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A216%3A2%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/والمطلقات يتربصن بأنفسهن - 2-228#Teks ayat|Al-Baqarah 2:228]]
+  - Bentuk ayat: `عَلَيْهِنَّ`
+  - Makna pada ayat: atas mereka
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine plural object pronoun ; جار ومجرور
+  - Imbuhan: `هِنَّ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:228:33](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A228%3A33%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/والمطلقات يتربصن بأنفسهن - 2-228#Teks ayat|Al-Baqarah 2:228]]
+  - Bentuk ayat: `عَلَيْهِنَّ`
+  - Makna pada ayat: atas mereka
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine plural object pronoun ; جار ومجرور
+  - Imbuhan: `هِنَّ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:228:36](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A228%3A36%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الطلاق مرتان فإمساك - 2-229#Teks ayat|Al-Baqarah 2:229]]
+  - Bentuk ayat: `عَلَيْهِمَا`
+  - Makna pada ayat: atas keduanya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person dual object pronoun ; جار ومجرور
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person dual object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:229:31](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A229%3A31%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فإن طلقها فلا - 2-230#Teks ayat|Al-Baqarah 2:230]]
+  - Bentuk ayat: `عَلَيْهِمَا`
+  - Makna pada ayat: atas keduanya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person dual object pronoun ; جار ومجرور
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person dual object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:230:16](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A230%3A16%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا طلقتم النساء - 2-231#Teks ayat|Al-Baqarah 2:231]]
+  - Bentuk ayat: `عَلَيْكُمْ`
+  - Makna pada ayat: atas kalian
+  - Fungsi gramatikal: P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `كُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:231:29](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A231%3A29%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا طلقتم النساء - 2-231#Teks ayat|Al-Baqarah 2:231]]
+  - Bentuk ayat: `عَلَيْكُم`
+  - Makna pada ayat: atas kalian
+  - Fungsi gramatikal: P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `كُم` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:231:32](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A231%3A32%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/والوالدات يرضعن أولادهن - 2-233#Teks ayat|Al-Baqarah 2:233]]
+  - Bentuk ayat: `وَعَلَى`
+  - Makna pada ayat: dan atas
+  - Fungsi gramatikal: REM – prefixed resumption particle ; P – preposition ; الواو استئنافية ; حرف جر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; P – preposition ; الواو استئنافية ; حرف جر`
+  - Sumber: [QAC 2:233:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A233%3A11%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/والوالدات يرضعن أولادهن - 2-233#Teks ayat|Al-Baqarah 2:233]]
+  - Bentuk ayat: `وَعَلَى`
+  - Makna pada ayat: dan atas
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; P – preposition ; الواو عاطفة ; حرف جر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – preposition ; الواو عاطفة ; حرف جر`
+  - Sumber: [QAC 2:233:30](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A233%3A30%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/والوالدات يرضعن أولادهن - 2-233#Teks ayat|Al-Baqarah 2:233]]
+  - Bentuk ayat: `عَلَيْهِمَا ۗ`
+  - Makna pada ayat: atas keduanya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person dual object pronoun ; جار ومجرور
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person dual object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:233:43](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A233%3A43%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/والوالدات يرضعن أولادهن - 2-233#Teks ayat|Al-Baqarah 2:233]]
+  - Bentuk ayat: `عَلَيْكُمْ`
+  - Makna pada ayat: atas kalian
+  - Fungsi gramatikal: P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `كُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:233:51](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A233%3A51%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/والذين يتوفون منكم - 2-234#Teks ayat|Al-Baqarah 2:234]]
+  - Bentuk ayat: `عَلَيْكُمْ`
+  - Makna pada ayat: atas kalian
+  - Fungsi gramatikal: P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `كُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:234:16](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A234%3A16%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولا جناح عليكم - 2-235#Teks ayat|Al-Baqarah 2:235]]
+  - Bentuk ayat: `عَلَيْكُمْ`
+  - Makna pada ayat: atas kalian
+  - Fungsi gramatikal: P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `كُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:235:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A235%3A3%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/لا جناح عليكم - 2-236#Teks ayat|Al-Baqarah 2:236]]
+  - Bentuk ayat: `عَلَيْكُمْ`
+  - Makna pada ayat: atas kalian
+  - Fungsi gramatikal: P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `كُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:236:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A236%3A3%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/لا جناح عليكم - 2-236#Teks ayat|Al-Baqarah 2:236]]
+  - Bentuk ayat: `عَلَى`
+  - Makna pada ayat: atas
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:236:15](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A236%3A15%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/لا جناح عليكم - 2-236#Teks ayat|Al-Baqarah 2:236]]
+  - Bentuk ayat: `وَعَلَى`
+  - Makna pada ayat: dan atas
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; P – preposition ; الواو عاطفة ; حرف جر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – preposition ; الواو عاطفة ; حرف جر`
+  - Sumber: [QAC 2:236:18](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A236%3A18%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/لا جناح عليكم - 2-236#Teks ayat|Al-Baqarah 2:236]]
+  - Bentuk ayat: `عَلَى`
+  - Makna pada ayat: atas
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:236:24](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A236%3A24%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/حافظوا على الصلوات - 2-238#Teks ayat|Al-Baqarah 2:238]]
+  - Bentuk ayat: `عَلَى`
+  - Makna pada ayat: atas
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:238:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A238%3A2%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/والذين يتوفون منكم - 2-240#Teks ayat|Al-Baqarah 2:240]]
+  - Bentuk ayat: `عَلَيْكُمْ`
+  - Makna pada ayat: atas kalian
+  - Fungsi gramatikal: P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `كُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:240:17](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A240%3A17%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وللمطلقات متاع بالمعروف - 2-241#Teks ayat|Al-Baqarah 2:241]]
+  - Bentuk ayat: `عَلَى`
+  - Makna pada ayat: atas/bagi
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:241:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A241%3A5%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تر إلى - 2-243#Teks ayat|Al-Baqarah 2:243]]
+  - Bentuk ayat: `عَلَى`
+  - Makna pada ayat: atas/terhadap
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:243:22](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A243%3A22%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تر إلى - 2-246#Teks ayat|Al-Baqarah 2:246]]
+  - Bentuk ayat: `عَلَيْكُمُ`
+  - Makna pada ayat: atas kalian
+  - Fungsi gramatikal: P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `كُمُ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:246:27](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A246%3A27%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تر إلى - 2-246#Teks ayat|Al-Baqarah 2:246]]
+  - Bentuk ayat: `عَلَيْهِمُ`
+  - Makna pada ayat: atas mereka
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `هِمُ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:246:46](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A246%3A46%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقال لهم نبيهم - 2-247#Teks ayat|Al-Baqarah 2:247]]
+  - Bentuk ayat: `عَلَيْنَا`
+  - Makna pada ayat: atas kami
+  - Fungsi gramatikal: P – preposition ; PRON – 1st person plural object pronoun ; جار ومجرور
+  - Imbuhan: `نَا` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 1st person plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:247:16](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A247%3A16%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقال لهم نبيهم - 2-247#Teks ayat|Al-Baqarah 2:247]]
+  - Bentuk ayat: `عَلَيْكُمْ`
+  - Makna pada ayat: atas kalian
+  - Fungsi gramatikal: P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `كُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:247:30](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A247%3A30%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولما برزوا لجالوت - 2-250#Teks ayat|Al-Baqarah 2:250]]
+  - Bentuk ayat: `عَلَيْنَا`
+  - Makna pada ayat: atas kami
+  - Fungsi gramatikal: P – preposition ; PRON – 1st person plural object pronoun ; جار ومجرور
+  - Imbuhan: `نَا` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 1st person plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:250:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A250%3A8%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولما برزوا لجالوت - 2-250#Teks ayat|Al-Baqarah 2:250]]
+  - Bentuk ayat: `عَلَى`
+  - Makna pada ayat: atas/terhadap
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:250:13](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A250%3A13%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فهزموهم بإذن الله - 2-251#Teks ayat|Al-Baqarah 2:251]]
+  - Bentuk ayat: `عَلَى`
+  - Makna pada ayat: atas
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:251:26](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A251%3A26%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/تلك آيات الله - 2-252#Teks ayat|Al-Baqarah 2:252]]
+  - Bentuk ayat: `عَلَيْكَ`
+  - Makna pada ayat: kepadamu
+  - Fungsi gramatikal: P – preposition ; PRON – 2nd person masculine singular object pronoun ; جار ومجرور
+  - Imbuhan: `كَ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 2nd person masculine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:252:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A252%3A5%29)
 ## Pertanyaan terbuka
 
 - Gloss Quran.com untuk `عَلَيْكُمْ` (5:105:4) adalah “atas kalian”, sedangkan terjemahan Kemenag memakai “jagalah”. Perlu dibandingkan dengan rujukan leksikal. QAC menandainya sebagai preposisi dengan pronomina.

@@ -36,6 +36,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/إن ربكم الله - 7-54#Teks ayat|Al-A'raf 7:54]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قد خسر الذين - 6-31#Teks ayat|Al-An'am 6:31]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ثم ردوا إلى - 6-62#Teks ayat|Al-An'am 6:62]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أم حسبتم أن - 2-214#Teks ayat|Al-Baqarah 2:214]"
 cssclasses:
   - arabic-note
 ---
@@ -316,6 +317,13 @@ cssclasses:
   - Morfologi QAC: `INC – inceptive particle ; حرف ابتداء`
   - Sumber: [QAC 6:62:7](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A62%3A7%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أم حسبتم أن - 2-214#Teks ayat|Al-Baqarah 2:214]]
+  - Bentuk ayat: `أَلَا`
+  - Makna pada ayat: ingatlah
+  - Fungsi gramatikal: INC – inceptive particle ; حرف ابتداء
+  - Morfologi QAC: `INC – inceptive particle ; حرف ابتداء`
+  - Sumber: [QAC 2:214:26](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A214%3A26%29)
 ## Pertanyaan terbuka
 
 

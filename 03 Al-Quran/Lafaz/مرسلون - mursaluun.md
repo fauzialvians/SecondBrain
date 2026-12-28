@@ -37,6 +37,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فعقروا الناقة وعتوا - 7-77#Teks ayat|Al-A'raf 7:77]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ولقد كذبت رسل - 6-34#Teks ayat|Al-An'am 6:34]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وما نرسل المرسلين - 6-48#Teks ayat|Al-An'am 6:48]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/تلك آيات الله - 2-252#Teks ayat|Al-Baqarah 2:252]"
 cssclasses:
   - arabic-note
 ---
@@ -321,6 +322,13 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine plural (form IV) passive participle ; اسم منصوب`
   - Sumber: [QAC 6:48:3](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A48%3A3%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/تلك آيات الله - 2-252#Teks ayat|Al-Baqarah 2:252]]
+  - Bentuk ayat: `الْمُرْسَلِينَ`
+  - Makna pada ayat: orang-orang yang diutus
+  - Fungsi gramatikal: N – genitive masculine plural (form IV) passive participle ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural (form IV) passive participle ; اسم مجرور`
+  - Sumber: [QAC 2:252:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A252%3A9%29)
 ## Pertanyaan terbuka
 
 

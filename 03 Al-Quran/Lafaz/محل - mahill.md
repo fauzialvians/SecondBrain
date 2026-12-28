@@ -7,6 +7,7 @@ meaning: "tempat (penyembelihan)"
 occurrences:
   - "[[03 Al-Quran/Ayat/048 Al-Fath/هم الذين كفروا - 48-25#Teks ayat|Al-Fath 48:25]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/لكم فيها منافع - 22-33#Teks ayat|Al-Hajj 22:33]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وأتموا الحج والعمرة - 2-196#Teks ayat|Al-Baqarah 2:196]"
 cssclasses:
   - arabic-note
 ---
@@ -52,6 +53,14 @@ cssclasses:
   - Morfologi QAC: `N – nominative masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مرفوع و«ها» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 22:33:8](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A33%3A8%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وأتموا الحج والعمرة - 2-196#Teks ayat|Al-Baqarah 2:196]]
+  - Bentuk ayat: `مَحِلَّهُ ۚ`
+  - Makna pada ayat: tempat penyembelihannya
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:196:17](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A196%3A17%29)
 ## Pertanyaan terbuka
 
 ## Tautan

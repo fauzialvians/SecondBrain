@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/076 Al-Insan/۞ ويطوف عليهم ولدان - 76-19#Teks ayat|Al-Insan 76:19]]"
   - "[[03 Al-Quran/Ayat/052 At-Tur/۞ ويطوف عليهم غلمان - 52-24#Teks ayat|At-Tur 52:24]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/يطوف عليهم ولدان - 56-17#Teks ayat|Al-Waqi'ah 56:17]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن الصفا والمروة - 2-158#Teks ayat|Al-Baqarah 2:158]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,13 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 56:17:1](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A17%3A1%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إن الصفا والمروة - 2-158#Teks ayat|Al-Baqarah 2:158]]
+  - Bentuk ayat: `يَطَّوَّفَ`
+  - Makna pada ayat: bertawaf/mengerjakan sa'i
+  - Fungsi gramatikal: V – 3rd person masculine singular (form V) imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 3rd person masculine singular (form V) imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 2:158:16](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A158%3A16%29)
 ## Pertanyaan terbuka
 
 ## Tautan

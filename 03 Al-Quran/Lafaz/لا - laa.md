@@ -261,6 +261,25 @@ occurrences:
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/لا يتخذ المؤمنون - 3-28#Teks ayat|Ali 'Imran 3:28]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/الحق من ربك - 3-60#Teks ayat|Ali 'Imran 3:60]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/ولا تؤمنوا إلا - 3-73#Teks ayat|Ali 'Imran 3:73]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومن حيث خرجت - 2-150#Teks ayat|Al-Baqarah 2:150]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فاذكروني أذكركم واشكروا - 2-152#Teks ayat|Al-Baqarah 2:152]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولا تقولوا لمن - 2-154#Teks ayat|Al-Baqarah 2:154]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الناس كلوا - 2-168#Teks ayat|Al-Baqarah 2:168]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أحل لكم ليلة - 2-187#Teks ayat|Al-Baqarah 2:187]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولا تأكلوا أموالكم - 2-188#Teks ayat|Al-Baqarah 2:188]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقاتلوا في سبيل - 2-190#Teks ayat|Al-Baqarah 2:190]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/واقتلوهم حيث ثقفتموهم - 2-191#Teks ayat|Al-Baqarah 2:191]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وأنفقوا في سبيل - 2-195#Teks ayat|Al-Baqarah 2:195]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وأتموا الحج والعمرة - 2-196#Teks ayat|Al-Baqarah 2:196]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-208#Teks ayat|Al-Baqarah 2:208]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولا تنكحوا المشركات - 2-221#Teks ayat|Al-Baqarah 2:221]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ويسألونك عن المحيض - 2-222#Teks ayat|Al-Baqarah 2:222]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولا تجعلوا الله - 2-224#Teks ayat|Al-Baqarah 2:224]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الطلاق مرتان فإمساك - 2-229#Teks ayat|Al-Baqarah 2:229]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا طلقتم النساء - 2-231#Teks ayat|Al-Baqarah 2:231]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا طلقتم النساء - 2-232#Teks ayat|Al-Baqarah 2:232]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولا جناح عليكم - 2-235#Teks ayat|Al-Baqarah 2:235]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإن طلقتموهن من - 2-237#Teks ayat|Al-Baqarah 2:237]"
 cssclasses:
   - arabic-note
 ---
@@ -2544,6 +2563,181 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRO – prohibition particle ; الواو عاطفة ; حرف نهي`
   - Sumber: [QAC 3:73:1](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A73%3A1%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومن حيث خرجت - 2-150#Teks ayat|Al-Baqarah 2:150]]
+  - Bentuk ayat: `فَلَا`
+  - Makna pada ayat: maka janganlah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; PRO – prohibition particle ; الفاء استئنافية ; حرف نهي
+  - Imbuhan: `فَ` (partikel fa prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; PRO – prohibition particle ; الفاء استئنافية ; حرف نهي`
+  - Sumber: [QAC 2:150:24](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A150%3A24%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فاذكروني أذكركم واشكروا - 2-152#Teks ayat|Al-Baqarah 2:152]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan jangan
+  - Fungsi gramatikal: REM – prefixed resumption particle ; PRO – prohibition particle ; الواو استئنافية ; حرف نهي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; PRO – prohibition particle ; الواو استئنافية ; حرف نهي`
+  - Sumber: [QAC 2:152:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A152%3A5%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولا تقولوا لمن - 2-154#Teks ayat|Al-Baqarah 2:154]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan jangan
+  - Fungsi gramatikal: REM – prefixed resumption particle ; PRO – prohibition particle ; الواو استئنافية ; حرف نهي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; PRO – prohibition particle ; الواو استئنافية ; حرف نهي`
+  - Sumber: [QAC 2:154:1](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A154%3A1%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الناس كلوا - 2-168#Teks ayat|Al-Baqarah 2:168]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan jangan
+  - Fungsi gramatikal: REM – prefixed resumption particle ; PRO – prohibition particle ; الواو استئنافية ; حرف نهي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; PRO – prohibition particle ; الواو استئنافية ; حرف نهي`
+  - Sumber: [QAC 2:168:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A168%3A9%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أحل لكم ليلة - 2-187#Teks ayat|Al-Baqarah 2:187]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan janganlah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRO – prohibition particle ; الواو عاطفة ; حرف نهي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRO – prohibition particle ; الواو عاطفة ; حرف نهي`
+  - Sumber: [QAC 2:187:48](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A187%3A48%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولا تأكلوا أموالكم - 2-188#Teks ayat|Al-Baqarah 2:188]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan janganlah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRO – prohibition particle ; الواو عاطفة ; حرف نهي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRO – prohibition particle ; الواو عاطفة ; حرف نهي`
+  - Sumber: [QAC 2:188:1](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A188%3A1%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقاتلوا في سبيل - 2-190#Teks ayat|Al-Baqarah 2:190]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan jangan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRO – prohibition particle ; الواو عاطفة ; حرف نهي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRO – prohibition particle ; الواو عاطفة ; حرف نهي`
+  - Sumber: [QAC 2:190:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A190%3A7%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/واقتلوهم حيث ثقفتموهم - 2-191#Teks ayat|Al-Baqarah 2:191]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan jangan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRO – prohibition particle ; الواو عاطفة ; حرف نهي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRO – prohibition particle ; الواو عاطفة ; حرف نهي`
+  - Sumber: [QAC 2:191:12](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A191%3A12%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وأنفقوا في سبيل - 2-195#Teks ayat|Al-Baqarah 2:195]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan jangan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRO – prohibition particle ; الواو عاطفة ; حرف نهي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRO – prohibition particle ; الواو عاطفة ; حرف نهي`
+  - Sumber: [QAC 2:195:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A195%3A5%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وأتموا الحج والعمرة - 2-196#Teks ayat|Al-Baqarah 2:196]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan jangan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRO – prohibition particle ; الواو عاطفة ; حرف نهي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRO – prohibition particle ; الواو عاطفة ; حرف نهي`
+  - Sumber: [QAC 2:196:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A196%3A11%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-208#Teks ayat|Al-Baqarah 2:208]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan janganlah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; PRO – prohibition particle ; الواو استئنافية ; حرف نهي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; PRO – prohibition particle ; الواو استئنافية ; حرف نهي`
+  - Sumber: [QAC 2:208:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A208%3A8%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولا تنكحوا المشركات - 2-221#Teks ayat|Al-Baqarah 2:221]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan jangan
+  - Fungsi gramatikal: REM – prefixed resumption particle ; PRO – prohibition particle ; الواو استئنافية ; حرف نهي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; PRO – prohibition particle ; الواو استئنافية ; حرف نهي`
+  - Sumber: [QAC 2:221:1](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A221%3A1%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولا تنكحوا المشركات - 2-221#Teks ayat|Al-Baqarah 2:221]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan jangan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRO – prohibition particle ; الواو عاطفة ; حرف نهي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRO – prohibition particle ; الواو عاطفة ; حرف نهي`
+  - Sumber: [QAC 2:221:13](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A221%3A13%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ويسألونك عن المحيض - 2-222#Teks ayat|Al-Baqarah 2:222]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan jangan
+  - Fungsi gramatikal: REM – prefixed resumption particle ; PRO – prohibition particle ; الواو استئنافية ; حرف نهي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; PRO – prohibition particle ; الواو استئنافية ; حرف نهي`
+  - Sumber: [QAC 2:222:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A222%3A11%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولا تجعلوا الله - 2-224#Teks ayat|Al-Baqarah 2:224]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan jangan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRO – prohibition particle ; الواو عاطفة ; حرف نهي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRO – prohibition particle ; الواو عاطفة ; حرف نهي`
+  - Sumber: [QAC 2:224:1](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A224%3A1%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الطلاق مرتان فإمساك - 2-229#Teks ayat|Al-Baqarah 2:229]]
+  - Bentuk ayat: `فَلَا`
+  - Makna pada ayat: maka jangan
+  - Fungsi gramatikal: REM – prefixed resumption particle ; PRO – prohibition particle ; الفاء استئنافية ; حرف نهي
+  - Imbuhan: `فَ` (partikel fa prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; PRO – prohibition particle ; الفاء استئنافية ; حرف نهي`
+  - Sumber: [QAC 2:229:38](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A229%3A38%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا طلقتم النساء - 2-231#Teks ayat|Al-Baqarah 2:231]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan jangan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRO – prohibition particle ; الواو عاطفة ; حرف نهي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRO – prohibition particle ; الواو عاطفة ; حرف نهي`
+  - Sumber: [QAC 2:231:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A231%3A11%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا طلقتم النساء - 2-231#Teks ayat|Al-Baqarah 2:231]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan jangan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRO – prohibition particle ; الواو عاطفة ; حرف نهي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRO – prohibition particle ; الواو عاطفة ; حرف نهي`
+  - Sumber: [QAC 2:231:21](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A231%3A21%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا طلقتم النساء - 2-232#Teks ayat|Al-Baqarah 2:232]]
+  - Bentuk ayat: `فَلَا`
+  - Makna pada ayat: maka jangan
+  - Fungsi gramatikal: RSLT – prefixed result particle ; PRO – prohibition particle ; الفاء واقعة في جواب الشرط ; حرف نهي
+  - Imbuhan: `فَ` (partikel fa prefiks)
+  - Morfologi QAC: `RSLT – prefixed result particle ; PRO – prohibition particle ; الفاء واقعة في جواب الشرط ; حرف نهي`
+  - Sumber: [QAC 2:232:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A232%3A6%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولا جناح عليكم - 2-235#Teks ayat|Al-Baqarah 2:235]]
+  - Bentuk ayat: `لَّا`
+  - Makna pada ayat: jangan
+  - Fungsi gramatikal: PRO – prohibition particle ; حرف نهي
+  - Morfologi QAC: `PRO – prohibition particle ; حرف نهي`
+  - Sumber: [QAC 2:235:19](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A235%3A19%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولا جناح عليكم - 2-235#Teks ayat|Al-Baqarah 2:235]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan jangan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRO – prohibition particle ; الواو عاطفة ; حرف نهي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRO – prohibition particle ; الواو عاطفة ; حرف نهي`
+  - Sumber: [QAC 2:235:27](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A235%3A27%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإن طلقتموهن من - 2-237#Teks ayat|Al-Baqarah 2:237]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan jangan
+  - Fungsi gramatikal: REM – prefixed resumption particle ; PRO – prohibition particle ; الواو استئنافية ; حرف نهي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; PRO – prohibition particle ; الواو استئنافية ; حرف نهي`
+  - Sumber: [QAC 2:237:27](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A237%3A27%29)
 ## Pertanyaan terbuka
 
 

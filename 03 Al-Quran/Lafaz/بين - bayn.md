@@ -209,6 +209,13 @@ occurrences:
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/إذ قال الله - 3-55#Teks ayat|Ali 'Imran 3:55]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/قل يا أهل الكتاب - 3-64#Teks ayat|Ali 'Imran 3:64]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/قل آمنا بالله - 3-84#Teks ayat|Ali 'Imran 3:84]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن في خلق السماوات - 2-164#Teks ayat|Al-Baqarah 2:164]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فمن خاف من - 2-182#Teks ayat|Al-Baqarah 2:182]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولا تأكلوا أموالكم - 2-188#Teks ayat|Al-Baqarah 2:188]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/كان الناس أمة - 2-213#Teks ayat|Al-Baqarah 2:213]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولا تجعلوا الله - 2-224#Teks ayat|Al-Baqarah 2:224]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا طلقتم النساء - 2-232#Teks ayat|Al-Baqarah 2:232]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإن طلقتموهن من - 2-237#Teks ayat|Al-Baqarah 2:237]"
 cssclasses:
   - arabic-note
 ---
@@ -2345,6 +2352,67 @@ cssclasses:
   - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
   - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
   - Sumber: [QAC 3:84:24](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A84%3A24%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إن في خلق السماوات - 2-164#Teks ayat|Al-Baqarah 2:164]]
+  - Bentuk ayat: `بَيْنَ`
+  - Makna pada ayat: antara
+  - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 2:164:38](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A164%3A38%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فمن خاف من - 2-182#Teks ayat|Al-Baqarah 2:182]]
+  - Bentuk ayat: `بَيْنَهُمْ`
+  - Makna pada ayat: diantara mereka
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف مكان منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف مكان منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:182:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A182%3A9%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولا تأكلوا أموالكم - 2-188#Teks ayat|Al-Baqarah 2:188]]
+  - Bentuk ayat: `بَيْنَكُم`
+  - Makna pada ayat: antara kamu
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 2nd person masculine plural possessive pronoun ; ظرف مكان منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُم` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 2nd person masculine plural possessive pronoun ; ظرف مكان منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:188:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A188%3A4%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/كان الناس أمة - 2-213#Teks ayat|Al-Baqarah 2:213]]
+  - Bentuk ayat: `بَيْنَ`
+  - Makna pada ayat: diantara
+  - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 2:213:15](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A213%3A15%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/كان الناس أمة - 2-213#Teks ayat|Al-Baqarah 2:213]]
+  - Bentuk ayat: `بَيْنَهُمْ ۖ`
+  - Makna pada ayat: diantara mereka
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف مكان منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف مكان منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:213:32](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A213%3A32%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولا تجعلوا الله - 2-224#Teks ayat|Al-Baqarah 2:224]]
+  - Bentuk ayat: `بَيْنَ`
+  - Makna pada ayat: diantara
+  - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 2:224:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A224%3A10%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا طلقتم النساء - 2-232#Teks ayat|Al-Baqarah 2:232]]
+  - Bentuk ayat: `بَيْنَهُم`
+  - Makna pada ayat: diantara mereka
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف مكان منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُم` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف مكان منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:232:13](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A232%3A13%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإن طلقتموهن من - 2-237#Teks ayat|Al-Baqarah 2:237]]
+  - Bentuk ayat: `بَيْنَكُمْ ۚ`
+  - Makna pada ayat: diantara kamu
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 2nd person masculine plural possessive pronoun ; ظرف مكان منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 2nd person masculine plural possessive pronoun ; ظرف مكان منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:237:30](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A237%3A30%29)
 ## Pertanyaan terbuka
 
 ## Tautan

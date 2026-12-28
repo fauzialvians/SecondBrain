@@ -22,6 +22,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/واذكر ربك في - 7-205#Teks ayat|Al-A'raf 7:205]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إذ قال الله - 5-110#Teks ayat|Al-Ma'idah 5:110]]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/قال رب اجعل - 3-41#Teks ayat|Ali 'Imran 3:41]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فاذكروني أذكركم واشكروا - 2-152#Teks ayat|Al-Baqarah 2:152]"
 cssclasses:
   - arabic-note
 ---
@@ -186,6 +187,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; الواو عاطفة ; فعل أمر`
   - Sumber: [QAC 3:41:15](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A41%3A15%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فاذكروني أذكركم واشكروا - 2-152#Teks ayat|Al-Baqarah 2:152]]
+  - Bentuk ayat: `أَذْكُرْكُمْ`
+  - Makna pada ayat: Aku ingat kepadamu
+  - Fungsi gramatikal: V – 1st person singular imperfect verb, jussive mood ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع مجزوم والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `V – 1st person singular imperfect verb, jussive mood ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع مجزوم والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 2:152:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A152%3A2%29)
 ## Pertanyaan terbuka
 
 ## Tautan

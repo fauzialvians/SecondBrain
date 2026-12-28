@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/قل أنفقوا طوعا - 9-53#Teks ayat|At-Tawbah 9:53]]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-254#Teks ayat|Al-Baqarah 2:254]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-267#Teks ayat|Al-Baqarah 2:267]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وأنفقوا في سبيل - 2-195#Teks ayat|Al-Baqarah 2:195]"
 cssclasses:
   - arabic-note
 ---
@@ -103,6 +104,14 @@ cssclasses:
   - Fungsi gramatikal: V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل
   - Morfologi QAC: `V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 2:267:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A267%3A4%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وأنفقوا في سبيل - 2-195#Teks ayat|Al-Baqarah 2:195]]
+  - Bentuk ayat: `وَأَنفِقُوا`
+  - Makna pada ayat: dan belanjakanlah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:195:1](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A195%3A1%29)
 ## Pertanyaan terbuka
 
 ## Tautan

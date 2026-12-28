@@ -11,6 +11,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قل تعالوا أتل - 6-151#Teks ayat|Al-An'am 6:151]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ولا تقربوا مال - 6-152#Teks ayat|Al-An'am 6:152]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-43#Teks ayat|An-Nisa 4:43]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أحل لكم ليلة - 2-187#Teks ayat|Al-Baqarah 2:187]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ويسألونك عن المحيض - 2-222#Teks ayat|Al-Baqarah 2:222]"
 cssclasses:
   - arabic-note
 ---
@@ -87,6 +89,22 @@ cssclasses:
   - Morfologi QAC: `V – 2nd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 4:43:5](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A43%3A5%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أحل لكم ليلة - 2-187#Teks ayat|Al-Baqarah 2:187]]
+  - Bentuk ayat: `تَقْرَبُوهَا ۗ`
+  - Makna pada ayat: kamu mendekatinya
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; PRON – 3rd person feminine singular object pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل و«ها» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هَا` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; PRON – 3rd person feminine singular object pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل و«ها» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 2:187:58](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A187%3A58%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ويسألونك عن المحيض - 2-222#Teks ayat|Al-Baqarah 2:222]]
+  - Bentuk ayat: `تَقْرَبُوهُنَّ`
+  - Makna pada ayat: kamu mendekati mereka
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; PRON – 3rd person feminine plural object pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل و«هن» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُنَّ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; PRON – 3rd person feminine plural object pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل و«هن» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 2:222:12](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A222%3A12%29)
 ## Pertanyaan terbuka
 
 ## Tautan

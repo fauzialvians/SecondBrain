@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "berlepas diri"
 occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/وما كان استغفار - 9-114#Teks ayat|At-Tawbah 9:114]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إذ تبرأ الذين - 2-166#Teks ayat|Al-Baqarah 2:166]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine singular (form V) perfect verb ; فعل ماض`
   - Sumber: [QAC 9:114:17](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A114%3A17%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إذ تبرأ الذين - 2-166#Teks ayat|Al-Baqarah 2:166]]
+  - Bentuk ayat: `تَبَرَّأَ`
+  - Makna pada ayat: berlepas tangan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form V) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form V) perfect verb ; فعل ماض`
+  - Sumber: [QAC 2:166:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A166%3A2%29)
 ## Pertanyaan terbuka
 
 ## Tautan

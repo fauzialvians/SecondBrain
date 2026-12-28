@@ -16,6 +16,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أهل الكتاب لا - 4-171#Teks ayat|An-Nisa 4:171]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أهل الكتاب قد - 5-19#Teks ayat|Al-Ma'idah 5:19]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-94#Teks ayat|An-Nisa 4:94]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولا تقولوا لمن - 2-154#Teks ayat|Al-Baqarah 2:154]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إنما يأمركم بالسوء - 2-169#Teks ayat|Al-Baqarah 2:169]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولا جناح عليكم - 2-235#Teks ayat|Al-Baqarah 2:235]"
 cssclasses:
   - arabic-note
 ---
@@ -140,6 +143,27 @@ cssclasses:
   - Morfologi QAC: `V – 2nd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 4:94:11](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A94%3A11%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولا تقولوا لمن - 2-154#Teks ayat|Al-Baqarah 2:154]]
+  - Bentuk ayat: `تَقُولُوا`
+  - Makna pada ayat: kamu mengatakan
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:154:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A154%3A2%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إنما يأمركم بالسوء - 2-169#Teks ayat|Al-Baqarah 2:169]]
+  - Bentuk ayat: `تَقُولُوا`
+  - Makna pada ayat: kamu mengatakan
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:169:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A169%3A6%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولا جناح عليكم - 2-235#Teks ayat|Al-Baqarah 2:235]]
+  - Bentuk ayat: `تَقُولُوا`
+  - Makna pada ayat: kamu mengucapkan
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:235:24](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A235%3A24%29)
 ## Pertanyaan terbuka
 
 

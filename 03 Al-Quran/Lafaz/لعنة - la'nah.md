@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/وأتبعوا في هذه - 11-99#Teks ayat|Hud 11:99]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ونادى أصحاب الجنة - 7-44#Teks ayat|Al-A'raf 7:44]]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/أولئك جزاؤهم أن - 3-87#Teks ayat|Ali 'Imran 3:87]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين كفروا - 2-161#Teks ayat|Al-Baqarah 2:161]"
 cssclasses:
   - arabic-note
 ---
@@ -128,6 +129,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
   - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
   - Sumber: [QAC 3:87:5](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A87%3A5%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين كفروا - 2-161#Teks ayat|Al-Baqarah 2:161]]
+  - Bentuk ayat: `لَعْنَةُ`
+  - Makna pada ayat: kutukan/laknat
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 2:161:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A161%3A9%29)
 ## Pertanyaan terbuka
 
 ## Tautan

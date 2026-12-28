@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/065 At-Talaq/أسكنوهن من حيث - 65-6#Teks ayat|At-Talaq 65:6]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/والمحصنات من النساء - 4-24#Teks ayat|An-Nisa 4:24]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ولكل جعلنا موالي - 4-33#Teks ayat|An-Nisa 4:33]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ويسألونك عن المحيض - 2-222#Teks ayat|Al-Baqarah 2:222]"
 cssclasses:
   - arabic-note
 ---
@@ -73,6 +74,14 @@ cssclasses:
   - Morfologi QAC: `RSLT – prefixed result particle ; V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; الفاء واقعة في جواب الشرط ; فعل أمر والواو ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 4:33:11](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A33%3A11%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ويسألونك عن المحيض - 2-222#Teks ayat|Al-Baqarah 2:222]]
+  - Bentuk ayat: `فَأْتُوهُنَّ`
+  - Makna pada ayat: maka datangilah
+  - Fungsi gramatikal: RSLT – prefixed result particle ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; PRON – 3rd person feminine plural object pronoun ; الفاء واقعة في جواب الشرط ; فعل أمر والواو ضمير متصل في محل رفع فاعل و«هن» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (partikel fa prefiks), `هُنَّ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `RSLT – prefixed result particle ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; PRON – 3rd person feminine plural object pronoun ; الفاء واقعة في جواب الشرط ; فعل أمر والواو ضمير متصل في محل رفع فاعل و«هن» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 2:222:17](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A222%3A17%29)
 ## Pertanyaan terbuka
 
 ## Tautan

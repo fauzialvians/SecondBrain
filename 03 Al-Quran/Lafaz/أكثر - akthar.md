@@ -82,6 +82,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قل يا أهل الكتاب - 5-59#Teks ayat|Al-Ma'idah 5:59]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/كنتم خير أمة - 3-110#Teks ayat|Ali 'Imran 3:110]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ولكم نصف ما - 4-12#Teks ayat|An-Nisa 4:12]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تر إلى - 2-243#Teks ayat|Al-Baqarah 2:243]"
 cssclasses:
   - arabic-note
 ---
@@ -750,6 +751,13 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine singular noun ; اسم منصوب`
   - Sumber: [QAC 4:12:67](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A12%3A67%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تر إلى - 2-243#Teks ayat|Al-Baqarah 2:243]]
+  - Bentuk ayat: `أَكْثَرَ`
+  - Makna pada ayat: kebanyakan
+  - Fungsi gramatikal: N – accusative masculine singular noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine singular noun ; اسم منصوب`
+  - Sumber: [QAC 2:243:25](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A243%3A25%29)
 ## Pertanyaan terbuka
 
 

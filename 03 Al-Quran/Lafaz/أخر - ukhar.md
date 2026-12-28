@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/وقال الملك إني - 12-43#Teks ayat|Yusuf 12:43]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/يوسف أيها الصديق - 12-46#Teks ayat|Yusuf 12:46]]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/هو الذي أنزل - 3-7#Teks ayat|Ali 'Imran 3:7]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أياما معدودات فمن - 2-184#Teks ayat|Al-Baqarah 2:184]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/شهر رمضان الذي - 2-185#Teks ayat|Al-Baqarah 2:185]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +61,20 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative feminine plural noun ; الواو عاطفة ; اسم مرفوع`
   - Sumber: [QAC 3:7:12](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A7%3A12%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أياما معدودات فمن - 2-184#Teks ayat|Al-Baqarah 2:184]]
+  - Bentuk ayat: `أُخَرَ ۚ`
+  - Makna pada ayat: lain
+  - Fungsi gramatikal: ADJ – genitive feminine plural adjective ; صفة مجرورة
+  - Morfologi QAC: `ADJ – genitive feminine plural adjective ; صفة مجرورة`
+  - Sumber: [QAC 2:184:13](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A184%3A13%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/شهر رمضان الذي - 2-185#Teks ayat|Al-Baqarah 2:185]]
+  - Bentuk ayat: `أُخَرَ ۗ`
+  - Makna pada ayat: lain
+  - Fungsi gramatikal: ADJ – genitive feminine plural adjective ; صفة مجرورة
+  - Morfologi QAC: `ADJ – genitive feminine plural adjective ; صفة مجرورة`
+  - Sumber: [QAC 2:185:27](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A185%3A27%29)
 ## Pertanyaan terbuka
 
 ## Tautan

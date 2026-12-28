@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "mereka senantiasa"
 occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/ولو شاء ربك - 11-118#Teks ayat|Hud 11:118]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يسألونك عن الشهر - 2-217#Teks ayat|Al-Baqarah 2:217]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,13 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 11:118:9](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A118%3A9%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يسألونك عن الشهر - 2-217#Teks ayat|Al-Baqarah 2:217]]
+  - Bentuk ayat: `يَزَالُونَ`
+  - Makna pada ayat: mereka berhenti
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:217:30](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A217%3A30%29)
 ## Pertanyaan terbuka
 
 ## Tautan

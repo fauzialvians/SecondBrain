@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/لعلنا نتبع السحرة - 26-40#Teks ayat|Ash-Shu'ara 26:40]]"
   - "[[03 Al-Quran/Ayat/020 Taha/ولو أنا أهلكناهم - 20-134#Teks ayat|Taha 20:134]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وأنذر الناس يوم - 14-44#Teks ayat|Ibrahim 14:44]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا قيل لهم - 2-170#Teks ayat|Al-Baqarah 2:170]"
 cssclasses:
   - arabic-note
 ---
@@ -104,6 +105,13 @@ cssclasses:
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural (form VIII) imperfect verb, jussive mood ; الواو عاطفة ; فعل مضارع مجزوم`
   - Sumber: [QAC 14:44:16](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A44%3A16%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا قيل لهم - 2-170#Teks ayat|Al-Baqarah 2:170]]
+  - Bentuk ayat: `نَتَّبِعُ`
+  - Makna pada ayat: kami mengikuti
+  - Fungsi gramatikal: V – 1st person plural (form VIII) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 1st person plural (form VIII) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 2:170:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A170%3A10%29)
 ## Pertanyaan terbuka
 
 ## Tautan

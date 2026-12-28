@@ -95,6 +95,7 @@ occurrences:
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/هو الذي يصوركم - 3-6#Teks ayat|Ali 'Imran 3:6]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/شهد الله أنه - 3-18#Teks ayat|Ali 'Imran 3:18]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن هذا لهو - 3-62#Teks ayat|Ali 'Imran 3:62]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإلهكم إله واحد - 2-163#Teks ayat|Al-Baqarah 2:163]"
 cssclasses:
   - arabic-note
 ---
@@ -940,6 +941,28 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine singular indefinite noun ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine singular indefinite noun ; اسم مجرور`
   - Sumber: [QAC 3:62:8](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A62%3A8%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإلهكم إله واحد - 2-163#Teks ayat|Al-Baqarah 2:163]]
+  - Bentuk ayat: `وَإِلَٰهُكُمْ`
+  - Makna pada ayat: dan Tuhanmu
+  - Fungsi gramatikal: REM – prefixed resumption particle ; N – nominative masculine singular noun ; PRON – 2nd person masculine plural possessive pronoun ; الواو استئنافية ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `كُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `REM – prefixed resumption particle ; N – nominative masculine singular noun ; PRON – 2nd person masculine plural possessive pronoun ; الواو استئنافية ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:163:1](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A163%3A1%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإلهكم إله واحد - 2-163#Teks ayat|Al-Baqarah 2:163]]
+  - Bentuk ayat: `إِلَٰهٌ`
+  - Makna pada ayat: Tuhan
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 2:163:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A163%3A2%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإلهكم إله واحد - 2-163#Teks ayat|Al-Baqarah 2:163]]
+  - Bentuk ayat: `إِلَٰهَ`
+  - Makna pada ayat: Tuhan
+  - Fungsi gramatikal: N – accusative masculine singular noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine singular noun ; اسم منصوب`
+  - Sumber: [QAC 2:163:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A163%3A5%29)
 ## Pertanyaan terbuka
 
 ## Tautan

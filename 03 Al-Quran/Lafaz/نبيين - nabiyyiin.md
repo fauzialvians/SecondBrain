@@ -16,6 +16,8 @@ occurrences:
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين يكفرون - 3-21#Teks ayat|Ali 'Imran 3:21]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/ولا يأمركم أن - 3-80#Teks ayat|Ali 'Imran 3:80]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/وإذ أخذ الله - 3-81#Teks ayat|Ali 'Imran 3:81]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ليس البر أن - 2-177#Teks ayat|Al-Baqarah 2:177]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/كان الناس أمة - 2-213#Teks ayat|Al-Baqarah 2:213]"
 cssclasses:
   - arabic-note
 ---
@@ -129,6 +131,21 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
   - Sumber: [QAC 3:81:5](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A81%3A5%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ليس البر أن - 2-177#Teks ayat|Al-Baqarah 2:177]]
+  - Bentuk ayat: `وَالنَّبِيِّينَ`
+  - Makna pada ayat: dan Nabi-Nabi
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 2:177:18](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A177%3A18%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/كان الناس أمة - 2-213#Teks ayat|Al-Baqarah 2:213]]
+  - Bentuk ayat: `النَّبِيِّينَ`
+  - Makna pada ayat: para Nabi
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 2:213:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A213%3A7%29)
 ## Pertanyaan terbuka
 
 ## Tautan

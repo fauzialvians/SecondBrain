@@ -10,6 +10,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/يا بني آدم إما - 7-35#Teks ayat|Al-A'raf 7:35]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-77#Teks ayat|An-Nisa 4:77]]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/بلى من أوفى - 3-76#Teks ayat|Ali 'Imran 3:76]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يسألونك عن الأهلة - 2-189#Teks ayat|Al-Baqarah 2:189]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/واذكروا الله في - 2-203#Teks ayat|Al-Baqarah 2:203]"
 cssclasses:
   - arabic-note
 ---
@@ -75,6 +77,20 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form VIII) perfect verb ; الواو عاطفة ; فعل ماض`
   - Sumber: [QAC 3:76:5](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A76%3A5%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يسألونك عن الأهلة - 2-189#Teks ayat|Al-Baqarah 2:189]]
+  - Bentuk ayat: `اتَّقَىٰ ۗ`
+  - Makna pada ayat: bertakwa
+  - Fungsi gramatikal: V – 3rd person masculine singular (form VIII) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form VIII) perfect verb ; فعل ماض`
+  - Sumber: [QAC 2:189:19](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A189%3A19%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/واذكروا الله في - 2-203#Teks ayat|Al-Baqarah 2:203]]
+  - Bentuk ayat: `اتَّقَىٰ ۗ`
+  - Makna pada ayat: bertakwa
+  - Fungsi gramatikal: V – 3rd person masculine singular (form VIII) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form VIII) perfect verb ; فعل ماض`
+  - Sumber: [QAC 2:203:19](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A203%3A19%29)
 ## Pertanyaan terbuka
 
 ## Tautan

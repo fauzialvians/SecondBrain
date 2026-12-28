@@ -14,6 +14,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/من أجل ذلك - 5-32#Teks ayat|Al-Ma'idah 5:32]]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تر إلى - 2-258#Teks ayat|Al-Baqarah 2:258]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/ورسولا إلى بني - 3-49#Teks ayat|Ali 'Imran 3:49]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن في خلق السماوات - 2-164#Teks ayat|Al-Baqarah 2:164]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تر إلى - 2-243#Teks ayat|Al-Baqarah 2:243]"
 cssclasses:
   - arabic-note
 ---
@@ -123,6 +125,22 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person singular (form IV) imperfect verb ; الواو عاطفة ; فعل مضارع`
   - Sumber: [QAC 3:49:27](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A49%3A27%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إن في خلق السماوات - 2-164#Teks ayat|Al-Baqarah 2:164]]
+  - Bentuk ayat: `فَأَحْيَا`
+  - Makna pada ayat: maka/lalu Dia menghidupkan
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular (form IV) perfect verb ; الفاء عاطفة ; فعل ماض
+  - Imbuhan: `فَ` (partikel fa prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular (form IV) perfect verb ; الفاء عاطفة ; فعل ماض`
+  - Sumber: [QAC 2:164:24](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A164%3A24%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تر إلى - 2-243#Teks ayat|Al-Baqarah 2:243]]
+  - Bentuk ayat: `أَحْيَاهُمْ ۚ`
+  - Makna pada ayat: Dia menghidupkan mereka
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) perfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 2:243:17](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A243%3A17%29)
 ## Pertanyaan terbuka
 
 ## Tautan

@@ -23,6 +23,8 @@ occurrences:
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/الذين ينفقون أموالهم - 2-262#Teks ayat|Al-Baqarah 2:262]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومثل الذين ينفقون - 2-265#Teks ayat|Al-Baqarah 2:265]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/الذين ينفقون أموالهم - 2-274#Teks ayat|Al-Baqarah 2:274]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يسألونك ماذا ينفقون - 2-215#Teks ayat|Al-Baqarah 2:215]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يسألونك عن الخمر - 2-219#Teks ayat|Al-Baqarah 2:219]"
 cssclasses:
   - arabic-note
 ---
@@ -200,6 +202,20 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
   - Morfologi QAC: `V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 2:274:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A274%3A2%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يسألونك ماذا ينفقون - 2-215#Teks ayat|Al-Baqarah 2:215]]
+  - Bentuk ayat: `يُنفِقُونَ ۖ`
+  - Makna pada ayat: mereka nafkahkan
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:215:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A215%3A3%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يسألونك عن الخمر - 2-219#Teks ayat|Al-Baqarah 2:219]]
+  - Bentuk ayat: `يُنفِقُونَ`
+  - Makna pada ayat: mereka nafkahkan
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:219:17](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A219%3A17%29)
 ## Pertanyaan terbuka
 
 ## Tautan

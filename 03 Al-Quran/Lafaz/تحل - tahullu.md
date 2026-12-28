@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "terjadi"
 occurrences:
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/ولو أن قرآنا - 13-31#Teks ayat|Ar-Ra'd 13:31]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فإن طلقها فلا - 2-230#Teks ayat|Al-Baqarah 2:230]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person feminine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 13:31:39](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A31%3A39%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فإن طلقها فلا - 2-230#Teks ayat|Al-Baqarah 2:230]]
+  - Bentuk ayat: `تَحِلُّ`
+  - Makna pada ayat: halal
+  - Fungsi gramatikal: V – 3rd person feminine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person feminine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 2:230:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A230%3A4%29)
 ## Pertanyaan terbuka
 
 ## Tautan

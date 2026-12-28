@@ -43,6 +43,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/الرجال قوامون على - 4-34#Teks ayat|An-Nisa 4:34]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/وآتوا اليتامى أموالهم - 4-2#Teks ayat|An-Nisa 4:2]]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-282#Teks ayat|Al-Baqarah 2:282]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يسألونك عن الشهر - 2-217#Teks ayat|Al-Baqarah 2:217]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يسألونك عن الخمر - 2-219#Teks ayat|Al-Baqarah 2:219]"
 cssclasses:
   - arabic-note
 ---
@@ -379,6 +381,20 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
   - Sumber: [QAC 2:282:84](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A282%3A84%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يسألونك عن الشهر - 2-217#Teks ayat|Al-Baqarah 2:217]]
+  - Bentuk ayat: `كَبِيرٌ ۖ`
+  - Makna pada ayat: besar (dosanya)
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 2:217:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A217%3A10%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يسألونك عن الخمر - 2-219#Teks ayat|Al-Baqarah 2:219]]
+  - Bentuk ayat: `كَبِيرٌ`
+  - Makna pada ayat: besar
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 2:219:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A219%3A8%29)
 ## Pertanyaan terbuka
 
 ## Tautan

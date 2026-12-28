@@ -26,6 +26,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين كفروا - 3-116#Teks ayat|Ali 'Imran 3:116]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يوصيكم الله في - 4-11#Teks ayat|An-Nisa 4:11]]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين كفروا - 3-10#Teks ayat|Ali 'Imran 3:10]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/والوالدات يرضعن أولادهن - 2-233#Teks ayat|Al-Baqarah 2:233]"
 cssclasses:
   - arabic-note
 ---
@@ -240,6 +241,22 @@ cssclasses:
   - Imbuhan: `هُم` (imbuhan/akhiran terlepas dari identitas canonical)
   - Morfologi QAC: `N – nominative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 3:10:9](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A10%3A9%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/والوالدات يرضعن أولادهن - 2-233#Teks ayat|Al-Baqarah 2:233]]
+  - Bentuk ayat: `أَوْلَادَهُنَّ`
+  - Makna pada ayat: anak-anak mereka
+  - Fungsi gramatikal: N – accusative masculine plural noun ; PRON – 3rd person feminine plural possessive pronoun ; اسم منصوب و«هن» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُنَّ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 3rd person feminine plural possessive pronoun ; اسم منصوب و«هن» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:233:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A233%3A3%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/والوالدات يرضعن أولادهن - 2-233#Teks ayat|Al-Baqarah 2:233]]
+  - Bentuk ayat: `أَوْلَادَكُمْ`
+  - Makna pada ayat: anak-anakmu
+  - Fungsi gramatikal: N – accusative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:233:48](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A233%3A48%29)
 ## Pertanyaan terbuka
 
 ## Tautan

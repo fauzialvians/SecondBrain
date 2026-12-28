@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/ولا تكونوا كالذين - 8-47#Teks ayat|Al-Anfal 8:47]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/لو خرجوا فيكم - 9-47#Teks ayat|At-Tawbah 9:47]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذا جاءوكم قالوا - 5-61#Teks ayat|Al-Ma'idah 5:61]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تر إلى - 2-243#Teks ayat|Al-Baqarah 2:243]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +69,13 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 5:61:10](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A61%3A10%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تر إلى - 2-243#Teks ayat|Al-Baqarah 2:243]]
+  - Bentuk ayat: `خَرَجُوا`
+  - Makna pada ayat: (mereka) keluar
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:243:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A243%3A5%29)
 ## Pertanyaan terbuka
 
 ## Tautan

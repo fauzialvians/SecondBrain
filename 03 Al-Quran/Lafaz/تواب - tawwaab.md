@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/وعلى الثلاثة الذين - 9-118#Teks ayat|At-Tawbah 9:118]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/وما أرسلنا من - 4-64#Teks ayat|An-Nisa 4:64]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/واللذان يأتيانها منكم - 4-16#Teks ayat|An-Nisa 4:16]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إلا الذين تابوا - 2-160#Teks ayat|Al-Baqarah 2:160]"
 cssclasses:
   - arabic-note
 ---
@@ -94,6 +95,13 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine singular indefinite active participle ; اسم منصوب`
   - Sumber: [QAC 4:16:13](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A16%3A13%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إلا الذين تابوا - 2-160#Teks ayat|Al-Baqarah 2:160]]
+  - Bentuk ayat: `التَّوَّابُ`
+  - Makna pada ayat: Maha Penerima taubat
+  - Fungsi gramatikal: N – nominative masculine singular active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular active participle ; اسم مرفوع`
+  - Sumber: [QAC 2:160:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A160%3A10%29)
 ## Pertanyaan terbuka
 
 ## Tautan

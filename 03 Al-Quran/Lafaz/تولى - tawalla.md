@@ -25,6 +25,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/من يطع الرسول - 4-80#Teks ayat|An-Nisa 4:80]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن يشاقق الرسول - 4-115#Teks ayat|An-Nisa 4:115]]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/فمن تولى بعد - 3-82#Teks ayat|Ali 'Imran 3:82]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا تولى سعى - 2-205#Teks ayat|Al-Baqarah 2:205]"
 cssclasses:
   - arabic-note
 ---
@@ -206,6 +207,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form V) perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular (form V) perfect verb ; فعل ماض`
   - Sumber: [QAC 3:82:2](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A82%3A2%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا تولى سعى - 2-205#Teks ayat|Al-Baqarah 2:205]]
+  - Bentuk ayat: `تَوَلَّىٰ`
+  - Makna pada ayat: ia berpaling
+  - Fungsi gramatikal: V – 3rd person masculine singular (form V) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form V) perfect verb ; فعل ماض`
+  - Sumber: [QAC 2:205:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A205%3A2%29)
 ## Pertanyaan terbuka
 
 - Gloss Quran.com untuk `تَوَلَّىٰ` (4:115:16) adalah “dia kuasai”, sedangkan terjemahan Kemenag memakai “kesesatannya”. Perlu dibandingkan dengan rujukan leksikal.

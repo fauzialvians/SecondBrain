@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "sekiranya kamu"
 occurrences:
   - "[[03 Al-Quran/Ayat/047 Muhammad/فهل عسيتم إن - 47-22#Teks ayat|Muhammad 47:22]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تر إلى - 2-246#Teks ayat|Al-Baqarah 2:246]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,13 @@ cssclasses:
   - Morfologi QAC: `V – 2nd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 47:22:2](https://corpus.quran.com/wordmorphology.jsp?location=%2847%3A22%3A2%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تر إلى - 2-246#Teks ayat|Al-Baqarah 2:246]]
+  - Bentuk ayat: `عَسَيْتُمْ`
+  - Makna pada ayat: kamu mungkin sekali
+  - Fungsi gramatikal: V – 2nd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع اسم «عسي»
+  - Morfologi QAC: `V – 2nd person masculine plural perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع اسم «عسي»`
+  - Sumber: [QAC 2:246:24](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A246%3A24%29)
 ## Pertanyaan terbuka
 
 ## Tautan

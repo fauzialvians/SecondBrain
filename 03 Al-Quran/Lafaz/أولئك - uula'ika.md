@@ -171,6 +171,18 @@ occurrences:
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/أولئك جزاؤهم أن - 3-87#Teks ayat|Ali 'Imran 3:87]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين كفروا - 3-90#Teks ayat|Ali 'Imran 3:90]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين كفروا - 3-91#Teks ayat|Ali 'Imran 3:91]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أولئك عليهم صلوات - 2-157#Teks ayat|Al-Baqarah 2:157]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين يكتمون - 2-159#Teks ayat|Al-Baqarah 2:159]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إلا الذين تابوا - 2-160#Teks ayat|Al-Baqarah 2:160]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين كفروا - 2-161#Teks ayat|Al-Baqarah 2:161]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين يكتمون - 2-174#Teks ayat|Al-Baqarah 2:174]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أولئك الذين اشتروا - 2-175#Teks ayat|Al-Baqarah 2:175]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ليس البر أن - 2-177#Teks ayat|Al-Baqarah 2:177]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أولئك لهم نصيب - 2-202#Teks ayat|Al-Baqarah 2:202]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يسألونك عن الشهر - 2-217#Teks ayat|Al-Baqarah 2:217]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين آمنوا - 2-218#Teks ayat|Al-Baqarah 2:218]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولا تنكحوا المشركات - 2-221#Teks ayat|Al-Baqarah 2:221]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الطلاق مرتان فإمساك - 2-229#Teks ayat|Al-Baqarah 2:229]"
 cssclasses:
   - arabic-note
 ---
@@ -1507,6 +1519,117 @@ cssclasses:
   - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
   - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
   - Sumber: [QAC 3:91:17](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A91%3A17%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أولئك عليهم صلوات - 2-157#Teks ayat|Al-Baqarah 2:157]]
+  - Bentuk ayat: `أُولَٰئِكَ`
+  - Makna pada ayat: mereka itu
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 2:157:1](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A157%3A1%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أولئك عليهم صلوات - 2-157#Teks ayat|Al-Baqarah 2:157]]
+  - Bentuk ayat: `وَأُولَٰئِكَ`
+  - Makna pada ayat: dan mereka itu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; DEM – plural demonstrative pronoun ; الواو عاطفة ; اسم اشارة
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; DEM – plural demonstrative pronoun ; الواو عاطفة ; اسم اشارة`
+  - Sumber: [QAC 2:157:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A157%3A7%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين يكتمون - 2-159#Teks ayat|Al-Baqarah 2:159]]
+  - Bentuk ayat: `أُولَٰئِكَ`
+  - Makna pada ayat: mereka itulah
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 2:159:16](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A159%3A16%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إلا الذين تابوا - 2-160#Teks ayat|Al-Baqarah 2:160]]
+  - Bentuk ayat: `فَأُولَٰئِكَ`
+  - Makna pada ayat: maka mereka itulah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; DEM – plural demonstrative pronoun ; الفاء استئنافية ; اسم اشارة
+  - Imbuhan: `فَ` (partikel fa prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; DEM – plural demonstrative pronoun ; الفاء استئنافية ; اسم اشارة`
+  - Sumber: [QAC 2:160:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A160%3A6%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين كفروا - 2-161#Teks ayat|Al-Baqarah 2:161]]
+  - Bentuk ayat: `أُولَٰئِكَ`
+  - Makna pada ayat: mereka itu
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 2:161:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A161%3A7%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين يكتمون - 2-174#Teks ayat|Al-Baqarah 2:174]]
+  - Bentuk ayat: `أُولَٰئِكَ`
+  - Makna pada ayat: mereka itulah
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 2:174:13](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A174%3A13%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أولئك الذين اشتروا - 2-175#Teks ayat|Al-Baqarah 2:175]]
+  - Bentuk ayat: `أُولَٰئِكَ`
+  - Makna pada ayat: mereka itulah
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 2:175:1](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A175%3A1%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ليس البر أن - 2-177#Teks ayat|Al-Baqarah 2:177]]
+  - Bentuk ayat: `أُولَٰئِكَ`
+  - Makna pada ayat: mereka itulah
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 2:177:46](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A177%3A46%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ليس البر أن - 2-177#Teks ayat|Al-Baqarah 2:177]]
+  - Bentuk ayat: `وَأُولَٰئِكَ`
+  - Makna pada ayat: dan mereka itu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; DEM – plural demonstrative pronoun ; الواو عاطفة ; اسم اشارة
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; DEM – plural demonstrative pronoun ; الواو عاطفة ; اسم اشارة`
+  - Sumber: [QAC 2:177:49](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A177%3A49%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أولئك لهم نصيب - 2-202#Teks ayat|Al-Baqarah 2:202]]
+  - Bentuk ayat: `أُولَٰئِكَ`
+  - Makna pada ayat: mereka itulah
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 2:202:1](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A202%3A1%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يسألونك عن الشهر - 2-217#Teks ayat|Al-Baqarah 2:217]]
+  - Bentuk ayat: `فَأُولَٰئِكَ`
+  - Makna pada ayat: maka mereka itu
+  - Fungsi gramatikal: RSLT – prefixed result particle ; DEM – plural demonstrative pronoun ; الفاء واقعة في جواب الشرط ; اسم اشارة
+  - Imbuhan: `فَ` (partikel fa prefiks)
+  - Morfologi QAC: `RSLT – prefixed result particle ; DEM – plural demonstrative pronoun ; الفاء واقعة في جواب الشرط ; اسم اشارة`
+  - Sumber: [QAC 2:217:46](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A217%3A46%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يسألونك عن الشهر - 2-217#Teks ayat|Al-Baqarah 2:217]]
+  - Bentuk ayat: `وَأُولَٰئِكَ`
+  - Makna pada ayat: dan mereka itu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; DEM – plural demonstrative pronoun ; الواو عاطفة ; اسم اشارة
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; DEM – plural demonstrative pronoun ; الواو عاطفة ; اسم اشارة`
+  - Sumber: [QAC 2:217:52](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A217%3A52%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين آمنوا - 2-218#Teks ayat|Al-Baqarah 2:218]]
+  - Bentuk ayat: `أُولَٰئِكَ`
+  - Makna pada ayat: mereka itu
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 2:218:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A218%3A10%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولا تنكحوا المشركات - 2-221#Teks ayat|Al-Baqarah 2:221]]
+  - Bentuk ayat: `أُولَٰئِكَ`
+  - Makna pada ayat: mereka itu
+  - Fungsi gramatikal: DEM – plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 2:221:25](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A221%3A25%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الطلاق مرتان فإمساك - 2-229#Teks ayat|Al-Baqarah 2:229]]
+  - Bentuk ayat: `فَأُولَٰئِكَ`
+  - Makna pada ayat: maka mereka itulah
+  - Fungsi gramatikal: RSLT – prefixed result particle ; DEM – plural demonstrative pronoun ; الفاء واقعة في جواب الشرط ; اسم اشارة
+  - Imbuhan: `فَ` (partikel fa prefiks)
+  - Morfologi QAC: `RSLT – prefixed result particle ; DEM – plural demonstrative pronoun ; الفاء واقعة في جواب الشرط ; اسم اشارة`
+  - Sumber: [QAC 2:229:44](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A229%3A44%29)
 ## Pertanyaan terbuka
 
 ## Tautan

@@ -18,6 +18,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين تولوا - 3-155#Teks ayat|Ali 'Imran 3:155]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ولكم نصف ما - 4-12#Teks ayat|An-Nisa 4:12]]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/قول معروف ومغفرة - 2-263#Teks ayat|Al-Baqarah 2:263]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/لا يؤاخذكم الله - 2-225#Teks ayat|Al-Baqarah 2:225]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولا جناح عليكم - 2-235#Teks ayat|Al-Baqarah 2:235]"
 cssclasses:
   - arabic-note
 ---
@@ -150,6 +152,20 @@ cssclasses:
   - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
   - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
   - Sumber: [QAC 2:263:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A263%3A11%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/لا يؤاخذكم الله - 2-225#Teks ayat|Al-Baqarah 2:225]]
+  - Bentuk ayat: `حَلِيمٌ`
+  - Makna pada ayat: Maha Penyantun
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 2:225:14](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A225%3A14%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولا جناح عليكم - 2-235#Teks ayat|Al-Baqarah 2:235]]
+  - Bentuk ayat: `حَلِيمٌ`
+  - Makna pada ayat: Maha Penyantun
+  - Fungsi gramatikal: ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة
+  - Morfologi QAC: `ADJ – nominative masculine singular indefinite adjective ; صفة مرفوعة`
+  - Sumber: [QAC 2:235:47](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A235%3A47%29)
 ## Pertanyaan terbuka
 
 

@@ -11,6 +11,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/وإذا قيل لهم - 25-60#Teks ayat|Al-Furqan 25:60]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/أوعجبتم أن جاءكم - 7-69#Teks ayat|Al-A'raf 7:69]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/الذين قال لهم - 3-173#Teks ayat|Ali 'Imran 3:173]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الحج أشهر معلومات - 2-197#Teks ayat|Al-Baqarah 2:197]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقال لهم نبيهم - 2-247#Teks ayat|Al-Baqarah 2:247]"
 cssclasses:
   - arabic-note
 ---
@@ -92,6 +94,21 @@ cssclasses:
   - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; الفاء عاطفة ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 3:173:11](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A173%3A11%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الحج أشهر معلومات - 2-197#Teks ayat|Al-Baqarah 2:197]]
+  - Bentuk ayat: `الزَّادِ`
+  - Makna pada ayat: bekal
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 2:197:25](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A197%3A25%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقال لهم نبيهم - 2-247#Teks ayat|Al-Baqarah 2:247]]
+  - Bentuk ayat: `وَزَادَهُ`
+  - Makna pada ayat: dan Dia menambah/menganugerahi
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine singular object pronoun ; الواو عاطفة ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هُ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine singular object pronoun ; الواو عاطفة ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 2:247:31](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A247%3A31%29)
 ## Pertanyaan terbuka
 
 ## Tautan

@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/إذ تمشي أختك - 20-40#Teks ayat|Taha 20:40]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/وإن من شيء - 15-21#Teks ayat|Al-Hijr 15:21]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/أنزل من السماء - 13-17#Teks ayat|Ar-Ra'd 13:17]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/لا جناح عليكم - 2-236#Teks ayat|Al-Baqarah 2:236]"
 cssclasses:
   - arabic-note
 ---
@@ -120,6 +121,22 @@ cssclasses:
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; جار ومجرور و«ها» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 13:17:7](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A17%3A7%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/لا جناح عليكم - 2-236#Teks ayat|Al-Baqarah 2:236]]
+  - Bentuk ayat: `قَدَرُهُ`
+  - Makna pada ayat: menurut kemampuannya
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:236:17](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A236%3A17%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/لا جناح عليكم - 2-236#Teks ayat|Al-Baqarah 2:236]]
+  - Bentuk ayat: `قَدَرُهُ`
+  - Makna pada ayat: menurut kemampuannya
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:236:20](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A236%3A20%29)
 ## Pertanyaan terbuka
 
 

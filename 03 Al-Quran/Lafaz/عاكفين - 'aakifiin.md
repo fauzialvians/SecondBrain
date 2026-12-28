@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قالوا نعبد أصناما - 26-71#Teks ayat|Ash-Shu'ara 26:71]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/إذ قال لأبيه - 21-52#Teks ayat|Al-Anbiya 21:52]]"
   - "[[03 Al-Quran/Ayat/020 Taha/قالوا لن نبرح - 20-91#Teks ayat|Taha 20:91]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أحل لكم ليلة - 2-187#Teks ayat|Al-Baqarah 2:187]"
 cssclasses:
   - arabic-note
 ---
@@ -56,6 +57,13 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
   - Sumber: [QAC 20:91:5](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A91%3A5%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أحل لكم ليلة - 2-187#Teks ayat|Al-Baqarah 2:187]]
+  - Bentuk ayat: `عَاكِفُونَ`
+  - Makna pada ayat: orang yang i'tikaf
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 2:187:51](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A187%3A51%29)
 ## Pertanyaan terbuka
 
 ## Tautan

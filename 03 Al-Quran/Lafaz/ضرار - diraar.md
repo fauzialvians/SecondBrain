@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "kemudaratan"
 occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/والذين اتخذوا مسجدا - 9-107#Teks ayat|At-Tawbah 9:107]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا طلقتم النساء - 2-231#Teks ayat|Al-Baqarah 2:231]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,13 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine indefinite (form III) verbal noun ; اسم منصوب`
   - Sumber: [QAC 9:107:4](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A107%3A4%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا طلقتم النساء - 2-231#Teks ayat|Al-Baqarah 2:231]]
+  - Bentuk ayat: `ضِرَارًا`
+  - Makna pada ayat: (untuk memberi) kemudharatan
+  - Fungsi gramatikal: N – accusative masculine indefinite (form III) verbal noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine indefinite (form III) verbal noun ; اسم منصوب`
+  - Sumber: [QAC 2:231:13](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A231%3A13%29)
 ## Pertanyaan terbuka
 
 ## Tautan

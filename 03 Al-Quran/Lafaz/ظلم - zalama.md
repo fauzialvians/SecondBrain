@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال أما من - 18-87#Teks ayat|Al-Kahf 18:87]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/هل ينظرون إلا - 16-33#Teks ayat|An-Nahl 16:33]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/مثل ما ينفقون - 3-117#Teks ayat|Ali 'Imran 3:117]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا طلقتم النساء - 2-231#Teks ayat|Al-Baqarah 2:231]"
 cssclasses:
   - arabic-note
 ---
@@ -87,6 +88,13 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 3:117:19](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A117%3A19%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا طلقتم النساء - 2-231#Teks ayat|Al-Baqarah 2:231]]
+  - Bentuk ayat: `ظَلَمَ`
+  - Makna pada ayat: ia menganiaya
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 2:231:19](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A231%3A19%29)
 ## Pertanyaan terbuka
 
 

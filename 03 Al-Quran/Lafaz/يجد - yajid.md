@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن يهاجر في - 4-100#Teks ayat|An-Nisa 4:100]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن يعمل سوءا - 4-110#Teks ayat|An-Nisa 4:110]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ليس بأمانيكم ولا - 4-123#Teks ayat|An-Nisa 4:123]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وأتموا الحج والعمرة - 2-196#Teks ayat|Al-Baqarah 2:196]"
 cssclasses:
   - arabic-note
 ---
@@ -109,6 +110,13 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
   - Sumber: [QAC 4:123:13](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A123%3A13%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وأتموا الحج والعمرة - 2-196#Teks ayat|Al-Baqarah 2:196]]
+  - Bentuk ayat: `يَجِدْ`
+  - Makna pada ayat: ia mendapatkan
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 2:196:47](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A196%3A47%29)
 ## Pertanyaan terbuka
 
 ## Tautan

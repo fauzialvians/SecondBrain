@@ -32,6 +32,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/إن شر الدواب - 8-22#Teks ayat|Al-Anfal 8:22]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قل هل أنبئكم - 5-60#Teks ayat|Al-Ma'idah 5:60]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ولا يحسبن الذين - 3-180#Teks ayat|Ali 'Imran 3:180]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/كتب عليكم القتال - 2-216#Teks ayat|Al-Baqarah 2:216]"
 cssclasses:
   - arabic-note
 ---
@@ -279,6 +280,13 @@ cssclasses:
   - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 3:180:15](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A180%3A15%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/كتب عليكم القتال - 2-216#Teks ayat|Al-Baqarah 2:216]]
+  - Bentuk ayat: `شَرٌّ`
+  - Makna pada ayat: buruk
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 2:216:19](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A216%3A19%29)
 ## Pertanyaan terbuka
 
 ## Tautan

@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/097 Al-Qadr/ليلة القدر خير - 97-3#Teks ayat|Al-Qadr 97:3]]"
   - "[[03 Al-Quran/Ayat/044 Ad-Dukhan/إنا أنزلناه في - 44-3#Teks ayat|Ad-Dukhan 44:3]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وواعدنا موسى ثلاثين - 7-142#Teks ayat|Al-A'raf 7:142]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أحل لكم ليلة - 2-187#Teks ayat|Al-Baqarah 2:187]"
 cssclasses:
   - arabic-note
 ---
@@ -82,6 +83,13 @@ cssclasses:
   - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 7:142:11](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A142%3A11%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أحل لكم ليلة - 2-187#Teks ayat|Al-Baqarah 2:187]]
+  - Bentuk ayat: `لَيْلَةَ`
+  - Makna pada ayat: malam
+  - Fungsi gramatikal: T – accusative feminine time adverb ; ظرف زمان منصوب
+  - Morfologi QAC: `T – accusative feminine time adverb ; ظرف زمان منصوب`
+  - Sumber: [QAC 2:187:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A187%3A3%29)
 ## Pertanyaan terbuka
 
 ## Tautan

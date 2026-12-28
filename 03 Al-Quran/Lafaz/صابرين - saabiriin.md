@@ -18,6 +18,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/أم حسبتم أن - 3-142#Teks ayat|Ali 'Imran 3:142]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وكأين من نبي - 3-146#Teks ayat|Ali 'Imran 3:146]]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/الصابرين والصادقين والقانتين - 3-17#Teks ayat|Ali 'Imran 3:17]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-153#Teks ayat|Al-Baqarah 2:153]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولنبلونكم بشيء من - 2-155#Teks ayat|Al-Baqarah 2:155]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ليس البر أن - 2-177#Teks ayat|Al-Baqarah 2:177]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فلما فصل طالوت - 2-249#Teks ayat|Al-Baqarah 2:249]"
 cssclasses:
   - arabic-note
 ---
@@ -148,6 +152,35 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
   - Sumber: [QAC 3:17:1](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A17%3A1%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-153#Teks ayat|Al-Baqarah 2:153]]
+  - Bentuk ayat: `الصَّابِرِينَ`
+  - Makna pada ayat: orang-orang yang sabar
+  - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 2:153:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A153%3A10%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولنبلونكم بشيء من - 2-155#Teks ayat|Al-Baqarah 2:155]]
+  - Bentuk ayat: `الصَّابِرِينَ`
+  - Makna pada ayat: orang-orang yang sabar
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 2:155:12](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A155%3A12%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ليس البر أن - 2-177#Teks ayat|Al-Baqarah 2:177]]
+  - Bentuk ayat: `وَالصَّابِرِينَ`
+  - Makna pada ayat: dan orang-orang yang sabar
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural active participle ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural active participle ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 2:177:40](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A177%3A40%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فلما فصل طالوت - 2-249#Teks ayat|Al-Baqarah 2:249]]
+  - Bentuk ayat: `الصَّابِرِينَ`
+  - Makna pada ayat: orang-orang yang sabar
+  - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 2:249:60](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A249%3A60%29)
 ## Pertanyaan terbuka
 
 ## Tautan

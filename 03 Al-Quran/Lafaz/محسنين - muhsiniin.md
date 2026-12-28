@@ -36,6 +36,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/فبما نقضهم ميثاقهم - 5-13#Teks ayat|Al-Ma'idah 5:13]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/الذين ينفقون في - 3-134#Teks ayat|Ali 'Imran 3:134]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/فآتاهم الله ثواب - 3-148#Teks ayat|Ali 'Imran 3:148]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وأنفقوا في سبيل - 2-195#Teks ayat|Al-Baqarah 2:195]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/لا جناح عليكم - 2-236#Teks ayat|Al-Baqarah 2:236]"
 cssclasses:
   - arabic-note
 ---
@@ -310,6 +312,20 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
   - Sumber: [QAC 3:148:10](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A148%3A10%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وأنفقوا في سبيل - 2-195#Teks ayat|Al-Baqarah 2:195]]
+  - Bentuk ayat: `الْمُحْسِنِينَ`
+  - Makna pada ayat: orang-orang yang berbuat baik
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
+  - Sumber: [QAC 2:195:14](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A195%3A14%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/لا جناح عليكم - 2-236#Teks ayat|Al-Baqarah 2:236]]
+  - Bentuk ayat: `الْمُحْسِنِينَ`
+  - Makna pada ayat: orang-orang yang berbuat kebaikan
+  - Fungsi gramatikal: N – genitive masculine plural (form IV) active participle ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural (form IV) active participle ; اسم مجرور`
+  - Sumber: [QAC 2:236:25](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A236%3A25%29)
 ## Pertanyaan terbuka
 
 

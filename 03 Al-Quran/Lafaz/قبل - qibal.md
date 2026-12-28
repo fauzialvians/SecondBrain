@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/070 Al-Maarij/فمال الذين كفروا - 70-36#Teks ayat|Al-Ma'arij 70:36]]"
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/يوم يقول المنافقون - 57-13#Teks ayat|Al-Hadid 57:13]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/ارجع إليهم فلنأتينهم - 27-37#Teks ayat|An-Naml 27:37]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ليس البر أن - 2-177#Teks ayat|Al-Baqarah 2:177]"
 cssclasses:
   - arabic-note
 ---
@@ -61,6 +62,13 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 27:37:6](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A37%3A6%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ليس البر أن - 2-177#Teks ayat|Al-Baqarah 2:177]]
+  - Bentuk ayat: `قِبَلَ`
+  - Makna pada ayat: kearah
+  - Fungsi gramatikal: LOC – accusative masculine location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative masculine location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 2:177:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A177%3A6%29)
 ## Pertanyaan terbuka
 
 ## Tautan

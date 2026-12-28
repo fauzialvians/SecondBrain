@@ -53,6 +53,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/فانقلبوا بنعمة من - 3-174#Teks ayat|Ali 'Imran 3:174]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/إنما التوبة على - 4-17#Teks ayat|An-Nisa 4:17]]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/يوم تجد كل - 3-30#Teks ayat|Ali 'Imran 3:30]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إنما يأمركم بالسوء - 2-169#Teks ayat|Al-Baqarah 2:169]"
 cssclasses:
   - arabic-note
 ---
@@ -451,6 +452,14 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 3:30:13](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A30%3A13%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إنما يأمركم بالسوء - 2-169#Teks ayat|Al-Baqarah 2:169]]
+  - Bentuk ayat: `بِالسُّوءِ`
+  - Makna pada ayat: dengan kejahatan
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 2:169:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A169%3A3%29)
 ## Pertanyaan terbuka
 
 ## Tautan

@@ -65,6 +65,8 @@ occurrences:
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/الشيطان يعدكم الفقر - 2-268#Teks ayat|Al-Baqarah 2:268]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/الذين يأكلون الربا - 2-275#Teks ayat|Al-Baqarah 2:275]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/فلما وضعتها قالت - 3-36#Teks ayat|Ali 'Imran 3:36]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الناس كلوا - 2-168#Teks ayat|Al-Baqarah 2:168]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-208#Teks ayat|Al-Baqarah 2:208]"
 cssclasses:
   - arabic-note
 ---
@@ -626,6 +628,20 @@ cssclasses:
   - Fungsi gramatikal: PN – genitive masculine proper noun → Satan ; اسم علم مجرور
   - Morfologi QAC: `PN – genitive masculine proper noun → Satan ; اسم علم مجرور`
   - Sumber: [QAC 3:36:23](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A36%3A23%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الناس كلوا - 2-168#Teks ayat|Al-Baqarah 2:168]]
+  - Bentuk ayat: `الشَّيْطَانِ ۚ`
+  - Makna pada ayat: syaitan
+  - Fungsi gramatikal: PN – genitive masculine proper noun → Satan ; اسم علم مجرور
+  - Morfologi QAC: `PN – genitive masculine proper noun → Satan ; اسم علم مجرور`
+  - Sumber: [QAC 2:168:12](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A168%3A12%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-208#Teks ayat|Al-Baqarah 2:208]]
+  - Bentuk ayat: `الشَّيْطَانِ ۚ`
+  - Makna pada ayat: syaitan
+  - Fungsi gramatikal: PN – genitive masculine proper noun → Satan ; اسم علم مجرور
+  - Morfologi QAC: `PN – genitive masculine proper noun → Satan ; اسم علم مجرور`
+  - Sumber: [QAC 2:208:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A208%3A11%29)
 ## Pertanyaan terbuka
 
 ## Tautan

@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ولئن مستهم نفحة - 21-46#Teks ayat|Al-Anbiya 21:46]]"
   - "[[03 Al-Quran/Ayat/011 Hud/ولئن أذقناه نعماء - 11-10#Teks ayat|Hud 11:10]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/وإذا أذقنا الناس - 10-21#Teks ayat|Yunus 10:21]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أم حسبتم أن - 2-214#Teks ayat|Al-Baqarah 2:214]"
 cssclasses:
   - arabic-note
 ---
@@ -72,6 +73,14 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 10:21:8](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A21%3A8%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أم حسبتم أن - 2-214#Teks ayat|Al-Baqarah 2:214]]
+  - Bentuk ayat: `مَّسَّتْهُمُ`
+  - Makna pada ayat: telah menimpa mereka
+  - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُمُ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 2:214:13](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A214%3A13%29)
 ## Pertanyaan terbuka
 
 ## Tautan

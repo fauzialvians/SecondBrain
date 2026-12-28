@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وإذا رأى الذين - 16-85#Teks ayat|An-Nahl 16:85]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وقالوا لولا أنزل - 6-8#Teks ayat|Al-An'am 6:8]]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/خالدين فيها لا - 3-88#Teks ayat|Ali 'Imran 3:88]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/خالدين فيها لا - 2-162#Teks ayat|Al-Baqarah 2:162]"
 cssclasses:
   - arabic-note
 ---
@@ -76,6 +77,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine plural (form IV) passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل
   - Morfologi QAC: `V – 3rd person masculine plural (form IV) passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
   - Sumber: [QAC 3:88:9](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A88%3A9%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/خالدين فيها لا - 2-162#Teks ayat|Al-Baqarah 2:162]]
+  - Bentuk ayat: `يُنظَرُونَ`
+  - Makna pada ayat: mereka diberi tangguh
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
+  - Sumber: [QAC 2:162:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A162%3A9%29)
 ## Pertanyaan terbuka
 
 ## Tautan

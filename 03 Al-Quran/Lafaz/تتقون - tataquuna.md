@@ -20,6 +20,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإذ نتقنا الجبل - 7-171#Teks ayat|Al-A'raf 7:171]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وأن هذا صراطي - 6-153#Teks ayat|Al-An'am 6:153]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإلى عاد أخاهم - 7-65#Teks ayat|Al-A'raf 7:65]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولكم في القصاص - 2-179#Teks ayat|Al-Baqarah 2:179]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-183#Teks ayat|Al-Baqarah 2:183]"
 cssclasses:
   - arabic-note
 ---
@@ -168,6 +170,20 @@ cssclasses:
   - Morfologi QAC: `V – 2nd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 7:65:15](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A65%3A15%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولكم في القصاص - 2-179#Teks ayat|Al-Baqarah 2:179]]
+  - Bentuk ayat: `تَتَّقُونَ`
+  - Makna pada ayat: kamu bertakwa
+  - Fungsi gramatikal: V – 2nd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 2nd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:179:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A179%3A8%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-183#Teks ayat|Al-Baqarah 2:183]]
+  - Bentuk ayat: `تَتَّقُونَ`
+  - Makna pada ayat: kamu bertakwa
+  - Fungsi gramatikal: V – 2nd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 2nd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:183:14](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A183%3A14%29)
 ## Pertanyaan terbuka
 
 

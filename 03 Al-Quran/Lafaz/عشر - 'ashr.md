@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/أم يقولون افتراه - 11-13#Teks ayat|Hud 11:13]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وواعدنا موسى ثلاثين - 7-142#Teks ayat|Al-A'raf 7:142]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/من جاء بالحسنة - 6-160#Teks ayat|Al-An'am 6:160]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/والذين يتوفون منكم - 2-234#Teks ayat|Al-Baqarah 2:234]"
 cssclasses:
   - arabic-note
 ---
@@ -87,6 +88,14 @@ cssclasses:
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 6:160:5](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A160%3A5%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/والذين يتوفون منكم - 2-234#Teks ayat|Al-Baqarah 2:234]]
+  - Bentuk ayat: `وَعَشْرًا ۖ`
+  - Makna pada ayat: dan sepuluh (hari)
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 2:234:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A234%3A10%29)
 ## Pertanyaan terbuka
 
 ## Tautan

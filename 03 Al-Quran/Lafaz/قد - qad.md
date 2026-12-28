@@ -375,6 +375,11 @@ occurrences:
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/فإن حاجوك فقل - 3-20#Teks ayat|Ali 'Imran 3:20]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/قال رب أنى - 3-40#Teks ayat|Ali 'Imran 3:40]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/ورسولا إلى بني - 3-49#Teks ayat|Ali 'Imran 3:49]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قد نرى تقلب - 2-144#Teks ayat|Al-Baqarah 2:144]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا طلقتم النساء - 2-231#Teks ayat|Al-Baqarah 2:231]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإن طلقتموهن من - 2-237#Teks ayat|Al-Baqarah 2:237]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تر إلى - 2-246#Teks ayat|Al-Baqarah 2:246]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقال لهم نبيهم - 2-247#Teks ayat|Al-Baqarah 2:247]"
 cssclasses:
   - arabic-note
 ---
@@ -3567,6 +3572,44 @@ cssclasses:
   - Fungsi gramatikal: CERT – particle of certainty ; حرف تحقيق
   - Morfologi QAC: `CERT – particle of certainty ; حرف تحقيق`
   - Sumber: [QAC 3:49:6](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A49%3A6%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قد نرى تقلب - 2-144#Teks ayat|Al-Baqarah 2:144]]
+  - Bentuk ayat: `قَدْ`
+  - Makna pada ayat: sungguh
+  - Fungsi gramatikal: CERT – particle of certainty ; حرف تحقيق
+  - Morfologi QAC: `CERT – particle of certainty ; حرف تحقيق`
+  - Sumber: [QAC 2:144:1](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A144%3A1%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا طلقتم النساء - 2-231#Teks ayat|Al-Baqarah 2:231]]
+  - Bentuk ayat: `فَقَدْ`
+  - Makna pada ayat: maka sungguh
+  - Fungsi gramatikal: RSLT – prefixed result particle ; CERT – particle of certainty ; الفاء واقعة في جواب الشرط ; حرف تحقيق
+  - Imbuhan: `فَ` (partikel fa prefiks)
+  - Morfologi QAC: `RSLT – prefixed result particle ; CERT – particle of certainty ; الفاء واقعة في جواب الشرط ; حرف تحقيق`
+  - Sumber: [QAC 2:231:18](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A231%3A18%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإن طلقتموهن من - 2-237#Teks ayat|Al-Baqarah 2:237]]
+  - Bentuk ayat: `وَقَدْ`
+  - Makna pada ayat: dan sesungguhnya
+  - Fungsi gramatikal: CIRC – prefixed circumstantial particle ; CERT – particle of certainty ; الواو حالية ; حرف تحقيق
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CIRC – prefixed circumstantial particle ; CERT – particle of certainty ; الواو حالية ; حرف تحقيق`
+  - Sumber: [QAC 2:237:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A237%3A7%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تر إلى - 2-246#Teks ayat|Al-Baqarah 2:246]]
+  - Bentuk ayat: `وَقَدْ`
+  - Makna pada ayat: dan sesungguhnya
+  - Fungsi gramatikal: CIRC – prefixed circumstantial particle ; CERT – particle of certainty ; الواو حالية ; حرف تحقيق
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CIRC – prefixed circumstantial particle ; CERT – particle of certainty ; الواو حالية ; حرف تحقيق`
+  - Sumber: [QAC 2:246:39](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A246%3A39%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقال لهم نبيهم - 2-247#Teks ayat|Al-Baqarah 2:247]]
+  - Bentuk ayat: `قَدْ`
+  - Makna pada ayat: sungguh
+  - Fungsi gramatikal: CERT – particle of certainty ; حرف تحقيق
+  - Morfologi QAC: `CERT – particle of certainty ; حرف تحقيق`
+  - Sumber: [QAC 2:247:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A247%3A6%29)
 ## Pertanyaan terbuka
 
 ## Tautan

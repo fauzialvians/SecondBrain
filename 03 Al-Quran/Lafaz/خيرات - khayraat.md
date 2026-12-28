@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/لكن الرسول والذين - 9-88#Teks ayat|At-Tawbah 9:88]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وأنزلنا إليك الكتاب - 5-48#Teks ayat|Al-Ma'idah 5:48]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/يؤمنون بالله واليوم - 3-114#Teks ayat|Ali 'Imran 3:114]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولكل وجهة هو - 2-148#Teks ayat|Al-Baqarah 2:148]"
 cssclasses:
   - arabic-note
 ---
@@ -114,6 +115,13 @@ cssclasses:
   - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
   - Sumber: [QAC 3:114:12](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A114%3A12%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولكل وجهة هو - 2-148#Teks ayat|Al-Baqarah 2:148]]
+  - Bentuk ayat: `الْخَيْرَاتِ ۚ`
+  - Makna pada ayat: kebaikan
+  - Fungsi gramatikal: N – accusative feminine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine plural noun ; اسم منصوب`
+  - Sumber: [QAC 2:148:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A148%3A6%29)
 ## Pertanyaan terbuka
 
 

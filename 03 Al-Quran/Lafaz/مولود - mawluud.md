@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "yang dilahirkan/anak"
 occurrences:
   - "[[03 Al-Quran/Ayat/031 Luqman/يا أيها الناس اتقوا - 31-33#Teks ayat|Luqman 31:33]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/والوالدات يرضعن أولادهن - 2-233#Teks ayat|Al-Baqarah 2:233]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,20 @@ cssclasses:
   - Morfologi QAC: `N – nominative masculine indefinite passive participle ; اسم مرفوع`
   - Sumber: [QAC 31:33:13](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A33%3A13%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/والوالدات يرضعن أولادهن - 2-233#Teks ayat|Al-Baqarah 2:233]]
+  - Bentuk ayat: `الْمَوْلُودِ`
+  - Makna pada ayat: anak yang dilahirkan
+  - Fungsi gramatikal: N – genitive masculine passive participle ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine passive participle ; اسم مجرور`
+  - Sumber: [QAC 2:233:12](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A233%3A12%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/والوالدات يرضعن أولادهن - 2-233#Teks ayat|Al-Baqarah 2:233]]
+  - Bentuk ayat: `مَوْلُودٌ`
+  - Makna pada ayat: anak yang dilahirkan
+  - Fungsi gramatikal: N – nominative masculine indefinite passive participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine indefinite passive participle ; اسم مرفوع`
+  - Sumber: [QAC 2:233:27](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A233%3A27%29)
 ## Pertanyaan terbuka
 
 ## Tautan

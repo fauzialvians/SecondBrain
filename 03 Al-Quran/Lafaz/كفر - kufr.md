@@ -35,6 +35,7 @@ occurrences:
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/فلما أحس عيسى - 3-52#Teks ayat|Ali 'Imran 3:52]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/ولا يأمركم أن - 3-80#Teks ayat|Ali 'Imran 3:80]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين كفروا - 3-90#Teks ayat|Ali 'Imran 3:90]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يسألونك عن الشهر - 2-217#Teks ayat|Al-Baqarah 2:217]"
 cssclasses:
   - arabic-note
 ---
@@ -338,6 +339,14 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 3:90:8](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A90%3A8%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يسألونك عن الشهر - 2-217#Teks ayat|Al-Baqarah 2:217]]
+  - Bentuk ayat: `وَكُفْرٌ`
+  - Makna pada ayat: dan kafir
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine indefinite noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine indefinite noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 2:217:15](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A217%3A15%29)
 ## Pertanyaan terbuka
 
 ## Tautan

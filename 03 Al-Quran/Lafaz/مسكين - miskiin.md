@@ -15,6 +15,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/058 Al-Mujadila/فمن لم يجد - 58-4#Teks ayat|Al-Mujadila 58:4]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/فآت ذا القربى - 30-38#Teks ayat|Ar-Rum 30:38]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وآت ذا القربى - 17-26#Teks ayat|Al-Isra 17:26]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أياما معدودات فمن - 2-184#Teks ayat|Al-Baqarah 2:184]"
 cssclasses:
   - arabic-note
 ---
@@ -123,6 +124,13 @@ cssclasses:
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine singular noun ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 17:26:5](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A26%3A5%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أياما معدودات فمن - 2-184#Teks ayat|Al-Baqarah 2:184]]
+  - Bentuk ayat: `مِسْكِينٍ ۖ`
+  - Makna pada ayat: seorang miskin
+  - Fungsi gramatikal: N – genitive masculine singular indefinite noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine singular indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 2:184:19](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A184%3A19%29)
 ## Pertanyaan terbuka
 
 ## Tautan

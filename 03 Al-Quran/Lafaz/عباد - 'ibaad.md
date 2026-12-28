@@ -97,6 +97,8 @@ occurrences:
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/فإن حاجوك فقل - 3-20#Teks ayat|Ali 'Imran 3:20]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/يوم تجد كل - 3-30#Teks ayat|Ali 'Imran 3:30]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/ما كان لبشر - 3-79#Teks ayat|Ali 'Imran 3:79]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا سألك عبادي - 2-186#Teks ayat|Al-Baqarah 2:186]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومن الناس من - 2-207#Teks ayat|Al-Baqarah 2:207]"
 cssclasses:
   - arabic-note
 ---
@@ -941,6 +943,22 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural indefinite noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural indefinite noun ; اسم منصوب`
   - Sumber: [QAC 3:79:14](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A79%3A14%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا سألك عبادي - 2-186#Teks ayat|Al-Baqarah 2:186]]
+  - Bentuk ayat: `عِبَادِي`
+  - Makna pada ayat: hamba-hambaKu
+  - Fungsi gramatikal: N – nominative masculine plural noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – nominative masculine plural noun ; PRON – 1st person singular possessive pronoun ; اسم مرفوع والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:186:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A186%3A3%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومن الناس من - 2-207#Teks ayat|Al-Baqarah 2:207]]
+  - Bentuk ayat: `بِالْعِبَادِ`
+  - Makna pada ayat: pada hamba-hambaNya
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine plural noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine plural noun ; جار ومجرور`
+  - Sumber: [QAC 2:207:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A207%3A11%29)
 ## Pertanyaan terbuka
 
 ## Tautan

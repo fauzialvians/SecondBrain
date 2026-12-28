@@ -23,6 +23,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وليحكم أهل الإنجيل - 5-47#Teks ayat|Al-Ma'idah 5:47]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/الذين يتربصون بكم - 4-141#Teks ayat|An-Nisa 4:141]]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/ألم تر إلى - 3-23#Teks ayat|Ali 'Imran 3:23]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/كان الناس أمة - 2-213#Teks ayat|Al-Baqarah 2:213]"
 cssclasses:
   - arabic-note
 ---
@@ -197,6 +198,14 @@ cssclasses:
   - Imbuhan: `لِ` (imbuhan prefiks)
   - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 3rd person masculine singular imperfect verb, subjunctive mood ; اللام لام التعليل ; فعل مضارع منصوب`
   - Sumber: [QAC 3:23:13](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A23%3A13%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/كان الناس أمة - 2-213#Teks ayat|Al-Baqarah 2:213]]
+  - Bentuk ayat: `لِيَحْكُمَ`
+  - Makna pada ayat: untuk memberi keputusan
+  - Fungsi gramatikal: PRP – prefixed particle of purpose lām ; V – 3rd person masculine singular imperfect verb, subjunctive mood ; اللام لام التعليل ; فعل مضارع منصوب
+  - Imbuhan: `لِ` (imbuhan prefiks)
+  - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 3rd person masculine singular imperfect verb, subjunctive mood ; اللام لام التعليل ; فعل مضارع منصوب`
+  - Sumber: [QAC 2:213:14](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A213%3A14%29)
 ## Pertanyaan terbuka
 
 

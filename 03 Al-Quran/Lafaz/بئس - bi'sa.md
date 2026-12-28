@@ -39,6 +39,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وإذ أخذ الله - 3-187#Teks ayat|Ali 'Imran 3:187]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/متاع قليل ثم - 3-197#Teks ayat|Ali 'Imran 3:197]]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/قل للذين كفروا - 3-12#Teks ayat|Ali 'Imran 3:12]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا قيل له - 2-206#Teks ayat|Al-Baqarah 2:206]"
 cssclasses:
   - arabic-note
 ---
@@ -349,6 +350,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الواو استئنافية ; فعل ماض`
   - Sumber: [QAC 3:12:8](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A12%3A8%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا قيل له - 2-206#Teks ayat|Al-Baqarah 2:206]]
+  - Bentuk ayat: `وَلَبِئْسَ`
+  - Makna pada ayat: dan seburuk-buruk
+  - Fungsi gramatikal: REM – prefixed resumption particle ; EMPH – emphatic prefix lām ; V – 3rd person masculine singular perfect verb ; الواو استئنافية ; اللام لام التوكيد ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `لَ` (huruf taqlīd prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; EMPH – emphatic prefix lām ; V – 3rd person masculine singular perfect verb ; الواو استئنافية ; اللام لام التوكيد ; فعل ماض`
+  - Sumber: [QAC 2:206:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A206%3A11%29)
 ## Pertanyaan terbuka
 
 ## Tautan

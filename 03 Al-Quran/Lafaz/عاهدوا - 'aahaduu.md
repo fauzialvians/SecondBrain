@@ -7,6 +7,7 @@ meaning: "mereka berjanji"
 occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ولقد كانوا عاهدوا - 33-15#Teks ayat|Al-Ahzab 33:15]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/من المؤمنين رجال - 33-23#Teks ayat|Al-Ahzab 33:23]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ليس البر أن - 2-177#Teks ayat|Al-Baqarah 2:177]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,13 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine plural (form III) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 33:23:6](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A23%3A6%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ليس البر أن - 2-177#Teks ayat|Al-Baqarah 2:177]]
+  - Bentuk ayat: `عَاهَدُوا ۖ`
+  - Makna pada ayat: mereka berjanji
+  - Fungsi gramatikal: V – 3rd person masculine plural (form III) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 3rd person masculine plural (form III) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:177:39](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A177%3A39%29)
 ## Pertanyaan terbuka
 
 ## Tautan

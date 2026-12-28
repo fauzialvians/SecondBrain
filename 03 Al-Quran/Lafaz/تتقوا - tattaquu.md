@@ -15,6 +15,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ما كان الله - 3-179#Teks ayat|Ali 'Imran 3:179]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/لتبلون في أموالكم - 3-186#Teks ayat|Ali 'Imran 3:186]]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/لا يتخذ المؤمنون - 3-28#Teks ayat|Ali 'Imran 3:28]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولا تجعلوا الله - 2-224#Teks ayat|Al-Baqarah 2:224]"
 cssclasses:
   - arabic-note
 ---
@@ -121,6 +122,14 @@ cssclasses:
   - Fungsi gramatikal: V – 2nd person masculine plural (form VIII) imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل
   - Morfologi QAC: `V – 2nd person masculine plural (form VIII) imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 3:28:19](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A28%3A19%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولا تجعلوا الله - 2-224#Teks ayat|Al-Baqarah 2:224]]
+  - Bentuk ayat: `وَتَتَّقُوا`
+  - Makna pada ayat: dan bertakwa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form VIII) imperfect verb, subjunctive mood ; PRON – subject pronoun ; الواو عاطفة ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form VIII) imperfect verb, subjunctive mood ; PRON – subject pronoun ; الواو عاطفة ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:224:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A224%3A8%29)
 ## Pertanyaan terbuka
 
 ## Tautan

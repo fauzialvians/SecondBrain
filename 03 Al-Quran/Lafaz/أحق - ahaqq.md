@@ -13,6 +13,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/يحلفون بالله لكم - 9-62#Teks ayat|At-Tawbah 9:62]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/فإن عثر على - 5-107#Teks ayat|Al-Ma'idah 5:107]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وكيف أخاف ما - 6-81#Teks ayat|Al-An'am 6:81]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/والمطلقات يتربصن بأنفسهن - 2-228#Teks ayat|Al-Baqarah 2:228]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقال لهم نبيهم - 2-247#Teks ayat|Al-Baqarah 2:247]"
 cssclasses:
   - arabic-note
 ---
@@ -96,6 +98,20 @@ cssclasses:
   - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
   - Sumber: [QAC 6:81:18](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A81%3A18%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/والمطلقات يتربصن بأنفسهن - 2-228#Teks ayat|Al-Baqarah 2:228]]
+  - Bentuk ayat: `أَحَقُّ`
+  - Makna pada ayat: lebih berhak
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 2:228:23](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A228%3A23%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقال لهم نبيهم - 2-247#Teks ayat|Al-Baqarah 2:247]]
+  - Bentuk ayat: `أَحَقُّ`
+  - Makna pada ayat: lebih berhak
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 2:247:18](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A247%3A18%29)
 ## Pertanyaan terbuka
 
 ## Tautan

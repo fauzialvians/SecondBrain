@@ -13,6 +13,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/وكذلك نجزي من - 20-127#Teks ayat|Taha 20:127]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وقل الحق من - 18-29#Teks ayat|Al-Kahf 18:29]]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/لا إكراه في - 2-256#Teks ayat|Al-Baqarah 2:256]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولا تنكحوا المشركات - 2-221#Teks ayat|Al-Baqarah 2:221]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/والمطلقات يتربصن بأنفسهن - 2-228#Teks ayat|Al-Baqarah 2:228]"
 cssclasses:
   - arabic-note
 ---
@@ -99,6 +101,20 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form IV) imperfect verb, jussive mood ; الواو عاطفة ; فعل مضارع مجزوم`
   - Sumber: [QAC 2:256:13](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A256%3A13%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولا تنكحوا المشركات - 2-221#Teks ayat|Al-Baqarah 2:221]]
+  - Bentuk ayat: `يُؤْمِنَّ ۚ`
+  - Makna pada ayat: mereka beriman
+  - Fungsi gramatikal: V – 3rd person feminine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والنون ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 3rd person feminine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والنون ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:221:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A221%3A5%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/والمطلقات يتربصن بأنفسهن - 2-228#Teks ayat|Al-Baqarah 2:228]]
+  - Bentuk ayat: `يُؤْمِنَّ`
+  - Makna pada ayat: mereka beriman
+  - Fungsi gramatikal: V – 3rd person feminine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والنون ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 3rd person feminine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والنون ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:228:18](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A228%3A18%29)
 ## Pertanyaan terbuka
 
 

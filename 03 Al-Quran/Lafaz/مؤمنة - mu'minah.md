@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وما كان لمؤمن - 33-36#Teks ayat|Al-Ahzab 33:36]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي إنا - 33-50#Teks ayat|Al-Ahzab 33:50]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/وما كان لمؤمن - 4-92#Teks ayat|An-Nisa 4:92]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولا تنكحوا المشركات - 2-221#Teks ayat|Al-Baqarah 2:221]"
 cssclasses:
   - arabic-note
 ---
@@ -75,6 +76,13 @@ cssclasses:
   - Morfologi QAC: `ADJ – genitive feminine indefinite (form IV) active participle ; صفة مجرورة`
   - Sumber: [QAC 4:92:47](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A92%3A47%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولا تنكحوا المشركات - 2-221#Teks ayat|Al-Baqarah 2:221]]
+  - Bentuk ayat: `مُّؤْمِنَةٌ`
+  - Makna pada ayat: beriman
+  - Fungsi gramatikal: ADJ – nominative feminine indefinite (form IV) active participle ; صفة مرفوعة
+  - Morfologi QAC: `ADJ – nominative feminine indefinite (form IV) active participle ; صفة مرفوعة`
+  - Sumber: [QAC 2:221:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A221%3A7%29)
 ## Pertanyaan terbuka
 
 ## Tautan

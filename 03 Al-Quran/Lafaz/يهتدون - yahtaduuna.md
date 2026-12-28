@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وعلامات وبالنجم هم - 16-16#Teks ayat|An-Nahl 16:16]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذا قيل لهم - 5-104#Teks ayat|Al-Ma'idah 5:104]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/إلا المستضعفين من - 4-98#Teks ayat|An-Nisa 4:98]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا قيل لهم - 2-170#Teks ayat|Al-Baqarah 2:170]"
 cssclasses:
   - arabic-note
 ---
@@ -113,6 +114,13 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 4:98:11](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A98%3A11%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا قيل لهم - 2-170#Teks ayat|Al-Baqarah 2:170]]
+  - Bentuk ayat: `يَهْتَدُونَ`
+  - Makna pada ayat: mereka mendapat petunjuk
+  - Fungsi gramatikal: V – 3rd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 3rd person masculine plural (form VIII) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:170:22](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A170%3A22%29)
 ## Pertanyaan terbuka
 
 ## Tautan

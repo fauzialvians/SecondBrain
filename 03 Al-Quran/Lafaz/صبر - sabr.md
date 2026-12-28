@@ -17,6 +17,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/قال بل سولت - 12-83#Teks ayat|Yusuf 12:83]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/وجاءوا على قميصه - 12-18#Teks ayat|Yusuf 12:18]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وما تنقم منا - 7-126#Teks ayat|Al-A'raf 7:126]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-153#Teks ayat|Al-Baqarah 2:153]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولما برزوا لجالوت - 2-250#Teks ayat|Al-Baqarah 2:250]"
 cssclasses:
   - arabic-note
 ---
@@ -142,6 +144,21 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 7:126:14](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A126%3A14%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-153#Teks ayat|Al-Baqarah 2:153]]
+  - Bentuk ayat: `بِالصَّبْرِ`
+  - Makna pada ayat: dengan sabar
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 2:153:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A153%3A5%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولما برزوا لجالوت - 2-250#Teks ayat|Al-Baqarah 2:250]]
+  - Bentuk ayat: `صَبْرًا`
+  - Makna pada ayat: kesabaran
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 2:250:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A250%3A9%29)
 ## Pertanyaan terbuka
 
 ## Tautan

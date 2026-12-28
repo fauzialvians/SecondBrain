@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/الزانية والزاني فاجلدوا - 24-2#Teks ayat|An-Nur 24:2]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/والذين اتخذوا مسجدا - 9-107#Teks ayat|At-Tawbah 9:107]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/لكن الله يشهد - 4-166#Teks ayat|An-Nisa 4:166]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومن الناس من - 2-204#Teks ayat|Al-Baqarah 2:204]"
 cssclasses:
   - arabic-note
 ---
@@ -92,6 +93,14 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 4:166:3](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A166%3A3%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومن الناس من - 2-204#Teks ayat|Al-Baqarah 2:204]]
+  - Bentuk ayat: `وَيُشْهِدُ`
+  - Makna pada ayat: dan ia mempersaksikan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form IV) imperfect verb ; الواو عاطفة ; فعل مضارع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form IV) imperfect verb ; الواو عاطفة ; فعل مضارع`
+  - Sumber: [QAC 2:204:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A204%3A9%29)
 ## Pertanyaan terbuka
 
 ## Tautan

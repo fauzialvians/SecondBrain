@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "Kami jadikan pemimpin/teman"
 occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وكذلك نولي بعض - 6-129#Teks ayat|Al-An'am 6:129]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قد نرى تقلب - 2-144#Teks ayat|Al-Baqarah 2:144]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Morfologi QAC: `V – 1st person plural (form II) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 6:129:2](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A129%3A2%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قد نرى تقلب - 2-144#Teks ayat|Al-Baqarah 2:144]]
+  - Bentuk ayat: `فَلَنُوَلِّيَنَّكَ`
+  - Makna pada ayat: lalu Kami hadapkan kamu
+  - Fungsi gramatikal: REM – prefixed resumption particle ; EMPH – emphatic prefix lām ; V – 1st person plural (form II) imperfect verb ; EMPH – emphatic suffix nūn ; PRON – 2nd person masculine singular object pronoun ; الفاء استئنافية ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (partikel fa prefiks), `لَ` (huruf taqlīd prefiks), `كَ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `REM – prefixed resumption particle ; EMPH – emphatic prefix lām ; V – 1st person plural (form II) imperfect verb ; EMPH – emphatic suffix nūn ; PRON – 2nd person masculine singular object pronoun ; الفاء استئنافية ; اللام لام التوكيد ; فعل مضارع والنون للتوكيد والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 2:144:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A144%3A7%29)
 ## Pertanyaan terbuka
 
 - Gloss Quran.com untuk `نُوَلِّي` (6:129:2) adalah “Kami jadikan pemimpin”, sedangkan terjemahan Kemenag memakai “Kami jadikan … berteman”. Perlu dibandingkan dengan rujukan leksikal.

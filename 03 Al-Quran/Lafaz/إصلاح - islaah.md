@@ -10,6 +10,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإلى مدين أخاهم - 7-85#Teks ayat|Al-A'raf 7:85]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/وإن خفتم شقاق - 4-35#Teks ayat|An-Nisa 4:35]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/لا خير في - 4-114#Teks ayat|An-Nisa 4:114]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/في الدنيا والآخرة - 2-220#Teks ayat|Al-Baqarah 2:220]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/والمطلقات يتربصن بأنفسهن - 2-228#Teks ayat|Al-Baqarah 2:228]"
 cssclasses:
   - arabic-note
 ---
@@ -79,6 +81,20 @@ cssclasses:
   - Morfologi QAC: `N – genitive masculine indefinite (form IV) verbal noun ; اسم مجرور`
   - Sumber: [QAC 4:114:14](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A114%3A14%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/في الدنيا والآخرة - 2-220#Teks ayat|Al-Baqarah 2:220]]
+  - Bentuk ayat: `إِصْلَاحٌ`
+  - Makna pada ayat: mengurus secara patut
+  - Fungsi gramatikal: N – nominative masculine indefinite (form IV) verbal noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine indefinite (form IV) verbal noun ; اسم مرفوع`
+  - Sumber: [QAC 2:220:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A220%3A8%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/والمطلقات يتربصن بأنفسهن - 2-228#Teks ayat|Al-Baqarah 2:228]]
+  - Bentuk ayat: `إِصْلَاحًا ۚ`
+  - Makna pada ayat: ishlah/kebaikan
+  - Fungsi gramatikal: N – accusative masculine indefinite (form IV) verbal noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine indefinite (form IV) verbal noun ; اسم منصوب`
+  - Sumber: [QAC 2:228:29](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A228%3A29%29)
 ## Pertanyaan terbuka
 
 ## Tautan

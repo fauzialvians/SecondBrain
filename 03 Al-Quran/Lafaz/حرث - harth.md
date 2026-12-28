@@ -12,6 +12,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وقالوا هذه أنعام - 6-138#Teks ayat|Al-An'am 6:138]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/مثل ما ينفقون - 3-117#Teks ayat|Ali 'Imran 3:117]]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/زين للناس حب - 3-14#Teks ayat|Ali 'Imran 3:14]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا تولى سعى - 2-205#Teks ayat|Al-Baqarah 2:205]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/نساؤكم حرث لكم - 2-223#Teks ayat|Al-Baqarah 2:223]"
 cssclasses:
   - arabic-note
 ---
@@ -112,6 +114,28 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun ; الواو عاطفة ; اسم مجرور`
   - Sumber: [QAC 3:14:16](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A14%3A16%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا تولى سعى - 2-205#Teks ayat|Al-Baqarah 2:205]]
+  - Bentuk ayat: `الْحَرْثَ`
+  - Makna pada ayat: tanam-tanaman
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 2:205:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A205%3A9%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/نساؤكم حرث لكم - 2-223#Teks ayat|Al-Baqarah 2:223]]
+  - Bentuk ayat: `حَرْثٌ`
+  - Makna pada ayat: ladang
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 2:223:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A223%3A2%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/نساؤكم حرث لكم - 2-223#Teks ayat|Al-Baqarah 2:223]]
+  - Bentuk ayat: `حَرْثَكُمْ`
+  - Makna pada ayat: ladangmu
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:223:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A223%3A5%29)
 ## Pertanyaan terbuka
 
 ## Tautan

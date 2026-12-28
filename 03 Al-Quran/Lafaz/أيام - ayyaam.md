@@ -26,6 +26,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/إن يمسسكم قرح - 3-140#Teks ayat|Ali 'Imran 3:140]]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/ذلك بأنهم قالوا - 3-24#Teks ayat|Ali 'Imran 3:24]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/قال رب اجعل - 3-41#Teks ayat|Ali 'Imran 3:41]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أياما معدودات فمن - 2-184#Teks ayat|Al-Baqarah 2:184]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/شهر رمضان الذي - 2-185#Teks ayat|Al-Baqarah 2:185]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وأتموا الحج والعمرة - 2-196#Teks ayat|Al-Baqarah 2:196]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/واذكروا الله في - 2-203#Teks ayat|Al-Baqarah 2:203]"
 cssclasses:
   - arabic-note
 ---
@@ -219,6 +223,41 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine plural indefinite noun ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine plural indefinite noun ; اسم مجرور`
   - Sumber: [QAC 3:41:12](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A41%3A12%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أياما معدودات فمن - 2-184#Teks ayat|Al-Baqarah 2:184]]
+  - Bentuk ayat: `أَيَّامًا`
+  - Makna pada ayat: beberapa hari
+  - Fungsi gramatikal: T – accusative masculine plural indefinite time adverb ; ظرف زمان منصوب
+  - Morfologi QAC: `T – accusative masculine plural indefinite time adverb ; ظرف زمان منصوب`
+  - Sumber: [QAC 2:184:1](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A184%3A1%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أياما معدودات فمن - 2-184#Teks ayat|Al-Baqarah 2:184]]
+  - Bentuk ayat: `أَيَّامٍ`
+  - Makna pada ayat: hari-hari
+  - Fungsi gramatikal: N – genitive masculine plural indefinite noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 2:184:12](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A184%3A12%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/شهر رمضان الذي - 2-185#Teks ayat|Al-Baqarah 2:185]]
+  - Bentuk ayat: `أَيَّامٍ`
+  - Makna pada ayat: hari-hari
+  - Fungsi gramatikal: N – genitive masculine plural indefinite noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 2:185:26](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A185%3A26%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وأتموا الحج والعمرة - 2-196#Teks ayat|Al-Baqarah 2:196]]
+  - Bentuk ayat: `أَيَّامٍ`
+  - Makna pada ayat: hari
+  - Fungsi gramatikal: N – genitive masculine plural indefinite noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 2:196:50](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A196%3A50%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/واذكروا الله في - 2-203#Teks ayat|Al-Baqarah 2:203]]
+  - Bentuk ayat: `أَيَّامٍ`
+  - Makna pada ayat: beberapa hari
+  - Fungsi gramatikal: N – genitive masculine plural indefinite noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 2:203:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A203%3A4%29)
 ## Pertanyaan terbuka
 
 

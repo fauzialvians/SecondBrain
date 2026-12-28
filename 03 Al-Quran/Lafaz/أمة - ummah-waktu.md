@@ -7,6 +7,7 @@ meaning: "waktu"
 occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/ولئن أخرنا عنهم - 11-8#Teks ayat|Hud 11:8]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/وقال الذي نجا - 12-45#Teks ayat|Yusuf 12:45]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولا تنكحوا المشركات - 2-221#Teks ayat|Al-Baqarah 2:221]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,14 @@ cssclasses:
   - Morfologi QAC: `N – genitive feminine singular indefinite noun ; اسم مجرور`
   - Sumber: [QAC 12:45:7](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A45%3A7%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولا تنكحوا المشركات - 2-221#Teks ayat|Al-Baqarah 2:221]]
+  - Bentuk ayat: `وَلَأَمَةٌ`
+  - Makna pada ayat: dan sungguh budak wanita
+  - Fungsi gramatikal: REM – prefixed resumption particle ; EMPH – emphatic prefix lām ; N – nominative feminine singular indefinite noun ; الواو استئنافية ; اللام لام التوكيد ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `لَ` (huruf taqlīd prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; EMPH – emphatic prefix lām ; N – nominative feminine singular indefinite noun ; الواو استئنافية ; اللام لام التوكيد ; اسم مرفوع`
+  - Sumber: [QAC 2:221:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A221%3A6%29)
 ## Pertanyaan terbuka
 
 ## Tautan

@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "haid"
 occurrences:
   - "[[03 Al-Quran/Ayat/065 At-Talaq/واللائي يئسن من - 65-4#Teks ayat|At-Talaq 65:4]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ويسألونك عن المحيض - 2-222#Teks ayat|Al-Baqarah 2:222]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,20 @@ cssclasses:
   - Morfologi QAC: `N – genitive masculine passive participle ; اسم مجرور`
   - Sumber: [QAC 65:4:4](https://corpus.quran.com/wordmorphology.jsp?location=%2865%3A4%3A4%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ويسألونك عن المحيض - 2-222#Teks ayat|Al-Baqarah 2:222]]
+  - Bentuk ayat: `الْمَحِيضِ ۖ`
+  - Makna pada ayat: haid
+  - Fungsi gramatikal: N – genitive masculine passive participle ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine passive participle ; اسم مجرور`
+  - Sumber: [QAC 2:222:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A222%3A3%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ويسألونك عن المحيض - 2-222#Teks ayat|Al-Baqarah 2:222]]
+  - Bentuk ayat: `الْمَحِيضِ ۖ`
+  - Makna pada ayat: waktu haid
+  - Fungsi gramatikal: N – genitive masculine passive participle ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine passive participle ; اسم مجرور`
+  - Sumber: [QAC 2:222:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A222%3A10%29)
 ## Pertanyaan terbuka
 
 

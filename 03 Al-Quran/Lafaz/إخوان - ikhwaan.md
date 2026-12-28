@@ -24,6 +24,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/واعتصموا بحبل الله - 3-103#Teks ayat|Ali 'Imran 3:103]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/يا أيها الذين آمنوا - 3-156#Teks ayat|Ali 'Imran 3:156]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/الذين قالوا لإخوانهم - 3-168#Teks ayat|Ali 'Imran 3:168]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/في الدنيا والآخرة - 2-220#Teks ayat|Al-Baqarah 2:220]"
 cssclasses:
   - arabic-note
 ---
@@ -236,6 +237,14 @@ cssclasses:
   - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; جار ومجرور و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 3:168:3](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A168%3A3%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/في الدنيا والآخرة - 2-220#Teks ayat|Al-Baqarah 2:220]]
+  - Bentuk ayat: `فَإِخْوَانُكُمْ ۚ`
+  - Makna pada ayat: maka mereka itu saudaramu
+  - Fungsi gramatikal: REM – prefixed resumption particle ; N – nominative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; الفاء استئنافية ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `فَ` (partikel fa prefiks), `كُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `REM – prefixed resumption particle ; N – nominative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; الفاء استئنافية ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:220:13](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A220%3A13%29)
 ## Pertanyaan terbuka
 
 ## Tautan

@@ -7,6 +7,7 @@ meaning: "tangga"
 occurrences:
   - "[[03 Al-Quran/Ayat/052 At-Tur/أم لهم سلم - 52-38#Teks ayat|At-Tur 52:38]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وإن كان كبر - 6-35#Teks ayat|Al-An'am 6:35]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-208#Teks ayat|Al-Baqarah 2:208]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,13 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine indefinite noun → Ladder ; اسم منصوب`
   - Sumber: [QAC 6:35:14](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A35%3A14%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-208#Teks ayat|Al-Baqarah 2:208]]
+  - Bentuk ayat: `السِّلْمِ`
+  - Makna pada ayat: Islam
+  - Fungsi gramatikal: PN – genitive masculine proper noun → Islam ; اسم علم مجرور
+  - Morfologi QAC: `PN – genitive masculine proper noun → Islam ; اسم علم مجرور`
+  - Sumber: [QAC 2:208:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A208%3A6%29)
 ## Pertanyaan terbuka
 
 

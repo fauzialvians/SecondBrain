@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "memberi pinjaman"
 occurrences:
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/من ذا الذي - 57-11#Teks ayat|Al-Hadid 57:11]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/من ذا الذي - 2-245#Teks ayat|Al-Baqarah 2:245]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,13 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 57:11:4](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A11%3A4%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/من ذا الذي - 2-245#Teks ayat|Al-Baqarah 2:245]]
+  - Bentuk ayat: `يُقْرِضُ`
+  - Makna pada ayat: (dia) memberi pinjaman
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 2:245:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A245%3A4%29)
 ## Pertanyaan terbuka
 
 

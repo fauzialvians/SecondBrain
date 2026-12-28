@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "sepersusuan"
 occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/حرمت عليكم أمهاتكم - 4-23#Teks ayat|An-Nisa 4:23]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/والوالدات يرضعن أولادهن - 2-233#Teks ayat|Al-Baqarah 2:233]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,13 @@ cssclasses:
   - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
   - Sumber: [QAC 4:23:17](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A23%3A17%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/والوالدات يرضعن أولادهن - 2-233#Teks ayat|Al-Baqarah 2:233]]
+  - Bentuk ayat: `الرَّضَاعَةَ ۚ`
+  - Makna pada ayat: penyusuan(nya)
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 2:233:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A233%3A10%29)
 ## Pertanyaan terbuka
 
 ## Tautan

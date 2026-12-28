@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/وإذا كنت فيهم - 4-102#Teks ayat|An-Nisa 4:102]]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/يوم تجد كل - 3-30#Teks ayat|Ali 'Imran 3:30]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/ودت طائفة من - 3-69#Teks ayat|Ali 'Imran 3:69]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولا تنكحوا المشركات - 2-221#Teks ayat|Al-Baqarah 2:221]"
 cssclasses:
   - arabic-note
 ---
@@ -124,6 +125,22 @@ cssclasses:
   - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
   - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
   - Sumber: [QAC 3:69:6](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A69%3A6%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولا تنكحوا المشركات - 2-221#Teks ayat|Al-Baqarah 2:221]]
+  - Bentuk ayat: `وَلَوْ`
+  - Makna pada ayat: walaupun
+  - Fungsi gramatikal: CIRC – prefixed circumstantial particle ; SUB – subordinating conjunction ; الواو حالية ; حرف مصدري
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CIRC – prefixed circumstantial particle ; SUB – subordinating conjunction ; الواو حالية ; حرف مصدري`
+  - Sumber: [QAC 2:221:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A221%3A11%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولا تنكحوا المشركات - 2-221#Teks ayat|Al-Baqarah 2:221]]
+  - Bentuk ayat: `وَلَوْ`
+  - Makna pada ayat: walaupun
+  - Fungsi gramatikal: CIRC – prefixed circumstantial particle ; SUB – subordinating conjunction ; الواو حالية ; حرف مصدري
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CIRC – prefixed circumstantial particle ; SUB – subordinating conjunction ; الواو حالية ; حرف مصدري`
+  - Sumber: [QAC 2:221:23](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A221%3A23%29)
 ## Pertanyaan terbuka
 
 

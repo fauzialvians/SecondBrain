@@ -18,6 +18,14 @@ occurrences:
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/وما لهم ألا - 8-34#Teks ayat|Al-Anfal 8:34]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/جعل الله الكعبة - 5-97#Teks ayat|Al-Ma'idah 5:97]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-2#Teks ayat|Al-Ma'idah 5:2]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قد نرى تقلب - 2-144#Teks ayat|Al-Baqarah 2:144]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومن حيث خرجت - 2-149#Teks ayat|Al-Baqarah 2:149]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومن حيث خرجت - 2-150#Teks ayat|Al-Baqarah 2:150]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/واقتلوهم حيث ثقفتموهم - 2-191#Teks ayat|Al-Baqarah 2:191]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الشهر الحرام بالشهر - 2-194#Teks ayat|Al-Baqarah 2:194]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وأتموا الحج والعمرة - 2-196#Teks ayat|Al-Baqarah 2:196]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ليس عليكم جناح - 2-198#Teks ayat|Al-Baqarah 2:198]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يسألونك عن الشهر - 2-217#Teks ayat|Al-Baqarah 2:217]"
 cssclasses:
   - arabic-note
 ---
@@ -174,6 +182,76 @@ cssclasses:
   - Morfologi QAC: `ADJ – genitive masculine adjective ; صفة مجرورة`
   - Sumber: [QAC 5:2:35](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A2%3A35%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قد نرى تقلب - 2-144#Teks ayat|Al-Baqarah 2:144]]
+  - Bentuk ayat: `الْحَرَامِ ۚ`
+  - Makna pada ayat: Haram
+  - Fungsi gramatikal: ADJ – genitive masculine adjective ; صفة مجرورة
+  - Morfologi QAC: `ADJ – genitive masculine adjective ; صفة مجرورة`
+  - Sumber: [QAC 2:144:14](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A144%3A14%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومن حيث خرجت - 2-149#Teks ayat|Al-Baqarah 2:149]]
+  - Bentuk ayat: `الْحَرَامِ ۖ`
+  - Makna pada ayat: Haram
+  - Fungsi gramatikal: ADJ – genitive masculine adjective ; صفة مجرورة
+  - Morfologi QAC: `ADJ – genitive masculine adjective ; صفة مجرورة`
+  - Sumber: [QAC 2:149:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A149%3A8%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومن حيث خرجت - 2-150#Teks ayat|Al-Baqarah 2:150]]
+  - Bentuk ayat: `الْحَرَامِ ۚ`
+  - Makna pada ayat: Haram
+  - Fungsi gramatikal: ADJ – genitive masculine adjective ; صفة مجرورة
+  - Morfologi QAC: `ADJ – genitive masculine adjective ; صفة مجرورة`
+  - Sumber: [QAC 2:150:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A150%3A8%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/واقتلوهم حيث ثقفتموهم - 2-191#Teks ayat|Al-Baqarah 2:191]]
+  - Bentuk ayat: `الْحَرَامِ`
+  - Makna pada ayat: Haram
+  - Fungsi gramatikal: ADJ – genitive masculine adjective ; صفة مجرورة
+  - Morfologi QAC: `ADJ – genitive masculine adjective ; صفة مجرورة`
+  - Sumber: [QAC 2:191:16](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A191%3A16%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الشهر الحرام بالشهر - 2-194#Teks ayat|Al-Baqarah 2:194]]
+  - Bentuk ayat: `الْحَرَامُ`
+  - Makna pada ayat: haram
+  - Fungsi gramatikal: ADJ – nominative masculine adjective ; صفة مرفوعة
+  - Morfologi QAC: `ADJ – nominative masculine adjective ; صفة مرفوعة`
+  - Sumber: [QAC 2:194:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A194%3A2%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الشهر الحرام بالشهر - 2-194#Teks ayat|Al-Baqarah 2:194]]
+  - Bentuk ayat: `الْحَرَامِ`
+  - Makna pada ayat: haram
+  - Fungsi gramatikal: ADJ – genitive masculine adjective ; صفة مجرورة
+  - Morfologi QAC: `ADJ – genitive masculine adjective ; صفة مجرورة`
+  - Sumber: [QAC 2:194:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A194%3A4%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وأتموا الحج والعمرة - 2-196#Teks ayat|Al-Baqarah 2:196]]
+  - Bentuk ayat: `الْحَرَامِ ۚ`
+  - Makna pada ayat: Haram
+  - Fungsi gramatikal: ADJ – genitive masculine adjective ; صفة مجرورة
+  - Morfologi QAC: `ADJ – genitive masculine adjective ; صفة مجرورة`
+  - Sumber: [QAC 2:196:66](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A196%3A66%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ليس عليكم جناح - 2-198#Teks ayat|Al-Baqarah 2:198]]
+  - Bentuk ayat: `الْحَرَامِ ۖ`
+  - Makna pada ayat: Haram
+  - Fungsi gramatikal: ADJ – genitive masculine adjective ; صفة مجرورة
+  - Morfologi QAC: `ADJ – genitive masculine adjective ; صفة مجرورة`
+  - Sumber: [QAC 2:198:17](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A198%3A17%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يسألونك عن الشهر - 2-217#Teks ayat|Al-Baqarah 2:217]]
+  - Bentuk ayat: `الْحَرَامِ`
+  - Makna pada ayat: Haram
+  - Fungsi gramatikal: ADJ – genitive masculine adjective ; صفة مجرورة
+  - Morfologi QAC: `ADJ – genitive masculine adjective ; صفة مجرورة`
+  - Sumber: [QAC 2:217:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A217%3A4%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يسألونك عن الشهر - 2-217#Teks ayat|Al-Baqarah 2:217]]
+  - Bentuk ayat: `الْحَرَامِ`
+  - Makna pada ayat: Haram
+  - Fungsi gramatikal: ADJ – genitive masculine adjective ; صفة مجرورة
+  - Morfologi QAC: `ADJ – genitive masculine adjective ; صفة مجرورة`
+  - Sumber: [QAC 2:217:18](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A217%3A18%29)
 ## Pertanyaan terbuka
 
 ## Tautan

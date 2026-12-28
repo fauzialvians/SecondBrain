@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "suka sama suka"
 occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-29#Teks ayat|An-Nisa 4:29]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/والوالدات يرضعن أولادهن - 2-233#Teks ayat|Al-Baqarah 2:233]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,13 @@ cssclasses:
   - Morfologi QAC: `N – genitive masculine indefinite (form VI) verbal noun ; اسم مجرور`
   - Sumber: [QAC 4:29:14](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A29%3A14%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/والوالدات يرضعن أولادهن - 2-233#Teks ayat|Al-Baqarah 2:233]]
+  - Bentuk ayat: `تَرَاضٍ`
+  - Makna pada ayat: kerelaan
+  - Fungsi gramatikal: N – genitive masculine indefinite (form VI) verbal noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine indefinite (form VI) verbal noun ; اسم مجرور`
+  - Sumber: [QAC 2:233:38](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A233%3A38%29)
 ## Pertanyaan terbuka
 
 ## Tautan

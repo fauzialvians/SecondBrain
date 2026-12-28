@@ -7,6 +7,7 @@ meaning: "kewaspadaan/kesiapan"
 occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-71#Teks ayat|An-Nisa 4:71]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/وإذا كنت فيهم - 4-102#Teks ayat|An-Nisa 4:102]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تر إلى - 2-243#Teks ayat|Al-Baqarah 2:243]"
 cssclasses:
   - arabic-note
 ---
@@ -61,6 +62,13 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine verbal noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 4:102:56](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A102%3A56%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تر إلى - 2-243#Teks ayat|Al-Baqarah 2:243]]
+  - Bentuk ayat: `حَذَرَ`
+  - Makna pada ayat: takut
+  - Fungsi gramatikal: N – accusative masculine verbal noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine verbal noun ; اسم منصوب`
+  - Sumber: [QAC 2:243:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A243%3A10%29)
 ## Pertanyaan terbuka
 
 ## Tautan

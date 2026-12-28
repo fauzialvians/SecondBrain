@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/فإن كنت في - 10-94#Teks ayat|Yunus 10:94]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/أفغير الله أبتغي - 6-114#Teks ayat|Al-An'am 6:114]]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/الحق من ربك - 3-60#Teks ayat|Ali 'Imran 3:60]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الحق من ربك - 2-147#Teks ayat|Al-Baqarah 2:147]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,13 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine plural (form VIII) active participle ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine plural (form VIII) active participle ; اسم مجرور`
   - Sumber: [QAC 3:60:7](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A60%3A7%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الحق من ربك - 2-147#Teks ayat|Al-Baqarah 2:147]]
+  - Bentuk ayat: `الْمُمْتَرِينَ`
+  - Makna pada ayat: orang-orang yang ragu
+  - Fungsi gramatikal: N – genitive masculine plural (form VIII) active participle ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural (form VIII) active participle ; اسم مجرور`
+  - Sumber: [QAC 2:147:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A147%3A7%29)
 ## Pertanyaan terbuka
 
 ## Tautan

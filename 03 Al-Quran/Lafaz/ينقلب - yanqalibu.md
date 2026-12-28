@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "dia kembali/pulang"
 occurrences:
   - "[[03 Al-Quran/Ayat/084 Al-Inshiqaq/وينقلب إلى أهله - 84-9#Teks ayat|Al-Inshiqaq 84:9]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وكذلك جعلناكم أمة - 2-143#Teks ayat|Al-Baqarah 2:143]"
 cssclasses:
   - arabic-note
 ---
@@ -43,6 +44,13 @@ cssclasses:
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form VII) imperfect verb ; الواو عاطفة ; فعل مضارع`
   - Sumber: [QAC 84:9:1](https://corpus.quran.com/wordmorphology.jsp?location=%2884%3A9%3A1%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وكذلك جعلناكم أمة - 2-143#Teks ayat|Al-Baqarah 2:143]]
+  - Bentuk ayat: `يَنقَلِبُ`
+  - Makna pada ayat: ia berbalik
+  - Fungsi gramatikal: V – 3rd person masculine singular (form VII) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form VII) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 2:143:25](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A143%3A25%29)
 ## Pertanyaan terbuka
 
 ## Tautan

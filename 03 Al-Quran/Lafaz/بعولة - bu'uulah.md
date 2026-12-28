@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "para suami"
 occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/وقل للمؤمنات يغضضن - 24-31#Teks ayat|An-Nur 24:31]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/والمطلقات يتربصن بأنفسهن - 2-228#Teks ayat|Al-Baqarah 2:228]"
 cssclasses:
   - arabic-note
 ---
@@ -61,6 +62,14 @@ cssclasses:
   - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 3rd person feminine plural possessive pronoun ; اسم مجرور و«هن» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 24:31:33](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A31%3A33%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/والمطلقات يتربصن بأنفسهن - 2-228#Teks ayat|Al-Baqarah 2:228]]
+  - Bentuk ayat: `وَبُعُولَتُهُنَّ`
+  - Makna pada ayat: dan suami-suami mereka
+  - Fungsi gramatikal: REM – prefixed resumption particle ; N – nominative masculine plural noun ; PRON – 3rd person feminine plural possessive pronoun ; الواو استئنافية ; اسم مرفوع و«هن» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هُنَّ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `REM – prefixed resumption particle ; N – nominative masculine plural noun ; PRON – 3rd person feminine plural possessive pronoun ; الواو استئنافية ; اسم مرفوع و«هن» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:228:22](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A228%3A22%29)
 ## Pertanyaan terbuka
 
 ## Tautan

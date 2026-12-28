@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "laki-laki yang musyrik"
 occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/الزاني لا ينكح - 24-3#Teks ayat|An-Nur 24:3]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولا تنكحوا المشركات - 2-221#Teks ayat|Al-Baqarah 2:221]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,13 @@ cssclasses:
   - Morfologi QAC: `N – nominative masculine indefinite (form IV) active participle ; اسم مرفوع`
   - Sumber: [QAC 24:3:14](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A3%3A14%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولا تنكحوا المشركات - 2-221#Teks ayat|Al-Baqarah 2:221]]
+  - Bentuk ayat: `مُّشْرِكٍ`
+  - Makna pada ayat: orang musyrik
+  - Fungsi gramatikal: N – genitive masculine indefinite (form IV) active participle ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine indefinite (form IV) active participle ; اسم مجرور`
+  - Sumber: [QAC 2:221:22](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A221%3A22%29)
 ## Pertanyaan terbuka
 
 ## Tautan

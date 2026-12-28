@@ -7,6 +7,7 @@ meaning: "melampaui batas/melanggar"
 occurrences:
   - "[[03 Al-Quran/Ayat/065 At-Talaq/يا أيها النبي إذا - 65-1#Teks ayat|At-Talaq 65:1]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن يعص الله - 4-14#Teks ayat|An-Nisa 4:14]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الطلاق مرتان فإمساك - 2-229#Teks ayat|Al-Baqarah 2:229]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,13 @@ cssclasses:
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form V) imperfect verb, jussive mood ; الواو عاطفة ; فعل مضارع مجزوم`
   - Sumber: [QAC 4:14:5](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A14%3A5%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الطلاق مرتان فإمساك - 2-229#Teks ayat|Al-Baqarah 2:229]]
+  - Bentuk ayat: `يَتَعَدَّ`
+  - Makna pada ayat: melanggar
+  - Fungsi gramatikal: V – 3rd person masculine singular (form V) imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 3rd person masculine singular (form V) imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 2:229:41](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A229%3A41%29)
 ## Pertanyaan terbuka
 
 

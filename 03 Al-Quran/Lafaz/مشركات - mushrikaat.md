@@ -7,6 +7,7 @@ meaning: "orang-orang musyrik perempuan"
 occurrences:
   - "[[03 Al-Quran/Ayat/048 Al-Fath/ويعذب المنافقين والمنافقات - 48-6#Teks ayat|Al-Fath 48:6]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ليعذب الله المنافقين - 33-73#Teks ayat|Al-Ahzab 33:73]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولا تنكحوا المشركات - 2-221#Teks ayat|Al-Baqarah 2:221]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,13 @@ cssclasses:
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative feminine plural (form IV) active participle ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 33:73:6](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A73%3A6%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولا تنكحوا المشركات - 2-221#Teks ayat|Al-Baqarah 2:221]]
+  - Bentuk ayat: `الْمُشْرِكَاتِ`
+  - Makna pada ayat: wanita-wanita musyrik
+  - Fungsi gramatikal: N – accusative feminine plural (form IV) active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine plural (form IV) active participle ; اسم منصوب`
+  - Sumber: [QAC 2:221:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A221%3A3%29)
 ## Pertanyaan terbuka
 
 ## Tautan

@@ -7,6 +7,7 @@ meaning: "bertakwalah"
 occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وإذ تقول للذي - 33-37#Teks ayat|Al-Ahzab 33:37]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي اتق - 33-1#Teks ayat|Al-Ahzab 33:1]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا قيل له - 2-206#Teks ayat|Al-Baqarah 2:206]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,13 @@ cssclasses:
   - Morfologi QAC: `V – 2nd person masculine singular (form VIII) imperative verb ; فعل أمر`
   - Sumber: [QAC 33:1:3](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A1%3A3%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا قيل له - 2-206#Teks ayat|Al-Baqarah 2:206]]
+  - Bentuk ayat: `اتَّقِ`
+  - Makna pada ayat: bertakwalah
+  - Fungsi gramatikal: V – 2nd person masculine singular (form VIII) imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular (form VIII) imperative verb ; فعل أمر`
+  - Sumber: [QAC 2:206:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A206%3A4%29)
 ## Pertanyaan terbuka
 
 ## Tautan

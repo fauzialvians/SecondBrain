@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/089 Al-Fajr/والفجر - 89-1#Teks ayat|Al-Fajr 89:1]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/يا أيها الذين آمنوا - 24-58#Teks ayat|An-Nur 24:58]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/أقم الصلاة لدلوك - 17-78#Teks ayat|Al-Isra 17:78]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أحل لكم ليلة - 2-187#Teks ayat|Al-Baqarah 2:187]"
 cssclasses:
   - arabic-note
 ---
@@ -75,6 +76,13 @@ cssclasses:
   - Morfologi QAC: `N – genitive masculine noun → Dawn ; اسم مجرور`
   - Sumber: [QAC 17:78:12](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A78%3A12%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أحل لكم ليلة - 2-187#Teks ayat|Al-Baqarah 2:187]]
+  - Bentuk ayat: `الْفَجْرِ ۖ`
+  - Makna pada ayat: waktu fajar
+  - Fungsi gramatikal: N – genitive masculine noun → Dawn ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun → Dawn ; اسم مجرور`
+  - Sumber: [QAC 2:187:42](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A187%3A42%29)
 ## Pertanyaan terbuka
 
 ## Tautan

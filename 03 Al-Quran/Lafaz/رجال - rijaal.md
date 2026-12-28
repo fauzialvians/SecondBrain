@@ -29,6 +29,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الناس اتقوا - 4-1#Teks ayat|An-Nisa 4:1]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/للرجال نصيب مما - 4-7#Teks ayat|An-Nisa 4:7]]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-282#Teks ayat|Al-Baqarah 2:282]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/والمطلقات يتربصن بأنفسهن - 2-228#Teks ayat|Al-Baqarah 2:228]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فإن خفتم فرجالا - 2-239#Teks ayat|Al-Baqarah 2:239]"
 cssclasses:
   - arabic-note
 ---
@@ -259,6 +261,22 @@ cssclasses:
   - Imbuhan: `كُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
   - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 2:282:55](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A282%3A55%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/والمطلقات يتربصن بأنفسهن - 2-228#Teks ayat|Al-Baqarah 2:228]]
+  - Bentuk ayat: `وَلِلرِّجَالِ`
+  - Makna pada ayat: dan para lelaki/suami
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; P – prefixed preposition lām ; N – genitive masculine plural noun ; الواو عاطفة ; جار ومجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `لِ` (imbuhan prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – prefixed preposition lām ; N – genitive masculine plural noun ; الواو عاطفة ; جار ومجرور`
+  - Sumber: [QAC 2:228:35](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A228%3A35%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فإن خفتم فرجالا - 2-239#Teks ayat|Al-Baqarah 2:239]]
+  - Bentuk ayat: `فَرِجَالًا`
+  - Makna pada ayat: maka sambil berjalan
+  - Fungsi gramatikal: REM – prefixed resumption particle ; N – accusative masculine plural indefinite noun ; الفاء استئنافية ; اسم منصوب
+  - Imbuhan: `فَ` (partikel fa prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; N – accusative masculine plural indefinite noun ; الفاء استئنافية ; اسم منصوب`
+  - Sumber: [QAC 2:239:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A239%3A3%29)
 ## Pertanyaan terbuka
 
 

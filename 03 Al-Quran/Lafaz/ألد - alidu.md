@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "aku melahirkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/قالت يا ويلتى أألد - 11-72#Teks ayat|Hud 11:72]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومن الناس من - 2-204#Teks ayat|Al-Baqarah 2:204]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,13 @@ cssclasses:
   - Morfologi QAC: `INTG – prefixed interrogative alif ; V – 1st person singular imperfect verb ; الهمزة همزة استفهام ; فعل مضارع`
   - Sumber: [QAC 11:72:3](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A72%3A3%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومن الناس من - 2-204#Teks ayat|Al-Baqarah 2:204]]
+  - Bentuk ayat: `أَلَدُّ`
+  - Makna pada ayat: paling keras
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 2:204:16](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A204%3A16%29)
 ## Pertanyaan terbuka
 
 ## Tautan

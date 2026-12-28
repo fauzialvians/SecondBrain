@@ -145,6 +145,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/فبما رحمة من - 3-159#Teks ayat|Ali 'Imran 3:159]]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/الذين يأكلون الربا - 2-275#Teks ayat|Al-Baqarah 2:275]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/قالت رب أنى - 3-47#Teks ayat|Ali 'Imran 3:47]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/هل ينظرون إلا - 2-210#Teks ayat|Al-Baqarah 2:210]"
 cssclasses:
   - arabic-note
 ---
@@ -1406,6 +1407,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 3:47:18](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A47%3A18%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/هل ينظرون إلا - 2-210#Teks ayat|Al-Baqarah 2:210]]
+  - Bentuk ayat: `الْأَمْرُ ۚ`
+  - Makna pada ayat: perkara
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 2:210:13](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A210%3A13%29)
 ## Pertanyaan terbuka
 
 - Gloss Quran.com untuk `أَمْرَ` (7:150:14) adalah “perintah”, sedangkan terjemahan Kemenag memakai “janji”. Perlu dibandingkan dengan rujukan leksikal.

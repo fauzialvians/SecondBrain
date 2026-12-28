@@ -70,6 +70,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لئن بسطت إلي - 5-28#Teks ayat|Al-Ma'idah 5:28]]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تر إلى - 2-258#Teks ayat|Al-Baqarah 2:258]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/وإذ أخذ الله - 3-81#Teks ayat|Ali 'Imran 3:81]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إلا الذين تابوا - 2-160#Teks ayat|Al-Baqarah 2:160]"
 cssclasses:
   - arabic-note
 ---
@@ -584,6 +585,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `ا` (imbuhan/akhiran terlepas dari identitas canonical)
   - Morfologi QAC: `REM – prefixed resumption particle ; PRON – 1st person singular personal pronoun ; الواو استئنافية ; ضمير منفصل`
   - Sumber: [QAC 3:81:30](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A81%3A30%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إلا الذين تابوا - 2-160#Teks ayat|Al-Baqarah 2:160]]
+  - Bentuk ayat: `وَأَنَا`
+  - Makna pada ayat: dan Aku
+  - Fungsi gramatikal: REM – prefixed resumption particle ; PRON – 1st person singular personal pronoun ; الواو استئنافية ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `ا` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `REM – prefixed resumption particle ; PRON – 1st person singular personal pronoun ; الواو استئنافية ; ضمير منفصل`
+  - Sumber: [QAC 2:160:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A160%3A9%29)
 ## Pertanyaan terbuka
 
 ## Tautan

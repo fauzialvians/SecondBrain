@@ -102,6 +102,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وليعلم الذين نافقوا - 3-167#Teks ayat|Ali 'Imran 3:167]]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/هو الذي أنزل - 3-7#Teks ayat|Ali 'Imran 3:7]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/ربنا لا تزغ - 3-8#Teks ayat|Ali 'Imran 3:8]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/لا يؤاخذكم الله - 2-225#Teks ayat|Al-Baqarah 2:225]"
 cssclasses:
   - arabic-note
 ---
@@ -1041,6 +1042,14 @@ cssclasses:
   - Imbuhan: `نَا` (imbuhan/akhiran terlepas dari identitas canonical)
   - Morfologi QAC: `N – accusative feminine plural noun → Heart ; PRON – 1st person plural possessive pronoun ; اسم منصوب و«نا» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 3:8:4](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A8%3A4%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/لا يؤاخذكم الله - 2-225#Teks ayat|Al-Baqarah 2:225]]
+  - Bentuk ayat: `قُلُوبُكُمْ ۗ`
+  - Makna pada ayat: hatimu
+  - Fungsi gramatikal: N – nominative feminine plural noun → Heart ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – nominative feminine plural noun → Heart ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:225:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A225%3A11%29)
 ## Pertanyaan terbuka
 
 ## Tautan

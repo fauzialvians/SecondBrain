@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/071 Nuh/ثم يعيدكم فيها - 71-18#Teks ayat|Nuh 71:18]]"
   - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/إنما ينهاكم الله - 60-9#Teks ayat|Al-Mumtahanah 60:9]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/ألا تقاتلون قوما - 9-13#Teks ayat|At-Tawbah 9:13]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يسألونك عن الشهر - 2-217#Teks ayat|Al-Baqarah 2:217]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/والذين يتوفون منكم - 2-240#Teks ayat|Al-Baqarah 2:240]"
 cssclasses:
   - arabic-note
 ---
@@ -61,6 +63,21 @@ cssclasses:
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine (form IV) verbal noun ; جار ومجرور`
   - Sumber: [QAC 9:13:7](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A13%3A7%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يسألونك عن الشهر - 2-217#Teks ayat|Al-Baqarah 2:217]]
+  - Bentuk ayat: `وَإِخْرَاجُ`
+  - Makna pada ayat: dan mengusir
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine (form IV) verbal noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine (form IV) verbal noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 2:217:19](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A217%3A19%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/والذين يتوفون منكم - 2-240#Teks ayat|Al-Baqarah 2:240]]
+  - Bentuk ayat: `إِخْرَاجٍ ۚ`
+  - Makna pada ayat: mengeluarkan
+  - Fungsi gramatikal: N – genitive masculine indefinite (form IV) verbal noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine indefinite (form IV) verbal noun ; اسم مجرور`
+  - Sumber: [QAC 2:240:12](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A240%3A12%29)
 ## Pertanyaan terbuka
 
 

@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/إن الله يأمركم - 4-58#Teks ayat|An-Nisa 4:58]]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/الشيطان يعدكم الفقر - 2-268#Teks ayat|Al-Baqarah 2:268]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/ولا يأمركم أن - 3-80#Teks ayat|Ali 'Imran 3:80]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إنما يأمركم بالسوء - 2-169#Teks ayat|Al-Baqarah 2:169]"
 cssclasses:
   - arabic-note
 ---
@@ -118,6 +119,14 @@ cssclasses:
   - Imbuhan: `أَ` (imbuhan prefiks), `كُم` (imbuhan/akhiran terlepas dari identitas canonical)
   - Morfologi QAC: `INTG – prefixed interrogative alif ; V – 3rd person masculine singular imperfect verb ; PRON – 2nd person masculine plural object pronoun ; الهمزة همزة استفهام ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 3:80:8](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A80%3A8%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إنما يأمركم بالسوء - 2-169#Teks ayat|Al-Baqarah 2:169]]
+  - Bentuk ayat: `يَأْمُرُكُم`
+  - Makna pada ayat: ia menyuruh kamu
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كُم` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 2:169:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A169%3A2%29)
 ## Pertanyaan terbuka
 
 ## Tautan

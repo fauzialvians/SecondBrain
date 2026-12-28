@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "pertengkaran"
 occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/أومن ينشأ في - 43-18#Teks ayat|Az-Zukhruf 43:18]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومن الناس من - 2-204#Teks ayat|Al-Baqarah 2:204]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,13 @@ cssclasses:
   - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
   - Sumber: [QAC 43:18:7](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A18%3A7%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومن الناس من - 2-204#Teks ayat|Al-Baqarah 2:204]]
+  - Bentuk ayat: `الْخِصَامِ`
+  - Makna pada ayat: penentang
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 2:204:17](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A204%3A17%29)
 ## Pertanyaan terbuka
 
 ## Tautan

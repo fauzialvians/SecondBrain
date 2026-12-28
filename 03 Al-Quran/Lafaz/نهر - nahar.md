@@ -7,6 +7,7 @@ meaning: "sungai"
 occurrences:
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/إن المتقين في - 54-54#Teks ayat|Al-Qamar 54:54]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/كلتا الجنتين آتت - 18-33#Teks ayat|Al-Kahf 18:33]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فلما فصل طالوت - 2-249#Teks ayat|Al-Baqarah 2:249]"
 cssclasses:
   - arabic-note
 ---
@@ -52,6 +53,14 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 18:33:11](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A33%3A11%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فلما فصل طالوت - 2-249#Teks ayat|Al-Baqarah 2:249]]
+  - Bentuk ayat: `بِنَهَرٍ`
+  - Makna pada ayat: dengan sungai
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 2:249:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A249%3A9%29)
 ## Pertanyaan terbuka
 
 ## Tautan

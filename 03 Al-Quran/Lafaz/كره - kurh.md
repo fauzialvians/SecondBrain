@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "susah payah"
 occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ووصينا الإنسان بوالديه - 46-15#Teks ayat|Al-Ahqaf 46:15]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/كتب عليكم القتال - 2-216#Teks ayat|Al-Baqarah 2:216]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,13 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 46:15:9](https://corpus.quran.com/wordmorphology.jsp?location=%2846%3A15%3A9%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/كتب عليكم القتال - 2-216#Teks ayat|Al-Baqarah 2:216]]
+  - Bentuk ayat: `كُرْهٌ`
+  - Makna pada ayat: kebencian
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 2:216:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A216%3A5%29)
 ## Pertanyaan terbuka
 
 ## Tautan

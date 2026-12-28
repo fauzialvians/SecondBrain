@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "ia menebus diri"
 occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/ولو أن لكل - 10-54#Teks ayat|Yunus 10:54]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الطلاق مرتان فإمساك - 2-229#Teks ayat|Al-Baqarah 2:229]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,13 @@ cssclasses:
   - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 3rd person feminine singular (form VIII) perfect verb ; اللام لام التوكيد ; فعل ماض`
   - Sumber: [QAC 10:54:9](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A54%3A9%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الطلاق مرتان فإمساك - 2-229#Teks ayat|Al-Baqarah 2:229]]
+  - Bentuk ayat: `افْتَدَتْ`
+  - Makna pada ayat: ia (istrinya) membayar tebusan
+  - Fungsi gramatikal: V – 3rd person feminine singular (form VIII) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular (form VIII) perfect verb ; فعل ماض`
+  - Sumber: [QAC 2:229:33](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A229%3A33%29)
 ## Pertanyaan terbuka
 
 ## Tautan

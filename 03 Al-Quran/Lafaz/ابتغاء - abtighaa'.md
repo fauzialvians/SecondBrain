@@ -17,6 +17,7 @@ occurrences:
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومثل الذين ينفقون - 2-265#Teks ayat|Al-Baqarah 2:265]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/ليس عليك هداهم - 2-272#Teks ayat|Al-Baqarah 2:272]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/هو الذي أنزل - 3-7#Teks ayat|Ali 'Imran 3:7]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومن الناس من - 2-207#Teks ayat|Al-Baqarah 2:207]"
 cssclasses:
   - arabic-note
 ---
@@ -140,6 +141,13 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine (form VIII) verbal noun ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 3:7:25](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A7%3A25%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومن الناس من - 2-207#Teks ayat|Al-Baqarah 2:207]]
+  - Bentuk ayat: `ابْتِغَاءَ`
+  - Makna pada ayat: karena mencari
+  - Fungsi gramatikal: N – accusative masculine (form VIII) verbal noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine (form VIII) verbal noun ; اسم منصوب`
+  - Sumber: [QAC 2:207:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A207%3A6%29)
 ## Pertanyaan terbuka
 
 ## Tautan

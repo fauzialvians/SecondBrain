@@ -15,6 +15,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/وإذا مس الإنسان - 10-12#Teks ayat|Yunus 10:12]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/يا أيها الذين آمنوا - 8-24#Teks ayat|Al-Anfal 8:24]]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/هنالك دعا زكريا - 3-38#Teks ayat|Ali 'Imran 3:38]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا سألك عبادي - 2-186#Teks ayat|Al-Baqarah 2:186]"
 cssclasses:
   - arabic-note
 ---
@@ -125,6 +126,14 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 3:38:2](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A38%3A2%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا سألك عبادي - 2-186#Teks ayat|Al-Baqarah 2:186]]
+  - Bentuk ayat: `دَعَانِ ۖ`
+  - Makna pada ayat: ia berdoa kepadaKu
+  - Fungsi gramatikal: V – 2nd person masculine dual imperative verb ; PRON – subject pronoun ; PRON – 1st person singular object pronoun ; فعل أمر والألف ضمير متصل في محل رفع فاعل والياء المحذوفة ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نِ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `V – 2nd person masculine dual imperative verb ; PRON – subject pronoun ; PRON – 1st person singular object pronoun ; فعل أمر والألف ضمير متصل في محل رفع فاعل والياء المحذوفة ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 2:186:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A186%3A11%29)
 ## Pertanyaan terbuka
 
 ## Tautan

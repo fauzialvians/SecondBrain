@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/094 Ash-Sharh/إن مع العسر - 94-6#Teks ayat|Ash-Sharh 94:6]]"
   - "[[03 Al-Quran/Ayat/065 At-Talaq/لينفق ذو سعة - 65-7#Teks ayat|At-Talaq 65:7]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال لا تؤاخذني - 18-73#Teks ayat|Al-Kahf 18:73]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/شهر رمضان الذي - 2-185#Teks ayat|Al-Baqarah 2:185]"
 cssclasses:
   - arabic-note
 ---
@@ -69,6 +70,13 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 18:73:10](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A73%3A10%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/شهر رمضان الذي - 2-185#Teks ayat|Al-Baqarah 2:185]]
+  - Bentuk ayat: `الْعُسْرَ`
+  - Makna pada ayat: kesukaran
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 2:185:35](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A185%3A35%29)
 ## Pertanyaan terbuka
 
 ## Tautan

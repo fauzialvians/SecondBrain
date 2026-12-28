@@ -12,6 +12,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/سيقولون ثلاثة رابعهم - 18-22#Teks ayat|Al-Kahf 18:22]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/إن عدة الشهور - 9-36#Teks ayat|At-Tawbah 9:36]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/إنما النسيء زيادة - 9-37#Teks ayat|At-Tawbah 9:37]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أياما معدودات فمن - 2-184#Teks ayat|Al-Baqarah 2:184]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/شهر رمضان الذي - 2-185#Teks ayat|Al-Baqarah 2:185]"
 cssclasses:
   - arabic-note
 ---
@@ -106,6 +108,29 @@ cssclasses:
   - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
   - Sumber: [QAC 9:37:15](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A37%3A15%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أياما معدودات فمن - 2-184#Teks ayat|Al-Baqarah 2:184]]
+  - Bentuk ayat: `فَعِدَّةٌ`
+  - Makna pada ayat: maka hitunglah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; N – nominative feminine indefinite noun ; الفاء استئنافية ; اسم مرفوع
+  - Imbuhan: `فَ` (partikel fa prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; N – nominative feminine indefinite noun ; الفاء استئنافية ; اسم مرفوع`
+  - Sumber: [QAC 2:184:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A184%3A10%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/شهر رمضان الذي - 2-185#Teks ayat|Al-Baqarah 2:185]]
+  - Bentuk ayat: `فَعِدَّةٌ`
+  - Makna pada ayat: maka hitunglah (berpuasalah)
+  - Fungsi gramatikal: REM – prefixed resumption particle ; N – nominative feminine indefinite noun ; الفاء استئنافية ; اسم مرفوع
+  - Imbuhan: `فَ` (partikel fa prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; N – nominative feminine indefinite noun ; الفاء استئنافية ; اسم مرفوع`
+  - Sumber: [QAC 2:185:24](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A185%3A24%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/شهر رمضان الذي - 2-185#Teks ayat|Al-Baqarah 2:185]]
+  - Bentuk ayat: `الْعِدَّةَ`
+  - Makna pada ayat: bilangan
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 2:185:37](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A185%3A37%29)
 ## Pertanyaan terbuka
 
 ## Tautan

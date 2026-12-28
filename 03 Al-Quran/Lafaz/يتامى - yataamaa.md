@@ -14,6 +14,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/وابتلوا اليتامى حتى - 4-6#Teks ayat|An-Nisa 4:6]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/وإذا حضر القسمة - 4-8#Teks ayat|An-Nisa 4:8]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/إن الذين يأكلون - 4-10#Teks ayat|An-Nisa 4:10]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ليس البر أن - 2-177#Teks ayat|Al-Baqarah 2:177]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يسألونك ماذا ينفقون - 2-215#Teks ayat|Al-Baqarah 2:215]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/في الدنيا والآخرة - 2-220#Teks ayat|Al-Baqarah 2:220]"
 cssclasses:
   - arabic-note
 ---
@@ -121,6 +124,29 @@ cssclasses:
   - Morfologi QAC: `N – genitive plural noun ; اسم مجرور`
   - Sumber: [QAC 4:10:5](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A10%3A5%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ليس البر أن - 2-177#Teks ayat|Al-Baqarah 2:177]]
+  - Bentuk ayat: `وَالْيَتَامَىٰ`
+  - Makna pada ayat: dan anak-anak yatim
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative plural noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative plural noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 2:177:25](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A177%3A25%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يسألونك ماذا ينفقون - 2-215#Teks ayat|Al-Baqarah 2:215]]
+  - Bentuk ayat: `وَالْيَتَامَىٰ`
+  - Makna pada ayat: dan anak-anak yatim
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive plural noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive plural noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 2:215:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A215%3A11%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/في الدنيا والآخرة - 2-220#Teks ayat|Al-Baqarah 2:220]]
+  - Bentuk ayat: `الْيَتَامَىٰ ۖ`
+  - Makna pada ayat: anak yatim
+  - Fungsi gramatikal: N – genitive plural noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive plural noun ; اسم مجرور`
+  - Sumber: [QAC 2:220:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A220%3A6%29)
 ## Pertanyaan terbuka
 
 ## Tautan

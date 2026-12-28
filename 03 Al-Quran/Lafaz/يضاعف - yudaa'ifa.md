@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "melipatgandakan"
 occurrences:
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/من ذا الذي - 57-11#Teks ayat|Al-Hadid 57:11]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/من ذا الذي - 2-245#Teks ayat|Al-Baqarah 2:245]"
 cssclasses:
   - arabic-note
 ---
@@ -43,6 +44,14 @@ cssclasses:
   - Morfologi QAC: `CAUS – prefixed particle of cause ; V – 3rd person masculine singular (form III) imperfect verb, subjunctive mood ; PRON – 3rd person masculine singular object pronoun ; الفاء سببية ; فعل مضارع منصوب والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 57:11:8](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A11%3A8%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/من ذا الذي - 2-245#Teks ayat|Al-Baqarah 2:245]]
+  - Bentuk ayat: `فَيُضَاعِفَهُ`
+  - Makna pada ayat: maka Dia akan melipat gandakannya
+  - Fungsi gramatikal: CAUS – prefixed particle of cause ; V – 3rd person masculine singular (form III) imperfect verb, subjunctive mood ; PRON – 3rd person masculine singular object pronoun ; الفاء سببية ; فعل مضارع منصوب والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (partikel fa prefiks), `هُ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `CAUS – prefixed particle of cause ; V – 3rd person masculine singular (form III) imperfect verb, subjunctive mood ; PRON – 3rd person masculine singular object pronoun ; الفاء سببية ; فعل مضارع منصوب والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 2:245:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A245%3A8%29)
 ## Pertanyaan terbuka
 
 ## Tautan

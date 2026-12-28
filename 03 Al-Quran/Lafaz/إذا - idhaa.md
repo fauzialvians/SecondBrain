@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/أم لهم نصيب - 4-53#Teks ayat|An-Nisa 4:53]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/وإذا لآتيناهم من - 4-67#Teks ayat|An-Nisa 4:67]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/وقد نزل عليكم - 4-140#Teks ayat|An-Nisa 4:140]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولئن أتيت الذين - 2-145#Teks ayat|Al-Baqarah 2:145]"
 cssclasses:
   - arabic-note
 ---
@@ -143,6 +144,13 @@ cssclasses:
   - Morfologi QAC: `ANS – answer particle ; حرف جواب`
   - Sumber: [QAC 4:140:24](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A140%3A24%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولئن أتيت الذين - 2-145#Teks ayat|Al-Baqarah 2:145]]
+  - Bentuk ayat: `إِذًا`
+  - Makna pada ayat: kalau begitu
+  - Fungsi gramatikal: ANS – answer particle ; حرف جواب
+  - Morfologi QAC: `ANS – answer particle ; حرف جواب`
+  - Sumber: [QAC 2:145:30](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A145%3A30%29)
 ## Pertanyaan terbuka
 
 ## Tautan

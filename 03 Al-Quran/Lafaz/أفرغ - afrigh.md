@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "limpahkanlah"
 occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وما تنقم منا - 7-126#Teks ayat|Al-A'raf 7:126]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولما برزوا لجالوت - 2-250#Teks ayat|Al-Baqarah 2:250]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,13 @@ cssclasses:
   - Morfologi QAC: `V – 2nd person masculine singular (form IV) imperative verb ; فعل أمر`
   - Sumber: [QAC 7:126:12](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A126%3A12%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولما برزوا لجالوت - 2-250#Teks ayat|Al-Baqarah 2:250]]
+  - Bentuk ayat: `أَفْرِغْ`
+  - Makna pada ayat: tuangkanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular (form IV) imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular (form IV) imperative verb ; فعل أمر`
+  - Sumber: [QAC 2:250:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A250%3A7%29)
 ## Pertanyaan terbuka
 
 ## Tautan

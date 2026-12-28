@@ -35,6 +35,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وحسبوا ألا تكون - 5-71#Teks ayat|Al-Ma'idah 5:71]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ستجدون آخرين يريدون - 4-91#Teks ayat|An-Nisa 4:91]]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/هو الذي أنزل - 3-7#Teks ayat|Ali 'Imran 3:7]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/واقتلوهم حيث ثقفتموهم - 2-191#Teks ayat|Al-Baqarah 2:191]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقاتلوهم حتى لا - 2-193#Teks ayat|Al-Baqarah 2:193]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يسألونك عن الشهر - 2-217#Teks ayat|Al-Baqarah 2:217]"
 cssclasses:
   - arabic-note
 ---
@@ -305,6 +308,29 @@ cssclasses:
   - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
   - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
   - Sumber: [QAC 3:7:24](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A7%3A24%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/واقتلوهم حيث ثقفتموهم - 2-191#Teks ayat|Al-Baqarah 2:191]]
+  - Bentuk ayat: `وَالْفِتْنَةُ`
+  - Makna pada ayat: dan fitnah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; N – nominative feminine noun ; الواو استئنافية ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; N – nominative feminine noun ; الواو استئنافية ; اسم مرفوع`
+  - Sumber: [QAC 2:191:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A191%3A8%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقاتلوهم حتى لا - 2-193#Teks ayat|Al-Baqarah 2:193]]
+  - Bentuk ayat: `فِتْنَةٌ`
+  - Makna pada ayat: fitnah
+  - Fungsi gramatikal: N – nominative feminine indefinite noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 2:193:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A193%3A5%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يسألونك عن الشهر - 2-217#Teks ayat|Al-Baqarah 2:217]]
+  - Bentuk ayat: `وَالْفِتْنَةُ`
+  - Makna pada ayat: dan berbuat fitnah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; N – nominative feminine noun ; الواو استئنافية ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; N – nominative feminine noun ; الواو استئنافية ; اسم مرفوع`
+  - Sumber: [QAC 2:217:25](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A217%3A25%29)
 ## Pertanyaan terbuka
 
 - Gloss Quran.com untuk `فِتْنَتُهُمْ` (6:23:4) adalah “fitnah mereka”, sedangkan terjemahan Kemenag memakai “jawaban atas kebohongan mereka”. Perlu dibandingkan dengan rujukan leksikal.

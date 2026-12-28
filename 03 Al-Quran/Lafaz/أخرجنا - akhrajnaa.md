@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وهو الذي يرسل - 7-57#Teks ayat|Al-A'raf 7:57]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي أنزل - 6-99#Teks ayat|Al-An'am 6:99]]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-267#Teks ayat|Al-Baqarah 2:267]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تر إلى - 2-246#Teks ayat|Al-Baqarah 2:246]"
 cssclasses:
   - arabic-note
 ---
@@ -122,6 +123,13 @@ cssclasses:
   - Fungsi gramatikal: V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
   - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 2:267:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A267%3A10%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تر إلى - 2-246#Teks ayat|Al-Baqarah 2:246]]
+  - Bentuk ayat: `أُخْرِجْنَا`
+  - Makna pada ayat: kami telah diusir
+  - Fungsi gramatikal: V – 1st person plural (form IV) passive perfect verb ; PRON – subject pronoun ; فعل ماض مبني للمجهول و«نا» ضمير متصل في محل رفع نائب فاعل
+  - Morfologi QAC: `V – 1st person plural (form IV) passive perfect verb ; PRON – subject pronoun ; فعل ماض مبني للمجهول و«نا» ضمير متصل في محل رفع نائب فاعل`
+  - Sumber: [QAC 2:246:40](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A246%3A40%29)
 ## Pertanyaan terbuka
 
 ## Tautan

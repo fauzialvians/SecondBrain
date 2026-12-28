@@ -15,6 +15,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/وإذ يريكموهم إذ - 8-44#Teks ayat|Al-Anfal 8:44]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/يا بني آدم لا - 7-27#Teks ayat|Al-A'raf 7:27]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/فبعث الله غرابا - 5-31#Teks ayat|Al-Ma'idah 5:31]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقال الذين اتبعوا - 2-167#Teks ayat|Al-Baqarah 2:167]"
 cssclasses:
   - arabic-note
 ---
@@ -132,6 +133,14 @@ cssclasses:
   - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 3rd person masculine singular (form IV) passive imperfect verb, subjunctive mood ; PRON – 3rd person masculine singular object pronoun ; اللام لام التعليل ; فعل مضارع مبني للمجهول منصوب والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 5:31:7](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A31%3A7%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقال الذين اتبعوا - 2-167#Teks ayat|Al-Baqarah 2:167]]
+  - Bentuk ayat: `يُرِيهِمُ`
+  - Makna pada ayat: memperlihatkan kepada mereka
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هِمُ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 2:167:14](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A167%3A14%29)
 ## Pertanyaan terbuka
 
 - QAC menandai `لِيُرِيَهُمَا` (7:27:14) sebagai pasif, sedangkan gloss dan terjemahan Kemenag memaknainya aktif. Perlu dibandingkan dengan rujukan i‘rab.

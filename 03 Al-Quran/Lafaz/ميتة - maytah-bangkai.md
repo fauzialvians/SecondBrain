@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وقالوا ما في - 6-139#Teks ayat|Al-An'am 6:139]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قل لا أجد - 6-145#Teks ayat|Al-An'am 6:145]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/حرمت عليكم الميتة - 5-3#Teks ayat|Al-Ma'idah 5:3]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إنما حرم عليكم - 2-173#Teks ayat|Al-Baqarah 2:173]"
 cssclasses:
   - arabic-note
 ---
@@ -69,6 +70,13 @@ cssclasses:
   - Morfologi QAC: `N – nominative feminine singular noun → Carrion ; اسم مرفوع`
   - Sumber: [QAC 5:3:3](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A3%3A3%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إنما حرم عليكم - 2-173#Teks ayat|Al-Baqarah 2:173]]
+  - Bentuk ayat: `الْمَيْتَةَ`
+  - Makna pada ayat: bangkai
+  - Fungsi gramatikal: N – accusative feminine singular noun → Carrion ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine singular noun → Carrion ; اسم منصوب`
+  - Sumber: [QAC 2:173:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A173%3A4%29)
 ## Pertanyaan terbuka
 
 ## Tautan

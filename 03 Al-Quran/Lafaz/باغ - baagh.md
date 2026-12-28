@@ -7,6 +7,7 @@ meaning: "yang menginginkan/aniaya"
 occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/إنما حرم عليكم - 16-115#Teks ayat|An-Nahl 16:115]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قل لا أجد - 6-145#Teks ayat|Al-An'am 6:145]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إنما حرم عليكم - 2-173#Teks ayat|Al-Baqarah 2:173]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,13 @@ cssclasses:
   - Morfologi QAC: `N – genitive masculine indefinite active participle ; اسم مجرور`
   - Sumber: [QAC 6:145:33](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A145%3A33%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إنما حرم عليكم - 2-173#Teks ayat|Al-Baqarah 2:173]]
+  - Bentuk ayat: `بَاغٍ`
+  - Makna pada ayat: sengaja
+  - Fungsi gramatikal: N – genitive masculine indefinite active participle ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine indefinite active participle ; اسم مجرور`
+  - Sumber: [QAC 2:173:16](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A173%3A16%29)
 ## Pertanyaan terbuka
 
 ## Tautan

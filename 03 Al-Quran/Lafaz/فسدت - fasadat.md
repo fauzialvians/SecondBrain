@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "binasa/rusak"
 occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/ولو اتبع الحق - 23-71#Teks ayat|Al-Mu'minun 23:71]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فهزموهم بإذن الله - 2-251#Teks ayat|Al-Baqarah 2:251]"
 cssclasses:
   - arabic-note
 ---
@@ -43,6 +44,14 @@ cssclasses:
   - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 3rd person feminine singular perfect verb ; اللام لام التوكيد ; فعل ماض`
   - Sumber: [QAC 23:71:5](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A71%3A5%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فهزموهم بإذن الله - 2-251#Teks ayat|Al-Baqarah 2:251]]
+  - Bentuk ayat: `لَّفَسَدَتِ`
+  - Makna pada ayat: pasti rusaklah
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; V – 3rd person feminine singular perfect verb ; اللام لام التوكيد ; فعل ماض
+  - Imbuhan: `لَّ` (imbuhan prefiks)
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 3rd person feminine singular perfect verb ; اللام لام التوكيد ; فعل ماض`
+  - Sumber: [QAC 2:251:20](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A251%3A20%29)
 ## Pertanyaan terbuka
 
 ## Tautan
