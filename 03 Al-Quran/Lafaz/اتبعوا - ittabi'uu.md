@@ -19,6 +19,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/اتبعوا ما أنزل - 7-3#Teks ayat|Al-A'raf 7:3]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/قل صدق الله - 3-95#Teks ayat|Ali 'Imran 3:95]]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/قل إن كنتم - 3-31#Teks ayat|Ali 'Imran 3:31]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إذ تبرأ الذين - 2-166#Teks ayat|Al-Baqarah 2:166]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا قيل لهم - 2-170#Teks ayat|Al-Baqarah 2:170]"
 cssclasses:
   - arabic-note
 ---
@@ -165,6 +167,20 @@ cssclasses:
   - Imbuhan: `فَ` (partikel fa prefiks), `نِي` (imbuhan/akhiran terlepas dari identitas canonical)
   - Morfologi QAC: `RSLT – prefixed result particle ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; PRON – 1st person singular object pronoun ; الفاء واقعة في جواب الشرط ; فعل أمر والواو ضمير متصل في محل رفع فاعل والياء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 3:31:6](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A31%3A6%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إذ تبرأ الذين - 2-166#Teks ayat|Al-Baqarah 2:166]]
+  - Bentuk ayat: `اتُّبِعُوا`
+  - Makna pada ayat: (mereka) diikuti
+  - Fungsi gramatikal: V – 3rd person masculine plural (form VIII) passive perfect verb ; PRON – subject pronoun ; فعل ماض مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل
+  - Morfologi QAC: `V – 3rd person masculine plural (form VIII) passive perfect verb ; PRON – subject pronoun ; فعل ماض مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
+  - Sumber: [QAC 2:166:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A166%3A4%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا قيل لهم - 2-170#Teks ayat|Al-Baqarah 2:170]]
+  - Bentuk ayat: `اتَّبِعُوا`
+  - Makna pada ayat: ikutilah
+  - Fungsi gramatikal: V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:170:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A170%3A4%29)
 ## Pertanyaan terbuka
 
 ## Tautan

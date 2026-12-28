@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "bertakwalah"
 occurrences:
   - "[[03 Al-Quran/Ayat/071 Nuh/أن اعبدوا الله - 71-3#Teks ayat|Nuh 71:3]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الحج أشهر معلومات - 2-197#Teks ayat|Al-Baqarah 2:197]"
 cssclasses:
   - arabic-note
 ---
@@ -43,6 +44,14 @@ cssclasses:
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 71:3:4](https://corpus.quran.com/wordmorphology.jsp?location=%2871%3A3%3A4%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الحج أشهر معلومات - 2-197#Teks ayat|Al-Baqarah 2:197]]
+  - Bentuk ayat: `وَاتَّقُونِ`
+  - Makna pada ayat: dan bertakwalah kepadaKu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; PRON – 1st person singular object pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل والياء المحذوفة ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `نِ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; PRON – 1st person singular object pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل والياء المحذوفة ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 2:197:27](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A197%3A27%29)
 ## Pertanyaan terbuka
 
 ## Tautan

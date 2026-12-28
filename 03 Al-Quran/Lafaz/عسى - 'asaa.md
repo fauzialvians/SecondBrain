@@ -30,6 +30,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/فقاتل في سبيل - 4-84#Teks ayat|An-Nisa 4:84]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/فأولئك عسى الله - 4-99#Teks ayat|An-Nisa 4:99]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-19#Teks ayat|An-Nisa 4:19]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/كتب عليكم القتال - 2-216#Teks ayat|Al-Baqarah 2:216]"
 cssclasses:
   - arabic-note
 ---
@@ -245,6 +246,22 @@ cssclasses:
   - Morfologi QAC: `RSLT – prefixed result particle ; V – 3rd person masculine singular perfect verb ; الفاء واقعة في جواب الشرط ; فعل ماض`
   - Sumber: [QAC 4:19:26](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A19%3A26%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/كتب عليكم القتال - 2-216#Teks ayat|Al-Baqarah 2:216]]
+  - Bentuk ayat: `وَعَسَىٰ`
+  - Makna pada ayat: dan boleh jadi
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الواو استئنافية ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الواو استئنافية ; فعل ماض`
+  - Sumber: [QAC 2:216:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A216%3A7%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/كتب عليكم القتال - 2-216#Teks ayat|Al-Baqarah 2:216]]
+  - Bentuk ayat: `وَعَسَىٰ`
+  - Makna pada ayat: dan boleh jadi
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 2:216:14](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A216%3A14%29)
 ## Pertanyaan terbuka
 
 

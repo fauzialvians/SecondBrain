@@ -14,6 +14,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/لقد تاب الله - 9-117#Teks ayat|At-Tawbah 9:117]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/لقد جاءكم رسول - 9-128#Teks ayat|At-Tawbah 9:128]]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/يوم تجد كل - 3-30#Teks ayat|Ali 'Imran 3:30]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وكذلك جعلناكم أمة - 2-143#Teks ayat|Al-Baqarah 2:143]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومن الناس من - 2-207#Teks ayat|Al-Baqarah 2:207]"
 cssclasses:
   - arabic-note
 ---
@@ -117,6 +119,21 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 3:30:25](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A30%3A25%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وكذلك جعلناكم أمة - 2-143#Teks ayat|Al-Baqarah 2:143]]
+  - Bentuk ayat: `لَرَءُوفٌ`
+  - Makna pada ayat: amat Pengasih
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – nominative masculine singular indefinite noun ; اللام لام التوكيد ; اسم مرفوع
+  - Imbuhan: `لَ` (huruf taqlīd prefiks)
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine singular indefinite noun ; اللام لام التوكيد ; اسم مرفوع`
+  - Sumber: [QAC 2:143:44](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A143%3A44%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومن الناس من - 2-207#Teks ayat|Al-Baqarah 2:207]]
+  - Bentuk ayat: `رَءُوفٌ`
+  - Makna pada ayat: Maha Penyantun
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 2:207:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A207%3A10%29)
 ## Pertanyaan terbuka
 
 

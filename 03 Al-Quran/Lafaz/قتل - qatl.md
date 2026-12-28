@@ -13,6 +13,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/فطوعت له نفسه - 5-30#Teks ayat|Al-Ma'idah 5:30]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ثم أنزل عليكم - 3-154#Teks ayat|Ali 'Imran 3:154]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/لقد سمع الله - 3-181#Teks ayat|Ali 'Imran 3:181]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/واقتلوهم حيث ثقفتموهم - 2-191#Teks ayat|Al-Baqarah 2:191]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يسألونك عن الشهر - 2-217#Teks ayat|Al-Baqarah 2:217]"
 cssclasses:
   - arabic-note
 ---
@@ -105,6 +107,20 @@ cssclasses:
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine verbal noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 3:181:15](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A181%3A15%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/واقتلوهم حيث ثقفتموهم - 2-191#Teks ayat|Al-Baqarah 2:191]]
+  - Bentuk ayat: `الْقَتْلِ ۚ`
+  - Makna pada ayat: pembunuhan
+  - Fungsi gramatikal: N – genitive masculine verbal noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine verbal noun ; اسم مجرور`
+  - Sumber: [QAC 2:191:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A191%3A11%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يسألونك عن الشهر - 2-217#Teks ayat|Al-Baqarah 2:217]]
+  - Bentuk ayat: `الْقَتْلِ ۗ`
+  - Makna pada ayat: pembunuhan
+  - Fungsi gramatikal: N – genitive masculine verbal noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine verbal noun ; اسم مجرور`
+  - Sumber: [QAC 2:217:28](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A217%3A28%29)
 ## Pertanyaan terbuka
 
 ## Tautan

@@ -12,6 +12,7 @@ occurrences:
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/مثل الذين ينفقون - 2-261#Teks ayat|Al-Baqarah 2:261]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/الشيطان يعدكم الفقر - 2-268#Teks ayat|Al-Baqarah 2:268]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/ولا تؤمنوا إلا - 3-73#Teks ayat|Ali 'Imran 3:73]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقال لهم نبيهم - 2-247#Teks ayat|Al-Baqarah 2:247]"
 cssclasses:
   - arabic-note
 ---
@@ -92,6 +93,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine indefinite active participle ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine indefinite active participle ; اسم مرفوع`
   - Sumber: [QAC 3:73:31](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A73%3A31%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقال لهم نبيهم - 2-247#Teks ayat|Al-Baqarah 2:247]]
+  - Bentuk ayat: `وَاسِعٌ`
+  - Makna pada ayat: Maha Luas (pemberianNya)
+  - Fungsi gramatikal: N – nominative masculine indefinite active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine indefinite active participle ; اسم مرفوع`
+  - Sumber: [QAC 2:247:42](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A247%3A42%29)
 ## Pertanyaan terbuka
 
 

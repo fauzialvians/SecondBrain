@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/والذين هم عن - 23-3#Teks ayat|Al-Mu'minun 23:3]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/لا يسمعون فيها - 19-62#Teks ayat|Maryam 19:62]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لا يؤاخذكم الله - 5-89#Teks ayat|Al-Ma'idah 5:89]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/لا يؤاخذكم الله - 2-225#Teks ayat|Al-Baqarah 2:225]"
 cssclasses:
   - arabic-note
 ---
@@ -105,6 +106,14 @@ cssclasses:
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
   - Sumber: [QAC 5:89:4](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A89%3A4%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/لا يؤاخذكم الله - 2-225#Teks ayat|Al-Baqarah 2:225]]
+  - Bentuk ayat: `بِاللَّغْوِ`
+  - Makna pada ayat: dengan tidak sengaja
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 2:225:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A225%3A4%29)
 ## Pertanyaan terbuka
 
 ## Tautan

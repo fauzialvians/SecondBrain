@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-136#Teks ayat|An-Nisa 4:136]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/وقد نزل عليكم - 4-140#Teks ayat|An-Nisa 4:140]]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/نزل عليك الكتاب - 3-3#Teks ayat|Ali 'Imran 3:3]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ذلك بأن الله - 2-176#Teks ayat|Al-Baqarah 2:176]"
 cssclasses:
   - arabic-note
 ---
@@ -131,6 +132,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form II) perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular (form II) perfect verb ; فعل ماض`
   - Sumber: [QAC 3:3:1](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A3%3A1%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ذلك بأن الله - 2-176#Teks ayat|Al-Baqarah 2:176]]
+  - Bentuk ayat: `نَزَّلَ`
+  - Makna pada ayat: Dia menurunkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) perfect verb ; فعل ماض`
+  - Sumber: [QAC 2:176:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A176%3A4%29)
 ## Pertanyaan terbuka
 
 ## Tautan

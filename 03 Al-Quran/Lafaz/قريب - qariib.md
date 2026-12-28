@@ -29,6 +29,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولا تفسدوا في - 7-56#Teks ayat|Al-A'raf 7:56]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-77#Teks ayat|An-Nisa 4:77]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/إنما التوبة على - 4-17#Teks ayat|An-Nisa 4:17]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا سألك عبادي - 2-186#Teks ayat|Al-Baqarah 2:186]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أم حسبتم أن - 2-214#Teks ayat|Al-Baqarah 2:214]"
 cssclasses:
   - arabic-note
 ---
@@ -252,6 +254,20 @@ cssclasses:
   - Morfologi QAC: `N – genitive masculine singular indefinite noun ; اسم مجرور`
   - Sumber: [QAC 4:17:12](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A17%3A12%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا سألك عبادي - 2-186#Teks ayat|Al-Baqarah 2:186]]
+  - Bentuk ayat: `قَرِيبٌ ۖ`
+  - Makna pada ayat: dekat
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 2:186:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A186%3A6%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أم حسبتم أن - 2-214#Teks ayat|Al-Baqarah 2:214]]
+  - Bentuk ayat: `قَرِيبٌ`
+  - Makna pada ayat: amat dekat
+  - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 2:214:30](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A214%3A30%29)
 ## Pertanyaan terbuka
 
 ## Tautan

@@ -18,6 +18,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولقد أخذنا آل - 7-130#Teks ayat|Al-A'raf 7:130]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وهو الذي يرسل - 7-57#Teks ayat|Al-A'raf 7:57]]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/أيود أحدكم أن - 2-266#Teks ayat|Al-Baqarah 2:266]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولنبلونكم بشيء من - 2-155#Teks ayat|Al-Baqarah 2:155]"
 cssclasses:
   - arabic-note
 ---
@@ -146,6 +147,14 @@ cssclasses:
   - Fungsi gramatikal: N – genitive feminine plural noun ; اسم مجرور
   - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
   - Sumber: [QAC 2:266:18](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A266%3A18%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولنبلونكم بشيء من - 2-155#Teks ayat|Al-Baqarah 2:155]]
+  - Bentuk ayat: `وَالثَّمَرَاتِ ۗ`
+  - Makna pada ayat: dan buah-buahan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive feminine plural noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive feminine plural noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 2:155:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A155%3A10%29)
 ## Pertanyaan terbuka
 
 ## Tautan

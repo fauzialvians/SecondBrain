@@ -30,6 +30,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قل فلله الحجة - 6-149#Teks ayat|Al-An'am 6:149]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال اخرج منها - 7-18#Teks ayat|Al-A'raf 7:18]]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/أولئك جزاؤهم أن - 3-87#Teks ayat|Ali 'Imran 3:87]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين كفروا - 2-161#Teks ayat|Al-Baqarah 2:161]"
 cssclasses:
   - arabic-note
 ---
@@ -232,6 +233,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
   - Sumber: [QAC 3:87:9](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A87%3A9%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين كفروا - 2-161#Teks ayat|Al-Baqarah 2:161]]
+  - Bentuk ayat: `أَجْمَعِينَ`
+  - Makna pada ayat: seluruhnya
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 2:161:13](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A161%3A13%29)
 ## Pertanyaan terbuka
 
 ## Tautan

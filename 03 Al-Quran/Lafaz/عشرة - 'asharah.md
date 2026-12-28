@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "sepuluh"
 occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لا يؤاخذكم الله - 5-89#Teks ayat|Al-Ma'idah 5:89]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وأتموا الحج والعمرة - 2-196#Teks ayat|Al-Baqarah 2:196]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,13 @@ cssclasses:
   - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
   - Sumber: [QAC 5:89:14](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A89%3A14%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وأتموا الحج والعمرة - 2-196#Teks ayat|Al-Baqarah 2:196]]
+  - Bentuk ayat: `عَشَرَةٌ`
+  - Makna pada ayat: sepuluh
+  - Fungsi gramatikal: N – nominative feminine indefinite noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 2:196:57](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A196%3A57%29)
 ## Pertanyaan terbuka
 
 ## Tautan

@@ -947,6 +947,34 @@ occurrences:
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/ولا تؤمنوا إلا - 3-73#Teks ayat|Ali 'Imran 3:73]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/وإذ أخذ الله - 3-81#Teks ayat|Ali 'Imran 3:81]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/قل آمنا بالله - 3-84#Teks ayat|Ali 'Imran 3:84]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولئن أتيت الذين - 2-145#Teks ayat|Al-Baqarah 2:145]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/كما أرسلنا فيكم - 2-151#Teks ayat|Al-Baqarah 2:151]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين يكتمون - 2-159#Teks ayat|Al-Baqarah 2:159]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن في خلق السماوات - 2-164#Teks ayat|Al-Baqarah 2:164]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إنما يأمركم بالسوء - 2-169#Teks ayat|Al-Baqarah 2:169]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا قيل لهم - 2-170#Teks ayat|Al-Baqarah 2:170]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومثل الذين كفروا - 2-171#Teks ayat|Al-Baqarah 2:171]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-172#Teks ayat|Al-Baqarah 2:172]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إنما حرم عليكم - 2-173#Teks ayat|Al-Baqarah 2:173]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين يكتمون - 2-174#Teks ayat|Al-Baqarah 2:174]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أولئك الذين اشتروا - 2-175#Teks ayat|Al-Baqarah 2:175]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/شهر رمضان الذي - 2-185#Teks ayat|Al-Baqarah 2:185]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أحل لكم ليلة - 2-187#Teks ayat|Al-Baqarah 2:187]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الشهر الحرام بالشهر - 2-194#Teks ayat|Al-Baqarah 2:194]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وأتموا الحج والعمرة - 2-196#Teks ayat|Al-Baqarah 2:196]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومن الناس من - 2-204#Teks ayat|Al-Baqarah 2:204]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فإن زللتم من - 2-209#Teks ayat|Al-Baqarah 2:209]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/سل بني إسرائيل - 2-211#Teks ayat|Al-Baqarah 2:211]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/كان الناس أمة - 2-213#Teks ayat|Al-Baqarah 2:213]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/لا يؤاخذكم الله - 2-225#Teks ayat|Al-Baqarah 2:225]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/والمطلقات يتربصن بأنفسهن - 2-228#Teks ayat|Al-Baqarah 2:228]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا طلقتم النساء - 2-231#Teks ayat|Al-Baqarah 2:231]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/والوالدات يرضعن أولادهن - 2-233#Teks ayat|Al-Baqarah 2:233]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/والذين يتوفون منكم - 2-234#Teks ayat|Al-Baqarah 2:234]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولا جناح عليكم - 2-235#Teks ayat|Al-Baqarah 2:235]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإن طلقتموهن من - 2-237#Teks ayat|Al-Baqarah 2:237]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فإن خفتم فرجالا - 2-239#Teks ayat|Al-Baqarah 2:239]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/والذين يتوفون منكم - 2-240#Teks ayat|Al-Baqarah 2:240]"
 cssclasses:
   - arabic-note
 ---
@@ -9659,6 +9687,264 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول`
   - Sumber: [QAC 3:84:15](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A84%3A15%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولئن أتيت الذين - 2-145#Teks ayat|Al-Baqarah 2:145]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 2:145:25](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A145%3A25%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/كما أرسلنا فيكم - 2-151#Teks ayat|Al-Baqarah 2:151]]
+  - Bentuk ayat: `مَّا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 2:151:14](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A151%3A14%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين يكتمون - 2-159#Teks ayat|Al-Baqarah 2:159]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 2:159:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A159%3A4%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين يكتمون - 2-159#Teks ayat|Al-Baqarah 2:159]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 2:159:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A159%3A11%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إن في خلق السماوات - 2-164#Teks ayat|Al-Baqarah 2:164]]
+  - Bentuk ayat: `بِمَا`
+  - Makna pada ayat: dengan apa
+  - Fungsi gramatikal: P – prefixed preposition bi ; REL – relative pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; REL – relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:164:14](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A164%3A14%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إن في خلق السماوات - 2-164#Teks ayat|Al-Baqarah 2:164]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan apa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 2:164:17](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A164%3A17%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إنما يأمركم بالسوء - 2-169#Teks ayat|Al-Baqarah 2:169]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 2:169:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A169%3A9%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا قيل لهم - 2-170#Teks ayat|Al-Baqarah 2:170]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 2:170:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A170%3A5%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا قيل لهم - 2-170#Teks ayat|Al-Baqarah 2:170]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 2:170:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A170%3A11%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومثل الذين كفروا - 2-171#Teks ayat|Al-Baqarah 2:171]]
+  - Bentuk ayat: `بِمَا`
+  - Makna pada ayat: dengan/kepada apa
+  - Fungsi gramatikal: P – prefixed preposition bi ; REL – relative pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; REL – relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:171:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A171%3A7%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-172#Teks ayat|Al-Baqarah 2:172]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 2:172:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A172%3A7%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إنما حرم عليكم - 2-173#Teks ayat|Al-Baqarah 2:173]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan apa-apa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 2:173:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A173%3A8%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين يكتمون - 2-174#Teks ayat|Al-Baqarah 2:174]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 2:174:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A174%3A4%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أولئك الذين اشتروا - 2-175#Teks ayat|Al-Baqarah 2:175]]
+  - Bentuk ayat: `فَمَا`
+  - Makna pada ayat: maka alangkah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; REL – relative pronoun ; الفاء استئنافية ; اسم موصول
+  - Imbuhan: `فَ` (partikel fa prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; REL – relative pronoun ; الفاء استئنافية ; اسم موصول`
+  - Sumber: [QAC 2:175:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A175%3A8%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/شهر رمضان الذي - 2-185#Teks ayat|Al-Baqarah 2:185]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 2:185:41](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A185%3A41%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أحل لكم ليلة - 2-187#Teks ayat|Al-Baqarah 2:187]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 2:187:27](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A187%3A27%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الشهر الحرام بالشهر - 2-194#Teks ayat|Al-Baqarah 2:194]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 2:194:13](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A194%3A13%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وأتموا الحج والعمرة - 2-196#Teks ayat|Al-Baqarah 2:196]]
+  - Bentuk ayat: `فَمَا`
+  - Makna pada ayat: maka apa
+  - Fungsi gramatikal: REM – prefixed resumption particle ; REL – relative pronoun ; الفاء استئنافية ; اسم موصول
+  - Imbuhan: `فَ` (partikel fa prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; REL – relative pronoun ; الفاء استئنافية ; اسم موصول`
+  - Sumber: [QAC 2:196:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A196%3A7%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وأتموا الحج والعمرة - 2-196#Teks ayat|Al-Baqarah 2:196]]
+  - Bentuk ayat: `فَمَا`
+  - Makna pada ayat: maka apa
+  - Fungsi gramatikal: REM – prefixed resumption particle ; REL – relative pronoun ; الفاء استئنافية ; اسم موصول
+  - Imbuhan: `فَ` (partikel fa prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; REL – relative pronoun ; الفاء استئنافية ; اسم موصول`
+  - Sumber: [QAC 2:196:41](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A196%3A41%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومن الناس من - 2-204#Teks ayat|Al-Baqarah 2:204]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 2:204:12](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A204%3A12%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فإن زللتم من - 2-209#Teks ayat|Al-Baqarah 2:209]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 2:209:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A209%3A5%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/سل بني إسرائيل - 2-211#Teks ayat|Al-Baqarah 2:211]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 2:211:15](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A211%3A15%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/كان الناس أمة - 2-213#Teks ayat|Al-Baqarah 2:213]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 2:213:28](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A213%3A28%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/كان الناس أمة - 2-213#Teks ayat|Al-Baqarah 2:213]]
+  - Bentuk ayat: `لِمَا`
+  - Makna pada ayat: tentang apa
+  - Fungsi gramatikal: P – prefixed preposition lām ; REL – relative pronoun ; جار ومجرور
+  - Imbuhan: `لِ` (imbuhan prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; REL – relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:213:37](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A213%3A37%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/لا يؤاخذكم الله - 2-225#Teks ayat|Al-Baqarah 2:225]]
+  - Bentuk ayat: `بِمَا`
+  - Makna pada ayat: dengan sebab
+  - Fungsi gramatikal: P – prefixed preposition bi ; REL – relative pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; REL – relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:225:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A225%3A9%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/والمطلقات يتربصن بأنفسهن - 2-228#Teks ayat|Al-Baqarah 2:228]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 2:228:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A228%3A11%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا طلقتم النساء - 2-231#Teks ayat|Al-Baqarah 2:231]]
+  - Bentuk ayat: `وَمَا`
+  - Makna pada ayat: dan apa yang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 2:231:30](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A231%3A30%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/والوالدات يرضعن أولادهن - 2-233#Teks ayat|Al-Baqarah 2:233]]
+  - Bentuk ayat: `مَّا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 2:233:54](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A233%3A54%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/والوالدات يرضعن أولادهن - 2-233#Teks ayat|Al-Baqarah 2:233]]
+  - Bentuk ayat: `بِمَا`
+  - Makna pada ayat: dengan apa
+  - Fungsi gramatikal: P – prefixed preposition bi ; REL – relative pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; REL – relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:233:62](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A233%3A62%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/والذين يتوفون منكم - 2-234#Teks ayat|Al-Baqarah 2:234]]
+  - Bentuk ayat: `بِمَا`
+  - Makna pada ayat: dengan apa
+  - Fungsi gramatikal: P – prefixed preposition bi ; REL – relative pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; REL – relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:234:23](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A234%3A23%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولا جناح عليكم - 2-235#Teks ayat|Al-Baqarah 2:235]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 2:235:39](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A235%3A39%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإن طلقتموهن من - 2-237#Teks ayat|Al-Baqarah 2:237]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 2:237:12](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A237%3A12%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإن طلقتموهن من - 2-237#Teks ayat|Al-Baqarah 2:237]]
+  - Bentuk ayat: `بِمَا`
+  - Makna pada ayat: dengan apa
+  - Fungsi gramatikal: P – prefixed preposition bi ; REL – relative pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; REL – relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:237:33](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A237%3A33%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فإن خفتم فرجالا - 2-239#Teks ayat|Al-Baqarah 2:239]]
+  - Bentuk ayat: `مَّا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 2:239:12](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A239%3A12%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/والذين يتوفون منكم - 2-240#Teks ayat|Al-Baqarah 2:240]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa
+  - Fungsi gramatikal: REL – relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – relative pronoun ; اسم موصول`
+  - Sumber: [QAC 2:240:19](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A240%3A19%29)
 ## Pertanyaan terbuka
 
 - QAC menandai `وَمَا` (26:112:2) sebagai REL, gloss Quran.com memaknainya “dan tidak ada”, sedangkan terjemahan Kemenag memaknainya pertanyaan “apa”. Perlu dibandingkan dengan rujukan i‘rab.

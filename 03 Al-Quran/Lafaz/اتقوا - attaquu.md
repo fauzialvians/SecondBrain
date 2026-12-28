@@ -68,6 +68,13 @@ occurrences:
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/واتقوا يوما ترجعون - 2-281#Teks ayat|Al-Baqarah 2:281]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-282#Teks ayat|Al-Baqarah 2:282]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/ومصدقا لما بين - 3-50#Teks ayat|Ali 'Imran 3:50]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يسألونك عن الأهلة - 2-189#Teks ayat|Al-Baqarah 2:189]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الشهر الحرام بالشهر - 2-194#Teks ayat|Al-Baqarah 2:194]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وأتموا الحج والعمرة - 2-196#Teks ayat|Al-Baqarah 2:196]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/واذكروا الله في - 2-203#Teks ayat|Al-Baqarah 2:203]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/نساؤكم حرث لكم - 2-223#Teks ayat|Al-Baqarah 2:223]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا طلقتم النساء - 2-231#Teks ayat|Al-Baqarah 2:231]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/والوالدات يرضعن أولادهن - 2-233#Teks ayat|Al-Baqarah 2:233]"
 cssclasses:
   - arabic-note
 ---
@@ -621,6 +628,62 @@ cssclasses:
   - Imbuhan: `فَ` (partikel fa prefiks)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; الفاء استئنافية ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 3:50:17](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A50%3A17%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يسألونك عن الأهلة - 2-189#Teks ayat|Al-Baqarah 2:189]]
+  - Bentuk ayat: `وَاتَّقُوا`
+  - Makna pada ayat: dan bertakwalah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:189:24](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A189%3A24%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الشهر الحرام بالشهر - 2-194#Teks ayat|Al-Baqarah 2:194]]
+  - Bentuk ayat: `وَاتَّقُوا`
+  - Makna pada ayat: dan bertakwalah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; الواو استئنافية ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; الواو استئنافية ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:194:16](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A194%3A16%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وأتموا الحج والعمرة - 2-196#Teks ayat|Al-Baqarah 2:196]]
+  - Bentuk ayat: `وَاتَّقُوا`
+  - Makna pada ayat: dan bertakwalah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; الواو استئنافية ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; الواو استئنافية ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:196:67](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A196%3A67%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/واذكروا الله في - 2-203#Teks ayat|Al-Baqarah 2:203]]
+  - Bentuk ayat: `وَاتَّقُوا`
+  - Makna pada ayat: dan bertakwalah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:203:20](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A203%3A20%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/نساؤكم حرث لكم - 2-223#Teks ayat|Al-Baqarah 2:223]]
+  - Bentuk ayat: `وَاتَّقُوا`
+  - Makna pada ayat: dan bertakwalah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:223:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A223%3A10%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا طلقتم النساء - 2-231#Teks ayat|Al-Baqarah 2:231]]
+  - Bentuk ayat: `وَاتَّقُوا`
+  - Makna pada ayat: dan bertakwalah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:231:38](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A231%3A38%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/والوالدات يرضعن أولادهن - 2-233#Teks ayat|Al-Baqarah 2:233]]
+  - Bentuk ayat: `وَاتَّقُوا`
+  - Makna pada ayat: dan bertakwalah kamu
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; الواو استئنافية ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; الواو استئنافية ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:233:57](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A233%3A57%29)
 ## Pertanyaan terbuka
 
 

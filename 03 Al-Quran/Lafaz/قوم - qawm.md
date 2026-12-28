@@ -345,6 +345,9 @@ occurrences:
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-264#Teks ayat|Al-Baqarah 2:264]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/لا يكلف الله - 2-286#Teks ayat|Al-Baqarah 2:286]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/كيف يهدي الله - 3-86#Teks ayat|Ali 'Imran 3:86]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن في خلق السماوات - 2-164#Teks ayat|Al-Baqarah 2:164]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فإن طلقها فلا - 2-230#Teks ayat|Al-Baqarah 2:230]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولما برزوا لجالوت - 2-250#Teks ayat|Al-Baqarah 2:250]"
 cssclasses:
   - arabic-note
 ---
@@ -3522,6 +3525,29 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 3:86:17](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A86%3A17%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إن في خلق السماوات - 2-164#Teks ayat|Al-Baqarah 2:164]]
+  - Bentuk ayat: `لِّقَوْمٍ`
+  - Makna pada ayat: bagi kaum
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine indefinite noun ; جار ومجرور
+  - Imbuhan: `لِّ` (imbuhan prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 2:164:42](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A164%3A42%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فإن طلقها فلا - 2-230#Teks ayat|Al-Baqarah 2:230]]
+  - Bentuk ayat: `لِقَوْمٍ`
+  - Makna pada ayat: bagi kaum
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine indefinite noun ; جار ومجرور
+  - Imbuhan: `لِ` (imbuhan prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 2:230:29](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A230%3A29%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولما برزوا لجالوت - 2-250#Teks ayat|Al-Baqarah 2:250]]
+  - Bentuk ayat: `الْقَوْمِ`
+  - Makna pada ayat: kaum
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 2:250:14](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A250%3A14%29)
 ## Pertanyaan terbuka
 
 

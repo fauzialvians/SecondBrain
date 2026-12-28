@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "mereka digoncangkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/هنالك ابتلي المؤمنون - 33-11#Teks ayat|Al-Ahzab 33:11]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أم حسبتم أن - 2-214#Teks ayat|Al-Baqarah 2:214]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural passive perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
   - Sumber: [QAC 33:11:4](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A11%3A4%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أم حسبتم أن - 2-214#Teks ayat|Al-Baqarah 2:214]]
+  - Bentuk ayat: `وَزُلْزِلُوا`
+  - Makna pada ayat: dan mereka digoncangkan
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine plural passive perfect verb ; PRON – subject pronoun ; الواو استئنافية ; فعل ماض مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine plural passive perfect verb ; PRON – subject pronoun ; الواو استئنافية ; فعل ماض مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
+  - Sumber: [QAC 2:214:16](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A214%3A16%29)
 ## Pertanyaan terbuka
 
 ## Tautan

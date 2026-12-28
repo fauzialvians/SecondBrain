@@ -7,6 +7,7 @@ meaning: "dua orang yang mempunyai"
 occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-95#Teks ayat|Al-Ma'idah 5:95]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-106#Teks ayat|Al-Ma'idah 5:106]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ليس البر أن - 2-177#Teks ayat|Al-Baqarah 2:177]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,13 @@ cssclasses:
   - Morfologi QAC: `N – nominative masculine dual noun ; اسم مرفوع`
   - Sumber: [QAC 5:106:13](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A106%3A13%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ليس البر أن - 2-177#Teks ayat|Al-Baqarah 2:177]]
+  - Bentuk ayat: `ذَوِي`
+  - Makna pada ayat: kelompok
+  - Fungsi gramatikal: N – accusative masculine dual noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine dual noun ; اسم منصوب`
+  - Sumber: [QAC 2:177:23](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A177%3A23%29)
 ## Pertanyaan terbuka
 
 ## Tautan

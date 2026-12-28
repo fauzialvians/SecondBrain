@@ -9,6 +9,10 @@
 
 ## Peta
 
+### Juz 2
+
+- [[03 Al-Quran/Surah/002 Al-Baqarah|2 Al-Baqarah]] (ayat 142–252)
+
 ### Juz 3
 
 - [[03 Al-Quran/Surah/002 Al-Baqarah|2 Al-Baqarah]] (ayat 253–286) · [[03 Al-Quran/Surah/003 Ali 'Imran|3 Ali 'Imran]] (ayat 1–92)

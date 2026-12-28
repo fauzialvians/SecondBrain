@@ -10,6 +10,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/ولله غيب السماوات - 11-123#Teks ayat|Hud 11:123]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ولكل درجات مما - 6-132#Teks ayat|Al-An'am 6:132]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/قل يا أهل الكتاب - 3-99#Teks ayat|Ali 'Imran 3:99]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قد نرى تقلب - 2-144#Teks ayat|Al-Baqarah 2:144]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومن حيث خرجت - 2-149#Teks ayat|Al-Baqarah 2:149]"
 cssclasses:
   - arabic-note
 ---
@@ -81,6 +83,22 @@ cssclasses:
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine indefinite active participle ; جار ومجرور`
   - Sumber: [QAC 3:99:17](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A99%3A17%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قد نرى تقلب - 2-144#Teks ayat|Al-Baqarah 2:144]]
+  - Bentuk ayat: `بِغَافِلٍ`
+  - Makna pada ayat: dengan lengah/lalai
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine indefinite active participle ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine indefinite active participle ; جار ومجرور`
+  - Sumber: [QAC 2:144:32](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A144%3A32%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومن حيث خرجت - 2-149#Teks ayat|Al-Baqarah 2:149]]
+  - Bentuk ayat: `بِغَافِلٍ`
+  - Makna pada ayat: dengan lalai/lengah
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine indefinite active participle ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine indefinite active participle ; جار ومجرور`
+  - Sumber: [QAC 2:149:15](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A149%3A15%29)
 ## Pertanyaan terbuka
 
 ## Tautan

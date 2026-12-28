@@ -18,6 +18,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/وما من دابة - 11-6#Teks ayat|Hud 11:6]]"
   - "[[03 Al-Quran/Ayat/011 Hud/إني توكلت على - 11-56#Teks ayat|Hud 11:56]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وما من دابة - 6-38#Teks ayat|Al-An'am 6:38]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن في خلق السماوات - 2-164#Teks ayat|Al-Baqarah 2:164]"
 cssclasses:
   - arabic-note
 ---
@@ -148,6 +149,13 @@ cssclasses:
   - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 6:38:3](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A38%3A3%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إن في خلق السماوات - 2-164#Teks ayat|Al-Baqarah 2:164]]
+  - Bentuk ayat: `دَابَّةٍ`
+  - Makna pada ayat: hewan
+  - Fungsi gramatikal: N – genitive feminine indefinite noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 2:164:33](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A164%3A33%29)
 ## Pertanyaan terbuka
 
 ## Tautan

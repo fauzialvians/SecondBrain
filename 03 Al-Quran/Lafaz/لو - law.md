@@ -174,6 +174,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/وليخش الذين لو - 4-9#Teks ayat|An-Nisa 4:9]]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/تلك الرسل فضلنا - 2-253#Teks ayat|Al-Baqarah 2:253]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين كفروا - 3-91#Teks ayat|Ali 'Imran 3:91]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومن الناس من - 2-165#Teks ayat|Al-Baqarah 2:165]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقال الذين اتبعوا - 2-167#Teks ayat|Al-Baqarah 2:167]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا قيل لهم - 2-170#Teks ayat|Al-Baqarah 2:170]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/في الدنيا والآخرة - 2-220#Teks ayat|Al-Baqarah 2:220]"
 cssclasses:
   - arabic-note
 ---
@@ -1552,6 +1556,37 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CIRC – prefixed circumstantial particle ; COND – conditional particle ; الواو حالية ; حرف شرط`
   - Sumber: [QAC 3:91:14](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A91%3A14%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومن الناس من - 2-165#Teks ayat|Al-Baqarah 2:165]]
+  - Bentuk ayat: `وَلَوْ`
+  - Makna pada ayat: dan seandainya
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional particle ; الواو استئنافية ; حرف شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional particle ; الواو استئنافية ; حرف شرط`
+  - Sumber: [QAC 2:165:17](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A165%3A17%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقال الذين اتبعوا - 2-167#Teks ayat|Al-Baqarah 2:167]]
+  - Bentuk ayat: `لَوْ`
+  - Makna pada ayat: seandainya
+  - Fungsi gramatikal: COND – conditional particle ; حرف شرط
+  - Morfologi QAC: `COND – conditional particle ; حرف شرط`
+  - Sumber: [QAC 2:167:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A167%3A4%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا قيل لهم - 2-170#Teks ayat|Al-Baqarah 2:170]]
+  - Bentuk ayat: `أَوَلَوْ`
+  - Makna pada ayat: apakah walaupun
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; SUB – subordinating conjunction ; الهمزة همزة استفهام ; الواو زائدة ; حرف مصدري
+  - Imbuhan: `أَ` (imbuhan prefiks), `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; SUB – subordinating conjunction ; الهمزة همزة استفهام ; الواو زائدة ; حرف مصدري`
+  - Sumber: [QAC 2:170:15](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A170%3A15%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/في الدنيا والآخرة - 2-220#Teks ayat|Al-Baqarah 2:220]]
+  - Bentuk ayat: `وَلَوْ`
+  - Makna pada ayat: dan jikalau
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional particle ; الواو استئنافية ; حرف شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional particle ; الواو استئنافية ; حرف شرط`
+  - Sumber: [QAC 2:220:19](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A220%3A19%29)
 ## Pertanyaan terbuka
 
 ## Tautan

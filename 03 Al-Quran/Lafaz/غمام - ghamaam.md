@@ -7,6 +7,7 @@ meaning: "awan/kabut"
 occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/ويوم تشقق السماء - 25-25#Teks ayat|Al-Furqan 25:25]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وقطعناهم اثنتي عشرة - 7-160#Teks ayat|Al-A'raf 7:160]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/هل ينظرون إلا - 2-210#Teks ayat|Al-Baqarah 2:210]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,13 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine noun → Cloud ; اسم منصوب`
   - Sumber: [QAC 7:160:28](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A160%3A28%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/هل ينظرون إلا - 2-210#Teks ayat|Al-Baqarah 2:210]]
+  - Bentuk ayat: `الْغَمَامِ`
+  - Makna pada ayat: awan
+  - Fungsi gramatikal: N – genitive masculine noun → Cloud ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun → Cloud ; اسم مجرور`
+  - Sumber: [QAC 2:210:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A210%3A10%29)
 ## Pertanyaan terbuka
 
 ## Tautan

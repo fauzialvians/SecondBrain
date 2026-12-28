@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/لقد ابتغوا الفتنة - 9-48#Teks ayat|At-Tawbah 9:48]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ولله ما في - 3-109#Teks ayat|Ali 'Imran 3:109]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/لتبلون في أموالكم - 3-186#Teks ayat|Ali 'Imran 3:186]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/هل ينظرون إلا - 2-210#Teks ayat|Al-Baqarah 2:210]"
 cssclasses:
   - arabic-note
 ---
@@ -141,6 +142,13 @@ cssclasses:
   - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
   - Sumber: [QAC 3:186:24](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A186%3A24%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/هل ينظرون إلا - 2-210#Teks ayat|Al-Baqarah 2:210]]
+  - Bentuk ayat: `الْأُمُورُ`
+  - Makna pada ayat: perkara
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 2:210:17](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A210%3A17%29)
 ## Pertanyaan terbuka
 
 

@@ -11,6 +11,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-77#Teks ayat|An-Nisa 4:77]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ويستفتونك في النساء - 4-127#Teks ayat|An-Nisa 4:127]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ثم أنزل عليكم - 3-154#Teks ayat|Ali 'Imran 3:154]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-178#Teks ayat|Al-Baqarah 2:178]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/كتب عليكم إذا - 2-180#Teks ayat|Al-Baqarah 2:180]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-183#Teks ayat|Al-Baqarah 2:183]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/كتب عليكم القتال - 2-216#Teks ayat|Al-Baqarah 2:216]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تر إلى - 2-246#Teks ayat|Al-Baqarah 2:246]"
 cssclasses:
   - arabic-note
 ---
@@ -80,6 +85,55 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine singular passive perfect verb ; فعل ماض مبني للمجهول`
   - Sumber: [QAC 3:154:58](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A154%3A58%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-178#Teks ayat|Al-Baqarah 2:178]]
+  - Bentuk ayat: `كُتِبَ`
+  - Makna pada ayat: diwajibkan
+  - Fungsi gramatikal: V – 3rd person masculine singular passive perfect verb ; فعل ماض مبني للمجهول
+  - Morfologi QAC: `V – 3rd person masculine singular passive perfect verb ; فعل ماض مبني للمجهول`
+  - Sumber: [QAC 2:178:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A178%3A4%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/كتب عليكم إذا - 2-180#Teks ayat|Al-Baqarah 2:180]]
+  - Bentuk ayat: `كُتِبَ`
+  - Makna pada ayat: diwajibkan
+  - Fungsi gramatikal: V – 3rd person masculine singular passive perfect verb ; فعل ماض مبني للمجهول
+  - Morfologi QAC: `V – 3rd person masculine singular passive perfect verb ; فعل ماض مبني للمجهول`
+  - Sumber: [QAC 2:180:1](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A180%3A1%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-183#Teks ayat|Al-Baqarah 2:183]]
+  - Bentuk ayat: `كُتِبَ`
+  - Makna pada ayat: diwajibkan
+  - Fungsi gramatikal: V – 3rd person masculine singular passive perfect verb ; فعل ماض مبني للمجهول
+  - Morfologi QAC: `V – 3rd person masculine singular passive perfect verb ; فعل ماض مبني للمجهول`
+  - Sumber: [QAC 2:183:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A183%3A4%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-183#Teks ayat|Al-Baqarah 2:183]]
+  - Bentuk ayat: `كُتِبَ`
+  - Makna pada ayat: diwajibkan
+  - Fungsi gramatikal: V – 3rd person masculine singular passive perfect verb ; فعل ماض مبني للمجهول
+  - Morfologi QAC: `V – 3rd person masculine singular passive perfect verb ; فعل ماض مبني للمجهول`
+  - Sumber: [QAC 2:183:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A183%3A8%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/كتب عليكم القتال - 2-216#Teks ayat|Al-Baqarah 2:216]]
+  - Bentuk ayat: `كُتِبَ`
+  - Makna pada ayat: diwajibkan
+  - Fungsi gramatikal: V – 3rd person masculine singular passive perfect verb ; فعل ماض مبني للمجهول
+  - Morfologi QAC: `V – 3rd person masculine singular passive perfect verb ; فعل ماض مبني للمجهول`
+  - Sumber: [QAC 2:216:1](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A216%3A1%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تر إلى - 2-246#Teks ayat|Al-Baqarah 2:246]]
+  - Bentuk ayat: `كُتِبَ`
+  - Makna pada ayat: diwajibkan
+  - Fungsi gramatikal: V – 3rd person masculine singular passive perfect verb ; فعل ماض مبني للمجهول
+  - Morfologi QAC: `V – 3rd person masculine singular passive perfect verb ; فعل ماض مبني للمجهول`
+  - Sumber: [QAC 2:246:26](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A246%3A26%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تر إلى - 2-246#Teks ayat|Al-Baqarah 2:246]]
+  - Bentuk ayat: `كُتِبَ`
+  - Makna pada ayat: diwajibkan
+  - Fungsi gramatikal: V – 3rd person masculine singular passive perfect verb ; فعل ماض مبني للمجهول
+  - Morfologi QAC: `V – 3rd person masculine singular passive perfect verb ; فعل ماض مبني للمجهول`
+  - Sumber: [QAC 2:246:45](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A246%3A45%29)
 ## Pertanyaan terbuka
 
 ## Tautan

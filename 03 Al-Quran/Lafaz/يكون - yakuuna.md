@@ -27,6 +27,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/رسلا مبشرين ومنذرين - 4-165#Teks ayat|An-Nisa 4:165]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أهل الكتاب لا - 4-171#Teks ayat|An-Nisa 4:171]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/لن يستنكف المسيح - 4-172#Teks ayat|An-Nisa 4:172]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وكذلك جعلناكم أمة - 2-143#Teks ayat|Al-Baqarah 2:143]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومن حيث خرجت - 2-150#Teks ayat|Al-Baqarah 2:150]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقاتلوهم حتى لا - 2-193#Teks ayat|Al-Baqarah 2:193]"
 cssclasses:
   - arabic-note
 ---
@@ -215,6 +218,29 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
   - Sumber: [QAC 4:172:5](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A172%3A5%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وكذلك جعلناكم أمة - 2-143#Teks ayat|Al-Baqarah 2:143]]
+  - Bentuk ayat: `وَيَكُونَ`
+  - Makna pada ayat: dan adalah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb, subjunctive mood ; الواو عاطفة ; فعل مضارع منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb, subjunctive mood ; الواو عاطفة ; فعل مضارع منصوب`
+  - Sumber: [QAC 2:143:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A143%3A9%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومن حيث خرجت - 2-150#Teks ayat|Al-Baqarah 2:150]]
+  - Bentuk ayat: `يَكُونَ`
+  - Makna pada ayat: mereka adalah
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 2:150:16](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A150%3A16%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقاتلوهم حتى لا - 2-193#Teks ayat|Al-Baqarah 2:193]]
+  - Bentuk ayat: `وَيَكُونَ`
+  - Makna pada ayat: dan adalah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb, subjunctive mood ; الواو عاطفة ; فعل مضارع منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb, subjunctive mood ; الواو عاطفة ; فعل مضارع منصوب`
+  - Sumber: [QAC 2:193:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A193%3A6%29)
 ## Pertanyaan terbuka
 
 

@@ -58,6 +58,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/هم درجات عند - 3-163#Teks ayat|Ali 'Imran 3:163]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/إنما التوبة على - 4-17#Teks ayat|An-Nisa 4:17]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/وليست التوبة للذين - 4-18#Teks ayat|An-Nisa 4:18]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قد نرى تقلب - 2-144#Teks ayat|Al-Baqarah 2:144]"
 cssclasses:
   - arabic-note
 ---
@@ -510,6 +511,13 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 4:18:4](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A18%3A4%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قد نرى تقلب - 2-144#Teks ayat|Al-Baqarah 2:144]]
+  - Bentuk ayat: `يَعْمَلُونَ`
+  - Makna pada ayat: mereka kerjakan
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:144:34](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A144%3A34%29)
 ## Pertanyaan terbuka
 
 

@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولقد أخذنا آل - 7-130#Teks ayat|Al-A'raf 7:130]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وهذا صراط ربك - 6-126#Teks ayat|Al-An'am 6:126]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/يا بني آدم قد - 7-26#Teks ayat|Al-A'raf 7:26]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولا تنكحوا المشركات - 2-221#Teks ayat|Al-Baqarah 2:221]"
 cssclasses:
   - arabic-note
 ---
@@ -140,6 +141,13 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine plural (form V) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 7:26:19](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A26%3A19%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولا تنكحوا المشركات - 2-221#Teks ayat|Al-Baqarah 2:221]]
+  - Bentuk ayat: `يَتَذَكَّرُونَ`
+  - Makna pada ayat: mereka ingat / mengambil pelajaran
+  - Fungsi gramatikal: V – 3rd person masculine plural (form V) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 3rd person masculine plural (form V) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:221:39](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A221%3A39%29)
 ## Pertanyaan terbuka
 
 ## Tautan

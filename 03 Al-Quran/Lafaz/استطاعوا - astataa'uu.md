@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/فما استطاعوا من - 51-45#Teks ayat|Adh-Dhariyat 51:45]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/ولو نشاء لمسخناهم - 36-67#Teks ayat|Ya-Sin 36:67]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/فما اسطاعوا أن - 18-97#Teks ayat|Al-Kahf 18:97]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يسألونك عن الشهر - 2-217#Teks ayat|Al-Baqarah 2:217]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +69,13 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine plural (form X) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 18:97:6](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A97%3A6%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يسألونك عن الشهر - 2-217#Teks ayat|Al-Baqarah 2:217]]
+  - Bentuk ayat: `اسْتَطَاعُوا ۚ`
+  - Makna pada ayat: mereka sanggup
+  - Fungsi gramatikal: V – 3rd person masculine plural (form X) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 3rd person masculine plural (form X) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:217:37](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A217%3A37%29)
 ## Pertanyaan terbuka
 
 

@@ -14,6 +14,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-95#Teks ayat|Al-Ma'idah 5:95]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/واعبدوا الله ولا - 4-36#Teks ayat|An-Nisa 4:36]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/وإذا حضر القسمة - 4-8#Teks ayat|An-Nisa 4:8]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ليس البر أن - 2-177#Teks ayat|Al-Baqarah 2:177]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يسألونك ماذا ينفقون - 2-215#Teks ayat|Al-Baqarah 2:215]"
 cssclasses:
   - arabic-note
 ---
@@ -112,6 +114,22 @@ cssclasses:
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural noun ; الواو عاطفة ; اسم مجرور`
   - Sumber: [QAC 4:8:7](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A8%3A7%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ليس البر أن - 2-177#Teks ayat|Al-Baqarah 2:177]]
+  - Bentuk ayat: `وَالْمَسَاكِينَ`
+  - Makna pada ayat: dan orang-orang miskin
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 2:177:26](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A177%3A26%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يسألونك ماذا ينفقون - 2-215#Teks ayat|Al-Baqarah 2:215]]
+  - Bentuk ayat: `وَالْمَسَاكِينِ`
+  - Makna pada ayat: dan orang-orang miskin
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 2:215:12](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A215%3A12%29)
 ## Pertanyaan terbuka
 
 ## Tautan

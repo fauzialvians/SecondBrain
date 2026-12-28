@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وما نرسل المرسلين - 6-48#Teks ayat|Al-An'am 6:48]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وإذا جاءك الذين - 6-54#Teks ayat|Al-An'am 6:54]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/فمن تاب من - 5-39#Teks ayat|Al-Ma'idah 5:39]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فمن خاف من - 2-182#Teks ayat|Al-Baqarah 2:182]"
 cssclasses:
   - arabic-note
 ---
@@ -86,6 +87,14 @@ cssclasses:
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form IV) perfect verb ; الواو عاطفة ; فعل ماض`
   - Sumber: [QAC 5:39:6](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A39%3A6%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فمن خاف من - 2-182#Teks ayat|Al-Baqarah 2:182]]
+  - Bentuk ayat: `فَأَصْلَحَ`
+  - Makna pada ayat: maka ia mendamaikan
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular (form IV) perfect verb ; الفاء عاطفة ; فعل ماض
+  - Imbuhan: `فَ` (partikel fa prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular (form IV) perfect verb ; الفاء عاطفة ; فعل ماض`
+  - Sumber: [QAC 2:182:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A182%3A8%29)
 ## Pertanyaan terbuka
 
 ## Tautan

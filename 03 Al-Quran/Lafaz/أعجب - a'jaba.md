@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/اعلموا أنما الحياة - 57-20#Teks ayat|Al-Hadid 57:20]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/لا يحل لك - 33-52#Teks ayat|Al-Ahzab 33:52]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قل لا يستوي - 5-100#Teks ayat|Al-Ma'idah 5:100]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولا تنكحوا المشركات - 2-221#Teks ayat|Al-Baqarah 2:221]"
 cssclasses:
   - arabic-note
 ---
@@ -61,6 +62,14 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; PRON – 2nd person masculine singular object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 5:100:7](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A100%3A7%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولا تنكحوا المشركات - 2-221#Teks ayat|Al-Baqarah 2:221]]
+  - Bentuk ayat: `أَعْجَبَكُمْ ۗ`
+  - Makna pada ayat: dia menarik hatimu
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) perfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 2:221:24](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A221%3A24%29)
 ## Pertanyaan terbuka
 
 

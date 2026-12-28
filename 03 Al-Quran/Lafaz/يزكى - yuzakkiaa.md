@@ -10,6 +10,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-49#Teks ayat|An-Nisa 4:49]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/لقد من الله - 3-164#Teks ayat|Ali 'Imran 3:164]]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين يشترون - 3-77#Teks ayat|Ali 'Imran 3:77]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/كما أرسلنا فيكم - 2-151#Teks ayat|Al-Baqarah 2:151]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين يكتمون - 2-174#Teks ayat|Al-Baqarah 2:174]"
 cssclasses:
   - arabic-note
 ---
@@ -78,6 +80,22 @@ cssclasses:
   - Imbuhan: `هِمْ` (imbuhan/akhiran terlepas dari identitas canonical)
   - Morfologi QAC: `V – 3rd person masculine singular (form II) imperfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 3:77:24](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A77%3A24%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/كما أرسلنا فيكم - 2-151#Teks ayat|Al-Baqarah 2:151]]
+  - Bentuk ayat: `وَيُزَكِّيكُمْ`
+  - Makna pada ayat: dan dia mensucikan kamu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form II) imperfect verb ; PRON – 2nd person masculine plural object pronoun ; الواو عاطفة ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `كُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form II) imperfect verb ; PRON – 2nd person masculine plural object pronoun ; الواو عاطفة ; فعل مضارع والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 2:151:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A151%3A9%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين يكتمون - 2-174#Teks ayat|Al-Baqarah 2:174]]
+  - Bentuk ayat: `يُزَكِّيهِمْ`
+  - Makna pada ayat: Dia mensucikan mereka
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) imperfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هِمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) imperfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 2:174:26](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A174%3A26%29)
 ## Pertanyaan terbuka
 
 ## Tautan

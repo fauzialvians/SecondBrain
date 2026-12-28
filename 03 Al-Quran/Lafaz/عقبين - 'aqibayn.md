@@ -7,6 +7,7 @@ meaning: "dua tumit; belakang"
 occurrences:
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/وإذ زين لهم - 8-48#Teks ayat|Al-Anfal 8:48]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وما محمد إلا - 3-144#Teks ayat|Ali 'Imran 3:144]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وكذلك جعلناكم أمة - 2-143#Teks ayat|Al-Baqarah 2:143]"
 cssclasses:
   - arabic-note
 ---
@@ -53,6 +54,14 @@ cssclasses:
   - Morfologi QAC: `N – genitive masculine dual noun → Heel ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 3:144:20](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A144%3A20%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وكذلك جعلناكم أمة - 2-143#Teks ayat|Al-Baqarah 2:143]]
+  - Bentuk ayat: `عَقِبَيْهِ ۚ`
+  - Makna pada ayat: dua tumitnya
+  - Fungsi gramatikal: N – genitive masculine dual noun → Heel ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – genitive masculine dual noun → Heel ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:143:27](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A143%3A27%29)
 ## Pertanyaan terbuka
 
 ## Tautan

@@ -25,6 +25,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ولا تكونوا كالذين - 3-105#Teks ayat|Ali 'Imran 3:105]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/يا أيها الذين آمنوا - 3-156#Teks ayat|Ali 'Imran 3:156]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/حرمت عليكم أمهاتكم - 4-23#Teks ayat|An-Nisa 4:23]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وكذلك جعلناكم أمة - 2-143#Teks ayat|Al-Baqarah 2:143]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولكل وجهة هو - 2-148#Teks ayat|Al-Baqarah 2:148]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/كما أرسلنا فيكم - 2-151#Teks ayat|Al-Baqarah 2:151]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فإن خفتم فرجالا - 2-239#Teks ayat|Al-Baqarah 2:239]"
 cssclasses:
   - arabic-note
 ---
@@ -213,6 +217,35 @@ cssclasses:
   - Morfologi QAC: `V – 2nd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع اسم «كان»`
   - Sumber: [QAC 4:23:31](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A23%3A31%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وكذلك جعلناكم أمة - 2-143#Teks ayat|Al-Baqarah 2:143]]
+  - Bentuk ayat: `لِّتَكُونُوا`
+  - Makna pada ayat: agar kamu menjadi
+  - Fungsi gramatikal: PRP – prefixed particle of purpose lām ; V – 2nd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; اللام لام التعليل ; فعل مضارع منصوب والواو ضمير متصل في محل رفع اسم «كان»
+  - Imbuhan: `لِّ` (imbuhan prefiks)
+  - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 2nd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; اللام لام التعليل ; فعل مضارع منصوب والواو ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 2:143:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A143%3A5%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولكل وجهة هو - 2-148#Teks ayat|Al-Baqarah 2:148]]
+  - Bentuk ayat: `تَكُونُوا`
+  - Makna pada ayat: kalian menjadi
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:148:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A148%3A9%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/كما أرسلنا فيكم - 2-151#Teks ayat|Al-Baqarah 2:151]]
+  - Bentuk ayat: `تَكُونُوا`
+  - Makna pada ayat: kalian menjadi
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع اسم «كان»
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 2:151:16](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A151%3A16%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فإن خفتم فرجالا - 2-239#Teks ayat|Al-Baqarah 2:239]]
+  - Bentuk ayat: `تَكُونُوا`
+  - Makna pada ayat: kalian menjadi
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع اسم «كان»
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 2:239:14](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A239%3A14%29)
 ## Pertanyaan terbuka
 
 

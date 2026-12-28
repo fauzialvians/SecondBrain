@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/لا تحرك به - 75-16#Teks ayat|Al-Qiyamah 75:16]]"
   - "[[03 Al-Quran/Ayat/019 Maryam/فلا تعجل عليهم - 19-84#Teks ayat|Maryam 19:84]]"
   - "[[03 Al-Quran/Ayat/020 Taha/فتعالى الله الملك - 20-114#Teks ayat|Taha 20:114]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/واذكروا الله في - 2-203#Teks ayat|Al-Baqarah 2:203]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,13 @@ cssclasses:
   - Morfologi QAC: `V – 2nd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
   - Sumber: [QAC 20:114:6](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A114%3A6%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/واذكروا الله في - 2-203#Teks ayat|Al-Baqarah 2:203]]
+  - Bentuk ayat: `تَعَجَّلَ`
+  - Makna pada ayat: cepat-cepat
+  - Fungsi gramatikal: V – 3rd person masculine singular (form V) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form V) perfect verb ; فعل ماض`
+  - Sumber: [QAC 2:203:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A203%3A7%29)
 ## Pertanyaan terbuka
 
 ## Tautan

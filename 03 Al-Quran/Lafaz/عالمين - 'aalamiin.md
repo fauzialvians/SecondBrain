@@ -73,6 +73,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/تلك آيات الله - 3-108#Teks ayat|Ali 'Imran 3:108]]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن الله اصطفى - 3-33#Teks ayat|Ali 'Imran 3:33]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/وإذ قالت الملائكة - 3-42#Teks ayat|Ali 'Imran 3:42]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فهزموهم بإذن الله - 2-251#Teks ayat|Al-Baqarah 2:251]"
 cssclasses:
   - arabic-note
 ---
@@ -643,6 +644,13 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
   - Sumber: [QAC 3:42:12](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A42%3A12%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فهزموهم بإذن الله - 2-251#Teks ayat|Al-Baqarah 2:251]]
+  - Bentuk ayat: `الْعَالَمِينَ`
+  - Makna pada ayat: semesta alam
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 2:251:27](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A251%3A27%29)
 ## Pertanyaan terbuka
 
 ## Tautan

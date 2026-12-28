@@ -13,6 +13,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/وقولهم إنا قتلنا - 4-157#Teks ayat|An-Nisa 4:157]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ولا تكونوا كالذين - 3-105#Teks ayat|Ali 'Imran 3:105]]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/تلك الرسل فضلنا - 2-253#Teks ayat|Al-Baqarah 2:253]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ذلك بأن الله - 2-176#Teks ayat|Al-Baqarah 2:176]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/كان الناس أمة - 2-213#Teks ayat|Al-Baqarah 2:213]"
 cssclasses:
   - arabic-note
 ---
@@ -103,6 +105,27 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
   - Morfologi QAC: `V – 3rd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 2:253:36](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A253%3A36%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ذلك بأن الله - 2-176#Teks ayat|Al-Baqarah 2:176]]
+  - Bentuk ayat: `اخْتَلَفُوا`
+  - Makna pada ayat: (mereka) berselisih
+  - Fungsi gramatikal: V – 3rd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 3rd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:176:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A176%3A9%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/كان الناس أمة - 2-213#Teks ayat|Al-Baqarah 2:213]]
+  - Bentuk ayat: `اخْتَلَفُوا`
+  - Makna pada ayat: mereka perselisihkan
+  - Fungsi gramatikal: V – 3rd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 3rd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:213:18](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A213%3A18%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/كان الناس أمة - 2-213#Teks ayat|Al-Baqarah 2:213]]
+  - Bentuk ayat: `اخْتَلَفُوا`
+  - Makna pada ayat: mereka perselisihkan
+  - Fungsi gramatikal: V – 3rd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 3rd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:213:38](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A213%3A38%29)
 ## Pertanyaan terbuka
 
 ## Tautan

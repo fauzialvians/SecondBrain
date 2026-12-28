@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فألقوا حبالهم وعصيهم - 26-44#Teks ayat|Ash-Shu'ara 26:44]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/ولا يحزنك قولهم - 10-65#Teks ayat|Yunus 10:65]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/الذين يتخذون الكافرين - 4-139#Teks ayat|An-Nisa 4:139]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا قيل له - 2-206#Teks ayat|Al-Baqarah 2:206]"
 cssclasses:
   - arabic-note
 ---
@@ -122,6 +123,13 @@ cssclasses:
   - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
   - Sumber: [QAC 4:139:12](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A139%3A12%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا قيل له - 2-206#Teks ayat|Al-Baqarah 2:206]]
+  - Bentuk ayat: `الْعِزَّةُ`
+  - Makna pada ayat: kesombongan
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 2:206:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A206%3A7%29)
 ## Pertanyaan terbuka
 
 

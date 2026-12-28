@@ -354,6 +354,9 @@ occurrences:
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/لا يكلف الله - 2-286#Teks ayat|Al-Baqarah 2:286]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين كفروا - 3-10#Teks ayat|Ali 'Imran 3:10]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/خالدين فيها لا - 3-88#Teks ayat|Ali 'Imran 3:88]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/خالدين فيها لا - 2-162#Teks ayat|Al-Baqarah 2:162]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا سألك عبادي - 2-186#Teks ayat|Al-Baqarah 2:186]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أحل لكم ليلة - 2-187#Teks ayat|Al-Baqarah 2:187]"
 cssclasses:
   - arabic-note
 ---
@@ -3442,6 +3445,29 @@ cssclasses:
   - Imbuhan: `هُمُ` (imbuhan/akhiran terlepas dari identitas canonical)
   - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور`
   - Sumber: [QAC 3:88:5](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A88%3A5%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/خالدين فيها لا - 2-162#Teks ayat|Al-Baqarah 2:162]]
+  - Bentuk ayat: `عَنْهُمُ`
+  - Makna pada ayat: dari mereka
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `هُمُ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:162:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A162%3A5%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا سألك عبادي - 2-186#Teks ayat|Al-Baqarah 2:186]]
+  - Bentuk ayat: `عَنِّي`
+  - Makna pada ayat: tentang Aku
+  - Fungsi gramatikal: P – preposition ; PRON – 1st person singular object pronoun ; جار ومجرور
+  - Morfologi QAC: `P – preposition ; PRON – 1st person singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:186:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A186%3A4%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أحل لكم ليلة - 2-187#Teks ayat|Al-Baqarah 2:187]]
+  - Bentuk ayat: `عَنكُمْ ۖ`
+  - Makna pada ayat: dari kalian
+  - Fungsi gramatikal: P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `كُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:187:23](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A187%3A23%29)
 ## Pertanyaan terbuka
 
 ## Tautan

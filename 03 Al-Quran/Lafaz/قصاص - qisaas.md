@@ -6,6 +6,9 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "balasan (qisas)"
 occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وكتبنا عليهم فيها - 5-45#Teks ayat|Al-Ma'idah 5:45]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-178#Teks ayat|Al-Baqarah 2:178]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولكم في القصاص - 2-179#Teks ayat|Al-Baqarah 2:179]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الشهر الحرام بالشهر - 2-194#Teks ayat|Al-Baqarah 2:194]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +44,27 @@ cssclasses:
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 5:45:16](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A45%3A16%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-178#Teks ayat|Al-Baqarah 2:178]]
+  - Bentuk ayat: `الْقِصَاصُ`
+  - Makna pada ayat: hukum Qishash
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 2:178:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A178%3A6%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولكم في القصاص - 2-179#Teks ayat|Al-Baqarah 2:179]]
+  - Bentuk ayat: `الْقِصَاصِ`
+  - Makna pada ayat: qishash
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 2:179:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A179%3A3%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الشهر الحرام بالشهر - 2-194#Teks ayat|Al-Baqarah 2:194]]
+  - Bentuk ayat: `قِصَاصٌ ۚ`
+  - Makna pada ayat: qishash
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 2:194:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A194%3A6%29)
 ## Pertanyaan terbuka
 
 ## Tautan

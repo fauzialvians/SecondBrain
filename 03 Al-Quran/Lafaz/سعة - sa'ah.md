@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/ولا يأتل أولو - 24-22#Teks ayat|An-Nur 24:22]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن يهاجر في - 4-100#Teks ayat|An-Nisa 4:100]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/وإن يتفرقا يغن - 4-130#Teks ayat|An-Nisa 4:130]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقال لهم نبيهم - 2-247#Teks ayat|Al-Baqarah 2:247]"
 cssclasses:
   - arabic-note
 ---
@@ -80,6 +81,13 @@ cssclasses:
   - Morfologi QAC: `N – genitive feminine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 4:130:7](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A130%3A7%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقال لهم نبيهم - 2-247#Teks ayat|Al-Baqarah 2:247]]
+  - Bentuk ayat: `سَعَةً`
+  - Makna pada ayat: luas/cukup
+  - Fungsi gramatikal: N – accusative feminine indefinite noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 2:247:23](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A247%3A23%29)
 ## Pertanyaan terbuka
 
 

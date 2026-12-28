@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "tanyakanlah"
 occurrences:
   - "[[03 Al-Quran/Ayat/068 Al-Qalam/سلهم أيهم بذلك - 68-40#Teks ayat|Al-Qalam 68:40]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/سل بني إسرائيل - 2-211#Teks ayat|Al-Baqarah 2:211]"
 cssclasses:
   - arabic-note
 ---
@@ -43,6 +44,13 @@ cssclasses:
   - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; PRON – 3rd person masculine plural object pronoun ; فعل أمر و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 68:40:1](https://corpus.quran.com/wordmorphology.jsp?location=%2868%3A40%3A1%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/سل بني إسرائيل - 2-211#Teks ayat|Al-Baqarah 2:211]]
+  - Bentuk ayat: `سَلْ`
+  - Makna pada ayat: tanyakan
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 2:211:1](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A211%3A1%29)
 ## Pertanyaan terbuka
 
 ## Tautan

@@ -63,6 +63,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ما كان الله - 3-179#Teks ayat|Ali 'Imran 3:179]]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/تلك الرسل فضلنا - 2-253#Teks ayat|Al-Baqarah 2:253]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/ليس عليك هداهم - 2-272#Teks ayat|Al-Baqarah 2:272]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ليس البر أن - 2-177#Teks ayat|Al-Baqarah 2:177]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يسألونك عن الأهلة - 2-189#Teks ayat|Al-Baqarah 2:189]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تر إلى - 2-243#Teks ayat|Al-Baqarah 2:243]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فهزموهم بإذن الله - 2-251#Teks ayat|Al-Baqarah 2:251]"
 cssclasses:
   - arabic-note
 ---
@@ -583,6 +587,38 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `REM – prefixed resumption particle ; ACC – accusative particle ; الواو استئنافية ; حرف نصب من اخوات «ان»`
   - Sumber: [QAC 2:272:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A272%3A4%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ليس البر أن - 2-177#Teks ayat|Al-Baqarah 2:177]]
+  - Bentuk ayat: `وَلَٰكِنَّ`
+  - Makna pada ayat: akan tetapi
+  - Fungsi gramatikal: REM – prefixed resumption particle ; ACC – accusative particle ; الواو استئنافية ; حرف نصب من اخوات «ان»
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; ACC – accusative particle ; الواو استئنافية ; حرف نصب من اخوات «ان»`
+  - Sumber: [QAC 2:177:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A177%3A9%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يسألونك عن الأهلة - 2-189#Teks ayat|Al-Baqarah 2:189]]
+  - Bentuk ayat: `وَلَٰكِنَّ`
+  - Makna pada ayat: akan tetapi
+  - Fungsi gramatikal: REM – prefixed resumption particle ; ACC – accusative particle ; الواو استئنافية ; حرف نصب من اخوات «ان»
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; ACC – accusative particle ; الواو استئنافية ; حرف نصب من اخوات «ان»`
+  - Sumber: [QAC 2:189:16](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A189%3A16%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تر إلى - 2-243#Teks ayat|Al-Baqarah 2:243]]
+  - Bentuk ayat: `وَلَٰكِنَّ`
+  - Makna pada ayat: akan tetapi
+  - Fungsi gramatikal: REM – prefixed resumption particle ; ACC – accusative particle ; الواو استئنافية ; حرف نصب من اخوات «ان»
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; ACC – accusative particle ; الواو استئنافية ; حرف نصب من اخوات «ان»`
+  - Sumber: [QAC 2:243:24](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A243%3A24%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فهزموهم بإذن الله - 2-251#Teks ayat|Al-Baqarah 2:251]]
+  - Bentuk ayat: `وَلَٰكِنَّ`
+  - Makna pada ayat: tetapi
+  - Fungsi gramatikal: REM – prefixed resumption particle ; ACC – accusative particle ; الواو استئنافية ; حرف نصب من اخوات «ان»
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; ACC – accusative particle ; الواو استئنافية ; حرف نصب من اخوات «ان»`
+  - Sumber: [QAC 2:251:22](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A251%3A22%29)
 ## Pertanyaan terbuka
 
 ## Tautan

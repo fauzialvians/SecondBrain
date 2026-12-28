@@ -66,6 +66,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/متاع قليل ثم - 3-197#Teks ayat|Ali 'Imran 3:197]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وإن من أهل - 3-199#Teks ayat|Ali 'Imran 3:199]]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين يشترون - 3-77#Teks ayat|Ali 'Imran 3:77]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين يكتمون - 2-174#Teks ayat|Al-Baqarah 2:174]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تر إلى - 2-246#Teks ayat|Al-Baqarah 2:246]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فلما فصل طالوت - 2-249#Teks ayat|Al-Baqarah 2:249]"
 cssclasses:
   - arabic-note
 ---
@@ -584,6 +587,27 @@ cssclasses:
   - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
   - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
   - Sumber: [QAC 3:77:8](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A77%3A8%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين يكتمون - 2-174#Teks ayat|Al-Baqarah 2:174]]
+  - Bentuk ayat: `قَلِيلًا ۙ`
+  - Makna pada ayat: sedikit/murah
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 2:174:12](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A174%3A12%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تر إلى - 2-246#Teks ayat|Al-Baqarah 2:246]]
+  - Bentuk ayat: `قَلِيلًا`
+  - Makna pada ayat: sedikit/beberapa (orang)
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 2:246:50](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A246%3A50%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فلما فصل طالوت - 2-249#Teks ayat|Al-Baqarah 2:249]]
+  - Bentuk ayat: `قَلِيلًا`
+  - Makna pada ayat: sedikit/beberapa
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 2:249:28](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A249%3A28%29)
 ## Pertanyaan terbuka
 
 

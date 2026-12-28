@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/فإن لم تجدوا - 24-28#Teks ayat|An-Nur 24:28]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/قل للمؤمنين يغضوا - 24-30#Teks ayat|An-Nur 24:30]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/وكذلك بعثناهم ليتساءلوا - 18-19#Teks ayat|Al-Kahf 18:19]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا طلقتم النساء - 2-232#Teks ayat|Al-Baqarah 2:232]"
 cssclasses:
   - arabic-note
 ---
@@ -56,6 +57,13 @@ cssclasses:
   - Morfologi QAC: `N – nominative noun ; اسم مرفوع`
   - Sumber: [QAC 18:19:29](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A19%3A29%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا طلقتم النساء - 2-232#Teks ayat|Al-Baqarah 2:232]]
+  - Bentuk ayat: `أَزْكَىٰ`
+  - Makna pada ayat: lebih baik
+  - Fungsi gramatikal: N – nominative noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative noun ; اسم مرفوع`
+  - Sumber: [QAC 2:232:26](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A232%3A26%29)
 ## Pertanyaan terbuka
 
 ## Tautan

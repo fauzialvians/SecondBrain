@@ -14,6 +14,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/وأوحينا إلى موسى - 10-87#Teks ayat|Yunus 10:87]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/وأذان من الله - 9-3#Teks ayat|At-Tawbah 9:3]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/بشر المنافقين بأن - 4-138#Teks ayat|An-Nisa 4:138]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولنبلونكم بشيء من - 2-155#Teks ayat|Al-Baqarah 2:155]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/نساؤكم حرث لكم - 2-223#Teks ayat|Al-Baqarah 2:223]"
 cssclasses:
   - arabic-note
 ---
@@ -113,6 +115,22 @@ cssclasses:
   - Morfologi QAC: `V – 2nd person masculine singular (form II) imperative verb ; فعل أمر`
   - Sumber: [QAC 4:138:1](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A138%3A1%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولنبلونكم بشيء من - 2-155#Teks ayat|Al-Baqarah 2:155]]
+  - Bentuk ayat: `وَبَشِّرِ`
+  - Makna pada ayat: dan berikan berita gembira
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine singular (form II) imperative verb ; الواو استئنافية ; فعل أمر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular (form II) imperative verb ; الواو استئنافية ; فعل أمر`
+  - Sumber: [QAC 2:155:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A155%3A11%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/نساؤكم حرث لكم - 2-223#Teks ayat|Al-Baqarah 2:223]]
+  - Bentuk ayat: `وَبَشِّرِ`
+  - Makna pada ayat: dan berilah kabar gembira
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form II) imperative verb ; الواو عاطفة ; فعل أمر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form II) imperative verb ; الواو عاطفة ; فعل أمر`
+  - Sumber: [QAC 2:223:15](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A223%3A15%29)
 ## Pertanyaan terbuka
 
 ## Tautan

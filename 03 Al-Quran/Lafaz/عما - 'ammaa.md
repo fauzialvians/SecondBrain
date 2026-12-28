@@ -44,6 +44,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وأنزلنا إليك الكتاب - 5-48#Teks ayat|Al-Ma'idah 5:48]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لقد كفر الذين - 5-73#Teks ayat|Al-Ma'idah 5:73]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/قل يا أهل الكتاب - 3-99#Teks ayat|Ali 'Imran 3:99]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قد نرى تقلب - 2-144#Teks ayat|Al-Baqarah 2:144]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومن حيث خرجت - 2-149#Teks ayat|Al-Baqarah 2:149]"
 cssclasses:
   - arabic-note
 ---
@@ -352,6 +354,20 @@ cssclasses:
   - Morfologi QAC: `P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول`
   - Sumber: [QAC 3:99:18](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A99%3A18%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قد نرى تقلب - 2-144#Teks ayat|Al-Baqarah 2:144]]
+  - Bentuk ayat: `عَمَّا`
+  - Makna pada ayat: dari apa
+  - Fungsi gramatikal: P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول
+  - Morfologi QAC: `P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول`
+  - Sumber: [QAC 2:144:33](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A144%3A33%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومن حيث خرجت - 2-149#Teks ayat|Al-Baqarah 2:149]]
+  - Bentuk ayat: `عَمَّا`
+  - Makna pada ayat: dari apa yang
+  - Fungsi gramatikal: P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول
+  - Morfologi QAC: `P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول`
+  - Sumber: [QAC 2:149:16](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A149%3A16%29)
 ## Pertanyaan terbuka
 
 ## Tautan

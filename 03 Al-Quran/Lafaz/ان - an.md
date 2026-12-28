@@ -439,6 +439,25 @@ occurrences:
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/ولا تؤمنوا إلا - 3-73#Teks ayat|Ali 'Imran 3:73]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/ما كان لبشر - 3-79#Teks ayat|Ali 'Imran 3:79]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/ولا يأمركم أن - 3-80#Teks ayat|Ali 'Imran 3:80]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن الصفا والمروة - 2-158#Teks ayat|Al-Baqarah 2:158]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إنما يأمركم بالسوء - 2-169#Teks ayat|Al-Baqarah 2:169]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ليس البر أن - 2-177#Teks ayat|Al-Baqarah 2:177]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أياما معدودات فمن - 2-184#Teks ayat|Al-Baqarah 2:184]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أحل لكم ليلة - 2-187#Teks ayat|Al-Baqarah 2:187]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يسألونك عن الأهلة - 2-189#Teks ayat|Al-Baqarah 2:189]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ليس عليكم جناح - 2-198#Teks ayat|Al-Baqarah 2:198]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/هل ينظرون إلا - 2-210#Teks ayat|Al-Baqarah 2:210]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أم حسبتم أن - 2-214#Teks ayat|Al-Baqarah 2:214]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/كتب عليكم القتال - 2-216#Teks ayat|Al-Baqarah 2:216]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولا تجعلوا الله - 2-224#Teks ayat|Al-Baqarah 2:224]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/والمطلقات يتربصن بأنفسهن - 2-228#Teks ayat|Al-Baqarah 2:228]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الطلاق مرتان فإمساك - 2-229#Teks ayat|Al-Baqarah 2:229]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فإن طلقها فلا - 2-230#Teks ayat|Al-Baqarah 2:230]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا طلقتم النساء - 2-232#Teks ayat|Al-Baqarah 2:232]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/والوالدات يرضعن أولادهن - 2-233#Teks ayat|Al-Baqarah 2:233]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولا جناح عليكم - 2-235#Teks ayat|Al-Baqarah 2:235]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإن طلقتموهن من - 2-237#Teks ayat|Al-Baqarah 2:237]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقال لهم نبيهم - 2-248#Teks ayat|Al-Baqarah 2:248]"
 cssclasses:
   - arabic-note
 ---
@@ -3992,6 +4011,186 @@ cssclasses:
   - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
   - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
   - Sumber: [QAC 3:80:3](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A80%3A3%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إن الصفا والمروة - 2-158#Teks ayat|Al-Baqarah 2:158]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: untuk
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 2:158:15](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A158%3A15%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إنما يأمركم بالسوء - 2-169#Teks ayat|Al-Baqarah 2:169]]
+  - Bentuk ayat: `وَأَن`
+  - Makna pada ayat: dan supaya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; SUB – subordinating conjunction ; الواو عاطفة ; حرف مصدري
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; SUB – subordinating conjunction ; الواو عاطفة ; حرف مصدري`
+  - Sumber: [QAC 2:169:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A169%3A5%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ليس البر أن - 2-177#Teks ayat|Al-Baqarah 2:177]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 2:177:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A177%3A3%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أياما معدودات فمن - 2-184#Teks ayat|Al-Baqarah 2:184]]
+  - Bentuk ayat: `وَأَن`
+  - Makna pada ayat: dan bahwa
+  - Fungsi gramatikal: REM – prefixed resumption particle ; SUB – subordinating conjunction ; الواو استئنافية ; حرف مصدري
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; SUB – subordinating conjunction ; الواو استئنافية ; حرف مصدري`
+  - Sumber: [QAC 2:184:26](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A184%3A26%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أحل لكم ليلة - 2-187#Teks ayat|Al-Baqarah 2:187]]
+  - Bentuk ayat: `فَالْآنَ`
+  - Makna pada ayat: maka sekarang
+  - Fungsi gramatikal: REM – prefixed resumption particle ; T – accusative time adverb ; الفاء استئنافية ; ظرف زمان منصوب
+  - Imbuhan: `فَ` (partikel fa prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; T – accusative time adverb ; الفاء استئنافية ; ظرف زمان منصوب`
+  - Sumber: [QAC 2:187:24](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A187%3A24%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يسألونك عن الأهلة - 2-189#Teks ayat|Al-Baqarah 2:189]]
+  - Bentuk ayat: `بِأَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: P – prefixed preposition bi ; SUB – subordinating conjunction ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; SUB – subordinating conjunction ; جار ومجرور`
+  - Sumber: [QAC 2:189:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A189%3A11%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ليس عليكم جناح - 2-198#Teks ayat|Al-Baqarah 2:198]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: untuk
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 2:198:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A198%3A4%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/هل ينظرون إلا - 2-210#Teks ayat|Al-Baqarah 2:210]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 2:210:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A210%3A4%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أم حسبتم أن - 2-214#Teks ayat|Al-Baqarah 2:214]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 2:214:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A214%3A3%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/كتب عليكم القتال - 2-216#Teks ayat|Al-Baqarah 2:216]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 2:216:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A216%3A8%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/كتب عليكم القتال - 2-216#Teks ayat|Al-Baqarah 2:216]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 2:216:15](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A216%3A15%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولا تجعلوا الله - 2-224#Teks ayat|Al-Baqarah 2:224]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: untuk
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 2:224:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A224%3A6%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/والمطلقات يتربصن بأنفسهن - 2-228#Teks ayat|Al-Baqarah 2:228]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 2:228:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A228%3A9%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الطلاق مرتان فإمساك - 2-229#Teks ayat|Al-Baqarah 2:229]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 2:229:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A229%3A11%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الطلاق مرتان فإمساك - 2-229#Teks ayat|Al-Baqarah 2:229]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: jika
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 2:229:17](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A229%3A17%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فإن طلقها فلا - 2-230#Teks ayat|Al-Baqarah 2:230]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 2:230:17](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A230%3A17%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فإن طلقها فلا - 2-230#Teks ayat|Al-Baqarah 2:230]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 2:230:21](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A230%3A21%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا طلقتم النساء - 2-232#Teks ayat|Al-Baqarah 2:232]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 2:232:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A232%3A8%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/والوالدات يرضعن أولادهن - 2-233#Teks ayat|Al-Baqarah 2:233]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: untuk
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 2:233:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A233%3A8%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/والوالدات يرضعن أولادهن - 2-233#Teks ayat|Al-Baqarah 2:233]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: untuk
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 2:233:46](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A233%3A46%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولا جناح عليكم - 2-235#Teks ayat|Al-Baqarah 2:235]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: hendaknya
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 2:235:23](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A235%3A23%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإن طلقتموهن من - 2-237#Teks ayat|Al-Baqarah 2:237]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: jika
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 2:237:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A237%3A5%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإن طلقتموهن من - 2-237#Teks ayat|Al-Baqarah 2:237]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa/jika
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 2:237:15](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A237%3A15%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإن طلقتموهن من - 2-237#Teks ayat|Al-Baqarah 2:237]]
+  - Bentuk ayat: `وَأَن`
+  - Makna pada ayat: dan bahwa
+  - Fungsi gramatikal: REM – prefixed resumption particle ; SUB – subordinating conjunction ; الواو استئنافية ; حرف مصدري
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; SUB – subordinating conjunction ; الواو استئنافية ; حرف مصدري`
+  - Sumber: [QAC 2:237:23](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A237%3A23%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقال لهم نبيهم - 2-248#Teks ayat|Al-Baqarah 2:248]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 2:248:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A248%3A7%29)
 ## Pertanyaan terbuka
 
 ## Tautan

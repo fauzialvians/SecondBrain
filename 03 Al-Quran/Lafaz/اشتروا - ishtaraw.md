@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/اشتروا بآيات الله - 9-9#Teks ayat|At-Tawbah 9:9]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين اشتروا - 3-177#Teks ayat|Ali 'Imran 3:177]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وإذ أخذ الله - 3-187#Teks ayat|Ali 'Imran 3:187]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أولئك الذين اشتروا - 2-175#Teks ayat|Al-Baqarah 2:175]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,13 @@ cssclasses:
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 3:187:15](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A187%3A15%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أولئك الذين اشتروا - 2-175#Teks ayat|Al-Baqarah 2:175]]
+  - Bentuk ayat: `اشْتَرَوُا`
+  - Makna pada ayat: (mereka) membeli
+  - Fungsi gramatikal: V – 3rd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 3rd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:175:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A175%3A3%29)
 ## Pertanyaan terbuka
 
 ## Tautan

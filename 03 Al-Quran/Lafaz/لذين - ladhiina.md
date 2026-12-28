@@ -22,6 +22,8 @@ occurrences:
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/قل أؤنبئكم بخير - 3-15#Teks ayat|Ali 'Imran 3:15]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/فإن حاجوك فقل - 3-20#Teks ayat|Ali 'Imran 3:20]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن أولى الناس - 3-68#Teks ayat|Ali 'Imran 3:68]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/زين للذين كفروا - 2-212#Teks ayat|Al-Baqarah 2:212]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/للذين يؤلون من - 2-226#Teks ayat|Al-Baqarah 2:226]"
 cssclasses:
   - arabic-note
 ---
@@ -186,6 +188,22 @@ cssclasses:
   - Imbuhan: `لَ` (huruf taqlīd prefiks)
   - Morfologi QAC: `EMPH – emphatic prefix lām ; REL – masculine plural relative pronoun ; اللام لام التوكيد ; اسم موصول`
   - Sumber: [QAC 3:68:5](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A68%3A5%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/زين للذين كفروا - 2-212#Teks ayat|Al-Baqarah 2:212]]
+  - Bentuk ayat: `لِلَّذِينَ`
+  - Makna pada ayat: bagi orang-orang yang
+  - Fungsi gramatikal: P – prefixed preposition lām ; REL – masculine plural relative pronoun ; جار ومجرور
+  - Imbuhan: `لِ` (imbuhan prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; REL – masculine plural relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:212:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A212%3A2%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/للذين يؤلون من - 2-226#Teks ayat|Al-Baqarah 2:226]]
+  - Bentuk ayat: `لِّلَّذِينَ`
+  - Makna pada ayat: bagi orang-orang yang
+  - Fungsi gramatikal: P – prefixed preposition lām ; REL – masculine plural relative pronoun ; جار ومجرور
+  - Imbuhan: `لِّ` (imbuhan prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; REL – masculine plural relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:226:1](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A226%3A1%29)
 ## Pertanyaan terbuka
 
 ## Tautan

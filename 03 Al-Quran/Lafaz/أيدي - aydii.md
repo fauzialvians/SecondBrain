@@ -63,6 +63,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ستجدون آخرين يريدون - 4-91#Teks ayat|An-Nisa 4:91]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ذلك بما قدمت - 3-182#Teks ayat|Ali 'Imran 3:182]]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/الله لا إله - 2-255#Teks ayat|Al-Baqarah 2:255]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وأنفقوا في سبيل - 2-195#Teks ayat|Al-Baqarah 2:195]"
 cssclasses:
   - arabic-note
 ---
@@ -640,6 +641,14 @@ cssclasses:
   - Imbuhan: `هِمْ` (imbuhan/akhiran terlepas dari identitas canonical)
   - Morfologi QAC: `N – genitive feminine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 2:255:30](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A255%3A30%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وأنفقوا في سبيل - 2-195#Teks ayat|Al-Baqarah 2:195]]
+  - Bentuk ayat: `بِأَيْدِيكُمْ`
+  - Makna pada ayat: dengan tangan/dirimu
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; جار ومجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِ` (huruf jar prefiks), `كُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; جار ومجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:195:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A195%3A7%29)
 ## Pertanyaan terbuka
 
 ## Tautan

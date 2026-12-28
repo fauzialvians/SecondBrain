@@ -10,6 +10,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/قالوا إن هذان - 20-63#Teks ayat|Taha 20:63]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/وإن كان أصحاب - 15-78#Teks ayat|Al-Hijr 15:78]]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/فإن حاجوك فقل - 3-20#Teks ayat|Ali 'Imran 3:20]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وكذلك جعلناكم أمة - 2-143#Teks ayat|Al-Baqarah 2:143]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولئن أتيت الذين - 2-145#Teks ayat|Al-Baqarah 2:145]"
 cssclasses:
   - arabic-note
 ---
@@ -77,6 +79,22 @@ cssclasses:
   - Imbuhan: `وَّ` (imbuhan prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; COND – conditional particle ; الواو عاطفة ; حرف شرط`
   - Sumber: [QAC 3:20:19](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A20%3A19%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وكذلك جعلناكم أمة - 2-143#Teks ayat|Al-Baqarah 2:143]]
+  - Bentuk ayat: `وَإِن`
+  - Makna pada ayat: dan sebenarnya
+  - Fungsi gramatikal: REM – prefixed resumption particle ; CERT – particle of certainty ; الواو استئنافية ; حرف تحقيق
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; CERT – particle of certainty ; الواو استئنافية ; حرف تحقيق`
+  - Sumber: [QAC 2:143:28](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A143%3A28%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولئن أتيت الذين - 2-145#Teks ayat|Al-Baqarah 2:145]]
+  - Bentuk ayat: `وَلَئِنْ`
+  - Makna pada ayat: dan sungguh jika
+  - Fungsi gramatikal: REM – prefixed resumption particle ; EMPH – emphatic prefix lām ; COND – conditional particle ; الواو استئنافية ; اللام لام التوكيد ; حرف شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `لَ` (huruf taqlīd prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; EMPH – emphatic prefix lām ; COND – conditional particle ; الواو استئنافية ; اللام لام التوكيد ; حرف شرط`
+  - Sumber: [QAC 2:145:1](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A145%3A1%29)
 ## Pertanyaan terbuka
 
 ## Tautan

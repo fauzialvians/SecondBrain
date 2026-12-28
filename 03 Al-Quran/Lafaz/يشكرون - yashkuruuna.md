@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/واتبعت ملة آبائي - 12-38#Teks ayat|Yusuf 12:38]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/وما ظن الذين - 10-60#Teks ayat|Yunus 10:60]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/والبلد الطيب يخرج - 7-58#Teks ayat|Al-A'raf 7:58]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تر إلى - 2-243#Teks ayat|Al-Baqarah 2:243]"
 cssclasses:
   - arabic-note
 ---
@@ -104,6 +105,13 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 7:58:17](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A58%3A17%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تر إلى - 2-243#Teks ayat|Al-Baqarah 2:243]]
+  - Bentuk ayat: `يَشْكُرُونَ`
+  - Makna pada ayat: (mereka) bersyukur
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:243:28](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A243%3A28%29)
 ## Pertanyaan terbuka
 
 ## Tautan

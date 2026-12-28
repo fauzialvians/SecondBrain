@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/ألا تقاتلون قوما - 9-13#Teks ayat|At-Tawbah 9:13]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/حرمت عليكم الميتة - 5-3#Teks ayat|Al-Ma'idah 5:3]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إنا أنزلنا التوراة - 5-44#Teks ayat|Al-Ma'idah 5:44]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومن حيث خرجت - 2-150#Teks ayat|Al-Baqarah 2:150]"
 cssclasses:
   - arabic-note
 ---
@@ -61,6 +62,14 @@ cssclasses:
   - Morfologi QAC: `V – 2nd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 5:44:25](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A44%3A25%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومن حيث خرجت - 2-150#Teks ayat|Al-Baqarah 2:150]]
+  - Bentuk ayat: `تَخْشَوْهُمْ`
+  - Makna pada ayat: kamu takut pada mereka
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 2:150:25](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A150%3A25%29)
 ## Pertanyaan terbuka
 
 ## Tautan

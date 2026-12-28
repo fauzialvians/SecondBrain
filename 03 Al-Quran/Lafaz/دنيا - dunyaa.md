@@ -106,6 +106,12 @@ occurrences:
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/أولئك الذين حبطت - 3-22#Teks ayat|Ali 'Imran 3:22]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/إذ قالت الملائكة - 3-45#Teks ayat|Ali 'Imran 3:45]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/فأما الذين كفروا - 3-56#Teks ayat|Ali 'Imran 3:56]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فإذا قضيتم مناسككم - 2-200#Teks ayat|Al-Baqarah 2:200]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومنهم من يقول - 2-201#Teks ayat|Al-Baqarah 2:201]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومن الناس من - 2-204#Teks ayat|Al-Baqarah 2:204]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/زين للذين كفروا - 2-212#Teks ayat|Al-Baqarah 2:212]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يسألونك عن الشهر - 2-217#Teks ayat|Al-Baqarah 2:217]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/في الدنيا والآخرة - 2-220#Teks ayat|Al-Baqarah 2:220]"
 cssclasses:
   - arabic-note
 ---
@@ -970,6 +976,48 @@ cssclasses:
   - Fungsi gramatikal: N – genitive feminine singular noun ; اسم مجرور
   - Morfologi QAC: `N – genitive feminine singular noun ; اسم مجرور`
   - Sumber: [QAC 3:56:8](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A56%3A8%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فإذا قضيتم مناسككم - 2-200#Teks ayat|Al-Baqarah 2:200]]
+  - Bentuk ayat: `الدُّنْيَا`
+  - Makna pada ayat: dunia
+  - Fungsi gramatikal: N – genitive feminine singular noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive feminine singular noun ; اسم مجرور`
+  - Sumber: [QAC 2:200:18](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A200%3A18%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومنهم من يقول - 2-201#Teks ayat|Al-Baqarah 2:201]]
+  - Bentuk ayat: `الدُّنْيَا`
+  - Makna pada ayat: dunia
+  - Fungsi gramatikal: N – genitive feminine singular noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive feminine singular noun ; اسم مجرور`
+  - Sumber: [QAC 2:201:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A201%3A7%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومن الناس من - 2-204#Teks ayat|Al-Baqarah 2:204]]
+  - Bentuk ayat: `الدُّنْيَا`
+  - Makna pada ayat: dunia
+  - Fungsi gramatikal: ADJ – genitive feminine singular adjective ; صفة مجرورة
+  - Morfologi QAC: `ADJ – genitive feminine singular adjective ; صفة مجرورة`
+  - Sumber: [QAC 2:204:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A204%3A8%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/زين للذين كفروا - 2-212#Teks ayat|Al-Baqarah 2:212]]
+  - Bentuk ayat: `الدُّنْيَا`
+  - Makna pada ayat: dunia
+  - Fungsi gramatikal: ADJ – nominative feminine singular adjective ; صفة مرفوعة
+  - Morfologi QAC: `ADJ – nominative feminine singular adjective ; صفة مرفوعة`
+  - Sumber: [QAC 2:212:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A212%3A5%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يسألونك عن الشهر - 2-217#Teks ayat|Al-Baqarah 2:217]]
+  - Bentuk ayat: `الدُّنْيَا`
+  - Makna pada ayat: dunia
+  - Fungsi gramatikal: N – genitive feminine singular noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive feminine singular noun ; اسم مجرور`
+  - Sumber: [QAC 2:217:50](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A217%3A50%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/في الدنيا والآخرة - 2-220#Teks ayat|Al-Baqarah 2:220]]
+  - Bentuk ayat: `الدُّنْيَا`
+  - Makna pada ayat: dunia
+  - Fungsi gramatikal: N – genitive feminine singular noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive feminine singular noun ; اسم مجرور`
+  - Sumber: [QAC 2:220:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A220%3A2%29)
 ## Pertanyaan terbuka
 
 ## Tautan

@@ -72,6 +72,10 @@ occurrences:
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/فلما وضعتها قالت - 3-36#Teks ayat|Ali 'Imran 3:36]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/ها أنتم هؤلاء حاججتم - 3-66#Teks ayat|Ali 'Imran 3:66]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/ومن أهل الكتاب - 3-75#Teks ayat|Ali 'Imran 3:75]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ليس البر أن - 2-177#Teks ayat|Al-Baqarah 2:177]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يسألونك عن الأهلة - 2-189#Teks ayat|Al-Baqarah 2:189]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ليس عليكم جناح - 2-198#Teks ayat|Al-Baqarah 2:198]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فلما فصل طالوت - 2-249#Teks ayat|Al-Baqarah 2:249]"
 cssclasses:
   - arabic-note
 ---
@@ -615,6 +619,36 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض من اخوات «كان»
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض من اخوات «كان»`
   - Sumber: [QAC 3:75:26](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A75%3A26%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ليس البر أن - 2-177#Teks ayat|Al-Baqarah 2:177]]
+  - Bentuk ayat: `۞ لَّيْسَ`
+  - Makna pada ayat: bukanlah
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض من اخوات «كان»
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض من اخوات «كان»`
+  - Sumber: [QAC 2:177:1](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A177%3A1%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يسألونك عن الأهلة - 2-189#Teks ayat|Al-Baqarah 2:189]]
+  - Bentuk ayat: `وَلَيْسَ`
+  - Makna pada ayat: dan bukanlah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الواو استئنافية ; فعل ماض من اخوات «كان»
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الواو استئنافية ; فعل ماض من اخوات «كان»`
+  - Sumber: [QAC 2:189:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A189%3A9%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ليس عليكم جناح - 2-198#Teks ayat|Al-Baqarah 2:198]]
+  - Bentuk ayat: `لَيْسَ`
+  - Makna pada ayat: tidak ada
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض من اخوات «كان»
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض من اخوات «كان»`
+  - Sumber: [QAC 2:198:1](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A198%3A1%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فلما فصل طالوت - 2-249#Teks ayat|Al-Baqarah 2:249]]
+  - Bentuk ayat: `فَلَيْسَ`
+  - Makna pada ayat: maka bukanlah dia
+  - Fungsi gramatikal: RSLT – prefixed result particle ; V – 3rd person masculine singular perfect verb ; الفاء واقعة في جواب الشرط ; فعل ماض من اخوات «كان»
+  - Imbuhan: `فَ` (partikel fa prefiks)
+  - Morfologi QAC: `RSLT – prefixed result particle ; V – 3rd person masculine singular perfect verb ; الفاء واقعة في جواب الشرط ; فعل ماض من اخوات «كان»`
+  - Sumber: [QAC 2:249:13](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A249%3A13%29)
 ## Pertanyaan terbuka
 
 ## Tautan

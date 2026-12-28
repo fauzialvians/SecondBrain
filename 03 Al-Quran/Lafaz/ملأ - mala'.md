@@ -35,6 +35,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال الملأ الذين - 7-66#Teks ayat|Al-A'raf 7:66]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال الملأ الذين - 7-75#Teks ayat|Al-A'raf 7:75]]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين كفروا - 3-91#Teks ayat|Ali 'Imran 3:91]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تر إلى - 2-246#Teks ayat|Al-Baqarah 2:246]"
 cssclasses:
   - arabic-note
 ---
@@ -310,6 +311,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 3:91:11](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A91%3A11%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تر إلى - 2-246#Teks ayat|Al-Baqarah 2:246]]
+  - Bentuk ayat: `الْمَلَإِ`
+  - Makna pada ayat: pemuka-pemuka
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 2:246:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A246%3A4%29)
 ## Pertanyaan terbuka
 
 ## Tautan

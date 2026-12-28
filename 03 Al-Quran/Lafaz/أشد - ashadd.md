@@ -29,6 +29,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ولو أنا كتبنا - 4-66#Teks ayat|An-Nisa 4:66]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ألم تر إلى - 4-77#Teks ayat|An-Nisa 4:77]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/فقاتل في سبيل - 4-84#Teks ayat|An-Nisa 4:84]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومن الناس من - 2-165#Teks ayat|Al-Baqarah 2:165]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/واقتلوهم حيث ثقفتموهم - 2-191#Teks ayat|Al-Baqarah 2:191]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فإذا قضيتم مناسككم - 2-200#Teks ayat|Al-Baqarah 2:200]"
 cssclasses:
   - arabic-note
 ---
@@ -242,6 +245,27 @@ cssclasses:
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine singular noun ; الواو عاطفة ; اسم مرفوع`
   - Sumber: [QAC 4:84:21](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A84%3A21%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومن الناس من - 2-165#Teks ayat|Al-Baqarah 2:165]]
+  - Bentuk ayat: `أَشَدُّ`
+  - Makna pada ayat: amat sangat
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 2:165:14](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A165%3A14%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/واقتلوهم حيث ثقفتموهم - 2-191#Teks ayat|Al-Baqarah 2:191]]
+  - Bentuk ayat: `أَشَدُّ`
+  - Makna pada ayat: lebih besar
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 2:191:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A191%3A9%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فإذا قضيتم مناسككم - 2-200#Teks ayat|Al-Baqarah 2:200]]
+  - Bentuk ayat: `أَشَدَّ`
+  - Makna pada ayat: lebih dari (banyak) itu
+  - Fungsi gramatikal: N – genitive masculine singular noun ; اسم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `N – genitive masculine singular noun ; اسم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 2:200:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A200%3A9%29)
 ## Pertanyaan terbuka
 
 ## Tautan

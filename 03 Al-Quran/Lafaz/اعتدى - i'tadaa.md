@@ -6,6 +6,8 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "melanggar batas"
 occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-94#Teks ayat|Al-Ma'idah 5:94]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-178#Teks ayat|Al-Baqarah 2:178]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الشهر الحرام بالشهر - 2-194#Teks ayat|Al-Baqarah 2:194]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +42,27 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine singular (form VIII) perfect verb ; فعل ماض`
   - Sumber: [QAC 5:94:18](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A94%3A18%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-178#Teks ayat|Al-Baqarah 2:178]]
+  - Bentuk ayat: `اعْتَدَىٰ`
+  - Makna pada ayat: melampaui batas
+  - Fungsi gramatikal: V – 3rd person masculine singular (form VIII) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form VIII) perfect verb ; فعل ماض`
+  - Sumber: [QAC 2:178:32](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A178%3A32%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الشهر الحرام بالشهر - 2-194#Teks ayat|Al-Baqarah 2:194]]
+  - Bentuk ayat: `اعْتَدَىٰ`
+  - Makna pada ayat: menyerang
+  - Fungsi gramatikal: V – 3rd person masculine singular (form VIII) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form VIII) perfect verb ; فعل ماض`
+  - Sumber: [QAC 2:194:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A194%3A8%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الشهر الحرام بالشهر - 2-194#Teks ayat|Al-Baqarah 2:194]]
+  - Bentuk ayat: `اعْتَدَىٰ`
+  - Makna pada ayat: ia menyerang
+  - Fungsi gramatikal: V – 3rd person masculine singular (form VIII) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form VIII) perfect verb ; فعل ماض`
+  - Sumber: [QAC 2:194:14](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A194%3A14%29)
 ## Pertanyaan terbuka
 
 ## Tautan

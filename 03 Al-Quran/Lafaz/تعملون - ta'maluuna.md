@@ -80,6 +80,10 @@ occurrences:
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومثل الذين ينفقون - 2-265#Teks ayat|Al-Baqarah 2:265]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن تبدوا الصدقات - 2-271#Teks ayat|Al-Baqarah 2:271]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإن كنتم على - 2-283#Teks ayat|Al-Baqarah 2:283]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومن حيث خرجت - 2-149#Teks ayat|Al-Baqarah 2:149]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/والوالدات يرضعن أولادهن - 2-233#Teks ayat|Al-Baqarah 2:233]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/والذين يتوفون منكم - 2-234#Teks ayat|Al-Baqarah 2:234]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإن طلقتموهن من - 2-237#Teks ayat|Al-Baqarah 2:237]"
 cssclasses:
   - arabic-note
 ---
@@ -705,6 +709,34 @@ cssclasses:
   - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
   - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 2:283:31](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A283%3A31%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومن حيث خرجت - 2-149#Teks ayat|Al-Baqarah 2:149]]
+  - Bentuk ayat: `تَعْمَلُونَ`
+  - Makna pada ayat: kamu kerjakan
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:149:17](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A149%3A17%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/والوالدات يرضعن أولادهن - 2-233#Teks ayat|Al-Baqarah 2:233]]
+  - Bentuk ayat: `تَعْمَلُونَ`
+  - Makna pada ayat: kamu kerjakan
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:233:63](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A233%3A63%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/والذين يتوفون منكم - 2-234#Teks ayat|Al-Baqarah 2:234]]
+  - Bentuk ayat: `تَعْمَلُونَ`
+  - Makna pada ayat: kamu kerjakan
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:234:24](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A234%3A24%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإن طلقتموهن من - 2-237#Teks ayat|Al-Baqarah 2:237]]
+  - Bentuk ayat: `تَعْمَلُونَ`
+  - Makna pada ayat: kamu kerjakan
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:237:34](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A237%3A34%29)
 ## Pertanyaan terbuka
 
 

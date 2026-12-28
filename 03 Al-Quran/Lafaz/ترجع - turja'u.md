@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/يعلم ما بين - 22-76#Teks ayat|Al-Hajj 22:76]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/وإذ يريكموهم إذ - 8-44#Teks ayat|Al-Anfal 8:44]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ولله ما في - 3-109#Teks ayat|Ali 'Imran 3:109]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/هل ينظرون إلا - 2-210#Teks ayat|Al-Baqarah 2:210]"
 cssclasses:
   - arabic-note
 ---
@@ -73,6 +74,13 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person feminine singular passive imperfect verb ; فعل مضارع مبني للمجهول`
   - Sumber: [QAC 3:109:10](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A109%3A10%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/هل ينظرون إلا - 2-210#Teks ayat|Al-Baqarah 2:210]]
+  - Bentuk ayat: `تُرْجَعُ`
+  - Makna pada ayat: dikembalikan
+  - Fungsi gramatikal: V – 3rd person feminine singular passive imperfect verb ; فعل مضارع مبني للمجهول
+  - Morfologi QAC: `V – 3rd person feminine singular passive imperfect verb ; فعل مضارع مبني للمجهول`
+  - Sumber: [QAC 2:210:16](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A210%3A16%29)
 ## Pertanyaan terbuka
 
 

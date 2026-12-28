@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وما لكم ألا - 6-119#Teks ayat|Al-An'am 6:119]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ادعوا ربكم تضرعا - 7-55#Teks ayat|Al-A'raf 7:55]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-87#Teks ayat|Al-Ma'idah 5:87]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقاتلوا في سبيل - 2-190#Teks ayat|Al-Baqarah 2:190]"
 cssclasses:
   - arabic-note
 ---
@@ -77,6 +78,13 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
   - Sumber: [QAC 5:87:17](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A87%3A17%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقاتلوا في سبيل - 2-190#Teks ayat|Al-Baqarah 2:190]]
+  - Bentuk ayat: `الْمُعْتَدِينَ`
+  - Makna pada ayat: orang-orang yang melampaui batas
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 2:190:13](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A190%3A13%29)
 ## Pertanyaan terbuka
 
 ## Tautan

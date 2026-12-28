@@ -187,6 +187,7 @@ occurrences:
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/لله ما في السماوات - 2-284#Teks ayat|Al-Baqarah 2:284]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/قل إن تخفوا - 3-29#Teks ayat|Ali 'Imran 3:29]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/أفغير دين الله - 3-83#Teks ayat|Ali 'Imran 3:83]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن في خلق السماوات - 2-164#Teks ayat|Al-Baqarah 2:164]"
 cssclasses:
   - arabic-note
 ---
@@ -1682,6 +1683,13 @@ cssclasses:
   - Fungsi gramatikal: N – genitive feminine plural noun ; اسم مجرور
   - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
   - Sumber: [QAC 3:83:9](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A83%3A9%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إن في خلق السماوات - 2-164#Teks ayat|Al-Baqarah 2:164]]
+  - Bentuk ayat: `السَّمَاوَاتِ`
+  - Makna pada ayat: langit(jamak)
+  - Fungsi gramatikal: N – genitive feminine plural noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
+  - Sumber: [QAC 2:164:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A164%3A4%29)
 ## Pertanyaan terbuka
 
 ## Tautan

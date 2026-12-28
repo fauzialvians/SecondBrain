@@ -14,6 +14,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/وقاتلوهم حتى لا - 8-39#Teks ayat|Al-Anfal 8:39]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/الذين آمنوا يقاتلون - 4-76#Teks ayat|An-Nisa 4:76]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وليعلم الذين نافقوا - 3-167#Teks ayat|Ali 'Imran 3:167]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقاتلوا في سبيل - 2-190#Teks ayat|Al-Baqarah 2:190]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقاتلوهم حتى لا - 2-193#Teks ayat|Al-Baqarah 2:193]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقاتلوا في سبيل - 2-244#Teks ayat|Al-Baqarah 2:244]"
 cssclasses:
   - arabic-note
 ---
@@ -115,6 +118,30 @@ cssclasses:
   - Morfologi QAC: `V – 2nd person masculine plural (form III) imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 3:167:7](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A167%3A7%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقاتلوا في سبيل - 2-190#Teks ayat|Al-Baqarah 2:190]]
+  - Bentuk ayat: `وَقَاتِلُوا`
+  - Makna pada ayat: dan perangilah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form III) imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form III) imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:190:1](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A190%3A1%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقاتلوهم حتى لا - 2-193#Teks ayat|Al-Baqarah 2:193]]
+  - Bentuk ayat: `وَقَاتِلُوهُمْ`
+  - Makna pada ayat: dan perangilah mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form III) imperative verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form III) imperative verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 2:193:1](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A193%3A1%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقاتلوا في سبيل - 2-244#Teks ayat|Al-Baqarah 2:244]]
+  - Bentuk ayat: `وَقَاتِلُوا`
+  - Makna pada ayat: dan berperanglah kamu sekalian
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form III) imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form III) imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:244:1](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A244%3A1%29)
 ## Pertanyaan terbuka
 
 ## Tautan

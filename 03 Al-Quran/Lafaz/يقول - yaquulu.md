@@ -64,6 +64,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ويقول الذين آمنوا - 5-53#Teks ayat|Al-Ma'idah 5:53]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ولئن أصابكم فضل - 4-73#Teks ayat|An-Nisa 4:73]]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/قالت رب أنى - 3-47#Teks ayat|Ali 'Imran 3:47]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/سيقول السفهاء من - 2-142#Teks ayat|Al-Baqarah 2:142]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فإذا قضيتم مناسككم - 2-200#Teks ayat|Al-Baqarah 2:200]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومنهم من يقول - 2-201#Teks ayat|Al-Baqarah 2:201]"
 cssclasses:
   - arabic-note
 ---
@@ -541,6 +544,28 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 3:47:20](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A47%3A20%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/سيقول السفهاء من - 2-142#Teks ayat|Al-Baqarah 2:142]]
+  - Bentuk ayat: `۞ سَيَقُولُ`
+  - Makna pada ayat: akan berkata
+  - Fungsi gramatikal: FUT – prefixed future particle sa ; V – 3rd person masculine singular imperfect verb ; حرف استقبال ; فعل مضارع
+  - Imbuhan: `سَ` (huruf istiṭlāq prefiks)
+  - Morfologi QAC: `FUT – prefixed future particle sa ; V – 3rd person masculine singular imperfect verb ; حرف استقبال ; فعل مضارع`
+  - Sumber: [QAC 2:142:1](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A142%3A1%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فإذا قضيتم مناسككم - 2-200#Teks ayat|Al-Baqarah 2:200]]
+  - Bentuk ayat: `يَقُولُ`
+  - Makna pada ayat: dia berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 2:200:14](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A200%3A14%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومنهم من يقول - 2-201#Teks ayat|Al-Baqarah 2:201]]
+  - Bentuk ayat: `يَقُولُ`
+  - Makna pada ayat: dia berkata/berdoa
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 2:201:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A201%3A3%29)
 ## Pertanyaan terbuka
 
 ## Tautan

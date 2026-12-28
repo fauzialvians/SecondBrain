@@ -199,6 +199,18 @@ occurrences:
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/لا يكلف الله - 2-286#Teks ayat|Al-Baqarah 2:286]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/قل إن تخفوا - 3-29#Teks ayat|Ali 'Imran 3:29]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/ولا تؤمنوا إلا - 3-73#Teks ayat|Ali 'Imran 3:73]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن الصفا والمروة - 2-158#Teks ayat|Al-Baqarah 2:158]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فمن خاف من - 2-182#Teks ayat|Al-Baqarah 2:182]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أياما معدودات فمن - 2-184#Teks ayat|Al-Baqarah 2:184]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/شهر رمضان الذي - 2-185#Teks ayat|Al-Baqarah 2:185]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وأتموا الحج والعمرة - 2-196#Teks ayat|Al-Baqarah 2:196]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فإذا قضيتم مناسككم - 2-200#Teks ayat|Al-Baqarah 2:200]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الطلاق مرتان فإمساك - 2-229#Teks ayat|Al-Baqarah 2:229]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا طلقتم النساء - 2-231#Teks ayat|Al-Baqarah 2:231]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولا جناح عليكم - 2-235#Teks ayat|Al-Baqarah 2:235]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/لا جناح عليكم - 2-236#Teks ayat|Al-Baqarah 2:236]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإن طلقتموهن من - 2-237#Teks ayat|Al-Baqarah 2:237]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فإن خفتم فرجالا - 2-239#Teks ayat|Al-Baqarah 2:239]"
 cssclasses:
   - arabic-note
 ---
@@ -2032,6 +2044,104 @@ cssclasses:
   - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
   - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
   - Sumber: [QAC 3:73:18](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A73%3A18%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إن الصفا والمروة - 2-158#Teks ayat|Al-Baqarah 2:158]]
+  - Bentuk ayat: `أَوِ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 2:158:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A158%3A10%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فمن خاف من - 2-182#Teks ayat|Al-Baqarah 2:182]]
+  - Bentuk ayat: `أَوْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 2:182:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A182%3A6%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أياما معدودات فمن - 2-184#Teks ayat|Al-Baqarah 2:184]]
+  - Bentuk ayat: `أَوْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 2:184:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A184%3A7%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/شهر رمضان الذي - 2-185#Teks ayat|Al-Baqarah 2:185]]
+  - Bentuk ayat: `أَوْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 2:185:21](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A185%3A21%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وأتموا الحج والعمرة - 2-196#Teks ayat|Al-Baqarah 2:196]]
+  - Bentuk ayat: `أَوْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 2:196:22](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A196%3A22%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وأتموا الحج والعمرة - 2-196#Teks ayat|Al-Baqarah 2:196]]
+  - Bentuk ayat: `أَوْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 2:196:30](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A196%3A30%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وأتموا الحج والعمرة - 2-196#Teks ayat|Al-Baqarah 2:196]]
+  - Bentuk ayat: `أَوْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 2:196:32](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A196%3A32%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فإذا قضيتم مناسككم - 2-200#Teks ayat|Al-Baqarah 2:200]]
+  - Bentuk ayat: `أَوْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 2:200:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A200%3A8%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الطلاق مرتان فإمساك - 2-229#Teks ayat|Al-Baqarah 2:229]]
+  - Bentuk ayat: `أَوْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 2:229:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A229%3A5%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا طلقتم النساء - 2-231#Teks ayat|Al-Baqarah 2:231]]
+  - Bentuk ayat: `أَوْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 2:231:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A231%3A8%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولا جناح عليكم - 2-235#Teks ayat|Al-Baqarah 2:235]]
+  - Bentuk ayat: `أَوْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 2:235:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A235%3A10%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/لا جناح عليكم - 2-236#Teks ayat|Al-Baqarah 2:236]]
+  - Bentuk ayat: `أَوْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 2:236:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A236%3A10%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإن طلقتموهن من - 2-237#Teks ayat|Al-Baqarah 2:237]]
+  - Bentuk ayat: `أَوْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 2:237:17](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A237%3A17%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فإن خفتم فرجالا - 2-239#Teks ayat|Al-Baqarah 2:239]]
+  - Bentuk ayat: `أَوْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 2:239:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A239%3A4%29)
 ## Pertanyaan terbuka
 
 ## Tautan

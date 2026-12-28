@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-95#Teks ayat|Al-Ma'idah 5:95]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/جعل الله الكعبة - 5-97#Teks ayat|Al-Ma'idah 5:97]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-2#Teks ayat|Al-Ma'idah 5:2]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وأتموا الحج والعمرة - 2-196#Teks ayat|Al-Baqarah 2:196]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +69,27 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 5:2:12](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A2%3A12%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وأتموا الحج والعمرة - 2-196#Teks ayat|Al-Baqarah 2:196]]
+  - Bentuk ayat: `الْهَدْيِ ۖ`
+  - Makna pada ayat: binatang kurban
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 2:196:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A196%3A10%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وأتموا الحج والعمرة - 2-196#Teks ayat|Al-Baqarah 2:196]]
+  - Bentuk ayat: `الْهَدْيُ`
+  - Makna pada ayat: binatang kurban
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 2:196:16](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A196%3A16%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وأتموا الحج والعمرة - 2-196#Teks ayat|Al-Baqarah 2:196]]
+  - Bentuk ayat: `الْهَدْيِ ۚ`
+  - Makna pada ayat: binatang kurban
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 2:196:44](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A196%3A44%29)
 ## Pertanyaan terbuka
 
 ## Tautan

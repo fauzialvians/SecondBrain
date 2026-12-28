@@ -27,6 +27,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن يهاجر في - 4-100#Teks ayat|An-Nisa 4:100]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/إن أول بيت - 3-96#Teks ayat|Ali 'Imran 3:96]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/فيه آيات بينات - 3-97#Teks ayat|Ali 'Imran 3:97]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن الصفا والمروة - 2-158#Teks ayat|Al-Baqarah 2:158]"
 cssclasses:
   - arabic-note
 ---
@@ -253,6 +254,13 @@ cssclasses:
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 3:97:14](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A97%3A14%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إن الصفا والمروة - 2-158#Teks ayat|Al-Baqarah 2:158]]
+  - Bentuk ayat: `الْبَيْتَ`
+  - Makna pada ayat: rumah/Baitullah
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 2:158:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A158%3A9%29)
 ## Pertanyaan terbuka
 
 ## Tautan

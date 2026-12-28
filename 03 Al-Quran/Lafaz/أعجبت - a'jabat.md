@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "menakjubkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/لقد نصركم الله - 9-25#Teks ayat|At-Tawbah 9:25]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولا تنكحوا المشركات - 2-221#Teks ayat|Al-Baqarah 2:221]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,14 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person feminine singular (form IV) perfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 9:25:10](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A25%3A10%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولا تنكحوا المشركات - 2-221#Teks ayat|Al-Baqarah 2:221]]
+  - Bentuk ayat: `أَعْجَبَتْكُمْ ۗ`
+  - Makna pada ayat: ia menarik hatimu
+  - Fungsi gramatikal: V – 3rd person feminine singular (form IV) perfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `V – 3rd person feminine singular (form IV) perfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 2:221:12](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A221%3A12%29)
 ## Pertanyaan terbuka
 
 ## Tautan

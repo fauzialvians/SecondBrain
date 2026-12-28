@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/وقال رجل مؤمن - 40-28#Teks ayat|Ghafir 40:28]]"
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/إنما أمره إذا - 36-82#Teks ayat|Ya-Sin 36:82]]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/ما كان لبشر - 3-79#Teks ayat|Ali 'Imran 3:79]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أم حسبتم أن - 2-214#Teks ayat|Al-Baqarah 2:214]"
 cssclasses:
   - arabic-note
 ---
@@ -75,6 +76,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
   - Sumber: [QAC 3:79:11](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A79%3A11%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أم حسبتم أن - 2-214#Teks ayat|Al-Baqarah 2:214]]
+  - Bentuk ayat: `يَقُولَ`
+  - Makna pada ayat: berkata
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 2:214:18](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A214%3A18%29)
 ## Pertanyaan terbuka
 
 ## Tautan

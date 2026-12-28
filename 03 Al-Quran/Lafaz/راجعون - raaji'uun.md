@@ -7,6 +7,7 @@ meaning: "orang-orang yang kembali"
 occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/والذين يؤتون ما - 23-60#Teks ayat|Al-Mu'minun 23:60]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/وتقطعوا أمرهم بينهم - 21-93#Teks ayat|Al-Anbiya 21:93]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الذين إذا أصابتهم - 2-156#Teks ayat|Al-Baqarah 2:156]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,13 @@ cssclasses:
   - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
   - Sumber: [QAC 21:93:6](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A93%3A6%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الذين إذا أصابتهم - 2-156#Teks ayat|Al-Baqarah 2:156]]
+  - Bentuk ayat: `رَاجِعُونَ`
+  - Makna pada ayat: mereka kembali
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 2:156:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A156%3A10%29)
 ## Pertanyaan terbuka
 
 ## Tautan

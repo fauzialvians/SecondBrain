@@ -20,6 +20,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يريد الله ليبين - 4-26#Teks ayat|An-Nisa 4:26]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/واعتصموا بحبل الله - 3-103#Teks ayat|Ali 'Imran 3:103]]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/أيود أحدكم أن - 2-266#Teks ayat|Al-Baqarah 2:266]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أحل لكم ليلة - 2-187#Teks ayat|Al-Baqarah 2:187]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يسألونك عن الخمر - 2-219#Teks ayat|Al-Baqarah 2:219]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولا تنكحوا المشركات - 2-221#Teks ayat|Al-Baqarah 2:221]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فإن طلقها فلا - 2-230#Teks ayat|Al-Baqarah 2:230]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/كذلك يبين الله - 2-242#Teks ayat|Al-Baqarah 2:242]"
 cssclasses:
   - arabic-note
 ---
@@ -158,6 +163,43 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form II) imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular (form II) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 2:266:30](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A266%3A30%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أحل لكم ليلة - 2-187#Teks ayat|Al-Baqarah 2:187]]
+  - Bentuk ayat: `يُبَيِّنُ`
+  - Makna pada ayat: menerangkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 2:187:60](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A187%3A60%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يسألونك عن الخمر - 2-219#Teks ayat|Al-Baqarah 2:219]]
+  - Bentuk ayat: `يُبَيِّنُ`
+  - Makna pada ayat: menerangkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 2:219:21](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A219%3A21%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولا تنكحوا المشركات - 2-221#Teks ayat|Al-Baqarah 2:221]]
+  - Bentuk ayat: `وَيُبَيِّنُ`
+  - Makna pada ayat: dan Dia menerangkan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form II) imperfect verb ; الواو عاطفة ; فعل مضارع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form II) imperfect verb ; الواو عاطفة ; فعل مضارع`
+  - Sumber: [QAC 2:221:35](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A221%3A35%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فإن طلقها فلا - 2-230#Teks ayat|Al-Baqarah 2:230]]
+  - Bentuk ayat: `يُبَيِّنُهَا`
+  - Makna pada ayat: Dia menerangkannya
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) imperfect verb ; PRON – 3rd person feminine singular object pronoun ; فعل مضارع و«ها» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هَا` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) imperfect verb ; PRON – 3rd person feminine singular object pronoun ; فعل مضارع و«ها» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 2:230:28](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A230%3A28%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/كذلك يبين الله - 2-242#Teks ayat|Al-Baqarah 2:242]]
+  - Bentuk ayat: `يُبَيِّنُ`
+  - Makna pada ayat: menerangkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 2:242:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A242%3A2%29)
 ## Pertanyaan terbuka
 
 ## Tautan

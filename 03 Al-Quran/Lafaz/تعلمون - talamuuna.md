@@ -56,6 +56,13 @@ occurrences:
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإن كان ذو - 2-280#Teks ayat|Al-Baqarah 2:280]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/ها أنتم هؤلاء حاججتم - 3-66#Teks ayat|Ali 'Imran 3:66]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/يا أهل الكتاب لم - 3-71#Teks ayat|Ali 'Imran 3:71]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/كما أرسلنا فيكم - 2-151#Teks ayat|Al-Baqarah 2:151]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إنما يأمركم بالسوء - 2-169#Teks ayat|Al-Baqarah 2:169]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أياما معدودات فمن - 2-184#Teks ayat|Al-Baqarah 2:184]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولا تأكلوا أموالكم - 2-188#Teks ayat|Al-Baqarah 2:188]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/كتب عليكم القتال - 2-216#Teks ayat|Al-Baqarah 2:216]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا طلقتم النساء - 2-232#Teks ayat|Al-Baqarah 2:232]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فإن خفتم فرجالا - 2-239#Teks ayat|Al-Baqarah 2:239]"
 cssclasses:
   - arabic-note
 ---
@@ -496,6 +503,55 @@ cssclasses:
   - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
   - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 3:71:10](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A71%3A10%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/كما أرسلنا فيكم - 2-151#Teks ayat|Al-Baqarah 2:151]]
+  - Bentuk ayat: `تَعْلَمُونَ`
+  - Makna pada ayat: (kalian) mengetahui
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:151:17](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A151%3A17%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إنما يأمركم بالسوء - 2-169#Teks ayat|Al-Baqarah 2:169]]
+  - Bentuk ayat: `تَعْلَمُونَ`
+  - Makna pada ayat: (kalian) mengetahui
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:169:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A169%3A11%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أياما معدودات فمن - 2-184#Teks ayat|Al-Baqarah 2:184]]
+  - Bentuk ayat: `تَعْلَمُونَ`
+  - Makna pada ayat: (kalian) mengetahui
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:184:32](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A184%3A32%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولا تأكلوا أموالكم - 2-188#Teks ayat|Al-Baqarah 2:188]]
+  - Bentuk ayat: `تَعْلَمُونَ`
+  - Makna pada ayat: (kalian) mengetahui
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:188:17](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A188%3A17%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/كتب عليكم القتال - 2-216#Teks ayat|Al-Baqarah 2:216]]
+  - Bentuk ayat: `تَعْلَمُونَ`
+  - Makna pada ayat: (kalian) mengetahui
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:216:25](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A216%3A25%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا طلقتم النساء - 2-232#Teks ayat|Al-Baqarah 2:232]]
+  - Bentuk ayat: `تَعْلَمُونَ`
+  - Makna pada ayat: (kalian) mengetahui
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:232:33](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A232%3A33%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فإن خفتم فرجالا - 2-239#Teks ayat|Al-Baqarah 2:239]]
+  - Bentuk ayat: `تَعْلَمُونَ`
+  - Makna pada ayat: (kalian) mengetahui
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:239:15](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A239%3A15%29)
 ## Pertanyaan terbuka
 
 ## Tautan

@@ -77,6 +77,7 @@ occurrences:
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/لا يكلف الله - 2-286#Teks ayat|Al-Baqarah 2:286]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/ربنا لا تزغ - 3-8#Teks ayat|Ali 'Imran 3:8]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/إذ قالت امرأت - 3-35#Teks ayat|Ali 'Imran 3:35]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولئن أتيت الذين - 2-145#Teks ayat|Al-Baqarah 2:145]"
 cssclasses:
   - arabic-note
 ---
@@ -658,6 +659,13 @@ cssclasses:
   - Fungsi gramatikal: PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل
   - Morfologi QAC: `PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل`
   - Sumber: [QAC 3:35:16](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A35%3A16%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولئن أتيت الذين - 2-145#Teks ayat|Al-Baqarah 2:145]]
+  - Bentuk ayat: `أَنتَ`
+  - Makna pada ayat: kamu
+  - Fungsi gramatikal: PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 2:145:12](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A145%3A12%29)
 ## Pertanyaan terbuka
 
 ## Tautan

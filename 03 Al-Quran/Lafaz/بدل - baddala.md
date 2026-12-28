@@ -7,6 +7,7 @@ meaning: "ia mengganti/menukar"
 occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/إلا من ظلم - 27-11#Teks ayat|An-Naml 27:11]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فبدل الذين ظلموا - 7-162#Teks ayat|Al-A'raf 7:162]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فمن بدله بعد ما - 2-181#Teks ayat|Al-Baqarah 2:181]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular (form II) perfect verb ; الفاء استئنافية ; فعل ماض`
   - Sumber: [QAC 7:162:1](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A162%3A1%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فمن بدله بعد ما - 2-181#Teks ayat|Al-Baqarah 2:181]]
+  - Bentuk ayat: `بَدَّلَهُ`
+  - Makna pada ayat: mengubahnya
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) perfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) perfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 2:181:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A181%3A2%29)
 ## Pertanyaan terbuka
 
 ## Tautan

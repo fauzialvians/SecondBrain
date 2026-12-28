@@ -7,6 +7,7 @@ meaning: "ibu"
 occurrences:
   - "[[03 Al-Quran/Ayat/019 Maryam/وبرا بوالدتي ولم - 19-32#Teks ayat|Maryam 19:32]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إذ قال الله - 5-110#Teks ayat|Al-Ma'idah 5:110]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/والوالدات يرضعن أولادهن - 2-233#Teks ayat|Al-Baqarah 2:233]"
 cssclasses:
   - arabic-note
 ---
@@ -53,6 +54,13 @@ cssclasses:
   - Morfologi QAC: `N – genitive feminine active participle ; PRON – 2nd person masculine singular possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 5:110:11](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A110%3A11%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/والوالدات يرضعن أولادهن - 2-233#Teks ayat|Al-Baqarah 2:233]]
+  - Bentuk ayat: `وَالِدَةٌ`
+  - Makna pada ayat: seorang ibu
+  - Fungsi gramatikal: N – nominative feminine indefinite active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine indefinite active participle ; اسم مرفوع`
+  - Sumber: [QAC 2:233:24](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A233%3A24%29)
 ## Pertanyaan terbuka
 
 ## Tautan

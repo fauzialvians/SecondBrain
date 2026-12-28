@@ -28,6 +28,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/ويا قوم لا أسألكم - 11-29#Teks ayat|Hud 11:29]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ولا تقربوا مال - 6-152#Teks ayat|Al-An'am 6:152]]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-264#Teks ayat|Al-Baqarah 2:264]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ليس البر أن - 2-177#Teks ayat|Al-Baqarah 2:177]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقال لهم نبيهم - 2-247#Teks ayat|Al-Baqarah 2:247]"
 cssclasses:
   - arabic-note
 ---
@@ -245,6 +247,20 @@ cssclasses:
   - Imbuhan: `هُ` (imbuhan/akhiran terlepas dari identitas canonical)
   - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 2:264:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A264%3A11%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ليس البر أن - 2-177#Teks ayat|Al-Baqarah 2:177]]
+  - Bentuk ayat: `الْمَالَ`
+  - Makna pada ayat: harta
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 2:177:20](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A177%3A20%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقال لهم نبيهم - 2-247#Teks ayat|Al-Baqarah 2:247]]
+  - Bentuk ayat: `الْمَالِ ۚ`
+  - Makna pada ayat: harta/kekayaan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 2:247:25](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A247%3A25%29)
 ## Pertanyaan terbuka
 
 ## Tautan

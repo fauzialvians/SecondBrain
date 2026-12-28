@@ -171,6 +171,16 @@ occurrences:
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/كيف يهدي الله - 3-86#Teks ayat|Ali 'Imran 3:86]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/إلا الذين تابوا - 3-89#Teks ayat|Ali 'Imran 3:89]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين كفروا - 3-90#Teks ayat|Ali 'Imran 3:90]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولئن أتيت الذين - 2-145#Teks ayat|Al-Baqarah 2:145]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين يكتمون - 2-159#Teks ayat|Al-Baqarah 2:159]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن في خلق السماوات - 2-164#Teks ayat|Al-Baqarah 2:164]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-178#Teks ayat|Al-Baqarah 2:178]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فإن زللتم من - 2-209#Teks ayat|Al-Baqarah 2:209]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/سل بني إسرائيل - 2-211#Teks ayat|Al-Baqarah 2:211]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/كان الناس أمة - 2-213#Teks ayat|Al-Baqarah 2:213]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فإن طلقها فلا - 2-230#Teks ayat|Al-Baqarah 2:230]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تر إلى - 2-246#Teks ayat|Al-Baqarah 2:246]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فمن بدله بعد ما - 2-181#Teks ayat|Al-Baqarah 2:181]"
 cssclasses:
   - arabic-note
 ---
@@ -1523,6 +1533,76 @@ cssclasses:
   - Fungsi gramatikal: T – accusative time adverb ; ظرف زمان منصوب
   - Morfologi QAC: `T – accusative time adverb ; ظرف زمان منصوب`
   - Sumber: [QAC 3:90:4](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A90%3A4%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولئن أتيت الذين - 2-145#Teks ayat|Al-Baqarah 2:145]]
+  - Bentuk ayat: `بَعْدِ`
+  - Makna pada ayat: sesudah
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 2:145:24](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A145%3A24%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين يكتمون - 2-159#Teks ayat|Al-Baqarah 2:159]]
+  - Bentuk ayat: `بَعْدِ`
+  - Makna pada ayat: sesudah
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 2:159:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A159%3A10%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إن في خلق السماوات - 2-164#Teks ayat|Al-Baqarah 2:164]]
+  - Bentuk ayat: `بَعْدَ`
+  - Makna pada ayat: sesudah
+  - Fungsi gramatikal: T – accusative time adverb ; ظرف زمان منصوب
+  - Morfologi QAC: `T – accusative time adverb ; ظرف زمان منصوب`
+  - Sumber: [QAC 2:164:27](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A164%3A27%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-178#Teks ayat|Al-Baqarah 2:178]]
+  - Bentuk ayat: `بَعْدَ`
+  - Makna pada ayat: sesudah
+  - Fungsi gramatikal: T – accusative time adverb ; ظرف زمان منصوب
+  - Morfologi QAC: `T – accusative time adverb ; ظرف زمان منصوب`
+  - Sumber: [QAC 2:178:33](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A178%3A33%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فإن زللتم من - 2-209#Teks ayat|Al-Baqarah 2:209]]
+  - Bentuk ayat: `بَعْدِ`
+  - Makna pada ayat: sesudah
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 2:209:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A209%3A4%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/سل بني إسرائيل - 2-211#Teks ayat|Al-Baqarah 2:211]]
+  - Bentuk ayat: `بَعْدِ`
+  - Makna pada ayat: sesudah
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 2:211:14](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A211%3A14%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/كان الناس أمة - 2-213#Teks ayat|Al-Baqarah 2:213]]
+  - Bentuk ayat: `بَعْدِ`
+  - Makna pada ayat: sesudah
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 2:213:27](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A213%3A27%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فإن طلقها فلا - 2-230#Teks ayat|Al-Baqarah 2:230]]
+  - Bentuk ayat: `بَعْدُ`
+  - Makna pada ayat: sesudah
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 2:230:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A230%3A7%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تر إلى - 2-246#Teks ayat|Al-Baqarah 2:246]]
+  - Bentuk ayat: `بَعْدِ`
+  - Makna pada ayat: sesudah
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 2:246:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A246%3A9%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فمن بدله بعد ما - 2-181#Teks ayat|Al-Baqarah 2:181]]
+  - Bentuk ayat: `بَعْدَ مَا`
+  - Makna pada ayat: setelah
+  - Fungsi gramatikal: T – time adverb ; SUB – subordinating conjunction ; ظرف زمان ; حرف مصدري
+  - Morfologi QAC: `T – time adverb ; SUB – subordinating conjunction ; ظرف زمان ; حرف مصدري`
+  - Sumber: [QAC 2:181:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A181%3A3%29)
 ## Pertanyaan terbuka
 
 - Teks ayat 13:37 di Quran.com menulis `بَعْدَمَا` bersambung, sedangkan token katanya `بَعْدَ مَا` memakai spasi. Keduanya disalin apa adanya; perlu dibandingkan dengan mushaf.

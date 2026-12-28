@@ -24,6 +24,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وواعدنا موسى ثلاثين - 7-142#Teks ayat|Al-A'raf 7:142]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ووهبنا له إسحاق - 6-84#Teks ayat|Al-An'am 6:84]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/إنا أوحينا إليك - 4-163#Teks ayat|An-Nisa 4:163]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقال لهم نبيهم - 2-248#Teks ayat|Al-Baqarah 2:248]"
 cssclasses:
   - arabic-note
 ---
@@ -193,6 +194,13 @@ cssclasses:
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – genitive masculine proper noun → Harun ; الواو عاطفة ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
   - Sumber: [QAC 4:163:21](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A163%3A21%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقال لهم نبيهم - 2-248#Teks ayat|Al-Baqarah 2:248]]
+  - Bentuk ayat: `هَارُونَ`
+  - Makna pada ayat: Harun
+  - Fungsi gramatikal: PN – genitive masculine proper noun → Harun ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive masculine proper noun → Harun ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 2:248:20](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A248%3A20%29)
 ## Pertanyaan terbuka
 
 ## Tautan

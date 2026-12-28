@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kamu menemui"
 occurrences:
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ولقد كنتم تمنون - 3-143#Teks ayat|Ali 'Imran 3:143]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وأنفقوا في سبيل - 2-195#Teks ayat|Al-Baqarah 2:195]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,13 @@ cssclasses:
   - Morfologi QAC: `V – 2nd person masculine plural imperfect verb, subjunctive mood ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; فعل مضارع منصوب والواو ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 3:143:8](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A143%3A8%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وأنفقوا في سبيل - 2-195#Teks ayat|Al-Baqarah 2:195]]
+  - Bentuk ayat: `تُلْقُوا`
+  - Makna pada ayat: kamu menjatuhkan
+  - Fungsi gramatikal: V – 2nd person masculine plural (form IV) imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 2nd person masculine plural (form IV) imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:195:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A195%3A6%29)
 ## Pertanyaan terbuka
 
 ## Tautan

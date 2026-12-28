@@ -340,6 +340,12 @@ occurrences:
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/يوم تجد كل - 3-30#Teks ayat|Ali 'Imran 3:30]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/إذ قال الله - 3-55#Teks ayat|Ali 'Imran 3:55]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين يشترون - 3-77#Teks ayat|Ali 'Imran 3:77]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين يكتمون - 2-174#Teks ayat|Al-Baqarah 2:174]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ليس البر أن - 2-177#Teks ayat|Al-Baqarah 2:177]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/زين للذين كفروا - 2-212#Teks ayat|Al-Baqarah 2:212]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/والمطلقات يتربصن بأنفسهن - 2-228#Teks ayat|Al-Baqarah 2:228]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا طلقتم النساء - 2-232#Teks ayat|Al-Baqarah 2:232]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فلما فصل طالوت - 2-249#Teks ayat|Al-Baqarah 2:249]"
 cssclasses:
   - arabic-note
 ---
@@ -3088,6 +3094,51 @@ cssclasses:
   - Fungsi gramatikal: T – accusative masculine time adverb → Day of Resurrection ; ظرف زمان منصوب
   - Morfologi QAC: `T – accusative masculine time adverb → Day of Resurrection ; ظرف زمان منصوب`
   - Sumber: [QAC 3:77:21](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A77%3A21%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين يكتمون - 2-174#Teks ayat|Al-Baqarah 2:174]]
+  - Bentuk ayat: `يَوْمَ`
+  - Makna pada ayat: hari
+  - Fungsi gramatikal: T – accusative masculine time adverb → Day of Resurrection ; ظرف زمان منصوب
+  - Morfologi QAC: `T – accusative masculine time adverb → Day of Resurrection ; ظرف زمان منصوب`
+  - Sumber: [QAC 2:174:23](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A174%3A23%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ليس البر أن - 2-177#Teks ayat|Al-Baqarah 2:177]]
+  - Bentuk ayat: `وَالْيَوْمِ`
+  - Makna pada ayat: dan hari
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun → Last Day ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun → Last Day ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 2:177:14](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A177%3A14%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/زين للذين كفروا - 2-212#Teks ayat|Al-Baqarah 2:212]]
+  - Bentuk ayat: `يَوْمَ`
+  - Makna pada ayat: hari
+  - Fungsi gramatikal: T – accusative masculine time adverb → Day of Resurrection ; ظرف زمان منصوب
+  - Morfologi QAC: `T – accusative masculine time adverb → Day of Resurrection ; ظرف زمان منصوب`
+  - Sumber: [QAC 2:212:13](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A212%3A13%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/والمطلقات يتربصن بأنفسهن - 2-228#Teks ayat|Al-Baqarah 2:228]]
+  - Bentuk ayat: `وَالْيَوْمِ`
+  - Makna pada ayat: dan hari
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun → Last Day ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun → Last Day ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 2:228:20](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A228%3A20%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا طلقتم النساء - 2-232#Teks ayat|Al-Baqarah 2:232]]
+  - Bentuk ayat: `وَالْيَوْمِ`
+  - Makna pada ayat: dan hari
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun → Last Day ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun → Last Day ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 2:232:23](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A232%3A23%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فلما فصل طالوت - 2-249#Teks ayat|Al-Baqarah 2:249]]
+  - Bentuk ayat: `الْيَوْمَ`
+  - Makna pada ayat: hari
+  - Fungsi gramatikal: T – accusative masculine time adverb ; ظرف زمان منصوب
+  - Morfologi QAC: `T – accusative masculine time adverb ; ظرف زمان منصوب`
+  - Sumber: [QAC 2:249:40](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A249%3A40%29)
 ## Pertanyaan terbuka
 
 ## Tautan

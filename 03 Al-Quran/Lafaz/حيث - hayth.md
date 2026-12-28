@@ -26,6 +26,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/يا بني آدم لا - 7-27#Teks ayat|Al-A'raf 7:27]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ودوا لو تكفرون - 4-89#Teks ayat|An-Nisa 4:89]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ستجدون آخرين يريدون - 4-91#Teks ayat|An-Nisa 4:91]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قد نرى تقلب - 2-144#Teks ayat|Al-Baqarah 2:144]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومن حيث خرجت - 2-149#Teks ayat|Al-Baqarah 2:149]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومن حيث خرجت - 2-150#Teks ayat|Al-Baqarah 2:150]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/واقتلوهم حيث ثقفتموهم - 2-191#Teks ayat|Al-Baqarah 2:191]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ثم أفيضوا من - 2-199#Teks ayat|Al-Baqarah 2:199]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ويسألونك عن المحيض - 2-222#Teks ayat|Al-Baqarah 2:222]"
 cssclasses:
   - arabic-note
 ---
@@ -201,6 +207,64 @@ cssclasses:
   - Morfologi QAC: `LOC – location adverb ; ظرف مكان`
   - Sumber: [QAC 4:91:25](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A91%3A25%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قد نرى تقلب - 2-144#Teks ayat|Al-Baqarah 2:144]]
+  - Bentuk ayat: `وَحَيْثُ`
+  - Makna pada ayat: dan dimana
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional particle ; الواو استئنافية ; حرف شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional particle ; الواو استئنافية ; حرف شرط`
+  - Sumber: [QAC 2:144:15](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A144%3A15%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومن حيث خرجت - 2-149#Teks ayat|Al-Baqarah 2:149]]
+  - Bentuk ayat: `حَيْثُ`
+  - Makna pada ayat: mana saja
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 2:149:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A149%3A2%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومن حيث خرجت - 2-150#Teks ayat|Al-Baqarah 2:150]]
+  - Bentuk ayat: `حَيْثُ`
+  - Makna pada ayat: mana saja
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 2:150:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A150%3A2%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومن حيث خرجت - 2-150#Teks ayat|Al-Baqarah 2:150]]
+  - Bentuk ayat: `وَحَيْثُ`
+  - Makna pada ayat: dan dimana
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional particle ; الواو استئنافية ; حرف شرط
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional particle ; الواو استئنافية ; حرف شرط`
+  - Sumber: [QAC 2:150:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A150%3A9%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/واقتلوهم حيث ثقفتموهم - 2-191#Teks ayat|Al-Baqarah 2:191]]
+  - Bentuk ayat: `حَيْثُ`
+  - Makna pada ayat: dimana saja
+  - Fungsi gramatikal: LOC – location adverb ; ظرف مكان
+  - Morfologi QAC: `LOC – location adverb ; ظرف مكان`
+  - Sumber: [QAC 2:191:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A191%3A2%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/واقتلوهم حيث ثقفتموهم - 2-191#Teks ayat|Al-Baqarah 2:191]]
+  - Bentuk ayat: `حَيْثُ`
+  - Makna pada ayat: mana saja
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 2:191:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A191%3A6%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ثم أفيضوا من - 2-199#Teks ayat|Al-Baqarah 2:199]]
+  - Bentuk ayat: `حَيْثُ`
+  - Makna pada ayat: tempat
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 2:199:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A199%3A4%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ويسألونك عن المحيض - 2-222#Teks ayat|Al-Baqarah 2:222]]
+  - Bentuk ayat: `حَيْثُ`
+  - Makna pada ayat: sekira/sebagaimana
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 2:222:19](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A222%3A19%29)
 ## Pertanyaan terbuka
 
 

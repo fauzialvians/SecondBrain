@@ -11,6 +11,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/التائبون العابدون الحامدون - 9-112#Teks ayat|At-Tawbah 9:112]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/تلك حدود الله - 4-13#Teks ayat|An-Nisa 4:13]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن يعص الله - 4-14#Teks ayat|An-Nisa 4:14]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أحل لكم ليلة - 2-187#Teks ayat|Al-Baqarah 2:187]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الطلاق مرتان فإمساك - 2-229#Teks ayat|Al-Baqarah 2:229]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فإن طلقها فلا - 2-230#Teks ayat|Al-Baqarah 2:230]"
 cssclasses:
   - arabic-note
 ---
@@ -91,6 +94,55 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 4:14:6](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A14%3A6%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أحل لكم ليلة - 2-187#Teks ayat|Al-Baqarah 2:187]]
+  - Bentuk ayat: `حُدُودُ`
+  - Makna pada ayat: batas-batas (hukum)
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 2:187:55](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A187%3A55%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الطلاق مرتان فإمساك - 2-229#Teks ayat|Al-Baqarah 2:229]]
+  - Bentuk ayat: `حُدُودَ`
+  - Makna pada ayat: hukum-hukum
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 2:229:21](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A229%3A21%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الطلاق مرتان فإمساك - 2-229#Teks ayat|Al-Baqarah 2:229]]
+  - Bentuk ayat: `حُدُودَ`
+  - Makna pada ayat: hukum-hukum
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 2:229:27](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A229%3A27%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الطلاق مرتان فإمساك - 2-229#Teks ayat|Al-Baqarah 2:229]]
+  - Bentuk ayat: `حُدُودُ`
+  - Makna pada ayat: hukum-hukum
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 2:229:36](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A229%3A36%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الطلاق مرتان فإمساك - 2-229#Teks ayat|Al-Baqarah 2:229]]
+  - Bentuk ayat: `حُدُودَ`
+  - Makna pada ayat: hukum-hukum
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 2:229:42](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A229%3A42%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فإن طلقها فلا - 2-230#Teks ayat|Al-Baqarah 2:230]]
+  - Bentuk ayat: `حُدُودَ`
+  - Makna pada ayat: hukum-hukum
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 2:230:23](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A230%3A23%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فإن طلقها فلا - 2-230#Teks ayat|Al-Baqarah 2:230]]
+  - Bentuk ayat: `حُدُودُ`
+  - Makna pada ayat: hukum-hukum
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 2:230:26](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A230%3A26%29)
 ## Pertanyaan terbuka
 
 

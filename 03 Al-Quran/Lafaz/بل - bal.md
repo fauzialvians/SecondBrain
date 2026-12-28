@@ -120,6 +120,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ولا تحسبن الذين - 3-169#Teks ayat|Ali 'Imran 3:169]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ولا يحسبن الذين - 3-180#Teks ayat|Ali 'Imran 3:180]]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/أو كالذي مر - 2-259#Teks ayat|Al-Baqarah 2:259]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولا تقولوا لمن - 2-154#Teks ayat|Al-Baqarah 2:154]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا قيل لهم - 2-170#Teks ayat|Al-Baqarah 2:170]"
 cssclasses:
   - arabic-note
 ---
@@ -996,6 +998,20 @@ cssclasses:
   - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
   - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
   - Sumber: [QAC 2:259:33](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A259%3A33%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولا تقولوا لمن - 2-154#Teks ayat|Al-Baqarah 2:154]]
+  - Bentuk ayat: `بَلْ`
+  - Makna pada ayat: bahkan/tetapi
+  - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
+  - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
+  - Sumber: [QAC 2:154:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A154%3A9%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا قيل لهم - 2-170#Teks ayat|Al-Baqarah 2:170]]
+  - Bentuk ayat: `بَلْ`
+  - Makna pada ayat: tidak/bahkan
+  - Fungsi gramatikal: RET – retraction particle ; حرف اضراب
+  - Morfologi QAC: `RET – retraction particle ; حرف اضراب`
+  - Sumber: [QAC 2:170:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A170%3A9%29)
 ## Pertanyaan terbuka
 
 ## Tautan

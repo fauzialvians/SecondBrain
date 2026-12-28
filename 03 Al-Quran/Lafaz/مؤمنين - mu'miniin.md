@@ -140,6 +140,8 @@ occurrences:
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/لا يتخذ المؤمنون - 3-28#Teks ayat|Ali 'Imran 3:28]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/ورسولا إلى بني - 3-49#Teks ayat|Ali 'Imran 3:49]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن أولى الناس - 3-68#Teks ayat|Ali 'Imran 3:68]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/نساؤكم حرث لكم - 2-223#Teks ayat|Al-Baqarah 2:223]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقال لهم نبيهم - 2-248#Teks ayat|Al-Baqarah 2:248]"
 cssclasses:
   - arabic-note
 ---
@@ -1240,6 +1242,20 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine plural (form IV) active participle ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine plural (form IV) active participle ; اسم مجرور`
   - Sumber: [QAC 3:68:13](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A68%3A13%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/نساؤكم حرث لكم - 2-223#Teks ayat|Al-Baqarah 2:223]]
+  - Bentuk ayat: `الْمُؤْمِنِينَ`
+  - Makna pada ayat: orang-orang yang beriman
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
+  - Sumber: [QAC 2:223:16](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A223%3A16%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقال لهم نبيهم - 2-248#Teks ayat|Al-Baqarah 2:248]]
+  - Bentuk ayat: `مُّؤْمِنِينَ`
+  - Makna pada ayat: orang-orang yang beriman
+  - Fungsi gramatikal: N – accusative masculine plural (form IV) active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural (form IV) active participle ; اسم منصوب`
+  - Sumber: [QAC 2:248:30](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A248%3A30%29)
 ## Pertanyaan terbuka
 
 ## Tautan

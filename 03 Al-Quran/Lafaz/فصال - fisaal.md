@@ -7,6 +7,7 @@ meaning: "penyapihan"
 occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ووصينا الإنسان بوالديه - 46-15#Teks ayat|Al-Ahqaf 46:15]]"
   - "[[03 Al-Quran/Ayat/031 Luqman/ووصينا الإنسان بوالديه - 31-14#Teks ayat|Luqman 31:14]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/والوالدات يرضعن أولادهن - 2-233#Teks ayat|Al-Baqarah 2:233]"
 cssclasses:
   - arabic-note
 ---
@@ -52,6 +53,13 @@ cssclasses:
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; الواو عاطفة ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 31:14:9](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A14%3A9%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/والوالدات يرضعن أولادهن - 2-233#Teks ayat|Al-Baqarah 2:233]]
+  - Bentuk ayat: `فِصَالًا`
+  - Makna pada ayat: menyapih
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 2:233:36](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A233%3A36%29)
 ## Pertanyaan terbuka
 
 ## Tautan

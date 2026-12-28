@@ -47,6 +47,7 @@ occurrences:
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-282#Teks ayat|Al-Baqarah 2:282]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/قل أؤنبئكم بخير - 3-15#Teks ayat|Ali 'Imran 3:15]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/وإذ أخذ الله - 3-81#Teks ayat|Ali 'Imran 3:81]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا طلقتم النساء - 2-232#Teks ayat|Al-Baqarah 2:232]"
 cssclasses:
   - arabic-note
 ---
@@ -386,6 +387,13 @@ cssclasses:
   - Fungsi gramatikal: DEM – 2nd person masculine plural demonstrative pronoun ; اسم اشارة
   - Morfologi QAC: `DEM – 2nd person masculine plural demonstrative pronoun ; اسم اشارة`
   - Sumber: [QAC 3:81:24](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A81%3A24%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا طلقتم النساء - 2-232#Teks ayat|Al-Baqarah 2:232]]
+  - Bentuk ayat: `ذَٰلِكُمْ`
+  - Makna pada ayat: demikian itu
+  - Fungsi gramatikal: DEM – 2nd person masculine plural demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – 2nd person masculine plural demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 2:232:25](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A232%3A25%29)
 ## Pertanyaan terbuka
 
 

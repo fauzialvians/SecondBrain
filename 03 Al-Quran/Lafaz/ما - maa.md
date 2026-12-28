@@ -14,6 +14,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/فبما نقضهم ميثاقهم - 4-155#Teks ayat|An-Nisa 4:155]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/فبما نقضهم ميثاقهم - 5-13#Teks ayat|Al-Ma'idah 5:13]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/فبما رحمة من - 3-159#Teks ayat|Ali 'Imran 3:159]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قد نرى تقلب - 2-144#Teks ayat|Al-Baqarah 2:144]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولكل وجهة هو - 2-148#Teks ayat|Al-Baqarah 2:148]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومن حيث خرجت - 2-150#Teks ayat|Al-Baqarah 2:150]"
 cssclasses:
   - arabic-note
 ---
@@ -108,6 +111,27 @@ cssclasses:
   - Morfologi QAC: `REM – prefixed resumption particle ; P – prefixed preposition bi ; SUP – supplemental particle ; الفاء استئنافية ; حرف جر ; حرف زائد`
   - Sumber: [QAC 3:159:1](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A159%3A1%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قد نرى تقلب - 2-144#Teks ayat|Al-Baqarah 2:144]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa/saja
+  - Fungsi gramatikal: SUP – supplemental particle ; حرف زائد
+  - Morfologi QAC: `SUP – supplemental particle ; حرف زائد`
+  - Sumber: [QAC 2:144:16](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A144%3A16%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولكل وجهة هو - 2-148#Teks ayat|Al-Baqarah 2:148]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: saja
+  - Fungsi gramatikal: SUP – supplemental particle ; حرف زائد
+  - Morfologi QAC: `SUP – supplemental particle ; حرف زائد`
+  - Sumber: [QAC 2:148:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A148%3A8%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومن حيث خرجت - 2-150#Teks ayat|Al-Baqarah 2:150]]
+  - Bentuk ayat: `مَا`
+  - Makna pada ayat: apa/saja
+  - Fungsi gramatikal: SUP – supplemental particle ; حرف زائد
+  - Morfologi QAC: `SUP – supplemental particle ; حرف زائد`
+  - Sumber: [QAC 2:150:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A150%3A10%29)
 ## Pertanyaan terbuka
 
 ## Tautan

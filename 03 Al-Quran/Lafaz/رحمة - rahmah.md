@@ -111,6 +111,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ولئن قتلتم في - 3-157#Teks ayat|Ali 'Imran 3:157]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/فبما رحمة من - 3-159#Teks ayat|Ali 'Imran 3:159]]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/ربنا لا تزغ - 3-8#Teks ayat|Ali 'Imran 3:8]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أولئك عليهم صلوات - 2-157#Teks ayat|Al-Baqarah 2:157]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-178#Teks ayat|Al-Baqarah 2:178]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين آمنوا - 2-218#Teks ayat|Al-Baqarah 2:218]"
 cssclasses:
   - arabic-note
 ---
@@ -1053,6 +1056,29 @@ cssclasses:
   - Fungsi gramatikal: N – accusative feminine indefinite noun ; اسم منصوب
   - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 3:8:12](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A8%3A12%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أولئك عليهم صلوات - 2-157#Teks ayat|Al-Baqarah 2:157]]
+  - Bentuk ayat: `وَرَحْمَةٌ ۖ`
+  - Makna pada ayat: dan rahmat
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative feminine indefinite noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative feminine indefinite noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 2:157:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A157%3A6%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-178#Teks ayat|Al-Baqarah 2:178]]
+  - Bentuk ayat: `وَرَحْمَةٌ ۗ`
+  - Makna pada ayat: dan rahmat
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative feminine indefinite noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative feminine indefinite noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 2:178:30](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A178%3A30%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين آمنوا - 2-218#Teks ayat|Al-Baqarah 2:218]]
+  - Bentuk ayat: `رَحْمَتَ`
+  - Makna pada ayat: rahmat
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 2:218:12](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A218%3A12%29)
 ## Pertanyaan terbuka
 
 ## Tautan

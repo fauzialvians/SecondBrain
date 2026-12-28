@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ومن الإبل اثنين - 6-144#Teks ayat|Al-An'am 6:144]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الناس اتقوا - 4-1#Teks ayat|An-Nisa 4:1]]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/هو الذي يصوركم - 3-6#Teks ayat|Ali 'Imran 3:6]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/والمطلقات يتربصن بأنفسهن - 2-228#Teks ayat|Al-Baqarah 2:228]"
 cssclasses:
   - arabic-note
 ---
@@ -131,6 +132,14 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
   - Sumber: [QAC 3:6:5](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A6%3A5%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/والمطلقات يتربصن بأنفسهن - 2-228#Teks ayat|Al-Baqarah 2:228]]
+  - Bentuk ayat: `أَرْحَامِهِنَّ`
+  - Makna pada ayat: rahim mereka
+  - Fungsi gramatikal: N – genitive masculine plural noun ; PRON – 3rd person feminine plural possessive pronoun ; اسم مجرور و«هن» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِنَّ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – genitive masculine plural noun ; PRON – 3rd person feminine plural possessive pronoun ; اسم مجرور و«هن» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:228:15](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A228%3A15%29)
 ## Pertanyaan terbuka
 
 ## Tautan

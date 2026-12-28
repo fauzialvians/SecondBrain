@@ -24,6 +24,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وكم من قرية - 7-4#Teks ayat|Al-A'raf 7:4]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ألم يروا كم - 6-6#Teks ayat|Al-An'am 6:6]]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/أو كالذي مر - 2-259#Teks ayat|Al-Baqarah 2:259]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/سل بني إسرائيل - 2-211#Teks ayat|Al-Baqarah 2:211]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فلما فصل طالوت - 2-249#Teks ayat|Al-Baqarah 2:249]"
 cssclasses:
   - arabic-note
 ---
@@ -194,6 +196,20 @@ cssclasses:
   - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
   - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
   - Sumber: [QAC 2:259:24](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A259%3A24%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/سل بني إسرائيل - 2-211#Teks ayat|Al-Baqarah 2:211]]
+  - Bentuk ayat: `كَمْ`
+  - Makna pada ayat: berapa banyak
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 2:211:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A211%3A4%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فلما فصل طالوت - 2-249#Teks ayat|Al-Baqarah 2:249]]
+  - Bentuk ayat: `كَم`
+  - Makna pada ayat: berapa banyak
+  - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
+  - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
+  - Sumber: [QAC 2:249:49](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A249%3A49%29)
 ## Pertanyaan terbuka
 
 ## Tautan

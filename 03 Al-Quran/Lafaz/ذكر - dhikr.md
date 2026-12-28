@@ -75,6 +75,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/أوعجبتم أن جاءكم - 7-69#Teks ayat|Al-A'raf 7:69]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إنما يريد الشيطان - 5-91#Teks ayat|Al-Ma'idah 5:91]]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/ذلك نتلوه عليك - 3-58#Teks ayat|Ali 'Imran 3:58]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فإذا قضيتم مناسككم - 2-200#Teks ayat|Al-Baqarah 2:200]"
 cssclasses:
   - arabic-note
 ---
@@ -696,6 +697,21 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine verbal noun ; الواو عاطفة ; اسم مجرور`
   - Sumber: [QAC 3:58:6](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A58%3A6%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فإذا قضيتم مناسككم - 2-200#Teks ayat|Al-Baqarah 2:200]]
+  - Bentuk ayat: `كَذِكْرِكُمْ`
+  - Makna pada ayat: sebagaimana kamu menyebut
+  - Fungsi gramatikal: P – prefixed preposition ka ; N – genitive masculine verbal noun ; PRON – 2nd person masculine plural possessive pronoun ; جار ومجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (huruf jar prefiks), `كُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – prefixed preposition ka ; N – genitive masculine verbal noun ; PRON – 2nd person masculine plural possessive pronoun ; جار ومجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:200:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A200%3A6%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فإذا قضيتم مناسككم - 2-200#Teks ayat|Al-Baqarah 2:200]]
+  - Bentuk ayat: `ذِكْرًا ۗ`
+  - Makna pada ayat: berdzikir
+  - Fungsi gramatikal: N – accusative masculine indefinite verbal noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine indefinite verbal noun ; اسم منصوب`
+  - Sumber: [QAC 2:200:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A200%3A10%29)
 ## Pertanyaan terbuka
 
 ## Tautan

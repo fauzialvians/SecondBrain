@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/اليوم أحل لكم - 5-5#Teks ayat|Al-Ma'idah 5:5]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/والمحصنات من النساء - 4-24#Teks ayat|An-Nisa 4:24]]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/ومصدقا لما بين - 3-50#Teks ayat|Ali 'Imran 3:50]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أحل لكم ليلة - 2-187#Teks ayat|Al-Baqarah 2:187]"
 cssclasses:
   - arabic-note
 ---
@@ -82,6 +83,13 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `لِ` (imbuhan prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRP – prefixed particle of purpose lām ; V – 1st person singular (form IV) imperfect verb, subjunctive mood ; الواو عاطفة ; اللام لام التعليل ; فعل مضارع منصوب`
   - Sumber: [QAC 3:50:7](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A50%3A7%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أحل لكم ليلة - 2-187#Teks ayat|Al-Baqarah 2:187]]
+  - Bentuk ayat: `أُحِلَّ`
+  - Makna pada ayat: dihalalkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) passive perfect verb ; فعل ماض مبني للمجهول
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) passive perfect verb ; فعل ماض مبني للمجهول`
+  - Sumber: [QAC 2:187:1](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A187%3A1%29)
 ## Pertanyaan terbuka
 
 ## Tautan

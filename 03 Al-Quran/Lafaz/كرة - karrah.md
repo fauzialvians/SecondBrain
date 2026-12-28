@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/أو تقول حين - 39-58#Teks ayat|Az-Zumar 39:58]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/فلو أن لنا - 26-102#Teks ayat|Ash-Shu'ara 26:102]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/ثم رددنا لكم - 17-6#Teks ayat|Al-Isra 17:6]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقال الذين اتبعوا - 2-167#Teks ayat|Al-Baqarah 2:167]"
 cssclasses:
   - arabic-note
 ---
@@ -69,6 +70,13 @@ cssclasses:
   - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
   - Sumber: [QAC 17:6:4](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A6%3A4%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقال الذين اتبعوا - 2-167#Teks ayat|Al-Baqarah 2:167]]
+  - Bentuk ayat: `كَرَّةً`
+  - Makna pada ayat: kembali lagi
+  - Fungsi gramatikal: N – accusative feminine indefinite noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 2:167:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A167%3A7%29)
 ## Pertanyaan terbuka
 
 ## Tautan

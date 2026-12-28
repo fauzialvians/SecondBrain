@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/إن المسلمين والمسلمات - 33-35#Teks ayat|Al-Ahzab 33:35]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/وله من في - 30-26#Teks ayat|Ar-Rum 30:26]]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/الصابرين والصادقين والقانتين - 3-17#Teks ayat|Ali 'Imran 3:17]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/حافظوا على الصلوات - 2-238#Teks ayat|Al-Baqarah 2:238]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +69,13 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine plural active participle ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 3:17:3](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A17%3A3%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/حافظوا على الصلوات - 2-238#Teks ayat|Al-Baqarah 2:238]]
+  - Bentuk ayat: `قَانِتِينَ`
+  - Makna pada ayat: dengan tunduk
+  - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 2:238:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A238%3A8%29)
 ## Pertanyaan terbuka
 
 

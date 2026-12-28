@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "sanggup"
 occurrences:
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/لا يكلف الله - 2-286#Teks ayat|Al-Baqarah 2:286]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فلما فصل طالوت - 2-249#Teks ayat|Al-Baqarah 2:249]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
   - Sumber: [QAC 2:286:36](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A286%3A36%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فلما فصل طالوت - 2-249#Teks ayat|Al-Baqarah 2:249]]
+  - Bentuk ayat: `طَاقَةَ`
+  - Makna pada ayat: kuat/sanggup
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 2:249:38](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A249%3A38%29)
 ## Pertanyaan terbuka
 
 ## Tautan

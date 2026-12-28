@@ -28,6 +28,18 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/وإذا حضر القسمة - 4-8#Teks ayat|An-Nisa 4:8]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-19#Teks ayat|An-Nisa 4:19]]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/قول معروف ومغفرة - 2-263#Teks ayat|Al-Baqarah 2:263]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-178#Teks ayat|Al-Baqarah 2:178]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/كتب عليكم إذا - 2-180#Teks ayat|Al-Baqarah 2:180]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/والمطلقات يتربصن بأنفسهن - 2-228#Teks ayat|Al-Baqarah 2:228]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الطلاق مرتان فإمساك - 2-229#Teks ayat|Al-Baqarah 2:229]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا طلقتم النساء - 2-231#Teks ayat|Al-Baqarah 2:231]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا طلقتم النساء - 2-232#Teks ayat|Al-Baqarah 2:232]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/والوالدات يرضعن أولادهن - 2-233#Teks ayat|Al-Baqarah 2:233]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/والذين يتوفون منكم - 2-234#Teks ayat|Al-Baqarah 2:234]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولا جناح عليكم - 2-235#Teks ayat|Al-Baqarah 2:235]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/لا جناح عليكم - 2-236#Teks ayat|Al-Baqarah 2:236]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/والذين يتوفون منكم - 2-240#Teks ayat|Al-Baqarah 2:240]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وللمطلقات متاع بالمعروف - 2-241#Teks ayat|Al-Baqarah 2:241]"
 cssclasses:
   - arabic-note
 ---
@@ -250,6 +262,116 @@ cssclasses:
   - Fungsi gramatikal: ADJ – nominative masculine indefinite passive participle ; صفة مرفوعة
   - Morfologi QAC: `ADJ – nominative masculine indefinite passive participle ; صفة مرفوعة`
   - Sumber: [QAC 2:263:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A263%3A2%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-178#Teks ayat|Al-Baqarah 2:178]]
+  - Bentuk ayat: `بِالْمَعْرُوفِ`
+  - Makna pada ayat: dengan cara yang baik
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine passive participle ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine passive participle ; جار ومجرور`
+  - Sumber: [QAC 2:178:22](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A178%3A22%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/كتب عليكم إذا - 2-180#Teks ayat|Al-Baqarah 2:180]]
+  - Bentuk ayat: `بِالْمَعْرُوفِ ۖ`
+  - Makna pada ayat: dengan cara yang baik
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine passive participle ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine passive participle ; جار ومجرور`
+  - Sumber: [QAC 2:180:13](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A180%3A13%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/والمطلقات يتربصن بأنفسهن - 2-228#Teks ayat|Al-Baqarah 2:228]]
+  - Bentuk ayat: `بِالْمَعْرُوفِ ۚ`
+  - Makna pada ayat: dengan cara yang baik
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine passive participle ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine passive participle ; جار ومجرور`
+  - Sumber: [QAC 2:228:34](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A228%3A34%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الطلاق مرتان فإمساك - 2-229#Teks ayat|Al-Baqarah 2:229]]
+  - Bentuk ayat: `بِمَعْرُوفٍ`
+  - Makna pada ayat: dengan cara yang patut
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine indefinite passive participle ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine indefinite passive participle ; جار ومجرور`
+  - Sumber: [QAC 2:229:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A229%3A4%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا طلقتم النساء - 2-231#Teks ayat|Al-Baqarah 2:231]]
+  - Bentuk ayat: `بِمَعْرُوفٍ`
+  - Makna pada ayat: dengan cara yang baik
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine indefinite passive participle ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine indefinite passive participle ; جار ومجرور`
+  - Sumber: [QAC 2:231:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A231%3A7%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا طلقتم النساء - 2-231#Teks ayat|Al-Baqarah 2:231]]
+  - Bentuk ayat: `بِمَعْرُوفٍ ۚ`
+  - Makna pada ayat: dengan cara yang baik
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine indefinite passive participle ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine indefinite passive participle ; جار ومجرور`
+  - Sumber: [QAC 2:231:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A231%3A10%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا طلقتم النساء - 2-232#Teks ayat|Al-Baqarah 2:232]]
+  - Bentuk ayat: `بِالْمَعْرُوفِ ۗ`
+  - Makna pada ayat: dengan cara yang baik
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine passive participle ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine passive participle ; جار ومجرور`
+  - Sumber: [QAC 2:232:14](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A232%3A14%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/والوالدات يرضعن أولادهن - 2-233#Teks ayat|Al-Baqarah 2:233]]
+  - Bentuk ayat: `بِالْمَعْرُوفِ ۚ`
+  - Makna pada ayat: dengan cara yang baik
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine passive participle ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine passive participle ; جار ومجرور`
+  - Sumber: [QAC 2:233:16](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A233%3A16%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/والوالدات يرضعن أولادهن - 2-233#Teks ayat|Al-Baqarah 2:233]]
+  - Bentuk ayat: `بِالْمَعْرُوفِ ۗ`
+  - Makna pada ayat: dengan patut
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine passive participle ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine passive participle ; جار ومجرور`
+  - Sumber: [QAC 2:233:56](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A233%3A56%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/والذين يتوفون منكم - 2-234#Teks ayat|Al-Baqarah 2:234]]
+  - Bentuk ayat: `بِالْمَعْرُوفِ ۗ`
+  - Makna pada ayat: menurut yang patut
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine passive participle ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine passive participle ; جار ومجرور`
+  - Sumber: [QAC 2:234:21](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A234%3A21%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولا جناح عليكم - 2-235#Teks ayat|Al-Baqarah 2:235]]
+  - Bentuk ayat: `مَّعْرُوفًا ۚ`
+  - Makna pada ayat: yang baik
+  - Fungsi gramatikal: ADJ – accusative masculine indefinite passive participle ; صفة منصوبة
+  - Morfologi QAC: `ADJ – accusative masculine indefinite passive participle ; صفة منصوبة`
+  - Sumber: [QAC 2:235:26](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A235%3A26%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/لا جناح عليكم - 2-236#Teks ayat|Al-Baqarah 2:236]]
+  - Bentuk ayat: `بِالْمَعْرُوفِ ۖ`
+  - Makna pada ayat: dengan yang baik
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine passive participle ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine passive participle ; جار ومجرور`
+  - Sumber: [QAC 2:236:22](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A236%3A22%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/والذين يتوفون منكم - 2-240#Teks ayat|Al-Baqarah 2:240]]
+  - Bentuk ayat: `مَّعْرُوفٍ ۗ`
+  - Makna pada ayat: yang patut
+  - Fungsi gramatikal: N – genitive masculine indefinite passive participle ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine indefinite passive participle ; اسم مجرور`
+  - Sumber: [QAC 2:240:24](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A240%3A24%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وللمطلقات متاع بالمعروف - 2-241#Teks ayat|Al-Baqarah 2:241]]
+  - Bentuk ayat: `بِالْمَعْرُوفِ ۖ`
+  - Makna pada ayat: dengan yang patut
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine passive participle ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine passive participle ; جار ومجرور`
+  - Sumber: [QAC 2:241:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A241%3A3%29)
 ## Pertanyaan terbuka
 
 

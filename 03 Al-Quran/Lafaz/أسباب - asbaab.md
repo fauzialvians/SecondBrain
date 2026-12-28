@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/وقال فرعون يا هامان - 40-36#Teks ayat|Ghafir 40:36]]"
   - "[[03 Al-Quran/Ayat/040 Ghafir/أسباب السماوات فأطلع - 40-37#Teks ayat|Ghafir 40:37]]"
   - "[[03 Al-Quran/Ayat/038 Sad/أم لهم ملك - 38-10#Teks ayat|Sad 38:10]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إذ تبرأ الذين - 2-166#Teks ayat|Al-Baqarah 2:166]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,13 @@ cssclasses:
   - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
   - Sumber: [QAC 38:10:10](https://corpus.quran.com/wordmorphology.jsp?location=%2838%3A10%3A10%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إذ تبرأ الذين - 2-166#Teks ayat|Al-Baqarah 2:166]]
+  - Bentuk ayat: `الْأَسْبَابُ`
+  - Makna pada ayat: sebab-sebab/hubungan
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 2:166:12](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A166%3A12%29)
 ## Pertanyaan terbuka
 
 ## Tautan

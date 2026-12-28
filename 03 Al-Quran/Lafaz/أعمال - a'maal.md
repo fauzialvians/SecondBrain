@@ -40,6 +40,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/والذين كذبوا بآياتنا - 7-147#Teks ayat|Al-A'raf 7:147]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ويقول الذين آمنوا - 5-53#Teks ayat|Al-Ma'idah 5:53]]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/أولئك الذين حبطت - 3-22#Teks ayat|Ali 'Imran 3:22]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقال الذين اتبعوا - 2-167#Teks ayat|Al-Baqarah 2:167]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يسألونك عن الشهر - 2-217#Teks ayat|Al-Baqarah 2:217]"
 cssclasses:
   - arabic-note
 ---
@@ -398,6 +400,22 @@ cssclasses:
   - Imbuhan: `هُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
   - Morfologi QAC: `N – nominative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 3:22:4](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A22%3A4%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقال الذين اتبعوا - 2-167#Teks ayat|Al-Baqarah 2:167]]
+  - Bentuk ayat: `أَعْمَالَهُمْ`
+  - Makna pada ayat: amal perbuatan mereka
+  - Fungsi gramatikal: N – accusative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:167:16](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A167%3A16%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يسألونك عن الشهر - 2-217#Teks ayat|Al-Baqarah 2:217]]
+  - Bentuk ayat: `أَعْمَالُهُمْ`
+  - Makna pada ayat: amal mereka
+  - Fungsi gramatikal: N – nominative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – nominative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:217:48](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A217%3A48%29)
 ## Pertanyaan terbuka
 
 ## Tautan

@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/055 Ar-Rahman/ولمن خاف مقام - 55-46#Teks ayat|Ar-Rahman 55:46]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/ولنسكننكم الأرض من - 14-14#Teks ayat|Ibrahim 14:14]]"
   - "[[03 Al-Quran/Ayat/011 Hud/إن في ذلك - 11-103#Teks ayat|Hud 11:103]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فمن خاف من - 2-182#Teks ayat|Al-Baqarah 2:182]"
 cssclasses:
   - arabic-note
 ---
@@ -73,6 +74,13 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 11:103:6](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A103%3A6%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فمن خاف من - 2-182#Teks ayat|Al-Baqarah 2:182]]
+  - Bentuk ayat: `خَافَ`
+  - Makna pada ayat: khawatir
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 2:182:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A182%3A2%29)
 ## Pertanyaan terbuka
 
 ## Tautan

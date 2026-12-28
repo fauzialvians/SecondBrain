@@ -7,6 +7,7 @@ meaning: "tahanlah"
 occurrences:
   - "[[03 Al-Quran/Ayat/065 At-Talaq/فإذا بلغن أجلهن - 65-2#Teks ayat|At-Talaq 65:2]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/واللاتي يأتين الفاحشة - 4-15#Teks ayat|An-Nisa 4:15]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا طلقتم النساء - 2-231#Teks ayat|Al-Baqarah 2:231]"
 cssclasses:
   - arabic-note
 ---
@@ -53,6 +54,14 @@ cssclasses:
   - Morfologi QAC: `RSLT – prefixed result particle ; V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; PRON – 3rd person feminine plural object pronoun ; الفاء واقعة في جواب الشرط ; فعل أمر والواو ضمير متصل في محل رفع فاعل و«هن» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 4:15:12](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A15%3A12%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا طلقتم النساء - 2-231#Teks ayat|Al-Baqarah 2:231]]
+  - Bentuk ayat: `فَأَمْسِكُوهُنَّ`
+  - Makna pada ayat: maka tahanlah/rujuklah mereka
+  - Fungsi gramatikal: RSLT – prefixed result particle ; V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; PRON – 3rd person feminine plural object pronoun ; الفاء واقعة في جواب الشرط ; فعل أمر والواو ضمير متصل في محل رفع فاعل و«هن» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (partikel fa prefiks), `هُنَّ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `RSLT – prefixed result particle ; V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; PRON – 3rd person feminine plural object pronoun ; الفاء واقعة في جواب الشرط ; فعل أمر والواو ضمير متصل في محل رفع فاعل و«هن» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 2:231:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A231%3A6%29)
 ## Pertanyaan terbuka
 
 ## Tautan

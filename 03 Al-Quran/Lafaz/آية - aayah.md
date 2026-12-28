@@ -79,6 +79,9 @@ occurrences:
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/قال رب اجعل - 3-41#Teks ayat|Ali 'Imran 3:41]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/ورسولا إلى بني - 3-49#Teks ayat|Ali 'Imran 3:49]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/ومصدقا لما بين - 3-50#Teks ayat|Ali 'Imran 3:50]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولئن أتيت الذين - 2-145#Teks ayat|Al-Baqarah 2:145]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/سل بني إسرائيل - 2-211#Teks ayat|Al-Baqarah 2:211]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقال لهم نبيهم - 2-248#Teks ayat|Al-Baqarah 2:248]"
 cssclasses:
   - arabic-note
 ---
@@ -775,6 +778,35 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine singular indefinite noun ; جار ومجرور`
   - Sumber: [QAC 3:50:14](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A50%3A14%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولئن أتيت الذين - 2-145#Teks ayat|Al-Baqarah 2:145]]
+  - Bentuk ayat: `آيَةٍ`
+  - Makna pada ayat: ayat/keterangan
+  - Fungsi gramatikal: N – genitive feminine singular indefinite noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive feminine singular indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 2:145:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A145%3A7%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/سل بني إسرائيل - 2-211#Teks ayat|Al-Baqarah 2:211]]
+  - Bentuk ayat: `آيَةٍ`
+  - Makna pada ayat: ayat/tanda-tanda
+  - Fungsi gramatikal: N – genitive feminine singular indefinite noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive feminine singular indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 2:211:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A211%3A7%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقال لهم نبيهم - 2-248#Teks ayat|Al-Baqarah 2:248]]
+  - Bentuk ayat: `آيَةَ`
+  - Makna pada ayat: tanda-tanda
+  - Fungsi gramatikal: N – accusative feminine singular noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine singular noun ; اسم منصوب`
+  - Sumber: [QAC 2:248:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A248%3A5%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقال لهم نبيهم - 2-248#Teks ayat|Al-Baqarah 2:248]]
+  - Bentuk ayat: `لَآيَةً`
+  - Makna pada ayat: terdapat tanda-tanda
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – accusative feminine singular indefinite noun ; اللام لام التوكيد ; اسم منصوب
+  - Imbuhan: `لَ` (huruf taqlīd prefiks)
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – accusative feminine singular indefinite noun ; اللام لام التوكيد ; اسم منصوب`
+  - Sumber: [QAC 2:248:26](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A248%3A26%29)
 ## Pertanyaan terbuka
 
 ## Tautan

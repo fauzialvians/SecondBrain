@@ -47,6 +47,14 @@ occurrences:
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/زين للناس حب - 3-14#Teks ayat|Ali 'Imran 3:14]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/وإذ قالت الملائكة - 3-42#Teks ayat|Ali 'Imran 3:42]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/فمن حاجك فيه - 3-61#Teks ayat|Ali 'Imran 3:61]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أحل لكم ليلة - 2-187#Teks ayat|Al-Baqarah 2:187]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ويسألونك عن المحيض - 2-222#Teks ayat|Al-Baqarah 2:222]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/نساؤكم حرث لكم - 2-223#Teks ayat|Al-Baqarah 2:223]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/للذين يؤلون من - 2-226#Teks ayat|Al-Baqarah 2:226]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا طلقتم النساء - 2-231#Teks ayat|Al-Baqarah 2:231]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا طلقتم النساء - 2-232#Teks ayat|Al-Baqarah 2:232]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولا جناح عليكم - 2-235#Teks ayat|Al-Baqarah 2:235]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/لا جناح عليكم - 2-236#Teks ayat|Al-Baqarah 2:236]"
 cssclasses:
   - arabic-note
 ---
@@ -473,6 +481,65 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `كُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative feminine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; الواو عاطفة ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 3:61:16](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A61%3A16%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أحل لكم ليلة - 2-187#Teks ayat|Al-Baqarah 2:187]]
+  - Bentuk ayat: `نِسَائِكُمْ ۚ`
+  - Makna pada ayat: isteri-isterimu
+  - Fungsi gramatikal: N – genitive feminine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – genitive feminine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:187:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A187%3A7%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ويسألونك عن المحيض - 2-222#Teks ayat|Al-Baqarah 2:222]]
+  - Bentuk ayat: `النِّسَاءَ`
+  - Makna pada ayat: wanita-wanita
+  - Fungsi gramatikal: N – accusative feminine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine plural noun ; اسم منصوب`
+  - Sumber: [QAC 2:222:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A222%3A8%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/نساؤكم حرث لكم - 2-223#Teks ayat|Al-Baqarah 2:223]]
+  - Bentuk ayat: `نِسَاؤُكُمْ`
+  - Makna pada ayat: isteri-isterimu
+  - Fungsi gramatikal: N – nominative feminine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – nominative feminine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:223:1](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A223%3A1%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/للذين يؤلون من - 2-226#Teks ayat|Al-Baqarah 2:226]]
+  - Bentuk ayat: `نِّسَائِهِمْ`
+  - Makna pada ayat: isteri-isteri mereka
+  - Fungsi gramatikal: N – genitive feminine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – genitive feminine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:226:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A226%3A4%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا طلقتم النساء - 2-231#Teks ayat|Al-Baqarah 2:231]]
+  - Bentuk ayat: `النِّسَاءَ`
+  - Makna pada ayat: isteri-isteri
+  - Fungsi gramatikal: N – accusative feminine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine plural noun ; اسم منصوب`
+  - Sumber: [QAC 2:231:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A231%3A3%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا طلقتم النساء - 2-232#Teks ayat|Al-Baqarah 2:232]]
+  - Bentuk ayat: `النِّسَاءَ`
+  - Makna pada ayat: isteri-isteri
+  - Fungsi gramatikal: N – accusative feminine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine plural noun ; اسم منصوب`
+  - Sumber: [QAC 2:232:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A232%3A3%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولا جناح عليكم - 2-235#Teks ayat|Al-Baqarah 2:235]]
+  - Bentuk ayat: `النِّسَاءِ`
+  - Makna pada ayat: wanita-wanita
+  - Fungsi gramatikal: N – genitive feminine plural noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
+  - Sumber: [QAC 2:235:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A235%3A9%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/لا جناح عليكم - 2-236#Teks ayat|Al-Baqarah 2:236]]
+  - Bentuk ayat: `النِّسَاءَ`
+  - Makna pada ayat: isteri-isteri
+  - Fungsi gramatikal: N – accusative feminine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine plural noun ; اسم منصوب`
+  - Sumber: [QAC 2:236:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A236%3A6%29)
 ## Pertanyaan terbuka
 
 

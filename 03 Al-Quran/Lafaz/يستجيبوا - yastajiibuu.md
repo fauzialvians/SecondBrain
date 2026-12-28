@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/للذين استجابوا لربهم - 13-18#Teks ayat|Ar-Ra'd 13:18]]"
   - "[[03 Al-Quran/Ayat/011 Hud/فإلم يستجيبوا لكم - 11-14#Teks ayat|Hud 11:14]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/إن الذين تدعون - 7-194#Teks ayat|Al-A'raf 7:194]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا سألك عبادي - 2-186#Teks ayat|Al-Baqarah 2:186]"
 cssclasses:
   - arabic-note
 ---
@@ -86,6 +87,14 @@ cssclasses:
   - Morfologi QAC: `REM – prefixed resumption particle ; IMPV – prefixed imperative particle lām ; V – 3rd person masculine plural (form X) imperfect verb, jussive mood ; PRON – subject pronoun ; الفاء استئنافية ; اللام لام الامر ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 7:194:10](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A194%3A10%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا سألك عبادي - 2-186#Teks ayat|Al-Baqarah 2:186]]
+  - Bentuk ayat: `فَلْيَسْتَجِيبُوا`
+  - Makna pada ayat: maka hendaklah mereka memenuhi
+  - Fungsi gramatikal: REM – prefixed resumption particle ; IMPV – prefixed imperative particle lām ; V – 3rd person masculine plural (form X) imperfect verb, jussive mood ; PRON – subject pronoun ; الفاء استئنافية ; اللام لام الامر ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `فَ` (partikel fa prefiks), `لْ` (imbuhan prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; IMPV – prefixed imperative particle lām ; V – 3rd person masculine plural (form X) imperfect verb, jussive mood ; PRON – subject pronoun ; الفاء استئنافية ; اللام لام الامر ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:186:12](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A186%3A12%29)
 ## Pertanyaan terbuka
 
 ## Tautan

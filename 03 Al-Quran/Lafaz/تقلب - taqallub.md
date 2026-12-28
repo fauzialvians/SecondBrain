@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وتقلبك في الساجدين - 26-219#Teks ayat|Ash-Shu'ara 26:219]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/أو يأخذهم في - 16-46#Teks ayat|An-Nahl 16:46]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/لا يغرنك تقلب - 3-196#Teks ayat|Ali 'Imran 3:196]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قد نرى تقلب - 2-144#Teks ayat|Al-Baqarah 2:144]"
 cssclasses:
   - arabic-note
 ---
@@ -70,6 +71,13 @@ cssclasses:
   - Morfologi QAC: `N – nominative masculine (form V) verbal noun ; اسم مرفوع`
   - Sumber: [QAC 3:196:3](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A196%3A3%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قد نرى تقلب - 2-144#Teks ayat|Al-Baqarah 2:144]]
+  - Bentuk ayat: `تَقَلُّبَ`
+  - Makna pada ayat: menengadah
+  - Fungsi gramatikal: N – accusative masculine (form V) verbal noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine (form V) verbal noun ; اسم منصوب`
+  - Sumber: [QAC 2:144:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A144%3A3%29)
 ## Pertanyaan terbuka
 
 ## Tautan

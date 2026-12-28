@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/ألم تر أن - 24-43#Teks ayat|An-Nur 24:43]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/هو الذي يريكم - 13-12#Teks ayat|Ar-Ra'd 13:12]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وهو الذي يرسل - 7-57#Teks ayat|Al-A'raf 7:57]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن في خلق السماوات - 2-164#Teks ayat|Al-Baqarah 2:164]"
 cssclasses:
   - arabic-note
 ---
@@ -105,6 +106,14 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine indefinite noun → Cloud ; اسم منصوب`
   - Sumber: [QAC 7:57:12](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A57%3A12%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إن في خلق السماوات - 2-164#Teks ayat|Al-Baqarah 2:164]]
+  - Bentuk ayat: `وَالسَّحَابِ`
+  - Makna pada ayat: dan awan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun → Cloud ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun → Cloud ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 2:164:36](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A164%3A36%29)
 ## Pertanyaan terbuka
 
 

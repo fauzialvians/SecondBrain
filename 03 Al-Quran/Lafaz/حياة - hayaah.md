@@ -72,6 +72,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/مثل ما ينفقون - 3-117#Teks ayat|Ali 'Imran 3:117]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/كل نفس ذائقة - 3-185#Teks ayat|Ali 'Imran 3:185]]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/زين للناس حب - 3-14#Teks ayat|Ali 'Imran 3:14]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولكم في القصاص - 2-179#Teks ayat|Al-Baqarah 2:179]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومن الناس من - 2-204#Teks ayat|Al-Baqarah 2:204]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/زين للذين كفروا - 2-212#Teks ayat|Al-Baqarah 2:212]"
 cssclasses:
   - arabic-note
 ---
@@ -665,6 +668,27 @@ cssclasses:
   - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
   - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
   - Sumber: [QAC 3:14:19](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A14%3A19%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولكم في القصاص - 2-179#Teks ayat|Al-Baqarah 2:179]]
+  - Bentuk ayat: `حَيَاةٌ`
+  - Makna pada ayat: kehidupan
+  - Fungsi gramatikal: N – nominative feminine indefinite noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 2:179:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A179%3A4%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومن الناس من - 2-204#Teks ayat|Al-Baqarah 2:204]]
+  - Bentuk ayat: `الْحَيَاةِ`
+  - Makna pada ayat: kehidupan
+  - Fungsi gramatikal: N – genitive feminine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive feminine noun ; اسم مجرور`
+  - Sumber: [QAC 2:204:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A204%3A7%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/زين للذين كفروا - 2-212#Teks ayat|Al-Baqarah 2:212]]
+  - Bentuk ayat: `الْحَيَاةُ`
+  - Makna pada ayat: kehidupan
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 2:212:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A212%3A4%29)
 ## Pertanyaan terbuka
 
 ## Tautan

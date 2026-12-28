@@ -11,6 +11,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/إنك لا تسمع - 27-80#Teks ayat|An-Naml 27:80]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وجعلنا على قلوبهم - 17-46#Teks ayat|Al-Isra 17:46]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/لو يجدون ملجأ - 9-57#Teks ayat|At-Tawbah 9:57]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قد نرى تقلب - 2-144#Teks ayat|Al-Baqarah 2:144]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومن حيث خرجت - 2-150#Teks ayat|Al-Baqarah 2:150]"
 cssclasses:
   - arabic-note
 ---
@@ -88,6 +90,22 @@ cssclasses:
   - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 3rd person masculine plural (form II) perfect verb ; PRON – subject pronoun ; اللام لام التوكيد ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 9:57:8](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A57%3A8%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قد نرى تقلب - 2-144#Teks ayat|Al-Baqarah 2:144]]
+  - Bentuk ayat: `فَوَلُّوا`
+  - Makna pada ayat: maka palingkanlah
+  - Fungsi gramatikal: RSLT – prefixed result particle ; V – 2nd person masculine plural (form II) imperative verb ; PRON – subject pronoun ; الفاء واقعة في جواب الشرط ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `فَ` (partikel fa prefiks)
+  - Morfologi QAC: `RSLT – prefixed result particle ; V – 2nd person masculine plural (form II) imperative verb ; PRON – subject pronoun ; الفاء واقعة في جواب الشرط ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:144:18](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A144%3A18%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومن حيث خرجت - 2-150#Teks ayat|Al-Baqarah 2:150]]
+  - Bentuk ayat: `فَوَلُّوا`
+  - Makna pada ayat: maka hadapkan
+  - Fungsi gramatikal: RSLT – prefixed result particle ; V – 2nd person masculine plural (form II) imperative verb ; PRON – subject pronoun ; الفاء واقعة في جواب الشرط ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `فَ` (partikel fa prefiks)
+  - Morfologi QAC: `RSLT – prefixed result particle ; V – 2nd person masculine plural (form II) imperative verb ; PRON – subject pronoun ; الفاء واقعة في جواب الشرط ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:150:12](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A150%3A12%29)
 ## Pertanyaan terbuka
 
 ## Tautan

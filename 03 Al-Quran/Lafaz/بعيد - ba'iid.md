@@ -29,6 +29,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/إن الله لا - 4-116#Teks ayat|An-Nisa 4:116]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-136#Teks ayat|An-Nisa 4:136]]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/يوم تجد كل - 3-30#Teks ayat|Ali 'Imran 3:30]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ذلك بأن الله - 2-176#Teks ayat|Al-Baqarah 2:176]"
 cssclasses:
   - arabic-note
 ---
@@ -250,6 +251,13 @@ cssclasses:
   - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
   - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
   - Sumber: [QAC 3:30:20](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A30%3A20%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ذلك بأن الله - 2-176#Teks ayat|Al-Baqarah 2:176]]
+  - Bentuk ayat: `بَعِيدٍ`
+  - Makna pada ayat: yang jauh
+  - Fungsi gramatikal: ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة
+  - Morfologi QAC: `ADJ – genitive masculine singular indefinite adjective ; صفة مجرورة`
+  - Sumber: [QAC 2:176:14](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A176%3A14%29)
 ## Pertanyaan terbuka
 
 

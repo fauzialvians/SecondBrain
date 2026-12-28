@@ -73,6 +73,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-101#Teks ayat|Al-Ma'idah 5:101]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قل أي شيء - 6-19#Teks ayat|Al-An'am 6:19]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/أفلا يتدبرون القرآن - 4-82#Teks ayat|An-Nisa 4:82]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/شهر رمضان الذي - 2-185#Teks ayat|Al-Baqarah 2:185]"
 cssclasses:
   - arabic-note
 ---
@@ -659,6 +660,13 @@ cssclasses:
   - Morfologi QAC: `PN – accusative masculine proper noun → Quran ; اسم علم منصوب`
   - Sumber: [QAC 4:82:3](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A82%3A3%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/شهر رمضان الذي - 2-185#Teks ayat|Al-Baqarah 2:185]]
+  - Bentuk ayat: `الْقُرْآنُ`
+  - Makna pada ayat: Al Quran
+  - Fungsi gramatikal: PN – nominative masculine proper noun → Quran ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative masculine proper noun → Quran ; اسم علم مرفوع`
+  - Sumber: [QAC 2:185:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A185%3A6%29)
 ## Pertanyaan terbuka
 
 ## Tautan

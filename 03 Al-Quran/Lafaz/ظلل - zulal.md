@@ -7,6 +7,7 @@ meaning: "naungan/lapisan"
 occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/لهم من فوقهم - 39-16#Teks ayat|Az-Zumar 39:16]]"
   - "[[03 Al-Quran/Ayat/031 Luqman/وإذا غشيهم موج - 31-32#Teks ayat|Luqman 31:32]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/هل ينظرون إلا - 2-210#Teks ayat|Al-Baqarah 2:210]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,13 @@ cssclasses:
   - Morfologi QAC: `P – prefixed preposition ka ; N – genitive masculine plural noun ; جار ومجرور`
   - Sumber: [QAC 31:32:4](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A32%3A4%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/هل ينظرون إلا - 2-210#Teks ayat|Al-Baqarah 2:210]]
+  - Bentuk ayat: `ظُلَلٍ`
+  - Makna pada ayat: naungan
+  - Fungsi gramatikal: N – genitive masculine plural indefinite noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 2:210:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A210%3A8%29)
 ## Pertanyaan terbuka
 
 ## Tautan

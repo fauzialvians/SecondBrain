@@ -40,6 +40,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ولو أنهم أقاموا - 5-66#Teks ayat|Al-Ma'idah 5:66]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يوصيكم الله في - 4-11#Teks ayat|An-Nisa 4:11]]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/إذ قال الله - 3-55#Teks ayat|Ali 'Imran 3:55]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/زين للذين كفروا - 2-212#Teks ayat|Al-Baqarah 2:212]"
 cssclasses:
   - arabic-note
 ---
@@ -370,6 +371,14 @@ cssclasses:
   - Fungsi gramatikal: LOC – accusative masculine location adverb ; ظرف مكان منصوب
   - Morfologi QAC: `LOC – accusative masculine location adverb ; ظرف مكان منصوب`
   - Sumber: [QAC 3:55:16](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A55%3A16%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/زين للذين كفروا - 2-212#Teks ayat|Al-Baqarah 2:212]]
+  - Bentuk ayat: `فَوْقَهُمْ`
+  - Makna pada ayat: diatas mereka (lebih mulia)
+  - Fungsi gramatikal: LOC – accusative masculine location adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف مكان منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `LOC – accusative masculine location adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف مكان منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:212:12](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A212%3A12%29)
 ## Pertanyaan terbuka
 
 ## Tautan

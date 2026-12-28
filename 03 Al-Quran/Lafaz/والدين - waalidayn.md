@@ -11,6 +11,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/واعبدوا الله ولا - 4-36#Teks ayat|An-Nisa 4:36]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-135#Teks ayat|An-Nisa 4:135]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/للرجال نصيب مما - 4-7#Teks ayat|An-Nisa 4:7]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/كتب عليكم إذا - 2-180#Teks ayat|Al-Baqarah 2:180]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يسألونك ماذا ينفقون - 2-215#Teks ayat|Al-Baqarah 2:215]"
 cssclasses:
   - arabic-note
 ---
@@ -94,6 +96,22 @@ cssclasses:
   - Morfologi QAC: `N – nominative masculine dual noun ; اسم مرفوع`
   - Sumber: [QAC 4:7:11](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A7%3A11%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/كتب عليكم إذا - 2-180#Teks ayat|Al-Baqarah 2:180]]
+  - Bentuk ayat: `لِلْوَالِدَيْنِ`
+  - Makna pada ayat: untuk kedua orang tua
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine dual noun ; جار ومجرور
+  - Imbuhan: `لِ` (imbuhan prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine dual noun ; جار ومجرور`
+  - Sumber: [QAC 2:180:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A180%3A11%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يسألونك ماذا ينفقون - 2-215#Teks ayat|Al-Baqarah 2:215]]
+  - Bentuk ayat: `فَلِلْوَالِدَيْنِ`
+  - Makna pada ayat: maka untuk kedua orang tuamu
+  - Fungsi gramatikal: RSLT – prefixed result particle ; P – prefixed preposition lām ; N – genitive masculine dual noun ; الفاء واقعة في جواب الشرط ; جار ومجرور
+  - Imbuhan: `فَ` (partikel fa prefiks), `لِ` (imbuhan prefiks)
+  - Morfologi QAC: `RSLT – prefixed result particle ; P – prefixed preposition lām ; N – genitive masculine dual noun ; الفاء واقعة في جواب الشرط ; جار ومجرور`
+  - Sumber: [QAC 2:215:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A215%3A9%29)
 ## Pertanyaan terbuka
 
 ## Tautan

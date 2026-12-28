@@ -40,6 +40,8 @@ occurrences:
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن الدين عند - 3-19#Teks ayat|Ali 'Imran 3:19]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/تولج الليل في - 3-27#Teks ayat|Ali 'Imran 3:27]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/فتقبلها ربها بقبول - 3-37#Teks ayat|Ali 'Imran 3:37]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أولئك لهم نصيب - 2-202#Teks ayat|Al-Baqarah 2:202]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/زين للذين كفروا - 2-212#Teks ayat|Al-Baqarah 2:212]"
 cssclasses:
   - arabic-note
 ---
@@ -371,6 +373,20 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine indefinite (form III) verbal noun ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine indefinite (form III) verbal noun ; اسم مجرور`
   - Sumber: [QAC 3:37:34](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A37%3A34%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أولئك لهم نصيب - 2-202#Teks ayat|Al-Baqarah 2:202]]
+  - Bentuk ayat: `الْحِسَابِ`
+  - Makna pada ayat: perhitunganNya
+  - Fungsi gramatikal: N – genitive masculine (form III) verbal noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine (form III) verbal noun ; اسم مجرور`
+  - Sumber: [QAC 2:202:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A202%3A8%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/زين للذين كفروا - 2-212#Teks ayat|Al-Baqarah 2:212]]
+  - Bentuk ayat: `حِسَابٍ`
+  - Makna pada ayat: perhitungan/batas
+  - Fungsi gramatikal: N – genitive masculine indefinite (form III) verbal noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine indefinite (form III) verbal noun ; اسم مجرور`
+  - Sumber: [QAC 2:212:20](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A212%3A20%29)
 ## Pertanyaan terbuka
 
 ## Tautan

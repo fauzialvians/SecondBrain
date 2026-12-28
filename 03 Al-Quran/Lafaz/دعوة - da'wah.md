@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/له دعوة الحق - 13-14#Teks ayat|Ar-Ra'd 13:14]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وأنذر الناس يوم - 14-44#Teks ayat|Ibrahim 14:44]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/قال قد أجيبت - 10-89#Teks ayat|Yunus 10:89]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا سألك عبادي - 2-186#Teks ayat|Al-Baqarah 2:186]"
 cssclasses:
   - arabic-note
 ---
@@ -78,6 +79,13 @@ cssclasses:
   - Morfologi QAC: `N – nominative feminine noun ; PRON – 2nd person masculine dual possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 10:89:4](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A89%3A4%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا سألك عبادي - 2-186#Teks ayat|Al-Baqarah 2:186]]
+  - Bentuk ayat: `دَعْوَةَ`
+  - Makna pada ayat: permohonan
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 2:186:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A186%3A8%29)
 ## Pertanyaan terbuka
 
 ## Tautan

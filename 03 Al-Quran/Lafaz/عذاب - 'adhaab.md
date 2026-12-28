@@ -294,6 +294,13 @@ occurrences:
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين يشترون - 3-77#Teks ayat|Ali 'Imran 3:77]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/خالدين فيها لا - 3-88#Teks ayat|Ali 'Imran 3:88]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين كفروا - 3-91#Teks ayat|Ali 'Imran 3:91]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/خالدين فيها لا - 2-162#Teks ayat|Al-Baqarah 2:162]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومن الناس من - 2-165#Teks ayat|Al-Baqarah 2:165]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إذ تبرأ الذين - 2-166#Teks ayat|Al-Baqarah 2:166]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين يكتمون - 2-174#Teks ayat|Al-Baqarah 2:174]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أولئك الذين اشتروا - 2-175#Teks ayat|Al-Baqarah 2:175]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-178#Teks ayat|Al-Baqarah 2:178]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومنهم من يقول - 2-201#Teks ayat|Al-Baqarah 2:201]"
 cssclasses:
   - arabic-note
 ---
@@ -2732,6 +2739,63 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 3:91:19](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A91%3A19%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/خالدين فيها لا - 2-162#Teks ayat|Al-Baqarah 2:162]]
+  - Bentuk ayat: `الْعَذَابُ`
+  - Makna pada ayat: siksa
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 2:162:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A162%3A6%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومن الناس من - 2-165#Teks ayat|Al-Baqarah 2:165]]
+  - Bentuk ayat: `الْعَذَابَ`
+  - Makna pada ayat: siksa
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 2:165:23](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A165%3A23%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومن الناس من - 2-165#Teks ayat|Al-Baqarah 2:165]]
+  - Bentuk ayat: `الْعَذَابِ`
+  - Makna pada ayat: siksa(Nya)
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 2:165:31](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A165%3A31%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إذ تبرأ الذين - 2-166#Teks ayat|Al-Baqarah 2:166]]
+  - Bentuk ayat: `الْعَذَابَ`
+  - Makna pada ayat: siksa
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 2:166:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A166%3A9%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين يكتمون - 2-174#Teks ayat|Al-Baqarah 2:174]]
+  - Bentuk ayat: `عَذَابٌ`
+  - Makna pada ayat: siksa
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 2:174:28](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A174%3A28%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أولئك الذين اشتروا - 2-175#Teks ayat|Al-Baqarah 2:175]]
+  - Bentuk ayat: `وَالْعَذَابَ`
+  - Makna pada ayat: dan siksa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 2:175:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A175%3A6%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-178#Teks ayat|Al-Baqarah 2:178]]
+  - Bentuk ayat: `عَذَابٌ`
+  - Makna pada ayat: siksa
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 2:178:36](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A178%3A36%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومنهم من يقول - 2-201#Teks ayat|Al-Baqarah 2:201]]
+  - Bentuk ayat: `عَذَابَ`
+  - Makna pada ayat: siksa
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 2:201:13](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A201%3A13%29)
 ## Pertanyaan terbuka
 
 ## Tautan

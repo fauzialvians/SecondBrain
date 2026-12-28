@@ -23,6 +23,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/ثم بدا لهم - 12-35#Teks ayat|Yusuf 12:35]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/ولو أن لكل - 10-54#Teks ayat|Yunus 10:54]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولما سقط في - 7-149#Teks ayat|Al-A'raf 7:149]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إذ تبرأ الذين - 2-166#Teks ayat|Al-Baqarah 2:166]"
 cssclasses:
   - arabic-note
 ---
@@ -201,6 +202,14 @@ cssclasses:
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 7:149:5](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A149%3A5%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إذ تبرأ الذين - 2-166#Teks ayat|Al-Baqarah 2:166]]
+  - Bentuk ayat: `وَرَأَوُا`
+  - Makna pada ayat: dan mereka melihat
+  - Fungsi gramatikal: CIRC – prefixed circumstantial particle ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو حالية ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CIRC – prefixed circumstantial particle ; V – 3rd person masculine plural perfect verb ; PRON – subject pronoun ; الواو حالية ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:166:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A166%3A8%29)
 ## Pertanyaan terbuka
 
 ## Tautan

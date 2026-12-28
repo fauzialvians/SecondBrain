@@ -31,6 +31,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ما أصابك من - 4-79#Teks ayat|An-Nisa 4:79]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/من يشفع شفاعة - 4-85#Teks ayat|An-Nisa 4:85]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/إن تمسسكم حسنة - 3-120#Teks ayat|Ali 'Imran 3:120]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومنهم من يقول - 2-201#Teks ayat|Al-Baqarah 2:201]"
 cssclasses:
   - arabic-note
 ---
@@ -267,6 +268,20 @@ cssclasses:
   - Morfologi QAC: `N – nominative feminine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 3:120:3](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A120%3A3%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومنهم من يقول - 2-201#Teks ayat|Al-Baqarah 2:201]]
+  - Bentuk ayat: `حَسَنَةً`
+  - Makna pada ayat: kebaikan
+  - Fungsi gramatikal: N – accusative feminine indefinite noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 2:201:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A201%3A8%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومنهم من يقول - 2-201#Teks ayat|Al-Baqarah 2:201]]
+  - Bentuk ayat: `حَسَنَةً`
+  - Makna pada ayat: kebaikan
+  - Fungsi gramatikal: N – accusative feminine indefinite noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 2:201:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A201%3A11%29)
 ## Pertanyaan terbuka
 
 

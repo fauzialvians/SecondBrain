@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/019 Maryam/فأتت به قومها - 19-27#Teks ayat|Maryam 19:27]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وتحمل أثقالكم إلى - 16-7#Teks ayat|An-Nahl 16:7]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/الله يعلم ما - 13-8#Teks ayat|Ar-Ra'd 13:8]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقال لهم نبيهم - 2-248#Teks ayat|Al-Baqarah 2:248]"
 cssclasses:
   - arabic-note
 ---
@@ -83,6 +84,14 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person feminine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 13:8:4](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A8%3A4%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقال لهم نبيهم - 2-248#Teks ayat|Al-Baqarah 2:248]]
+  - Bentuk ayat: `تَحْمِلُهُ`
+  - Makna pada ayat: membawanya
+  - Fungsi gramatikal: V – 3rd person feminine singular imperfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل مضارع والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `V – 3rd person feminine singular imperfect verb ; PRON – 3rd person masculine singular object pronoun ; فعل مضارع والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 2:248:21](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A248%3A21%29)
 ## Pertanyaan terbuka
 
 ## Tautan

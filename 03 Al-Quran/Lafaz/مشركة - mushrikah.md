@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "perempuan musyrik"
 occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/الزاني لا ينكح - 24-3#Teks ayat|An-Nur 24:3]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولا تنكحوا المشركات - 2-221#Teks ayat|Al-Baqarah 2:221]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,13 @@ cssclasses:
   - Morfologi QAC: `N – accusative feminine indefinite (form IV) active participle ; اسم منصوب`
   - Sumber: [QAC 24:3:7](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A3%3A7%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولا تنكحوا المشركات - 2-221#Teks ayat|Al-Baqarah 2:221]]
+  - Bentuk ayat: `مُّشْرِكَةٍ`
+  - Makna pada ayat: wanita musyrik
+  - Fungsi gramatikal: N – genitive feminine indefinite (form IV) active participle ; اسم مجرور
+  - Morfologi QAC: `N – genitive feminine indefinite (form IV) active participle ; اسم مجرور`
+  - Sumber: [QAC 2:221:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A221%3A10%29)
 ## Pertanyaan terbuka
 
 ## Tautan

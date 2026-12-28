@@ -74,6 +74,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/إن في خلق - 3-190#Teks ayat|Ali 'Imran 3:190]]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/الذين ينفقون أموالهم - 2-274#Teks ayat|Al-Baqarah 2:274]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/تولج الليل في - 3-27#Teks ayat|Ali 'Imran 3:27]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن في خلق السماوات - 2-164#Teks ayat|Al-Baqarah 2:164]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أحل لكم ليلة - 2-187#Teks ayat|Al-Baqarah 2:187]"
 cssclasses:
   - arabic-note
 ---
@@ -726,6 +728,20 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 3:27:8](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A27%3A8%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إن في خلق السماوات - 2-164#Teks ayat|Al-Baqarah 2:164]]
+  - Bentuk ayat: `اللَّيْلِ`
+  - Makna pada ayat: malam
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 2:164:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A164%3A7%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أحل لكم ليلة - 2-187#Teks ayat|Al-Baqarah 2:187]]
+  - Bentuk ayat: `اللَّيْلِ ۚ`
+  - Makna pada ayat: malam
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 2:187:47](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A187%3A47%29)
 ## Pertanyaan terbuka
 
 ## Tautan

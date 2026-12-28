@@ -27,6 +27,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/هو الذي يسيركم - 10-22#Teks ayat|Yunus 10:22]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/فكذبوه فنجيناه ومن - 10-73#Teks ayat|Yunus 10:73]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فكذبوه فأنجيناه والذين - 7-64#Teks ayat|Al-A'raf 7:64]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن في خلق السماوات - 2-164#Teks ayat|Al-Baqarah 2:164]"
 cssclasses:
   - arabic-note
 ---
@@ -230,6 +231,14 @@ cssclasses:
   - Morfologi QAC: `N – genitive masculine noun → Noah's Ark ; اسم مجرور`
   - Sumber: [QAC 7:64:6](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A64%3A6%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إن في خلق السماوات - 2-164#Teks ayat|Al-Baqarah 2:164]]
+  - Bentuk ayat: `وَالْفُلْكِ`
+  - Makna pada ayat: dan bahtera
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun → Ship ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun → Ship ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 2:164:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A164%3A9%29)
 ## Pertanyaan terbuka
 
 ## Tautan

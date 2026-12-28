@@ -20,6 +20,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ووهبنا له إسحاق - 6-84#Teks ayat|Al-An'am 6:84]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/إنا أوحينا إليك - 4-163#Teks ayat|An-Nisa 4:163]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لعن الذين كفروا - 5-78#Teks ayat|Al-Ma'idah 5:78]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فهزموهم بإذن الله - 2-251#Teks ayat|Al-Baqarah 2:251]"
 cssclasses:
   - arabic-note
 ---
@@ -155,6 +156,13 @@ cssclasses:
   - Morfologi QAC: `PN – genitive proper noun → David ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
   - Sumber: [QAC 5:78:9](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A78%3A9%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فهزموهم بإذن الله - 2-251#Teks ayat|Al-Baqarah 2:251]]
+  - Bentuk ayat: `دَاوُودُ`
+  - Makna pada ayat: Daud
+  - Fungsi gramatikal: PN – nominative proper noun → David ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative proper noun → David ; اسم علم مرفوع`
+  - Sumber: [QAC 2:251:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A251%3A5%29)
 ## Pertanyaan terbuka
 
 ## Tautan

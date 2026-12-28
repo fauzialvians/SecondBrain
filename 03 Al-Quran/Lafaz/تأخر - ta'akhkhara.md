@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "akan datang"
 occurrences:
   - "[[03 Al-Quran/Ayat/048 Al-Fath/ليغفر لك الله - 48-2#Teks ayat|Al-Fath 48:2]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/واذكروا الله في - 2-203#Teks ayat|Al-Baqarah 2:203]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine singular (form V) perfect verb ; فعل ماض`
   - Sumber: [QAC 48:2:9](https://corpus.quran.com/wordmorphology.jsp?location=%2848%3A2%3A9%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/واذكروا الله في - 2-203#Teks ayat|Al-Baqarah 2:203]]
+  - Bentuk ayat: `تَأَخَّرَ`
+  - Makna pada ayat: mengakhirkan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form V) perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular (form V) perfect verb ; فعل ماض`
+  - Sumber: [QAC 2:203:14](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A203%3A14%29)
 ## Pertanyaan terbuka
 
 ## Tautan

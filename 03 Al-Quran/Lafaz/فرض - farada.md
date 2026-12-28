@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/066 At-Tahrim/قد فرض الله - 66-2#Teks ayat|At-Tahrim 66:2]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/ما كان على - 33-38#Teks ayat|Al-Ahzab 33:38]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/إن الذي فرض - 28-85#Teks ayat|Al-Qasas 28:85]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الحج أشهر معلومات - 2-197#Teks ayat|Al-Baqarah 2:197]"
 cssclasses:
   - arabic-note
 ---
@@ -57,6 +58,13 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 28:85:3](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A85%3A3%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الحج أشهر معلومات - 2-197#Teks ayat|Al-Baqarah 2:197]]
+  - Bentuk ayat: `فَرَضَ`
+  - Makna pada ayat: menetapkan (niatnya)
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 2:197:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A197%3A5%29)
 ## Pertanyaan terbuka
 
 

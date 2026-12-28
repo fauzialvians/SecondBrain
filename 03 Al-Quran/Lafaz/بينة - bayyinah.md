@@ -22,6 +22,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإلى ثمود أخاهم - 7-73#Teks ayat|Al-A'raf 7:73]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإلى مدين أخاهم - 7-85#Teks ayat|Al-A'raf 7:85]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قل إني على - 6-57#Teks ayat|Al-An'am 6:57]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/سل بني إسرائيل - 2-211#Teks ayat|Al-Baqarah 2:211]"
 cssclasses:
   - arabic-note
 ---
@@ -194,6 +195,13 @@ cssclasses:
   - Morfologi QAC: `N – genitive feminine singular indefinite noun ; اسم مجرور`
   - Sumber: [QAC 6:57:4](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A57%3A4%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/سل بني إسرائيل - 2-211#Teks ayat|Al-Baqarah 2:211]]
+  - Bentuk ayat: `بَيِّنَةٍ ۗ`
+  - Makna pada ayat: nyata
+  - Fungsi gramatikal: ADJ – genitive feminine singular indefinite adjective ; صفة مجرورة
+  - Morfologi QAC: `ADJ – genitive feminine singular indefinite adjective ; صفة مجرورة`
+  - Sumber: [QAC 2:211:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A211%3A8%29)
 ## Pertanyaan terbuka
 
 ## Tautan

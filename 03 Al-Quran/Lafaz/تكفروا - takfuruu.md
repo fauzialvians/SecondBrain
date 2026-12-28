@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وقال موسى إن - 14-8#Teks ayat|Ibrahim 14:8]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الناس قد - 4-170#Teks ayat|An-Nisa 4:170]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ولله ما في - 4-131#Teks ayat|An-Nisa 4:131]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فاذكروني أذكركم واشكروا - 2-152#Teks ayat|Al-Baqarah 2:152]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +69,14 @@ cssclasses:
   - Morfologi QAC: `V – 2nd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 4:131:20](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A131%3A20%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فاذكروني أذكركم واشكروا - 2-152#Teks ayat|Al-Baqarah 2:152]]
+  - Bentuk ayat: `تَكْفُرُونِ`
+  - Makna pada ayat: kalian kafir
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; PRON – 1st person singular object pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل والياء المحذوفة ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نِ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb, jussive mood ; PRON – subject pronoun ; PRON – 1st person singular object pronoun ; فعل مضارع مجزوم والواو ضمير متصل في محل رفع فاعل والياء المحذوفة ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 2:152:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A152%3A6%29)
 ## Pertanyaan terbuka
 
 ## Tautan

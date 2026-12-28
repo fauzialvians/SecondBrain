@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/ومن يهد الله - 17-97#Teks ayat|Al-Isra 17:97]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/إن شر الدواب - 8-22#Teks ayat|Al-Anfal 8:22]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/والذين كذبوا بآياتنا - 6-39#Teks ayat|Al-An'am 6:39]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومثل الذين كفروا - 2-171#Teks ayat|Al-Baqarah 2:171]"
 cssclasses:
   - arabic-note
 ---
@@ -61,6 +62,13 @@ cssclasses:
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative plural indefinite noun ; الواو عاطفة ; اسم مرفوع`
   - Sumber: [QAC 6:39:5](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A39%3A5%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومثل الذين كفروا - 2-171#Teks ayat|Al-Baqarah 2:171]]
+  - Bentuk ayat: `بُكْمٌ`
+  - Makna pada ayat: dengan/untuk kalian
+  - Fungsi gramatikal: N – nominative plural indefinite noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative plural indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 2:171:14](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A171%3A14%29)
 ## Pertanyaan terbuka
 
 ## Tautan

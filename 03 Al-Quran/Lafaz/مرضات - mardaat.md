@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/066 At-Tahrim/يا أيها النبي لم - 66-1#Teks ayat|At-Tahrim 66:1]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/لا خير في - 4-114#Teks ayat|An-Nisa 4:114]]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومثل الذين ينفقون - 2-265#Teks ayat|Al-Baqarah 2:265]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومن الناس من - 2-207#Teks ayat|Al-Baqarah 2:207]"
 cssclasses:
   - arabic-note
 ---
@@ -67,6 +68,13 @@ cssclasses:
   - Fungsi gramatikal: N – genitive feminine singular verbal noun ; اسم مجرور
   - Morfologi QAC: `N – genitive feminine singular verbal noun ; اسم مجرور`
   - Sumber: [QAC 2:265:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A265%3A6%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومن الناس من - 2-207#Teks ayat|Al-Baqarah 2:207]]
+  - Bentuk ayat: `مَرْضَاتِ`
+  - Makna pada ayat: keridhaan
+  - Fungsi gramatikal: N – genitive feminine singular verbal noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive feminine singular verbal noun ; اسم مجرور`
+  - Sumber: [QAC 2:207:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A207%3A7%29)
 ## Pertanyaan terbuka
 
 

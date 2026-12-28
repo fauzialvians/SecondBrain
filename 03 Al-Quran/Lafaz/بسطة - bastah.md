@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "kelebihan tubuh yang tegap/kuat"
 occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/أوعجبتم أن جاءكم - 7-69#Teks ayat|Al-A'raf 7:69]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقال لهم نبيهم - 2-247#Teks ayat|Al-Baqarah 2:247]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,13 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 7:69:22](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A69%3A22%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقال لهم نبيهم - 2-247#Teks ayat|Al-Baqarah 2:247]]
+  - Bentuk ayat: `بَسْطَةً`
+  - Makna pada ayat: keluasan/keunggulan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 2:247:32](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A247%3A32%29)
 ## Pertanyaan terbuka
 
 ## Tautan

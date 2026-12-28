@@ -7,6 +7,7 @@ meaning: "menyeru"
 occurrences:
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/فتول عنهم يوم - 54-6#Teks ayat|Al-Qamar 54:6]]"
   - "[[03 Al-Quran/Ayat/054 Al-Qamar/مهطعين إلى الداع - 54-8#Teks ayat|Al-Qamar 54:8]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا سألك عبادي - 2-186#Teks ayat|Al-Baqarah 2:186]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,13 @@ cssclasses:
   - Morfologi QAC: `N – genitive masculine active participle ; اسم مجرور`
   - Sumber: [QAC 54:8:3](https://corpus.quran.com/wordmorphology.jsp?location=%2854%3A8%3A3%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا سألك عبادي - 2-186#Teks ayat|Al-Baqarah 2:186]]
+  - Bentuk ayat: `الدَّاعِ`
+  - Makna pada ayat: orang yang mendoa
+  - Fungsi gramatikal: N – genitive masculine active participle ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine active participle ; اسم مجرور`
+  - Sumber: [QAC 2:186:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A186%3A9%29)
 ## Pertanyaan terbuka
 
 

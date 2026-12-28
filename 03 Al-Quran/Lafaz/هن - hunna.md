@@ -20,6 +20,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/واللاتي يأتين الفاحشة - 4-15#Teks ayat|An-Nisa 4:15]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/حرمت عليكم أمهاتكم - 4-23#Teks ayat|An-Nisa 4:23]]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/هو الذي أنزل - 3-7#Teks ayat|Ali 'Imran 3:7]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أحل لكم ليلة - 2-187#Teks ayat|Al-Baqarah 2:187]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/والمطلقات يتربصن بأنفسهن - 2-228#Teks ayat|Al-Baqarah 2:228]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/لا جناح عليكم - 2-236#Teks ayat|Al-Baqarah 2:236]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإن طلقتموهن من - 2-237#Teks ayat|Al-Baqarah 2:237]"
 cssclasses:
   - arabic-note
 ---
@@ -210,6 +214,53 @@ cssclasses:
   - Fungsi gramatikal: PRON – 3rd person feminine plural personal pronoun ; ضمير منفصل
   - Morfologi QAC: `PRON – 3rd person feminine plural personal pronoun ; ضمير منفصل`
   - Sumber: [QAC 3:7:9](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A7%3A9%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أحل لكم ليلة - 2-187#Teks ayat|Al-Baqarah 2:187]]
+  - Bentuk ayat: `هُنَّ`
+  - Makna pada ayat: mereka
+  - Fungsi gramatikal: PRON – 3rd person feminine plural personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 3rd person feminine plural personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 2:187:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A187%3A8%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أحل لكم ليلة - 2-187#Teks ayat|Al-Baqarah 2:187]]
+  - Bentuk ayat: `لَّهُنَّ ۗ`
+  - Makna pada ayat: bagi mereka
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person feminine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَّ` (imbuhan prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person feminine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:187:13](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A187%3A13%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/والمطلقات يتربصن بأنفسهن - 2-228#Teks ayat|Al-Baqarah 2:228]]
+  - Bentuk ayat: `لَهُنَّ`
+  - Makna pada ayat: bagi mereka
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person feminine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf taqlīd prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person feminine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:228:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A228%3A8%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/والمطلقات يتربصن بأنفسهن - 2-228#Teks ayat|Al-Baqarah 2:228]]
+  - Bentuk ayat: `وَلَهُنَّ`
+  - Makna pada ayat: dan bagi mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; P – prefixed preposition lām ; PRON – 3rd person feminine plural personal pronoun ; الواو عاطفة ; جار ومجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `لَ` (huruf taqlīd prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – prefixed preposition lām ; PRON – 3rd person feminine plural personal pronoun ; الواو عاطفة ; جار ومجرور`
+  - Sumber: [QAC 2:228:30](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A228%3A30%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/لا جناح عليكم - 2-236#Teks ayat|Al-Baqarah 2:236]]
+  - Bentuk ayat: `لَهُنَّ`
+  - Makna pada ayat: bagi mereka
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person feminine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf taqlīd prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person feminine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:236:12](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A236%3A12%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإن طلقتموهن من - 2-237#Teks ayat|Al-Baqarah 2:237]]
+  - Bentuk ayat: `لَهُنَّ`
+  - Makna pada ayat: bagi mereka
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person feminine plural personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf taqlīd prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person feminine plural personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:237:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A237%3A9%29)
 ## Pertanyaan terbuka
 
 

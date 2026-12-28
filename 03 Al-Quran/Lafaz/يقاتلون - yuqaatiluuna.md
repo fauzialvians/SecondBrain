@@ -11,6 +11,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/إن الله اشترى - 9-111#Teks ayat|At-Tawbah 9:111]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/إن عدة الشهور - 9-36#Teks ayat|At-Tawbah 9:36]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/الذين آمنوا يقاتلون - 4-76#Teks ayat|An-Nisa 4:76]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقاتلوا في سبيل - 2-190#Teks ayat|Al-Baqarah 2:190]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يسألونك عن الشهر - 2-217#Teks ayat|Al-Baqarah 2:217]"
 cssclasses:
   - arabic-note
 ---
@@ -97,6 +99,22 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine plural (form III) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 4:76:9](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A76%3A9%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقاتلوا في سبيل - 2-190#Teks ayat|Al-Baqarah 2:190]]
+  - Bentuk ayat: `يُقَاتِلُونَكُمْ`
+  - Makna pada ayat: (mereka) memerangi kamu
+  - Fungsi gramatikal: V – 3rd person masculine plural (form III) imperfect verb ; PRON – subject pronoun ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `V – 3rd person masculine plural (form III) imperfect verb ; PRON – subject pronoun ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 2:190:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A190%3A6%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يسألونك عن الشهر - 2-217#Teks ayat|Al-Baqarah 2:217]]
+  - Bentuk ayat: `يُقَاتِلُونَكُمْ`
+  - Makna pada ayat: mereka memerangi kamu
+  - Fungsi gramatikal: V – 3rd person masculine plural (form III) imperfect verb ; PRON – subject pronoun ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `V – 3rd person masculine plural (form III) imperfect verb ; PRON – subject pronoun ; PRON – 2nd person masculine plural object pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 2:217:31](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A217%3A31%29)
 ## Pertanyaan terbuka
 
 

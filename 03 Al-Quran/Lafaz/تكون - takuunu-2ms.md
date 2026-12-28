@@ -26,6 +26,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وإن كان كبر - 6-35#Teks ayat|Al-An'am 6:35]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ولا تطرد الذين - 6-52#Teks ayat|Al-An'am 6:52]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إني أريد أن - 5-29#Teks ayat|Al-Ma'idah 5:29]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الحق من ربك - 2-147#Teks ayat|Al-Baqarah 2:147]"
 cssclasses:
   - arabic-note
 ---
@@ -235,6 +236,13 @@ cssclasses:
   - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 2nd person masculine singular imperfect verb, subjunctive mood ; الفاء عاطفة ; فعل مضارع منصوب`
   - Sumber: [QAC 5:29:7](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A29%3A7%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الحق من ربك - 2-147#Teks ayat|Al-Baqarah 2:147]]
+  - Bentuk ayat: `تَكُونَنَّ`
+  - Makna pada ayat: sekali-kali kamu adalah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb ; EMPH – emphatic suffix nūn ; فعل مضارع والنون للتوكيد
+  - Morfologi QAC: `V – 2nd person masculine singular imperfect verb ; EMPH – emphatic suffix nūn ; فعل مضارع والنون للتوكيد`
+  - Sumber: [QAC 2:147:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A147%3A5%29)
 ## Pertanyaan terbuka
 
 - QAC menandai `وَتَكُونَ` (10:78:8) sebagai orang kedua maskulin tunggal, sedangkan gloss dan terjemahan Kemenag mengaitkannya dengan “bagi kamu berdua”. Perlu dibandingkan dengan rujukan i‘rab.

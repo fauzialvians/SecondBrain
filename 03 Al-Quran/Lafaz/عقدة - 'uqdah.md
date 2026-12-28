@@ -6,6 +6,8 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "ikatan"
 occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/واحلل عقدة من - 20-27#Teks ayat|Taha 20:27]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولا جناح عليكم - 2-235#Teks ayat|Al-Baqarah 2:235]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإن طلقتموهن من - 2-237#Teks ayat|Al-Baqarah 2:237]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +43,20 @@ cssclasses:
   - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 20:27:2](https://corpus.quran.com/wordmorphology.jsp?location=%2820%3A27%3A2%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولا جناح عليكم - 2-235#Teks ayat|Al-Baqarah 2:235]]
+  - Bentuk ayat: `عُقْدَةَ`
+  - Makna pada ayat: berakad
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 2:235:29](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A235%3A29%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإن طلقتموهن من - 2-237#Teks ayat|Al-Baqarah 2:237]]
+  - Bentuk ayat: `عُقْدَةُ`
+  - Makna pada ayat: ikatan
+  - Fungsi gramatikal: N – nominative feminine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine noun ; اسم مرفوع`
+  - Sumber: [QAC 2:237:21](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A237%3A21%29)
 ## Pertanyaan terbuka
 
 ## Tautan

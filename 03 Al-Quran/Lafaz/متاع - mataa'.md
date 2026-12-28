@@ -35,6 +35,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/كل نفس ذائقة - 3-185#Teks ayat|Ali 'Imran 3:185]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/متاع قليل ثم - 3-197#Teks ayat|Ali 'Imran 3:197]]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/زين للناس حب - 3-14#Teks ayat|Ali 'Imran 3:14]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/لا جناح عليكم - 2-236#Teks ayat|Al-Baqarah 2:236]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/والذين يتوفون منكم - 2-240#Teks ayat|Al-Baqarah 2:240]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وللمطلقات متاع بالمعروف - 2-241#Teks ayat|Al-Baqarah 2:241]"
 cssclasses:
   - arabic-note
 ---
@@ -303,6 +306,27 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 3:14:18](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A14%3A18%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/لا جناح عليكم - 2-236#Teks ayat|Al-Baqarah 2:236]]
+  - Bentuk ayat: `مَتَاعًا`
+  - Makna pada ayat: hadiah
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 2:236:21](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A236%3A21%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/والذين يتوفون منكم - 2-240#Teks ayat|Al-Baqarah 2:240]]
+  - Bentuk ayat: `مَّتَاعًا`
+  - Makna pada ayat: pemberian/nafkah
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 2:240:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A240%3A8%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وللمطلقات متاع بالمعروف - 2-241#Teks ayat|Al-Baqarah 2:241]]
+  - Bentuk ayat: `مَتَاعٌ`
+  - Makna pada ayat: mut'ah/hadiah
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 2:241:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A241%3A2%29)
 ## Pertanyaan terbuka
 
 ## Tautan

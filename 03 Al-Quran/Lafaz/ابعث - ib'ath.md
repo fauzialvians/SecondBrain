@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "utuslah"
 occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/قالوا أرجه وأخاه - 26-36#Teks ayat|Ash-Shu'ara 26:36]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تر إلى - 2-246#Teks ayat|Al-Baqarah 2:246]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,13 @@ cssclasses:
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; الواو عاطفة ; فعل أمر`
   - Sumber: [QAC 26:36:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A36%3A4%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تر إلى - 2-246#Teks ayat|Al-Baqarah 2:246]]
+  - Bentuk ayat: `ابْعَثْ`
+  - Makna pada ayat: angkatlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 2:246:15](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A246%3A15%29)
 ## Pertanyaan terbuka
 
 ## Tautan

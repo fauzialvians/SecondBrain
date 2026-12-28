@@ -7,6 +7,7 @@ meaning: "mereka"
 occurrences:
   - "[[03 Al-Quran/Ayat/065 At-Talaq/أسكنوهن من حيث - 65-6#Teks ayat|At-Talaq 65:6]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يوصيكم الله في - 4-11#Teks ayat|An-Nisa 4:11]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/والمطلقات يتربصن بأنفسهن - 2-228#Teks ayat|Al-Baqarah 2:228]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,13 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person feminine plural perfect verb ; PRON – subject pronoun ; فعل ماض والنون ضمير متصل في محل رفع اسم «ك»`
   - Sumber: [QAC 4:11:10](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A11%3A10%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/والمطلقات يتربصن بأنفسهن - 2-228#Teks ayat|Al-Baqarah 2:228]]
+  - Bentuk ayat: `كُنَّ`
+  - Makna pada ayat: mereka adalah
+  - Fungsi gramatikal: V – 3rd person feminine plural perfect verb ; PRON – subject pronoun ; فعل ماض والنون ضمير متصل في محل رفع اسم «ك»
+  - Morfologi QAC: `V – 3rd person feminine plural perfect verb ; PRON – subject pronoun ; فعل ماض والنون ضمير متصل في محل رفع اسم «ك»`
+  - Sumber: [QAC 2:228:17](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A228%3A17%29)
 ## Pertanyaan terbuka
 
 

@@ -7,6 +7,7 @@ meaning: "melainkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/086 At-Tariq/إن كل نفس - 86-4#Teks ayat|At-Tariq 86:4]]"
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/وزخرفا وإن كل - 43-35#Teks ayat|Az-Zukhruf 43:35]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أم حسبتم أن - 2-214#Teks ayat|Al-Baqarah 2:214]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Morfologi QAC: `EXP – exceptive particle ; أداة استثناء`
   - Sumber: [QAC 43:35:5](https://corpus.quran.com/wordmorphology.jsp?location=%2843%3A35%3A5%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أم حسبتم أن - 2-214#Teks ayat|Al-Baqarah 2:214]]
+  - Bentuk ayat: `وَلَمَّا`
+  - Makna pada ayat: padahal belum
+  - Fungsi gramatikal: REM – prefixed resumption particle ; NEG – negative particle ; الواو استئنافية ; حرف نفي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; NEG – negative particle ; الواو استئنافية ; حرف نفي`
+  - Sumber: [QAC 2:214:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A214%3A6%29)
 ## Pertanyaan terbuka
 
 ## Tautan

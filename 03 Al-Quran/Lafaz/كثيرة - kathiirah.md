@@ -14,6 +14,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/وإن لكم في - 23-21#Teks ayat|Al-Mu'minun 23:21]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/لقد نصركم الله - 9-25#Teks ayat|At-Tawbah 9:25]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-94#Teks ayat|An-Nisa 4:94]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/من ذا الذي - 2-245#Teks ayat|Al-Baqarah 2:245]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فلما فصل طالوت - 2-249#Teks ayat|Al-Baqarah 2:249]"
 cssclasses:
   - arabic-note
 ---
@@ -114,6 +116,20 @@ cssclasses:
   - Morfologi QAC: `ADJ – nominative feminine singular indefinite adjective ; صفة مرفوعة`
   - Sumber: [QAC 4:94:25](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A94%3A25%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/من ذا الذي - 2-245#Teks ayat|Al-Baqarah 2:245]]
+  - Bentuk ayat: `كَثِيرَةً ۚ`
+  - Makna pada ayat: yang banyak
+  - Fungsi gramatikal: ADJ – accusative feminine singular indefinite adjective ; صفة منصوبة
+  - Morfologi QAC: `ADJ – accusative feminine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 2:245:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A245%3A11%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فلما فصل طالوت - 2-249#Teks ayat|Al-Baqarah 2:249]]
+  - Bentuk ayat: `كَثِيرَةً`
+  - Makna pada ayat: yang banyak
+  - Fungsi gramatikal: ADJ – accusative feminine singular indefinite adjective ; صفة منصوبة
+  - Morfologi QAC: `ADJ – accusative feminine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 2:249:55](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A249%3A55%29)
 ## Pertanyaan terbuka
 
 

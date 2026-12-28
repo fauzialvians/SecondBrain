@@ -78,6 +78,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/لقد سمع الله - 3-181#Teks ayat|Ali 'Imran 3:181]]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/فلما أحس عيسى - 3-52#Teks ayat|Ali 'Imran 3:52]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/قل آمنا بالله - 3-84#Teks ayat|Ali 'Imran 3:84]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقال لهم نبيهم - 2-247#Teks ayat|Al-Baqarah 2:247]"
 cssclasses:
   - arabic-note
 ---
@@ -665,6 +666,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `REM – prefixed resumption particle ; PRON – 1st person plural personal pronoun ; الواو استئنافية ; ضمير منفصل`
   - Sumber: [QAC 3:84:27](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A84%3A27%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقال لهم نبيهم - 2-247#Teks ayat|Al-Baqarah 2:247]]
+  - Bentuk ayat: `وَنَحْنُ`
+  - Makna pada ayat: dan kami
+  - Fungsi gramatikal: CIRC – prefixed circumstantial particle ; PRON – 1st person plural personal pronoun ; الواو حالية ; ضمير منفصل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CIRC – prefixed circumstantial particle ; PRON – 1st person plural personal pronoun ; الواو حالية ; ضمير منفصل`
+  - Sumber: [QAC 2:247:17](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A247%3A17%29)
 ## Pertanyaan terbuka
 
 

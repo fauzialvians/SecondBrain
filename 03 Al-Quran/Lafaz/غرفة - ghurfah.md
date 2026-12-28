@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "martabat yang tinggi"
 occurrences:
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/أولئك يجزون الغرفة - 25-75#Teks ayat|Al-Furqan 25:75]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فلما فصل طالوت - 2-249#Teks ayat|Al-Baqarah 2:249]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,13 @@ cssclasses:
   - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
   - Sumber: [QAC 25:75:3](https://corpus.quran.com/wordmorphology.jsp?location=%2825%3A75%3A3%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فلما فصل طالوت - 2-249#Teks ayat|Al-Baqarah 2:249]]
+  - Bentuk ayat: `غُرْفَةً`
+  - Makna pada ayat: seciduk
+  - Fungsi gramatikal: N – accusative feminine indefinite noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 2:249:23](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A249%3A23%29)
 ## Pertanyaan terbuka
 
 ## Tautan

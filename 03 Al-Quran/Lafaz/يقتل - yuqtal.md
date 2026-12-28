@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "terbunuh"
 occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/فليقاتل في سبيل - 4-74#Teks ayat|An-Nisa 4:74]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولا تقولوا لمن - 2-154#Teks ayat|Al-Baqarah 2:154]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,13 @@ cssclasses:
   - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular passive imperfect verb, jussive mood ; الفاء عاطفة ; فعل مضارع مبني للمجهول مجزوم`
   - Sumber: [QAC 4:74:15](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A74%3A15%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولا تقولوا لمن - 2-154#Teks ayat|Al-Baqarah 2:154]]
+  - Bentuk ayat: `يُقْتَلُ`
+  - Makna pada ayat: terbunuh
+  - Fungsi gramatikal: V – 3rd person masculine singular passive imperfect verb ; فعل مضارع مبني للمجهول
+  - Morfologi QAC: `V – 3rd person masculine singular passive imperfect verb ; فعل مضارع مبني للمجهول`
+  - Sumber: [QAC 2:154:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A154%3A4%29)
 ## Pertanyaan terbuka
 
 ## Tautan

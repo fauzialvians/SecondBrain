@@ -21,6 +21,9 @@ occurrences:
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/الذين يأكلون الربا - 2-275#Teks ayat|Al-Baqarah 2:275]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/فإن حاجوك فقل - 3-20#Teks ayat|Ali 'Imran 3:20]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/قالت رب أنى - 3-47#Teks ayat|Ali 'Imran 3:47]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إنما يأمركم بالسوء - 2-169#Teks ayat|Al-Baqarah 2:169]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إنما حرم عليكم - 2-173#Teks ayat|Al-Baqarah 2:173]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فمن بدله بعد ما - 2-181#Teks ayat|Al-Baqarah 2:181]"
 cssclasses:
   - arabic-note
 ---
@@ -174,6 +177,28 @@ cssclasses:
   - Imbuhan: `فَ` (partikel fa prefiks)
   - Morfologi QAC: `RSLT – prefixed result particle ; ACC – accusative particle ; PREV – preventive particle mā ; الفاء واقعة في جواب الشرط ; كافة ومكفوفة`
   - Sumber: [QAC 3:47:19](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A47%3A19%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إنما يأمركم بالسوء - 2-169#Teks ayat|Al-Baqarah 2:169]]
+  - Bentuk ayat: `إِنَّمَا`
+  - Makna pada ayat: sesungguhnya hanyalah
+  - Fungsi gramatikal: ACC – accusative particle ; PREV – preventive particle mā ; كافة ومكفوفة
+  - Morfologi QAC: `ACC – accusative particle ; PREV – preventive particle mā ; كافة ومكفوفة`
+  - Sumber: [QAC 2:169:1](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A169%3A1%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إنما حرم عليكم - 2-173#Teks ayat|Al-Baqarah 2:173]]
+  - Bentuk ayat: `إِنَّمَا`
+  - Makna pada ayat: sesungguhnya hanyalah
+  - Fungsi gramatikal: ACC – accusative particle ; PREV – preventive particle mā ; كافة ومكفوفة
+  - Morfologi QAC: `ACC – accusative particle ; PREV – preventive particle mā ; كافة ومكفوفة`
+  - Sumber: [QAC 2:173:1](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A173%3A1%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فمن بدله بعد ما - 2-181#Teks ayat|Al-Baqarah 2:181]]
+  - Bentuk ayat: `فَإِنَّمَا`
+  - Makna pada ayat: yang mendengarnya
+  - Fungsi gramatikal: RSLT – prefixed result particle ; ACC – accusative particle ; PREV – preventive particle mā ; الفاء واقعة في جواب الشرط ; كافة ومكفوفة
+  - Imbuhan: `فَ` (partikel fa prefiks)
+  - Morfologi QAC: `RSLT – prefixed result particle ; ACC – accusative particle ; PREV – preventive particle mā ; الفاء واقعة في جواب الشرط ; كافة ومكفوفة`
+  - Sumber: [QAC 2:181:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A181%3A5%29)
 ## Pertanyaan terbuka
 
 ## Tautan

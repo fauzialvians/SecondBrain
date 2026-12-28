@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "sempurna/sepenuhnya"
 occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ليحملوا أوزارهم كاملة - 16-25#Teks ayat|An-Nahl 16:25]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وأتموا الحج والعمرة - 2-196#Teks ayat|Al-Baqarah 2:196]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,13 @@ cssclasses:
   - Morfologi QAC: `N – accusative feminine indefinite active participle ; اسم منصوب`
   - Sumber: [QAC 16:25:3](https://corpus.quran.com/wordmorphology.jsp?location=%2816%3A25%3A3%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وأتموا الحج والعمرة - 2-196#Teks ayat|Al-Baqarah 2:196]]
+  - Bentuk ayat: `كَامِلَةٌ ۗ`
+  - Makna pada ayat: sempurna
+  - Fungsi gramatikal: ADJ – nominative feminine indefinite active participle ; صفة مرفوعة
+  - Morfologi QAC: `ADJ – nominative feminine indefinite active participle ; صفة مرفوعة`
+  - Sumber: [QAC 2:196:58](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A196%3A58%29)
 ## Pertanyaan terbuka
 
 ## Tautan

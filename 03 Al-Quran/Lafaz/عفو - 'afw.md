@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "maaf"
 occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/خذ العفو وأمر - 7-199#Teks ayat|Al-A'raf 7:199]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يسألونك عن الخمر - 2-219#Teks ayat|Al-Baqarah 2:219]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,13 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 7:199:2](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A199%3A2%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يسألونك عن الخمر - 2-219#Teks ayat|Al-Baqarah 2:219]]
+  - Bentuk ayat: `الْعَفْوَ ۗ`
+  - Makna pada ayat: lebih dari keperluan
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 2:219:19](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A219%3A19%29)
 ## Pertanyaan terbuka
 
 ## Tautan

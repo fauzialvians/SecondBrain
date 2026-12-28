@@ -16,6 +16,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/فبدأ بأوعيتهم قبل - 12-76#Teks ayat|Yusuf 12:76]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/وقال الملك إني - 12-43#Teks ayat|Yusuf 12:43]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/وقال الملك ائتوني - 12-50#Teks ayat|Yusuf 12:50]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تر إلى - 2-246#Teks ayat|Al-Baqarah 2:246]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقال لهم نبيهم - 2-247#Teks ayat|Al-Baqarah 2:247]"
 cssclasses:
   - arabic-note
 ---
@@ -130,6 +132,20 @@ cssclasses:
   - Morfologi QAC: `N – nominative masculine singular noun → King ; اسم مرفوع`
   - Sumber: [QAC 12:50:2](https://corpus.quran.com/wordmorphology.jsp?location=%2812%3A50%3A2%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تر إلى - 2-246#Teks ayat|Al-Baqarah 2:246]]
+  - Bentuk ayat: `مَلِكًا`
+  - Makna pada ayat: seorang raja
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun → King ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun → King ; اسم منصوب`
+  - Sumber: [QAC 2:246:17](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A246%3A17%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقال لهم نبيهم - 2-247#Teks ayat|Al-Baqarah 2:247]]
+  - Bentuk ayat: `مَلِكًا ۚ`
+  - Makna pada ayat: raja
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun → King ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun → King ; اسم منصوب`
+  - Sumber: [QAC 2:247:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A247%3A10%29)
 ## Pertanyaan terbuka
 
 ## Tautan

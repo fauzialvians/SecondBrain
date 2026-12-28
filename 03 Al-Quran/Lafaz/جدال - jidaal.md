@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "perbantahan"
 occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/قالوا يا نوح قد - 11-32#Teks ayat|Hud 11:32]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الحج أشهر معلومات - 2-197#Teks ayat|Al-Baqarah 2:197]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,13 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine noun ; PRON – 1st person plural possessive pronoun ; اسم منصوب و«نا» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 11:32:6](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A32%3A6%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الحج أشهر معلومات - 2-197#Teks ayat|Al-Baqarah 2:197]]
+  - Bentuk ayat: `جِدَالَ`
+  - Makna pada ayat: bertengkar
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 2:197:13](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A197%3A13%29)
 ## Pertanyaan terbuka
 
 ## Tautan

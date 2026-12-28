@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/079 An-Naziat/يوم يتذكر الإنسان - 79-35#Teks ayat|An-Nazi'at 79:35]]"
   - "[[03 Al-Quran/Ayat/053 An-Najm/وأن ليس للإنسان - 53-39#Teks ayat|An-Najm 53:39]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/ومن أراد الآخرة - 17-19#Teks ayat|Al-Isra 17:19]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا تولى سعى - 2-205#Teks ayat|Al-Baqarah 2:205]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,13 @@ cssclasses:
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
   - Sumber: [QAC 17:19:4](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A19%3A4%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا تولى سعى - 2-205#Teks ayat|Al-Baqarah 2:205]]
+  - Bentuk ayat: `سَعَىٰ`
+  - Makna pada ayat: ia berjalan
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 2:205:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A205%3A3%29)
 ## Pertanyaan terbuka
 
 ## Tautan

@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "larangan/peraturan"
 occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ذلك ومن يعظم - 22-30#Teks ayat|Al-Hajj 22:30]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الشهر الحرام بالشهر - 2-194#Teks ayat|Al-Baqarah 2:194]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
   - Sumber: [QAC 22:30:4](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A30%3A4%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الشهر الحرام بالشهر - 2-194#Teks ayat|Al-Baqarah 2:194]]
+  - Bentuk ayat: `وَالْحُرُمَاتُ`
+  - Makna pada ayat: dan sesuatu yang dihormati
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative feminine plural noun ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative feminine plural noun ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 2:194:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A194%3A5%29)
 ## Pertanyaan terbuka
 
 ## Tautan

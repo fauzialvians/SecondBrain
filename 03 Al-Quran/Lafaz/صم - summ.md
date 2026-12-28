@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/ومنهم من يستمعون - 10-42#Teks ayat|Yunus 10:42]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/إن شر الدواب - 8-22#Teks ayat|Al-Anfal 8:22]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/والذين كذبوا بآياتنا - 6-39#Teks ayat|Al-An'am 6:39]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومثل الذين كفروا - 2-171#Teks ayat|Al-Baqarah 2:171]"
 cssclasses:
   - arabic-note
 ---
@@ -114,6 +115,13 @@ cssclasses:
   - Morfologi QAC: `N – nominative plural indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 6:39:4](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A39%3A4%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومثل الذين كفروا - 2-171#Teks ayat|Al-Baqarah 2:171]]
+  - Bentuk ayat: `صُمٌّ`
+  - Makna pada ayat: (mereka) tuli
+  - Fungsi gramatikal: N – nominative plural indefinite noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative plural indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 2:171:13](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A171%3A13%29)
 ## Pertanyaan terbuka
 
 ## Tautan

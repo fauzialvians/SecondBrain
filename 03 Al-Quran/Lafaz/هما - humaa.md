@@ -18,6 +18,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فدلاهما بغرور فلما - 7-22#Teks ayat|Al-A'raf 7:22]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يستفتونك قل الله - 4-176#Teks ayat|An-Nisa 4:176]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-135#Teks ayat|An-Nisa 4:135]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن الصفا والمروة - 2-158#Teks ayat|Al-Baqarah 2:158]"
 cssclasses:
   - arabic-note
 ---
@@ -164,6 +165,14 @@ cssclasses:
   - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person dual personal pronoun ; جار ومجرور`
   - Sumber: [QAC 4:135:22](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A135%3A22%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إن الصفا والمروة - 2-158#Teks ayat|Al-Baqarah 2:158]]
+  - Bentuk ayat: `بِهِمَا ۚ`
+  - Makna pada ayat: diantara keduanya
+  - Fungsi gramatikal: P – prefixed preposition bi ; PRON – 3rd person dual personal pronoun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; PRON – 3rd person dual personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:158:17](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A158%3A17%29)
 ## Pertanyaan terbuka
 
 ## Tautan

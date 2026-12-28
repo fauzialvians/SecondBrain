@@ -13,6 +13,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قل تعالوا أتل - 6-151#Teks ayat|Al-An'am 6:151]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/واعبدوا الله ولا - 4-36#Teks ayat|An-Nisa 4:36]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/فكيف إذا أصابتهم - 4-62#Teks ayat|An-Nisa 4:62]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-178#Teks ayat|Al-Baqarah 2:178]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الطلاق مرتان فإمساك - 2-229#Teks ayat|Al-Baqarah 2:229]"
 cssclasses:
   - arabic-note
 ---
@@ -114,6 +116,22 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine indefinite (form IV) verbal noun ; اسم منصوب`
   - Sumber: [QAC 4:62:15](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A62%3A15%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-178#Teks ayat|Al-Baqarah 2:178]]
+  - Bentuk ayat: `بِإِحْسَانٍ ۗ`
+  - Makna pada ayat: dengan baik
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine indefinite (form IV) verbal noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine indefinite (form IV) verbal noun ; جار ومجرور`
+  - Sumber: [QAC 2:178:25](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A178%3A25%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الطلاق مرتان فإمساك - 2-229#Teks ayat|Al-Baqarah 2:229]]
+  - Bentuk ayat: `بِإِحْسَانٍ ۗ`
+  - Makna pada ayat: dengan cara yang baik
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine indefinite (form IV) verbal noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine indefinite (form IV) verbal noun ; جار ومجرور`
+  - Sumber: [QAC 2:229:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A229%3A7%29)
 ## Pertanyaan terbuka
 
 

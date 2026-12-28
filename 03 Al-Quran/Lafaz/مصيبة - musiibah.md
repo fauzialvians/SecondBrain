@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/فكيف إذا أصابتهم - 4-62#Teks ayat|An-Nisa 4:62]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/وإن منكم لمن - 4-72#Teks ayat|An-Nisa 4:72]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/أولما أصابتكم مصيبة - 3-165#Teks ayat|Ali 'Imran 3:165]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الذين إذا أصابتهم - 2-156#Teks ayat|Al-Baqarah 2:156]"
 cssclasses:
   - arabic-note
 ---
@@ -113,6 +114,13 @@ cssclasses:
   - Morfologi QAC: `N – nominative feminine indefinite (form IV) active participle ; اسم مرفوع`
   - Sumber: [QAC 3:165:3](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A165%3A3%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الذين إذا أصابتهم - 2-156#Teks ayat|Al-Baqarah 2:156]]
+  - Bentuk ayat: `مُّصِيبَةٌ`
+  - Makna pada ayat: musibah
+  - Fungsi gramatikal: N – nominative feminine indefinite (form IV) active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine indefinite (form IV) active participle ; اسم مرفوع`
+  - Sumber: [QAC 2:156:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A156%3A4%29)
 ## Pertanyaan terbuka
 
 

@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "mengikuti"
 occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/وقولهم إنا قتلنا - 4-157#Teks ayat|An-Nisa 4:157]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-178#Teks ayat|Al-Baqarah 2:178]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine (form VIII) verbal noun ; اسم منصوب`
   - Sumber: [QAC 4:157:30](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A157%3A30%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-178#Teks ayat|Al-Baqarah 2:178]]
+  - Bentuk ayat: `فَاتِّبَاعٌ`
+  - Makna pada ayat: maka hendaklah mengikuti
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; N – nominative masculine indefinite (form VIII) verbal noun ; الفاء عاطفة ; اسم مرفوع
+  - Imbuhan: `فَ` (partikel fa prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; N – nominative masculine indefinite (form VIII) verbal noun ; الفاء عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 2:178:21](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A178%3A21%29)
 ## Pertanyaan terbuka
 
 ## Tautan

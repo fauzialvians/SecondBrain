@@ -35,6 +35,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الناس اتقوا - 4-1#Teks ayat|An-Nisa 4:1]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/وإن خفتم ألا - 4-3#Teks ayat|An-Nisa 4:3]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يوصيكم الله في - 4-11#Teks ayat|An-Nisa 4:11]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/كان الناس أمة - 2-213#Teks ayat|Al-Baqarah 2:213]"
 cssclasses:
   - arabic-note
 ---
@@ -305,6 +306,13 @@ cssclasses:
   - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 4:11:20](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A11%3A20%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/كان الناس أمة - 2-213#Teks ayat|Al-Baqarah 2:213]]
+  - Bentuk ayat: `وَاحِدَةً`
+  - Makna pada ayat: (yang) satu
+  - Fungsi gramatikal: ADJ – accusative feminine indefinite adjective ; صفة منصوبة
+  - Morfologi QAC: `ADJ – accusative feminine indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 2:213:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A213%3A4%29)
 ## Pertanyaan terbuka
 
 ## Tautan

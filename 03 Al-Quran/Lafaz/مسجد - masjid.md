@@ -20,6 +20,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قل أمر ربي - 7-29#Teks ayat|Al-A'raf 7:29]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/يا بني آدم خذوا - 7-31#Teks ayat|Al-A'raf 7:31]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-2#Teks ayat|Al-Ma'idah 5:2]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قد نرى تقلب - 2-144#Teks ayat|Al-Baqarah 2:144]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومن حيث خرجت - 2-149#Teks ayat|Al-Baqarah 2:149]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومن حيث خرجت - 2-150#Teks ayat|Al-Baqarah 2:150]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/واقتلوهم حيث ثقفتموهم - 2-191#Teks ayat|Al-Baqarah 2:191]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وأتموا الحج والعمرة - 2-196#Teks ayat|Al-Baqarah 2:196]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يسألونك عن الشهر - 2-217#Teks ayat|Al-Baqarah 2:217]"
 cssclasses:
   - arabic-note
 ---
@@ -176,6 +182,49 @@ cssclasses:
   - Morfologi QAC: `N – genitive masculine noun → Masjid al-Haram ; اسم مجرور`
   - Sumber: [QAC 5:2:34](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A2%3A34%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قد نرى تقلب - 2-144#Teks ayat|Al-Baqarah 2:144]]
+  - Bentuk ayat: `الْمَسْجِدِ`
+  - Makna pada ayat: Masjidil
+  - Fungsi gramatikal: N – genitive masculine noun → Masjid al-Haram ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun → Masjid al-Haram ; اسم مجرور`
+  - Sumber: [QAC 2:144:13](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A144%3A13%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومن حيث خرجت - 2-149#Teks ayat|Al-Baqarah 2:149]]
+  - Bentuk ayat: `الْمَسْجِدِ`
+  - Makna pada ayat: Masjidil
+  - Fungsi gramatikal: N – genitive masculine noun → Masjid al-Haram ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun → Masjid al-Haram ; اسم مجرور`
+  - Sumber: [QAC 2:149:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A149%3A7%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومن حيث خرجت - 2-150#Teks ayat|Al-Baqarah 2:150]]
+  - Bentuk ayat: `الْمَسْجِدِ`
+  - Makna pada ayat: Masjidil
+  - Fungsi gramatikal: N – genitive masculine noun → Masjid al-Haram ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun → Masjid al-Haram ; اسم مجرور`
+  - Sumber: [QAC 2:150:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A150%3A7%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/واقتلوهم حيث ثقفتموهم - 2-191#Teks ayat|Al-Baqarah 2:191]]
+  - Bentuk ayat: `الْمَسْجِدِ`
+  - Makna pada ayat: Masjidil
+  - Fungsi gramatikal: N – genitive masculine noun → Masjid al-Haram ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun → Masjid al-Haram ; اسم مجرور`
+  - Sumber: [QAC 2:191:15](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A191%3A15%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وأتموا الحج والعمرة - 2-196#Teks ayat|Al-Baqarah 2:196]]
+  - Bentuk ayat: `الْمَسْجِدِ`
+  - Makna pada ayat: Masjidil
+  - Fungsi gramatikal: N – genitive masculine noun → Masjid al-Haram ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun → Masjid al-Haram ; اسم مجرور`
+  - Sumber: [QAC 2:196:65](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A196%3A65%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يسألونك عن الشهر - 2-217#Teks ayat|Al-Baqarah 2:217]]
+  - Bentuk ayat: `وَالْمَسْجِدِ`
+  - Makna pada ayat: dan Masjidil
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun → Masjid al-Haram ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun → Masjid al-Haram ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 2:217:17](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A217%3A17%29)
 ## Pertanyaan terbuka
 
 ## Tautan

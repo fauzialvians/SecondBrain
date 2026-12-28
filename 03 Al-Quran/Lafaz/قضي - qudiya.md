@@ -23,6 +23,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/ولو أن لكل - 10-54#Teks ayat|Yunus 10:54]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وقالوا لولا أنزل - 6-8#Teks ayat|Al-An'am 6:8]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قل لو أن - 6-58#Teks ayat|Al-An'am 6:58]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/هل ينظرون إلا - 2-210#Teks ayat|Al-Baqarah 2:210]"
 cssclasses:
   - arabic-note
 ---
@@ -196,6 +197,14 @@ cssclasses:
   - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 3rd person masculine singular passive perfect verb ; اللام لام التوكيد ; فعل ماض مبني للمجهول`
   - Sumber: [QAC 6:58:8](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A58%3A8%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/هل ينظرون إلا - 2-210#Teks ayat|Al-Baqarah 2:210]]
+  - Bentuk ayat: `وَقُضِيَ`
+  - Makna pada ayat: dan telah diputuskan
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular passive perfect verb ; الواو استئنافية ; فعل ماض مبني للمجهول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular passive perfect verb ; الواو استئنافية ; فعل ماض مبني للمجهول`
+  - Sumber: [QAC 2:210:12](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A210%3A12%29)
 ## Pertanyaan terbuka
 
 ## Tautan
