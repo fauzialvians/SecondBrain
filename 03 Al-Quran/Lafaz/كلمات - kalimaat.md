@@ -16,6 +16,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/وإذ يعدكم الله - 8-7#Teks ayat|Al-Anfal 8:7]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وتمت كلمت ربك - 6-115#Teks ayat|Al-An'am 6:115]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ولقد كذبت رسل - 6-34#Teks ayat|Al-An'am 6:34]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فتلقى آدم من - 2-37#Teks ayat|Al-Baqarah 2:37]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ ابتلى إبراهيم - 2-124#Teks ayat|Al-Baqarah 2:124]"
 cssclasses:
   - arabic-note
 ---
@@ -144,6 +146,21 @@ cssclasses:
   - Morfologi QAC: `P – prefixed preposition lām ; N – genitive feminine plural noun ; جار ومجرور`
   - Sumber: [QAC 6:34:16](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A34%3A16%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فتلقى آدم من - 2-37#Teks ayat|Al-Baqarah 2:37]]
+  - Bentuk ayat: `كَلِمَاتٍ`
+  - Makna pada ayat: beberapa kalimat
+  - Fungsi gramatikal: N – accusative feminine plural indefinite noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine plural indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 2:37:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A37%3A5%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ ابتلى إبراهيم - 2-124#Teks ayat|Al-Baqarah 2:124]]
+  - Bentuk ayat: `بِكَلِمَاتٍ`
+  - Makna pada ayat: dengan beberapa kalimat
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine plural indefinite noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine plural indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 2:124:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A124%3A5%29)
 ## Pertanyaan terbuka
 
 ## Tautan

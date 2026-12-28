@@ -46,6 +46,8 @@ occurrences:
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/هو الذي أنزل - 3-7#Teks ayat|Ali 'Imran 3:7]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/فأما الذين كفروا - 3-56#Teks ayat|Ali 'Imran 3:56]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/وأما الذين آمنوا - 3-57#Teks ayat|Ali 'Imran 3:57]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن الله لا - 2-26#Teks ayat|Al-Baqarah 2:26]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قلنا اهبطوا منها - 2-38#Teks ayat|Al-Baqarah 2:38]"
 cssclasses:
   - arabic-note
 ---
@@ -409,6 +411,30 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; EXL – explanation particle ; الواو عاطفة ; حرف تفصيل`
   - Sumber: [QAC 3:57:1](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A57%3A1%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إن الله لا - 2-26#Teks ayat|Al-Baqarah 2:26]]
+  - Bentuk ayat: `فَأَمَّا`
+  - Makna pada ayat: maka adapun
+  - Fungsi gramatikal: REM – prefixed resumption particle ; EXL – explanation particle ; الفاء استئنافية ; حرف تفصيل
+  - Imbuhan: `فَ` (partikel fa prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; EXL – explanation particle ; الفاء استئنافية ; حرف تفصيل`
+  - Sumber: [QAC 2:26:12](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A26%3A12%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إن الله لا - 2-26#Teks ayat|Al-Baqarah 2:26]]
+  - Bentuk ayat: `وَأَمَّا`
+  - Makna pada ayat: dan adapun
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; EXL – explanation particle ; الواو عاطفة ; حرف تفصيل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; EXL – explanation particle ; الواو عاطفة ; حرف تفصيل`
+  - Sumber: [QAC 2:26:20](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A26%3A20%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قلنا اهبطوا منها - 2-38#Teks ayat|Al-Baqarah 2:38]]
+  - Bentuk ayat: `فَإِمَّا`
+  - Makna pada ayat: maka jika
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional particle ; الفاء استئنافية ; حرف شرط
+  - Imbuhan: `فَ` (partikel fa prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional particle ; الفاء استئنافية ; حرف شرط`
+  - Sumber: [QAC 2:38:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A38%3A5%29)
 ## Pertanyaan terbuka
 
 ## Tautan

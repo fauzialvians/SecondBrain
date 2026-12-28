@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قل أندعو من - 6-71#Teks ayat|Al-An'am 6:71]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/إن تمسسكم حسنة - 3-120#Teks ayat|Ali 'Imran 3:120]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وما محمد إلا - 3-144#Teks ayat|Ali 'Imran 3:144]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/واتبعوا ما تتلو - 2-102#Teks ayat|Al-Baqarah 2:102]"
 cssclasses:
   - arabic-note
 ---
@@ -120,6 +121,14 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
   - Sumber: [QAC 3:144:22](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A144%3A22%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/واتبعوا ما تتلو - 2-102#Teks ayat|Al-Baqarah 2:102]]
+  - Bentuk ayat: `يَضُرُّهُمْ`
+  - Makna pada ayat: memberi mudharat kepada mereka
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 2:102:54](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A102%3A54%29)
 ## Pertanyaan terbuka
 
 ## Tautan

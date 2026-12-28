@@ -1297,6 +1297,38 @@ occurrences:
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تر إلى - 2-246#Teks ayat|Al-Baqarah 2:246]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقال لهم نبيهم - 2-247#Teks ayat|Al-Baqarah 2:247]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقال لهم نبيهم - 2-248#Teks ayat|Al-Baqarah 2:248]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ذلك الكتاب لا - 2-2#Teks ayat|Al-Baqarah 2:2]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/في قلوبهم مرض - 2-10#Teks ayat|Al-Baqarah 2:10]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا قيل لهم - 2-11#Teks ayat|Al-Baqarah 2:11]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الله يستهزئ بهم - 2-15#Teks ayat|Al-Baqarah 2:15]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/مثلهم كمثل الذي - 2-17#Teks ayat|Al-Baqarah 2:17]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أو كصيب من - 2-19#Teks ayat|Al-Baqarah 2:19]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يكاد البرق يخطف - 2-20#Teks ayat|Al-Baqarah 2:20]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإن كنتم في - 2-23#Teks ayat|Al-Baqarah 2:23]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وبشر الذين آمنوا - 2-25#Teks ayat|Al-Baqarah 2:25]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الذين ينقضون عهد - 2-27#Teks ayat|Al-Baqarah 2:27]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/هو الذي خلق - 2-29#Teks ayat|Al-Baqarah 2:29]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال ربك - 2-30#Teks ayat|Al-Baqarah 2:30]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فأزلهما الشيطان عنها - 2-36#Teks ayat|Al-Baqarah 2:36]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/والذين كفروا وكذبوا - 2-39#Teks ayat|Al-Baqarah 2:39]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ نجيناكم من - 2-49#Teks ayat|Al-Baqarah 2:49]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ استسقى موسى - 2-60#Teks ayat|Al-Baqarah 2:60]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ أخذنا ميثاقكم - 2-63#Teks ayat|Al-Baqarah 2:63]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولقد علمتم الذين - 2-65#Teks ayat|Al-Baqarah 2:65]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قال إنه يقول - 2-71#Teks ayat|Al-Baqarah 2:71]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قتلتم نفسا - 2-72#Teks ayat|Al-Baqarah 2:72]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/بلى من كسب - 2-81#Teks ayat|Al-Baqarah 2:81]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/والذين آمنوا وعملوا - 2-82#Teks ayat|Al-Baqarah 2:82]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ثم أنتم هؤلاء - 2-85#Teks ayat|Al-Baqarah 2:85]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ أخذنا ميثاقكم - 2-93#Teks ayat|Al-Baqarah 2:93]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/واتبعوا ما تتلو - 2-102#Teks ayat|Al-Baqarah 2:102]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقالت اليهود ليست - 2-113#Teks ayat|Al-Baqarah 2:113]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومن أظلم ممن - 2-114#Teks ayat|Al-Baqarah 2:114]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقالوا اتخذ الله - 2-116#Teks ayat|Al-Baqarah 2:116]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ربنا وابعث فيهم - 2-129#Teks ayat|Al-Baqarah 2:129]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومن يرغب عن - 2-130#Teks ayat|Al-Baqarah 2:130]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فإن آمنوا بمثل - 2-137#Teks ayat|Al-Baqarah 2:137]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قل أتحاجوننا في - 2-139#Teks ayat|Al-Baqarah 2:139]"
 cssclasses:
   - arabic-note
 ---
@@ -13408,6 +13440,318 @@ cssclasses:
   - Fungsi gramatikal: P – preposition ; حرف جر
   - Morfologi QAC: `P – preposition ; حرف جر`
   - Sumber: [QAC 2:248:24](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A248%3A24%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ذلك الكتاب لا - 2-2#Teks ayat|Al-Baqarah 2:2]]
+  - Bentuk ayat: `فِيهِ ۛ`
+  - Makna pada ayat: didalamnya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هِ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:2:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A2%3A5%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/في قلوبهم مرض - 2-10#Teks ayat|Al-Baqarah 2:10]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:10:1](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A10%3A1%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا قيل لهم - 2-11#Teks ayat|Al-Baqarah 2:11]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:11:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A11%3A6%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الله يستهزئ بهم - 2-15#Teks ayat|Al-Baqarah 2:15]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:15:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A15%3A5%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/مثلهم كمثل الذي - 2-17#Teks ayat|Al-Baqarah 2:17]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:17:14](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A17%3A14%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أو كصيب من - 2-19#Teks ayat|Al-Baqarah 2:19]]
+  - Bentuk ayat: `فِيهِ`
+  - Makna pada ayat: didalamnya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هِ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:19:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A19%3A5%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أو كصيب من - 2-19#Teks ayat|Al-Baqarah 2:19]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:19:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A19%3A11%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يكاد البرق يخطف - 2-20#Teks ayat|Al-Baqarah 2:20]]
+  - Bentuk ayat: `فِيهِ`
+  - Makna pada ayat: didalamnya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هِ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:20:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A20%3A9%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإن كنتم في - 2-23#Teks ayat|Al-Baqarah 2:23]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:23:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A23%3A3%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وبشر الذين آمنوا - 2-25#Teks ayat|Al-Baqarah 2:25]]
+  - Bentuk ayat: `فِيهَا`
+  - Makna pada ayat: didalamnya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هَا` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:25:29](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A25%3A29%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وبشر الذين آمنوا - 2-25#Teks ayat|Al-Baqarah 2:25]]
+  - Bentuk ayat: `فِيهَا`
+  - Makna pada ayat: didalamnya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هَا` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:25:33](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A25%3A33%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الذين ينقضون عهد - 2-27#Teks ayat|Al-Baqarah 2:27]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:27:16](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A27%3A16%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/هو الذي خلق - 2-29#Teks ayat|Al-Baqarah 2:29]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: pada
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:29:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A29%3A6%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال ربك - 2-30#Teks ayat|Al-Baqarah 2:30]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:30:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A30%3A7%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال ربك - 2-30#Teks ayat|Al-Baqarah 2:30]]
+  - Bentuk ayat: `فِيهَا`
+  - Makna pada ayat: di dalamnya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هَا` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:30:12](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A30%3A12%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال ربك - 2-30#Teks ayat|Al-Baqarah 2:30]]
+  - Bentuk ayat: `فِيهَا`
+  - Makna pada ayat: didalamnya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هَا` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:30:15](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A30%3A15%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فأزلهما الشيطان عنها - 2-36#Teks ayat|Al-Baqarah 2:36]]
+  - Bentuk ayat: `فِيهِ ۖ`
+  - Makna pada ayat: di dalamnya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هِ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:36:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A36%3A7%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فأزلهما الشيطان عنها - 2-36#Teks ayat|Al-Baqarah 2:36]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:36:14](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A36%3A14%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/والذين كفروا وكذبوا - 2-39#Teks ayat|Al-Baqarah 2:39]]
+  - Bentuk ayat: `فِيهَا`
+  - Makna pada ayat: didalamnya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هَا` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:39:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A39%3A9%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ نجيناكم من - 2-49#Teks ayat|Al-Baqarah 2:49]]
+  - Bentuk ayat: `وَفِي`
+  - Makna pada ayat: dan pada
+  - Fungsi gramatikal: REM – prefixed resumption particle ; P – preposition ; الواو استئنافية ; حرف جر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; P – preposition ; الواو استئنافية ; حرف جر`
+  - Sumber: [QAC 2:49:13](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A49%3A13%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ استسقى موسى - 2-60#Teks ayat|Al-Baqarah 2:60]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:60:26](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A60%3A26%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ أخذنا ميثاقكم - 2-63#Teks ayat|Al-Baqarah 2:63]]
+  - Bentuk ayat: `فِيهِ`
+  - Makna pada ayat: didalamnya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هِ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:63:13](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A63%3A13%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولقد علمتم الذين - 2-65#Teks ayat|Al-Baqarah 2:65]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: pada
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:65:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A65%3A6%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قال إنه يقول - 2-71#Teks ayat|Al-Baqarah 2:71]]
+  - Bentuk ayat: `فِيهَا ۚ`
+  - Makna pada ayat: padanya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هَا` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:71:16](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A71%3A16%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قتلتم نفسا - 2-72#Teks ayat|Al-Baqarah 2:72]]
+  - Bentuk ayat: `فِيهَا ۖ`
+  - Makna pada ayat: tentang hal itu
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هَا` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:72:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A72%3A5%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/بلى من كسب - 2-81#Teks ayat|Al-Baqarah 2:81]]
+  - Bentuk ayat: `فِيهَا`
+  - Makna pada ayat: di dalamnya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هَا` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:81:12](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A81%3A12%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/والذين آمنوا وعملوا - 2-82#Teks ayat|Al-Baqarah 2:82]]
+  - Bentuk ayat: `فِيهَا`
+  - Makna pada ayat: didalamnya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هَا` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:82:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A82%3A9%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ثم أنتم هؤلاء - 2-85#Teks ayat|Al-Baqarah 2:85]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:85:36](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A85%3A36%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ أخذنا ميثاقكم - 2-93#Teks ayat|Al-Baqarah 2:93]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:93:16](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A93%3A16%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/واتبعوا ما تتلو - 2-102#Teks ayat|Al-Baqarah 2:102]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:102:63](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A102%3A63%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقالت اليهود ليست - 2-113#Teks ayat|Al-Baqarah 2:113]]
+  - Bentuk ayat: `فِيمَا`
+  - Makna pada ayat: didalam apa
+  - Fungsi gramatikal: P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول
+  - Morfologi QAC: `P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول`
+  - Sumber: [QAC 2:113:28](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A113%3A28%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقالت اليهود ليست - 2-113#Teks ayat|Al-Baqarah 2:113]]
+  - Bentuk ayat: `فِيهِ`
+  - Makna pada ayat: didalamnya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هِ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:113:30](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A113%3A30%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومن أظلم ممن - 2-114#Teks ayat|Al-Baqarah 2:114]]
+  - Bentuk ayat: `فِيهَا`
+  - Makna pada ayat: didalamnya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هَا` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:114:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A114%3A9%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومن أظلم ممن - 2-114#Teks ayat|Al-Baqarah 2:114]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:114:12](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A114%3A12%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومن أظلم ممن - 2-114#Teks ayat|Al-Baqarah 2:114]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:114:23](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A114%3A23%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومن أظلم ممن - 2-114#Teks ayat|Al-Baqarah 2:114]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:114:27](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A114%3A27%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقالوا اتخذ الله - 2-116#Teks ayat|Al-Baqarah 2:116]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:116:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A116%3A9%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ربنا وابعث فيهم - 2-129#Teks ayat|Al-Baqarah 2:129]]
+  - Bentuk ayat: `فِيهِمْ`
+  - Makna pada ayat: pada/untuk mereka
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `هِمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:129:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A129%3A3%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومن يرغب عن - 2-130#Teks ayat|Al-Baqarah 2:130]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:130:12](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A130%3A12%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومن يرغب عن - 2-130#Teks ayat|Al-Baqarah 2:130]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: di
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:130:15](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A130%3A15%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فإن آمنوا بمثل - 2-137#Teks ayat|Al-Baqarah 2:137]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: dalam
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:137:13](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A137%3A13%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قل أتحاجوننا في - 2-139#Teks ayat|Al-Baqarah 2:139]]
+  - Bentuk ayat: `فِي`
+  - Makna pada ayat: tentang
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:139:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A139%3A3%29)
 ## Pertanyaan terbuka
 
 ## Tautan

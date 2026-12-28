@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ولا تقربوا مال - 6-152#Teks ayat|Al-An'am 6:152]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإلى مدين أخاهم - 7-85#Teks ayat|Al-A'raf 7:85]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-1#Teks ayat|Al-Ma'idah 5:1]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا بني إسرائيل اذكروا - 2-40#Teks ayat|Al-Baqarah 2:40]"
 cssclasses:
   - arabic-note
 ---
@@ -112,6 +113,14 @@ cssclasses:
   - Morfologi QAC: `V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 5:1:4](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A1%3A4%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا بني إسرائيل اذكروا - 2-40#Teks ayat|Al-Baqarah 2:40]]
+  - Bentuk ayat: `وَأَوْفُوا`
+  - Makna pada ayat: dan penuhilah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form IV) imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:40:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A40%3A8%29)
 ## Pertanyaan terbuka
 
 ## Tautan

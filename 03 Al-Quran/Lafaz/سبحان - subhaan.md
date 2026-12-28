@@ -44,6 +44,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وجعلوا لله شركاء - 6-100#Teks ayat|Al-An'am 6:100]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أهل الكتاب لا - 4-171#Teks ayat|An-Nisa 4:171]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/الذين يذكرون الله - 3-191#Teks ayat|Ali 'Imran 3:191]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قالوا سبحانك لا - 2-32#Teks ayat|Al-Baqarah 2:32]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقالوا اتخذ الله - 2-116#Teks ayat|Al-Baqarah 2:116]"
 cssclasses:
   - arabic-note
 ---
@@ -392,6 +394,22 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 3:191:18](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A191%3A18%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قالوا سبحانك لا - 2-32#Teks ayat|Al-Baqarah 2:32]]
+  - Bentuk ayat: `سُبْحَانَكَ`
+  - Makna pada ayat: Maha Suci Engkau
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:32:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A32%3A2%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقالوا اتخذ الله - 2-116#Teks ayat|Al-Baqarah 2:116]]
+  - Bentuk ayat: `سُبْحَانَهُ ۖ`
+  - Makna pada ayat: Maha Suci Dia
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:116:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A116%3A5%29)
 ## Pertanyaan terbuka
 
 

@@ -38,6 +38,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/وإذا ضربتم في - 4-101#Teks ayat|An-Nisa 4:101]]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الناس كلوا - 2-168#Teks ayat|Al-Baqarah 2:168]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-208#Teks ayat|Al-Baqarah 2:208]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فأزلهما الشيطان عنها - 2-36#Teks ayat|Al-Baqarah 2:36]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قل من كان عدوا - 2-97#Teks ayat|Al-Baqarah 2:97]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/من كان عدوا - 2-98#Teks ayat|Al-Baqarah 2:98]"
 cssclasses:
   - arabic-note
 ---
@@ -384,6 +387,34 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 2:208:14](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A208%3A14%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فأزلهما الشيطان عنها - 2-36#Teks ayat|Al-Baqarah 2:36]]
+  - Bentuk ayat: `عَدُوٌّ ۖ`
+  - Makna pada ayat: menjadi musuh
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 2:36:12](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A36%3A12%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قل من كان عدوا - 2-97#Teks ayat|Al-Baqarah 2:97]]
+  - Bentuk ayat: `عَدُوًّا`
+  - Makna pada ayat: musuh
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 2:97:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A97%3A4%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/من كان عدوا - 2-98#Teks ayat|Al-Baqarah 2:98]]
+  - Bentuk ayat: `عَدُوًّا`
+  - Makna pada ayat: musuh
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 2:98:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A98%3A3%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/من كان عدوا - 2-98#Teks ayat|Al-Baqarah 2:98]]
+  - Bentuk ayat: `عَدُوٌّ`
+  - Makna pada ayat: musuh
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 2:98:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A98%3A11%29)
 ## Pertanyaan terbuka
 
 

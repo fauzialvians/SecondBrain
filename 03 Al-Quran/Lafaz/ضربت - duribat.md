@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "ditimpakan"
 occurrences:
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ضربت عليهم الذلة - 3-112#Teks ayat|Ali 'Imran 3:112]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قلتم يا موسى - 2-61#Teks ayat|Al-Baqarah 2:61]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,14 @@ cssclasses:
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person feminine singular passive perfect verb ; الواو عاطفة ; فعل ماض مبني للمجهول`
   - Sumber: [QAC 3:112:18](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A112%3A18%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قلتم يا موسى - 2-61#Teks ayat|Al-Baqarah 2:61]]
+  - Bentuk ayat: `وَضُرِبَتْ`
+  - Makna pada ayat: dan ditimpakan
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person feminine singular passive perfect verb ; الواو استئنافية ; فعل ماض مبني للمجهول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person feminine singular passive perfect verb ; الواو استئنافية ; فعل ماض مبني للمجهول`
+  - Sumber: [QAC 2:61:37](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A61%3A37%29)
 ## Pertanyaan terbuka
 
 ## Tautan

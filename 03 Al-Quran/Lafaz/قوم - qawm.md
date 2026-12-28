@@ -348,6 +348,10 @@ occurrences:
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن في خلق السماوات - 2-164#Teks ayat|Al-Baqarah 2:164]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/فإن طلقها فلا - 2-230#Teks ayat|Al-Baqarah 2:230]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولما برزوا لجالوت - 2-250#Teks ayat|Al-Baqarah 2:250]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال موسى - 2-54#Teks ayat|Al-Baqarah 2:54]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ استسقى موسى - 2-60#Teks ayat|Al-Baqarah 2:60]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال موسى - 2-67#Teks ayat|Al-Baqarah 2:67]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقال الذين لا - 2-118#Teks ayat|Al-Baqarah 2:118]"
 cssclasses:
   - arabic-note
 ---
@@ -3548,6 +3552,46 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 2:250:14](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A250%3A14%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال موسى - 2-54#Teks ayat|Al-Baqarah 2:54]]
+  - Bentuk ayat: `لِقَوْمِهِ`
+  - Makna pada ayat: kepada kaumnya
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `لِ` (imbuhan prefiks), `هِ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:54:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A54%3A4%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال موسى - 2-54#Teks ayat|Al-Baqarah 2:54]]
+  - Bentuk ayat: `يَا قَوْمِ`
+  - Makna pada ayat: wahai kaumku
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – accusative masculine noun ; PRON – 1st person singular possessive pronoun ; أداة نداء ; اسم منصوب والياء المحذوفة ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `يَ` (imbuhan prefiks)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – accusative masculine noun ; PRON – 1st person singular possessive pronoun ; أداة نداء ; اسم منصوب والياء المحذوفة ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:54:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A54%3A5%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ استسقى موسى - 2-60#Teks ayat|Al-Baqarah 2:60]]
+  - Bentuk ayat: `لِقَوْمِهِ`
+  - Makna pada ayat: untuk kaumnya
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `لِ` (imbuhan prefiks), `هِ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:60:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A60%3A4%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال موسى - 2-67#Teks ayat|Al-Baqarah 2:67]]
+  - Bentuk ayat: `لِقَوْمِهِ`
+  - Makna pada ayat: kepada kaumnya
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `لِ` (imbuhan prefiks), `هِ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:67:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A67%3A4%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقال الذين لا - 2-118#Teks ayat|Al-Baqarah 2:118]]
+  - Bentuk ayat: `لِقَوْمٍ`
+  - Makna pada ayat: kepada kaum
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine indefinite noun ; جار ومجرور
+  - Imbuhan: `لِ` (imbuhan prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 2:118:23](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A118%3A23%29)
 ## Pertanyaan terbuka
 
 

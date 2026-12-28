@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "permakluman/maklumat"
 occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/وأذان من الله - 9-3#Teks ayat|At-Tawbah 9:3]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أو كصيب من - 2-19#Teks ayat|Al-Baqarah 2:19]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,14 @@ cssclasses:
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine indefinite noun ; الواو عاطفة ; اسم مرفوع`
   - Sumber: [QAC 9:3:1](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A3%3A1%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أو كصيب من - 2-19#Teks ayat|Al-Baqarah 2:19]]
+  - Bentuk ayat: `آذَانِهِم`
+  - Makna pada ayat: telinga mereka
+  - Fungsi gramatikal: N – genitive feminine plural noun → Ear ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِم` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – genitive feminine plural noun → Ear ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:19:12](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A19%3A12%29)
 ## Pertanyaan terbuka
 
 ## Tautan

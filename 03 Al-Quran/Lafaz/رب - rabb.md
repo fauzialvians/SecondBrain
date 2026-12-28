@@ -843,6 +843,30 @@ occurrences:
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومنهم من يقول - 2-201#Teks ayat|Al-Baqarah 2:201]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقال لهم نبيهم - 2-248#Teks ayat|Al-Baqarah 2:248]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولما برزوا لجالوت - 2-250#Teks ayat|Al-Baqarah 2:250]"
+  - "[03 Al-Quran/Ayat/001 Al-Fatihah/الحمد لله رب - 1-2#Teks ayat|Al-Fatihah 1:2]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أولئك على هدى - 2-5#Teks ayat|Al-Baqarah 2:5]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الناس اعبدوا - 2-21#Teks ayat|Al-Baqarah 2:21]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن الله لا - 2-26#Teks ayat|Al-Baqarah 2:26]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال ربك - 2-30#Teks ayat|Al-Baqarah 2:30]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فتلقى آدم من - 2-37#Teks ayat|Al-Baqarah 2:37]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الذين يظنون أنهم - 2-46#Teks ayat|Al-Baqarah 2:46]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ نجيناكم من - 2-49#Teks ayat|Al-Baqarah 2:49]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قلتم يا موسى - 2-61#Teks ayat|Al-Baqarah 2:61]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين آمنوا - 2-62#Teks ayat|Al-Baqarah 2:62]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قالوا ادع لنا - 2-68#Teks ayat|Al-Baqarah 2:68]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قالوا ادع لنا - 2-69#Teks ayat|Al-Baqarah 2:69]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قالوا ادع لنا - 2-70#Teks ayat|Al-Baqarah 2:70]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا لقوا الذين - 2-76#Teks ayat|Al-Baqarah 2:76]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ما يود الذين - 2-105#Teks ayat|Al-Baqarah 2:105]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/بلى من أسلم - 2-112#Teks ayat|Al-Baqarah 2:112]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ ابتلى إبراهيم - 2-124#Teks ayat|Al-Baqarah 2:124]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال إبراهيم - 2-126#Teks ayat|Al-Baqarah 2:126]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ يرفع إبراهيم - 2-127#Teks ayat|Al-Baqarah 2:127]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ربنا واجعلنا مسلمين - 2-128#Teks ayat|Al-Baqarah 2:128]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ربنا وابعث فيهم - 2-129#Teks ayat|Al-Baqarah 2:129]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إذ قال له ربه - 2-131#Teks ayat|Al-Baqarah 2:131]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قولوا آمنا بالله - 2-136#Teks ayat|Al-Baqarah 2:136]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قل أتحاجوننا في - 2-139#Teks ayat|Al-Baqarah 2:139]"
 cssclasses:
   - arabic-note
 ---
@@ -9156,6 +9180,212 @@ cssclasses:
   - Imbuhan: `نَا` (imbuhan/akhiran terlepas dari identitas canonical)
   - Morfologi QAC: `N – accusative masculine noun ; PRON – 1st person plural possessive pronoun ; اسم منصوب و«نا» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 2:250:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A250%3A6%29)
+
+- [[03 Al-Quran/Ayat/001 Al-Fatihah/الحمد لله رب - 1-2#Teks ayat|Al-Fatihah 1:2]]
+  - Bentuk ayat: `رَبِّ`
+  - Makna pada ayat: Tuhan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 1:2:3](https://corpus.quran.com/wordmorphology.jsp?location=%281%3A2%3A3%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أولئك على هدى - 2-5#Teks ayat|Al-Baqarah 2:5]]
+  - Bentuk ayat: `رَّبِّهِمْ ۖ`
+  - Makna pada ayat: Tuhan mereka
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:5:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A5%3A5%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الناس اعبدوا - 2-21#Teks ayat|Al-Baqarah 2:21]]
+  - Bentuk ayat: `رَبَّكُمُ`
+  - Makna pada ayat: Tuhan kalian
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمُ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:21:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A21%3A4%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إن الله لا - 2-26#Teks ayat|Al-Baqarah 2:26]]
+  - Bentuk ayat: `رَّبِّهِمْ ۖ`
+  - Makna pada ayat: Tuhannya
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:26:19](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A26%3A19%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال ربك - 2-30#Teks ayat|Al-Baqarah 2:30]]
+  - Bentuk ayat: `رَبُّكَ`
+  - Makna pada ayat: Tuhanmu
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:30:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A30%3A3%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فتلقى آدم من - 2-37#Teks ayat|Al-Baqarah 2:37]]
+  - Bentuk ayat: `رَّبِّهِ`
+  - Makna pada ayat: Tuhannya
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:37:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A37%3A4%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الذين يظنون أنهم - 2-46#Teks ayat|Al-Baqarah 2:46]]
+  - Bentuk ayat: `رَبِّهِمْ`
+  - Makna pada ayat: Tuhan mereka
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:46:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A46%3A5%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ نجيناكم من - 2-49#Teks ayat|Al-Baqarah 2:49]]
+  - Bentuk ayat: `رَّبِّكُمْ`
+  - Makna pada ayat: Tuhan kalian
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:49:17](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A49%3A17%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قلتم يا موسى - 2-61#Teks ayat|Al-Baqarah 2:61]]
+  - Bentuk ayat: `رَبَّكَ`
+  - Makna pada ayat: Tuhanmu
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:61:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A61%3A11%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين آمنوا - 2-62#Teks ayat|Al-Baqarah 2:62]]
+  - Bentuk ayat: `رَبِّهِمْ`
+  - Makna pada ayat: Tuhan mereka
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:62:18](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A62%3A18%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قالوا ادع لنا - 2-68#Teks ayat|Al-Baqarah 2:68]]
+  - Bentuk ayat: `رَبَّكَ`
+  - Makna pada ayat: Tuhanmu
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:68:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A68%3A4%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قالوا ادع لنا - 2-69#Teks ayat|Al-Baqarah 2:69]]
+  - Bentuk ayat: `رَبَّكَ`
+  - Makna pada ayat: Tuhanmu
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:69:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A69%3A4%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قالوا ادع لنا - 2-70#Teks ayat|Al-Baqarah 2:70]]
+  - Bentuk ayat: `رَبَّكَ`
+  - Makna pada ayat: Tuhanmu
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:70:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A70%3A4%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا لقوا الذين - 2-76#Teks ayat|Al-Baqarah 2:76]]
+  - Bentuk ayat: `رَبِّكُمْ ۚ`
+  - Makna pada ayat: Tuhan kalian
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:76:21](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A76%3A21%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ما يود الذين - 2-105#Teks ayat|Al-Baqarah 2:105]]
+  - Bentuk ayat: `رَّبِّكُمْ ۗ`
+  - Makna pada ayat: Tuhan kalian
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:105:16](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A105%3A16%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/بلى من أسلم - 2-112#Teks ayat|Al-Baqarah 2:112]]
+  - Bentuk ayat: `رَبِّهِ`
+  - Makna pada ayat: Tuhannya
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:112:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A112%3A11%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ ابتلى إبراهيم - 2-124#Teks ayat|Al-Baqarah 2:124]]
+  - Bentuk ayat: `رَبُّهُ`
+  - Makna pada ayat: Tuhannya
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:124:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A124%3A4%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال إبراهيم - 2-126#Teks ayat|Al-Baqarah 2:126]]
+  - Bentuk ayat: `رَبِّ`
+  - Makna pada ayat: Tuhanku
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم منصوب والياء المحذوفة ضمير متصل في محل جر بالاضافة
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم منصوب والياء المحذوفة ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:126:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A126%3A4%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ يرفع إبراهيم - 2-127#Teks ayat|Al-Baqarah 2:127]]
+  - Bentuk ayat: `رَبَّنَا`
+  - Makna pada ayat: ya Tuhan kami
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 1st person plural possessive pronoun ; اسم منصوب و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 1st person plural possessive pronoun ; اسم منصوب و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:127:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A127%3A8%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ربنا واجعلنا مسلمين - 2-128#Teks ayat|Al-Baqarah 2:128]]
+  - Bentuk ayat: `رَبَّنَا`
+  - Makna pada ayat: ya Tuhan kami
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 1st person plural possessive pronoun ; اسم منصوب و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 1st person plural possessive pronoun ; اسم منصوب و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:128:1](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A128%3A1%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ربنا وابعث فيهم - 2-129#Teks ayat|Al-Baqarah 2:129]]
+  - Bentuk ayat: `رَبَّنَا`
+  - Makna pada ayat: ya Tuhan kami
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 1st person plural possessive pronoun ; اسم منصوب و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 1st person plural possessive pronoun ; اسم منصوب و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:129:1](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A129%3A1%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إذ قال له ربه - 2-131#Teks ayat|Al-Baqarah 2:131]]
+  - Bentuk ayat: `رَبُّهُ`
+  - Makna pada ayat: Tuhannya
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:131:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A131%3A4%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إذ قال له ربه - 2-131#Teks ayat|Al-Baqarah 2:131]]
+  - Bentuk ayat: `لِرَبِّ`
+  - Makna pada ayat: kepada Tuhan
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `لِ` (imbuhan prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 2:131:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A131%3A8%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قولوا آمنا بالله - 2-136#Teks ayat|Al-Baqarah 2:136]]
+  - Bentuk ayat: `رَّبِّهِمْ`
+  - Makna pada ayat: Tuhan mereka
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:136:23](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A136%3A23%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قل أتحاجوننا في - 2-139#Teks ayat|Al-Baqarah 2:139]]
+  - Bentuk ayat: `رَبُّنَا`
+  - Makna pada ayat: Tuhan kami
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 1st person plural possessive pronoun ; اسم مرفوع و«نا» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `نَا` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 1st person plural possessive pronoun ; اسم مرفوع و«نا» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:139:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A139%3A6%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قل أتحاجوننا في - 2-139#Teks ayat|Al-Baqarah 2:139]]
+  - Bentuk ayat: `وَرَبُّكُمْ`
+  - Makna pada ayat: dan Tuhanmu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `كُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:139:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A139%3A7%29)
 ## Pertanyaan terbuka
 
 ## Tautan

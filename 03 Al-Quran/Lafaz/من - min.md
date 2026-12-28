@@ -2154,6 +2154,73 @@ occurrences:
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقال لهم نبيهم - 2-248#Teks ayat|Al-Baqarah 2:248]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/فلما فصل طالوت - 2-249#Teks ayat|Al-Baqarah 2:249]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/تلك آيات الله - 2-252#Teks ayat|Al-Baqarah 2:252]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/والذين يؤمنون بما - 2-4#Teks ayat|Al-Baqarah 2:4]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أولئك على هدى - 2-5#Teks ayat|Al-Baqarah 2:5]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومن الناس من - 2-8#Teks ayat|Al-Baqarah 2:8]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أو كصيب من - 2-19#Teks ayat|Al-Baqarah 2:19]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الناس اعبدوا - 2-21#Teks ayat|Al-Baqarah 2:21]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الذي جعل لكم - 2-22#Teks ayat|Al-Baqarah 2:22]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإن كنتم في - 2-23#Teks ayat|Al-Baqarah 2:23]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وبشر الذين آمنوا - 2-25#Teks ayat|Al-Baqarah 2:25]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن الله لا - 2-26#Teks ayat|Al-Baqarah 2:26]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الذين ينقضون عهد - 2-27#Teks ayat|Al-Baqarah 2:27]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قلنا للملائكة - 2-34#Teks ayat|Al-Baqarah 2:34]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقلنا يا آدم اسكن - 2-35#Teks ayat|Al-Baqarah 2:35]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فتلقى آدم من - 2-37#Teks ayat|Al-Baqarah 2:37]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قلنا اهبطوا منها - 2-38#Teks ayat|Al-Baqarah 2:38]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/واتقوا يوما لا - 2-48#Teks ayat|Al-Baqarah 2:48]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ نجيناكم من - 2-49#Teks ayat|Al-Baqarah 2:49]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ واعدنا موسى - 2-51#Teks ayat|Al-Baqarah 2:51]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ثم عفونا عنكم - 2-52#Teks ayat|Al-Baqarah 2:52]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ثم بعثناكم من - 2-56#Teks ayat|Al-Baqarah 2:56]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وظللنا عليكم الغمام - 2-57#Teks ayat|Al-Baqarah 2:57]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قلنا ادخلوا - 2-58#Teks ayat|Al-Baqarah 2:58]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فبدل الذين ظلموا - 2-59#Teks ayat|Al-Baqarah 2:59]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ استسقى موسى - 2-60#Teks ayat|Al-Baqarah 2:60]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قلتم يا موسى - 2-61#Teks ayat|Al-Baqarah 2:61]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ثم توليتم من - 2-64#Teks ayat|Al-Baqarah 2:64]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولقد علمتم الذين - 2-65#Teks ayat|Al-Baqarah 2:65]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال موسى - 2-67#Teks ayat|Al-Baqarah 2:67]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ثم قست قلوبكم - 2-74#Teks ayat|Al-Baqarah 2:74]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أفتطمعون أن يؤمنوا - 2-75#Teks ayat|Al-Baqarah 2:75]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومنهم أميون لا - 2-78#Teks ayat|Al-Baqarah 2:78]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فويل للذين يكتبون - 2-79#Teks ayat|Al-Baqarah 2:79]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ أخذنا ميثاق - 2-83#Teks ayat|Al-Baqarah 2:83]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ أخذنا ميثاقكم - 2-84#Teks ayat|Al-Baqarah 2:84]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ثم أنتم هؤلاء - 2-85#Teks ayat|Al-Baqarah 2:85]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولقد آتينا موسى - 2-87#Teks ayat|Al-Baqarah 2:87]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولما جاءهم كتاب - 2-89#Teks ayat|Al-Baqarah 2:89]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/بئسما اشتروا به - 2-90#Teks ayat|Al-Baqarah 2:90]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا قيل لهم - 2-91#Teks ayat|Al-Baqarah 2:91]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولقد جاءكم موسى - 2-92#Teks ayat|Al-Baqarah 2:92]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قل إن كانت - 2-94#Teks ayat|Al-Baqarah 2:94]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولتجدنهم أحرص الناس - 2-96#Teks ayat|Al-Baqarah 2:96]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أوكلما عاهدوا عهدا - 2-100#Teks ayat|Al-Baqarah 2:100]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولما جاءهم رسول - 2-101#Teks ayat|Al-Baqarah 2:101]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/واتبعوا ما تتلو - 2-102#Teks ayat|Al-Baqarah 2:102]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولو أنهم آمنوا - 2-103#Teks ayat|Al-Baqarah 2:103]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ما يود الذين - 2-105#Teks ayat|Al-Baqarah 2:105]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ما ننسخ من - 2-106#Teks ayat|Al-Baqarah 2:106]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تعلم أن - 2-107#Teks ayat|Al-Baqarah 2:107]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أم تريدون أن - 2-108#Teks ayat|Al-Baqarah 2:108]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ود كثير من - 2-109#Teks ayat|Al-Baqarah 2:109]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وأقيموا الصلاة وآتوا - 2-110#Teks ayat|Al-Baqarah 2:110]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومن أظلم ممن - 2-114#Teks ayat|Al-Baqarah 2:114]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقال الذين لا - 2-118#Teks ayat|Al-Baqarah 2:118]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولن ترضى عنك - 2-120#Teks ayat|Al-Baqarah 2:120]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/واتقوا يوما لا - 2-123#Teks ayat|Al-Baqarah 2:123]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ ابتلى إبراهيم - 2-124#Teks ayat|Al-Baqarah 2:124]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ جعلنا البيت - 2-125#Teks ayat|Al-Baqarah 2:125]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال إبراهيم - 2-126#Teks ayat|Al-Baqarah 2:126]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ يرفع إبراهيم - 2-127#Teks ayat|Al-Baqarah 2:127]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ربنا واجعلنا مسلمين - 2-128#Teks ayat|Al-Baqarah 2:128]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ربنا وابعث فيهم - 2-129#Teks ayat|Al-Baqarah 2:129]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومن يرغب عن - 2-130#Teks ayat|Al-Baqarah 2:130]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أم كنتم شهداء - 2-133#Teks ayat|Al-Baqarah 2:133]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقالوا كونوا هودا - 2-135#Teks ayat|Al-Baqarah 2:135]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قولوا آمنا بالله - 2-136#Teks ayat|Al-Baqarah 2:136]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/صبغة الله ومن - 2-138#Teks ayat|Al-Baqarah 2:138]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أم تقولون إن - 2-140#Teks ayat|Al-Baqarah 2:140]"
 cssclasses:
   - arabic-note
 ---
@@ -25010,6 +25077,799 @@ cssclasses:
   - Imbuhan: `لَ` (huruf taqlīd prefiks)
   - Morfologi QAC: `EMPH – emphatic prefix lām ; P – preposition ; اللام لام التوكيد ; حرف جر`
   - Sumber: [QAC 2:252:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A252%3A8%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/والذين يؤمنون بما - 2-4#Teks ayat|Al-Baqarah 2:4]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:4:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A4%3A8%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أولئك على هدى - 2-5#Teks ayat|Al-Baqarah 2:5]]
+  - Bentuk ayat: `مِّن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:5:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A5%3A4%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومن الناس من - 2-8#Teks ayat|Al-Baqarah 2:8]]
+  - Bentuk ayat: `وَمِنَ`
+  - Makna pada ayat: dan diantara
+  - Fungsi gramatikal: REM – prefixed resumption particle ; P – preposition ; الواو استئنافية ; حرف جر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; P – preposition ; الواو استئنافية ; حرف جر`
+  - Sumber: [QAC 2:8:1](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A8%3A1%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أو كصيب من - 2-19#Teks ayat|Al-Baqarah 2:19]]
+  - Bentuk ayat: `مِّنَ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:19:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A19%3A3%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أو كصيب من - 2-19#Teks ayat|Al-Baqarah 2:19]]
+  - Bentuk ayat: `مِّنَ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:19:13](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A19%3A13%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الناس اعبدوا - 2-21#Teks ayat|Al-Baqarah 2:21]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:21:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A21%3A8%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الذي جعل لكم - 2-22#Teks ayat|Al-Baqarah 2:22]]
+  - Bentuk ayat: `مِنَ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:22:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A22%3A9%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الذي جعل لكم - 2-22#Teks ayat|Al-Baqarah 2:22]]
+  - Bentuk ayat: `مِنَ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:22:14](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A22%3A14%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإن كنتم في - 2-23#Teks ayat|Al-Baqarah 2:23]]
+  - Bentuk ayat: `مِّن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:23:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A23%3A11%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإن كنتم في - 2-23#Teks ayat|Al-Baqarah 2:23]]
+  - Bentuk ayat: `مِّن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:23:15](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A23%3A15%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وبشر الذين آمنوا - 2-25#Teks ayat|Al-Baqarah 2:25]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:25:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A25%3A10%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وبشر الذين آمنوا - 2-25#Teks ayat|Al-Baqarah 2:25]]
+  - Bentuk ayat: `مِنْهَا`
+  - Makna pada ayat: dari padanya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هَا` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:25:15](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A25%3A15%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وبشر الذين آمنوا - 2-25#Teks ayat|Al-Baqarah 2:25]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:25:16](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A25%3A16%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وبشر الذين آمنوا - 2-25#Teks ayat|Al-Baqarah 2:25]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:25:23](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A25%3A23%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إن الله لا - 2-26#Teks ayat|Al-Baqarah 2:26]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:26:18](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A26%3A18%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الذين ينقضون عهد - 2-27#Teks ayat|Al-Baqarah 2:27]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:27:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A27%3A5%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قلنا للملائكة - 2-34#Teks ayat|Al-Baqarah 2:34]]
+  - Bentuk ayat: `مِنَ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:34:12](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A34%3A12%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقلنا يا آدم اسكن - 2-35#Teks ayat|Al-Baqarah 2:35]]
+  - Bentuk ayat: `مِنْهَا`
+  - Makna pada ayat: daripadanya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هَا` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:35:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A35%3A8%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقلنا يا آدم اسكن - 2-35#Teks ayat|Al-Baqarah 2:35]]
+  - Bentuk ayat: `مِنَ`
+  - Makna pada ayat: dari/termasuk
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:35:17](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A35%3A17%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فتلقى آدم من - 2-37#Teks ayat|Al-Baqarah 2:37]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:37:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A37%3A3%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قلنا اهبطوا منها - 2-38#Teks ayat|Al-Baqarah 2:38]]
+  - Bentuk ayat: `مِنْهَا`
+  - Makna pada ayat: daripadanya (surga)
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هَا` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:38:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A38%3A3%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قلنا اهبطوا منها - 2-38#Teks ayat|Al-Baqarah 2:38]]
+  - Bentuk ayat: `مِّنِّي`
+  - Makna pada ayat: daripadaKu
+  - Fungsi gramatikal: P – preposition ; PRON – 1st person singular object pronoun ; جار ومجرور
+  - Morfologi QAC: `P – preposition ; PRON – 1st person singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:38:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A38%3A7%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/واتقوا يوما لا - 2-48#Teks ayat|Al-Baqarah 2:48]]
+  - Bentuk ayat: `مِنْهَا`
+  - Makna pada ayat: daripadanya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هَا` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:48:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A48%3A11%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/واتقوا يوما لا - 2-48#Teks ayat|Al-Baqarah 2:48]]
+  - Bentuk ayat: `مِنْهَا`
+  - Makna pada ayat: daripadanya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هَا` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:48:15](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A48%3A15%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ نجيناكم من - 2-49#Teks ayat|Al-Baqarah 2:49]]
+  - Bentuk ayat: `مِّنْ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:49:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A49%3A3%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ نجيناكم من - 2-49#Teks ayat|Al-Baqarah 2:49]]
+  - Bentuk ayat: `مِّن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:49:16](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A49%3A16%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ واعدنا موسى - 2-51#Teks ayat|Al-Baqarah 2:51]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:51:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A51%3A9%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ثم عفونا عنكم - 2-52#Teks ayat|Al-Baqarah 2:52]]
+  - Bentuk ayat: `مِّن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:52:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A52%3A4%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ثم بعثناكم من - 2-56#Teks ayat|Al-Baqarah 2:56]]
+  - Bentuk ayat: `مِّن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:56:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A56%3A3%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وظللنا عليكم الغمام - 2-57#Teks ayat|Al-Baqarah 2:57]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:57:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A57%3A9%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قلنا ادخلوا - 2-58#Teks ayat|Al-Baqarah 2:58]]
+  - Bentuk ayat: `مِنْهَا`
+  - Makna pada ayat: daripadanya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هَا` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:58:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A58%3A7%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فبدل الذين ظلموا - 2-59#Teks ayat|Al-Baqarah 2:59]]
+  - Bentuk ayat: `مِّنَ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:59:14](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A59%3A14%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ استسقى موسى - 2-60#Teks ayat|Al-Baqarah 2:60]]
+  - Bentuk ayat: `مِنْهُ`
+  - Makna pada ayat: daripadanya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هُ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:60:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A60%3A10%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ استسقى موسى - 2-60#Teks ayat|Al-Baqarah 2:60]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:60:21](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A60%3A21%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قلتم يا موسى - 2-61#Teks ayat|Al-Baqarah 2:61]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:61:17](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A61%3A17%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قلتم يا موسى - 2-61#Teks ayat|Al-Baqarah 2:61]]
+  - Bentuk ayat: `مِّنَ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:61:43](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A61%3A43%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ثم توليتم من - 2-64#Teks ayat|Al-Baqarah 2:64]]
+  - Bentuk ayat: `مِّن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:64:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A64%3A3%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ثم توليتم من - 2-64#Teks ayat|Al-Baqarah 2:64]]
+  - Bentuk ayat: `مِّنَ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:64:12](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A64%3A12%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولقد علمتم الذين - 2-65#Teks ayat|Al-Baqarah 2:65]]
+  - Bentuk ayat: `مِنكُمْ`
+  - Makna pada ayat: diantara kamu
+  - Fungsi gramatikal: P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `كُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:65:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A65%3A5%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال موسى - 2-67#Teks ayat|Al-Baqarah 2:67]]
+  - Bentuk ayat: `مِنَ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:67:19](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A67%3A19%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ثم قست قلوبكم - 2-74#Teks ayat|Al-Baqarah 2:74]]
+  - Bentuk ayat: `مِّن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:74:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A74%3A4%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ثم قست قلوبكم - 2-74#Teks ayat|Al-Baqarah 2:74]]
+  - Bentuk ayat: `مِنَ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:74:13](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A74%3A13%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ثم قست قلوبكم - 2-74#Teks ayat|Al-Baqarah 2:74]]
+  - Bentuk ayat: `مِنْهُ`
+  - Makna pada ayat: daripadanya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هُ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:74:17](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A74%3A17%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ثم قست قلوبكم - 2-74#Teks ayat|Al-Baqarah 2:74]]
+  - Bentuk ayat: `مِنْهَا`
+  - Makna pada ayat: daripadanya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هَا` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:74:20](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A74%3A20%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ثم قست قلوبكم - 2-74#Teks ayat|Al-Baqarah 2:74]]
+  - Bentuk ayat: `مِنْهُ`
+  - Makna pada ayat: daripadanya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هُ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:74:24](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A74%3A24%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ثم قست قلوبكم - 2-74#Teks ayat|Al-Baqarah 2:74]]
+  - Bentuk ayat: `مِنْهَا`
+  - Makna pada ayat: daripadanya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هَا` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:74:27](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A74%3A27%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ثم قست قلوبكم - 2-74#Teks ayat|Al-Baqarah 2:74]]
+  - Bentuk ayat: `مِنْ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:74:30](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A74%3A30%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أفتطمعون أن يؤمنوا - 2-75#Teks ayat|Al-Baqarah 2:75]]
+  - Bentuk ayat: `مِّنْهُمْ`
+  - Makna pada ayat: dari mereka
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `هُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:75:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A75%3A8%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أفتطمعون أن يؤمنوا - 2-75#Teks ayat|Al-Baqarah 2:75]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:75:14](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A75%3A14%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومنهم أميون لا - 2-78#Teks ayat|Al-Baqarah 2:78]]
+  - Bentuk ayat: `وَمِنْهُمْ`
+  - Makna pada ayat: dan diantara mereka
+  - Fungsi gramatikal: REM – prefixed resumption particle ; P – preposition ; PRON – 3rd person masculine plural object pronoun ; الواو استئنافية ; جار ومجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `REM – prefixed resumption particle ; P – preposition ; PRON – 3rd person masculine plural object pronoun ; الواو استئنافية ; جار ومجرور`
+  - Sumber: [QAC 2:78:1](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A78%3A1%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فويل للذين يكتبون - 2-79#Teks ayat|Al-Baqarah 2:79]]
+  - Bentuk ayat: `مِنْ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:79:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A79%3A9%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ أخذنا ميثاق - 2-83#Teks ayat|Al-Baqarah 2:83]]
+  - Bentuk ayat: `مِّنكُمْ`
+  - Makna pada ayat: daripadamu
+  - Fungsi gramatikal: P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `كُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:83:27](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A83%3A27%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ أخذنا ميثاقكم - 2-84#Teks ayat|Al-Baqarah 2:84]]
+  - Bentuk ayat: `مِّن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:84:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A84%3A10%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ثم أنتم هؤلاء - 2-85#Teks ayat|Al-Baqarah 2:85]]
+  - Bentuk ayat: `مِّنكُم`
+  - Makna pada ayat: daripadamu
+  - Fungsi gramatikal: P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `كُم` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:85:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A85%3A8%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ثم أنتم هؤلاء - 2-85#Teks ayat|Al-Baqarah 2:85]]
+  - Bentuk ayat: `مِّن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:85:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A85%3A9%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ثم أنتم هؤلاء - 2-85#Teks ayat|Al-Baqarah 2:85]]
+  - Bentuk ayat: `مِنكُمْ`
+  - Makna pada ayat: daripadamu
+  - Fungsi gramatikal: P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `كُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 2nd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:85:33](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A85%3A33%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولقد آتينا موسى - 2-87#Teks ayat|Al-Baqarah 2:87]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:87:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A87%3A6%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولما جاءهم كتاب - 2-89#Teks ayat|Al-Baqarah 2:89]]
+  - Bentuk ayat: `مِّنْ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:89:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A89%3A4%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولما جاءهم كتاب - 2-89#Teks ayat|Al-Baqarah 2:89]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:89:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A89%3A11%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/بئسما اشتروا به - 2-90#Teks ayat|Al-Baqarah 2:90]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:90:14](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A90%3A14%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/بئسما اشتروا به - 2-90#Teks ayat|Al-Baqarah 2:90]]
+  - Bentuk ayat: `مِنْ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:90:19](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A90%3A19%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا قيل لهم - 2-91#Teks ayat|Al-Baqarah 2:91]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:91:26](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A91%3A26%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولقد جاءكم موسى - 2-92#Teks ayat|Al-Baqarah 2:92]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:92:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A92%3A8%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قل إن كانت - 2-94#Teks ayat|Al-Baqarah 2:94]]
+  - Bentuk ayat: `مِّن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:94:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A94%3A10%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولتجدنهم أحرص الناس - 2-96#Teks ayat|Al-Baqarah 2:96]]
+  - Bentuk ayat: `وَمِنَ`
+  - Makna pada ayat: dan dari
+  - Fungsi gramatikal: REM – prefixed resumption particle ; P – preposition ; الواو استئنافية ; حرف جر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; P – preposition ; الواو استئنافية ; حرف جر`
+  - Sumber: [QAC 2:96:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A96%3A6%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولتجدنهم أحرص الناس - 2-96#Teks ayat|Al-Baqarah 2:96]]
+  - Bentuk ayat: `مِنَ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:96:18](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A96%3A18%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أوكلما عاهدوا عهدا - 2-100#Teks ayat|Al-Baqarah 2:100]]
+  - Bentuk ayat: `مِّنْهُم ۚ`
+  - Makna pada ayat: dari mereka
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `هُم` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:100:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A100%3A6%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولما جاءهم رسول - 2-101#Teks ayat|Al-Baqarah 2:101]]
+  - Bentuk ayat: `مِّنْ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:101:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A101%3A4%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولما جاءهم رسول - 2-101#Teks ayat|Al-Baqarah 2:101]]
+  - Bentuk ayat: `مِّنَ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:101:12](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A101%3A12%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/واتبعوا ما تتلو - 2-102#Teks ayat|Al-Baqarah 2:102]]
+  - Bentuk ayat: `مِنْ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:102:26](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A102%3A26%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/واتبعوا ما تتلو - 2-102#Teks ayat|Al-Baqarah 2:102]]
+  - Bentuk ayat: `مِنْهُمَا`
+  - Makna pada ayat: dari keduanya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person dual object pronoun ; جار ومجرور
+  - Imbuhan: `هُمَا` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person dual object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:102:36](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A102%3A36%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/واتبعوا ما تتلو - 2-102#Teks ayat|Al-Baqarah 2:102]]
+  - Bentuk ayat: `مِنْ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:102:47](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A102%3A47%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/واتبعوا ما تتلو - 2-102#Teks ayat|Al-Baqarah 2:102]]
+  - Bentuk ayat: `مِنْ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:102:65](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A102%3A65%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولو أنهم آمنوا - 2-103#Teks ayat|Al-Baqarah 2:103]]
+  - Bentuk ayat: `مِّنْ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:103:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A103%3A6%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ما يود الذين - 2-105#Teks ayat|Al-Baqarah 2:105]]
+  - Bentuk ayat: `مِنْ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:105:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A105%3A5%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ما يود الذين - 2-105#Teks ayat|Al-Baqarah 2:105]]
+  - Bentuk ayat: `مِّنْ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:105:13](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A105%3A13%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ما يود الذين - 2-105#Teks ayat|Al-Baqarah 2:105]]
+  - Bentuk ayat: `مِّن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:105:15](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A105%3A15%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ما ننسخ من - 2-106#Teks ayat|Al-Baqarah 2:106]]
+  - Bentuk ayat: `مِنْ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:106:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A106%3A3%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ما ننسخ من - 2-106#Teks ayat|Al-Baqarah 2:106]]
+  - Bentuk ayat: `مِّنْهَا`
+  - Makna pada ayat: daripadanya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هَا` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:106:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A106%3A9%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تعلم أن - 2-107#Teks ayat|Al-Baqarah 2:107]]
+  - Bentuk ayat: `مِّن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:107:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A107%3A11%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تعلم أن - 2-107#Teks ayat|Al-Baqarah 2:107]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:107:14](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A107%3A14%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أم تريدون أن - 2-108#Teks ayat|Al-Baqarah 2:108]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:108:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A108%3A9%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ود كثير من - 2-109#Teks ayat|Al-Baqarah 2:109]]
+  - Bentuk ayat: `مِّنْ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:109:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A109%3A3%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ود كثير من - 2-109#Teks ayat|Al-Baqarah 2:109]]
+  - Bentuk ayat: `مِّن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:109:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A109%3A8%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ود كثير من - 2-109#Teks ayat|Al-Baqarah 2:109]]
+  - Bentuk ayat: `مِّنْ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:109:13](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A109%3A13%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ود كثير من - 2-109#Teks ayat|Al-Baqarah 2:109]]
+  - Bentuk ayat: `مِّن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:109:16](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A109%3A16%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وأقيموا الصلاة وآتوا - 2-110#Teks ayat|Al-Baqarah 2:110]]
+  - Bentuk ayat: `مِّنْ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:110:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A110%3A8%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومن أظلم ممن - 2-114#Teks ayat|Al-Baqarah 2:114]]
+  - Bentuk ayat: `مِمَّن`
+  - Makna pada ayat: dari orang
+  - Fungsi gramatikal: P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول
+  - Morfologi QAC: `P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول`
+  - Sumber: [QAC 2:114:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A114%3A3%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقال الذين لا - 2-118#Teks ayat|Al-Baqarah 2:118]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:118:14](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A118%3A14%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولن ترضى عنك - 2-120#Teks ayat|Al-Baqarah 2:120]]
+  - Bentuk ayat: `مِنَ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:120:22](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A120%3A22%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولن ترضى عنك - 2-120#Teks ayat|Al-Baqarah 2:120]]
+  - Bentuk ayat: `مِنَ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:120:26](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A120%3A26%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولن ترضى عنك - 2-120#Teks ayat|Al-Baqarah 2:120]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:120:28](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A120%3A28%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/واتقوا يوما لا - 2-123#Teks ayat|Al-Baqarah 2:123]]
+  - Bentuk ayat: `مِنْهَا`
+  - Makna pada ayat: daripadanya
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور
+  - Imbuhan: `هَا` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person feminine singular object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:123:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A123%3A11%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ ابتلى إبراهيم - 2-124#Teks ayat|Al-Baqarah 2:124]]
+  - Bentuk ayat: `وَمِن`
+  - Makna pada ayat: dan dia
+  - Fungsi gramatikal: REM – prefixed resumption particle ; P – preposition ; الواو استئنافية ; حرف جر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; P – preposition ; الواو استئنافية ; حرف جر`
+  - Sumber: [QAC 2:124:13](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A124%3A13%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ جعلنا البيت - 2-125#Teks ayat|Al-Baqarah 2:125]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:125:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A125%3A8%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال إبراهيم - 2-126#Teks ayat|Al-Baqarah 2:126]]
+  - Bentuk ayat: `مِنَ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:126:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A126%3A11%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال إبراهيم - 2-126#Teks ayat|Al-Baqarah 2:126]]
+  - Bentuk ayat: `مِنْهُم`
+  - Makna pada ayat: diantara mereka
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `هُم` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:126:15](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A126%3A15%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ يرفع إبراهيم - 2-127#Teks ayat|Al-Baqarah 2:127]]
+  - Bentuk ayat: `مِنَ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:127:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A127%3A5%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ يرفع إبراهيم - 2-127#Teks ayat|Al-Baqarah 2:127]]
+  - Bentuk ayat: `مِنَّا ۖ`
+  - Makna pada ayat: daripada kami
+  - Fungsi gramatikal: P – preposition ; PRON – 1st person plural object pronoun ; جار ومجرور
+  - Imbuhan: `ا` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 1st person plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:127:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A127%3A10%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ربنا واجعلنا مسلمين - 2-128#Teks ayat|Al-Baqarah 2:128]]
+  - Bentuk ayat: `وَمِن`
+  - Makna pada ayat: dan dari
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; P – preposition ; الواو عاطفة ; حرف جر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; P – preposition ; الواو عاطفة ; حرف جر`
+  - Sumber: [QAC 2:128:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A128%3A5%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ربنا وابعث فيهم - 2-129#Teks ayat|Al-Baqarah 2:129]]
+  - Bentuk ayat: `مِّنْهُمْ`
+  - Makna pada ayat: dari (kalangan) mereka
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `هُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:129:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A129%3A5%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومن يرغب عن - 2-130#Teks ayat|Al-Baqarah 2:130]]
+  - Bentuk ayat: `لَمِنَ`
+  - Makna pada ayat: benar-benar termasuk
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; P – preposition ; اللام لام التوكيد ; حرف جر
+  - Imbuhan: `لَ` (huruf taqlīd prefiks)
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; P – preposition ; اللام لام التوكيد ; حرف جر`
+  - Sumber: [QAC 2:130:17](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A130%3A17%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أم كنتم شهداء - 2-133#Teks ayat|Al-Baqarah 2:133]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:133:13](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A133%3A13%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقالوا كونوا هودا - 2-135#Teks ayat|Al-Baqarah 2:135]]
+  - Bentuk ayat: `مِنَ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:135:14](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A135%3A14%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قولوا آمنا بالله - 2-136#Teks ayat|Al-Baqarah 2:136]]
+  - Bentuk ayat: `مِن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:136:22](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A136%3A22%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قولوا آمنا بالله - 2-136#Teks ayat|Al-Baqarah 2:136]]
+  - Bentuk ayat: `مِّنْهُمْ`
+  - Makna pada ayat: dari mereka
+  - Fungsi gramatikal: P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور
+  - Imbuhan: `هُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – preposition ; PRON – 3rd person masculine plural object pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:136:28](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A136%3A28%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/صبغة الله ومن - 2-138#Teks ayat|Al-Baqarah 2:138]]
+  - Bentuk ayat: `مِنَ`
+  - Makna pada ayat: daripada
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:138:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A138%3A5%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أم تقولون إن - 2-140#Teks ayat|Al-Baqarah 2:140]]
+  - Bentuk ayat: `مِمَّن`
+  - Makna pada ayat: daripada orang
+  - Fungsi gramatikal: P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول
+  - Morfologi QAC: `P – preposition ; REL – relative pronoun ; حرف جر ; اسم موصول`
+  - Sumber: [QAC 2:140:20](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A140%3A20%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أم تقولون إن - 2-140#Teks ayat|Al-Baqarah 2:140]]
+  - Bentuk ayat: `مِنَ`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:140:24](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A140%3A24%29)
 ## Pertanyaan terbuka
 
 ## Tautan

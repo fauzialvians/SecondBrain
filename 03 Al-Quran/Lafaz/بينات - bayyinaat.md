@@ -53,6 +53,9 @@ occurrences:
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/شهر رمضان الذي - 2-185#Teks ayat|Al-Baqarah 2:185]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/فإن زللتم من - 2-209#Teks ayat|Al-Baqarah 2:209]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/كان الناس أمة - 2-213#Teks ayat|Al-Baqarah 2:213]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولقد آتينا موسى - 2-87#Teks ayat|Al-Baqarah 2:87]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولقد جاءكم موسى - 2-92#Teks ayat|Al-Baqarah 2:92]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولقد أنزلنا إليك - 2-99#Teks ayat|Al-Baqarah 2:99]"
 cssclasses:
   - arabic-note
 ---
@@ -467,6 +470,28 @@ cssclasses:
   - Fungsi gramatikal: N – nominative feminine plural noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative feminine plural noun ; اسم مرفوع`
   - Sumber: [QAC 2:213:30](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A213%3A30%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولقد آتينا موسى - 2-87#Teks ayat|Al-Baqarah 2:87]]
+  - Bentuk ayat: `الْبَيِّنَاتِ`
+  - Makna pada ayat: bukti-bukti kebenaran
+  - Fungsi gramatikal: N – accusative feminine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine plural noun ; اسم منصوب`
+  - Sumber: [QAC 2:87:13](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A87%3A13%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولقد جاءكم موسى - 2-92#Teks ayat|Al-Baqarah 2:92]]
+  - Bentuk ayat: `بِالْبَيِّنَاتِ`
+  - Makna pada ayat: dengan bukti-bukti
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine plural noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine plural noun ; جار ومجرور`
+  - Sumber: [QAC 2:92:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A92%3A4%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولقد أنزلنا إليك - 2-99#Teks ayat|Al-Baqarah 2:99]]
+  - Bentuk ayat: `بَيِّنَاتٍ ۖ`
+  - Makna pada ayat: jelas
+  - Fungsi gramatikal: ADJ – accusative feminine plural indefinite adjective ; صفة منصوبة
+  - Morfologi QAC: `ADJ – accusative feminine plural indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 2:99:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A99%3A5%29)
 ## Pertanyaan terbuka
 
 

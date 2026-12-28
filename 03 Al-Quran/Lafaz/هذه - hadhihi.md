@@ -49,6 +49,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/أينما تكونوا يدرككم - 4-78#Teks ayat|An-Nisa 4:78]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/مثل ما ينفقون - 3-117#Teks ayat|Ali 'Imran 3:117]]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/أو كالذي مر - 2-259#Teks ayat|Al-Baqarah 2:259]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقلنا يا آدم اسكن - 2-35#Teks ayat|Al-Baqarah 2:35]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قلنا ادخلوا - 2-58#Teks ayat|Al-Baqarah 2:58]"
 cssclasses:
   - arabic-note
 ---
@@ -393,6 +395,20 @@ cssclasses:
   - Fungsi gramatikal: DEM – feminine singular demonstrative pronoun ; اسم اشارة
   - Morfologi QAC: `DEM – feminine singular demonstrative pronoun ; اسم اشارة`
   - Sumber: [QAC 2:259:13](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A259%3A13%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقلنا يا آدم اسكن - 2-35#Teks ayat|Al-Baqarah 2:35]]
+  - Bentuk ayat: `هَٰذِهِ`
+  - Makna pada ayat: ini
+  - Fungsi gramatikal: DEM – feminine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – feminine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 2:35:14](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A35%3A14%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قلنا ادخلوا - 2-58#Teks ayat|Al-Baqarah 2:58]]
+  - Bentuk ayat: `هَٰذِهِ`
+  - Makna pada ayat: ini
+  - Fungsi gramatikal: DEM – feminine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – feminine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 2:58:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A58%3A4%29)
 ## Pertanyaan terbuka
 
 

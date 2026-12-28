@@ -12,6 +12,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/ما تعبدون من - 12-40#Teks ayat|Yusuf 12:40]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولله الأسماء الحسنى - 7-180#Teks ayat|Al-A'raf 7:180]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال قد وقع - 7-71#Teks ayat|Al-A'raf 7:71]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وعلم آدم الأسماء - 2-31#Teks ayat|Al-Baqarah 2:31]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قال يا آدم أنبئهم - 2-33#Teks ayat|Al-Baqarah 2:33]"
 cssclasses:
   - arabic-note
 ---
@@ -105,6 +107,37 @@ cssclasses:
   - Morfologi QAC: `N – genitive masculine plural indefinite noun ; اسم مجرور`
   - Sumber: [QAC 7:71:11](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A71%3A11%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وعلم آدم الأسماء - 2-31#Teks ayat|Al-Baqarah 2:31]]
+  - Bentuk ayat: `الْأَسْمَاءَ`
+  - Makna pada ayat: nama-nama
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 2:31:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A31%3A3%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وعلم آدم الأسماء - 2-31#Teks ayat|Al-Baqarah 2:31]]
+  - Bentuk ayat: `بِأَسْمَاءِ`
+  - Makna pada ayat: dengan nama-nama
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine plural noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine plural noun ; جار ومجرور`
+  - Sumber: [QAC 2:31:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A31%3A11%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قال يا آدم أنبئهم - 2-33#Teks ayat|Al-Baqarah 2:33]]
+  - Bentuk ayat: `بِأَسْمَائِهِمْ ۖ`
+  - Makna pada ayat: dengan nama-namanya
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; جار ومجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِ` (huruf jar prefiks), `هِمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; جار ومجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:33:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A33%3A4%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قال يا آدم أنبئهم - 2-33#Teks ayat|Al-Baqarah 2:33]]
+  - Bentuk ayat: `بِأَسْمَائِهِمْ`
+  - Makna pada ayat: dengan nama-namanya
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; جار ومجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِ` (huruf jar prefiks), `هِمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; جار ومجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:33:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A33%3A7%29)
 ## Pertanyaan terbuka
 
 

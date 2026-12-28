@@ -52,6 +52,8 @@ occurrences:
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/كتب عليكم إذا - 2-180#Teks ayat|Al-Baqarah 2:180]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/الشهر الحرام بالشهر - 2-194#Teks ayat|Al-Baqarah 2:194]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/وللمطلقات متاع بالمعروف - 2-241#Teks ayat|Al-Baqarah 2:241]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ذلك الكتاب لا - 2-2#Teks ayat|Al-Baqarah 2:2]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فجعلناها نكالا لما - 2-66#Teks ayat|Al-Baqarah 2:66]"
 cssclasses:
   - arabic-note
 ---
@@ -451,6 +453,22 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine plural (form VIII) active participle ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine plural (form VIII) active participle ; اسم مجرور`
   - Sumber: [QAC 2:241:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A241%3A6%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ذلك الكتاب لا - 2-2#Teks ayat|Al-Baqarah 2:2]]
+  - Bentuk ayat: `لِّلْمُتَّقِينَ`
+  - Makna pada ayat: bagi orang-orang yang takwa
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural (form VIII) active participle ; جار ومجرور
+  - Imbuhan: `لِّ` (imbuhan prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural (form VIII) active participle ; جار ومجرور`
+  - Sumber: [QAC 2:2:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A2%3A7%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فجعلناها نكالا لما - 2-66#Teks ayat|Al-Baqarah 2:66]]
+  - Bentuk ayat: `لِّلْمُتَّقِينَ`
+  - Makna pada ayat: bagi orang-orang yang bertakwa
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural (form VIII) active participle ; جار ومجرور
+  - Imbuhan: `لِّ` (imbuhan prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural (form VIII) active participle ; جار ومجرور`
+  - Sumber: [QAC 2:66:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A66%3A9%29)
 ## Pertanyaan terbuka
 
 ## Tautan

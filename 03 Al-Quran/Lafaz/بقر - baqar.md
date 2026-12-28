@@ -7,6 +7,7 @@ meaning: "sapi"
 occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ومن الإبل اثنين - 6-144#Teks ayat|Al-An'am 6:144]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وعلى الذين هادوا - 6-146#Teks ayat|Al-An'am 6:146]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قالوا ادع لنا - 2-70#Teks ayat|Al-Baqarah 2:70]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,13 @@ cssclasses:
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 6:146:9](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A146%3A9%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قالوا ادع لنا - 2-70#Teks ayat|Al-Baqarah 2:70]]
+  - Bentuk ayat: `الْبَقَرَ`
+  - Makna pada ayat: sapi betina
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 2:70:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A70%3A10%29)
 ## Pertanyaan terbuka
 
 ## Tautan

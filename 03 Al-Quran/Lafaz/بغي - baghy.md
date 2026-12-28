@@ -15,6 +15,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قل إنما حرم - 7-33#Teks ayat|Al-A'raf 7:33]]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن الدين عند - 3-19#Teks ayat|Ali 'Imran 3:19]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/كان الناس أمة - 2-213#Teks ayat|Al-Baqarah 2:213]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/بئسما اشتروا به - 2-90#Teks ayat|Al-Baqarah 2:90]"
 cssclasses:
   - arabic-note
 ---
@@ -122,6 +123,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 2:213:31](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A213%3A31%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/بئسما اشتروا به - 2-90#Teks ayat|Al-Baqarah 2:90]]
+  - Bentuk ayat: `بَغْيًا`
+  - Makna pada ayat: dengki
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 2:90:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A90%3A10%29)
 ## Pertanyaan terbuka
 
 ## Tautan

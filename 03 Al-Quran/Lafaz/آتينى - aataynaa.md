@@ -66,6 +66,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/وإذا لآتيناهم من - 4-67#Teks ayat|An-Nisa 4:67]]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/الذين آتيناهم الكتاب - 2-146#Teks ayat|Al-Baqarah 2:146]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/سل بني إسرائيل - 2-211#Teks ayat|Al-Baqarah 2:211]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ آتينا موسى - 2-53#Teks ayat|Al-Baqarah 2:53]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ أخذنا ميثاقكم - 2-63#Teks ayat|Al-Baqarah 2:63]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولقد آتينا موسى - 2-87#Teks ayat|Al-Baqarah 2:87]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ أخذنا ميثاقكم - 2-93#Teks ayat|Al-Baqarah 2:93]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الذين آتيناهم الكتاب - 2-121#Teks ayat|Al-Baqarah 2:121]"
 cssclasses:
   - arabic-note
 ---
@@ -628,6 +633,52 @@ cssclasses:
   - Imbuhan: `هُم` (imbuhan/akhiran terlepas dari identitas canonical)
   - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 2:211:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A211%3A5%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ آتينا موسى - 2-53#Teks ayat|Al-Baqarah 2:53]]
+  - Bentuk ayat: `آتَيْنَا`
+  - Makna pada ayat: Kami datangkan
+  - Fungsi gramatikal: V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:53:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A53%3A2%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ أخذنا ميثاقكم - 2-63#Teks ayat|Al-Baqarah 2:63]]
+  - Bentuk ayat: `آتَيْنَاكُم`
+  - Makna pada ayat: telah Kami berikan kepadamu
+  - Fungsi gramatikal: V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; PRON – 2nd person masculine plural object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كُم` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; PRON – 2nd person masculine plural object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 2:63:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A63%3A9%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولقد آتينا موسى - 2-87#Teks ayat|Al-Baqarah 2:87]]
+  - Bentuk ayat: `آتَيْنَا`
+  - Makna pada ayat: Kami telah datangkan
+  - Fungsi gramatikal: V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:87:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A87%3A2%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولقد آتينا موسى - 2-87#Teks ayat|Al-Baqarah 2:87]]
+  - Bentuk ayat: `وَآتَيْنَا`
+  - Makna pada ayat: dan Kami datangkan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:87:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A87%3A9%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ أخذنا ميثاقكم - 2-93#Teks ayat|Al-Baqarah 2:93]]
+  - Bentuk ayat: `آتَيْنَاكُم`
+  - Makna pada ayat: Kami berikan kepadamu
+  - Fungsi gramatikal: V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; PRON – 2nd person masculine plural object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كُم` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; PRON – 2nd person masculine plural object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 2:93:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A93%3A9%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الذين آتيناهم الكتاب - 2-121#Teks ayat|Al-Baqarah 2:121]]
+  - Bentuk ayat: `آتَيْنَاهُمُ`
+  - Makna pada ayat: Kami telah berikan kepada mereka
+  - Fungsi gramatikal: V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُمُ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 2:121:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A121%3A2%29)
 ## Pertanyaan terbuka
 
 ## Tautan

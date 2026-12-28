@@ -48,6 +48,8 @@ occurrences:
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن الله ربي - 3-51#Teks ayat|Ali 'Imran 3:51]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/سيقول السفهاء من - 2-142#Teks ayat|Al-Baqarah 2:142]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/كان الناس أمة - 2-213#Teks ayat|Al-Baqarah 2:213]"
+  - "[03 Al-Quran/Ayat/001 Al-Fatihah/اهدنا الصراط المستقيم - 1-6#Teks ayat|Al-Fatihah 1:6]"
+  - "[03 Al-Quran/Ayat/001 Al-Fatihah/صراط الذين أنعمت - 1-7#Teks ayat|Al-Fatihah 1:7]"
 cssclasses:
   - arabic-note
 ---
@@ -413,6 +415,20 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 2:213:48](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A213%3A48%29)
+
+- [[03 Al-Quran/Ayat/001 Al-Fatihah/اهدنا الصراط المستقيم - 1-6#Teks ayat|Al-Fatihah 1:6]]
+  - Bentuk ayat: `الصِّرَاطَ`
+  - Makna pada ayat: jalan
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 1:6:2](https://corpus.quran.com/wordmorphology.jsp?location=%281%3A6%3A2%29)
+
+- [[03 Al-Quran/Ayat/001 Al-Fatihah/صراط الذين أنعمت - 1-7#Teks ayat|Al-Fatihah 1:7]]
+  - Bentuk ayat: `صِرَاطَ`
+  - Makna pada ayat: jalan
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 1:7:1](https://corpus.quran.com/wordmorphology.jsp?location=%281%3A7%3A1%29)
 ## Pertanyaan terbuka
 
 

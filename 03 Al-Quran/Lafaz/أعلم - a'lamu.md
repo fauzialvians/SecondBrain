@@ -13,6 +13,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذ قال الله - 5-116#Teks ayat|Al-Ma'idah 5:116]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قل لا أقول - 6-50#Teks ayat|Al-An'am 6:50]]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/أو كالذي مر - 2-259#Teks ayat|Al-Baqarah 2:259]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال ربك - 2-30#Teks ayat|Al-Baqarah 2:30]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قال يا آدم أنبئهم - 2-33#Teks ayat|Al-Baqarah 2:33]"
 cssclasses:
   - arabic-note
 ---
@@ -98,6 +100,28 @@ cssclasses:
   - Fungsi gramatikal: V – 1st person singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 1st person singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 2:259:61](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A259%3A61%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال ربك - 2-30#Teks ayat|Al-Baqarah 2:30]]
+  - Bentuk ayat: `أَعْلَمُ`
+  - Makna pada ayat: Aku lebih mengetahui
+  - Fungsi gramatikal: V – 1st person singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 1st person singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 2:30:25](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A30%3A25%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قال يا آدم أنبئهم - 2-33#Teks ayat|Al-Baqarah 2:33]]
+  - Bentuk ayat: `أَعْلَمُ`
+  - Makna pada ayat: Aku mengetahui
+  - Fungsi gramatikal: V – 1st person singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 1st person singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 2:33:13](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A33%3A13%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قال يا آدم أنبئهم - 2-33#Teks ayat|Al-Baqarah 2:33]]
+  - Bentuk ayat: `وَأَعْلَمُ`
+  - Makna pada ayat: dan Aku mengetahui
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person singular imperfect verb ; الواو عاطفة ; فعل مضارع
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person singular imperfect verb ; الواو عاطفة ; فعل مضارع`
+  - Sumber: [QAC 2:33:17](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A33%3A17%29)
 ## Pertanyaan terbuka
 
 ## Tautan

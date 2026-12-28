@@ -219,6 +219,17 @@ occurrences:
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولا تجعلوا الله - 2-224#Teks ayat|Al-Baqarah 2:224]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تر إلى - 2-243#Teks ayat|Al-Baqarah 2:243]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/فهزموهم بإذن الله - 2-251#Teks ayat|Al-Baqarah 2:251]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومن الناس من - 2-8#Teks ayat|Al-Baqarah 2:8]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا قيل لهم - 2-13#Teks ayat|Al-Baqarah 2:13]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الناس اعبدوا - 2-21#Teks ayat|Al-Baqarah 2:21]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فإن لم تفعلوا - 2-24#Teks ayat|Al-Baqarah 2:24]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أتأمرون الناس بالبر - 2-44#Teks ayat|Al-Baqarah 2:44]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ أخذنا ميثاق - 2-83#Teks ayat|Al-Baqarah 2:83]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قل إن كانت - 2-94#Teks ayat|Al-Baqarah 2:94]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولتجدنهم أحرص الناس - 2-96#Teks ayat|Al-Baqarah 2:96]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/واتبعوا ما تتلو - 2-102#Teks ayat|Al-Baqarah 2:102]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ ابتلى إبراهيم - 2-124#Teks ayat|Al-Baqarah 2:124]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ جعلنا البيت - 2-125#Teks ayat|Al-Baqarah 2:125]"
 cssclasses:
   - arabic-note
 ---
@@ -2057,6 +2068,86 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
   - Sumber: [QAC 2:251:17](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A251%3A17%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومن الناس من - 2-8#Teks ayat|Al-Baqarah 2:8]]
+  - Bentuk ayat: `النَّاسِ`
+  - Makna pada ayat: manusia
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 2:8:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A8%3A2%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا قيل لهم - 2-13#Teks ayat|Al-Baqarah 2:13]]
+  - Bentuk ayat: `النَّاسُ`
+  - Makna pada ayat: manusia
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 2:13:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A13%3A7%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الناس اعبدوا - 2-21#Teks ayat|Al-Baqarah 2:21]]
+  - Bentuk ayat: `النَّاسُ`
+  - Makna pada ayat: manusia
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 2:21:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A21%3A2%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فإن لم تفعلوا - 2-24#Teks ayat|Al-Baqarah 2:24]]
+  - Bentuk ayat: `النَّاسُ`
+  - Makna pada ayat: manusia
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 2:24:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A24%3A10%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أتأمرون الناس بالبر - 2-44#Teks ayat|Al-Baqarah 2:44]]
+  - Bentuk ayat: `النَّاسَ`
+  - Makna pada ayat: manusia
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 2:44:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A44%3A2%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ أخذنا ميثاق - 2-83#Teks ayat|Al-Baqarah 2:83]]
+  - Bentuk ayat: `لِلنَّاسِ`
+  - Makna pada ayat: kepada manusia
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور
+  - Imbuhan: `لِ` (imbuhan prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور`
+  - Sumber: [QAC 2:83:17](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A83%3A17%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قل إن كانت - 2-94#Teks ayat|Al-Baqarah 2:94]]
+  - Bentuk ayat: `النَّاسِ`
+  - Makna pada ayat: manusia
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 2:94:12](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A94%3A12%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولتجدنهم أحرص الناس - 2-96#Teks ayat|Al-Baqarah 2:96]]
+  - Bentuk ayat: `النَّاسِ`
+  - Makna pada ayat: manusia
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 2:96:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A96%3A3%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/واتبعوا ما تتلو - 2-102#Teks ayat|Al-Baqarah 2:102]]
+  - Bentuk ayat: `النَّاسَ`
+  - Makna pada ayat: manusia
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 2:102:15](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A102%3A15%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ ابتلى إبراهيم - 2-124#Teks ayat|Al-Baqarah 2:124]]
+  - Bentuk ayat: `لِلنَّاسِ`
+  - Makna pada ayat: bagi manusia
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور
+  - Imbuhan: `لِ` (imbuhan prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور`
+  - Sumber: [QAC 2:124:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A124%3A10%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ جعلنا البيت - 2-125#Teks ayat|Al-Baqarah 2:125]]
+  - Bentuk ayat: `لِّلنَّاسِ`
+  - Makna pada ayat: bagi manusia
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور
+  - Imbuhan: `لِّ` (imbuhan prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural noun ; جار ومجرور`
+  - Sumber: [QAC 2:125:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A125%3A5%29)
 ## Pertanyaan terbuka
 
 ## Tautan

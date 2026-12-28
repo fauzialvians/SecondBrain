@@ -88,6 +88,8 @@ occurrences:
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/الذين ينفقون أموالهم - 2-262#Teks ayat|Al-Baqarah 2:262]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/الذين ينفقون أموالهم - 2-274#Teks ayat|Al-Baqarah 2:274]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين آمنوا - 2-277#Teks ayat|Al-Baqarah 2:277]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين آمنوا - 2-62#Teks ayat|Al-Baqarah 2:62]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/بلى من أسلم - 2-112#Teks ayat|Al-Baqarah 2:112]"
 cssclasses:
   - arabic-note
 ---
@@ -867,6 +869,22 @@ cssclasses:
   - Imbuhan: `هُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
   - Morfologi QAC: `N – nominative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 2:277:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A277%3A11%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين آمنوا - 2-62#Teks ayat|Al-Baqarah 2:62]]
+  - Bentuk ayat: `أَجْرُهُمْ`
+  - Makna pada ayat: pahala mereka
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:62:16](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A62%3A16%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/بلى من أسلم - 2-112#Teks ayat|Al-Baqarah 2:112]]
+  - Bentuk ayat: `أَجْرُهُ`
+  - Makna pada ayat: pahalanya
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:112:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A112%3A9%29)
 ## Pertanyaan terbuka
 
 ## Tautan

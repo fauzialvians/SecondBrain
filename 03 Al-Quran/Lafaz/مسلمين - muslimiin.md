@@ -37,6 +37,10 @@ occurrences:
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/قل يا أهل الكتاب - 3-64#Teks ayat|Ali 'Imran 3:64]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/ولا يأمركم أن - 3-80#Teks ayat|Ali 'Imran 3:80]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/قل آمنا بالله - 3-84#Teks ayat|Ali 'Imran 3:84]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ربنا واجعلنا مسلمين - 2-128#Teks ayat|Al-Baqarah 2:128]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ووصى بها إبراهيم - 2-132#Teks ayat|Al-Baqarah 2:132]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أم كنتم شهداء - 2-133#Teks ayat|Al-Baqarah 2:133]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قولوا آمنا بالله - 2-136#Teks ayat|Al-Baqarah 2:136]"
 cssclasses:
   - arabic-note
 ---
@@ -302,6 +306,34 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural (form IV) active participle → Islam ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural (form IV) active participle → Islam ; اسم مرفوع`
   - Sumber: [QAC 3:84:29](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A84%3A29%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ربنا واجعلنا مسلمين - 2-128#Teks ayat|Al-Baqarah 2:128]]
+  - Bentuk ayat: `مُسْلِمَيْنِ`
+  - Makna pada ayat: dua orang yang tunduk/patuh
+  - Fungsi gramatikal: N – accusative masculine dual (form IV) active participle → Islam ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine dual (form IV) active participle → Islam ; اسم منصوب`
+  - Sumber: [QAC 2:128:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A128%3A3%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ووصى بها إبراهيم - 2-132#Teks ayat|Al-Baqarah 2:132]]
+  - Bentuk ayat: `مُّسْلِمُونَ`
+  - Makna pada ayat: orang-orang yang tunduk (muslim)
+  - Fungsi gramatikal: N – nominative masculine plural (form IV) active participle → Islam ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural (form IV) active participle → Islam ; اسم مرفوع`
+  - Sumber: [QAC 2:132:16](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A132%3A16%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أم كنتم شهداء - 2-133#Teks ayat|Al-Baqarah 2:133]]
+  - Bentuk ayat: `مُسْلِمُونَ`
+  - Makna pada ayat: orang-orang yang tunduk/patuh
+  - Fungsi gramatikal: N – nominative masculine plural (form IV) active participle → Islam ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural (form IV) active participle → Islam ; اسم مرفوع`
+  - Sumber: [QAC 2:133:27](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A133%3A27%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قولوا آمنا بالله - 2-136#Teks ayat|Al-Baqarah 2:136]]
+  - Bentuk ayat: `مُسْلِمُونَ`
+  - Makna pada ayat: orang-orang yang tunduk/patuh
+  - Fungsi gramatikal: N – nominative masculine plural (form IV) active participle → Islam ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural (form IV) active participle → Islam ; اسم مرفوع`
+  - Sumber: [QAC 2:136:31](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A136%3A31%29)
 ## Pertanyaan terbuka
 
 

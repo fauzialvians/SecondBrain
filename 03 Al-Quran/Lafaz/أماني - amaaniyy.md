@@ -7,6 +7,8 @@ meaning: "angan-angan kosong"
 occurrences:
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/ينادونهم ألم نكن - 57-14#Teks ayat|Al-Hadid 57:14]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ليس بأمانيكم ولا - 4-123#Teks ayat|An-Nisa 4:123]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومنهم أميون لا - 2-78#Teks ayat|Al-Baqarah 2:78]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقالوا لن يدخل - 2-111#Teks ayat|Al-Baqarah 2:111]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +61,21 @@ cssclasses:
   - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
   - Sumber: [QAC 4:123:4](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A123%3A4%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومنهم أميون لا - 2-78#Teks ayat|Al-Baqarah 2:78]]
+  - Bentuk ayat: `أَمَانِيَّ`
+  - Makna pada ayat: dongengan
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 2:78:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A78%3A7%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقالوا لن يدخل - 2-111#Teks ayat|Al-Baqarah 2:111]]
+  - Bentuk ayat: `أَمَانِيُّهُمْ ۗ`
+  - Makna pada ayat: angan-angan mereka
+  - Fungsi gramatikal: N – nominative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – nominative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:111:12](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A111%3A12%29)
 ## Pertanyaan terbuka
 
 

@@ -52,6 +52,7 @@ occurrences:
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/يختص برحمته من - 3-74#Teks ayat|Ali 'Imran 3:74]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تر إلى - 2-243#Teks ayat|Al-Baqarah 2:243]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/فهزموهم بإذن الله - 2-251#Teks ayat|Al-Baqarah 2:251]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ما يود الذين - 2-105#Teks ayat|Al-Baqarah 2:105]"
 cssclasses:
   - arabic-note
 ---
@@ -451,6 +452,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
   - Sumber: [QAC 2:251:24](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A251%3A24%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ما يود الذين - 2-105#Teks ayat|Al-Baqarah 2:105]]
+  - Bentuk ayat: `ذُو`
+  - Makna pada ayat: mempunyai
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 2:105:23](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A105%3A23%29)
 ## Pertanyaan terbuka
 
 ## Tautan

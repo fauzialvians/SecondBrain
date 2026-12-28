@@ -19,6 +19,8 @@ occurrences:
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/لا يكلف الله - 2-286#Teks ayat|Al-Baqarah 2:286]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/فكيف إذا جمعناهم - 3-25#Teks ayat|Ali 'Imran 3:25]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/لا يؤاخذكم الله - 2-225#Teks ayat|Al-Baqarah 2:225]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/تلك أمة قد - 2-134#Teks ayat|Al-Baqarah 2:134]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/تلك أمة قد - 2-141#Teks ayat|Al-Baqarah 2:141]"
 cssclasses:
   - arabic-note
 ---
@@ -145,6 +147,20 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 2:225:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A225%3A10%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/تلك أمة قد - 2-134#Teks ayat|Al-Baqarah 2:134]]
+  - Bentuk ayat: `كَسَبَتْ`
+  - Makna pada ayat: telah ia usahakan
+  - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 2:134:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A134%3A7%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/تلك أمة قد - 2-141#Teks ayat|Al-Baqarah 2:141]]
+  - Bentuk ayat: `كَسَبَتْ`
+  - Makna pada ayat: ia usahakan
+  - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 2:141:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A141%3A7%29)
 ## Pertanyaan terbuka
 
 

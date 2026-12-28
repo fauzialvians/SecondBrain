@@ -55,6 +55,7 @@ occurrences:
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/أيود أحدكم أن - 2-266#Teks ayat|Al-Baqarah 2:266]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/قل أؤنبئكم بخير - 3-15#Teks ayat|Ali 'Imran 3:15]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن في خلق السماوات - 2-164#Teks ayat|Al-Baqarah 2:164]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وبشر الذين آمنوا - 2-25#Teks ayat|Al-Baqarah 2:25]"
 cssclasses:
   - arabic-note
 ---
@@ -436,6 +437,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person feminine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person feminine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 2:164:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A164%3A11%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وبشر الذين آمنوا - 2-25#Teks ayat|Al-Baqarah 2:25]]
+  - Bentuk ayat: `تَجْرِي`
+  - Makna pada ayat: mengalir
+  - Fungsi gramatikal: V – 3rd person feminine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person feminine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 2:25:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A25%3A9%29)
 ## Pertanyaan terbuka
 
 ## Tautan

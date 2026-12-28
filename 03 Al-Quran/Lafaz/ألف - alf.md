@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/يا أيها النبي حرض - 8-65#Teks ayat|Al-Anfal 8:65]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/الآن خفف الله - 8-66#Teks ayat|Al-Anfal 8:66]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/إذ تستغيثون ربكم - 8-9#Teks ayat|Al-Anfal 8:9]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولتجدنهم أحرص الناس - 2-96#Teks ayat|Al-Baqarah 2:96]"
 cssclasses:
   - arabic-note
 ---
@@ -110,6 +111,13 @@ cssclasses:
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور`
   - Sumber: [QAC 8:9:8](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A9%3A8%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولتجدنهم أحرص الناس - 2-96#Teks ayat|Al-Baqarah 2:96]]
+  - Bentuk ayat: `أَلْفَ`
+  - Makna pada ayat: seribu
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 2:96:13](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A96%3A13%29)
 ## Pertanyaan terbuka
 
 ## Tautan

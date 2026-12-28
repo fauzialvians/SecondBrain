@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/يا أيها الذين آمنوا - 8-29#Teks ayat|Al-Anfal 8:29]]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/من قبل هدى - 3-4#Teks ayat|Ali 'Imran 3:4]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/شهر رمضان الذي - 2-185#Teks ayat|Al-Baqarah 2:185]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ آتينا موسى - 2-53#Teks ayat|Al-Baqarah 2:53]"
 cssclasses:
   - arabic-note
 ---
@@ -85,6 +86,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun ; الواو عاطفة ; اسم مجرور`
   - Sumber: [QAC 2:185:12](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A185%3A12%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ آتينا موسى - 2-53#Teks ayat|Al-Baqarah 2:53]]
+  - Bentuk ayat: `وَالْفُرْقَانَ`
+  - Makna pada ayat: dan Furqan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 2:53:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A53%3A5%29)
 ## Pertanyaan terbuka
 
 ## Tautan

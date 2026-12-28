@@ -25,6 +25,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/واتل عليهم نبأ - 5-27#Teks ayat|Al-Ma'idah 5:27]]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن الله اصطفى - 3-33#Teks ayat|Ali 'Imran 3:33]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن مثل عيسى - 3-59#Teks ayat|Ali 'Imran 3:59]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وعلم آدم الأسماء - 2-31#Teks ayat|Al-Baqarah 2:31]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قال يا آدم أنبئهم - 2-33#Teks ayat|Al-Baqarah 2:33]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قلنا للملائكة - 2-34#Teks ayat|Al-Baqarah 2:34]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقلنا يا آدم اسكن - 2-35#Teks ayat|Al-Baqarah 2:35]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فتلقى آدم من - 2-37#Teks ayat|Al-Baqarah 2:37]"
 cssclasses:
   - arabic-note
 ---
@@ -199,6 +204,44 @@ cssclasses:
   - Fungsi gramatikal: PN – genitive masculine proper noun → Adam ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
   - Morfologi QAC: `PN – genitive masculine proper noun → Adam ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
   - Sumber: [QAC 3:59:7](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A59%3A7%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وعلم آدم الأسماء - 2-31#Teks ayat|Al-Baqarah 2:31]]
+  - Bentuk ayat: `آدَمَ`
+  - Makna pada ayat: Adam
+  - Fungsi gramatikal: PN – accusative masculine proper noun → Adam ; اسم علم منصوب
+  - Morfologi QAC: `PN – accusative masculine proper noun → Adam ; اسم علم منصوب`
+  - Sumber: [QAC 2:31:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A31%3A2%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قال يا آدم أنبئهم - 2-33#Teks ayat|Al-Baqarah 2:33]]
+  - Bentuk ayat: `يَا آدَمُ`
+  - Makna pada ayat: wahai adam
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; PN – nominative masculine proper noun → Adam ; أداة نداء ; اسم علم مرفوع
+  - Imbuhan: `يَ` (imbuhan prefiks)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; PN – nominative masculine proper noun → Adam ; أداة نداء ; اسم علم مرفوع`
+  - Sumber: [QAC 2:33:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A33%3A2%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قلنا للملائكة - 2-34#Teks ayat|Al-Baqarah 2:34]]
+  - Bentuk ayat: `لِآدَمَ`
+  - Makna pada ayat: kepada Adam
+  - Fungsi gramatikal: P – prefixed preposition lām ; PN – genitive masculine proper noun → Adam ; جار ومجرور
+  - Imbuhan: `لِ` (imbuhan prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PN – genitive masculine proper noun → Adam ; جار ومجرور`
+  - Sumber: [QAC 2:34:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A34%3A5%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقلنا يا آدم اسكن - 2-35#Teks ayat|Al-Baqarah 2:35]]
+  - Bentuk ayat: `يَا آدَمُ`
+  - Makna pada ayat: wahai adam
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; PN – nominative masculine proper noun → Adam ; أداة نداء ; اسم علم مرفوع
+  - Imbuhan: `يَ` (imbuhan prefiks)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; PN – nominative masculine proper noun → Adam ; أداة نداء ; اسم علم مرفوع`
+  - Sumber: [QAC 2:35:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A35%3A2%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فتلقى آدم من - 2-37#Teks ayat|Al-Baqarah 2:37]]
+  - Bentuk ayat: `آدَمُ`
+  - Makna pada ayat: Adam
+  - Fungsi gramatikal: PN – nominative masculine proper noun → Adam ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative masculine proper noun → Adam ; اسم علم مرفوع`
+  - Sumber: [QAC 2:37:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A37%3A2%29)
 ## Pertanyaan terbuka
 
 ## Tautan

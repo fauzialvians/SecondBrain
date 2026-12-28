@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/يوم ندعو كل - 17-71#Teks ayat|Al-Isra 17:71]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وقطعناهم اثنتي عشرة - 7-160#Teks ayat|Al-A'raf 7:160]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وما كان جواب - 7-82#Teks ayat|Al-A'raf 7:82]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ استسقى موسى - 2-60#Teks ayat|Al-Baqarah 2:60]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +69,13 @@ cssclasses:
   - Morfologi QAC: `N – nominative masculine plural indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 7:82:12](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A82%3A12%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ استسقى موسى - 2-60#Teks ayat|Al-Baqarah 2:60]]
+  - Bentuk ayat: `أُنَاسٍ`
+  - Makna pada ayat: manusia
+  - Fungsi gramatikal: N – genitive masculine plural indefinite noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 2:60:17](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A60%3A17%29)
 ## Pertanyaan terbuka
 
 ## Tautan

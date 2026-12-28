@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وكيف أخاف ما - 6-81#Teks ayat|Al-An'am 6:81]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/الذين آمنوا ولم - 6-82#Teks ayat|Al-An'am 6:82]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/وإذا جاءهم أمر - 4-83#Teks ayat|An-Nisa 4:83]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ جعلنا البيت - 2-125#Teks ayat|Al-Baqarah 2:125]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +69,14 @@ cssclasses:
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 4:83:5](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A83%3A5%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ جعلنا البيت - 2-125#Teks ayat|Al-Baqarah 2:125]]
+  - Bentuk ayat: `وَأَمْنًا`
+  - Makna pada ayat: dan tempat aman
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 2:125:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A125%3A6%29)
 ## Pertanyaan terbuka
 
 ## Tautan

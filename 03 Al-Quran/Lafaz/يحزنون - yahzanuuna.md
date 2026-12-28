@@ -15,6 +15,9 @@ occurrences:
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/الذين ينفقون أموالهم - 2-262#Teks ayat|Al-Baqarah 2:262]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/الذين ينفقون أموالهم - 2-274#Teks ayat|Al-Baqarah 2:274]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين آمنوا - 2-277#Teks ayat|Al-Baqarah 2:277]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قلنا اهبطوا منها - 2-38#Teks ayat|Al-Baqarah 2:38]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين آمنوا - 2-62#Teks ayat|Al-Baqarah 2:62]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/بلى من أسلم - 2-112#Teks ayat|Al-Baqarah 2:112]"
 cssclasses:
   - arabic-note
 ---
@@ -119,6 +122,27 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 2:277:19](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A277%3A19%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قلنا اهبطوا منها - 2-38#Teks ayat|Al-Baqarah 2:38]]
+  - Bentuk ayat: `يَحْزَنُونَ`
+  - Makna pada ayat: mereka berduka cita
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:38:17](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A38%3A17%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين آمنوا - 2-62#Teks ayat|Al-Baqarah 2:62]]
+  - Bentuk ayat: `يَحْزَنُونَ`
+  - Makna pada ayat: mereka bersedih hati
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:62:24](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A62%3A24%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/بلى من أسلم - 2-112#Teks ayat|Al-Baqarah 2:112]]
+  - Bentuk ayat: `يَحْزَنُونَ`
+  - Makna pada ayat: mereka bersedih hati
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:112:17](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A112%3A17%29)
 ## Pertanyaan terbuka
 
 ## Tautan

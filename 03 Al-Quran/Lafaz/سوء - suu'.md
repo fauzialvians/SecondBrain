@@ -54,6 +54,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/إنما التوبة على - 4-17#Teks ayat|An-Nisa 4:17]]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/يوم تجد كل - 3-30#Teks ayat|Ali 'Imran 3:30]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/إنما يأمركم بالسوء - 2-169#Teks ayat|Al-Baqarah 2:169]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ نجيناكم من - 2-49#Teks ayat|Al-Baqarah 2:49]"
 cssclasses:
   - arabic-note
 ---
@@ -460,6 +461,13 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
   - Sumber: [QAC 2:169:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A169%3A3%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ نجيناكم من - 2-49#Teks ayat|Al-Baqarah 2:49]]
+  - Bentuk ayat: `سُوءَ`
+  - Makna pada ayat: seburuk-buruk
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 2:49:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A49%3A7%29)
 ## Pertanyaan terbuka
 
 ## Tautan

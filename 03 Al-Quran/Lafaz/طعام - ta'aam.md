@@ -27,6 +27,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/كل الطعام كان - 3-93#Teks ayat|Ali 'Imran 3:93]]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/أو كالذي مر - 2-259#Teks ayat|Al-Baqarah 2:259]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/أياما معدودات فمن - 2-184#Teks ayat|Al-Baqarah 2:184]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قلتم يا موسى - 2-61#Teks ayat|Al-Baqarah 2:61]"
 cssclasses:
   - arabic-note
 ---
@@ -237,6 +238,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 2:184:18](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A184%3A18%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قلتم يا موسى - 2-61#Teks ayat|Al-Baqarah 2:61]]
+  - Bentuk ayat: `طَعَامٍ`
+  - Makna pada ayat: makanan
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 2:61:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A61%3A7%29)
 ## Pertanyaan terbuka
 
 ## Tautan

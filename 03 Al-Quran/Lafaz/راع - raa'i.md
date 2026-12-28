@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "peliharalah/perhatikanlah"
 occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/من الذين هادوا - 4-46#Teks ayat|An-Nisa 4:46]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-104#Teks ayat|Al-Baqarah 2:104]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,14 @@ cssclasses:
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form III) imperative verb ; PRON – 1st person plural object pronoun ; الواو عاطفة ; فعل أمر و«نا» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 4:46:14](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A46%3A14%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-104#Teks ayat|Al-Baqarah 2:104]]
+  - Bentuk ayat: `رَاعِنَا`
+  - Makna pada ayat: peliharalah kami
+  - Fungsi gramatikal: V – 2nd person masculine singular (form III) imperative verb ; PRON – 1st person plural object pronoun ; فعل أمر و«نا» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نَا` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `V – 2nd person masculine singular (form III) imperative verb ; PRON – 1st person plural object pronoun ; فعل أمر و«نا» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 2:104:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A104%3A6%29)
 ## Pertanyaan terbuka
 
 ## Tautan

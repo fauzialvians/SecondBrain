@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "aku berikan mut'ah"
 occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي قل - 33-28#Teks ayat|Al-Ahzab 33:28]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال إبراهيم - 2-126#Teks ayat|Al-Baqarah 2:126]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,14 @@ cssclasses:
   - Morfologi QAC: `V – 1st person singular (form II) imperfect verb, jussive mood ; PRON – 2nd person feminine plural object pronoun ; فعل مضارع مجزوم والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 33:28:12](https://corpus.quran.com/wordmorphology.jsp?location=%2833%3A28%3A12%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال إبراهيم - 2-126#Teks ayat|Al-Baqarah 2:126]]
+  - Bentuk ayat: `فَأُمَتِّعُهُ`
+  - Makna pada ayat: maka Aku beri kesenangan ia
+  - Fungsi gramatikal: RSLT – prefixed result particle ; V – 1st person singular (form II) imperfect verb ; PRON – 3rd person masculine singular object pronoun ; الفاء واقعة في جواب الشرط ; فعل مضارع والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (partikel fa prefiks), `هُ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `RSLT – prefixed result particle ; V – 1st person singular (form II) imperfect verb ; PRON – 3rd person masculine singular object pronoun ; الفاء واقعة في جواب الشرط ; فعل مضارع والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 2:126:22](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A126%3A22%29)
 ## Pertanyaan terbuka
 
 ## Tautan

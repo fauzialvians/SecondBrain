@@ -18,6 +18,8 @@ occurrences:
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/وإذ أخذ الله - 3-81#Teks ayat|Ali 'Imran 3:81]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/ليس البر أن - 2-177#Teks ayat|Al-Baqarah 2:177]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/كان الناس أمة - 2-213#Teks ayat|Al-Baqarah 2:213]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قلتم يا موسى - 2-61#Teks ayat|Al-Baqarah 2:61]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قولوا آمنا بالله - 2-136#Teks ayat|Al-Baqarah 2:136]"
 cssclasses:
   - arabic-note
 ---
@@ -146,6 +148,20 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
   - Sumber: [QAC 2:213:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A213%3A7%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قلتم يا موسى - 2-61#Teks ayat|Al-Baqarah 2:61]]
+  - Bentuk ayat: `النَّبِيِّينَ`
+  - Makna pada ayat: para Nabi
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 2:61:52](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A61%3A52%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قولوا آمنا بالله - 2-136#Teks ayat|Al-Baqarah 2:136]]
+  - Bentuk ayat: `النَّبِيُّونَ`
+  - Makna pada ayat: Nabi-Nabi
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 2:136:21](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A136%3A21%29)
 ## Pertanyaan terbuka
 
 ## Tautan

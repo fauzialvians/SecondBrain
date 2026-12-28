@@ -21,6 +21,9 @@ occurrences:
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/في الدنيا والآخرة - 2-220#Teks ayat|Al-Baqarah 2:220]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/ويسألونك عن المحيض - 2-222#Teks ayat|Al-Baqarah 2:222]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/والوالدات يرضعن أولادهن - 2-233#Teks ayat|Al-Baqarah 2:233]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/واتقوا يوما لا - 2-48#Teks ayat|Al-Baqarah 2:48]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/واتقوا يوما لا - 2-123#Teks ayat|Al-Baqarah 2:123]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومن يرغب عن - 2-130#Teks ayat|Al-Baqarah 2:130]"
 cssclasses:
   - arabic-note
 ---
@@ -196,6 +199,27 @@ cssclasses:
   - Fungsi gramatikal: P – preposition ; حرف جر
   - Morfologi QAC: `P – preposition ; حرف جر`
   - Sumber: [QAC 2:233:37](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A233%3A37%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/واتقوا يوما لا - 2-48#Teks ayat|Al-Baqarah 2:48]]
+  - Bentuk ayat: `عَن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:48:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A48%3A6%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/واتقوا يوما لا - 2-123#Teks ayat|Al-Baqarah 2:123]]
+  - Bentuk ayat: `عَن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:123:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A123%3A6%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومن يرغب عن - 2-130#Teks ayat|Al-Baqarah 2:130]]
+  - Bentuk ayat: `عَن`
+  - Makna pada ayat: dari
+  - Fungsi gramatikal: P – preposition ; حرف جر
+  - Morfologi QAC: `P – preposition ; حرف جر`
+  - Sumber: [QAC 2:130:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A130%3A3%29)
 ## Pertanyaan terbuka
 
 

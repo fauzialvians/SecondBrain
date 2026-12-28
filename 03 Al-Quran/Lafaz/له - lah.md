@@ -28,6 +28,10 @@ occurrences:
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقاتلوهم حتى لا - 2-193#Teks ayat|Al-Baqarah 2:193]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/وأتموا الحج والعمرة - 2-196#Teks ayat|Al-Baqarah 2:196]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/حافظوا على الصلوات - 2-238#Teks ayat|Al-Baqarah 2:238]"
+  - "[03 Al-Quran/Ayat/001 Al-Fatihah/الحمد لله رب - 1-2#Teks ayat|Al-Fatihah 1:2]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الذي جعل لكم - 2-22#Teks ayat|Al-Baqarah 2:22]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/بلى من أسلم - 2-112#Teks ayat|Al-Baqarah 2:112]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولله المشرق والمغرب - 2-115#Teks ayat|Al-Baqarah 2:115]"
 cssclasses:
   - arabic-note
 ---
@@ -240,6 +244,38 @@ cssclasses:
   - Imbuhan: `لِ` (imbuhan prefiks)
   - Morfologi QAC: `P – prefixed preposition lām ; PN – genitive proper noun → Allah ; جار ومجرور`
   - Sumber: [QAC 2:238:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A238%3A7%29)
+
+- [[03 Al-Quran/Ayat/001 Al-Fatihah/الحمد لله رب - 1-2#Teks ayat|Al-Fatihah 1:2]]
+  - Bentuk ayat: `لِلَّهِ`
+  - Makna pada ayat: bagi Allah
+  - Fungsi gramatikal: P – prefixed preposition lām ; PN – genitive proper noun → Allah ; جار ومجرور
+  - Imbuhan: `لِ` (imbuhan prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PN – genitive proper noun → Allah ; جار ومجرور`
+  - Sumber: [QAC 1:2:2](https://corpus.quran.com/wordmorphology.jsp?location=%281%3A2%3A2%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الذي جعل لكم - 2-22#Teks ayat|Al-Baqarah 2:22]]
+  - Bentuk ayat: `لِلَّهِ`
+  - Makna pada ayat: bagi Allah
+  - Fungsi gramatikal: P – prefixed preposition lām ; PN – genitive proper noun → Allah ; جار ومجرور
+  - Imbuhan: `لِ` (imbuhan prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PN – genitive proper noun → Allah ; جار ومجرور`
+  - Sumber: [QAC 2:22:20](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A22%3A20%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/بلى من أسلم - 2-112#Teks ayat|Al-Baqarah 2:112]]
+  - Bentuk ayat: `لِلَّهِ`
+  - Makna pada ayat: kepada Allah
+  - Fungsi gramatikal: P – prefixed preposition lām ; PN – genitive proper noun → Allah ; جار ومجرور
+  - Imbuhan: `لِ` (imbuhan prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PN – genitive proper noun → Allah ; جار ومجرور`
+  - Sumber: [QAC 2:112:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A112%3A5%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولله المشرق والمغرب - 2-115#Teks ayat|Al-Baqarah 2:115]]
+  - Bentuk ayat: `وَلِلَّهِ`
+  - Makna pada ayat: dan milik Allah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; P – prefixed preposition lām ; PN – genitive proper noun → Allah ; الواو استئنافية ; جار ومجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `لِ` (imbuhan prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; P – prefixed preposition lām ; PN – genitive proper noun → Allah ; الواو استئنافية ; جار ومجرور`
+  - Sumber: [QAC 2:115:1](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A115%3A1%29)
 ## Pertanyaan terbuka
 
 ## Tautan

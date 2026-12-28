@@ -78,6 +78,11 @@ occurrences:
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/ربنا لا تزغ - 3-8#Teks ayat|Ali 'Imran 3:8]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/إذ قالت امرأت - 3-35#Teks ayat|Ali 'Imran 3:35]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولئن أتيت الذين - 2-145#Teks ayat|Al-Baqarah 2:145]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قالوا سبحانك لا - 2-32#Teks ayat|Al-Baqarah 2:32]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقلنا يا آدم اسكن - 2-35#Teks ayat|Al-Baqarah 2:35]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ يرفع إبراهيم - 2-127#Teks ayat|Al-Baqarah 2:127]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ربنا واجعلنا مسلمين - 2-128#Teks ayat|Al-Baqarah 2:128]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ربنا وابعث فيهم - 2-129#Teks ayat|Al-Baqarah 2:129]"
 cssclasses:
   - arabic-note
 ---
@@ -666,6 +671,41 @@ cssclasses:
   - Fungsi gramatikal: PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل
   - Morfologi QAC: `PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل`
   - Sumber: [QAC 2:145:12](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A145%3A12%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قالوا سبحانك لا - 2-32#Teks ayat|Al-Baqarah 2:32]]
+  - Bentuk ayat: `أَنتَ`
+  - Makna pada ayat: Engkau
+  - Fungsi gramatikal: PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 2:32:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A32%3A10%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقلنا يا آدم اسكن - 2-35#Teks ayat|Al-Baqarah 2:35]]
+  - Bentuk ayat: `أَنتَ`
+  - Makna pada ayat: kamu
+  - Fungsi gramatikal: PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 2:35:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A35%3A4%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ يرفع إبراهيم - 2-127#Teks ayat|Al-Baqarah 2:127]]
+  - Bentuk ayat: `أَنتَ`
+  - Makna pada ayat: Engkau
+  - Fungsi gramatikal: PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 2:127:12](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A127%3A12%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ربنا واجعلنا مسلمين - 2-128#Teks ayat|Al-Baqarah 2:128]]
+  - Bentuk ayat: `أَنتَ`
+  - Makna pada ayat: Engkau
+  - Fungsi gramatikal: PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 2:128:15](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A128%3A15%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ربنا وابعث فيهم - 2-129#Teks ayat|Al-Baqarah 2:129]]
+  - Bentuk ayat: `أَنتَ`
+  - Makna pada ayat: Engkau
+  - Fungsi gramatikal: PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 2nd person masculine singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 2:129:14](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A129%3A14%29)
 ## Pertanyaan terbuka
 
 ## Tautan

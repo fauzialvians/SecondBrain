@@ -7,6 +7,7 @@ meaning: "siksa"
 occurrences:
   - "[[03 Al-Quran/Ayat/079 An-Naziat/فأخذه الله نكال - 79-25#Teks ayat|An-Nazi'at 79:25]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/والسارق والسارقة فاقطعوا - 5-38#Teks ayat|Al-Ma'idah 5:38]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فجعلناها نكالا لما - 2-66#Teks ayat|Al-Baqarah 2:66]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,13 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 5:38:8](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A38%3A8%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فجعلناها نكالا لما - 2-66#Teks ayat|Al-Baqarah 2:66]]
+  - Bentuk ayat: `نَكَالًا`
+  - Makna pada ayat: peringatan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 2:66:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A66%3A2%29)
 ## Pertanyaan terbuka
 
 ## Tautan

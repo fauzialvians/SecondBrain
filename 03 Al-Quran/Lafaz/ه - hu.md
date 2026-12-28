@@ -473,6 +473,16 @@ occurrences:
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/والوالدات يرضعن أولادهن - 2-233#Teks ayat|Al-Baqarah 2:233]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/من ذا الذي - 2-245#Teks ayat|Al-Baqarah 2:245]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقال لهم نبيهم - 2-247#Teks ayat|Al-Baqarah 2:247]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/واتبعوا ما تتلو - 2-102#Teks ayat|Al-Baqarah 2:102]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تعلم أن - 2-107#Teks ayat|Al-Baqarah 2:107]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/بلى من أسلم - 2-112#Teks ayat|Al-Baqarah 2:112]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقالوا اتخذ الله - 2-116#Teks ayat|Al-Baqarah 2:116]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/بديع السماوات والأرض - 2-117#Teks ayat|Al-Baqarah 2:117]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إذ قال له ربه - 2-131#Teks ayat|Al-Baqarah 2:131]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أم كنتم شهداء - 2-133#Teks ayat|Al-Baqarah 2:133]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قولوا آمنا بالله - 2-136#Teks ayat|Al-Baqarah 2:136]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/صبغة الله ومن - 2-138#Teks ayat|Al-Baqarah 2:138]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قل أتحاجوننا في - 2-139#Teks ayat|Al-Baqarah 2:139]"
 cssclasses:
   - arabic-note
 ---
@@ -4709,6 +4719,94 @@ cssclasses:
   - Imbuhan: `لَ` (huruf taqlīd prefiks)
   - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
   - Sumber: [QAC 2:247:14](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A247%3A14%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/واتبعوا ما تتلو - 2-102#Teks ayat|Al-Baqarah 2:102]]
+  - Bentuk ayat: `لَهُ`
+  - Makna pada ayat: bagi mereka
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf taqlīd prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:102:62](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A102%3A62%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تعلم أن - 2-107#Teks ayat|Al-Baqarah 2:107]]
+  - Bentuk ayat: `لَهُ`
+  - Makna pada ayat: bagiNya
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf taqlīd prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:107:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A107%3A5%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/بلى من أسلم - 2-112#Teks ayat|Al-Baqarah 2:112]]
+  - Bentuk ayat: `فَلَهُ`
+  - Makna pada ayat: maka baginya
+  - Fungsi gramatikal: RSLT – prefixed result particle ; P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; الفاء واقعة في جواب الشرط ; جار ومجرور
+  - Imbuhan: `فَ` (partikel fa prefiks), `لَ` (huruf taqlīd prefiks)
+  - Morfologi QAC: `RSLT – prefixed result particle ; P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; الفاء واقعة في جواب الشرط ; جار ومجرور`
+  - Sumber: [QAC 2:112:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A112%3A8%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقالوا اتخذ الله - 2-116#Teks ayat|Al-Baqarah 2:116]]
+  - Bentuk ayat: `لَّهُ`
+  - Makna pada ayat: milikNya
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لَّ` (imbuhan prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:116:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A116%3A7%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقالوا اتخذ الله - 2-116#Teks ayat|Al-Baqarah 2:116]]
+  - Bentuk ayat: `لَّهُ`
+  - Makna pada ayat: kepadaNya
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لَّ` (imbuhan prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:116:13](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A116%3A13%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/بديع السماوات والأرض - 2-117#Teks ayat|Al-Baqarah 2:117]]
+  - Bentuk ayat: `لَهُ`
+  - Makna pada ayat: kepadanya
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf taqlīd prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:117:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A117%3A9%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إذ قال له ربه - 2-131#Teks ayat|Al-Baqarah 2:131]]
+  - Bentuk ayat: `لَهُ`
+  - Makna pada ayat: kepadanya
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf taqlīd prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:131:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A131%3A3%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أم كنتم شهداء - 2-133#Teks ayat|Al-Baqarah 2:133]]
+  - Bentuk ayat: `لَهُ`
+  - Makna pada ayat: kepadaNya
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf taqlīd prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:133:26](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A133%3A26%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قولوا آمنا بالله - 2-136#Teks ayat|Al-Baqarah 2:136]]
+  - Bentuk ayat: `لَهُ`
+  - Makna pada ayat: kepadaNya
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf taqlīd prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:136:30](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A136%3A30%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/صبغة الله ومن - 2-138#Teks ayat|Al-Baqarah 2:138]]
+  - Bentuk ayat: `لَهُ`
+  - Makna pada ayat: kepadanya
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf taqlīd prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:138:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A138%3A9%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قل أتحاجوننا في - 2-139#Teks ayat|Al-Baqarah 2:139]]
+  - Bentuk ayat: `لَهُ`
+  - Makna pada ayat: kepadaNya
+  - Fungsi gramatikal: P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور
+  - Imbuhan: `لَ` (huruf taqlīd prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; PRON – 3rd person masculine singular personal pronoun ; جار ومجرور`
+  - Sumber: [QAC 2:139:13](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A139%3A13%29)
 ## Pertanyaan terbuka
 
 ## Tautan

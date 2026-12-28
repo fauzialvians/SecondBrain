@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/كدأب آل فرعون - 8-54#Teks ayat|Al-Anfal 8:54]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فانتقمنا منهم فأغرقناهم - 7-136#Teks ayat|Al-A'raf 7:136]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فكذبوه فأنجيناه والذين - 7-64#Teks ayat|Al-A'raf 7:64]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ فرقنا بكم - 2-50#Teks ayat|Al-Baqarah 2:50]"
 cssclasses:
   - arabic-note
 ---
@@ -145,6 +146,14 @@ cssclasses:
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 7:64:7](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A64%3A7%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ فرقنا بكم - 2-50#Teks ayat|Al-Baqarah 2:50]]
+  - Bentuk ayat: `وَأَغْرَقْنَا`
+  - Makna pada ayat: dan Kami tenggelamkan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:50:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A50%3A6%29)
 ## Pertanyaan terbuka
 
 ## Tautan

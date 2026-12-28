@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/فلا يحزنك قولهم - 36-76#Teks ayat|Ya-Sin 36:76]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/لا جرم أن - 16-23#Teks ayat|An-Nahl 16:23]]"
   - "[[03 Al-Quran/Ayat/011 Hud/ألا إنهم يثنون - 11-5#Teks ayat|Hud 11:5]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أولا يعلمون أن - 2-77#Teks ayat|Al-Baqarah 2:77]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,13 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 11:5:13](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A5%3A13%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أولا يعلمون أن - 2-77#Teks ayat|Al-Baqarah 2:77]]
+  - Bentuk ayat: `يُسِرُّونَ`
+  - Makna pada ayat: mereka rahasiakan
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:77:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A77%3A7%29)
 ## Pertanyaan terbuka
 
 ## Tautan

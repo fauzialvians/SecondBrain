@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/012 Yusuf/فلما دخلوا على - 12-99#Teks ayat|Yusuf 12:99]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/وقال الذي اشتراه - 12-21#Teks ayat|Yusuf 12:21]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/وأوحينا إلى موسى - 10-87#Teks ayat|Yunus 10:87]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قلتم يا موسى - 2-61#Teks ayat|Al-Baqarah 2:61]"
 cssclasses:
   - arabic-note
 ---
@@ -65,6 +66,13 @@ cssclasses:
   - Morfologi QAC: `P – prefixed preposition bi ; PN – genitive proper noun → Egypt ; جار ومجرور`
   - Sumber: [QAC 10:87:8](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A87%3A8%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قلتم يا موسى - 2-61#Teks ayat|Al-Baqarah 2:61]]
+  - Bentuk ayat: `مِصْرًا`
+  - Makna pada ayat: kota
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 2:61:32](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A61%3A32%29)
 ## Pertanyaan terbuka
 
 ## Tautan

@@ -40,6 +40,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وما كان جواب - 7-82#Teks ayat|Al-A'raf 7:82]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/وما لكم لا - 4-75#Teks ayat|An-Nisa 4:75]]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/أو كالذي مر - 2-259#Teks ayat|Al-Baqarah 2:259]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قلنا ادخلوا - 2-58#Teks ayat|Al-Baqarah 2:58]"
 cssclasses:
   - arabic-note
 ---
@@ -359,6 +360,13 @@ cssclasses:
   - Fungsi gramatikal: N – genitive feminine indefinite noun ; اسم مجرور
   - Morfologi QAC: `N – genitive feminine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 2:259:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A259%3A5%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قلنا ادخلوا - 2-58#Teks ayat|Al-Baqarah 2:58]]
+  - Bentuk ayat: `الْقَرْيَةَ`
+  - Makna pada ayat: negeri
+  - Fungsi gramatikal: N – accusative feminine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine noun ; اسم منصوب`
+  - Sumber: [QAC 2:58:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A58%3A5%29)
 ## Pertanyaan terbuka
 
 

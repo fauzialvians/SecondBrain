@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/قل إن كان - 9-24#Teks ayat|At-Tawbah 9:24]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الذين آمنوا - 4-29#Teks ayat|An-Nisa 4:29]]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-282#Teks ayat|Al-Baqarah 2:282]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أولئك الذين اشتروا - 2-16#Teks ayat|Al-Baqarah 2:16]"
 cssclasses:
   - arabic-note
 ---
@@ -104,6 +105,14 @@ cssclasses:
   - Fungsi gramatikal: N – accusative feminine indefinite noun ; اسم منصوب
   - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 2:282:99](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A282%3A99%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أولئك الذين اشتروا - 2-16#Teks ayat|Al-Baqarah 2:16]]
+  - Bentuk ayat: `تِّجَارَتُهُمْ`
+  - Makna pada ayat: perniagaan mereka
+  - Fungsi gramatikal: N – nominative feminine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – nominative feminine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:16:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A16%3A8%29)
 ## Pertanyaan terbuka
 
 

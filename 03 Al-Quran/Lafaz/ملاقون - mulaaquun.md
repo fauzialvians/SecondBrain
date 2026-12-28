@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/ويا قوم لا أسألكم - 11-29#Teks ayat|Hud 11:29]]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/نساؤكم حرث لكم - 2-223#Teks ayat|Al-Baqarah 2:223]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/فلما فصل طالوت - 2-249#Teks ayat|Al-Baqarah 2:249]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الذين يظنون أنهم - 2-46#Teks ayat|Al-Baqarah 2:46]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural (form III) active participle ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural (form III) active participle ; اسم مرفوع`
   - Sumber: [QAC 2:249:47](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A249%3A47%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الذين يظنون أنهم - 2-46#Teks ayat|Al-Baqarah 2:46]]
+  - Bentuk ayat: `مُّلَاقُو`
+  - Makna pada ayat: mereka menemui
+  - Fungsi gramatikal: N – nominative masculine plural (form III) active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural (form III) active participle ; اسم مرفوع`
+  - Sumber: [QAC 2:46:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A46%3A4%29)
 ## Pertanyaan terbuka
 
 ## Tautan

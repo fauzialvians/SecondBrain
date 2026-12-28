@@ -14,6 +14,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وإن من أهل - 3-199#Teks ayat|Ali 'Imran 3:199]]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين يشترون - 3-77#Teks ayat|Ali 'Imran 3:77]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين يكتمون - 2-174#Teks ayat|Al-Baqarah 2:174]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وآمنوا بما أنزلت - 2-41#Teks ayat|Al-Baqarah 2:41]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فويل للذين يكتبون - 2-79#Teks ayat|Al-Baqarah 2:79]"
 cssclasses:
   - arabic-note
 ---
@@ -112,6 +114,20 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 2:174:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A174%3A11%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وآمنوا بما أنزلت - 2-41#Teks ayat|Al-Baqarah 2:41]]
+  - Bentuk ayat: `ثَمَنًا`
+  - Makna pada ayat: harga
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 2:41:15](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A41%3A15%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فويل للذين يكتبون - 2-79#Teks ayat|Al-Baqarah 2:79]]
+  - Bentuk ayat: `ثَمَنًا`
+  - Makna pada ayat: harga
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 2:79:14](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A79%3A14%29)
 ## Pertanyaan terbuka
 
 ## Tautan

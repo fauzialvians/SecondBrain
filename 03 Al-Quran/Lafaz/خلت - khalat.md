@@ -18,6 +18,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ما المسيح ابن - 5-75#Teks ayat|Al-Ma'idah 5:75]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/قد خلت من - 3-137#Teks ayat|Ali 'Imran 3:137]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وما محمد إلا - 3-144#Teks ayat|Ali 'Imran 3:144]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/تلك أمة قد - 2-134#Teks ayat|Al-Baqarah 2:134]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/تلك أمة قد - 2-141#Teks ayat|Al-Baqarah 2:141]"
 cssclasses:
   - arabic-note
 ---
@@ -136,6 +138,20 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 3:144:6](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A144%3A6%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/تلك أمة قد - 2-134#Teks ayat|Al-Baqarah 2:134]]
+  - Bentuk ayat: `خَلَتْ ۖ`
+  - Makna pada ayat: telah lalu
+  - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 2:134:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A134%3A4%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/تلك أمة قد - 2-141#Teks ayat|Al-Baqarah 2:141]]
+  - Bentuk ayat: `خَلَتْ ۖ`
+  - Makna pada ayat: telah lalu
+  - Fungsi gramatikal: V – 3rd person feminine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person feminine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 2:141:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A141%3A4%29)
 ## Pertanyaan terbuka
 
 ## Tautan

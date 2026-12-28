@@ -301,6 +301,16 @@ occurrences:
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/يسألونك عن الخمر - 2-219#Teks ayat|Al-Baqarah 2:219]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/في الدنيا والآخرة - 2-220#Teks ayat|Al-Baqarah 2:220]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/ويسألونك عن المحيض - 2-222#Teks ayat|Al-Baqarah 2:222]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقالوا لن تمسنا - 2-80#Teks ayat|Al-Baqarah 2:80]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا قيل لهم - 2-91#Teks ayat|Al-Baqarah 2:91]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ أخذنا ميثاقكم - 2-93#Teks ayat|Al-Baqarah 2:93]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قل إن كانت - 2-94#Teks ayat|Al-Baqarah 2:94]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قل من كان عدوا - 2-97#Teks ayat|Al-Baqarah 2:97]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقالوا لن يدخل - 2-111#Teks ayat|Al-Baqarah 2:111]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولن ترضى عنك - 2-120#Teks ayat|Al-Baqarah 2:120]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقالوا كونوا هودا - 2-135#Teks ayat|Al-Baqarah 2:135]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قل أتحاجوننا في - 2-139#Teks ayat|Al-Baqarah 2:139]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أم تقولون إن - 2-140#Teks ayat|Al-Baqarah 2:140]"
 cssclasses:
   - arabic-note
 ---
@@ -2623,6 +2633,76 @@ cssclasses:
   - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
   - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
   - Sumber: [QAC 2:222:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A222%3A4%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقالوا لن تمسنا - 2-80#Teks ayat|Al-Baqarah 2:80]]
+  - Bentuk ayat: `قُلْ`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 2:80:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A80%3A8%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا قيل لهم - 2-91#Teks ayat|Al-Baqarah 2:91]]
+  - Bentuk ayat: `قُلْ`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 2:91:21](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A91%3A21%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ أخذنا ميثاقكم - 2-93#Teks ayat|Al-Baqarah 2:93]]
+  - Bentuk ayat: `قُلْ`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 2:93:20](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A93%3A20%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قل إن كانت - 2-94#Teks ayat|Al-Baqarah 2:94]]
+  - Bentuk ayat: `قُلْ`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 2:94:1](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A94%3A1%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قل من كان عدوا - 2-97#Teks ayat|Al-Baqarah 2:97]]
+  - Bentuk ayat: `قُلْ`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 2:97:1](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A97%3A1%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقالوا لن يدخل - 2-111#Teks ayat|Al-Baqarah 2:111]]
+  - Bentuk ayat: `قُلْ`
+  - Makna pada ayat: katakan
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 2:111:13](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A111%3A13%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولن ترضى عنك - 2-120#Teks ayat|Al-Baqarah 2:120]]
+  - Bentuk ayat: `قُلْ`
+  - Makna pada ayat: katakan
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 2:120:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A120%3A10%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقالوا كونوا هودا - 2-135#Teks ayat|Al-Baqarah 2:135]]
+  - Bentuk ayat: `قُلْ`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 2:135:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A135%3A7%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قل أتحاجوننا في - 2-139#Teks ayat|Al-Baqarah 2:139]]
+  - Bentuk ayat: `قُلْ`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 2:139:1](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A139%3A1%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أم تقولون إن - 2-140#Teks ayat|Al-Baqarah 2:140]]
+  - Bentuk ayat: `قُلْ`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 2:140:13](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A140%3A13%29)
 ## Pertanyaan terbuka
 
 ## Tautan

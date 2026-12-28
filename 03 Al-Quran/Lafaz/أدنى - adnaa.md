@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ذلك أدنى أن - 5-108#Teks ayat|Al-Ma'idah 5:108]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/وإن خفتم ألا - 4-3#Teks ayat|An-Nisa 4:3]]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-282#Teks ayat|Al-Baqarah 2:282]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قلتم يا موسى - 2-61#Teks ayat|Al-Baqarah 2:61]"
 cssclasses:
   - arabic-note
 ---
@@ -124,6 +125,13 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine singular noun ; الواو عاطفة ; اسم مرفوع`
   - Sumber: [QAC 2:282:93](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A282%3A93%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قلتم يا موسى - 2-61#Teks ayat|Al-Baqarah 2:61]]
+  - Bentuk ayat: `أَدْنَىٰ`
+  - Makna pada ayat: lebih rendah
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 2:61:27](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A61%3A27%29)
 ## Pertanyaan terbuka
 
 

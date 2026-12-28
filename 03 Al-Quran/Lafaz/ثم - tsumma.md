@@ -288,6 +288,21 @@ occurrences:
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/أحل لكم ليلة - 2-187#Teks ayat|Al-Baqarah 2:187]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/ثم أفيضوا من - 2-199#Teks ayat|Al-Baqarah 2:199]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تر إلى - 2-243#Teks ayat|Al-Baqarah 2:243]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/كيف تكفرون بالله - 2-28#Teks ayat|Al-Baqarah 2:28]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/هو الذي خلق - 2-29#Teks ayat|Al-Baqarah 2:29]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وعلم آدم الأسماء - 2-31#Teks ayat|Al-Baqarah 2:31]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ واعدنا موسى - 2-51#Teks ayat|Al-Baqarah 2:51]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ثم عفونا عنكم - 2-52#Teks ayat|Al-Baqarah 2:52]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ثم بعثناكم من - 2-56#Teks ayat|Al-Baqarah 2:56]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ثم توليتم من - 2-64#Teks ayat|Al-Baqarah 2:64]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ثم قست قلوبكم - 2-74#Teks ayat|Al-Baqarah 2:74]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أفتطمعون أن يؤمنوا - 2-75#Teks ayat|Al-Baqarah 2:75]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فويل للذين يكتبون - 2-79#Teks ayat|Al-Baqarah 2:79]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ أخذنا ميثاق - 2-83#Teks ayat|Al-Baqarah 2:83]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ أخذنا ميثاقكم - 2-84#Teks ayat|Al-Baqarah 2:84]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ثم أنتم هؤلاء - 2-85#Teks ayat|Al-Baqarah 2:85]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولقد جاءكم موسى - 2-92#Teks ayat|Al-Baqarah 2:92]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال إبراهيم - 2-126#Teks ayat|Al-Baqarah 2:126]"
 cssclasses:
   - arabic-note
 ---
@@ -2565,6 +2580,125 @@ cssclasses:
   - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
   - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
   - Sumber: [QAC 2:243:16](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A243%3A16%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/كيف تكفرون بالله - 2-28#Teks ayat|Al-Baqarah 2:28]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 2:28:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A28%3A7%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/كيف تكفرون بالله - 2-28#Teks ayat|Al-Baqarah 2:28]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 2:28:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A28%3A9%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/كيف تكفرون بالله - 2-28#Teks ayat|Al-Baqarah 2:28]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 2:28:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A28%3A11%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/هو الذي خلق - 2-29#Teks ayat|Al-Baqarah 2:29]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 2:29:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A29%3A9%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وعلم آدم الأسماء - 2-31#Teks ayat|Al-Baqarah 2:31]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 2:31:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A31%3A5%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ واعدنا موسى - 2-51#Teks ayat|Al-Baqarah 2:51]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 2:51:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A51%3A6%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ثم عفونا عنكم - 2-52#Teks ayat|Al-Baqarah 2:52]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 2:52:1](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A52%3A1%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ثم بعثناكم من - 2-56#Teks ayat|Al-Baqarah 2:56]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 2:56:1](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A56%3A1%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ثم توليتم من - 2-64#Teks ayat|Al-Baqarah 2:64]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 2:64:1](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A64%3A1%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ثم قست قلوبكم - 2-74#Teks ayat|Al-Baqarah 2:74]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 2:74:1](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A74%3A1%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أفتطمعون أن يؤمنوا - 2-75#Teks ayat|Al-Baqarah 2:75]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 2:75:12](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A75%3A12%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فويل للذين يكتبون - 2-79#Teks ayat|Al-Baqarah 2:79]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 2:79:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A79%3A6%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ أخذنا ميثاق - 2-83#Teks ayat|Al-Baqarah 2:83]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 2:83:23](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A83%3A23%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ أخذنا ميثاقكم - 2-84#Teks ayat|Al-Baqarah 2:84]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 2:84:12](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A84%3A12%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ثم أنتم هؤلاء - 2-85#Teks ayat|Al-Baqarah 2:85]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 2:85:1](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A85%3A1%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولقد جاءكم موسى - 2-92#Teks ayat|Al-Baqarah 2:92]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 2:92:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A92%3A5%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال إبراهيم - 2-126#Teks ayat|Al-Baqarah 2:126]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 2:126:24](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A126%3A24%29)
 ## Pertanyaan terbuka
 
 ## Tautan

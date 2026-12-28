@@ -7,6 +7,8 @@ meaning: "yang menjadikan"
 occurrences:
   - "[[03 Al-Quran/Ayat/035 Fatir/الحمد لله فاطر - 35-1#Teks ayat|Fatir 35:1]]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/إذ قال الله - 3-55#Teks ayat|Ali 'Imran 3:55]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال ربك - 2-30#Teks ayat|Al-Baqarah 2:30]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ ابتلى إبراهيم - 2-124#Teks ayat|Al-Baqarah 2:124]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +51,21 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine active participle ; الواو عاطفة ; اسم مرفوع`
   - Sumber: [QAC 3:55:13](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A55%3A13%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال ربك - 2-30#Teks ayat|Al-Baqarah 2:30]]
+  - Bentuk ayat: `جَاعِلٌ`
+  - Makna pada ayat: pencipta
+  - Fungsi gramatikal: N – nominative masculine indefinite active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine indefinite active participle ; اسم مرفوع`
+  - Sumber: [QAC 2:30:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A30%3A6%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ ابتلى إبراهيم - 2-124#Teks ayat|Al-Baqarah 2:124]]
+  - Bentuk ayat: `جَاعِلُكَ`
+  - Makna pada ayat: menjadikan kamu
+  - Fungsi gramatikal: N – nominative masculine active participle ; PRON – 2nd person masculine singular possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – nominative masculine active participle ; PRON – 2nd person masculine singular possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:124:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A124%3A9%29)
 ## Pertanyaan terbuka
 
 ## Tautan

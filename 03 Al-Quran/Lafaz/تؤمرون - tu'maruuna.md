@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kamu diperintahkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/فأسر بأهلك بقطع - 15-65#Teks ayat|Al-Hijr 15:65]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قالوا ادع لنا - 2-68#Teks ayat|Al-Baqarah 2:68]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,13 @@ cssclasses:
   - Morfologi QAC: `V – 2nd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
   - Sumber: [QAC 15:65:14](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A65%3A14%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قالوا ادع لنا - 2-68#Teks ayat|Al-Baqarah 2:68]]
+  - Bentuk ayat: `تُؤْمَرُونَ`
+  - Makna pada ayat: kamu diperintahkan
+  - Fungsi gramatikal: V – 2nd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل
+  - Morfologi QAC: `V – 2nd person masculine plural passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
+  - Sumber: [QAC 2:68:23](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A68%3A23%29)
 ## Pertanyaan terbuka
 
 ## Tautan

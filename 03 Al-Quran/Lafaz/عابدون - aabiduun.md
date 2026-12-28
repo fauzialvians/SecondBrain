@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/فاستجبنا له فكشفنا - 21-84#Teks ayat|Al-Anbiya 21:84]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/إن في هذا - 21-106#Teks ayat|Al-Anbiya 21:106]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/التائبون العابدون الحامدون - 9-112#Teks ayat|At-Tawbah 9:112]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/صبغة الله ومن - 2-138#Teks ayat|Al-Baqarah 2:138]"
 cssclasses:
   - arabic-note
 ---
@@ -109,6 +110,13 @@ cssclasses:
   - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
   - Sumber: [QAC 9:112:2](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A112%3A2%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/صبغة الله ومن - 2-138#Teks ayat|Al-Baqarah 2:138]]
+  - Bentuk ayat: `عَابِدُونَ`
+  - Makna pada ayat: orang-orang yang menyembah
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 2:138:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A138%3A10%29)
 ## Pertanyaan terbuka
 
 ## Tautan

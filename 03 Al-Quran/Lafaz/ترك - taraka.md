@@ -15,6 +15,7 @@ occurrences:
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-264#Teks ayat|Al-Baqarah 2:264]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/كتب عليكم إذا - 2-180#Teks ayat|Al-Baqarah 2:180]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقال لهم نبيهم - 2-248#Teks ayat|Al-Baqarah 2:248]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/مثلهم كمثل الذي - 2-17#Teks ayat|Al-Baqarah 2:17]"
 cssclasses:
   - arabic-note
 ---
@@ -134,6 +135,14 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 2:248:16](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A248%3A16%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/مثلهم كمثل الذي - 2-17#Teks ayat|Al-Baqarah 2:17]]
+  - Bentuk ayat: `وَتَرَكَهُمْ`
+  - Makna pada ayat: dan membiarkan mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; الواو عاطفة ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; الواو عاطفة ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 2:17:13](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A17%3A13%29)
 ## Pertanyaan terbuka
 
 ## Tautan

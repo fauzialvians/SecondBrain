@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "maka seranglah"
 occurrences:
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/الشهر الحرام بالشهر - 2-194#Teks ayat|Al-Baqarah 2:194]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولقد علمتم الذين - 2-65#Teks ayat|Al-Baqarah 2:65]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,13 @@ cssclasses:
   - Morfologi QAC: `RSLT – prefixed result particle ; V – 2nd person masculine plural (form VIII) imperative verb ; PRON – subject pronoun ; الفاء واقعة في جواب الشرط ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 2:194:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A194%3A10%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولقد علمتم الذين - 2-65#Teks ayat|Al-Baqarah 2:65]]
+  - Bentuk ayat: `اعْتَدَوْا`
+  - Makna pada ayat: (mereka) melampaui batas
+  - Fungsi gramatikal: V – 3rd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 3rd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:65:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A65%3A4%29)
 ## Pertanyaan terbuka
 
 ## Tautan

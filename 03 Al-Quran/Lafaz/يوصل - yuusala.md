@@ -7,6 +7,7 @@ meaning: "dihubungkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/والذين يصلون ما - 13-21#Teks ayat|Ar-Ra'd 13:21]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/والذين ينقضون عهد - 13-25#Teks ayat|Ar-Ra'd 13:25]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الذين ينقضون عهد - 2-27#Teks ayat|Al-Baqarah 2:27]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,13 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine singular passive imperfect verb, subjunctive mood ; فعل مضارع مبني للمجهول منصوب`
   - Sumber: [QAC 13:25:14](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A25%3A14%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الذين ينقضون عهد - 2-27#Teks ayat|Al-Baqarah 2:27]]
+  - Bentuk ayat: `يُوصَلَ`
+  - Makna pada ayat: menghubungkan
+  - Fungsi gramatikal: V – 3rd person masculine singular passive imperfect verb, subjunctive mood ; فعل مضارع مبني للمجهول منصوب
+  - Morfologi QAC: `V – 3rd person masculine singular passive imperfect verb, subjunctive mood ; فعل مضارع مبني للمجهول منصوب`
+  - Sumber: [QAC 2:27:14](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A27%3A14%29)
 ## Pertanyaan terbuka
 
 ## Tautan

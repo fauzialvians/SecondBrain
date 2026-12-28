@@ -10,6 +10,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/052 At-Tur/كلوا واشربوا هنيئا - 52-19#Teks ayat|At-Tur 52:19]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/يا بني آدم خذوا - 7-31#Teks ayat|Al-A'raf 7:31]]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/أحل لكم ليلة - 2-187#Teks ayat|Al-Baqarah 2:187]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ استسقى موسى - 2-60#Teks ayat|Al-Baqarah 2:60]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ أخذنا ميثاقكم - 2-93#Teks ayat|Al-Baqarah 2:93]"
 cssclasses:
   - arabic-note
 ---
@@ -78,6 +80,22 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 2:187:32](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A187%3A32%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ استسقى موسى - 2-60#Teks ayat|Al-Baqarah 2:60]]
+  - Bentuk ayat: `وَاشْرَبُوا`
+  - Makna pada ayat: dan minumlah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:60:20](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A60%3A20%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ أخذنا ميثاقكم - 2-93#Teks ayat|Al-Baqarah 2:93]]
+  - Bentuk ayat: `وَأُشْرِبُوا`
+  - Makna pada ayat: dan diminumkan
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine plural (form IV) passive perfect verb ; PRON – subject pronoun ; الواو استئنافية ; فعل ماض مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine plural (form IV) passive perfect verb ; PRON – subject pronoun ; الواو استئنافية ; فعل ماض مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
+  - Sumber: [QAC 2:93:15](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A93%3A15%29)
 ## Pertanyaan terbuka
 
 ## Tautan

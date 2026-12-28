@@ -163,6 +163,11 @@ occurrences:
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/وإذ أخذ الله - 3-81#Teks ayat|Ali 'Imran 3:81]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/كيف يهدي الله - 3-86#Teks ayat|Ali 'Imran 3:86]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولئن أتيت الذين - 2-145#Teks ayat|Al-Baqarah 2:145]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولقد آتينا موسى - 2-87#Teks ayat|Al-Baqarah 2:87]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولما جاءهم كتاب - 2-89#Teks ayat|Al-Baqarah 2:89]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولقد جاءكم موسى - 2-92#Teks ayat|Al-Baqarah 2:92]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولما جاءهم رسول - 2-101#Teks ayat|Al-Baqarah 2:101]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولن ترضى عنك - 2-120#Teks ayat|Al-Baqarah 2:120]"
 cssclasses:
   - arabic-note
 ---
@@ -1545,6 +1550,54 @@ cssclasses:
   - Imbuhan: `كَ` (imbuhan/akhiran terlepas dari identitas canonical)
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 2nd person masculine singular object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 2:145:26](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A145%3A26%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولقد آتينا موسى - 2-87#Teks ayat|Al-Baqarah 2:87]]
+  - Bentuk ayat: `جَاءَكُمْ`
+  - Makna pada ayat: datang kepada mereka
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 2:87:18](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A87%3A18%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولما جاءهم كتاب - 2-89#Teks ayat|Al-Baqarah 2:89]]
+  - Bentuk ayat: `جَاءَهُمْ`
+  - Makna pada ayat: datang kepada mereka
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 2:89:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A89%3A2%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولما جاءهم كتاب - 2-89#Teks ayat|Al-Baqarah 2:89]]
+  - Bentuk ayat: `جَاءَهُم`
+  - Makna pada ayat: datang kepada mereka
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُم` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 2:89:18](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A89%3A18%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولقد جاءكم موسى - 2-92#Teks ayat|Al-Baqarah 2:92]]
+  - Bentuk ayat: `جَاءَكُم`
+  - Makna pada ayat: datang kepadamu
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كُم` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 2:92:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A92%3A2%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولما جاءهم رسول - 2-101#Teks ayat|Al-Baqarah 2:101]]
+  - Bentuk ayat: `جَاءَهُمْ`
+  - Makna pada ayat: datang kepada mereka
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 2:101:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A101%3A2%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولن ترضى عنك - 2-120#Teks ayat|Al-Baqarah 2:120]]
+  - Bentuk ayat: `جَاءَكَ`
+  - Makna pada ayat: telah datang kepadamu
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; PRON – 2nd person masculine singular object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كَ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; PRON – 2nd person masculine singular object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 2:120:21](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A120%3A21%29)
 ## Pertanyaan terbuka
 
 ## Tautan

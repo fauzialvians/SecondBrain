@@ -9,6 +9,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/وإذ تقول للذي - 33-37#Teks ayat|Al-Ahzab 33:37]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/قال رب بما - 28-17#Teks ayat|Al-Qasas 28:17]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/فتبسم ضاحكا من - 27-19#Teks ayat|An-Naml 27:19]]"
+  - "[03 Al-Quran/Ayat/001 Al-Fatihah/صراط الذين أنعمت - 1-7#Teks ayat|Al-Fatihah 1:7]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا بني إسرائيل اذكروا - 2-40#Teks ayat|Al-Baqarah 2:40]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا بني إسرائيل اذكروا - 2-47#Teks ayat|Al-Baqarah 2:47]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا بني إسرائيل اذكروا - 2-122#Teks ayat|Al-Baqarah 2:122]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +72,34 @@ cssclasses:
   - Morfologi QAC: `V – 2nd person masculine singular (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 27:19:12](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A19%3A12%29)
 
+
+- [[03 Al-Quran/Ayat/001 Al-Fatihah/صراط الذين أنعمت - 1-7#Teks ayat|Al-Fatihah 1:7]]
+  - Bentuk ayat: `أَنْعَمْتَ`
+  - Makna pada ayat: diberi nikmat
+  - Fungsi gramatikal: V – 2nd person masculine singular (form IV) perfect verb ; PRON – subject pronoun → Allah ; فعل ماض والتاء ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 2nd person masculine singular (form IV) perfect verb ; PRON – subject pronoun → Allah ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 1:7:3](https://corpus.quran.com/wordmorphology.jsp?location=%281%3A7%3A3%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا بني إسرائيل اذكروا - 2-40#Teks ayat|Al-Baqarah 2:40]]
+  - Bentuk ayat: `أَنْعَمْتُ`
+  - Makna pada ayat: Aku telah anugerahkan
+  - Fungsi gramatikal: V – 1st person singular (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 1st person singular (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:40:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A40%3A6%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا بني إسرائيل اذكروا - 2-47#Teks ayat|Al-Baqarah 2:47]]
+  - Bentuk ayat: `أَنْعَمْتُ`
+  - Makna pada ayat: telah Aku anugerahkan
+  - Fungsi gramatikal: V – 1st person singular (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 1st person singular (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:47:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A47%3A6%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا بني إسرائيل اذكروا - 2-122#Teks ayat|Al-Baqarah 2:122]]
+  - Bentuk ayat: `أَنْعَمْتُ`
+  - Makna pada ayat: Aku anugerahkan
+  - Fungsi gramatikal: V – 1st person singular (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 1st person singular (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:122:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A122%3A6%29)
 ## Pertanyaan terbuka
 
 ## Tautan

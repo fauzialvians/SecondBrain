@@ -22,6 +22,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/فيه آيات بينات - 3-97#Teks ayat|Ali 'Imran 3:97]]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/تلك الرسل فضلنا - 2-253#Teks ayat|Al-Baqarah 2:253]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تر إلى - 2-258#Teks ayat|Al-Baqarah 2:258]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/واتبعوا ما تتلو - 2-102#Teks ayat|Al-Baqarah 2:102]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال إبراهيم - 2-126#Teks ayat|Al-Baqarah 2:126]"
 cssclasses:
   - arabic-note
 ---
@@ -170,6 +172,20 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 2:258:38](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A258%3A38%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/واتبعوا ما تتلو - 2-102#Teks ayat|Al-Baqarah 2:102]]
+  - Bentuk ayat: `كَفَرَ`
+  - Makna pada ayat: kafir
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 2:102:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A102%3A9%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال إبراهيم - 2-126#Teks ayat|Al-Baqarah 2:126]]
+  - Bentuk ayat: `كَفَرَ`
+  - Makna pada ayat: kafir
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 2:126:21](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A126%3A21%29)
 ## Pertanyaan terbuka
 
 ## Tautan

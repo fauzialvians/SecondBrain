@@ -177,6 +177,19 @@ occurrences:
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/واقتلوهم حيث ثقفتموهم - 2-191#Teks ayat|Al-Baqarah 2:191]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/ليس عليكم جناح - 2-198#Teks ayat|Al-Baqarah 2:198]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/يسألونك عن الشهر - 2-217#Teks ayat|Al-Baqarah 2:217]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال موسى - 2-54#Teks ayat|Al-Baqarah 2:54]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين آمنوا - 2-62#Teks ayat|Al-Baqarah 2:62]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا لقوا الذين - 2-76#Teks ayat|Al-Baqarah 2:76]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فويل للذين يكتبون - 2-79#Teks ayat|Al-Baqarah 2:79]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقالوا لن تمسنا - 2-80#Teks ayat|Al-Baqarah 2:80]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولما جاءهم كتاب - 2-89#Teks ayat|Al-Baqarah 2:89]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قل إن كانت - 2-94#Teks ayat|Al-Baqarah 2:94]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولما جاءهم رسول - 2-101#Teks ayat|Al-Baqarah 2:101]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولو أنهم آمنوا - 2-103#Teks ayat|Al-Baqarah 2:103]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ود كثير من - 2-109#Teks ayat|Al-Baqarah 2:109]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وأقيموا الصلاة وآتوا - 2-110#Teks ayat|Al-Baqarah 2:110]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/بلى من أسلم - 2-112#Teks ayat|Al-Baqarah 2:112]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أم تقولون إن - 2-140#Teks ayat|Al-Baqarah 2:140]"
 cssclasses:
   - arabic-note
 ---
@@ -1639,6 +1652,98 @@ cssclasses:
   - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
   - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
   - Sumber: [QAC 2:217:23](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A217%3A23%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال موسى - 2-54#Teks ayat|Al-Baqarah 2:54]]
+  - Bentuk ayat: `عِندَ`
+  - Makna pada ayat: di sisi
+  - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 2:54:19](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A54%3A19%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين آمنوا - 2-62#Teks ayat|Al-Baqarah 2:62]]
+  - Bentuk ayat: `عِندَ`
+  - Makna pada ayat: disisi
+  - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 2:62:17](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A62%3A17%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا لقوا الذين - 2-76#Teks ayat|Al-Baqarah 2:76]]
+  - Bentuk ayat: `عِندَ`
+  - Makna pada ayat: disisi
+  - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 2:76:20](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A76%3A20%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فويل للذين يكتبون - 2-79#Teks ayat|Al-Baqarah 2:79]]
+  - Bentuk ayat: `عِندِ`
+  - Makna pada ayat: sisi
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 2:79:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A79%3A10%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقالوا لن تمسنا - 2-80#Teks ayat|Al-Baqarah 2:80]]
+  - Bentuk ayat: `عِندَ`
+  - Makna pada ayat: disisi
+  - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 2:80:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A80%3A10%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولما جاءهم كتاب - 2-89#Teks ayat|Al-Baqarah 2:89]]
+  - Bentuk ayat: `عِندِ`
+  - Makna pada ayat: sisi
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 2:89:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A89%3A5%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قل إن كانت - 2-94#Teks ayat|Al-Baqarah 2:94]]
+  - Bentuk ayat: `عِندَ`
+  - Makna pada ayat: di sisi
+  - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 2:94:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A94%3A7%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولما جاءهم رسول - 2-101#Teks ayat|Al-Baqarah 2:101]]
+  - Bentuk ayat: `عِندِ`
+  - Makna pada ayat: sisi
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 2:101:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A101%3A5%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولو أنهم آمنوا - 2-103#Teks ayat|Al-Baqarah 2:103]]
+  - Bentuk ayat: `عِندِ`
+  - Makna pada ayat: sisi
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 2:103:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A103%3A7%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ود كثير من - 2-109#Teks ayat|Al-Baqarah 2:109]]
+  - Bentuk ayat: `عِندِ`
+  - Makna pada ayat: sisi
+  - Fungsi gramatikal: N – genitive noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive noun ; اسم مجرور`
+  - Sumber: [QAC 2:109:14](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A109%3A14%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وأقيموا الصلاة وآتوا - 2-110#Teks ayat|Al-Baqarah 2:110]]
+  - Bentuk ayat: `عِندَ`
+  - Makna pada ayat: di sisi
+  - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 2:110:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A110%3A11%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/بلى من أسلم - 2-112#Teks ayat|Al-Baqarah 2:112]]
+  - Bentuk ayat: `عِندَ`
+  - Makna pada ayat: disisi
+  - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 2:112:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A112%3A10%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أم تقولون إن - 2-140#Teks ayat|Al-Baqarah 2:140]]
+  - Bentuk ayat: `عِندَهُ`
+  - Makna pada ayat: disisinya
+  - Fungsi gramatikal: LOC – accusative location adverb ; PRON – 3rd person masculine singular possessive pronoun ; ظرف مكان منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `LOC – accusative location adverb ; PRON – 3rd person masculine singular possessive pronoun ; ظرف مكان منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:140:23](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A140%3A23%29)
 ## Pertanyaan terbuka
 
 ## Tautan

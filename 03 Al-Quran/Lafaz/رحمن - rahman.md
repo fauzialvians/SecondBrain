@@ -59,6 +59,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/قل ادعوا الله - 17-110#Teks ayat|Al-Isra 17:110]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/كذلك أرسلناك في - 13-30#Teks ayat|Ar-Ra'd 13:30]]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإلهكم إله واحد - 2-163#Teks ayat|Al-Baqarah 2:163]"
+  - "[03 Al-Quran/Ayat/001 Al-Fatihah/بسم الله الرحمن - 1-1#Teks ayat|Al-Fatihah 1:1]"
+  - "[03 Al-Quran/Ayat/001 Al-Fatihah/الرحمن الرحيم - 1-3#Teks ayat|Al-Fatihah 1:3]"
 cssclasses:
   - arabic-note
 ---
@@ -526,6 +528,20 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
   - Sumber: [QAC 2:163:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A163%3A8%29)
+
+- [[03 Al-Quran/Ayat/001 Al-Fatihah/بسم الله الرحمن - 1-1#Teks ayat|Al-Fatihah 1:1]]
+  - Bentuk ayat: `الرَّحْمَٰنِ`
+  - Makna pada ayat: Maha Pengasih
+  - Fungsi gramatikal: ADJ – genitive masculine singular adjective ; صفة مجرورة
+  - Morfologi QAC: `ADJ – genitive masculine singular adjective ; صفة مجرورة`
+  - Sumber: [QAC 1:1:3](https://corpus.quran.com/wordmorphology.jsp?location=%281%3A1%3A3%29)
+
+- [[03 Al-Quran/Ayat/001 Al-Fatihah/الرحمن الرحيم - 1-3#Teks ayat|Al-Fatihah 1:3]]
+  - Bentuk ayat: `الرَّحْمَٰنِ`
+  - Makna pada ayat: Maha Pengasih
+  - Fungsi gramatikal: ADJ – genitive masculine singular adjective ; صفة مجرورة
+  - Morfologi QAC: `ADJ – genitive masculine singular adjective ; صفة مجرورة`
+  - Sumber: [QAC 1:3:1](https://corpus.quran.com/wordmorphology.jsp?location=%281%3A3%3A1%29)
 ## Pertanyaan terbuka
 
 ## Tautan

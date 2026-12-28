@@ -24,6 +24,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وكذلك جعلنا في - 6-123#Teks ayat|Al-An'am 6:123]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وهم ينهون عنه - 6-26#Teks ayat|Al-An'am 6:26]]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/ودت طائفة من - 3-69#Teks ayat|Ali 'Imran 3:69]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يخادعون الله والذين - 2-9#Teks ayat|Al-Baqarah 2:9]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ألا إنهم هم - 2-12#Teks ayat|Al-Baqarah 2:12]"
 cssclasses:
   - arabic-note
 ---
@@ -202,6 +204,20 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 3:69:13](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A69%3A13%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يخادعون الله والذين - 2-9#Teks ayat|Al-Baqarah 2:9]]
+  - Bentuk ayat: `يَشْعُرُونَ`
+  - Makna pada ayat: mereka menyadari
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:9:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A9%3A10%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ألا إنهم هم - 2-12#Teks ayat|Al-Baqarah 2:12]]
+  - Bentuk ayat: `يَشْعُرُونَ`
+  - Makna pada ayat: mereka sadar
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:12:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A12%3A7%29)
 ## Pertanyaan terbuka
 
 ## Tautan

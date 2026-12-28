@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/085 Al-Buruj/النار ذات الوقود - 85-5#Teks ayat|Al-Buruj 85:5]]"
   - "[[03 Al-Quran/Ayat/066 At-Tahrim/يا أيها الذين آمنوا - 66-6#Teks ayat|At-Tahrim 66:6]]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين كفروا - 3-10#Teks ayat|Ali 'Imran 3:10]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فإن لم تفعلوا - 2-24#Teks ayat|Al-Baqarah 2:24]"
 cssclasses:
   - arabic-note
 ---
@@ -60,6 +61,14 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
   - Sumber: [QAC 3:10:15](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A10%3A15%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فإن لم تفعلوا - 2-24#Teks ayat|Al-Baqarah 2:24]]
+  - Bentuk ayat: `وَقُودُهَا`
+  - Makna pada ayat: bahan bakarnya
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مرفوع و«ها» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هَا` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مرفوع و«ها» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:24:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A24%3A9%29)
 ## Pertanyaan terbuka
 
 ## Tautan

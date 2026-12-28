@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "telah lewat"
 occurrences:
   - "[[03 Al-Quran/Ayat/035 Fatir/إنا أرسلناك بالحق - 35-24#Teks ayat|Fatir 35:24]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا لقوا الذين - 2-76#Teks ayat|Al-Baqarah 2:76]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 35:24:10](https://corpus.quran.com/wordmorphology.jsp?location=%2835%3A24%3A10%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا لقوا الذين - 2-76#Teks ayat|Al-Baqarah 2:76]]
+  - Bentuk ayat: `خَلَا`
+  - Makna pada ayat: berkumpul
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 2:76:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A76%3A8%29)
 ## Pertanyaan terbuka
 
 ## Tautan

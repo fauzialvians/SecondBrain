@@ -21,6 +21,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/لكن الذين اتقوا - 3-198#Teks ayat|Ali 'Imran 3:198]]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/قل أؤنبئكم بخير - 3-15#Teks ayat|Ali 'Imran 3:15]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/زين للذين كفروا - 2-212#Teks ayat|Al-Baqarah 2:212]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولو أنهم آمنوا - 2-103#Teks ayat|Al-Baqarah 2:103]"
 cssclasses:
   - arabic-note
 ---
@@ -190,6 +191,14 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
   - Morfologi QAC: `V – 3rd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 2:212:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A212%3A11%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولو أنهم آمنوا - 2-103#Teks ayat|Al-Baqarah 2:103]]
+  - Bentuk ayat: `وَاتَّقَوْا`
+  - Makna pada ayat: dan mereka bertakwa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:103:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A103%3A4%29)
 ## Pertanyaan terbuka
 
 ## Tautan

@@ -6,6 +6,7 @@ part_of_speech: "sifat (QAC POS ADJ)"
 meaning: "orang-orang yang sujud"
 occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/وإذ بوأنا لإبراهيم - 22-26#Teks ayat|Al-Hajj 22:26]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ جعلنا البيت - 2-125#Teks ayat|Al-Baqarah 2:125]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,13 @@ cssclasses:
   - Morfologi QAC: `ADJ – genitive masculine plural adjective ; صفة مجرورة`
   - Sumber: [QAC 22:26:16](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A26%3A16%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ جعلنا البيت - 2-125#Teks ayat|Al-Baqarah 2:125]]
+  - Bentuk ayat: `السُّجُودِ`
+  - Makna pada ayat: orang-orang yang sujud
+  - Fungsi gramatikal: ADJ – genitive masculine plural adjective ; صفة مجرورة
+  - Morfologi QAC: `ADJ – genitive masculine plural adjective ; صفة مجرورة`
+  - Sumber: [QAC 2:125:22](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A125%3A22%29)
 ## Pertanyaan terbuka
 
 ## Tautan

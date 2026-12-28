@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال الذين استكبروا - 7-76#Teks ayat|Al-A'raf 7:76]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ولقد أخذ الله - 5-12#Teks ayat|Al-Ma'idah 5:12]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ما يفعل الله - 4-147#Teks ayat|An-Nisa 4:147]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فإن آمنوا بمثل - 2-137#Teks ayat|Al-Baqarah 2:137]"
 cssclasses:
   - arabic-note
 ---
@@ -113,6 +114,13 @@ cssclasses:
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 4:147:7](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A147%3A7%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فإن آمنوا بمثل - 2-137#Teks ayat|Al-Baqarah 2:137]]
+  - Bentuk ayat: `آمَنتُم`
+  - Makna pada ayat: kamu telah beriman
+  - Fungsi gramatikal: V – 2nd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 2nd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:137:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A137%3A5%29)
 ## Pertanyaan terbuka
 
 ## Tautan

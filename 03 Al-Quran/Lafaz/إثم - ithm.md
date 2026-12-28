@@ -33,6 +33,7 @@ occurrences:
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/واذكروا الله في - 2-203#Teks ayat|Al-Baqarah 2:203]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا قيل له - 2-206#Teks ayat|Al-Baqarah 2:206]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/يسألونك عن الخمر - 2-219#Teks ayat|Al-Baqarah 2:219]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ثم أنتم هؤلاء - 2-85#Teks ayat|Al-Baqarah 2:85]"
 cssclasses:
   - arabic-note
 ---
@@ -333,6 +334,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `هُمَا` (imbuhan/akhiran terlepas dari identitas canonical)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine noun ; PRON – 3rd person masculine dual possessive pronoun ; الواو عاطفة ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 2:219:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A219%3A11%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ثم أنتم هؤلاء - 2-85#Teks ayat|Al-Baqarah 2:85]]
+  - Bentuk ayat: `بِالْإِثْمِ`
+  - Makna pada ayat: dengan dosa
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 2:85:13](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A85%3A13%29)
 ## Pertanyaan terbuka
 
 ## Tautan

@@ -30,6 +30,7 @@ occurrences:
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/شهر رمضان الذي - 2-185#Teks ayat|Al-Baqarah 2:185]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/وأتموا الحج والعمرة - 2-196#Teks ayat|Al-Baqarah 2:196]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/واذكروا الله في - 2-203#Teks ayat|Al-Baqarah 2:203]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقالوا لن تمسنا - 2-80#Teks ayat|Al-Baqarah 2:80]"
 cssclasses:
   - arabic-note
 ---
@@ -258,6 +259,13 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine plural indefinite noun ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine plural indefinite noun ; اسم مجرور`
   - Sumber: [QAC 2:203:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A203%3A4%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقالوا لن تمسنا - 2-80#Teks ayat|Al-Baqarah 2:80]]
+  - Bentuk ayat: `أَيَّامًا`
+  - Makna pada ayat: beberapa hari
+  - Fungsi gramatikal: N – accusative masculine plural indefinite noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 2:80:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A80%3A6%29)
 ## Pertanyaan terbuka
 
 

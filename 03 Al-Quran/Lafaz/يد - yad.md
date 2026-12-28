@@ -52,6 +52,7 @@ occurrences:
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/ولا تؤمنوا إلا - 3-73#Teks ayat|Ali 'Imran 3:73]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإن طلقتموهن من - 2-237#Teks ayat|Al-Baqarah 2:237]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/فلما فصل طالوت - 2-249#Teks ayat|Al-Baqarah 2:249]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قل من كان عدوا - 2-97#Teks ayat|Al-Baqarah 2:97]"
 cssclasses:
   - arabic-note
 ---
@@ -503,6 +504,14 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks), `هِ` (imbuhan/akhiran terlepas dari identitas canonical)
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 2:249:24](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A249%3A24%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قل من كان عدوا - 2-97#Teks ayat|Al-Baqarah 2:97]]
+  - Bentuk ayat: `يَدَيْهِ`
+  - Makna pada ayat: kedua tangannya
+  - Fungsi gramatikal: N – genitive feminine dual noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – genitive feminine dual noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:97:15](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A97%3A15%29)
 ## Pertanyaan terbuka
 
 ## Tautan

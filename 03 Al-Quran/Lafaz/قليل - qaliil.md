@@ -69,6 +69,11 @@ occurrences:
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين يكتمون - 2-174#Teks ayat|Al-Baqarah 2:174]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تر إلى - 2-246#Teks ayat|Al-Baqarah 2:246]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/فلما فصل طالوت - 2-249#Teks ayat|Al-Baqarah 2:249]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وآمنوا بما أنزلت - 2-41#Teks ayat|Al-Baqarah 2:41]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فويل للذين يكتبون - 2-79#Teks ayat|Al-Baqarah 2:79]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ أخذنا ميثاق - 2-83#Teks ayat|Al-Baqarah 2:83]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقالوا قلوبنا غلف - 2-88#Teks ayat|Al-Baqarah 2:88]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال إبراهيم - 2-126#Teks ayat|Al-Baqarah 2:126]"
 cssclasses:
   - arabic-note
 ---
@@ -608,6 +613,42 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
   - Sumber: [QAC 2:249:28](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A249%3A28%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وآمنوا بما أنزلت - 2-41#Teks ayat|Al-Baqarah 2:41]]
+  - Bentuk ayat: `قَلِيلًا`
+  - Makna pada ayat: sedikit
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 2:41:16](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A41%3A16%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فويل للذين يكتبون - 2-79#Teks ayat|Al-Baqarah 2:79]]
+  - Bentuk ayat: `قَلِيلًا ۖ`
+  - Makna pada ayat: sedikit
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 2:79:15](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A79%3A15%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ أخذنا ميثاق - 2-83#Teks ayat|Al-Baqarah 2:83]]
+  - Bentuk ayat: `قَلِيلًا`
+  - Makna pada ayat: sedikit
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 2:83:26](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A83%3A26%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقالوا قلوبنا غلف - 2-88#Teks ayat|Al-Baqarah 2:88]]
+  - Bentuk ayat: `فَقَلِيلًا`
+  - Makna pada ayat: maka sedikit
+  - Fungsi gramatikal: REM – prefixed resumption particle ; N – accusative masculine singular indefinite noun ; الفاء استئنافية ; اسم منصوب
+  - Imbuhan: `فَ` (partikel fa prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; N – accusative masculine singular indefinite noun ; الفاء استئنافية ; اسم منصوب`
+  - Sumber: [QAC 2:88:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A88%3A8%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال إبراهيم - 2-126#Teks ayat|Al-Baqarah 2:126]]
+  - Bentuk ayat: `قَلِيلًا`
+  - Makna pada ayat: sedikit
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 2:126:23](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A126%3A23%29)
 ## Pertanyaan terbuka
 
 

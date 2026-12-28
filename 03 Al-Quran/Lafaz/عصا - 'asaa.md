@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فألقى عصاه فإذا - 7-107#Teks ayat|Al-A'raf 7:107]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وأوحينا إلى موسى - 7-117#Teks ayat|Al-A'raf 7:117]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وقطعناهم اثنتي عشرة - 7-160#Teks ayat|Al-A'raf 7:160]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ استسقى موسى - 2-60#Teks ayat|Al-Baqarah 2:60]"
 cssclasses:
   - arabic-note
 ---
@@ -122,6 +123,14 @@ cssclasses:
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; جار ومجرور والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 7:160:14](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A160%3A14%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ استسقى موسى - 2-60#Teks ayat|Al-Baqarah 2:60]]
+  - Bentuk ayat: `بِّعَصَاكَ`
+  - Makna pada ayat: dengan tongkatmu
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; جار ومجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِّ` (imbuhan prefiks), `كَ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; جار ومجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:60:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A60%3A7%29)
 ## Pertanyaan terbuka
 
 ## Tautan

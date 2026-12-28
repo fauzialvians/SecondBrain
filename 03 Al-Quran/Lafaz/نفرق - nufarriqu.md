@@ -7,6 +7,7 @@ meaning: "kami membeda-bedakan"
 occurrences:
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/آمن الرسول بما - 2-285#Teks ayat|Al-Baqarah 2:285]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/قل آمنا بالله - 3-84#Teks ayat|Ali 'Imran 3:84]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قولوا آمنا بالله - 2-136#Teks ayat|Al-Baqarah 2:136]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,13 @@ cssclasses:
   - Morfologi QAC: `V – 1st person plural (form II) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 3:84:23](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A84%3A23%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قولوا آمنا بالله - 2-136#Teks ayat|Al-Baqarah 2:136]]
+  - Bentuk ayat: `نُفَرِّقُ`
+  - Makna pada ayat: kami membeda-bedakan
+  - Fungsi gramatikal: V – 1st person plural (form II) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 1st person plural (form II) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 2:136:25](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A136%3A25%29)
 ## Pertanyaan terbuka
 
 ## Tautan

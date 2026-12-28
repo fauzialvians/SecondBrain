@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/الذين هم في - 23-2#Teks ayat|Al-Mu'minun 23:2]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/فاستجبنا له ووهبنا - 21-90#Teks ayat|Al-Anbiya 21:90]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وإن من أهل - 3-199#Teks ayat|Ali 'Imran 3:199]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/واستعينوا بالصبر والصلاة - 2-45#Teks ayat|Al-Baqarah 2:45]"
 cssclasses:
   - arabic-note
 ---
@@ -74,6 +75,13 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
   - Sumber: [QAC 3:199:14](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A199%3A14%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/واستعينوا بالصبر والصلاة - 2-45#Teks ayat|Al-Baqarah 2:45]]
+  - Bentuk ayat: `الْخَاشِعِينَ`
+  - Makna pada ayat: orang-orang yang khusyu'
+  - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 2:45:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A45%3A8%29)
 ## Pertanyaan terbuka
 
 ## Tautan

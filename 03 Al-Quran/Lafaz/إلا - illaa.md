@@ -595,6 +595,21 @@ occurrences:
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإن طلقتموهن من - 2-237#Teks ayat|Al-Baqarah 2:237]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تر إلى - 2-246#Teks ayat|Al-Baqarah 2:246]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/فلما فصل طالوت - 2-249#Teks ayat|Al-Baqarah 2:249]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يخادعون الله والذين - 2-9#Teks ayat|Al-Baqarah 2:9]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن الله لا - 2-26#Teks ayat|Al-Baqarah 2:26]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قالوا سبحانك لا - 2-32#Teks ayat|Al-Baqarah 2:32]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قلنا للملائكة - 2-34#Teks ayat|Al-Baqarah 2:34]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/واستعينوا بالصبر والصلاة - 2-45#Teks ayat|Al-Baqarah 2:45]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومنهم أميون لا - 2-78#Teks ayat|Al-Baqarah 2:78]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقالوا لن تمسنا - 2-80#Teks ayat|Al-Baqarah 2:80]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ أخذنا ميثاق - 2-83#Teks ayat|Al-Baqarah 2:83]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ثم أنتم هؤلاء - 2-85#Teks ayat|Al-Baqarah 2:85]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولقد أنزلنا إليك - 2-99#Teks ayat|Al-Baqarah 2:99]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/واتبعوا ما تتلو - 2-102#Teks ayat|Al-Baqarah 2:102]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقالوا لن يدخل - 2-111#Teks ayat|Al-Baqarah 2:111]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومن أظلم ممن - 2-114#Teks ayat|Al-Baqarah 2:114]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومن يرغب عن - 2-130#Teks ayat|Al-Baqarah 2:130]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ووصى بها إبراهيم - 2-132#Teks ayat|Al-Baqarah 2:132]"
 cssclasses:
   - arabic-note
 ---
@@ -5156,6 +5171,125 @@ cssclasses:
   - Fungsi gramatikal: EXP – exceptive particle ; أداة استثناء
   - Morfologi QAC: `EXP – exceptive particle ; أداة استثناء`
   - Sumber: [QAC 2:249:27](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A249%3A27%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يخادعون الله والذين - 2-9#Teks ayat|Al-Baqarah 2:9]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 2:9:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A9%3A7%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إن الله لا - 2-26#Teks ayat|Al-Baqarah 2:26]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 2:26:38](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A26%3A38%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قالوا سبحانك لا - 2-32#Teks ayat|Al-Baqarah 2:32]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: EXP – exceptive particle ; أداة استثناء
+  - Morfologi QAC: `EXP – exceptive particle ; أداة استثناء`
+  - Sumber: [QAC 2:32:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A32%3A6%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قلنا للملائكة - 2-34#Teks ayat|Al-Baqarah 2:34]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: EXP – exceptive particle ; أداة استثناء
+  - Morfologi QAC: `EXP – exceptive particle ; أداة استثناء`
+  - Sumber: [QAC 2:34:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A34%3A7%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/واستعينوا بالصبر والصلاة - 2-45#Teks ayat|Al-Baqarah 2:45]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 2:45:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A45%3A6%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومنهم أميون لا - 2-78#Teks ayat|Al-Baqarah 2:78]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: EXP – exceptive particle ; أداة استثناء
+  - Morfologi QAC: `EXP – exceptive particle ; أداة استثناء`
+  - Sumber: [QAC 2:78:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A78%3A6%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومنهم أميون لا - 2-78#Teks ayat|Al-Baqarah 2:78]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: EXP – exceptive particle ; أداة استثناء
+  - Morfologi QAC: `EXP – exceptive particle ; أداة استثناء`
+  - Sumber: [QAC 2:78:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A78%3A10%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقالوا لن تمسنا - 2-80#Teks ayat|Al-Baqarah 2:80]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: EXP – exceptive particle ; أداة استثناء
+  - Morfologi QAC: `EXP – exceptive particle ; أداة استثناء`
+  - Sumber: [QAC 2:80:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A80%3A5%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ أخذنا ميثاق - 2-83#Teks ayat|Al-Baqarah 2:83]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: selain
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 2:83:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A83%3A8%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ أخذنا ميثاق - 2-83#Teks ayat|Al-Baqarah 2:83]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: EXP – exceptive particle ; أداة استثناء
+  - Morfologi QAC: `EXP – exceptive particle ; أداة استثناء`
+  - Sumber: [QAC 2:83:25](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A83%3A25%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ثم أنتم هؤلاء - 2-85#Teks ayat|Al-Baqarah 2:85]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 2:85:34](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A85%3A34%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولقد أنزلنا إليك - 2-99#Teks ayat|Al-Baqarah 2:99]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 2:99:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A99%3A9%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/واتبعوا ما تتلو - 2-102#Teks ayat|Al-Baqarah 2:102]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: EXP – exceptive particle ; أداة استثناء
+  - Morfologi QAC: `EXP – exceptive particle ; أداة استثناء`
+  - Sumber: [QAC 2:102:49](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A102%3A49%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقالوا لن يدخل - 2-111#Teks ayat|Al-Baqarah 2:111]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 2:111:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A111%3A5%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومن أظلم ممن - 2-114#Teks ayat|Al-Baqarah 2:114]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 2:114:20](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A114%3A20%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومن يرغب عن - 2-130#Teks ayat|Al-Baqarah 2:130]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali/hanyalah
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 2:130:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A130%3A6%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ووصى بها إبراهيم - 2-132#Teks ayat|Al-Baqarah 2:132]]
+  - Bentuk ayat: `إِلَّا`
+  - Makna pada ayat: kecuali
+  - Fungsi gramatikal: RES – restriction particle ; أداة حصر
+  - Morfologi QAC: `RES – restriction particle ; أداة حصر`
+  - Sumber: [QAC 2:132:14](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A132%3A14%29)
 ## Pertanyaan terbuka
 
 - QAC menandai `إِلَّا` (9:39:1) sebagai partikel pembatas, sedangkan gloss dan terjemahan Kemenag memaknainya “jika tidak”. Perlu dibandingkan dengan rujukan i‘rab.

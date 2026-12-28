@@ -79,6 +79,9 @@ occurrences:
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإن طلقتموهن من - 2-237#Teks ayat|Al-Baqarah 2:237]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تر إلى - 2-243#Teks ayat|Al-Baqarah 2:243]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/فهزموهم بإذن الله - 2-251#Teks ayat|Al-Baqarah 2:251]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ثم توليتم من - 2-64#Teks ayat|Al-Baqarah 2:64]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/بئسما اشتروا به - 2-90#Teks ayat|Al-Baqarah 2:90]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ما يود الذين - 2-105#Teks ayat|Al-Baqarah 2:105]"
 cssclasses:
   - arabic-note
 ---
@@ -765,6 +768,28 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 2:251:25](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A251%3A25%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ثم توليتم من - 2-64#Teks ayat|Al-Baqarah 2:64]]
+  - Bentuk ayat: `فَضْلُ`
+  - Makna pada ayat: karunia
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 2:64:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A64%3A7%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/بئسما اشتروا به - 2-90#Teks ayat|Al-Baqarah 2:90]]
+  - Bentuk ayat: `فَضْلِهِ`
+  - Makna pada ayat: karuniaNya
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:90:15](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A90%3A15%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ما يود الذين - 2-105#Teks ayat|Al-Baqarah 2:105]]
+  - Bentuk ayat: `الْفَضْلِ`
+  - Makna pada ayat: karunia
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 2:105:24](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A105%3A24%29)
 ## Pertanyaan terbuka
 
 

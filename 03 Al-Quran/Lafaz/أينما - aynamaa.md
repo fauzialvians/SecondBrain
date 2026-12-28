@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/019 Maryam/وجعلني مباركا أين - 19-31#Teks ayat|Maryam 19:31]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وضرب الله مثلا - 16-76#Teks ayat|An-Nahl 16:76]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/أينما تكونوا يدرككم - 4-78#Teks ayat|An-Nisa 4:78]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولله المشرق والمغرب - 2-115#Teks ayat|Al-Baqarah 2:115]"
 cssclasses:
   - arabic-note
 ---
@@ -64,6 +65,14 @@ cssclasses:
   - Morfologi QAC: `COND – conditional noun ; SUP – supplemental particle ; اسم شرط ; حرف زائد`
   - Sumber: [QAC 4:78:1](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A78%3A1%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولله المشرق والمغرب - 2-115#Teks ayat|Al-Baqarah 2:115]]
+  - Bentuk ayat: `فَأَيْنَمَا`
+  - Makna pada ayat: maka dimana saja
+  - Fungsi gramatikal: REM – prefixed resumption particle ; COND – conditional noun ; الفاء استئنافية ; اسم شرط
+  - Imbuhan: `فَ` (partikel fa prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; COND – conditional noun ; الفاء استئنافية ; اسم شرط`
+  - Sumber: [QAC 2:115:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A115%3A4%29)
 ## Pertanyaan terbuka
 
 ## Tautan

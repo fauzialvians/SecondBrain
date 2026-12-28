@@ -37,6 +37,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قد خسر الذين - 6-31#Teks ayat|Al-An'am 6:31]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ثم ردوا إلى - 6-62#Teks ayat|Al-An'am 6:62]]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/أم حسبتم أن - 2-214#Teks ayat|Al-Baqarah 2:214]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ألا إنهم هم - 2-12#Teks ayat|Al-Baqarah 2:12]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا قيل لهم - 2-13#Teks ayat|Al-Baqarah 2:13]"
 cssclasses:
   - arabic-note
 ---
@@ -324,6 +326,20 @@ cssclasses:
   - Fungsi gramatikal: INC – inceptive particle ; حرف ابتداء
   - Morfologi QAC: `INC – inceptive particle ; حرف ابتداء`
   - Sumber: [QAC 2:214:26](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A214%3A26%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ألا إنهم هم - 2-12#Teks ayat|Al-Baqarah 2:12]]
+  - Bentuk ayat: `أَلَا`
+  - Makna pada ayat: ingatlah
+  - Fungsi gramatikal: INC – inceptive particle ; حرف ابتداء
+  - Morfologi QAC: `INC – inceptive particle ; حرف ابتداء`
+  - Sumber: [QAC 2:12:1](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A12%3A1%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا قيل لهم - 2-13#Teks ayat|Al-Baqarah 2:13]]
+  - Bentuk ayat: `أَلَا`
+  - Makna pada ayat: ingatlah
+  - Fungsi gramatikal: INC – inceptive particle ; حرف ابتداء
+  - Morfologi QAC: `INC – inceptive particle ; حرف ابتداء`
+  - Sumber: [QAC 2:13:13](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A13%3A13%29)
 ## Pertanyaan terbuka
 
 

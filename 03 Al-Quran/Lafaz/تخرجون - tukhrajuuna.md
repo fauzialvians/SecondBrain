@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/043 Az-Zukhruf/والذي نزل من - 43-11#Teks ayat|Az-Zukhruf 43:11]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/يخرج الحي من - 30-19#Teks ayat|Ar-Rum 30:19]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال فيها تحيون - 7-25#Teks ayat|Al-A'raf 7:25]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ أخذنا ميثاقكم - 2-84#Teks ayat|Al-Baqarah 2:84]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ثم أنتم هؤلاء - 2-85#Teks ayat|Al-Baqarah 2:85]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +61,21 @@ cssclasses:
   - Morfologi QAC: `V – 2nd person masculine plural (form IV) passive imperfect verb ; PRON – subject pronoun ; فعل مضارع مبني للمجهول والواو ضمير متصل في محل رفع نائب فاعل`
   - Sumber: [QAC 7:25:7](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A25%3A7%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ أخذنا ميثاقكم - 2-84#Teks ayat|Al-Baqarah 2:84]]
+  - Bentuk ayat: `تُخْرِجُونَ`
+  - Makna pada ayat: kamu mengeluarkan
+  - Fungsi gramatikal: V – 2nd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 2nd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:84:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A84%3A8%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ثم أنتم هؤلاء - 2-85#Teks ayat|Al-Baqarah 2:85]]
+  - Bentuk ayat: `وَتُخْرِجُونَ`
+  - Makna pada ayat: dan kamu mengusir
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form IV) imperfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:85:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A85%3A6%29)
 ## Pertanyaan terbuka
 
 ## Tautan

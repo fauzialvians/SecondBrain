@@ -18,6 +18,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قالوا أوذينا من - 7-129#Teks ayat|Al-A'raf 7:129]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قالوا أجئتنا لنعبد - 7-70#Teks ayat|Al-A'raf 7:70]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إذ قال الله - 5-110#Teks ayat|Al-Ma'idah 5:110]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قال إنه يقول - 2-71#Teks ayat|Al-Baqarah 2:71]"
 cssclasses:
   - arabic-note
 ---
@@ -158,6 +159,13 @@ cssclasses:
   - Morfologi QAC: `V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 5:110:53](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A110%3A53%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قال إنه يقول - 2-71#Teks ayat|Al-Baqarah 2:71]]
+  - Bentuk ayat: `جِئْتَ`
+  - Makna pada ayat: kamu telah menerangkan
+  - Fungsi gramatikal: V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 2nd person masculine singular perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:71:19](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A71%3A19%29)
 ## Pertanyaan terbuka
 
 ## Tautan

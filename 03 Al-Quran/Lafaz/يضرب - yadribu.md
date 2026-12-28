@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/الله نور السماوات - 24-35#Teks ayat|An-Nur 24:35]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/أنزل من السماء - 13-17#Teks ayat|Ar-Ra'd 13:17]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/تؤتي أكلها كل - 14-25#Teks ayat|Ibrahim 14:25]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن الله لا - 2-26#Teks ayat|Al-Baqarah 2:26]"
 cssclasses:
   - arabic-note
 ---
@@ -73,6 +74,13 @@ cssclasses:
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb ; الواو عاطفة ; فعل مضارع`
   - Sumber: [QAC 14:25:7](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A25%3A7%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إن الله لا - 2-26#Teks ayat|Al-Baqarah 2:26]]
+  - Bentuk ayat: `يَضْرِبَ`
+  - Makna pada ayat: membuat
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 2:26:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A26%3A6%29)
 ## Pertanyaan terbuka
 
 ## Tautan

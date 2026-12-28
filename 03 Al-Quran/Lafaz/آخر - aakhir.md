@@ -32,6 +32,9 @@ occurrences:
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/ليس البر أن - 2-177#Teks ayat|Al-Baqarah 2:177]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/والمطلقات يتربصن بأنفسهن - 2-228#Teks ayat|Al-Baqarah 2:228]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا طلقتم النساء - 2-232#Teks ayat|Al-Baqarah 2:232]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومن الناس من - 2-8#Teks ayat|Al-Baqarah 2:8]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين آمنوا - 2-62#Teks ayat|Al-Baqarah 2:62]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال إبراهيم - 2-126#Teks ayat|Al-Baqarah 2:126]"
 cssclasses:
   - arabic-note
 ---
@@ -273,6 +276,27 @@ cssclasses:
   - Fungsi gramatikal: ADJ – genitive masculine singular adjective ; صفة مجرورة
   - Morfologi QAC: `ADJ – genitive masculine singular adjective ; صفة مجرورة`
   - Sumber: [QAC 2:232:24](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A232%3A24%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومن الناس من - 2-8#Teks ayat|Al-Baqarah 2:8]]
+  - Bentuk ayat: `الْآخِرِ`
+  - Makna pada ayat: akhirat
+  - Fungsi gramatikal: ADJ – genitive masculine singular adjective ; صفة مجرورة
+  - Morfologi QAC: `ADJ – genitive masculine singular adjective ; صفة مجرورة`
+  - Sumber: [QAC 2:8:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A8%3A8%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين آمنوا - 2-62#Teks ayat|Al-Baqarah 2:62]]
+  - Bentuk ayat: `الْآخِرِ`
+  - Makna pada ayat: akhirat
+  - Fungsi gramatikal: ADJ – genitive masculine singular adjective ; صفة مجرورة
+  - Morfologi QAC: `ADJ – genitive masculine singular adjective ; صفة مجرورة`
+  - Sumber: [QAC 2:62:12](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A62%3A12%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال إبراهيم - 2-126#Teks ayat|Al-Baqarah 2:126]]
+  - Bentuk ayat: `الْآخِرِ ۖ`
+  - Makna pada ayat: akhirat
+  - Fungsi gramatikal: ADJ – genitive masculine singular adjective ; صفة مجرورة
+  - Morfologi QAC: `ADJ – genitive masculine singular adjective ; صفة مجرورة`
+  - Sumber: [QAC 2:126:18](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A126%3A18%29)
 ## Pertanyaan terbuka
 
 

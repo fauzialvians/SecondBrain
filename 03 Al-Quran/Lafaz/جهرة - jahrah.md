@@ -7,6 +7,7 @@ meaning: "terang-terangan"
 occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قل أرأيتكم إن - 6-47#Teks ayat|Al-An'am 6:47]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يسألك أهل الكتاب - 4-153#Teks ayat|An-Nisa 4:153]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قلتم يا موسى - 2-55#Teks ayat|Al-Baqarah 2:55]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,13 @@ cssclasses:
   - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 4:153:19](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A153%3A19%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قلتم يا موسى - 2-55#Teks ayat|Al-Baqarah 2:55]]
+  - Bentuk ayat: `جَهْرَةً`
+  - Makna pada ayat: nyata
+  - Fungsi gramatikal: N – accusative feminine indefinite noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 2:55:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A55%3A10%29)
 ## Pertanyaan terbuka
 
 ## Tautan

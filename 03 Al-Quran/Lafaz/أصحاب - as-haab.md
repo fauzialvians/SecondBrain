@@ -71,6 +71,10 @@ occurrences:
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/الله ولي الذين - 2-257#Teks ayat|Al-Baqarah 2:257]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/الذين يأكلون الربا - 2-275#Teks ayat|Al-Baqarah 2:275]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/يسألونك عن الشهر - 2-217#Teks ayat|Al-Baqarah 2:217]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/والذين كفروا وكذبوا - 2-39#Teks ayat|Al-Baqarah 2:39]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/بلى من كسب - 2-81#Teks ayat|Al-Baqarah 2:81]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/والذين آمنوا وعملوا - 2-82#Teks ayat|Al-Baqarah 2:82]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إنا أرسلناك بالحق - 2-119#Teks ayat|Al-Baqarah 2:119]"
 cssclasses:
   - arabic-note
 ---
@@ -634,6 +638,34 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
   - Sumber: [QAC 2:217:53](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A217%3A53%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/والذين كفروا وكذبوا - 2-39#Teks ayat|Al-Baqarah 2:39]]
+  - Bentuk ayat: `أَصْحَابُ`
+  - Makna pada ayat: penghuni
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 2:39:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A39%3A6%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/بلى من كسب - 2-81#Teks ayat|Al-Baqarah 2:81]]
+  - Bentuk ayat: `أَصْحَابُ`
+  - Makna pada ayat: penghuni
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 2:81:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A81%3A9%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/والذين آمنوا وعملوا - 2-82#Teks ayat|Al-Baqarah 2:82]]
+  - Bentuk ayat: `أَصْحَابُ`
+  - Makna pada ayat: penghuni
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 2:82:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A82%3A6%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إنا أرسلناك بالحق - 2-119#Teks ayat|Al-Baqarah 2:119]]
+  - Bentuk ayat: `أَصْحَابِ`
+  - Makna pada ayat: penghuni-penghuni
+  - Fungsi gramatikal: N – genitive masculine plural noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural noun ; اسم مجرور`
+  - Sumber: [QAC 2:119:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A119%3A9%29)
 ## Pertanyaan terbuka
 
 ## Tautan

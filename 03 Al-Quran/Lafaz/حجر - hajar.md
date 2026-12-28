@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "batu"
 occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وقطعناهم اثنتي عشرة - 7-160#Teks ayat|Al-A'raf 7:160]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ استسقى موسى - 2-60#Teks ayat|Al-Baqarah 2:60]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,13 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 7:160:15](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A160%3A15%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ استسقى موسى - 2-60#Teks ayat|Al-Baqarah 2:60]]
+  - Bentuk ayat: `الْحَجَرَ ۖ`
+  - Makna pada ayat: batu
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 2:60:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A60%3A8%29)
 ## Pertanyaan terbuka
 
 ## Tautan

@@ -7,6 +7,7 @@ meaning: "Engkau merahmati"
 occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/وقهم السيئات ومن - 40-9#Teks ayat|Ghafir 40:9]]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/يختص برحمته من - 3-74#Teks ayat|Ali 'Imran 3:74]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ما يود الذين - 2-105#Teks ayat|Al-Baqarah 2:105]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,14 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks), `هِ` (imbuhan/akhiran terlepas dari identitas canonical)
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 3:74:2](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A74%3A2%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ما يود الذين - 2-105#Teks ayat|Al-Baqarah 2:105]]
+  - Bentuk ayat: `بِرَحْمَتِهِ`
+  - Makna pada ayat: dengan rahmatNya
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `بِ` (huruf jar prefiks), `هِ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:105:19](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A105%3A19%29)
 ## Pertanyaan terbuka
 
 ## Tautan

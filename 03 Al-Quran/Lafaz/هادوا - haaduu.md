@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إنا أنزلنا التوراة - 5-44#Teks ayat|Al-Ma'idah 5:44]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إن الذين آمنوا - 5-69#Teks ayat|Al-Ma'idah 5:69]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/من الذين هادوا - 4-46#Teks ayat|An-Nisa 4:46]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين آمنوا - 2-62#Teks ayat|Al-Baqarah 2:62]"
 cssclasses:
   - arabic-note
 ---
@@ -114,6 +115,13 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine plural perfect verb → Judaism ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 4:46:3](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A46%3A3%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين آمنوا - 2-62#Teks ayat|Al-Baqarah 2:62]]
+  - Bentuk ayat: `هَادُوا`
+  - Makna pada ayat: yahudi
+  - Fungsi gramatikal: V – 3rd person masculine plural perfect verb → Judaism ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 3rd person masculine plural perfect verb → Judaism ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:62:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A62%3A5%29)
 ## Pertanyaan terbuka
 
 

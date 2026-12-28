@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/اعلموا أن الله - 57-17#Teks ayat|Al-Hadid 57:17]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/يا أيها الذين آمنوا - 3-118#Teks ayat|Ali 'Imran 3:118]]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين يكتمون - 2-159#Teks ayat|Al-Baqarah 2:159]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقال الذين لا - 2-118#Teks ayat|Al-Baqarah 2:118]"
 cssclasses:
   - arabic-note
 ---
@@ -60,6 +61,13 @@ cssclasses:
   - Imbuhan: `هُ` (imbuhan/akhiran terlepas dari identitas canonical)
   - Morfologi QAC: `V – 1st person plural (form II) perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 2:159:12](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A159%3A12%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقال الذين لا - 2-118#Teks ayat|Al-Baqarah 2:118]]
+  - Bentuk ayat: `بَيَّنَّا`
+  - Makna pada ayat: telah Kami jelaskan
+  - Fungsi gramatikal: V – 1st person plural (form II) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 1st person plural (form II) perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:118:21](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A118%3A21%29)
 ## Pertanyaan terbuka
 
 

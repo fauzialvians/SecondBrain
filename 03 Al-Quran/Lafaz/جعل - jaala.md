@@ -93,6 +93,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/إلا الذين يصلون - 4-90#Teks ayat|An-Nisa 4:90]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وما جعله الله - 3-126#Teks ayat|Ali 'Imran 3:126]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ولا تؤتوا السفهاء - 4-5#Teks ayat|An-Nisa 4:5]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الذي جعل لكم - 2-22#Teks ayat|Al-Baqarah 2:22]"
 cssclasses:
   - arabic-note
 ---
@@ -936,6 +937,13 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 4:5:6](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A5%3A6%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الذي جعل لكم - 2-22#Teks ayat|Al-Baqarah 2:22]]
+  - Bentuk ayat: `جَعَلَ`
+  - Makna pada ayat: menjadikan
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 2:22:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A22%3A2%29)
 ## Pertanyaan terbuka
 
 ## Tautan

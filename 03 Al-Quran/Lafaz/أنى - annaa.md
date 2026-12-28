@@ -33,6 +33,8 @@ occurrences:
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/قالت رب أنى - 3-47#Teks ayat|Ali 'Imran 3:47]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/نساؤكم حرث لكم - 2-223#Teks ayat|Al-Baqarah 2:223]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقال لهم نبيهم - 2-247#Teks ayat|Al-Baqarah 2:247]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا بني إسرائيل اذكروا - 2-47#Teks ayat|Al-Baqarah 2:47]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا بني إسرائيل اذكروا - 2-122#Teks ayat|Al-Baqarah 2:122]"
 cssclasses:
   - arabic-note
 ---
@@ -270,6 +272,22 @@ cssclasses:
   - Fungsi gramatikal: INTG – interrogative noun ; اسم استفهام
   - Morfologi QAC: `INTG – interrogative noun ; اسم استفهام`
   - Sumber: [QAC 2:247:12](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A247%3A12%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا بني إسرائيل اذكروا - 2-47#Teks ayat|Al-Baqarah 2:47]]
+  - Bentuk ayat: `وَأَنِّي`
+  - Makna pada ayat: dan bahwasanya Aku
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; PRON – 1st person singular object pronoun ; الواو عاطفة ; حرف نصب من اخوات «ان» والياء ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; PRON – 1st person singular object pronoun ; الواو عاطفة ; حرف نصب من اخوات «ان» والياء ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 2:47:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A47%3A8%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا بني إسرائيل اذكروا - 2-122#Teks ayat|Al-Baqarah 2:122]]
+  - Bentuk ayat: `وَأَنِّي`
+  - Makna pada ayat: dan bahwa Aku
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; PRON – 1st person singular object pronoun ; الواو عاطفة ; حرف نصب من اخوات «ان» والياء ضمير متصل في محل نصب اسم «ان»
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; ACC – accusative particle ; PRON – 1st person singular object pronoun ; الواو عاطفة ; حرف نصب من اخوات «ان» والياء ضمير متصل في محل نصب اسم «ان»`
+  - Sumber: [QAC 2:122:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A122%3A8%29)
 ## Pertanyaan terbuka
 
 ## Tautan

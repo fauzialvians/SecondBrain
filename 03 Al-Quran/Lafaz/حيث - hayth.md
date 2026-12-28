@@ -32,6 +32,8 @@ occurrences:
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/واقتلوهم حيث ثقفتموهم - 2-191#Teks ayat|Al-Baqarah 2:191]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/ثم أفيضوا من - 2-199#Teks ayat|Al-Baqarah 2:199]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/ويسألونك عن المحيض - 2-222#Teks ayat|Al-Baqarah 2:222]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقلنا يا آدم اسكن - 2-35#Teks ayat|Al-Baqarah 2:35]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قلنا ادخلوا - 2-58#Teks ayat|Al-Baqarah 2:58]"
 cssclasses:
   - arabic-note
 ---
@@ -265,6 +267,20 @@ cssclasses:
   - Fungsi gramatikal: N – genitive noun ; اسم مجرور
   - Morfologi QAC: `N – genitive noun ; اسم مجرور`
   - Sumber: [QAC 2:222:19](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A222%3A19%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقلنا يا آدم اسكن - 2-35#Teks ayat|Al-Baqarah 2:35]]
+  - Bentuk ayat: `حَيْثُ`
+  - Makna pada ayat: sebagaimana
+  - Fungsi gramatikal: LOC – location adverb ; ظرف مكان
+  - Morfologi QAC: `LOC – location adverb ; ظرف مكان`
+  - Sumber: [QAC 2:35:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A35%3A10%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قلنا ادخلوا - 2-58#Teks ayat|Al-Baqarah 2:58]]
+  - Bentuk ayat: `حَيْثُ`
+  - Makna pada ayat: apa saja
+  - Fungsi gramatikal: LOC – location adverb ; ظرف مكان
+  - Morfologi QAC: `LOC – location adverb ; ظرف مكان`
+  - Sumber: [QAC 2:58:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A58%3A8%29)
 ## Pertanyaan terbuka
 
 

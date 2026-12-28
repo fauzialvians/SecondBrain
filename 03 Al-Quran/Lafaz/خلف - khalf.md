@@ -24,6 +24,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/فرحين بما آتاهم - 3-170#Teks ayat|Ali 'Imran 3:170]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/وليخش الذين لو - 4-9#Teks ayat|An-Nisa 4:9]]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/الله لا إله - 2-255#Teks ayat|Al-Baqarah 2:255]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فجعلناها نكالا لما - 2-66#Teks ayat|Al-Baqarah 2:66]"
 cssclasses:
   - arabic-note
 ---
@@ -222,6 +223,14 @@ cssclasses:
   - Imbuhan: `هُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
   - Morfologi QAC: `LOC – accusative masculine location adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف مكان منصوب و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 2:255:32](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A255%3A32%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فجعلناها نكالا لما - 2-66#Teks ayat|Al-Baqarah 2:66]]
+  - Bentuk ayat: `خَلْفَهَا`
+  - Makna pada ayat: dibelakangnya/kemudian
+  - Fungsi gramatikal: LOC – accusative masculine location adverb ; PRON – 3rd person feminine singular possessive pronoun ; ظرف مكان منصوب و«ها» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هَا` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `LOC – accusative masculine location adverb ; PRON – 3rd person feminine singular possessive pronoun ; ظرف مكان منصوب و«ها» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:66:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A66%3A7%29)
 ## Pertanyaan terbuka
 
 ## Tautan

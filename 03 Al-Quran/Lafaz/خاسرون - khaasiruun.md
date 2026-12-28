@@ -34,6 +34,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ويقول الذين آمنوا - 5-53#Teks ayat|Al-Ma'idah 5:53]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/يا أيها الذين آمنوا - 3-149#Teks ayat|Ali 'Imran 3:149]]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/ومن يبتغ غير - 3-85#Teks ayat|Ali 'Imran 3:85]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الذين ينقضون عهد - 2-27#Teks ayat|Al-Baqarah 2:27]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ثم توليتم من - 2-64#Teks ayat|Al-Baqarah 2:64]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الذين آتيناهم الكتاب - 2-121#Teks ayat|Al-Baqarah 2:121]"
 cssclasses:
   - arabic-note
 ---
@@ -291,6 +294,27 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
   - Sumber: [QAC 3:85:13](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A85%3A13%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الذين ينقضون عهد - 2-27#Teks ayat|Al-Baqarah 2:27]]
+  - Bentuk ayat: `الْخَاسِرُونَ`
+  - Makna pada ayat: orang-orang yang rugi
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 2:27:20](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A27%3A20%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ثم توليتم من - 2-64#Teks ayat|Al-Baqarah 2:64]]
+  - Bentuk ayat: `الْخَاسِرِينَ`
+  - Makna pada ayat: orang-orang yang rugi
+  - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 2:64:13](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A64%3A13%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الذين آتيناهم الكتاب - 2-121#Teks ayat|Al-Baqarah 2:121]]
+  - Bentuk ayat: `الْخَاسِرُونَ`
+  - Makna pada ayat: orang-orang yang rugi
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 2:121:15](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A121%3A15%29)
 ## Pertanyaan terbuka
 
 

@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "aku melihat"
 occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولما جاء موسى - 7-143#Teks ayat|Al-A'raf 7:143]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-104#Teks ayat|Al-Baqarah 2:104]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Morfologi QAC: `V – 1st person singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
   - Sumber: [QAC 7:143:10](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A143%3A10%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يا أيها الذين آمنوا - 2-104#Teks ayat|Al-Baqarah 2:104]]
+  - Bentuk ayat: `انظُرْنَا`
+  - Makna pada ayat: perhatikan kami
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; PRON – 1st person plural object pronoun ; فعل أمر و«نا» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `نَا` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; PRON – 1st person plural object pronoun ; فعل أمر و«نا» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 2:104:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A104%3A8%29)
 ## Pertanyaan terbuka
 
 ## Tautan

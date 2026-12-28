@@ -45,6 +45,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/أولم يتفكروا ما - 7-184#Teks ayat|Al-A'raf 7:184]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قل لا أملك - 7-188#Teks ayat|Al-A'raf 7:188]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أهل الكتاب قد - 5-19#Teks ayat|Al-Ma'idah 5:19]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إنا أرسلناك بالحق - 2-119#Teks ayat|Al-Baqarah 2:119]"
 cssclasses:
   - arabic-note
 ---
@@ -425,6 +426,14 @@ cssclasses:
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine indefinite noun ; الواو عاطفة ; اسم مرفوع`
   - Sumber: [QAC 5:19:23](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A19%3A23%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إنا أرسلناك بالحق - 2-119#Teks ayat|Al-Baqarah 2:119]]
+  - Bentuk ayat: `وَنَذِيرًا ۖ`
+  - Makna pada ayat: dan pemberi peringatan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine indefinite noun ; الواو عاطفة ; اسم منصوب`
+  - Sumber: [QAC 2:119:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A119%3A5%29)
 ## Pertanyaan terbuka
 
 

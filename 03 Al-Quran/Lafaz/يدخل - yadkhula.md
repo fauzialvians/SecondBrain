@@ -7,6 +7,7 @@ meaning: "masuk"
 occurrences:
   - "[[03 Al-Quran/Ayat/068 Al-Qalam/أن لا يدخلنها - 68-24#Teks ayat|Al-Qalam 68:24]]"
   - "[[03 Al-Quran/Ayat/049 Al-Hujurat/قالت الأعراب آمنا - 49-14#Teks ayat|Al-Hujurat 49:14]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقالوا لن يدخل - 2-111#Teks ayat|Al-Baqarah 2:111]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,13 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
   - Sumber: [QAC 49:14:11](https://corpus.quran.com/wordmorphology.jsp?location=%2849%3A14%3A11%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقالوا لن يدخل - 2-111#Teks ayat|Al-Baqarah 2:111]]
+  - Bentuk ayat: `يَدْخُلَ`
+  - Makna pada ayat: mereka masuk
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 2:111:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A111%3A3%29)
 ## Pertanyaan terbuka
 
 ## Tautan

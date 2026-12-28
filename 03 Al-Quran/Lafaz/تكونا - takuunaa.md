@@ -7,6 +7,7 @@ meaning: "kamu berdua menjadi"
 occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ويا آدم اسكن أنت - 7-19#Teks ayat|Al-A'raf 7:19]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فوسوس لهما الشيطان - 7-20#Teks ayat|Al-A'raf 7:20]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقلنا يا آدم اسكن - 2-35#Teks ayat|Al-Baqarah 2:35]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,14 @@ cssclasses:
   - Morfologi QAC: `V – 2nd person dual imperfect verb, subjunctive mood ; PRON – subject pronoun ; فعل مضارع منصوب والألف ضمير متصل في محل رفع اسم «كان»`
   - Sumber: [QAC 7:20:23](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A20%3A23%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقلنا يا آدم اسكن - 2-35#Teks ayat|Al-Baqarah 2:35]]
+  - Bentuk ayat: `فَتَكُونَا`
+  - Makna pada ayat: maka kalian berdua adalah
+  - Fungsi gramatikal: CAUS – prefixed particle of cause ; V – 2nd person dual imperfect verb, subjunctive mood ; PRON – subject pronoun ; الفاء سببية ; فعل مضارع منصوب والألف ضمير متصل في محل رفع اسم «كان»
+  - Imbuhan: `فَ` (partikel fa prefiks)
+  - Morfologi QAC: `CAUS – prefixed particle of cause ; V – 2nd person dual imperfect verb, subjunctive mood ; PRON – subject pronoun ; الفاء سببية ; فعل مضارع منصوب والألف ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 2:35:16](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A35%3A16%29)
 ## Pertanyaan terbuka
 
 ## Tautan

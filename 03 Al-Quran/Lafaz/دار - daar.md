@@ -35,6 +35,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قل يا قوم اعملوا - 6-135#Teks ayat|Al-An'am 6:135]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فأخذتهم الرجفة فأصبحوا - 7-78#Teks ayat|Al-A'raf 7:78]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وما الحياة الدنيا - 6-32#Teks ayat|Al-An'am 6:32]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قل إن كانت - 2-94#Teks ayat|Al-Baqarah 2:94]"
 cssclasses:
   - arabic-note
 ---
@@ -312,6 +313,13 @@ cssclasses:
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; EMPH – emphatic prefix lām ; N – nominative feminine singular noun ; الواو عاطفة ; اللام لام التوكيد ; اسم مرفوع`
   - Sumber: [QAC 6:32:7](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A32%3A7%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قل إن كانت - 2-94#Teks ayat|Al-Baqarah 2:94]]
+  - Bentuk ayat: `الدَّارُ`
+  - Makna pada ayat: rumah/kampung
+  - Fungsi gramatikal: N – nominative feminine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 2:94:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A94%3A5%29)
 ## Pertanyaan terbuka
 
 

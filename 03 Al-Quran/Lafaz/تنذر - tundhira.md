@@ -15,6 +15,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/019 Maryam/فإنما يسرناه بلسانك - 19-97#Teks ayat|Maryam 19:97]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/كتاب أنزل إليك - 7-2#Teks ayat|Al-A'raf 7:2]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وهذا كتاب أنزلناه - 6-92#Teks ayat|Al-An'am 6:92]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين كفروا - 2-6#Teks ayat|Al-Baqarah 2:6]"
 cssclasses:
   - arabic-note
 ---
@@ -130,6 +131,14 @@ cssclasses:
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRP – prefixed particle of purpose lām ; V – 2nd person masculine singular (form IV) imperfect verb, subjunctive mood ; الواو عاطفة ; اللام لام التعليل ; فعل مضارع منصوب`
   - Sumber: [QAC 6:92:9](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A92%3A9%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين كفروا - 2-6#Teks ayat|Al-Baqarah 2:6]]
+  - Bentuk ayat: `تُنذِرْهُمْ`
+  - Makna pada ayat: engkau peringatkan mereka
+  - Fungsi gramatikal: V – 2nd person masculine singular (form IV) imperfect verb, jussive mood ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع مجزوم و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `V – 2nd person masculine singular (form IV) imperfect verb, jussive mood ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع مجزوم و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 2:6:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A6%3A9%29)
 ## Pertanyaan terbuka
 
 - QAC menandai `وَتُنذِرَ` (42:7:11) sebagai orang ketiga feminin tunggal (3FS), sedangkan gloss Quran.com berbunyi “dan kamu memberi peringatan”, sama dengan 42:7:6 yang ditandai 2MS. Perlu dibandingkan dengan rujukan i‘rab.

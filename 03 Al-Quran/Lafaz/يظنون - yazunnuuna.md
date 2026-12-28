@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/045 Al-Jathiyah/وقالوا ما هي - 45-24#Teks ayat|Al-Jathiyah 45:24]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/ثم أنزل عليكم - 3-154#Teks ayat|Ali 'Imran 3:154]]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/فلما فصل طالوت - 2-249#Teks ayat|Al-Baqarah 2:249]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الذين يظنون أنهم - 2-46#Teks ayat|Al-Baqarah 2:46]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومنهم أميون لا - 2-78#Teks ayat|Al-Baqarah 2:78]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +60,20 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 2:249:45](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A249%3A45%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الذين يظنون أنهم - 2-46#Teks ayat|Al-Baqarah 2:46]]
+  - Bentuk ayat: `يَظُنُّونَ`
+  - Makna pada ayat: mereka menyangka
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:46:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A46%3A2%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومنهم أميون لا - 2-78#Teks ayat|Al-Baqarah 2:78]]
+  - Bentuk ayat: `يَظُنُّونَ`
+  - Makna pada ayat: mereka menduga-duga
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:78:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A78%3A11%29)
 ## Pertanyaan terbuka
 
 ## Tautan

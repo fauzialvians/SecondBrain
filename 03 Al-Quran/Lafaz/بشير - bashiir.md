@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/ألا تعبدوا إلا - 11-2#Teks ayat|Hud 11:2]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قل لا أملك - 7-188#Teks ayat|Al-A'raf 7:188]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أهل الكتاب قد - 5-19#Teks ayat|Al-Ma'idah 5:19]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إنا أرسلناك بالحق - 2-119#Teks ayat|Al-Baqarah 2:119]"
 cssclasses:
   - arabic-note
 ---
@@ -105,6 +106,13 @@ cssclasses:
   - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 5:19:22](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A19%3A22%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إنا أرسلناك بالحق - 2-119#Teks ayat|Al-Baqarah 2:119]]
+  - Bentuk ayat: `بَشِيرًا`
+  - Makna pada ayat: pembawa berita gembira
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 2:119:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A119%3A4%29)
 ## Pertanyaan terbuka
 
 ## Tautan

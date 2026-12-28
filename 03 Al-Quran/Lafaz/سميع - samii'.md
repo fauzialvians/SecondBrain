@@ -50,6 +50,8 @@ occurrences:
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولا تجعلوا الله - 2-224#Teks ayat|Al-Baqarah 2:224]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإن عزموا الطلاق - 2-227#Teks ayat|Al-Baqarah 2:227]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقاتلوا في سبيل - 2-244#Teks ayat|Al-Baqarah 2:244]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ يرفع إبراهيم - 2-127#Teks ayat|Al-Baqarah 2:127]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فإن آمنوا بمثل - 2-137#Teks ayat|Al-Baqarah 2:137]"
 cssclasses:
   - arabic-note
 ---
@@ -432,6 +434,20 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine singular indefinite noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 2:244:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A244%3A8%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ يرفع إبراهيم - 2-127#Teks ayat|Al-Baqarah 2:127]]
+  - Bentuk ayat: `السَّمِيعُ`
+  - Makna pada ayat: Maha Mendengar
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 2:127:13](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A127%3A13%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فإن آمنوا بمثل - 2-137#Teks ayat|Al-Baqarah 2:137]]
+  - Bentuk ayat: `السَّمِيعُ`
+  - Makna pada ayat: Maha Mendengar
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 2:137:18](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A137%3A18%29)
 ## Pertanyaan terbuka
 
 

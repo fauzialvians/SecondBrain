@@ -13,6 +13,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/019 Maryam/وناديناه من جانب - 19-52#Teks ayat|Maryam 19:52]]"
   - "[[03 Al-Quran/Ayat/020 Taha/يا بني إسرائيل قد - 20-80#Teks ayat|Taha 20:80]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ورفعنا فوقهم الطور - 4-154#Teks ayat|An-Nisa 4:154]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ أخذنا ميثاقكم - 2-63#Teks ayat|Al-Baqarah 2:63]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ أخذنا ميثاقكم - 2-93#Teks ayat|Al-Baqarah 2:93]"
 cssclasses:
   - arabic-note
 ---
@@ -104,6 +106,20 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 4:154:3](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A154%3A3%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ أخذنا ميثاقكم - 2-63#Teks ayat|Al-Baqarah 2:63]]
+  - Bentuk ayat: `الطُّورَ`
+  - Makna pada ayat: gunung Thur
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 2:63:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A63%3A6%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ أخذنا ميثاقكم - 2-93#Teks ayat|Al-Baqarah 2:93]]
+  - Bentuk ayat: `الطُّورَ`
+  - Makna pada ayat: bukit Thursina
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 2:93:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A93%3A6%29)
 ## Pertanyaan terbuka
 
 ## Tautan

@@ -32,6 +32,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/أفمن اتبع رضوان - 3-162#Teks ayat|Ali 'Imran 3:162]]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/آمن الرسول بما - 2-285#Teks ayat|Al-Baqarah 2:285]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/لا يتخذ المؤمنون - 3-28#Teks ayat|Ali 'Imran 3:28]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال إبراهيم - 2-126#Teks ayat|Al-Baqarah 2:126]"
 cssclasses:
   - arabic-note
 ---
@@ -276,6 +277,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative noun ; اسم مرفوع`
   - Sumber: [QAC 3:28:27](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A28%3A27%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال إبراهيم - 2-126#Teks ayat|Al-Baqarah 2:126]]
+  - Bentuk ayat: `الْمَصِيرُ`
+  - Makna pada ayat: tempat kembali
+  - Fungsi gramatikal: N – nominative noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative noun ; اسم مرفوع`
+  - Sumber: [QAC 2:126:30](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A126%3A30%29)
 ## Pertanyaan terbuka
 
 

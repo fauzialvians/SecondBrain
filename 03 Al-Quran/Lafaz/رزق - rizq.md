@@ -55,6 +55,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قل من حرم - 7-32#Teks ayat|Al-A'raf 7:32]]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/فتقبلها ربها بقبول - 3-37#Teks ayat|Ali 'Imran 3:37]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/والوالدات يرضعن أولادهن - 2-233#Teks ayat|Al-Baqarah 2:233]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الذي جعل لكم - 2-22#Teks ayat|Al-Baqarah 2:22]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وبشر الذين آمنوا - 2-25#Teks ayat|Al-Baqarah 2:25]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ استسقى موسى - 2-60#Teks ayat|Al-Baqarah 2:60]"
 cssclasses:
   - arabic-note
 ---
@@ -516,6 +519,27 @@ cssclasses:
   - Imbuhan: `هُنَّ` (imbuhan/akhiran terlepas dari identitas canonical)
   - Morfologi QAC: `N – nominative masculine noun ; PRON – 3rd person feminine plural possessive pronoun ; اسم مرفوع و«هن» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 2:233:14](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A233%3A14%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الذي جعل لكم - 2-22#Teks ayat|Al-Baqarah 2:22]]
+  - Bentuk ayat: `رِزْقًا`
+  - Makna pada ayat: rezki
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 2:22:16](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A22%3A16%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وبشر الذين آمنوا - 2-25#Teks ayat|Al-Baqarah 2:25]]
+  - Bentuk ayat: `رِّزْقًا ۙ`
+  - Makna pada ayat: (sebagai) rezki
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 2:25:18](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A25%3A18%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ استسقى موسى - 2-60#Teks ayat|Al-Baqarah 2:60]]
+  - Bentuk ayat: `رِّزْقِ`
+  - Makna pada ayat: rizki
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 2:60:22](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A60%3A22%29)
 ## Pertanyaan terbuka
 
 ## Tautan

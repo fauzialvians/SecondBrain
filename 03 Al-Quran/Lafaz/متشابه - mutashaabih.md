@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/الله نزل أحسن - 39-23#Teks ayat|Az-Zumar 39:23]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي أنشأ - 6-141#Teks ayat|Al-An'am 6:141]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي أنزل - 6-99#Teks ayat|Al-An'am 6:99]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وبشر الذين آمنوا - 2-25#Teks ayat|Al-Baqarah 2:25]"
 cssclasses:
   - arabic-note
 ---
@@ -67,6 +68,13 @@ cssclasses:
   - Morfologi QAC: `N – genitive masculine indefinite (form VI) active participle ; اسم مجرور`
   - Sumber: [QAC 6:99:32](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A99%3A32%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وبشر الذين آمنوا - 2-25#Teks ayat|Al-Baqarah 2:25]]
+  - Bentuk ayat: `مُتَشَابِهًا ۖ`
+  - Makna pada ayat: yang serupa
+  - Fungsi gramatikal: N – accusative masculine indefinite (form VI) active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine indefinite (form VI) active participle ; اسم منصوب`
+  - Sumber: [QAC 2:25:27](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A25%3A27%29)
 ## Pertanyaan terbuka
 
 ## Tautan

@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "menumbuhkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/036 Ya-Sin/سبحان الذي خلق - 36-36#Teks ayat|Ya-Sin 36:36]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قلتم يا موسى - 2-61#Teks ayat|Al-Baqarah 2:61]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person feminine singular (form IV) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 36:36:7](https://corpus.quran.com/wordmorphology.jsp?location=%2836%3A36%3A7%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قلتم يا موسى - 2-61#Teks ayat|Al-Baqarah 2:61]]
+  - Bentuk ayat: `تُنبِتُ`
+  - Makna pada ayat: menumbuhkan
+  - Fungsi gramatikal: V – 3rd person feminine singular (form IV) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person feminine singular (form IV) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 2:61:15](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A61%3A15%29)
 ## Pertanyaan terbuka
 
 ## Tautan

@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/016 An-Nahl/وإذا رأى الذين - 16-85#Teks ayat|An-Nahl 16:85]]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/خالدين فيها لا - 3-88#Teks ayat|Ali 'Imran 3:88]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/خالدين فيها لا - 2-162#Teks ayat|Al-Baqarah 2:162]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أولئك الذين اشتروا - 2-86#Teks ayat|Al-Baqarah 2:86]"
 cssclasses:
   - arabic-note
 ---
@@ -64,6 +65,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular (form II) passive imperfect verb ; فعل مضارع مبني للمجهول
   - Morfologi QAC: `V – 3rd person masculine singular (form II) passive imperfect verb ; فعل مضارع مبني للمجهول`
   - Sumber: [QAC 2:162:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A162%3A4%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أولئك الذين اشتروا - 2-86#Teks ayat|Al-Baqarah 2:86]]
+  - Bentuk ayat: `يُخَفَّفُ`
+  - Makna pada ayat: mereka diringankan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form II) passive imperfect verb ; فعل مضارع مبني للمجهول
+  - Morfologi QAC: `V – 3rd person masculine singular (form II) passive imperfect verb ; فعل مضارع مبني للمجهول`
+  - Sumber: [QAC 2:86:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A86%3A8%29)
 ## Pertanyaan terbuka
 
 ## Tautan

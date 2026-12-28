@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/098 Al-Bayyinah/رسول من الله - 98-2#Teks ayat|Al-Bayyinah 98:2]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/والذين آمنوا وعملوا - 4-57#Teks ayat|An-Nisa 4:57]]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/قل أؤنبئكم بخير - 3-15#Teks ayat|Ali 'Imran 3:15]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وبشر الذين آمنوا - 2-25#Teks ayat|Al-Baqarah 2:25]"
 cssclasses:
   - arabic-note
 ---
@@ -67,6 +68,13 @@ cssclasses:
   - Fungsi gramatikal: ADJ – nominative feminine indefinite (form II) passive participle ; صفة مرفوعة
   - Morfologi QAC: `ADJ – nominative feminine indefinite (form II) passive participle ; صفة مرفوعة`
   - Sumber: [QAC 3:15:18](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A15%3A18%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وبشر الذين آمنوا - 2-25#Teks ayat|Al-Baqarah 2:25]]
+  - Bentuk ayat: `مُّطَهَّرَةٌ ۖ`
+  - Makna pada ayat: yang suci
+  - Fungsi gramatikal: ADJ – nominative feminine singular indefinite (form II) passive participle ; صفة مرفوعة
+  - Morfologi QAC: `ADJ – nominative feminine singular indefinite (form II) passive participle ; صفة مرفوعة`
+  - Sumber: [QAC 2:25:31](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A25%3A31%29)
 ## Pertanyaan terbuka
 
 ## Tautan

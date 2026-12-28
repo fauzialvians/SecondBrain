@@ -64,6 +64,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/ومن يعمل من - 4-124#Teks ayat|An-Nisa 4:124]]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين آمنوا - 2-277#Teks ayat|Al-Baqarah 2:277]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/وأما الذين آمنوا - 3-57#Teks ayat|Ali 'Imran 3:57]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وبشر الذين آمنوا - 2-25#Teks ayat|Al-Baqarah 2:25]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/والذين آمنوا وعملوا - 2-82#Teks ayat|Al-Baqarah 2:82]"
 cssclasses:
   - arabic-note
 ---
@@ -569,6 +571,20 @@ cssclasses:
   - Fungsi gramatikal: N – accusative feminine plural active participle ; اسم منصوب
   - Morfologi QAC: `N – accusative feminine plural active participle ; اسم منصوب`
   - Sumber: [QAC 3:57:5](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A57%3A5%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وبشر الذين آمنوا - 2-25#Teks ayat|Al-Baqarah 2:25]]
+  - Bentuk ayat: `الصَّالِحَاتِ`
+  - Makna pada ayat: kebaikan
+  - Fungsi gramatikal: N – accusative feminine plural active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 2:25:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A25%3A5%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/والذين آمنوا وعملوا - 2-82#Teks ayat|Al-Baqarah 2:82]]
+  - Bentuk ayat: `الصَّالِحَاتِ`
+  - Makna pada ayat: kebajikan
+  - Fungsi gramatikal: N – accusative feminine plural active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 2:82:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A82%3A4%29)
 ## Pertanyaan terbuka
 
 ## Tautan

@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/081 At-Takwir/مطاع ثم أمين - 81-21#Teks ayat|At-Takwir 81:21]]"
   - "[[03 Al-Quran/Ayat/076 Al-Insan/وإذا رأيت ثم - 76-20#Teks ayat|Al-Insan 76:20]]"
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وأزلفنا ثم الآخرين - 26-64#Teks ayat|Ash-Shu'ara 26:64]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولله المشرق والمغرب - 2-115#Teks ayat|Al-Baqarah 2:115]"
 cssclasses:
   - arabic-note
 ---
@@ -57,6 +58,14 @@ cssclasses:
   - Morfologi QAC: `LOC – location adverb ; ظرف مكان`
   - Sumber: [QAC 26:64:2](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A64%3A2%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولله المشرق والمغرب - 2-115#Teks ayat|Al-Baqarah 2:115]]
+  - Bentuk ayat: `فَثَمَّ`
+  - Makna pada ayat: disitulah
+  - Fungsi gramatikal: RSLT – prefixed result particle ; LOC – location adverb ; الفاء واقعة في جواب الشرط ; ظرف مكان
+  - Imbuhan: `فَ` (partikel fa prefiks)
+  - Morfologi QAC: `RSLT – prefixed result particle ; LOC – location adverb ; الفاء واقعة في جواب الشرط ; ظرف مكان`
+  - Sumber: [QAC 2:115:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A115%3A6%29)
 ## Pertanyaan terbuka
 
 ## Tautan

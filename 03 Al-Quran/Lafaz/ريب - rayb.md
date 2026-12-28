@@ -21,6 +21,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/004 An-Nisa/الله لا إله - 4-87#Teks ayat|An-Nisa 4:87]]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/ربنا إنك جامع - 3-9#Teks ayat|Ali 'Imran 3:9]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/فكيف إذا جمعناهم - 3-25#Teks ayat|Ali 'Imran 3:25]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ذلك الكتاب لا - 2-2#Teks ayat|Al-Baqarah 2:2]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإن كنتم في - 2-23#Teks ayat|Al-Baqarah 2:23]"
 cssclasses:
   - arabic-note
 ---
@@ -164,6 +166,20 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 3:25:6](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A25%3A6%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ذلك الكتاب لا - 2-2#Teks ayat|Al-Baqarah 2:2]]
+  - Bentuk ayat: `رَيْبَ ۛ`
+  - Makna pada ayat: keraguan
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 2:2:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A2%3A4%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإن كنتم في - 2-23#Teks ayat|Al-Baqarah 2:23]]
+  - Bentuk ayat: `رَيْبٍ`
+  - Makna pada ayat: keraguan
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 2:23:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A23%3A4%29)
 ## Pertanyaan terbuka
 
 

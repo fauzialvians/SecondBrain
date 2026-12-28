@@ -17,6 +17,7 @@ occurrences:
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/ليس البر أن - 2-177#Teks ayat|Al-Baqarah 2:177]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/يسألونك ماذا ينفقون - 2-215#Teks ayat|Al-Baqarah 2:215]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/في الدنيا والآخرة - 2-220#Teks ayat|Al-Baqarah 2:220]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ أخذنا ميثاق - 2-83#Teks ayat|Al-Baqarah 2:83]"
 cssclasses:
   - arabic-note
 ---
@@ -147,6 +148,14 @@ cssclasses:
   - Fungsi gramatikal: N – genitive plural noun ; اسم مجرور
   - Morfologi QAC: `N – genitive plural noun ; اسم مجرور`
   - Sumber: [QAC 2:220:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A220%3A6%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ أخذنا ميثاق - 2-83#Teks ayat|Al-Baqarah 2:83]]
+  - Bentuk ayat: `وَالْيَتَامَىٰ`
+  - Makna pada ayat: dan anak yatim
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive plural noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive plural noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 2:83:14](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A83%3A14%29)
 ## Pertanyaan terbuka
 
 ## Tautan

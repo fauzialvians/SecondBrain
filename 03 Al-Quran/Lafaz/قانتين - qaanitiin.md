@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/وله من في - 30-26#Teks ayat|Ar-Rum 30:26]]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/الصابرين والصادقين والقانتين - 3-17#Teks ayat|Ali 'Imran 3:17]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/حافظوا على الصلوات - 2-238#Teks ayat|Al-Baqarah 2:238]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقالوا اتخذ الله - 2-116#Teks ayat|Al-Baqarah 2:116]"
 cssclasses:
   - arabic-note
 ---
@@ -76,6 +77,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural active participle ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural active participle ; اسم منصوب`
   - Sumber: [QAC 2:238:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A238%3A8%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقالوا اتخذ الله - 2-116#Teks ayat|Al-Baqarah 2:116]]
+  - Bentuk ayat: `قَانِتُونَ`
+  - Makna pada ayat: mereka tunduk
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 2:116:14](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A116%3A14%29)
 ## Pertanyaan terbuka
 
 

@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kamu melupakan"
 occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/بل إياه تدعون - 6-41#Teks ayat|Al-An'am 6:41]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أتأمرون الناس بالبر - 2-44#Teks ayat|Al-Baqarah 2:44]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 6:41:10](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A41%3A10%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أتأمرون الناس بالبر - 2-44#Teks ayat|Al-Baqarah 2:44]]
+  - Bentuk ayat: `وَتَنسَوْنَ`
+  - Makna pada ayat: dan kalian melupakan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural imperfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:44:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A44%3A4%29)
 ## Pertanyaan terbuka
 
 ## Tautan

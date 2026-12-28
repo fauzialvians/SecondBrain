@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/الم - 32-1#Teks ayat|As-Sajdah 32:1]]"
   - "[[03 Al-Quran/Ayat/029 Al-Ankabut/الم - 29-1#Teks ayat|Al-Ankabut 29:1]]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/الم - 3-1#Teks ayat|Ali 'Imran 3:1]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الم - 2-1#Teks ayat|Al-Baqarah 2:1]"
 cssclasses:
   - arabic-note
 ---
@@ -72,6 +73,13 @@ cssclasses:
   - Fungsi gramatikal: INL – Quranic initials ; حروف مقطعة
   - Morfologi QAC: `INL – Quranic initials ; حروف مقطعة`
   - Sumber: [QAC 3:1:1](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A1%3A1%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الم - 2-1#Teks ayat|Al-Baqarah 2:1]]
+  - Bentuk ayat: `الم`
+  - Makna pada ayat: Alif lam mim
+  - Fungsi gramatikal: INL – Quranic initials ; حروف مقطعة
+  - Morfologi QAC: `INL – Quranic initials ; حروف مقطعة`
+  - Sumber: [QAC 2:1:1](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A1%3A1%29)
 ## Pertanyaan terbuka
 
 ## Tautan

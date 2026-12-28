@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/041 Fussilat/فإن أعرضوا فقل - 41-13#Teks ayat|Fussilat 41:13]]"
   - "[[03 Al-Quran/Ayat/041 Fussilat/وأما ثمود فهديناهم - 41-17#Teks ayat|Fussilat 41:17]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يسألك أهل الكتاب - 4-153#Teks ayat|An-Nisa 4:153]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قلتم يا موسى - 2-55#Teks ayat|Al-Baqarah 2:55]"
 cssclasses:
   - arabic-note
 ---
@@ -75,6 +76,13 @@ cssclasses:
   - Morfologi QAC: `N – nominative feminine singular noun → Lightning ; اسم مرفوع`
   - Sumber: [QAC 4:153:21](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A153%3A21%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قلتم يا موسى - 2-55#Teks ayat|Al-Baqarah 2:55]]
+  - Bentuk ayat: `الصَّاعِقَةُ`
+  - Makna pada ayat: petir
+  - Fungsi gramatikal: N – nominative feminine singular noun → Lightning ; اسم مرفوع
+  - Morfologi QAC: `N – nominative feminine singular noun → Lightning ; اسم مرفوع`
+  - Sumber: [QAC 2:55:12](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A55%3A12%29)
 ## Pertanyaan terbuka
 
 

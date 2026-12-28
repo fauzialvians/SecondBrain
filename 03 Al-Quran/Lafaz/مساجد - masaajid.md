@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/ما كان للمشركين - 9-17#Teks ayat|At-Tawbah 9:17]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/إنما يعمر مساجد - 9-18#Teks ayat|At-Tawbah 9:18]]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/أحل لكم ليلة - 2-187#Teks ayat|Al-Baqarah 2:187]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومن أظلم ممن - 2-114#Teks ayat|Al-Baqarah 2:114]"
 cssclasses:
   - arabic-note
 ---
@@ -75,6 +76,13 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine plural noun → Mosque ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine plural noun → Mosque ; اسم مجرور`
   - Sumber: [QAC 2:187:53](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A187%3A53%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومن أظلم ممن - 2-114#Teks ayat|Al-Baqarah 2:114]]
+  - Bentuk ayat: `مَسَاجِدَ`
+  - Makna pada ayat: masjid-masjid
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 2:114:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A114%3A5%29)
 ## Pertanyaan terbuka
 
 

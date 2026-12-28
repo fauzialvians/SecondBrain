@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/وإلى ثمود أخاهم - 11-61#Teks ayat|Hud 11:61]]"
   - "[[03 Al-Quran/Ayat/011 Hud/واستغفروا ربكم ثم - 11-90#Teks ayat|Hud 11:90]]"
   - "[[03 Al-Quran/Ayat/011 Hud/وأن استغفروا ربكم - 11-3#Teks ayat|Hud 11:3]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال موسى - 2-54#Teks ayat|Al-Baqarah 2:54]"
 cssclasses:
   - arabic-note
 ---
@@ -87,6 +88,14 @@ cssclasses:
   - Morfologi QAC: `V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 11:3:5](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A3%3A5%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال موسى - 2-54#Teks ayat|Al-Baqarah 2:54]]
+  - Bentuk ayat: `فَتُوبُوا`
+  - Makna pada ayat: maka taubatlah
+  - Fungsi gramatikal: CAUS – prefixed particle of cause ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; الفاء سببية ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `فَ` (partikel fa prefiks)
+  - Morfologi QAC: `CAUS – prefixed particle of cause ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; الفاء سببية ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:54:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A54%3A11%29)
 ## Pertanyaan terbuka
 
 

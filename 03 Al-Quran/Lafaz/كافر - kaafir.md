@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/064 At-Taghabun/هو الذي خلقكم - 64-2#Teks ayat|At-Taghabun 64:2]]"
   - "[[03 Al-Quran/Ayat/025 Al-Furqan/ويعبدون من دون - 25-55#Teks ayat|Al-Furqan 25:55]]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/يسألونك عن الشهر - 2-217#Teks ayat|Al-Baqarah 2:217]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وآمنوا بما أنزلت - 2-41#Teks ayat|Al-Baqarah 2:41]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +69,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 2:217:45](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A217%3A45%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وآمنوا بما أنزلت - 2-41#Teks ayat|Al-Baqarah 2:41]]
+  - Bentuk ayat: `كَافِرٍ`
+  - Makna pada ayat: kafir/ingkar
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 2:41:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A41%3A10%29)
 ## Pertanyaan terbuka
 
 ## Tautan

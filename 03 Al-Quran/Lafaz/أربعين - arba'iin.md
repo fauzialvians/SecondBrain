@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ووصينا الإنسان بوالديه - 46-15#Teks ayat|Al-Ahqaf 46:15]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وواعدنا موسى ثلاثين - 7-142#Teks ayat|Al-A'raf 7:142]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قال فإنها محرمة - 5-26#Teks ayat|Al-Ma'idah 5:26]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ واعدنا موسى - 2-51#Teks ayat|Al-Baqarah 2:51]"
 cssclasses:
   - arabic-note
 ---
@@ -56,6 +57,13 @@ cssclasses:
   - Morfologi QAC: `T – accusative masculine plural time adverb ; ظرف زمان منصوب`
   - Sumber: [QAC 5:26:5](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A26%3A5%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ واعدنا موسى - 2-51#Teks ayat|Al-Baqarah 2:51]]
+  - Bentuk ayat: `أَرْبَعِينَ`
+  - Makna pada ayat: empat puluh
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 2:51:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A51%3A4%29)
 ## Pertanyaan terbuka
 
 ## Tautan

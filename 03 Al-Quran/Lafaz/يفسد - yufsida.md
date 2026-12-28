@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "untuk membuat kerusakan"
 occurrences:
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا تولى سعى - 2-205#Teks ayat|Al-Baqarah 2:205]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال ربك - 2-30#Teks ayat|Al-Baqarah 2:30]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,13 @@ cssclasses:
   - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 3rd person masculine singular (form IV) imperfect verb, subjunctive mood ; اللام لام التعليل ; فعل مضارع منصوب`
   - Sumber: [QAC 2:205:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A205%3A6%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال ربك - 2-30#Teks ayat|Al-Baqarah 2:30]]
+  - Bentuk ayat: `يُفْسِدُ`
+  - Makna pada ayat: merusak
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 2:30:14](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A30%3A14%29)
 ## Pertanyaan terbuka
 
 ## Tautan

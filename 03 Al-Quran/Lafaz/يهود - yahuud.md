@@ -10,6 +10,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وقالت اليهود والنصارى - 5-18#Teks ayat|Al-Ma'idah 5:18]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-51#Teks ayat|Al-Ma'idah 5:51]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وقالت اليهود يد - 5-64#Teks ayat|Al-Ma'idah 5:64]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقالت اليهود ليست - 2-113#Teks ayat|Al-Baqarah 2:113]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولن ترضى عنك - 2-120#Teks ayat|Al-Baqarah 2:120]"
 cssclasses:
   - arabic-note
 ---
@@ -77,6 +79,27 @@ cssclasses:
   - Morfologi QAC: `PN – nominative masculine plural proper noun → Judaism ; اسم علم مرفوع`
   - Sumber: [QAC 5:64:2](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A64%3A2%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقالت اليهود ليست - 2-113#Teks ayat|Al-Baqarah 2:113]]
+  - Bentuk ayat: `الْيَهُودُ`
+  - Makna pada ayat: orang Yahudi
+  - Fungsi gramatikal: PN – nominative masculine plural proper noun → Judaism ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative masculine plural proper noun → Judaism ; اسم علم مرفوع`
+  - Sumber: [QAC 2:113:2](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A113%3A2%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقالت اليهود ليست - 2-113#Teks ayat|Al-Baqarah 2:113]]
+  - Bentuk ayat: `الْيَهُودُ`
+  - Makna pada ayat: orang Yahudi
+  - Fungsi gramatikal: PN – nominative masculine plural proper noun → Judaism ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative masculine plural proper noun → Judaism ; اسم علم مرفوع`
+  - Sumber: [QAC 2:113:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A113%3A10%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولن ترضى عنك - 2-120#Teks ayat|Al-Baqarah 2:120]]
+  - Bentuk ayat: `الْيَهُودُ`
+  - Makna pada ayat: orang-orang Yahudi
+  - Fungsi gramatikal: PN – nominative masculine plural proper noun → Judaism ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative masculine plural proper noun → Judaism ; اسم علم مرفوع`
+  - Sumber: [QAC 2:120:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A120%3A4%29)
 ## Pertanyaan terbuka
 
 ## Tautan

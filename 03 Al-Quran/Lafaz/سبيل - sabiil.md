@@ -159,6 +159,7 @@ occurrences:
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن الذين آمنوا - 2-218#Teks ayat|Al-Baqarah 2:218]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقاتلوا في سبيل - 2-244#Teks ayat|Al-Baqarah 2:244]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/ألم تر إلى - 2-246#Teks ayat|Al-Baqarah 2:246]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أم تريدون أن - 2-108#Teks ayat|Al-Baqarah 2:108]"
 cssclasses:
   - arabic-note
 ---
@@ -1445,6 +1446,13 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
   - Sumber: [QAC 2:246:37](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A246%3A37%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أم تريدون أن - 2-108#Teks ayat|Al-Baqarah 2:108]]
+  - Bentuk ayat: `السَّبِيلِ`
+  - Makna pada ayat: jalan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 2:108:18](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A108%3A18%29)
 ## Pertanyaan terbuka
 
 ## Tautan

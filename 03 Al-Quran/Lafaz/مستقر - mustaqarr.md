@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال اهبطوا بعضكم - 7-24#Teks ayat|Al-A'raf 7:24]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/لكل نبإ مستقر - 6-67#Teks ayat|Al-An'am 6:67]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي أنشأكم - 6-98#Teks ayat|Al-An'am 6:98]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فأزلهما الشيطان عنها - 2-36#Teks ayat|Al-Baqarah 2:36]"
 cssclasses:
   - arabic-note
 ---
@@ -117,6 +118,13 @@ cssclasses:
   - Morfologi QAC: `REM – prefixed resumption particle ; N – nominative masculine indefinite (form X) passive participle ; الفاء استئنافية ; اسم مرفوع`
   - Sumber: [QAC 6:98:7](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A98%3A7%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فأزلهما الشيطان عنها - 2-36#Teks ayat|Al-Baqarah 2:36]]
+  - Bentuk ayat: `مُسْتَقَرٌّ`
+  - Makna pada ayat: tempat menetap
+  - Fungsi gramatikal: N – nominative masculine indefinite (form X) passive participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine indefinite (form X) passive participle ; اسم مرفوع`
+  - Sumber: [QAC 2:36:16](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A36%3A16%29)
 ## Pertanyaan terbuka
 
 

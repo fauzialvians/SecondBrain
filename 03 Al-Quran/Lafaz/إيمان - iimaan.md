@@ -43,6 +43,9 @@ occurrences:
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/كيف يهدي الله - 3-86#Teks ayat|Ali 'Imran 3:86]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/إن الذين كفروا - 3-90#Teks ayat|Ali 'Imran 3:90]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/وكذلك جعلناكم أمة - 2-143#Teks ayat|Al-Baqarah 2:143]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ أخذنا ميثاقكم - 2-93#Teks ayat|Al-Baqarah 2:93]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أم تريدون أن - 2-108#Teks ayat|Al-Baqarah 2:108]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ود كثير من - 2-109#Teks ayat|Al-Baqarah 2:109]"
 cssclasses:
   - arabic-note
 ---
@@ -423,6 +426,30 @@ cssclasses:
   - Imbuhan: `كُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
   - Morfologi QAC: `N – accusative masculine (form IV) verbal noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 2:143:40](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A143%3A40%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ أخذنا ميثاقكم - 2-93#Teks ayat|Al-Baqarah 2:93]]
+  - Bentuk ayat: `إِيمَانُكُمْ`
+  - Makna pada ayat: imanmu
+  - Fungsi gramatikal: N – nominative masculine (form IV) verbal noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – nominative masculine (form IV) verbal noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:93:24](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A93%3A24%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أم تريدون أن - 2-108#Teks ayat|Al-Baqarah 2:108]]
+  - Bentuk ayat: `بِالْإِيمَانِ`
+  - Makna pada ayat: dengan iman
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine (form IV) verbal noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine (form IV) verbal noun ; جار ومجرور`
+  - Sumber: [QAC 2:108:14](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A108%3A14%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ود كثير من - 2-109#Teks ayat|Al-Baqarah 2:109]]
+  - Bentuk ayat: `إِيمَانِكُمْ`
+  - Makna pada ayat: imanmu
+  - Fungsi gramatikal: N – genitive masculine (form IV) verbal noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – genitive masculine (form IV) verbal noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:109:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A109%3A10%29)
 ## Pertanyaan terbuka
 
 

@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "jari-jari"
 occurrences:
   - "[[03 Al-Quran/Ayat/071 Nuh/وإني كلما دعوتهم - 71-7#Teks ayat|Nuh 71:7]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أو كصيب من - 2-19#Teks ayat|Al-Baqarah 2:19]"
 cssclasses:
   - arabic-note
 ---
@@ -43,6 +44,14 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine plural noun → Finger ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 71:7:7](https://corpus.quran.com/wordmorphology.jsp?location=%2871%3A7%3A7%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أو كصيب من - 2-19#Teks ayat|Al-Baqarah 2:19]]
+  - Bentuk ayat: `أَصَابِعَهُمْ`
+  - Makna pada ayat: jari-jari mereka
+  - Fungsi gramatikal: N – accusative masculine plural noun → Finger ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – accusative masculine plural noun → Finger ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:19:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A19%3A10%29)
 ## Pertanyaan terbuka
 
 ## Tautan

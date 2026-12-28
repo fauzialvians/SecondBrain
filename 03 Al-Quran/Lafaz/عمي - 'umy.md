@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/ومن يهد الله - 17-97#Teks ayat|Al-Isra 17:97]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/ومنهم من ينظر - 10-43#Teks ayat|Yunus 10:43]]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومثل الذين كفروا - 2-171#Teks ayat|Al-Baqarah 2:171]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/صم بكم عمي - 2-18#Teks ayat|Al-Baqarah 2:18]"
 cssclasses:
   - arabic-note
 ---
@@ -85,6 +86,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine plural indefinite noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine plural indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 2:171:15](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A171%3A15%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/صم بكم عمي - 2-18#Teks ayat|Al-Baqarah 2:18]]
+  - Bentuk ayat: `عُمْيٌ`
+  - Makna pada ayat: (mereka) buta
+  - Fungsi gramatikal: N – nominative masculine plural indefinite noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 2:18:3](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A18%3A3%29)
 ## Pertanyaan terbuka
 
 ## Tautan

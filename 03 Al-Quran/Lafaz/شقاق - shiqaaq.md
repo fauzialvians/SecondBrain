@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/ويا قوم لا يجرمنكم - 11-89#Teks ayat|Hud 11:89]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/وإن خفتم شقاق - 4-35#Teks ayat|An-Nisa 4:35]]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/ذلك بأن الله - 2-176#Teks ayat|Al-Baqarah 2:176]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فإن آمنوا بمثل - 2-137#Teks ayat|Al-Baqarah 2:137]"
 cssclasses:
   - arabic-note
 ---
@@ -86,6 +87,13 @@ cssclasses:
   - Fungsi gramatikal: N – genitive masculine indefinite (form III) verbal noun ; اسم مجرور
   - Morfologi QAC: `N – genitive masculine indefinite (form III) verbal noun ; اسم مجرور`
   - Sumber: [QAC 2:176:13](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A176%3A13%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فإن آمنوا بمثل - 2-137#Teks ayat|Al-Baqarah 2:137]]
+  - Bentuk ayat: `شِقَاقٍ ۖ`
+  - Makna pada ayat: perpecahan/permusuhan
+  - Fungsi gramatikal: N – genitive masculine indefinite (form III) verbal noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine indefinite (form III) verbal noun ; اسم مجرور`
+  - Sumber: [QAC 2:137:14](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A137%3A14%29)
 ## Pertanyaan terbuka
 
 ## Tautan

@@ -7,6 +7,7 @@ meaning: "ia akan mati"
 occurrences:
   - "[[03 Al-Quran/Ayat/031 Luqman/إن الله عنده - 31-34#Teks ayat|Luqman 31:34]]"
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/وما كان لنفس - 3-145#Teks ayat|Ali 'Imran 3:145]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ووصى بها إبراهيم - 2-132#Teks ayat|Al-Baqarah 2:132]"
 cssclasses:
   - arabic-note
 ---
@@ -48,6 +49,13 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person feminine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
   - Sumber: [QAC 3:145:5](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A145%3A5%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ووصى بها إبراهيم - 2-132#Teks ayat|Al-Baqarah 2:132]]
+  - Bentuk ayat: `تَمُوتُنَّ`
+  - Makna pada ayat: kamu mati
+  - Fungsi gramatikal: V – 2nd person masculine plural imperfect verb, jussive mood ; EMPH – emphatic suffix nūn ; فعل مضارع مجزوم والنون للتوكيد
+  - Morfologi QAC: `V – 2nd person masculine plural imperfect verb, jussive mood ; EMPH – emphatic suffix nūn ; فعل مضارع مجزوم والنون للتوكيد`
+  - Sumber: [QAC 2:132:13](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A132%3A13%29)
 ## Pertanyaan terbuka
 
 ## Tautan

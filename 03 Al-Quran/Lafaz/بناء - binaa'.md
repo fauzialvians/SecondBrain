@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "atap"
 occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/الله الذي جعل - 40-64#Teks ayat|Ghafir 40:64]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/الذي جعل لكم - 2-22#Teks ayat|Al-Baqarah 2:22]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,13 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 40:64:8](https://corpus.quran.com/wordmorphology.jsp?location=%2840%3A64%3A8%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/الذي جعل لكم - 2-22#Teks ayat|Al-Baqarah 2:22]]
+  - Bentuk ayat: `بِنَاءً`
+  - Makna pada ayat: bangunan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 2:22:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A22%3A7%29)
 ## Pertanyaan terbuka
 
 ## Tautan

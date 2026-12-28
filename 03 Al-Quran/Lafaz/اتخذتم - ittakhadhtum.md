@@ -10,6 +10,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فاتخذتموهم سخريا حتى - 23-110#Teks ayat|Al-Mu'minun 23:110]]"
   - "[[03 Al-Quran/Ayat/013 Ar-Ra'd/قل من رب - 13-16#Teks ayat|Ar-Ra'd 13:16]]"
   - "[[03 Al-Quran/Ayat/011 Hud/قال يا قوم أرهطي - 11-92#Teks ayat|Hud 11:92]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ واعدنا موسى - 2-51#Teks ayat|Al-Baqarah 2:51]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولقد جاءكم موسى - 2-92#Teks ayat|Al-Baqarah 2:92]"
 cssclasses:
   - arabic-note
 ---
@@ -79,6 +81,20 @@ cssclasses:
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine singular object pronoun ; الواو عاطفة ; فعل ماض والتاء ضمير متصل في محل رفع فاعل والهاء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 11:92:8](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A92%3A8%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ واعدنا موسى - 2-51#Teks ayat|Al-Baqarah 2:51]]
+  - Bentuk ayat: `اتَّخَذْتُمُ`
+  - Makna pada ayat: kalian menjadikan
+  - Fungsi gramatikal: V – 2nd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 2nd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:51:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A51%3A7%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولقد جاءكم موسى - 2-92#Teks ayat|Al-Baqarah 2:92]]
+  - Bentuk ayat: `اتَّخَذْتُمُ`
+  - Makna pada ayat: kalian menjadikan
+  - Fungsi gramatikal: V – 2nd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 2nd person masculine plural (form VIII) perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:92:6](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A92%3A6%29)
 ## Pertanyaan terbuka
 
 ## Tautan

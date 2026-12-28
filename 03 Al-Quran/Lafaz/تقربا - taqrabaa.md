@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kamu berdua mendekati"
 occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ويا آدم اسكن أنت - 7-19#Teks ayat|Al-A'raf 7:19]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقلنا يا آدم اسكن - 2-35#Teks ayat|Al-Baqarah 2:35]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,13 @@ cssclasses:
   - Morfologi QAC: `V – 2nd person dual imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والألف ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 7:19:11](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A19%3A11%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقلنا يا آدم اسكن - 2-35#Teks ayat|Al-Baqarah 2:35]]
+  - Bentuk ayat: `تَقْرَبَا`
+  - Makna pada ayat: kalian berdua mendekati
+  - Fungsi gramatikal: V – 2nd person dual imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والألف ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 2nd person dual imperfect verb, jussive mood ; PRON – subject pronoun ; فعل مضارع مجزوم والألف ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:35:13](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A35%3A13%29)
 ## Pertanyaan terbuka
 
 ## Tautan

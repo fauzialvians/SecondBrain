@@ -30,6 +30,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وقالوا هذه أنعام - 6-138#Teks ayat|Al-An'am 6:138]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يسألونك ماذا أحل - 5-4#Teks ayat|Al-Ma'idah 5:4]]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/إذ قالت الملائكة - 3-45#Teks ayat|Ali 'Imran 3:45]"
+  - "[03 Al-Quran/Ayat/001 Al-Fatihah/بسم الله الرحمن - 1-1#Teks ayat|Al-Fatihah 1:1]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومن أظلم ممن - 2-114#Teks ayat|Al-Baqarah 2:114]"
 cssclasses:
   - arabic-note
 ---
@@ -245,6 +247,22 @@ cssclasses:
   - Imbuhan: `هُ` (imbuhan/akhiran terlepas dari identitas canonical)
   - Morfologi QAC: `N – nominative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 3:45:10](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A45%3A10%29)
+
+- [[03 Al-Quran/Ayat/001 Al-Fatihah/بسم الله الرحمن - 1-1#Teks ayat|Al-Fatihah 1:1]]
+  - Bentuk ayat: `بِسْمِ`
+  - Makna pada ayat: dengan nama
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun ; جار ومجرور`
+  - Sumber: [QAC 1:1:1](https://corpus.quran.com/wordmorphology.jsp?location=%281%3A1%3A1%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ومن أظلم ممن - 2-114#Teks ayat|Al-Baqarah 2:114]]
+  - Bentuk ayat: `اسْمُهُ`
+  - Makna pada ayat: namaNya
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:114:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A114%3A10%29)
 ## Pertanyaan terbuka
 
 ## Tautan

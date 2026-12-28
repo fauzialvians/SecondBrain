@@ -9,6 +9,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها النبي إنا - 33-50#Teks ayat|Al-Ahzab 33:50]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وقالوا ما في - 6-139#Teks ayat|Al-An'am 6:139]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قل من حرم - 7-32#Teks ayat|Al-A'raf 7:32]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/قل إن كانت - 2-94#Teks ayat|Al-Baqarah 2:94]"
 cssclasses:
   - arabic-note
 ---
@@ -69,6 +70,13 @@ cssclasses:
   - Morfologi QAC: `N – accusative feminine indefinite active participle ; اسم منصوب`
   - Sumber: [QAC 7:32:19](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A32%3A19%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/قل إن كانت - 2-94#Teks ayat|Al-Baqarah 2:94]]
+  - Bentuk ayat: `خَالِصَةً`
+  - Makna pada ayat: khusus
+  - Fungsi gramatikal: N – accusative feminine indefinite active participle ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine indefinite active participle ; اسم منصوب`
+  - Sumber: [QAC 2:94:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A94%3A9%29)
 ## Pertanyaan terbuka
 
 ## Tautan

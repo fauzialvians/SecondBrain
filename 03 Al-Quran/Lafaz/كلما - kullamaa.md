@@ -16,6 +16,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لقد أخذنا ميثاق - 5-70#Teks ayat|Al-Ma'idah 5:70]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/إن الذين كفروا - 4-56#Teks ayat|An-Nisa 4:56]]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/فتقبلها ربها بقبول - 3-37#Teks ayat|Ali 'Imran 3:37]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/يكاد البرق يخطف - 2-20#Teks ayat|Al-Baqarah 2:20]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وبشر الذين آمنوا - 2-25#Teks ayat|Al-Baqarah 2:25]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولقد آتينا موسى - 2-87#Teks ayat|Al-Baqarah 2:87]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/أوكلما عاهدوا عهدا - 2-100#Teks ayat|Al-Baqarah 2:100]"
 cssclasses:
   - arabic-note
 ---
@@ -122,6 +126,36 @@ cssclasses:
   - Fungsi gramatikal: T – time adverb ; ظرف زمان
   - Morfologi QAC: `T – time adverb ; ظرف زمان`
   - Sumber: [QAC 3:37:10](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A37%3A10%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/يكاد البرق يخطف - 2-20#Teks ayat|Al-Baqarah 2:20]]
+  - Bentuk ayat: `كُلَّمَا`
+  - Makna pada ayat: setiap
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 2:20:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A20%3A5%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وبشر الذين آمنوا - 2-25#Teks ayat|Al-Baqarah 2:25]]
+  - Bentuk ayat: `كُلَّمَا`
+  - Makna pada ayat: setiap kali
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 2:25:13](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A25%3A13%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولقد آتينا موسى - 2-87#Teks ayat|Al-Baqarah 2:87]]
+  - Bentuk ayat: `أَفَكُلَّمَا`
+  - Makna pada ayat: apakah setiap
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; T – time adverb ; الهمزة همزة استفهام ; الفاء زائدة ; ظرف زمان
+  - Imbuhan: `أَ` (imbuhan prefiks), `فَ` (partikel fa prefiks)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; T – time adverb ; الهمزة همزة استفهام ; الفاء زائدة ; ظرف زمان`
+  - Sumber: [QAC 2:87:17](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A87%3A17%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/أوكلما عاهدوا عهدا - 2-100#Teks ayat|Al-Baqarah 2:100]]
+  - Bentuk ayat: `أَوَكُلَّمَا`
+  - Makna pada ayat: Apakah setiap kali
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; T – time adverb ; الهمزة همزة استفهام ; الواو زائدة ; ظرف زمان
+  - Imbuhan: `أَ` (imbuhan prefiks), `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; SUP – prefixed supplemental particle ; T – time adverb ; الهمزة همزة استفهام ; الواو زائدة ; ظرف زمان`
+  - Sumber: [QAC 2:100:1](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A100%3A1%29)
 ## Pertanyaan terbuka
 
 

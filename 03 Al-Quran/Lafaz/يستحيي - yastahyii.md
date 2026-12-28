@@ -7,6 +7,7 @@ meaning: "malu"
 occurrences:
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/يا أيها الذين آمنوا - 33-53#Teks ayat|Al-Ahzab 33:53]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/إن فرعون علا - 28-4#Teks ayat|Al-Qasas 28:4]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن الله لا - 2-26#Teks ayat|Al-Baqarah 2:26]"
 cssclasses:
   - arabic-note
 ---
@@ -57,6 +58,13 @@ cssclasses:
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form X) imperfect verb ; الواو عاطفة ; فعل مضارع`
   - Sumber: [QAC 28:4:14](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A4%3A14%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إن الله لا - 2-26#Teks ayat|Al-Baqarah 2:26]]
+  - Bentuk ayat: `يَسْتَحْيِي`
+  - Makna pada ayat: segan
+  - Fungsi gramatikal: V – 3rd person masculine singular (form X) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular (form X) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 2:26:4](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A26%3A4%29)
 ## Pertanyaan terbuka
 
 ## Tautan

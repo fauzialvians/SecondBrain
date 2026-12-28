@@ -15,6 +15,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/فقالوا على الله - 10-85#Teks ayat|Yunus 10:85]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولما رجع موسى - 7-150#Teks ayat|Al-A'raf 7:150]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإذا صرفت أبصارهم - 7-47#Teks ayat|Al-A'raf 7:47]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال ربك - 2-30#Teks ayat|Al-Baqarah 2:30]"
 cssclasses:
   - arabic-note
 ---
@@ -123,6 +124,14 @@ cssclasses:
   - Morfologi QAC: `V – 2nd person masculine singular imperfect verb, jussive mood ; PRON – 1st person plural object pronoun ; فعل مضارع مجزوم و«نا» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 7:47:10](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A47%3A10%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال ربك - 2-30#Teks ayat|Al-Baqarah 2:30]]
+  - Bentuk ayat: `أَتَجْعَلُ`
+  - Makna pada ayat: apakah Engkau jadikan
+  - Fungsi gramatikal: INTG – prefixed interrogative alif ; V – 2nd person masculine singular imperfect verb ; الهمزة همزة استفهام ; فعل مضارع
+  - Imbuhan: `أَ` (imbuhan prefiks)
+  - Morfologi QAC: `INTG – prefixed interrogative alif ; V – 2nd person masculine singular imperfect verb ; الهمزة همزة استفهام ; فعل مضارع`
+  - Sumber: [QAC 2:30:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A30%3A11%29)
 ## Pertanyaan terbuka
 
 

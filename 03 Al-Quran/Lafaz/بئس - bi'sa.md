@@ -40,6 +40,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/متاع قليل ثم - 3-197#Teks ayat|Ali 'Imran 3:197]]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/قل للذين كفروا - 3-12#Teks ayat|Ali 'Imran 3:12]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذا قيل له - 2-206#Teks ayat|Al-Baqarah 2:206]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/بئسما اشتروا به - 2-90#Teks ayat|Al-Baqarah 2:90]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ أخذنا ميثاقكم - 2-93#Teks ayat|Al-Baqarah 2:93]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/واتبعوا ما تتلو - 2-102#Teks ayat|Al-Baqarah 2:102]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال إبراهيم - 2-126#Teks ayat|Al-Baqarah 2:126]"
 cssclasses:
   - arabic-note
 ---
@@ -358,6 +362,36 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `لَ` (huruf taqlīd prefiks)
   - Morfologi QAC: `REM – prefixed resumption particle ; EMPH – emphatic prefix lām ; V – 3rd person masculine singular perfect verb ; الواو استئنافية ; اللام لام التوكيد ; فعل ماض`
   - Sumber: [QAC 2:206:11](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A206%3A11%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/بئسما اشتروا به - 2-90#Teks ayat|Al-Baqarah 2:90]]
+  - Bentuk ayat: `بِئْسَمَا`
+  - Makna pada ayat: alangkah buruknya
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; REL – relative pronoun ; فعل ماض ; اسم موصول
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; REL – relative pronoun ; فعل ماض ; اسم موصول`
+  - Sumber: [QAC 2:90:1](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A90%3A1%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ أخذنا ميثاقكم - 2-93#Teks ayat|Al-Baqarah 2:93]]
+  - Bentuk ayat: `بِئْسَمَا`
+  - Makna pada ayat: amat buruk/jahat
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; REL – relative pronoun ; فعل ماض ; اسم موصول
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; REL – relative pronoun ; فعل ماض ; اسم موصول`
+  - Sumber: [QAC 2:93:21](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A93%3A21%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/واتبعوا ما تتلو - 2-102#Teks ayat|Al-Baqarah 2:102]]
+  - Bentuk ayat: `وَلَبِئْسَ`
+  - Makna pada ayat: dan sungguh buruk/jahat
+  - Fungsi gramatikal: REM – prefixed resumption particle ; EMPH – emphatic prefix lām ; V – 3rd person masculine singular perfect verb ; الواو استئنافية ; اللام لام التوكيد ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `لَ` (huruf taqlīd prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; EMPH – emphatic prefix lām ; V – 3rd person masculine singular perfect verb ; الواو استئنافية ; اللام لام التوكيد ; فعل ماض`
+  - Sumber: [QAC 2:102:67](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A102%3A67%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال إبراهيم - 2-126#Teks ayat|Al-Baqarah 2:126]]
+  - Bentuk ayat: `وَبِئْسَ`
+  - Makna pada ayat: dan amat buruk
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الواو استئنافية ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular perfect verb ; الواو استئنافية ; فعل ماض`
+  - Sumber: [QAC 2:126:29](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A126%3A29%29)
 ## Pertanyaan terbuka
 
 ## Tautan

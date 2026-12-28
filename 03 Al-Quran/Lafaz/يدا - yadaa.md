@@ -7,6 +7,7 @@ meaning: "dua tangan"
 occurrences:
   - "[[03 Al-Quran/Ayat/111 Al-Masad/تبت يدا أبي - 111-1#Teks ayat|Al-Masad 111:1]]"
   - "[[03 Al-Quran/Ayat/078 An-Naba/إنا أنذرناكم عذابا - 78-40#Teks ayat|An-Naba 78:40]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/فجعلناها نكالا لما - 2-66#Teks ayat|Al-Baqarah 2:66]"
 cssclasses:
   - arabic-note
 ---
@@ -53,6 +54,14 @@ cssclasses:
   - Morfologi QAC: `N – nominative feminine dual noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 78:40:10](https://corpus.quran.com/wordmorphology.jsp?location=%2878%3A40%3A10%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/فجعلناها نكالا لما - 2-66#Teks ayat|Al-Baqarah 2:66]]
+  - Bentuk ayat: `يَدَيْهَا`
+  - Makna pada ayat: dua tangannya
+  - Fungsi gramatikal: N – genitive feminine dual noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مجرور و«ها» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هَا` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `N – genitive feminine dual noun ; PRON – 3rd person feminine singular possessive pronoun ; اسم مجرور و«ها» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 2:66:5](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A66%3A5%29)
 ## Pertanyaan terbuka
 
 ## Tautan

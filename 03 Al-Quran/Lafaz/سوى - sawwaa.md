@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/075 Al-Qiyamah/ثم كان علقة - 75-38#Teks ayat|Al-Qiyamah 75:38]]"
   - "[[03 Al-Quran/Ayat/032 As-Sajdah/ثم سواه ونفخ - 32-9#Teks ayat|As-Sajdah 32:9]]"
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/قال له صاحبه - 18-37#Teks ayat|Al-Kahf 18:37]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/هو الذي خلق - 2-29#Teks ayat|Al-Baqarah 2:29]"
 cssclasses:
   - arabic-note
 ---
@@ -111,6 +112,14 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine singular (form II) perfect verb ; PRON – 2nd person masculine singular object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 18:37:15](https://corpus.quran.com/wordmorphology.jsp?location=%2818%3A37%3A15%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/هو الذي خلق - 2-29#Teks ayat|Al-Baqarah 2:29]]
+  - Bentuk ayat: `فَسَوَّاهُنَّ`
+  - Makna pada ayat: maka Dia menyempurnakan
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular (form II) perfect verb ; PRON – 3rd person feminine plural object pronoun ; الفاء عاطفة ; فعل ماض و«هن» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (partikel fa prefiks), `هُنَّ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 3rd person masculine singular (form II) perfect verb ; PRON – 3rd person feminine plural object pronoun ; الفاء عاطفة ; فعل ماض و«هن» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 2:29:13](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A29%3A13%29)
 ## Pertanyaan terbuka
 
 ## Tautan

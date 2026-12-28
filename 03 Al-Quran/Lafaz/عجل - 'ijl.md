@@ -11,6 +11,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/واتخذ قوم موسى - 7-148#Teks ayat|Al-A'raf 7:148]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/إن الذين اتخذوا - 7-152#Teks ayat|Al-A'raf 7:152]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/يسألك أهل الكتاب - 4-153#Teks ayat|An-Nisa 4:153]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ واعدنا موسى - 2-51#Teks ayat|Al-Baqarah 2:51]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال موسى - 2-54#Teks ayat|Al-Baqarah 2:54]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولقد جاءكم موسى - 2-92#Teks ayat|Al-Baqarah 2:92]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ أخذنا ميثاقكم - 2-93#Teks ayat|Al-Baqarah 2:93]"
 cssclasses:
   - arabic-note
 ---
@@ -88,6 +92,34 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine noun → Golden Calf ; اسم منصوب`
   - Sumber: [QAC 4:153:25](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A153%3A25%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ واعدنا موسى - 2-51#Teks ayat|Al-Baqarah 2:51]]
+  - Bentuk ayat: `الْعِجْلَ`
+  - Makna pada ayat: anak lembu
+  - Fungsi gramatikal: N – accusative masculine noun → Golden Calf ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun → Golden Calf ; اسم منصوب`
+  - Sumber: [QAC 2:51:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A51%3A8%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ قال موسى - 2-54#Teks ayat|Al-Baqarah 2:54]]
+  - Bentuk ayat: `الْعِجْلَ`
+  - Makna pada ayat: anak lembu
+  - Fungsi gramatikal: N – accusative masculine noun → Golden Calf ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun → Golden Calf ; اسم منصوب`
+  - Sumber: [QAC 2:54:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A54%3A10%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولقد جاءكم موسى - 2-92#Teks ayat|Al-Baqarah 2:92]]
+  - Bentuk ayat: `الْعِجْلَ`
+  - Makna pada ayat: anak sapi
+  - Fungsi gramatikal: N – accusative masculine noun → Golden Calf ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun → Golden Calf ; اسم منصوب`
+  - Sumber: [QAC 2:92:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A92%3A7%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ أخذنا ميثاقكم - 2-93#Teks ayat|Al-Baqarah 2:93]]
+  - Bentuk ayat: `الْعِجْلَ`
+  - Makna pada ayat: anak sapi
+  - Fungsi gramatikal: N – accusative masculine noun → Golden Calf ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun → Golden Calf ; اسم منصوب`
+  - Sumber: [QAC 2:93:18](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A93%3A18%29)
 ## Pertanyaan terbuka
 
 ## Tautan

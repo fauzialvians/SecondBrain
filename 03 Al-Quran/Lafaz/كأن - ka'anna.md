@@ -32,6 +32,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/يجادلونك في الحق - 8-6#Teks ayat|Al-Anfal 8:6]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/فمن يرد الله - 6-125#Teks ayat|Al-An'am 6:125]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/من أجل ذلك - 5-32#Teks ayat|Al-Ma'idah 5:32]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولما جاءهم رسول - 2-101#Teks ayat|Al-Baqarah 2:101]"
 cssclasses:
   - arabic-note
 ---
@@ -301,6 +302,14 @@ cssclasses:
   - Morfologi QAC: `RSLT – prefixed result particle ; ACC – accusative particle ; PREV – preventive particle mā ; الفاء واقعة في جواب الشرط ; كافة ومكفوفة`
   - Sumber: [QAC 5:32:24](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A32%3A24%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ولما جاءهم رسول - 2-101#Teks ayat|Al-Baqarah 2:101]]
+  - Bentuk ayat: `كَأَنَّهُمْ`
+  - Makna pada ayat: seolah-olah mereka
+  - Fungsi gramatikal: ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; حرف نصب من اخوات «ان» و«هم» ضمير متصل في محل نصب اسم «كأن»
+  - Imbuhan: `هُمْ` (imbuhan/akhiran terlepas dari identitas canonical)
+  - Morfologi QAC: `ACC – accusative particle ; PRON – 3rd person masculine plural object pronoun ; حرف نصب من اخوات «ان» و«هم» ضمير متصل في محل نصب اسم «كأن»`
+  - Sumber: [QAC 2:101:20](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A101%3A20%29)
 ## Pertanyaan terbuka
 
 ## Tautan

@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "Pencipta"
 occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/بديع السماوات والأرض - 6-101#Teks ayat|Al-An'am 6:101]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/بديع السماوات والأرض - 2-117#Teks ayat|Al-Baqarah 2:117]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,13 @@ cssclasses:
   - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
   - Sumber: [QAC 6:101:1](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A101%3A1%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/بديع السماوات والأرض - 2-117#Teks ayat|Al-Baqarah 2:117]]
+  - Bentuk ayat: `بَدِيعُ`
+  - Makna pada ayat: (Allah) pencipta
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 2:117:1](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A117%3A1%29)
 ## Pertanyaan terbuka
 
 ## Tautan

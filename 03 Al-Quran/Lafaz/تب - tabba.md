@@ -6,6 +6,7 @@ part_of_speech: "fiil madhi orang ketiga tunggal maskulin"
 meaning: "dia binasa"
 occurrences:
   - "[[03 Al-Quran/Ayat/111 Al-Masad/تبت يدا أبي - 111-1#Teks ayat|Al-Masad 111:1]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ربنا واجعلنا مسلمين - 2-128#Teks ayat|Al-Baqarah 2:128]"
 cssclasses:
   - arabic-note
 ---
@@ -43,6 +44,14 @@ cssclasses:
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
   - Sumber: [QAC 111:1:5](https://corpus.quran.com/wordmorphology.jsp?location=%28111%3A1%3A5%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ربنا واجعلنا مسلمين - 2-128#Teks ayat|Al-Baqarah 2:128]]
+  - Bentuk ayat: `وَتُبْ`
+  - Makna pada ayat: dan terimalah taubat
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; الواو عاطفة ; فعل أمر
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular imperative verb ; الواو عاطفة ; فعل أمر`
+  - Sumber: [QAC 2:128:12](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A128%3A12%29)
 ## Pertanyaan terbuka
 
 ## Tautan

@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/014 Ibrahim/رب اجعلني مقيم - 14-40#Teks ayat|Ibrahim 14:40]]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/إذ قالت امرأت - 3-35#Teks ayat|Ali 'Imran 3:35]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/فتقبلها ربها بقبول - 3-37#Teks ayat|Ali 'Imran 3:37]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ يرفع إبراهيم - 2-127#Teks ayat|Al-Baqarah 2:127]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,13 @@ cssclasses:
   - Imbuhan: `فَ` (partikel fa prefiks), `هَا` (imbuhan/akhiran terlepas dari identitas canonical)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 3rd person masculine singular (form V) perfect verb ; PRON – 3rd person feminine singular object pronoun ; الفاء استئنافية ; فعل ماض و«ها» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 3:37:1](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A37%3A1%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ يرفع إبراهيم - 2-127#Teks ayat|Al-Baqarah 2:127]]
+  - Bentuk ayat: `تَقَبَّلْ`
+  - Makna pada ayat: terimalah
+  - Fungsi gramatikal: V – 2nd person masculine singular (form V) imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular (form V) imperative verb ; فعل أمر`
+  - Sumber: [QAC 2:127:9](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A127%3A9%29)
 ## Pertanyaan terbuka
 
 ## Tautan

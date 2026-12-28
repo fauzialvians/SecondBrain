@@ -71,6 +71,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/003 Ali 'Imran/لكن الذين اتقوا - 3-198#Teks ayat|Ali 'Imran 3:198]]"
   - "[[03 Al-Quran/Ayat/004 An-Nisa/تلك حدود الله - 4-13#Teks ayat|An-Nisa 4:13]]"
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/قل أؤنبئكم بخير - 3-15#Teks ayat|Ali 'Imran 3:15]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وبشر الذين آمنوا - 2-25#Teks ayat|Al-Baqarah 2:25]"
 cssclasses:
   - arabic-note
 ---
@@ -628,6 +629,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative feminine plural indefinite noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative feminine plural indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 3:15:10](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A15%3A10%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وبشر الذين آمنوا - 2-25#Teks ayat|Al-Baqarah 2:25]]
+  - Bentuk ayat: `جَنَّاتٍ`
+  - Makna pada ayat: surga-surga
+  - Fungsi gramatikal: N – accusative feminine plural indefinite noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine plural indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 2:25:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A25%3A8%29)
 ## Pertanyaan terbuka
 
 ## Tautan

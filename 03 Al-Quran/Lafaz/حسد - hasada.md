@@ -6,6 +6,7 @@ part_of_speech: "fiil madhi orang ketiga tunggal maskulin"
 meaning: "dia mendengki"
 occurrences:
   - "[[03 Al-Quran/Ayat/113 Al-Falaq/ومن شر حاسد - 113-5#Teks ayat|Al-Falaq 113:5]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/ود كثير من - 2-109#Teks ayat|Al-Baqarah 2:109]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,13 @@ cssclasses:
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 113:5:5](https://corpus.quran.com/wordmorphology.jsp?location=%28113%3A5%3A5%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/ود كثير من - 2-109#Teks ayat|Al-Baqarah 2:109]]
+  - Bentuk ayat: `حَسَدًا`
+  - Makna pada ayat: dengki
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 2:109:12](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A109%3A12%29)
 ## Pertanyaan terbuka
 
 ## Tautan

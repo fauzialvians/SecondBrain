@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "makanlah kamu berdua"
 occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ويا آدم اسكن أنت - 7-19#Teks ayat|Al-A'raf 7:19]]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وقلنا يا آدم اسكن - 2-35#Teks ayat|Al-Baqarah 2:35]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,14 @@ cssclasses:
   - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 2nd person masculine dual imperative verb ; PRON – subject pronoun ; الفاء عاطفة ; فعل أمر والألف ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 7:19:6](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A19%3A6%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وقلنا يا آدم اسكن - 2-35#Teks ayat|Al-Baqarah 2:35]]
+  - Bentuk ayat: `وَكُلَا`
+  - Makna pada ayat: dan makanlah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person dual imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والألف ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person dual imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والألف ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:35:7](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A35%3A7%29)
 ## Pertanyaan terbuka
 
 ## Tautan

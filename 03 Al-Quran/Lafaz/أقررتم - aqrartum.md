@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "apakah kamu mengakui"
 occurrences:
   - "[03 Al-Quran/Ayat/003 Ali 'Imran/وإذ أخذ الله - 3-81#Teks ayat|Ali 'Imran 3:81]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ أخذنا ميثاقكم - 2-84#Teks ayat|Al-Baqarah 2:84]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,13 @@ cssclasses:
   - Morfologi QAC: `INTG – prefixed interrogative alif ; V – 2nd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; الهمزة همزة استفهام ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 3:81:21](https://corpus.quran.com/wordmorphology.jsp?location=%283%3A81%3A21%29)
 
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/وإذ أخذنا ميثاقكم - 2-84#Teks ayat|Al-Baqarah 2:84]]
+  - Bentuk ayat: `أَقْرَرْتُمْ`
+  - Makna pada ayat: kamu berikrar
+  - Fungsi gramatikal: V – 2nd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل
+  - Morfologi QAC: `V – 2nd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والتاء ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 2:84:13](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A84%3A13%29)
 ## Pertanyaan terbuka
 
 ## Tautan

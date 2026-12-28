@@ -17,6 +17,7 @@ occurrences:
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/قد نرى تقلب - 2-144#Teks ayat|Al-Baqarah 2:144]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/ولكل وجهة هو - 2-148#Teks ayat|Al-Baqarah 2:148]"
   - "[03 Al-Quran/Ayat/002 Al-Baqarah/ومن حيث خرجت - 2-150#Teks ayat|Al-Baqarah 2:150]"
+  - "[03 Al-Quran/Ayat/002 Al-Baqarah/إن الله لا - 2-26#Teks ayat|Al-Baqarah 2:26]"
 cssclasses:
   - arabic-note
 ---
@@ -132,6 +133,13 @@ cssclasses:
   - Fungsi gramatikal: SUP – supplemental particle ; حرف زائد
   - Morfologi QAC: `SUP – supplemental particle ; حرف زائد`
   - Sumber: [QAC 2:150:10](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A150%3A10%29)
+
+- [[03 Al-Quran/Ayat/002 Al-Baqarah/إن الله لا - 2-26#Teks ayat|Al-Baqarah 2:26]]
+  - Bentuk ayat: `مَّا`
+  - Makna pada ayat: berupa
+  - Fungsi gramatikal: SUP – supplemental particle ; حرف زائد
+  - Morfologi QAC: `SUP – supplemental particle ; حرف زائد`
+  - Sumber: [QAC 2:26:8](https://corpus.quran.com/wordmorphology.jsp?location=%282%3A26%3A8%29)
 ## Pertanyaan terbuka
 
 ## Tautan
