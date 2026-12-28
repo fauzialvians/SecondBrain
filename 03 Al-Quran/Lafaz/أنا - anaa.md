@@ -67,6 +67,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قل إني نهيت - 6-56#Teks ayat|Al-An'am 6:56]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/إني وجهت وجهي - 6-79#Teks ayat|Al-An'am 6:79]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قد جاءكم بصائر - 6-104#Teks ayat|Al-An'am 6:104]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لئن بسطت إلي - 5-28#Teks ayat|Al-Ma'idah 5:28]]"
 cssclasses:
   - arabic-note
 ---
@@ -558,6 +559,13 @@ cssclasses:
   - Fungsi gramatikal: PRON – 1st person singular personal pronoun ; ضمير منفصل
   - Morfologi QAC: `PRON – 1st person singular personal pronoun ; ضمير منفصل`
   - Sumber: [QAC 6:104:13](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A104%3A13%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/لئن بسطت إلي - 5-28#Teks ayat|Al-Ma'idah 5:28]]
+  - Bentuk ayat: `أَنَا`
+  - Makna pada ayat: aku
+  - Fungsi gramatikal: PRON – 1st person singular personal pronoun ; ضمير منفصل
+  - Morfologi QAC: `PRON – 1st person singular personal pronoun ; ضمير منفصل`
+  - Sumber: [QAC 5:28:7](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A28%3A7%29)
 
 ## Pertanyaan terbuka
 

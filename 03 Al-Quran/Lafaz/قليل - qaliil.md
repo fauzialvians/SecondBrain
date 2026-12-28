@@ -54,6 +54,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/اتبعوا ما أنزل - 7-3#Teks ayat|Al-A'raf 7:3]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولقد مكناكم في - 7-10#Teks ayat|Al-A'raf 7:10]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولا تقعدوا بكل - 7-86#Teks ayat|Al-A'raf 7:86]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/فبما نقضهم ميثاقهم - 4-155#Teks ayat|An-Nisa 4:155]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/فبما نقضهم ميثاقهم - 5-13#Teks ayat|Al-Ma'idah 5:13]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إنا أنزلنا التوراة - 5-44#Teks ayat|Al-Ma'idah 5:44]]"
 cssclasses:
   - arabic-note
 ---
@@ -476,6 +479,30 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
   - Sumber: [QAC 7:86:18](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A86%3A18%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/فبما نقضهم ميثاقهم - 4-155#Teks ayat|An-Nisa 4:155]]
+  - Bentuk ayat: `قَلِيلًا`
+  - Makna pada ayat: sedikit
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 4:155:22](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A155%3A22%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/فبما نقضهم ميثاقهم - 5-13#Teks ayat|Al-Ma'idah 5:13]]
+  - Bentuk ayat: `قَلِيلًا`
+  - Makna pada ayat: sedikit
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 5:13:24](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A13%3A24%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/إنا أنزلنا التوراة - 5-44#Teks ayat|Al-Ma'idah 5:44]]
+  - Bentuk ayat: `قَلِيلًا ۚ`
+  - Makna pada ayat: sedikit
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 5:44:32](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A44%3A32%29)
 
 ## Pertanyaan terbuka
 

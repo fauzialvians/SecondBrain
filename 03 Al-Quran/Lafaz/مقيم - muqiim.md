@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/011 Hud/فسوف تعلمون من - 11-39#Teks ayat|Hud 11:39]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/يبشرهم ربهم برحمة - 9-21#Teks ayat|At-Tawbah 9:21]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/وعد الله المنافقين - 9-68#Teks ayat|At-Tawbah 9:68]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يريدون أن يخرجوا - 5-37#Teks ayat|Al-Ma'idah 5:37]]"
 cssclasses:
   - arabic-note
 ---
@@ -93,6 +94,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite (form IV) active participle ; اسم مرفوع`
   - Sumber: [QAC 9:68:16](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A68%3A16%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يريدون أن يخرجوا - 5-37#Teks ayat|Al-Ma'idah 5:37]]
+  - Bentuk ayat: `مُّقِيمٌ`
+  - Makna pada ayat: lama/kekal
+  - Fungsi gramatikal: ADJ – nominative masculine indefinite (form IV) active participle ; صفة مرفوعة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – nominative masculine indefinite (form IV) active participle ; صفة مرفوعة`
+  - Sumber: [QAC 5:37:12](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A37%3A12%29)
 
 ## Pertanyaan terbuka
 

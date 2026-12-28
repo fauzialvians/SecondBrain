@@ -62,6 +62,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/فأثابهم الله بما - 5-85#Teks ayat|Al-Ma'idah 5:85]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قال الله هذا - 5-119#Teks ayat|Al-Ma'idah 5:119]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي أنزل - 6-99#Teks ayat|Al-An'am 6:99]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ولقد أخذ الله - 5-12#Teks ayat|Al-Ma'idah 5:12]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ولو أن أهل - 5-65#Teks ayat|Al-Ma'idah 5:65]]"
 cssclasses:
   - arabic-note
 ---
@@ -547,6 +549,21 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative feminine plural indefinite noun ; الواو عاطفة ; اسم منصوب`
   - Sumber: [QAC 6:99:25](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A99%3A25%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/ولقد أخذ الله - 5-12#Teks ayat|Al-Ma'idah 5:12]]
+  - Bentuk ayat: `جَنَّاتٍ`
+  - Makna pada ayat: sorga
+  - Fungsi gramatikal: N – accusative feminine plural indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine plural indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 5:12:32](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A12%3A32%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/ولو أن أهل - 5-65#Teks ayat|Al-Ma'idah 5:65]]
+  - Bentuk ayat: `جَنَّاتِ`
+  - Makna pada ayat: surga
+  - Fungsi gramatikal: N – accusative feminine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine plural noun ; اسم منصوب`
+  - Sumber: [QAC 5:65:11](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A65%3A11%29)
 
 ## Pertanyaan terbuka
 

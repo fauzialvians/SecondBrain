@@ -257,6 +257,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قل الله ينجيكم - 6-64#Teks ayat|Al-An'am 6:64]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وما قدروا الله - 6-91#Teks ayat|Al-An'am 6:91]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ولا تسبوا الذين - 6-108#Teks ayat|Al-An'am 6:108]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يسألك أهل الكتاب - 4-153#Teks ayat|An-Nisa 4:153]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/من أجل ذلك - 5-32#Teks ayat|Al-Ma'idah 5:32]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وكيف يحكمونك وعندهم - 5-43#Teks ayat|Al-Ma'idah 5:43]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وحسبوا ألا تكون - 5-71#Teks ayat|Al-Ma'idah 5:71]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ما المسيح ابن - 5-75#Teks ayat|Al-Ma'idah 5:75]]"
 cssclasses:
   - arabic-note
 ---
@@ -2274,6 +2279,48 @@ cssclasses:
   - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
   - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
   - Sumber: [QAC 6:108:18](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A108%3A18%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يسألك أهل الكتاب - 4-153#Teks ayat|An-Nisa 4:153]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 4:153:23](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A153%3A23%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/من أجل ذلك - 5-32#Teks ayat|Al-Ma'idah 5:32]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 5:32:32](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A32%3A32%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وكيف يحكمونك وعندهم - 5-43#Teks ayat|Al-Ma'idah 5:43]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 5:43:8](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A43%3A8%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وحسبوا ألا تكون - 5-71#Teks ayat|Al-Ma'idah 5:71]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 5:71:7](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A71%3A7%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وحسبوا ألا تكون - 5-71#Teks ayat|Al-Ma'idah 5:71]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 5:71:11](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A71%3A11%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/ما المسيح ابن - 5-75#Teks ayat|Al-Ma'idah 5:75]]
+  - Bentuk ayat: `ثُمَّ`
+  - Makna pada ayat: kemudian
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 5:75:22](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A75%3A22%29)
 
 ## Pertanyaan terbuka
 

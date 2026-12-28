@@ -71,6 +71,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال موسى لقومه - 7-128#Teks ayat|Al-A'raf 7:128]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وربك الغني ذو - 6-133#Teks ayat|Al-An'am 6:133]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ذلك هدى الله - 6-88#Teks ayat|Al-An'am 6:88]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لقد كفر الذين - 5-17#Teks ayat|Al-Ma'idah 5:17]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وقالت اليهود والنصارى - 5-18#Teks ayat|Al-Ma'idah 5:18]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ألم تعلم أن - 5-40#Teks ayat|Al-Ma'idah 5:40]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-54#Teks ayat|Al-Ma'idah 5:54]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وقالت اليهود يد - 5-64#Teks ayat|Al-Ma'idah 5:64]]"
 cssclasses:
   - arabic-note
 ---
@@ -630,6 +635,55 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 6:88:7](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A88%3A7%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/لقد كفر الذين - 5-17#Teks ayat|Al-Ma'idah 5:17]]
+  - Bentuk ayat: `يَشَاءُ ۚ`
+  - Makna pada ayat: Dia kehendaki
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 5:17:37](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A17%3A37%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وقالت اليهود والنصارى - 5-18#Teks ayat|Al-Ma'idah 5:18]]
+  - Bentuk ayat: `يَشَاءُ`
+  - Makna pada ayat: Dia kehendaki
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 5:18:19](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A18%3A19%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وقالت اليهود والنصارى - 5-18#Teks ayat|Al-Ma'idah 5:18]]
+  - Bentuk ayat: `يَشَاءُ ۚ`
+  - Makna pada ayat: Dia kehendaki
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 5:18:22](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A18%3A22%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/ألم تعلم أن - 5-40#Teks ayat|Al-Ma'idah 5:40]]
+  - Bentuk ayat: `يَشَاءُ`
+  - Makna pada ayat: Dia kehendaki
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 5:40:11](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A40%3A11%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/ألم تعلم أن - 5-40#Teks ayat|Al-Ma'idah 5:40]]
+  - Bentuk ayat: `يَشَاءُ ۗ`
+  - Makna pada ayat: Dia kehendaki
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 5:40:14](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A40%3A14%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-54#Teks ayat|Al-Ma'idah 5:54]]
+  - Bentuk ayat: `يَشَاءُ ۚ`
+  - Makna pada ayat: Dia kehendaki
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 5:54:34](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A54%3A34%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وقالت اليهود يد - 5-64#Teks ayat|Al-Ma'idah 5:64]]
+  - Bentuk ayat: `يَشَاءُ ۚ`
+  - Makna pada ayat: Dia kehendaki
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 5:64:16](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A64%3A16%29)
 
 ## Pertanyaan terbuka
 

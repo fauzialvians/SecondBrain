@@ -87,6 +87,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/الحمد لله الذي - 6-1#Teks ayat|Al-An'am 6:1]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/فالق الإصباح وجعل - 6-96#Teks ayat|Al-An'am 6:96]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي جعل - 6-97#Teks ayat|Al-An'am 6:97]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذ قال موسى - 5-20#Teks ayat|Al-Ma'idah 5:20]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وأنزلنا إليك الكتاب - 5-48#Teks ayat|Al-Ma'idah 5:48]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قل هل أنبئكم - 5-60#Teks ayat|Al-Ma'idah 5:60]]"
 cssclasses:
   - arabic-note
 ---
@@ -873,6 +876,39 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 6:97:3](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A97%3A3%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذ قال موسى - 5-20#Teks ayat|Al-Ma'idah 5:20]]
+  - Bentuk ayat: `جَعَلَ`
+  - Makna pada ayat: Dia menjadikan
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 5:20:11](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A20%3A11%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذ قال موسى - 5-20#Teks ayat|Al-Ma'idah 5:20]]
+  - Bentuk ayat: `وَجَعَلَكُم`
+  - Makna pada ayat: dan Dia menjadikan kamu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; PRON – 2nd person masculine plural object pronoun ; الواو عاطفة ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `كُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; PRON – 2nd person masculine plural object pronoun ; الواو عاطفة ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 5:20:14](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A20%3A14%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وأنزلنا إليك الكتاب - 5-48#Teks ayat|Al-Ma'idah 5:48]]
+  - Bentuk ayat: `لَجَعَلَكُمْ`
+  - Makna pada ayat: niscaya Dia menjadikan kamu
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; V – 3rd person masculine singular perfect verb ; PRON – 2nd person masculine plural object pronoun ; اللام لام التوكيد ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `لَ` (penanda taukid), `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]] · [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; V – 3rd person masculine singular perfect verb ; PRON – 2nd person masculine plural object pronoun ; اللام لام التوكيد ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 5:48:33](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A48%3A33%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/قل هل أنبئكم - 5-60#Teks ayat|Al-Ma'idah 5:60]]
+  - Bentuk ayat: `وَجَعَلَ`
+  - Makna pada ayat: dan Dia menjadikan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 5:60:15](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A60%3A15%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,7 @@ meaning: "kefasikan/kejahatan"
 occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ولا تأكلوا مما - 6-121#Teks ayat|Al-An'am 6:121]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قل لا أجد - 6-145#Teks ayat|Al-An'am 6:145]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/حرمت عليكم الميتة - 5-3#Teks ayat|Al-Ma'idah 5:3]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
   - Sumber: [QAC 6:145:25](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A145%3A25%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/حرمت عليكم الميتة - 5-3#Teks ayat|Al-Ma'idah 5:3]]
+  - Bentuk ayat: `فِسْقٌ ۗ`
+  - Makna pada ayat: fasik
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 5:3:30](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A3%3A30%29)
 
 ## Pertanyaan terbuka
 

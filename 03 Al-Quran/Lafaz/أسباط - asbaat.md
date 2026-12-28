@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "suku-suku"
 occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وقطعناهم اثنتي عشرة - 7-160#Teks ayat|Al-A'raf 7:160]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إنا أوحينا إليك - 4-163#Teks ayat|An-Nisa 4:163]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine plural indefinite noun ; اسم منصوب`
   - Sumber: [QAC 7:160:4](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A160%3A4%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إنا أوحينا إليك - 4-163#Teks ayat|An-Nisa 4:163]]
+  - Bentuk ayat: `وَالْأَسْبَاطِ`
+  - Makna pada ayat: dan anak-anak cucunya
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural noun ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine plural noun ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 4:163:17](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A163%3A17%29)
 
 ## Pertanyaan terbuka
 

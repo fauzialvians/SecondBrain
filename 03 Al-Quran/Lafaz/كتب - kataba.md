@@ -11,6 +11,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/قل لن يصيبنا - 9-51#Teks ayat|At-Tawbah 9:51]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قل لمن ما - 6-12#Teks ayat|Al-An'am 6:12]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وإذا جاءك الذين - 6-54#Teks ayat|Al-An'am 6:54]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا قوم ادخلوا الأرض - 5-21#Teks ayat|Al-Ma'idah 5:21]]"
 cssclasses:
   - arabic-note
 ---
@@ -80,6 +81,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 6:54:9](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A54%3A9%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا قوم ادخلوا الأرض - 5-21#Teks ayat|Al-Ma'idah 5:21]]
+  - Bentuk ayat: `كَتَبَ`
+  - Makna pada ayat: tentukan
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 5:21:6](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A21%3A6%29)
 
 ## Pertanyaan terbuka
 

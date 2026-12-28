@@ -19,6 +19,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-105#Teks ayat|Al-Ma'idah 5:105]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي يتوفاكم - 6-60#Teks ayat|Al-An'am 6:60]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ولا تسبوا الذين - 6-108#Teks ayat|Al-An'am 6:108]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وأنزلنا إليك الكتاب - 5-48#Teks ayat|Al-Ma'idah 5:48]]"
 cssclasses:
   - arabic-note
 ---
@@ -171,6 +172,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 6:108:21](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A108%3A21%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وأنزلنا إليك الكتاب - 5-48#Teks ayat|Al-Ma'idah 5:48]]
+  - Bentuk ayat: `مَرْجِعُكُمْ`
+  - Makna pada ayat: tempat kembalimu
+  - Fungsi gramatikal: N – nominative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 5:48:45](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A48%3A45%29)
 
 ## Pertanyaan terbuka
 

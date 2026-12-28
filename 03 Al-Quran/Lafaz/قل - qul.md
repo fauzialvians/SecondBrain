@@ -261,6 +261,15 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/أولئك الذين هدى - 6-90#Teks ayat|Al-An'am 6:90]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وما قدروا الله - 6-91#Teks ayat|Al-An'am 6:91]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وأقسموا بالله جهد - 6-109#Teks ayat|Al-An'am 6:109]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يستفتونك قل الله - 4-176#Teks ayat|An-Nisa 4:176]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يسألونك ماذا أحل - 5-4#Teks ayat|Al-Ma'idah 5:4]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لقد كفر الذين - 5-17#Teks ayat|Al-Ma'idah 5:17]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وقالت اليهود والنصارى - 5-18#Teks ayat|Al-Ma'idah 5:18]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قل يا أهل الكتاب - 5-59#Teks ayat|Al-Ma'idah 5:59]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قل هل أنبئكم - 5-60#Teks ayat|Al-Ma'idah 5:60]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قل يا أهل الكتاب - 5-68#Teks ayat|Al-Ma'idah 5:68]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قل أتعبدون من - 5-76#Teks ayat|Al-Ma'idah 5:76]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قل يا أهل الكتاب - 5-77#Teks ayat|Al-Ma'idah 5:77]]"
 cssclasses:
   - arabic-note
 ---
@@ -2270,6 +2279,69 @@ cssclasses:
   - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
   - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
   - Sumber: [QAC 6:109:10](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A109%3A10%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يستفتونك قل الله - 4-176#Teks ayat|An-Nisa 4:176]]
+  - Bentuk ayat: `قُلِ`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 4:176:2](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A176%3A2%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يسألونك ماذا أحل - 5-4#Teks ayat|Al-Ma'idah 5:4]]
+  - Bentuk ayat: `قُلْ`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 5:4:5](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A4%3A5%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/لقد كفر الذين - 5-17#Teks ayat|Al-Ma'idah 5:17]]
+  - Bentuk ayat: `قُلْ`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 5:17:11](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A17%3A11%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وقالت اليهود والنصارى - 5-18#Teks ayat|Al-Ma'idah 5:18]]
+  - Bentuk ayat: `قُلْ`
+  - Makna pada ayat: katakan
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 5:18:8](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A18%3A8%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/قل يا أهل الكتاب - 5-59#Teks ayat|Al-Ma'idah 5:59]]
+  - Bentuk ayat: `قُلْ`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 5:59:1](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A59%3A1%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/قل هل أنبئكم - 5-60#Teks ayat|Al-Ma'idah 5:60]]
+  - Bentuk ayat: `قُلْ`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 5:60:1](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A60%3A1%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/قل يا أهل الكتاب - 5-68#Teks ayat|Al-Ma'idah 5:68]]
+  - Bentuk ayat: `قُلْ`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 5:68:1](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A68%3A1%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/قل أتعبدون من - 5-76#Teks ayat|Al-Ma'idah 5:76]]
+  - Bentuk ayat: `قُلْ`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 5:76:1](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A76%3A1%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/قل يا أهل الكتاب - 5-77#Teks ayat|Al-Ma'idah 5:77]]
+  - Bentuk ayat: `قُلْ`
+  - Makna pada ayat: katakanlah
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 5:77:1](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A77%3A1%29)
 
 ## Pertanyaan terbuka
 

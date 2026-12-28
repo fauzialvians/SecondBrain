@@ -21,6 +21,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وبينهما حجاب وعلى - 7-46#Teks ayat|Al-A'raf 7:46]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ونادى أصحاب الأعراف - 7-48#Teks ayat|Al-A'raf 7:48]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/إنكم لتأتون الرجال - 7-81#Teks ayat|Al-A'raf 7:81]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يستفتونك قل الله - 4-176#Teks ayat|An-Nisa 4:176]]"
 cssclasses:
   - arabic-note
 ---
@@ -186,6 +187,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
   - Sumber: [QAC 7:81:3](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A81%3A3%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يستفتونك قل الله - 4-176#Teks ayat|An-Nisa 4:176]]
+  - Bentuk ayat: `رِّجَالًا`
+  - Makna pada ayat: laki-laki
+  - Fungsi gramatikal: N – accusative masculine plural indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine plural indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 4:176:36](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A176%3A36%29)
 
 ## Pertanyaan terbuka
 

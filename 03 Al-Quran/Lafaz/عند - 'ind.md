@@ -144,6 +144,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قل لو أن - 6-58#Teks ayat|Al-An'am 6:58]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وعنده مفاتح الغيب - 6-59#Teks ayat|Al-An'am 6:59]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وأقسموا بالله جهد - 6-109#Teks ayat|Al-An'am 6:109]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وكيف يحكمونك وعندهم - 5-43#Teks ayat|Al-Ma'idah 5:43]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/فترى الذين في - 5-52#Teks ayat|Al-Ma'idah 5:52]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قل هل أنبئكم - 5-60#Teks ayat|Al-Ma'idah 5:60]]"
 cssclasses:
   - arabic-note
 ---
@@ -1313,6 +1316,31 @@ cssclasses:
   - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
   - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
   - Sumber: [QAC 6:109:13](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A109%3A13%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وكيف يحكمونك وعندهم - 5-43#Teks ayat|Al-Ma'idah 5:43]]
+  - Bentuk ayat: `وَعِندَهُمُ`
+  - Makna pada ayat: dan disisi mereka
+  - Fungsi gramatikal: CIRC – prefixed circumstantial particle ; LOC – accusative location adverb ; PRON – 3rd person masculine plural possessive pronoun ; الواو حالية ; ظرف مكان منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (segmen QAC CIRC), `هُمُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CIRC – prefixed circumstantial particle ; LOC – accusative location adverb ; PRON – 3rd person masculine plural possessive pronoun ; الواو حالية ; ظرف مكان منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 5:43:3](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A43%3A3%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/فترى الذين في - 5-52#Teks ayat|Al-Ma'idah 5:52]]
+  - Bentuk ayat: `عِندِهِ`
+  - Makna pada ayat: sisiNya
+  - Fungsi gramatikal: N – genitive noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 5:52:21](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A52%3A21%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/قل هل أنبئكم - 5-60#Teks ayat|Al-Ma'idah 5:60]]
+  - Bentuk ayat: `عِندَ`
+  - Makna pada ayat: di sisi
+  - Fungsi gramatikal: LOC – accusative location adverb ; ظرف مكان منصوب
+  - Morfologi QAC: `LOC – accusative location adverb ; ظرف مكان منصوب`
+  - Sumber: [QAC 5:60:8](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A60%3A8%29)
 
 ## Pertanyaan terbuka
 

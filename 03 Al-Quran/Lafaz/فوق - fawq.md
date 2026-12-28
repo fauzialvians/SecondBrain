@@ -36,6 +36,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو القاهر فوق - 6-18#Teks ayat|Al-An'am 6:18]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو القاهر فوق - 6-61#Teks ayat|Al-An'am 6:61]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قل هو القادر - 6-65#Teks ayat|Al-An'am 6:65]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ورفعنا فوقهم الطور - 4-154#Teks ayat|An-Nisa 4:154]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ولو أنهم أقاموا - 5-66#Teks ayat|Al-Ma'idah 5:66]]"
 cssclasses:
   - arabic-note
 ---
@@ -333,6 +335,24 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 6:65:10](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A65%3A10%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ورفعنا فوقهم الطور - 4-154#Teks ayat|An-Nisa 4:154]]
+  - Bentuk ayat: `فَوْقَهُمُ`
+  - Makna pada ayat: atas mereka
+  - Fungsi gramatikal: LOC – accusative masculine location adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف مكان منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `LOC – accusative masculine location adverb ; PRON – 3rd person masculine plural possessive pronoun ; ظرف مكان منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 4:154:2](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A154%3A2%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/ولو أنهم أقاموا - 5-66#Teks ayat|Al-Ma'idah 5:66]]
+  - Bentuk ayat: `فَوْقِهِمْ`
+  - Makna pada ayat: atas mereka
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 5:66:13](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A66%3A13%29)
 
 ## Pertanyaan terbuka
 

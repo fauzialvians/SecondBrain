@@ -11,6 +11,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/إن الله اشترى - 9-111#Teks ayat|At-Tawbah 9:111]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/الذين يتبعون الرسول - 7-157#Teks ayat|Al-A'raf 7:157]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إذ قال الله - 5-110#Teks ayat|Al-Ma'idah 5:110]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وكيف يحكمونك وعندهم - 5-43#Teks ayat|Al-Ma'idah 5:43]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إنا أنزلنا التوراة - 5-44#Teks ayat|Al-Ma'idah 5:44]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وقفينا على آثارهم - 5-46#Teks ayat|Al-Ma'idah 5:46]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ولو أنهم أقاموا - 5-66#Teks ayat|Al-Ma'idah 5:66]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قل يا أهل الكتاب - 5-68#Teks ayat|Al-Ma'idah 5:68]]"
 cssclasses:
   - arabic-note
 ---
@@ -86,6 +91,54 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `ال` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PN – accusative proper noun → Torah ; الواو عاطفة ; اسم علم منصوب`
   - Sumber: [QAC 5:110:25](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A110%3A25%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وكيف يحكمونك وعندهم - 5-43#Teks ayat|Al-Ma'idah 5:43]]
+  - Bentuk ayat: `التَّوْرَاةُ`
+  - Makna pada ayat: Taurat
+  - Fungsi gramatikal: PN – nominative proper noun → Torah ; اسم علم مرفوع
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `PN – nominative proper noun → Torah ; اسم علم مرفوع`
+  - Sumber: [QAC 5:43:4](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A43%3A4%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/إنا أنزلنا التوراة - 5-44#Teks ayat|Al-Ma'idah 5:44]]
+  - Bentuk ayat: `التَّوْرَاةَ`
+  - Makna pada ayat: Taurat
+  - Fungsi gramatikal: PN – accusative proper noun → Torah ; اسم علم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `PN – accusative proper noun → Torah ; اسم علم منصوب`
+  - Sumber: [QAC 5:44:3](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A44%3A3%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وقفينا على آثارهم - 5-46#Teks ayat|Al-Ma'idah 5:46]]
+  - Bentuk ayat: `التَّوْرَاةِ ۖ`
+  - Makna pada ayat: Taurat
+  - Fungsi gramatikal: PN – genitive proper noun → Torah ; اسم علم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `PN – genitive proper noun → Torah ; اسم علم مجرور`
+  - Sumber: [QAC 5:46:12](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A46%3A12%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وقفينا على آثارهم - 5-46#Teks ayat|Al-Ma'idah 5:46]]
+  - Bentuk ayat: `التَّوْرَاةِ`
+  - Makna pada ayat: Taurat
+  - Fungsi gramatikal: PN – genitive proper noun → Torah ; اسم علم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `PN – genitive proper noun → Torah ; اسم علم مجرور`
+  - Sumber: [QAC 5:46:23](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A46%3A23%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/ولو أنهم أقاموا - 5-66#Teks ayat|Al-Ma'idah 5:66]]
+  - Bentuk ayat: `التَّوْرَاةَ`
+  - Makna pada ayat: Taurat
+  - Fungsi gramatikal: PN – accusative proper noun → Torah ; اسم علم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `PN – accusative proper noun → Torah ; اسم علم منصوب`
+  - Sumber: [QAC 5:66:4](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A66%3A4%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/قل يا أهل الكتاب - 5-68#Teks ayat|Al-Ma'idah 5:68]]
+  - Bentuk ayat: `التَّوْرَاةَ`
+  - Makna pada ayat: Taurat
+  - Fungsi gramatikal: PN – accusative proper noun → Torah ; اسم علم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `PN – accusative proper noun → Torah ; اسم علم منصوب`
+  - Sumber: [QAC 5:68:9](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A68%3A9%29)
 
 ## Pertanyaan terbuka
 

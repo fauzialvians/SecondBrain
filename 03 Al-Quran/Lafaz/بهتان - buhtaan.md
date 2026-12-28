@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها النبي إذا - 60-12#Teks ayat|Al-Mumtahanah 60:12]]"
   - "[[03 Al-Quran/Ayat/033 Al-Ahzab/والذين يؤذون المؤمنين - 33-58#Teks ayat|Al-Ahzab 33:58]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/ولولا إذ سمعتموه - 24-16#Teks ayat|An-Nur 24:16]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وبكفرهم وقولهم على - 4-156#Teks ayat|An-Nisa 4:156]]"
 cssclasses:
   - arabic-note
 ---
@@ -60,6 +61,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 24:16:13](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A16%3A13%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وبكفرهم وقولهم على - 4-156#Teks ayat|An-Nisa 4:156]]
+  - Bentuk ayat: `بُهْتَانًا`
+  - Makna pada ayat: kedustaan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 4:156:5](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A156%3A5%29)
 
 ## Pertanyaan terbuka
 

@@ -700,6 +700,44 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وهذا كتاب أنزلناه - 6-92#Teks ayat|Al-An'am 6:92]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ولقد جئتمونا فرادى - 6-94#Teks ayat|Al-An'am 6:94]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ولا تسبوا الذين - 6-108#Teks ayat|Al-An'am 6:108]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إن الذين يكفرون - 4-150#Teks ayat|An-Nisa 4:150]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/والذين آمنوا بالله - 4-152#Teks ayat|An-Nisa 4:152]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وقولهم إنا قتلنا - 4-157#Teks ayat|An-Nisa 4:157]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/فبظلم من الذين - 4-160#Teks ayat|An-Nisa 4:160]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إن الذين كفروا - 4-167#Teks ayat|An-Nisa 4:167]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إن الذين كفروا - 4-168#Teks ayat|An-Nisa 4:168]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/فأما الذين آمنوا - 4-173#Teks ayat|An-Nisa 4:173]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/فأما الذين آمنوا - 4-175#Teks ayat|An-Nisa 4:175]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-1#Teks ayat|Al-Ma'idah 5:1]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-2#Teks ayat|Al-Ma'idah 5:2]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/حرمت عليكم الميتة - 5-3#Teks ayat|Al-Ma'idah 5:3]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/اليوم أحل لكم - 5-5#Teks ayat|Al-Ma'idah 5:5]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-6#Teks ayat|Al-Ma'idah 5:6]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-8#Teks ayat|Al-Ma'idah 5:8]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وعد الله الذين - 5-9#Teks ayat|Al-Ma'idah 5:9]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/والذين كفروا وكذبوا - 5-10#Teks ayat|Al-Ma'idah 5:10]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-11#Teks ayat|Al-Ma'idah 5:11]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ومن الذين قالوا - 5-14#Teks ayat|Al-Ma'idah 5:14]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لقد كفر الذين - 5-17#Teks ayat|Al-Ma'idah 5:17]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قال رجلان من - 5-23#Teks ayat|Al-Ma'idah 5:23]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إنما جزاء الذين - 5-33#Teks ayat|Al-Ma'idah 5:33]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إلا الذين تابوا - 5-34#Teks ayat|Al-Ma'idah 5:34]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-35#Teks ayat|Al-Ma'idah 5:35]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إن الذين كفروا - 5-36#Teks ayat|Al-Ma'idah 5:36]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الرسول لا - 5-41#Teks ayat|Al-Ma'idah 5:41]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إنا أنزلنا التوراة - 5-44#Teks ayat|Al-Ma'idah 5:44]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-51#Teks ayat|Al-Ma'idah 5:51]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/فترى الذين في - 5-52#Teks ayat|Al-Ma'idah 5:52]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ويقول الذين آمنوا - 5-53#Teks ayat|Al-Ma'idah 5:53]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-54#Teks ayat|Al-Ma'idah 5:54]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إنما وليكم الله - 5-55#Teks ayat|Al-Ma'idah 5:55]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ومن يتول الله - 5-56#Teks ayat|Al-Ma'idah 5:56]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-57#Teks ayat|Al-Ma'idah 5:57]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إن الذين آمنوا - 5-69#Teks ayat|Al-Ma'idah 5:69]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لقد كفر الذين - 5-72#Teks ayat|Al-Ma'idah 5:72]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لقد كفر الذين - 5-73#Teks ayat|Al-Ma'idah 5:73]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لعن الذين كفروا - 5-78#Teks ayat|Al-Ma'idah 5:78]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ترى كثيرا منهم - 5-80#Teks ayat|Al-Ma'idah 5:80]]"
 cssclasses:
   - arabic-note
 ---
@@ -6577,6 +6615,362 @@ cssclasses:
   - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
   - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
   - Sumber: [QAC 6:108:3](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A108%3A3%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إن الذين يكفرون - 4-150#Teks ayat|An-Nisa 4:150]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 4:150:2](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A150%3A2%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/والذين آمنوا بالله - 4-152#Teks ayat|An-Nisa 4:152]]
+  - Bentuk ayat: `وَالَّذِينَ`
+  - Makna pada ayat: dan orang-orang yang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – masculine plural relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – masculine plural relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 4:152:1](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A152%3A1%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وقولهم إنا قتلنا - 4-157#Teks ayat|An-Nisa 4:157]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 4:157:18](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A157%3A18%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/فبظلم من الذين - 4-160#Teks ayat|An-Nisa 4:160]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 4:160:3](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A160%3A3%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إن الذين كفروا - 4-167#Teks ayat|An-Nisa 4:167]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 4:167:2](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A167%3A2%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إن الذين كفروا - 4-168#Teks ayat|An-Nisa 4:168]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 4:168:2](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A168%3A2%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/فأما الذين آمنوا - 4-173#Teks ayat|An-Nisa 4:173]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: COND – masculine plural conditional noun ; اسم شرط
+  - Morfologi QAC: `COND – masculine plural conditional noun ; اسم شرط`
+  - Sumber: [QAC 4:173:2](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A173%3A2%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/فأما الذين آمنوا - 4-173#Teks ayat|An-Nisa 4:173]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: COND – masculine plural conditional noun ; اسم شرط
+  - Morfologi QAC: `COND – masculine plural conditional noun ; اسم شرط`
+  - Sumber: [QAC 4:173:12](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A173%3A12%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/فأما الذين آمنوا - 4-175#Teks ayat|An-Nisa 4:175]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: COND – masculine plural conditional noun ; اسم شرط
+  - Morfologi QAC: `COND – masculine plural conditional noun ; اسم شرط`
+  - Sumber: [QAC 4:175:2](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A175%3A2%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-1#Teks ayat|Al-Ma'idah 5:1]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 5:1:2](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A1%3A2%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-2#Teks ayat|Al-Ma'idah 5:2]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 5:2:2](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A2%3A2%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/حرمت عليكم الميتة - 5-3#Teks ayat|Al-Ma'idah 5:3]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 5:3:33](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A3%3A33%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/اليوم أحل لكم - 5-5#Teks ayat|Al-Ma'idah 5:5]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 5:5:6](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A5%3A6%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/اليوم أحل لكم - 5-5#Teks ayat|Al-Ma'idah 5:5]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 5:5:19](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A5%3A19%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-6#Teks ayat|Al-Ma'idah 5:6]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 5:6:2](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A6%3A2%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-8#Teks ayat|Al-Ma'idah 5:8]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 5:8:2](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A8%3A2%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وعد الله الذين - 5-9#Teks ayat|Al-Ma'idah 5:9]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 5:9:3](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A9%3A3%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/والذين كفروا وكذبوا - 5-10#Teks ayat|Al-Ma'idah 5:10]]
+  - Bentuk ayat: `وَالَّذِينَ`
+  - Makna pada ayat: dan orang-orang yang
+  - Fungsi gramatikal: REM – prefixed resumption particle ; REL – masculine plural relative pronoun ; الواو استئنافية ; اسم موصول
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; REL – masculine plural relative pronoun ; الواو استئنافية ; اسم موصول`
+  - Sumber: [QAC 5:10:1](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A10%3A1%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-11#Teks ayat|Al-Ma'idah 5:11]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 5:11:2](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A11%3A2%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/ومن الذين قالوا - 5-14#Teks ayat|Al-Ma'idah 5:14]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 5:14:2](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A14%3A2%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/لقد كفر الذين - 5-17#Teks ayat|Al-Ma'idah 5:17]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 5:17:3](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A17%3A3%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/قال رجلان من - 5-23#Teks ayat|Al-Ma'idah 5:23]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 5:23:4](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A23%3A4%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/إنما جزاء الذين - 5-33#Teks ayat|Al-Ma'idah 5:33]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 5:33:3](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A33%3A3%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/إلا الذين تابوا - 5-34#Teks ayat|Al-Ma'idah 5:34]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 5:34:2](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A34%3A2%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-35#Teks ayat|Al-Ma'idah 5:35]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 5:35:2](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A35%3A2%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/إن الذين كفروا - 5-36#Teks ayat|Al-Ma'idah 5:36]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 5:36:2](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A36%3A2%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الرسول لا - 5-41#Teks ayat|Al-Ma'idah 5:41]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 5:41:5](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A41%3A5%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الرسول لا - 5-41#Teks ayat|Al-Ma'idah 5:41]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 5:41:10](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A41%3A10%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الرسول لا - 5-41#Teks ayat|Al-Ma'idah 5:41]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 5:41:18](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A41%3A18%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الرسول لا - 5-41#Teks ayat|Al-Ma'idah 5:41]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 5:41:52](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A41%3A52%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/إنا أنزلنا التوراة - 5-44#Teks ayat|Al-Ma'idah 5:44]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 5:44:10](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A44%3A10%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/إنا أنزلنا التوراة - 5-44#Teks ayat|Al-Ma'idah 5:44]]
+  - Bentuk ayat: `لِلَّذِينَ`
+  - Makna pada ayat: terhadap orang-orang
+  - Fungsi gramatikal: P – prefixed preposition lām ; REL – masculine plural relative pronoun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `P – prefixed preposition lām ; REL – masculine plural relative pronoun ; جار ومجرور`
+  - Sumber: [QAC 5:44:12](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A44%3A12%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-51#Teks ayat|Al-Ma'idah 5:51]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 5:51:2](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A51%3A2%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/فترى الذين في - 5-52#Teks ayat|Al-Ma'idah 5:52]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 5:52:2](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A52%3A2%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/ويقول الذين آمنوا - 5-53#Teks ayat|Al-Ma'idah 5:53]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 5:53:2](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A53%3A2%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/ويقول الذين آمنوا - 5-53#Teks ayat|Al-Ma'idah 5:53]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 5:53:5](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A53%3A5%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-54#Teks ayat|Al-Ma'idah 5:54]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 5:54:2](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A54%3A2%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/إنما وليكم الله - 5-55#Teks ayat|Al-Ma'idah 5:55]]
+  - Bentuk ayat: `وَالَّذِينَ`
+  - Makna pada ayat: dan orang-orang yang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – masculine plural relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – masculine plural relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 5:55:5](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A55%3A5%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/إنما وليكم الله - 5-55#Teks ayat|Al-Ma'idah 5:55]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 5:55:7](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A55%3A7%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/ومن يتول الله - 5-56#Teks ayat|Al-Ma'idah 5:56]]
+  - Bentuk ayat: `وَالَّذِينَ`
+  - Makna pada ayat: dan orang-orang yang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – masculine plural relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – masculine plural relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 5:56:5](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A56%3A5%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-57#Teks ayat|Al-Ma'idah 5:57]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 5:57:2](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A57%3A2%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-57#Teks ayat|Al-Ma'idah 5:57]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 5:57:6](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A57%3A6%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-57#Teks ayat|Al-Ma'idah 5:57]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 5:57:12](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A57%3A12%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/إن الذين آمنوا - 5-69#Teks ayat|Al-Ma'idah 5:69]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 5:69:2](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A69%3A2%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/إن الذين آمنوا - 5-69#Teks ayat|Al-Ma'idah 5:69]]
+  - Bentuk ayat: `وَالَّذِينَ`
+  - Makna pada ayat: dan orang-orang yang
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; REL – masculine plural relative pronoun ; الواو عاطفة ; اسم موصول
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; REL – masculine plural relative pronoun ; الواو عاطفة ; اسم موصول`
+  - Sumber: [QAC 5:69:4](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A69%3A4%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/لقد كفر الذين - 5-72#Teks ayat|Al-Ma'idah 5:72]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 5:72:3](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A72%3A3%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/لقد كفر الذين - 5-73#Teks ayat|Al-Ma'idah 5:73]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 5:73:3](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A73%3A3%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/لقد كفر الذين - 5-73#Teks ayat|Al-Ma'idah 5:73]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 5:73:21](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A73%3A21%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/لعن الذين كفروا - 5-78#Teks ayat|Al-Ma'idah 5:78]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 5:78:2](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A78%3A2%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/ترى كثيرا منهم - 5-80#Teks ayat|Al-Ma'idah 5:80]]
+  - Bentuk ayat: `الَّذِينَ`
+  - Makna pada ayat: orang-orang yang
+  - Fungsi gramatikal: REL – masculine plural relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – masculine plural relative pronoun ; اسم موصول`
+  - Sumber: [QAC 5:80:5](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A80%3A5%29)
 
 ## Pertanyaan terbuka
 

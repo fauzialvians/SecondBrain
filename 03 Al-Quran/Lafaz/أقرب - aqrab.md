@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/إلا أن يشاء - 18-24#Teks ayat|Al-Kahf 18:24]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ولله غيب السماوات - 16-77#Teks ayat|An-Nahl 16:77]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لتجدن أشد الناس - 5-82#Teks ayat|Al-Ma'idah 5:82]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-8#Teks ayat|Al-Ma'idah 5:8]]"
 cssclasses:
   - arabic-note
 ---
@@ -100,6 +101,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative masculine singular noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 5:82:11](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A82%3A11%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-8#Teks ayat|Al-Ma'idah 5:8]]
+  - Bentuk ayat: `أَقْرَبُ`
+  - Makna pada ayat: lebih dekat
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 5:8:18](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A8%3A18%29)
 
 ## Pertanyaan terbuka
 

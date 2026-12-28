@@ -52,6 +52,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لا يؤاخذكم الله - 5-89#Teks ayat|Al-Ma'idah 5:89]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/فلولا إذ جاءهم - 6-43#Teks ayat|Al-An'am 6:43]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وما على الذين - 6-69#Teks ayat|Al-An'am 6:69]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وقولهم إنا قتلنا - 4-157#Teks ayat|An-Nisa 4:157]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/لكن الراسخون في - 4-162#Teks ayat|An-Nisa 4:162]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/لكن الله يشهد - 4-166#Teks ayat|An-Nisa 4:166]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-6#Teks ayat|Al-Ma'idah 5:6]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وأنزلنا إليك الكتاب - 5-48#Teks ayat|Al-Ma'idah 5:48]]"
 cssclasses:
   - arabic-note
 ---
@@ -452,6 +457,44 @@ cssclasses:
   - Imbuhan: `وَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; AMD – amendment particle ; الواو استئنافية ; حرف استدراك`
   - Sumber: [QAC 6:69:9](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A69%3A9%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وقولهم إنا قتلنا - 4-157#Teks ayat|An-Nisa 4:157]]
+  - Bentuk ayat: `وَلَٰكِن`
+  - Makna pada ayat: akan tetapi
+  - Fungsi gramatikal: SUP – prefixed supplemental particle ; AMD – amendment particle ; الواو زائدة ; حرف استدراك
+  - Imbuhan: `وَ` (segmen QAC SUP)
+  - Morfologi QAC: `SUP – prefixed supplemental particle ; AMD – amendment particle ; الواو زائدة ; حرف استدراك`
+  - Sumber: [QAC 4:157:14](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A157%3A14%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/لكن الراسخون في - 4-162#Teks ayat|An-Nisa 4:162]]
+  - Bentuk ayat: `لَّٰكِنِ`
+  - Makna pada ayat: akan tetapi
+  - Fungsi gramatikal: AMD – amendment particle ; حرف استدراك
+  - Morfologi QAC: `AMD – amendment particle ; حرف استدراك`
+  - Sumber: [QAC 4:162:1](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A162%3A1%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/لكن الله يشهد - 4-166#Teks ayat|An-Nisa 4:166]]
+  - Bentuk ayat: `لَّٰكِنِ`
+  - Makna pada ayat: akan tetapi
+  - Fungsi gramatikal: AMD – amendment particle ; حرف استدراك
+  - Morfologi QAC: `AMD – amendment particle ; حرف استدراك`
+  - Sumber: [QAC 4:166:1](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A166%3A1%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-6#Teks ayat|Al-Ma'idah 5:6]]
+  - Bentuk ayat: `وَلَٰكِن`
+  - Makna pada ayat: akan tetapi
+  - Fungsi gramatikal: REM – prefixed resumption particle ; AMD – amendment particle ; الواو استئنافية ; حرف استدراك
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; AMD – amendment particle ; الواو استئنافية ; حرف استدراك`
+  - Sumber: [QAC 5:6:54](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A6%3A54%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وأنزلنا إليك الكتاب - 5-48#Teks ayat|Al-Ma'idah 5:48]]
+  - Bentuk ayat: `وَلَٰكِن`
+  - Makna pada ayat: akan tetapi
+  - Fungsi gramatikal: REM – prefixed resumption particle ; AMD – amendment particle ; الواو استئنافية ; حرف استدراك
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; AMD – amendment particle ; الواو استئنافية ; حرف استدراك`
+  - Sumber: [QAC 5:48:36](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A48%3A36%29)
 
 ## Pertanyaan terbuka
 

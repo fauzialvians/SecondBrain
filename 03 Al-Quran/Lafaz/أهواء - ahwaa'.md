@@ -17,6 +17,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وما لكم ألا - 6-119#Teks ayat|Al-An'am 6:119]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قل هلم شهداءكم - 6-150#Teks ayat|Al-An'am 6:150]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قل إني نهيت - 6-56#Teks ayat|Al-An'am 6:56]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وأنزلنا إليك الكتاب - 5-48#Teks ayat|Al-Ma'idah 5:48]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وأن احكم بينهم - 5-49#Teks ayat|Al-Ma'idah 5:49]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قل يا أهل الكتاب - 5-77#Teks ayat|Al-Ma'idah 5:77]]"
 cssclasses:
   - arabic-note
 ---
@@ -148,6 +151,31 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 6:56:14](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A56%3A14%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وأنزلنا إليك الكتاب - 5-48#Teks ayat|Al-Ma'idah 5:48]]
+  - Bentuk ayat: `أَهْوَاءَهُمْ`
+  - Makna pada ayat: hawa nafsu mereka
+  - Fungsi gramatikal: N – accusative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 5:48:20](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A48%3A20%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وأن احكم بينهم - 5-49#Teks ayat|Al-Ma'idah 5:49]]
+  - Bentuk ayat: `أَهْوَاءَهُمْ`
+  - Makna pada ayat: hawa nafsu mereka
+  - Fungsi gramatikal: N – accusative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine plural noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم منصوب و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 5:49:9](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A49%3A9%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/قل يا أهل الكتاب - 5-77#Teks ayat|Al-Ma'idah 5:77]]
+  - Bentuk ayat: `أَهْوَاءَ`
+  - Makna pada ayat: hawa nafsu
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 5:77:12](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A77%3A12%29)
 
 ## Pertanyaan terbuka
 

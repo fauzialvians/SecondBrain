@@ -156,6 +156,12 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قل أرأيتكم إن - 6-47#Teks ayat|Al-An'am 6:47]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قل هو القادر - 6-65#Teks ayat|Al-An'am 6:65]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ومن أظلم ممن - 6-93#Teks ayat|Al-An'am 6:93]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إن تبدوا خيرا - 4-149#Teks ayat|An-Nisa 4:149]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-6#Teks ayat|Al-Ma'idah 5:6]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/من أجل ذلك - 5-32#Teks ayat|Al-Ma'idah 5:32]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إنما جزاء الذين - 5-33#Teks ayat|Al-Ma'idah 5:33]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/سماعون للكذب أكالون - 5-42#Teks ayat|Al-Ma'idah 5:42]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/فترى الذين في - 5-52#Teks ayat|Al-Ma'idah 5:52]]"
 cssclasses:
   - arabic-note
 ---
@@ -1554,6 +1560,83 @@ cssclasses:
   - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
   - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
   - Sumber: [QAC 6:93:8](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A93%3A8%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إن تبدوا خيرا - 4-149#Teks ayat|An-Nisa 4:149]]
+  - Bentuk ayat: `أَوْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 4:149:4](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A149%3A4%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إن تبدوا خيرا - 4-149#Teks ayat|An-Nisa 4:149]]
+  - Bentuk ayat: `أَوْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 4:149:6](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A149%3A6%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-6#Teks ayat|Al-Ma'idah 5:6]]
+  - Bentuk ayat: `أَوْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 5:6:25](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A6%3A25%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-6#Teks ayat|Al-Ma'idah 5:6]]
+  - Bentuk ayat: `أَوْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 5:6:28](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A6%3A28%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-6#Teks ayat|Al-Ma'idah 5:6]]
+  - Bentuk ayat: `أَوْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 5:6:34](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A6%3A34%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/من أجل ذلك - 5-32#Teks ayat|Al-Ma'idah 5:32]]
+  - Bentuk ayat: `أَوْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 5:32:14](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A32%3A14%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/إنما جزاء الذين - 5-33#Teks ayat|Al-Ma'idah 5:33]]
+  - Bentuk ayat: `أَوْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 5:33:13](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A33%3A13%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/إنما جزاء الذين - 5-33#Teks ayat|Al-Ma'idah 5:33]]
+  - Bentuk ayat: `أَوْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 5:33:15](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A33%3A15%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/إنما جزاء الذين - 5-33#Teks ayat|Al-Ma'idah 5:33]]
+  - Bentuk ayat: `أَوْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 5:33:21](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A33%3A21%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/سماعون للكذب أكالون - 5-42#Teks ayat|Al-Ma'idah 5:42]]
+  - Bentuk ayat: `أَوْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 5:42:9](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A42%3A9%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/فترى الذين في - 5-52#Teks ayat|Al-Ma'idah 5:52]]
+  - Bentuk ayat: `أَوْ`
+  - Makna pada ayat: atau
+  - Fungsi gramatikal: CONJ – coordinating conjunction ; حرف عطف
+  - Morfologi QAC: `CONJ – coordinating conjunction ; حرف عطف`
+  - Sumber: [QAC 5:52:18](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A52%3A18%29)
 
 ## Pertanyaan terbuka
 

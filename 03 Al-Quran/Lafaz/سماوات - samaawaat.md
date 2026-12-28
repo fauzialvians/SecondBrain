@@ -168,6 +168,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وكذلك نري إبراهيم - 6-75#Teks ayat|Al-An'am 6:75]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/إني وجهت وجهي - 6-79#Teks ayat|Al-An'am 6:79]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/بديع السماوات والأرض - 6-101#Teks ayat|Al-An'am 6:101]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الناس قد - 4-170#Teks ayat|An-Nisa 4:170]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أهل الكتاب لا - 4-171#Teks ayat|An-Nisa 4:171]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لقد كفر الذين - 5-17#Teks ayat|Al-Ma'idah 5:17]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وقالت اليهود والنصارى - 5-18#Teks ayat|Al-Ma'idah 5:18]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ألم تعلم أن - 5-40#Teks ayat|Al-Ma'idah 5:40]]"
 cssclasses:
   - arabic-note
 ---
@@ -1499,6 +1504,46 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
   - Sumber: [QAC 6:101:2](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A101%3A2%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الناس قد - 4-170#Teks ayat|An-Nisa 4:170]]
+  - Bentuk ayat: `السَّمَاوَاتِ`
+  - Makna pada ayat: langit(jamak)
+  - Fungsi gramatikal: N – genitive feminine plural noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
+  - Sumber: [QAC 4:170:18](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A170%3A18%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أهل الكتاب لا - 4-171#Teks ayat|An-Nisa 4:171]]
+  - Bentuk ayat: `السَّمَاوَاتِ`
+  - Makna pada ayat: langit(jamak)
+  - Fungsi gramatikal: N – genitive feminine plural noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
+  - Sumber: [QAC 4:171:47](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A171%3A47%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/لقد كفر الذين - 5-17#Teks ayat|Al-Ma'idah 5:17]]
+  - Bentuk ayat: `السَّمَاوَاتِ`
+  - Makna pada ayat: langit(jamak)
+  - Fungsi gramatikal: N – genitive feminine plural noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
+  - Sumber: [QAC 5:17:31](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A17%3A31%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وقالت اليهود والنصارى - 5-18#Teks ayat|Al-Ma'idah 5:18]]
+  - Bentuk ayat: `السَّمَاوَاتِ`
+  - Makna pada ayat: langit(jamak)
+  - Fungsi gramatikal: N – genitive feminine plural noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
+  - Sumber: [QAC 5:18:25](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A18%3A25%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/ألم تعلم أن - 5-40#Teks ayat|Al-Ma'idah 5:40]]
+  - Bentuk ayat: `السَّمَاوَاتِ`
+  - Makna pada ayat: langit(jamak)
+  - Fungsi gramatikal: N – genitive feminine plural noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine plural noun ; اسم مجرور`
+  - Sumber: [QAC 5:40:7](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A40%3A7%29)
 
 ## Pertanyaan terbuka
 

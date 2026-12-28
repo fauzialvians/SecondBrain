@@ -6,6 +6,8 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "dihalalkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ذلك ومن يعظم - 22-30#Teks ayat|Al-Hajj 22:30]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/فبظلم من الذين - 4-160#Teks ayat|An-Nisa 4:160]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-1#Teks ayat|Al-Ma'idah 5:1]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +42,20 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person feminine singular (form IV) passive perfect verb ; الواو عاطفة ; فعل ماض مبني للمجهول`
   - Sumber: [QAC 22:30:11](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A30%3A11%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/فبظلم من الذين - 4-160#Teks ayat|An-Nisa 4:160]]
+  - Bentuk ayat: `أُحِلَّتْ`
+  - Makna pada ayat: dibolehkan/dihalalkan
+  - Fungsi gramatikal: V – 3rd person feminine singular (form IV) passive perfect verb ; فعل ماض مبني للمجهول
+  - Morfologi QAC: `V – 3rd person feminine singular (form IV) passive perfect verb ; فعل ماض مبني للمجهول`
+  - Sumber: [QAC 4:160:8](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A160%3A8%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-1#Teks ayat|Al-Ma'idah 5:1]]
+  - Bentuk ayat: `أُحِلَّتْ`
+  - Makna pada ayat: dihalalkan
+  - Fungsi gramatikal: V – 3rd person feminine singular (form IV) passive perfect verb ; فعل ماض مبني للمجهول
+  - Morfologi QAC: `V – 3rd person feminine singular (form IV) passive perfect verb ; فعل ماض مبني للمجهول`
+  - Sumber: [QAC 5:1:6](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A1%3A6%29)
 
 ## Pertanyaan terbuka
 

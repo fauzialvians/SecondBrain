@@ -20,6 +20,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإذ قيل لهم - 7-161#Teks ayat|Al-A'raf 7:161]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال ادخلوا في - 7-38#Teks ayat|Al-A'raf 7:38]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/أهؤلاء الذين أقسمتم - 7-49#Teks ayat|Al-A'raf 7:49]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ورفعنا فوقهم الطور - 4-154#Teks ayat|An-Nisa 4:154]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا قوم ادخلوا الأرض - 5-21#Teks ayat|Al-Ma'idah 5:21]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قال رجلان من - 5-23#Teks ayat|Al-Ma'idah 5:23]]"
 cssclasses:
   - arabic-note
 ---
@@ -169,6 +172,30 @@ cssclasses:
   - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 7:49:8](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A49%3A8%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ورفعنا فوقهم الطور - 4-154#Teks ayat|An-Nisa 4:154]]
+  - Bentuk ayat: `ادْخُلُوا`
+  - Makna pada ayat: masuklah
+  - Fungsi gramatikal: V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 4:154:7](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A154%3A7%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا قوم ادخلوا الأرض - 5-21#Teks ayat|Al-Ma'idah 5:21]]
+  - Bentuk ayat: `ادْخُلُوا`
+  - Makna pada ayat: masuklah
+  - Fungsi gramatikal: V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 5:21:2](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A21%3A2%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/قال رجلان من - 5-23#Teks ayat|Al-Ma'idah 5:23]]
+  - Bentuk ayat: `ادْخُلُوا`
+  - Makna pada ayat: masuklah
+  - Fungsi gramatikal: V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 5:23:9](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A23%3A9%29)
 
 ## Pertanyaan terbuka
 

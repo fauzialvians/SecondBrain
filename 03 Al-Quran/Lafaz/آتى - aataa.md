@@ -24,6 +24,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/فلما آتاهم من - 9-76#Teks ayat|At-Tawbah 9:76]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فلما آتاهما صالحا - 7-190#Teks ayat|Al-A'raf 7:190]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي جعلكم - 6-165#Teks ayat|Al-An'am 6:165]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذ قال موسى - 5-20#Teks ayat|Al-Ma'idah 5:20]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وأنزلنا إليك الكتاب - 5-48#Teks ayat|Al-Ma'idah 5:48]]"
 cssclasses:
   - arabic-note
 ---
@@ -248,6 +250,24 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 6:165:14](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A165%3A14%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذ قال موسى - 5-20#Teks ayat|Al-Ma'idah 5:20]]
+  - Bentuk ayat: `وَآتَاكُم`
+  - Makna pada ayat: dan Dia memberikan kamu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form IV) perfect verb ; PRON – 2nd person masculine plural object pronoun ; الواو عاطفة ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `كُم` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular (form IV) perfect verb ; PRON – 2nd person masculine plural object pronoun ; الواو عاطفة ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 5:20:16](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A20%3A16%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وأنزلنا إليك الكتاب - 5-48#Teks ayat|Al-Ma'idah 5:48]]
+  - Bentuk ayat: `آتَاكُمْ ۖ`
+  - Makna pada ayat: Dia berikan kepadamu
+  - Fungsi gramatikal: V – 3rd person masculine singular (form IV) perfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular (form IV) perfect verb ; PRON – 2nd person masculine plural object pronoun ; فعل ماض والكاف ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 5:48:40](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A48%3A40%29)
 
 ## Pertanyaan terbuka
 

@@ -61,6 +61,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وبينهما حجاب وعلى - 7-46#Teks ayat|Al-A'raf 7:46]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/أهؤلاء الذين أقسمتم - 7-49#Teks ayat|Al-A'raf 7:49]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ونادى أصحاب النار - 7-50#Teks ayat|Al-A'raf 7:50]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لقد كفر الذين - 5-72#Teks ayat|Al-Ma'idah 5:72]]"
 cssclasses:
   - arabic-note
 ---
@@ -545,6 +546,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `PN – genitive feminine proper noun → Paradise ; اسم علم مجرور`
   - Sumber: [QAC 7:50:5](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A50%3A5%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/لقد كفر الذين - 5-72#Teks ayat|Al-Ma'idah 5:72]]
+  - Bentuk ayat: `الْجَنَّةَ`
+  - Makna pada ayat: surga
+  - Fungsi gramatikal: PN – accusative feminine proper noun → Paradise ; اسم علم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `PN – accusative feminine proper noun → Paradise ; اسم علم منصوب`
+  - Sumber: [QAC 5:72:27](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A72%3A27%29)
 
 ## Pertanyaan terbuka
 

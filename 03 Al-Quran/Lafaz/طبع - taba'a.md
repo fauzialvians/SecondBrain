@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/047 Muhammad/ومنهم من يستمع - 47-16#Teks ayat|Muhammad 47:16]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/أولئك الذين طبع - 16-108#Teks ayat|An-Nahl 16:108]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/إنما السبيل على - 9-93#Teks ayat|At-Tawbah 9:93]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/فبما نقضهم ميثاقهم - 4-155#Teks ayat|An-Nisa 4:155]]"
 cssclasses:
   - arabic-note
 ---
@@ -56,6 +57,13 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
   - Sumber: [QAC 9:93:13](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A93%3A13%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/فبما نقضهم ميثاقهم - 4-155#Teks ayat|An-Nisa 4:155]]
+  - Bentuk ayat: `طَبَعَ`
+  - Makna pada ayat: telah mengunci mati
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 4:155:15](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A155%3A15%29)
 
 ## Pertanyaan terbuka
 

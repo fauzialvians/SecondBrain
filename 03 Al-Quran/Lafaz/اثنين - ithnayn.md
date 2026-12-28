@@ -15,6 +15,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ثمانية أزواج من - 6-143#Teks ayat|Al-An'am 6:143]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ومن الإبل اثنين - 6-144#Teks ayat|Al-An'am 6:144]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-106#Teks ayat|Al-Ma'idah 5:106]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ولقد أخذ الله - 5-12#Teks ayat|Al-Ma'idah 5:12]]"
 cssclasses:
   - arabic-note
 ---
@@ -125,6 +126,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine dual noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine dual noun ; اسم مرفوع`
   - Sumber: [QAC 5:106:12](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A106%3A12%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/ولقد أخذ الله - 5-12#Teks ayat|Al-Ma'idah 5:12]]
+  - Bentuk ayat: `اثْنَيْ`
+  - Makna pada ayat: dua
+  - Fungsi gramatikal: N – accusative masculine dual noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine dual noun ; اسم منصوب`
+  - Sumber: [QAC 5:12:9](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A12%3A9%29)
 
 ## Pertanyaan terbuka
 

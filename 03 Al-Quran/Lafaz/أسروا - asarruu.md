@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/فتنازعوا أمرهم بينهم - 20-62#Teks ayat|Taha 20:62]]"
   - "[[03 Al-Quran/Ayat/012 Yusuf/وجاءت سيارة فأرسلوا - 12-19#Teks ayat|Yusuf 12:19]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/ولو أن لكل - 10-54#Teks ayat|Yunus 10:54]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/فترى الذين في - 5-52#Teks ayat|Al-Ma'idah 5:52]]"
 cssclasses:
   - arabic-note
 ---
@@ -77,6 +78,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 10:54:11](https://corpus.quran.com/wordmorphology.jsp?location=%2810%3A54%3A11%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/فترى الذين في - 5-52#Teks ayat|Al-Ma'idah 5:52]]
+  - Bentuk ayat: `أَسَرُّوا`
+  - Makna pada ayat: rahasiakan
+  - Fungsi gramatikal: V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural (form IV) perfect verb ; PRON – subject pronoun ; فعل ماض والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 5:52:25](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A52%3A25%29)
 
 ## Pertanyaan terbuka
 

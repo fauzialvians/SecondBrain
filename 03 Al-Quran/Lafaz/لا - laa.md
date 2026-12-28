@@ -206,6 +206,20 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ولا تطرد الذين - 6-52#Teks ayat|Al-An'am 6:52]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وإذا رأيت الذين - 6-68#Teks ayat|Al-An'am 6:68]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ولا تسبوا الذين - 6-108#Teks ayat|Al-An'am 6:108]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ورفعنا فوقهم الطور - 4-154#Teks ayat|An-Nisa 4:154]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أهل الكتاب لا - 4-171#Teks ayat|An-Nisa 4:171]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-2#Teks ayat|Al-Ma'idah 5:2]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/حرمت عليكم الميتة - 5-3#Teks ayat|Al-Ma'idah 5:3]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-8#Teks ayat|Al-Ma'idah 5:8]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا قوم ادخلوا الأرض - 5-21#Teks ayat|Al-Ma'idah 5:21]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الرسول لا - 5-41#Teks ayat|Al-Ma'idah 5:41]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إنا أنزلنا التوراة - 5-44#Teks ayat|Al-Ma'idah 5:44]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وأنزلنا إليك الكتاب - 5-48#Teks ayat|Al-Ma'idah 5:48]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وأن احكم بينهم - 5-49#Teks ayat|Al-Ma'idah 5:49]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-51#Teks ayat|Al-Ma'idah 5:51]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-57#Teks ayat|Al-Ma'idah 5:57]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قل يا أهل الكتاب - 5-68#Teks ayat|Al-Ma'idah 5:68]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قل يا أهل الكتاب - 5-77#Teks ayat|Al-Ma'idah 5:77]]"
 cssclasses:
   - arabic-note
 ---
@@ -1963,6 +1977,159 @@ cssclasses:
   - Imbuhan: `وَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; PRO – prohibition particle ; الواو استئنافية ; حرف نهي`
   - Sumber: [QAC 6:108:1](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A108%3A1%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ورفعنا فوقهم الطور - 4-154#Teks ayat|An-Nisa 4:154]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: jangan
+  - Fungsi gramatikal: PRO – prohibition particle ; حرف نهي
+  - Morfologi QAC: `PRO – prohibition particle ; حرف نهي`
+  - Sumber: [QAC 4:154:12](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A154%3A12%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أهل الكتاب لا - 4-171#Teks ayat|An-Nisa 4:171]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: jangan
+  - Fungsi gramatikal: PRO – prohibition particle ; حرف نهي
+  - Morfologi QAC: `PRO – prohibition particle ; حرف نهي`
+  - Sumber: [QAC 4:171:3](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A171%3A3%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أهل الكتاب لا - 4-171#Teks ayat|An-Nisa 4:171]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan jangan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRO – prohibition particle ; الواو عاطفة ; حرف نهي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRO – prohibition particle ; الواو عاطفة ; حرف نهي`
+  - Sumber: [QAC 4:171:7](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A171%3A7%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أهل الكتاب لا - 4-171#Teks ayat|An-Nisa 4:171]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan jangan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRO – prohibition particle ; الواو عاطفة ; حرف نهي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRO – prohibition particle ; الواو عاطفة ; حرف نهي`
+  - Sumber: [QAC 4:171:29](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A171%3A29%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-2#Teks ayat|Al-Ma'idah 5:2]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: jangan
+  - Fungsi gramatikal: PRO – prohibition particle ; حرف نهي
+  - Morfologi QAC: `PRO – prohibition particle ; حرف نهي`
+  - Sumber: [QAC 5:2:4](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A2%3A4%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-2#Teks ayat|Al-Ma'idah 5:2]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan jangan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRO – prohibition particle ; الواو عاطفة ; حرف نهي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRO – prohibition particle ; الواو عاطفة ; حرف نهي`
+  - Sumber: [QAC 5:2:27](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A2%3A27%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-2#Teks ayat|Al-Ma'idah 5:2]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan jangan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRO – prohibition particle ; الواو عاطفة ; حرف نهي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRO – prohibition particle ; الواو عاطفة ; حرف نهي`
+  - Sumber: [QAC 5:2:42](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A2%3A42%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/حرمت عليكم الميتة - 5-3#Teks ayat|Al-Ma'idah 5:3]]
+  - Bentuk ayat: `فَلَا`
+  - Makna pada ayat: maka janganlah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; PRO – prohibition particle ; الفاء استئنافية ; حرف نهي
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; PRO – prohibition particle ; الفاء استئنافية ; حرف نهي`
+  - Sumber: [QAC 5:3:37](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A3%3A37%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-8#Teks ayat|Al-Ma'idah 5:8]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan jangan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRO – prohibition particle ; الواو عاطفة ; حرف نهي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRO – prohibition particle ; الواو عاطفة ; حرف نهي`
+  - Sumber: [QAC 5:8:9](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A8%3A9%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا قوم ادخلوا الأرض - 5-21#Teks ayat|Al-Ma'idah 5:21]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan jangan
+  - Fungsi gramatikal: REM – prefixed resumption particle ; PRO – prohibition particle ; الواو استئنافية ; حرف نهي
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; PRO – prohibition particle ; الواو استئنافية ; حرف نهي`
+  - Sumber: [QAC 5:21:9](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A21%3A9%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الرسول لا - 5-41#Teks ayat|Al-Ma'idah 5:41]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: janganlah
+  - Fungsi gramatikal: PRO – prohibition particle ; حرف نهي
+  - Morfologi QAC: `PRO – prohibition particle ; حرف نهي`
+  - Sumber: [QAC 5:41:3](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A41%3A3%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/إنا أنزلنا التوراة - 5-44#Teks ayat|Al-Ma'idah 5:44]]
+  - Bentuk ayat: `فَلَا`
+  - Makna pada ayat: maka jangan
+  - Fungsi gramatikal: REM – prefixed resumption particle ; PRO – prohibition particle ; الفاء استئنافية ; حرف نهي
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; PRO – prohibition particle ; الفاء استئنافية ; حرف نهي`
+  - Sumber: [QAC 5:44:24](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A44%3A24%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/إنا أنزلنا التوراة - 5-44#Teks ayat|Al-Ma'idah 5:44]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan jangan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRO – prohibition particle ; الواو عاطفة ; حرف نهي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRO – prohibition particle ; الواو عاطفة ; حرف نهي`
+  - Sumber: [QAC 5:44:28](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A44%3A28%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وأنزلنا إليك الكتاب - 5-48#Teks ayat|Al-Ma'idah 5:48]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan janganlah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; PRO – prohibition particle ; الواو استئنافية ; حرف نهي
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; PRO – prohibition particle ; الواو استئنافية ; حرف نهي`
+  - Sumber: [QAC 5:48:18](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A48%3A18%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وأن احكم بينهم - 5-49#Teks ayat|Al-Ma'idah 5:49]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan jangan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRO – prohibition particle ; الواو عاطفة ; حرف نهي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRO – prohibition particle ; الواو عاطفة ; حرف نهي`
+  - Sumber: [QAC 5:49:7](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A49%3A7%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-51#Teks ayat|Al-Ma'idah 5:51]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: jangan
+  - Fungsi gramatikal: PRO – prohibition particle ; حرف نهي
+  - Morfologi QAC: `PRO – prohibition particle ; حرف نهي`
+  - Sumber: [QAC 5:51:4](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A51%3A4%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-57#Teks ayat|Al-Ma'idah 5:57]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: jangan
+  - Fungsi gramatikal: PRO – prohibition particle ; حرف نهي
+  - Morfologi QAC: `PRO – prohibition particle ; حرف نهي`
+  - Sumber: [QAC 5:57:4](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A57%3A4%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/قل يا أهل الكتاب - 5-68#Teks ayat|Al-Ma'idah 5:68]]
+  - Bentuk ayat: `فَلَا`
+  - Makna pada ayat: maka janganlah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; PRO – prohibition particle ; الفاء استئنافية ; حرف نهي
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; PRO – prohibition particle ; الفاء استئنافية ; حرف نهي`
+  - Sumber: [QAC 5:68:26](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A68%3A26%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/قل يا أهل الكتاب - 5-77#Teks ayat|Al-Ma'idah 5:77]]
+  - Bentuk ayat: `لَا`
+  - Makna pada ayat: janganlah
+  - Fungsi gramatikal: PRO – prohibition particle ; حرف نهي
+  - Morfologi QAC: `PRO – prohibition particle ; حرف نهي`
+  - Sumber: [QAC 5:77:4](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A77%3A4%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/قل يا أهل الكتاب - 5-77#Teks ayat|Al-Ma'idah 5:77]]
+  - Bentuk ayat: `وَلَا`
+  - Makna pada ayat: dan janganlah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; PRO – prohibition particle ; الواو عاطفة ; حرف نهي
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; PRO – prohibition particle ; الواو عاطفة ; حرف نهي`
+  - Sumber: [QAC 5:77:10](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A77%3A10%29)
 
 ## Pertanyaan terbuka
 

@@ -21,6 +21,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/وإني لغفار لمن - 20-82#Teks ayat|Taha 20:82]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/من عمل صالحا - 16-97#Teks ayat|An-Nahl 16:97]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وإذا جاءك الذين - 6-54#Teks ayat|Al-An'am 6:54]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إن الذين آمنوا - 5-69#Teks ayat|Al-Ma'idah 5:69]]"
 cssclasses:
   - arabic-note
 ---
@@ -175,6 +176,14 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 6:54:16](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A54%3A16%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/إن الذين آمنوا - 5-69#Teks ayat|Al-Ma'idah 5:69]]
+  - Bentuk ayat: `وَعَمِلَ`
+  - Makna pada ayat: dan beramal
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular perfect verb ; الواو عاطفة ; فعل ماض`
+  - Sumber: [QAC 5:69:13](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A69%3A13%29)
 
 ## Pertanyaan terbuka
 

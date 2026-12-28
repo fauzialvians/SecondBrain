@@ -106,6 +106,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وذر الذين اتخذوا - 6-70#Teks ayat|Al-An'am 6:70]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي أنشأكم - 6-98#Teks ayat|Al-An'am 6:98]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قد جاءكم بصائر - 6-104#Teks ayat|Al-An'am 6:104]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قال رب إني - 5-25#Teks ayat|Al-Ma'idah 5:25]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/فطوعت له نفسه - 5-30#Teks ayat|Al-Ma'idah 5:30]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/من أجل ذلك - 5-32#Teks ayat|Al-Ma'idah 5:32]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وكتبنا عليهم فيها - 5-45#Teks ayat|Al-Ma'idah 5:45]]"
 cssclasses:
   - arabic-note
 ---
@@ -1061,6 +1065,56 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `RSLT – prefixed result particle ; P – prefixed preposition lām ; N – genitive feminine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; الفاء واقعة في جواب الشرط ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 6:104:8](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A104%3A8%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/قال رب إني - 5-25#Teks ayat|Al-Ma'idah 5:25]]
+  - Bentuk ayat: `نَفْسِي`
+  - Makna pada ayat: diriku
+  - Fungsi gramatikal: N – accusative feminine singular noun ; PRON – 1st person singular possessive pronoun ; اسم منصوب والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative feminine singular noun ; PRON – 1st person singular possessive pronoun ; اسم منصوب والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 5:25:7](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A25%3A7%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/فطوعت له نفسه - 5-30#Teks ayat|Al-Ma'idah 5:30]]
+  - Bentuk ayat: `نَفْسُهُ`
+  - Makna pada ayat: hawa nafsunya
+  - Fungsi gramatikal: N – nominative feminine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – nominative feminine singular noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم مرفوع والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 5:30:3](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A30%3A3%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/من أجل ذلك - 5-32#Teks ayat|Al-Ma'idah 5:32]]
+  - Bentuk ayat: `نَفْسًا`
+  - Makna pada ayat: seorang
+  - Fungsi gramatikal: N – accusative feminine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 5:32:11](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A32%3A11%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/من أجل ذلك - 5-32#Teks ayat|Al-Ma'idah 5:32]]
+  - Bentuk ayat: `نَفْسٍ`
+  - Makna pada ayat: seseorang
+  - Fungsi gramatikal: N – genitive feminine singular indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive feminine singular indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 5:32:13](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A32%3A13%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وكتبنا عليهم فيها - 5-45#Teks ayat|Al-Ma'idah 5:45]]
+  - Bentuk ayat: `النَّفْسَ`
+  - Makna pada ayat: jiwa
+  - Fungsi gramatikal: N – accusative feminine singular noun ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine singular noun ; اسم منصوب`
+  - Sumber: [QAC 5:45:5](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A45%3A5%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وكتبنا عليهم فيها - 5-45#Teks ayat|Al-Ma'idah 5:45]]
+  - Bentuk ayat: `بِالنَّفْسِ`
+  - Makna pada ayat: dengan jiwa
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive feminine singular noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `ال` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive feminine singular noun ; جار ومجرور`
+  - Sumber: [QAC 5:45:6](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A45%3A6%29)
 
 ## Pertanyaan terbuka
 

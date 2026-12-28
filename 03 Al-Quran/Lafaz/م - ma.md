@@ -16,6 +16,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/قال أبشرتموني على - 15-54#Teks ayat|Al-Hijr 15:54]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/عفا الله عنك - 9-43#Teks ayat|At-Tawbah 9:43]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإذ قالت أمة - 7-164#Teks ayat|Al-A'raf 7:164]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وقالت اليهود والنصارى - 5-18#Teks ayat|Al-Ma'idah 5:18]]"
 cssclasses:
   - arabic-note
 ---
@@ -131,6 +132,14 @@ cssclasses:
   - Imbuhan: `لِ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition lām ; INTG – interrogative noun ; جار ومجرور`
   - Sumber: [QAC 7:164:5](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A164%3A5%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وقالت اليهود والنصارى - 5-18#Teks ayat|Al-Ma'idah 5:18]]
+  - Bentuk ayat: `فَلِمَ`
+  - Makna pada ayat: maka mengapa
+  - Fungsi gramatikal: REM – prefixed resumption particle ; P – prefixed preposition lām ; INTG – interrogative noun ; الفاء استئنافية ; جار ومجرور
+  - Imbuhan: `فَ` (segmen QAC REM), `لِ` (huruf jar prefiks)
+  - Morfologi QAC: `REM – prefixed resumption particle ; P – prefixed preposition lām ; INTG – interrogative noun ; الفاء استئنافية ; جار ومجرور`
+  - Sumber: [QAC 5:18:9](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A18%3A9%29)
 
 ## Pertanyaan terbuka
 

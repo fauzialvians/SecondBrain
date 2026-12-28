@@ -23,6 +23,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قل من ينجيكم - 6-63#Teks ayat|Al-An'am 6:63]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وما قدروا الله - 6-91#Teks ayat|Al-An'am 6:91]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ومن أظلم ممن - 6-93#Teks ayat|Al-An'am 6:93]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لقد كفر الذين - 5-17#Teks ayat|Al-Ma'idah 5:17]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/أفحكم الجاهلية يبغون - 5-50#Teks ayat|Al-Ma'idah 5:50]]"
 cssclasses:
   - arabic-note
 ---
@@ -185,6 +187,22 @@ cssclasses:
   - Imbuhan: `وَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; INTG – interrogative noun ; الواو استئنافية ; اسم استفهام`
   - Sumber: [QAC 6:93:1](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A93%3A1%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/لقد كفر الذين - 5-17#Teks ayat|Al-Ma'idah 5:17]]
+  - Bentuk ayat: `فَمَن`
+  - Makna pada ayat: maka siapakah
+  - Fungsi gramatikal: SUP – prefixed supplemental particle ; INTG – interrogative noun ; الفاء زائدة ; اسم استفهام
+  - Imbuhan: `فَ` (segmen QAC SUP)
+  - Morfologi QAC: `SUP – prefixed supplemental particle ; INTG – interrogative noun ; الفاء زائدة ; اسم استفهام`
+  - Sumber: [QAC 5:17:12](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A17%3A12%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/أفحكم الجاهلية يبغون - 5-50#Teks ayat|Al-Ma'idah 5:50]]
+  - Bentuk ayat: `وَمَنْ`
+  - Makna pada ayat: dan siapakah
+  - Fungsi gramatikal: REM – prefixed resumption particle ; INTG – interrogative noun ; الواو استئنافية ; اسم استفهام
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; INTG – interrogative noun ; الواو استئنافية ; اسم استفهام`
+  - Sumber: [QAC 5:50:4](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A50%3A4%29)
 
 ## Pertanyaan terbuka
 

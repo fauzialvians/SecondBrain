@@ -7,6 +7,7 @@ meaning: "wanita-wanita yang baik"
 occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/والذين يرمون المحصنات - 24-4#Teks ayat|An-Nur 24:4]]"
   - "[[03 Al-Quran/Ayat/024 An-Nur/إن الذين يرمون - 24-23#Teks ayat|An-Nur 24:23]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/اليوم أحل لكم - 5-5#Teks ayat|Al-Ma'idah 5:5]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative feminine plural (form IV) passive participle ; اسم منصوب`
   - Sumber: [QAC 24:23:4](https://corpus.quran.com/wordmorphology.jsp?location=%2824%3A23%3A4%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/اليوم أحل لكم - 5-5#Teks ayat|Al-Ma'idah 5:5]]
+  - Bentuk ayat: `وَالْمُحْصَنَاتُ`
+  - Makna pada ayat: dan wanita-wanita yang menjaga kehormatan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative feminine plural (form IV) passive participle ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative feminine plural (form IV) passive participle ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 5:5:14](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A5%3A14%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/اليوم أحل لكم - 5-5#Teks ayat|Al-Ma'idah 5:5]]
+  - Bentuk ayat: `وَالْمُحْصَنَاتُ`
+  - Makna pada ayat: dan wanita-wanita yang menjaga kehormatan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative feminine plural (form IV) passive participle ; الواو عاطفة ; اسم مرفوع
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative feminine plural (form IV) passive participle ; الواو عاطفة ; اسم مرفوع`
+  - Sumber: [QAC 5:5:17](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A5%3A17%29)
 
 ## Pertanyaan terbuka
 

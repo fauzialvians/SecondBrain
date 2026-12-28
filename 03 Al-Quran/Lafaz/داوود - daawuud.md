@@ -18,6 +18,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/ففهمناها سليمان وكلا - 21-79#Teks ayat|Al-Anbiya 21:79]]"
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وربك أعلم بمن - 17-55#Teks ayat|Al-Isra 17:55]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ووهبنا له إسحاق - 6-84#Teks ayat|Al-An'am 6:84]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إنا أوحينا إليك - 4-163#Teks ayat|An-Nisa 4:163]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لعن الذين كفروا - 5-78#Teks ayat|Al-Ma'idah 5:78]]"
 cssclasses:
   - arabic-note
 ---
@@ -138,6 +140,20 @@ cssclasses:
   - Fungsi gramatikal: PN – accusative proper noun → David ; اسم علم منصوب
   - Morfologi QAC: `PN – accusative proper noun → David ; اسم علم منصوب`
   - Sumber: [QAC 6:84:13](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A84%3A13%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إنا أوحينا إليك - 4-163#Teks ayat|An-Nisa 4:163]]
+  - Bentuk ayat: `دَاوُودَ`
+  - Makna pada ayat: Daud
+  - Fungsi gramatikal: PN – accusative proper noun → David ; اسم علم منصوب
+  - Morfologi QAC: `PN – accusative proper noun → David ; اسم علم منصوب`
+  - Sumber: [QAC 4:163:24](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A163%3A24%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/لعن الذين كفروا - 5-78#Teks ayat|Al-Ma'idah 5:78]]
+  - Bentuk ayat: `دَاوُودَ`
+  - Makna pada ayat: Daud
+  - Fungsi gramatikal: PN – genitive proper noun → David ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف
+  - Morfologi QAC: `PN – genitive proper noun → David ; اسم علم مجرور بالفتحة بدلاً من الكسرة لأنه ممنوع من الصرف`
+  - Sumber: [QAC 5:78:9](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A78%3A9%29)
 
 ## Pertanyaan terbuka
 

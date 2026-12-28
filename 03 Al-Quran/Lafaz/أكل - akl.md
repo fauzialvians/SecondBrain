@@ -6,6 +6,9 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "dengan makan"
 occurrences:
   - "[[03 Al-Quran/Ayat/089 Al-Fajr/وتأكلون التراث أكلا - 89-19#Teks ayat|Al-Fajr 89:19]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وأخذهم الربا وقد - 4-161#Teks ayat|An-Nisa 4:161]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وترى كثيرا منهم - 5-62#Teks ayat|Al-Ma'idah 5:62]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لولا ينهاهم الربانيون - 5-63#Teks ayat|Al-Ma'idah 5:63]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +44,33 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – accusative masculine indefinite verbal noun ; اسم منصوب`
   - Sumber: [QAC 89:19:3](https://corpus.quran.com/wordmorphology.jsp?location=%2889%3A19%3A3%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وأخذهم الربا وقد - 4-161#Teks ayat|An-Nisa 4:161]]
+  - Bentuk ayat: `وَأَكْلِهِمْ`
+  - Makna pada ayat: dan makan mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine verbal noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine verbal noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 4:161:6](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A161%3A6%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وترى كثيرا منهم - 5-62#Teks ayat|Al-Ma'idah 5:62]]
+  - Bentuk ayat: `وَأَكْلِهِمُ`
+  - Makna pada ayat: dan makan mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine verbal noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هِمُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine verbal noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 5:62:8](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A62%3A8%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/لولا ينهاهم الربانيون - 5-63#Teks ayat|Al-Ma'idah 5:63]]
+  - Bentuk ayat: `وَأَكْلِهِمُ`
+  - Makna pada ayat: dan makan mereka
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine verbal noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `هِمُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine verbal noun ; PRON – 3rd person masculine plural possessive pronoun ; الواو عاطفة ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 5:63:8](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A63%3A8%29)
 
 ## Pertanyaan terbuka
 

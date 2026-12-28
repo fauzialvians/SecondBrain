@@ -308,6 +308,14 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ويوم نحشرهم جميعا - 6-22#Teks ayat|Al-An'am 6:22]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي خلق - 6-73#Teks ayat|Al-An'am 6:73]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ومن أظلم ممن - 6-93#Teks ayat|Al-An'am 6:93]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وإن من أهل - 4-159#Teks ayat|An-Nisa 4:159]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/لكن الراسخون في - 4-162#Teks ayat|An-Nisa 4:162]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/حرمت عليكم الميتة - 5-3#Teks ayat|Al-Ma'idah 5:3]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/اليوم أحل لكم - 5-5#Teks ayat|Al-Ma'idah 5:5]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ومن الذين قالوا - 5-14#Teks ayat|Al-Ma'idah 5:14]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إن الذين كفروا - 5-36#Teks ayat|Al-Ma'idah 5:36]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وقالت اليهود يد - 5-64#Teks ayat|Al-Ma'idah 5:64]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إن الذين آمنوا - 5-69#Teks ayat|Al-Ma'idah 5:69]]"
 cssclasses:
   - arabic-note
 ---
@@ -2803,6 +2811,75 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `T – accusative masculine time adverb ; ظرف زمان منصوب`
   - Sumber: [QAC 6:93:35](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A93%3A35%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وإن من أهل - 4-159#Teks ayat|An-Nisa 4:159]]
+  - Bentuk ayat: `وَيَوْمَ`
+  - Makna pada ayat: dan hari
+  - Fungsi gramatikal: REM – prefixed resumption particle ; T – accusative masculine time adverb → Day of Resurrection ; الواو استئنافية ; ظرف زمان منصوب
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; T – accusative masculine time adverb → Day of Resurrection ; الواو استئنافية ; ظرف زمان منصوب`
+  - Sumber: [QAC 4:159:10](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A159%3A10%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/لكن الراسخون في - 4-162#Teks ayat|An-Nisa 4:162]]
+  - Bentuk ayat: `وَالْيَوْمِ`
+  - Makna pada ayat: dan hari
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun → Last Day ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun → Last Day ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 4:162:21](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A162%3A21%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/حرمت عليكم الميتة - 5-3#Teks ayat|Al-Ma'idah 5:3]]
+  - Bentuk ayat: `الْيَوْمَ`
+  - Makna pada ayat: pada hari ini
+  - Fungsi gramatikal: T – accusative masculine time adverb ; ظرف زمان منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `T – accusative masculine time adverb ; ظرف زمان منصوب`
+  - Sumber: [QAC 5:3:31](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A3%3A31%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/حرمت عليكم الميتة - 5-3#Teks ayat|Al-Ma'idah 5:3]]
+  - Bentuk ayat: `الْيَوْمَ`
+  - Makna pada ayat: pada hari ini
+  - Fungsi gramatikal: T – accusative masculine time adverb ; ظرف زمان منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `T – accusative masculine time adverb ; ظرف زمان منصوب`
+  - Sumber: [QAC 5:3:40](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A3%3A40%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/اليوم أحل لكم - 5-5#Teks ayat|Al-Ma'idah 5:5]]
+  - Bentuk ayat: `الْيَوْمَ`
+  - Makna pada ayat: pada hari ini
+  - Fungsi gramatikal: T – accusative masculine time adverb ; ظرف زمان منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `T – accusative masculine time adverb ; ظرف زمان منصوب`
+  - Sumber: [QAC 5:5:1](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A5%3A1%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/ومن الذين قالوا - 5-14#Teks ayat|Al-Ma'idah 5:14]]
+  - Bentuk ayat: `يَوْمِ`
+  - Makna pada ayat: hari
+  - Fungsi gramatikal: N – genitive masculine noun → Day of Resurrection ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun → Day of Resurrection ; اسم مجرور`
+  - Sumber: [QAC 5:14:18](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A14%3A18%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/إن الذين كفروا - 5-36#Teks ayat|Al-Ma'idah 5:36]]
+  - Bentuk ayat: `يَوْمِ`
+  - Makna pada ayat: hari
+  - Fungsi gramatikal: N – genitive masculine noun → Day of Resurrection ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun → Day of Resurrection ; اسم مجرور`
+  - Sumber: [QAC 5:36:17](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A36%3A17%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وقالت اليهود يد - 5-64#Teks ayat|Al-Ma'idah 5:64]]
+  - Bentuk ayat: `يَوْمِ`
+  - Makna pada ayat: hari
+  - Fungsi gramatikal: N – genitive masculine noun → Day of Resurrection ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun → Day of Resurrection ; اسم مجرور`
+  - Sumber: [QAC 5:64:32](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A64%3A32%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/إن الذين آمنوا - 5-69#Teks ayat|Al-Ma'idah 5:69]]
+  - Bentuk ayat: `وَالْيَوْمِ`
+  - Makna pada ayat: dan hari
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun → Last Day ; الواو عاطفة ; اسم مجرور
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive masculine noun → Last Day ; الواو عاطفة ; اسم مجرور`
+  - Sumber: [QAC 5:69:11](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A69%3A11%29)
 
 ## Pertanyaan terbuka
 

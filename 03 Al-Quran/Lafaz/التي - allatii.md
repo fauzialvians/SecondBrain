@@ -61,6 +61,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قل تعالوا أتل - 6-151#Teks ayat|Al-An'am 6:151]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ولا تقربوا مال - 6-152#Teks ayat|Al-An'am 6:152]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قل من حرم - 7-32#Teks ayat|Al-A'raf 7:32]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا قوم ادخلوا الأرض - 5-21#Teks ayat|Al-Ma'idah 5:21]]"
 cssclasses:
   - arabic-note
 ---
@@ -505,6 +506,13 @@ cssclasses:
   - Fungsi gramatikal: REL – feminine singular relative pronoun ; اسم موصول
   - Morfologi QAC: `REL – feminine singular relative pronoun ; اسم موصول`
   - Sumber: [QAC 7:32:6](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A32%3A6%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا قوم ادخلوا الأرض - 5-21#Teks ayat|Al-Ma'idah 5:21]]
+  - Bentuk ayat: `الَّتِي`
+  - Makna pada ayat: yang
+  - Fungsi gramatikal: REL – feminine singular relative pronoun ; اسم موصول
+  - Morfologi QAC: `REL – feminine singular relative pronoun ; اسم موصول`
+  - Sumber: [QAC 5:21:5](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A21%3A5%29)
 
 ## Pertanyaan terbuka
 

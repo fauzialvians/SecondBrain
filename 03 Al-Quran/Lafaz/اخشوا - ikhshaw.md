@@ -6,6 +6,8 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "takutlah"
 occurrences:
   - "[[03 Al-Quran/Ayat/031 Luqman/يا أيها الناس اتقوا - 31-33#Teks ayat|Luqman 31:33]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/حرمت عليكم الميتة - 5-3#Teks ayat|Al-Ma'idah 5:3]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إنا أنزلنا التوراة - 5-44#Teks ayat|Al-Ma'idah 5:44]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +42,24 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `وْا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 31:33:5](https://corpus.quran.com/wordmorphology.jsp?location=%2831%3A33%3A5%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/حرمت عليكم الميتة - 5-3#Teks ayat|Al-Ma'idah 5:3]]
+  - Bentuk ayat: `وَاخْشَوْنِ ۚ`
+  - Makna pada ayat: dan takutlah kepadaKu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; PRON – 1st person singular object pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل والياء المحذوفة ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `وْ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `نِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; PRON – 1st person singular object pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل والياء المحذوفة ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 5:3:39](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A3%3A39%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/إنا أنزلنا التوراة - 5-44#Teks ayat|Al-Ma'idah 5:44]]
+  - Bentuk ayat: `وَاخْشَوْنِ`
+  - Makna pada ayat: dan takutlah kepadaKu
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; PRON – 1st person singular object pronoun ; الواو استئنافية ; فعل أمر والواو ضمير متصل في محل رفع فاعل والياء المحذوفة ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `وَ` (segmen QAC REM), `وْ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas), `نِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; PRON – 1st person singular object pronoun ; الواو استئنافية ; فعل أمر والواو ضمير متصل في محل رفع فاعل والياء المحذوفة ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 5:44:27](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A44%3A27%29)
 
 ## Pertanyaan terbuka
 

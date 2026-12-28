@@ -43,6 +43,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وإذا جاءتهم آية - 6-124#Teks ayat|Al-An'am 6:124]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وكذلك فتنا بعضهم - 6-53#Teks ayat|Al-An'am 6:53]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قل لو أن - 6-58#Teks ayat|Al-An'am 6:58]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذا جاءوكم قالوا - 5-61#Teks ayat|Al-Ma'idah 5:61]]"
 cssclasses:
   - arabic-note
 ---
@@ -373,6 +374,13 @@ cssclasses:
   - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
   - Sumber: [QAC 6:58:13](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A58%3A13%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذا جاءوكم قالوا - 5-61#Teks ayat|Al-Ma'idah 5:61]]
+  - Bentuk ayat: `أَعْلَمُ`
+  - Makna pada ayat: lebih mengetahui
+  - Fungsi gramatikal: N – nominative masculine singular noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
+  - Sumber: [QAC 5:61:13](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A61%3A13%29)
 
 ## Pertanyaan terbuka
 

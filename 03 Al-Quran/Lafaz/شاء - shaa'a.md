@@ -52,6 +52,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وإن كان كبر - 6-35#Teks ayat|Al-An'am 6:35]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/بل إياه تدعون - 6-41#Teks ayat|Al-An'am 6:41]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ولو شاء الله - 6-107#Teks ayat|Al-An'am 6:107]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وأنزلنا إليك الكتاب - 5-48#Teks ayat|Al-Ma'idah 5:48]]"
 cssclasses:
   - arabic-note
 ---
@@ -415,6 +416,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 6:107:2](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A107%3A2%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وأنزلنا إليك الكتاب - 5-48#Teks ayat|Al-Ma'idah 5:48]]
+  - Bentuk ayat: `شَاءَ`
+  - Makna pada ayat: menghendaki
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 5:48:31](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A48%3A31%29)
 
 ## Pertanyaan terbuka
 

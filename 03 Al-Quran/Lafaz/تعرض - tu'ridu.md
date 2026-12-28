@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kamu berpaling"
 occurrences:
   - "[[03 Al-Quran/Ayat/017 Al-Isra/وإما تعرضن عنهم - 17-28#Teks ayat|Al-Isra 17:28]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/سماعون للكذب أكالون - 5-42#Teks ayat|Al-Ma'idah 5:42]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
   - Morfologi QAC: `V – 2nd person masculine singular (form IV) imperfect verb ; EMPH – emphatic suffix nūn ; فعل مضارع والنون للتوكيد`
   - Sumber: [QAC 17:28:2](https://corpus.quran.com/wordmorphology.jsp?location=%2817%3A28%3A2%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/سماعون للكذب أكالون - 5-42#Teks ayat|Al-Ma'idah 5:42]]
+  - Bentuk ayat: `تُعْرِضْ`
+  - Makna pada ayat: kamu berpaling
+  - Fungsi gramatikal: V – 2nd person masculine singular (form IV) imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 2nd person masculine singular (form IV) imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 5:42:13](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A42%3A13%29)
 
 ## Pertanyaan terbuka
 

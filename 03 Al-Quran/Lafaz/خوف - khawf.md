@@ -20,6 +20,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/أهؤلاء الذين أقسمتم - 7-49#Teks ayat|Al-A'raf 7:49]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولا تفسدوا في - 7-56#Teks ayat|Al-A'raf 7:56]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وما نرسل المرسلين - 6-48#Teks ayat|Al-An'am 6:48]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إن الذين آمنوا - 5-69#Teks ayat|Al-Ma'idah 5:69]]"
 cssclasses:
   - arabic-note
 ---
@@ -174,6 +175,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 6:48:11](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A48%3A11%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/إن الذين آمنوا - 5-69#Teks ayat|Al-Ma'idah 5:69]]
+  - Bentuk ayat: `خَوْفٌ`
+  - Makna pada ayat: kekhawatiran
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 5:69:16](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A69%3A16%29)
 
 ## Pertanyaan terbuka
 

@@ -31,6 +31,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/واعلموا أنما أموالكم - 8-28#Teks ayat|Al-Anfal 8:28]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/وقاتلوهم حتى لا - 8-39#Teks ayat|Al-Anfal 8:39]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ثم لم تكن - 6-23#Teks ayat|Al-An'am 6:23]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الرسول لا - 5-41#Teks ayat|Al-Ma'idah 5:41]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وحسبوا ألا تكون - 5-71#Teks ayat|Al-Ma'idah 5:71]]"
 cssclasses:
   - arabic-note
 ---
@@ -268,6 +270,23 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – nominative feminine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مرفوع و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 6:23:4](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A23%3A4%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الرسول لا - 5-41#Teks ayat|Al-Ma'idah 5:41]]
+  - Bentuk ayat: `فِتْنَتَهُ`
+  - Makna pada ayat: fitnahnya/kesesatannya
+  - Fungsi gramatikal: N – accusative feminine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative feminine noun ; PRON – 3rd person masculine singular possessive pronoun ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 5:41:44](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A41%3A44%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وحسبوا ألا تكون - 5-71#Teks ayat|Al-Ma'idah 5:71]]
+  - Bentuk ayat: `فِتْنَةٌ`
+  - Makna pada ayat: bencana
+  - Fungsi gramatikal: N – nominative feminine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative feminine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 5:71:4](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A71%3A4%29)
 
 ## Pertanyaan terbuka
 

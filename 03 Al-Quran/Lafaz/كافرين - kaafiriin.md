@@ -67,6 +67,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ونادى أصحاب النار - 7-50#Teks ayat|Al-A'raf 7:50]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قد سألها قوم - 5-102#Teks ayat|Al-Ma'idah 5:102]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/أولئك الذين آتيناهم - 6-89#Teks ayat|Al-An'am 6:89]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/أولئك هم الكافرون - 4-151#Teks ayat|An-Nisa 4:151]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وأخذهم الربا وقد - 4-161#Teks ayat|An-Nisa 4:161]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-54#Teks ayat|Al-Ma'idah 5:54]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الرسول بلغ - 5-67#Teks ayat|Al-Ma'idah 5:67]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قل يا أهل الكتاب - 5-68#Teks ayat|Al-Ma'idah 5:68]]"
 cssclasses:
   - arabic-note
 ---
@@ -591,6 +596,46 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine plural active participle ; جار ومجرور`
   - Sumber: [QAC 6:89:17](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A89%3A17%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/أولئك هم الكافرون - 4-151#Teks ayat|An-Nisa 4:151]]
+  - Bentuk ayat: `لِلْكَافِرِينَ`
+  - Makna pada ayat: untuk orang-orang kafir
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural active participle ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks), `لْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural active participle ; جار ومجرور`
+  - Sumber: [QAC 4:151:6](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A151%3A6%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وأخذهم الربا وقد - 4-161#Teks ayat|An-Nisa 4:161]]
+  - Bentuk ayat: `لِلْكَافِرِينَ`
+  - Makna pada ayat: bagi orang-orang kafir
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine plural active participle ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks), `لْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine plural active participle ; جار ومجرور`
+  - Sumber: [QAC 4:161:11](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A161%3A11%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-54#Teks ayat|Al-Ma'idah 5:54]]
+  - Bentuk ayat: `الْكَافِرِينَ`
+  - Makna pada ayat: orang-orang kafir
+  - Fungsi gramatikal: N – genitive masculine plural active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
+  - Sumber: [QAC 5:54:20](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A54%3A20%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الرسول بلغ - 5-67#Teks ayat|Al-Ma'idah 5:67]]
+  - Bentuk ayat: `الْكَافِرِينَ`
+  - Makna pada ayat: orang-orang kafir
+  - Fungsi gramatikal: ADJ – accusative masculine plural active participle ; صفة منصوبة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – accusative masculine plural active participle ; صفة منصوبة`
+  - Sumber: [QAC 5:67:24](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A67%3A24%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/قل يا أهل الكتاب - 5-68#Teks ayat|Al-Ma'idah 5:68]]
+  - Bentuk ayat: `الْكَافِرِينَ`
+  - Makna pada ayat: orang-orang yang kafir
+  - Fungsi gramatikal: ADJ – genitive masculine plural active participle ; صفة مجرورة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine plural active participle ; صفة مجرورة`
+  - Sumber: [QAC 5:68:30](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A68%3A30%29)
 
 ## Pertanyaan terbuka
 

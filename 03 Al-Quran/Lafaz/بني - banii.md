@@ -44,6 +44,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/يا بني آدم خذوا - 7-31#Teks ayat|Al-A'raf 7:31]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/يا بني آدم إما - 7-35#Teks ayat|Al-A'raf 7:35]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إذ قال الله - 5-110#Teks ayat|Al-Ma'idah 5:110]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ولقد أخذ الله - 5-12#Teks ayat|Al-Ma'idah 5:12]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/من أجل ذلك - 5-32#Teks ayat|Al-Ma'idah 5:32]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لقد أخذنا ميثاق - 5-70#Teks ayat|Al-Ma'idah 5:70]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لقد كفر الذين - 5-72#Teks ayat|Al-Ma'idah 5:72]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لعن الذين كفروا - 5-78#Teks ayat|Al-Ma'idah 5:78]]"
 cssclasses:
   - arabic-note
 ---
@@ -379,6 +384,42 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural noun → Children of Israel ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural noun → Children of Israel ; اسم منصوب`
   - Sumber: [QAC 5:110:49](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A110%3A49%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/ولقد أخذ الله - 5-12#Teks ayat|Al-Ma'idah 5:12]]
+  - Bentuk ayat: `بَنِي`
+  - Makna pada ayat: Bani
+  - Fungsi gramatikal: N – genitive masculine plural noun → Children of Israel ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural noun → Children of Israel ; اسم مجرور`
+  - Sumber: [QAC 5:12:5](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A12%3A5%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/من أجل ذلك - 5-32#Teks ayat|Al-Ma'idah 5:32]]
+  - Bentuk ayat: `بَنِي`
+  - Makna pada ayat: Bani
+  - Fungsi gramatikal: N – genitive masculine plural noun → Children of Israel ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural noun → Children of Israel ; اسم مجرور`
+  - Sumber: [QAC 5:32:6](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A32%3A6%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/لقد أخذنا ميثاق - 5-70#Teks ayat|Al-Ma'idah 5:70]]
+  - Bentuk ayat: `بَنِي`
+  - Makna pada ayat: Bani
+  - Fungsi gramatikal: N – genitive masculine plural noun → Children of Israel ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural noun → Children of Israel ; اسم مجرور`
+  - Sumber: [QAC 5:70:4](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A70%3A4%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/لقد كفر الذين - 5-72#Teks ayat|Al-Ma'idah 5:72]]
+  - Bentuk ayat: `يَا بَنِي`
+  - Makna pada ayat: Wahai keturunan
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – accusative masculine plural noun → Children of Israel ; أداة نداء ; اسم منصوب
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – accusative masculine plural noun → Children of Israel ; أداة نداء ; اسم منصوب`
+  - Sumber: [QAC 5:72:13](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A72%3A13%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/لعن الذين كفروا - 5-78#Teks ayat|Al-Ma'idah 5:78]]
+  - Bentuk ayat: `بَنِي`
+  - Makna pada ayat: Bani
+  - Fungsi gramatikal: N – genitive masculine plural noun → Children of Israel ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine plural noun → Children of Israel ; اسم مجرور`
+  - Sumber: [QAC 5:78:5](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A78%3A5%29)
 
 ## Pertanyaan terbuka
 

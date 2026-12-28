@@ -775,6 +775,17 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قد جاءكم بصائر - 6-104#Teks ayat|Al-An'am 6:104]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/اتبع ما أوحي - 6-106#Teks ayat|Al-An'am 6:106]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ولا تسبوا الذين - 6-108#Teks ayat|Al-An'am 6:108]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الناس قد - 4-170#Teks ayat|An-Nisa 4:170]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الناس قد - 4-174#Teks ayat|An-Nisa 4:174]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-2#Teks ayat|Al-Ma'idah 5:2]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قالوا يا موسى إنا - 5-24#Teks ayat|Al-Ma'idah 5:24]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قال رب إني - 5-25#Teks ayat|Al-Ma'idah 5:25]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لئن بسطت إلي - 5-28#Teks ayat|Al-Ma'idah 5:28]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وقالت اليهود يد - 5-64#Teks ayat|Al-Ma'idah 5:64]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ولو أنهم أقاموا - 5-66#Teks ayat|Al-Ma'idah 5:66]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الرسول بلغ - 5-67#Teks ayat|Al-Ma'idah 5:67]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قل يا أهل الكتاب - 5-68#Teks ayat|Al-Ma'idah 5:68]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لقد كفر الذين - 5-72#Teks ayat|Al-Ma'idah 5:72]]"
 cssclasses:
   - arabic-note
 ---
@@ -8432,6 +8443,121 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 6:108:20](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A108%3A20%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الناس قد - 4-170#Teks ayat|An-Nisa 4:170]]
+  - Bentuk ayat: `رَّبِّكُمْ`
+  - Makna pada ayat: Tuhan kalian
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 4:170:8](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A170%3A8%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أيها الناس قد - 4-174#Teks ayat|An-Nisa 4:174]]
+  - Bentuk ayat: `رَّبِّكُمْ`
+  - Makna pada ayat: Tuhan kalian
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 4:174:7](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A174%3A7%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-2#Teks ayat|Al-Ma'idah 5:2]]
+  - Bentuk ayat: `رَّبِّهِمْ`
+  - Makna pada ayat: Tuhan mereka
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 5:2:22](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A2%3A22%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/قالوا يا موسى إنا - 5-24#Teks ayat|Al-Ma'idah 5:24]]
+  - Bentuk ayat: `وَرَبُّكَ`
+  - Makna pada ayat: dan Tuhanmu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – nominative masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; الواو عاطفة ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; الواو عاطفة ; اسم مرفوع والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 5:24:12](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A24%3A12%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/قال رب إني - 5-25#Teks ayat|Al-Ma'idah 5:25]]
+  - Bentuk ayat: `رَبِّ`
+  - Makna pada ayat: ya Tuhanku
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم منصوب والياء المحذوفة ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (pronomina terikat; ya’ tidak tertulis pada token)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم منصوب والياء المحذوفة ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 5:25:2](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A25%3A2%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/لئن بسطت إلي - 5-28#Teks ayat|Al-Ma'idah 5:28]]
+  - Bentuk ayat: `رَبَّ`
+  - Makna pada ayat: Tuhan Pemelihara
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 5:28:15](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A28%3A15%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وقالت اليهود يد - 5-64#Teks ayat|Al-Ma'idah 5:64]]
+  - Bentuk ayat: `رَّبِّكَ`
+  - Makna pada ayat: Tuhanmu
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 5:64:24](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A64%3A24%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/ولو أنهم أقاموا - 5-66#Teks ayat|Al-Ma'idah 5:66]]
+  - Bentuk ayat: `رَّبِّهِمْ`
+  - Makna pada ayat: Tuhan mereka
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `هِمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 3rd person masculine plural possessive pronoun ; اسم مجرور و«هم» ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 5:66:10](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A66%3A10%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الرسول بلغ - 5-67#Teks ayat|Al-Ma'idah 5:67]]
+  - Bentuk ayat: `رَّبِّكَ ۖ`
+  - Makna pada ayat: Tuhanmu
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 5:67:8](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A67%3A8%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/قل يا أهل الكتاب - 5-68#Teks ayat|Al-Ma'idah 5:68]]
+  - Bentuk ayat: `رَّبِّكُمْ ۗ`
+  - Makna pada ayat: Tuhan kalian
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 5:68:15](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A68%3A15%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/قل يا أهل الكتاب - 5-68#Teks ayat|Al-Ma'idah 5:68]]
+  - Bentuk ayat: `رَّبِّكَ`
+  - Makna pada ayat: Tuhanmu
+  - Fungsi gramatikal: N – genitive masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `كَ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – genitive masculine noun ; PRON – 2nd person masculine singular possessive pronoun ; اسم مجرور والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 5:68:23](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A68%3A23%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/لقد كفر الذين - 5-72#Teks ayat|Al-Ma'idah 5:72]]
+  - Bentuk ayat: `رَبِّي`
+  - Makna pada ayat: Tuhanku
+  - Fungsi gramatikal: N – accusative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم منصوب والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `ي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `N – accusative masculine noun ; PRON – 1st person singular possessive pronoun ; اسم منصوب والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 5:72:17](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A72%3A17%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/لقد كفر الذين - 5-72#Teks ayat|Al-Ma'idah 5:72]]
+  - Bentuk ayat: `وَرَبَّكُمْ ۖ`
+  - Makna pada ayat: dan Tuhanmu
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; الواو عاطفة ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `كُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; PRON – 2nd person masculine plural possessive pronoun ; الواو عاطفة ; اسم منصوب والكاف ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 5:72:18](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A72%3A18%29)
 
 ## Pertanyaan terbuka
 

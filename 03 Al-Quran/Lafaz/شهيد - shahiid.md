@@ -28,6 +28,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/وإما نرينك بعض - 10-46#Teks ayat|Yunus 10:46]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ما قلت لهم - 5-117#Teks ayat|Al-Ma'idah 5:117]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قل أي شيء - 6-19#Teks ayat|Al-An'am 6:19]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وإن من أهل - 4-159#Teks ayat|An-Nisa 4:159]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/لكن الله يشهد - 4-166#Teks ayat|An-Nisa 4:166]]"
 cssclasses:
   - arabic-note
 ---
@@ -257,6 +259,22 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine singular indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 6:19:8](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A19%3A8%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وإن من أهل - 4-159#Teks ayat|An-Nisa 4:159]]
+  - Bentuk ayat: `شَهِيدًا`
+  - Makna pada ayat: menjadi saksi
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 4:159:14](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A159%3A14%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/لكن الله يشهد - 4-166#Teks ayat|An-Nisa 4:166]]
+  - Bentuk ayat: `شَهِيدًا`
+  - Makna pada ayat: menjadi saksi
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 4:166:13](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A166%3A13%29)
 
 ## Pertanyaan terbuka
 

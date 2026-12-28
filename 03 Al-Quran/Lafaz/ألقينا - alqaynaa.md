@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/050 Qaf/والأرض مددناها وألقينا - 50-7#Teks ayat|Qaf 50:7]]"
   - "[[03 Al-Quran/Ayat/038 Sad/ولقد فتنا سليمان - 38-34#Teks ayat|Sad 38:34]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/والأرض مددناها وألقينا - 15-19#Teks ayat|Al-Hijr 15:19]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وقالت اليهود يد - 5-64#Teks ayat|Al-Ma'idah 5:64]]"
 cssclasses:
   - arabic-note
 ---
@@ -58,6 +59,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 15:19:3](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A19%3A3%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وقالت اليهود يد - 5-64#Teks ayat|Al-Ma'idah 5:64]]
+  - Bentuk ayat: `وَأَلْقَيْنَا`
+  - Makna pada ayat: dan Kami jatuhkan/timbulkan
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; الواو استئنافية ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (segmen QAC REM), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 1st person plural (form IV) perfect verb ; PRON – subject pronoun ; الواو استئنافية ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 5:64:27](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A64%3A27%29)
 
 ## Pertanyaan terbuka
 

@@ -14,6 +14,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/إليه مرجعكم جميعا - 10-4#Teks ayat|Yunus 10:4]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/متاع في الدنيا - 10-70#Teks ayat|Yunus 10:70]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وذر الذين اتخذوا - 6-70#Teks ayat|Al-An'am 6:70]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إن الذين يكفرون - 4-150#Teks ayat|An-Nisa 4:150]]"
 cssclasses:
   - arabic-note
 ---
@@ -112,6 +113,14 @@ cssclasses:
   - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 6:70:45](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A70%3A45%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إن الذين يكفرون - 4-150#Teks ayat|An-Nisa 4:150]]
+  - Bentuk ayat: `يَكْفُرُونَ`
+  - Makna pada ayat: (mereka) kafir
+  - Fungsi gramatikal: V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `ونَ` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person masculine plural imperfect verb ; PRON – subject pronoun ; فعل مضارع والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 4:150:3](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A150%3A3%29)
 
 ## Pertanyaan terbuka
 

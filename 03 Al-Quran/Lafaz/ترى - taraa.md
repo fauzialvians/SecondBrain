@@ -41,6 +41,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ولو ترى إذ - 6-27#Teks ayat|Al-An'am 6:27]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ولو ترى إذ - 6-30#Teks ayat|Al-An'am 6:30]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ومن أظلم ممن - 6-93#Teks ayat|Al-An'am 6:93]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/فترى الذين في - 5-52#Teks ayat|Al-Ma'idah 5:52]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وترى كثيرا منهم - 5-62#Teks ayat|Al-Ma'idah 5:62]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ترى كثيرا منهم - 5-80#Teks ayat|Al-Ma'idah 5:80]]"
 cssclasses:
   - arabic-note
 ---
@@ -363,6 +366,29 @@ cssclasses:
   - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 2nd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 6:93:24](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A93%3A24%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/فترى الذين في - 5-52#Teks ayat|Al-Ma'idah 5:52]]
+  - Bentuk ayat: `فَتَرَى`
+  - Makna pada ayat: maka kamu akan melihat
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine singular imperfect verb ; الفاء استئنافية ; فعل مضارع
+  - Imbuhan: `فَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular imperfect verb ; الفاء استئنافية ; فعل مضارع`
+  - Sumber: [QAC 5:52:1](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A52%3A1%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وترى كثيرا منهم - 5-62#Teks ayat|Al-Ma'idah 5:62]]
+  - Bentuk ayat: `وَتَرَىٰ`
+  - Makna pada ayat: dan kamu akan melihat
+  - Fungsi gramatikal: REM – prefixed resumption particle ; V – 2nd person masculine singular imperfect verb ; الواو استئنافية ; فعل مضارع
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular imperfect verb ; الواو استئنافية ; فعل مضارع`
+  - Sumber: [QAC 5:62:1](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A62%3A1%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/ترى كثيرا منهم - 5-80#Teks ayat|Al-Ma'idah 5:80]]
+  - Bentuk ayat: `تَرَىٰ`
+  - Makna pada ayat: kamu melihat
+  - Fungsi gramatikal: V – 2nd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 2nd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 5:80:1](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A80%3A1%29)
 
 ## Pertanyaan terbuka
 

@@ -3,7 +3,7 @@ type: quran-lexeme
 lemma: "أَوْلِيَاء"
 root: "[[03 Al-Quran/Akar Kata/Referensi/ولي|ولي]]"
 part_of_speech: "isim (QAC POS N)"
-meaning: "penolong/sahabat; pelindung; penguasa/pengurus"
+meaning: "penolong/sahabat; pelindung; penguasa/pengurus; teman setia; pemimpin"
 occurrences:
   - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/يا أيها الذين آمنوا - 60-1#Teks ayat|Al-Mumtahanah 60:1]]"
   - "[[03 Al-Quran/Ayat/062 Al-Jumuah/قل يا أيها الذين - 62-6#Teks ayat|Al-Jumu'ah 62:6]]"
@@ -35,6 +35,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/اتبعوا ما أنزل - 7-3#Teks ayat|Al-A'raf 7:3]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/يا بني آدم لا - 7-27#Teks ayat|Al-A'raf 7:27]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فريقا هدى وفريقا - 7-30#Teks ayat|Al-A'raf 7:30]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-51#Teks ayat|Al-Ma'idah 5:51]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-57#Teks ayat|Al-Ma'idah 5:57]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ولو كانوا يؤمنون - 5-81#Teks ayat|Al-Ma'idah 5:81]]"
 cssclasses:
   - arabic-note
 ---
@@ -45,7 +48,7 @@ cssclasses:
 > **Lafaz:** أَوْلِيَاء
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/ولي|ولي]]
 > **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
-> **Arti ringkas:** penolong/sahabat; pelindung; penguasa/pengurus
+> **Arti ringkas:** penolong/sahabat; pelindung; penguasa/pengurus; teman setia; pemimpin
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -292,9 +295,39 @@ cssclasses:
   - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
   - Sumber: [QAC 7:30:10](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A30%3A10%29)
 
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-51#Teks ayat|Al-Ma'idah 5:51]]
+  - Bentuk ayat: `أَوْلِيَاءَ ۘ`
+  - Makna pada ayat: pemimpin
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 5:51:8](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A51%3A8%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-51#Teks ayat|Al-Ma'idah 5:51]]
+  - Bentuk ayat: `أَوْلِيَاءُ`
+  - Makna pada ayat: pemimpin
+  - Fungsi gramatikal: N – nominative masculine plural noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural noun ; اسم مرفوع`
+  - Sumber: [QAC 5:51:10](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A51%3A10%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-57#Teks ayat|Al-Ma'idah 5:57]]
+  - Bentuk ayat: `أَوْلِيَاءَ ۚ`
+  - Makna pada ayat: pemimpin
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 5:57:18](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A57%3A18%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/ولو كانوا يؤمنون - 5-81#Teks ayat|Al-Ma'idah 5:81]]
+  - Bentuk ayat: `أَوْلِيَاءَ`
+  - Makna pada ayat: pemimpin
+  - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
+  - Sumber: [QAC 5:81:11](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A81%3A11%29)
+
 ## Pertanyaan terbuka
 
-
+- Gloss Quran.com untuk `أَوْلِيَاءَ` (5:51:8) adalah “pemimpin”, sedangkan terjemahan Kemenag memakai “teman setia”. Perlu dibandingkan dengan rujukan leksikal.
+- Gloss Quran.com untuk `أَوْلِيَاءَ` (5:57:18) adalah “pemimpin”, sedangkan terjemahan Kemenag memakai “teman setia”. Perlu dibandingkan dengan rujukan leksikal.
+- Gloss Quran.com untuk `أَوْلِيَاءَ` (5:81:11) adalah “pemimpin”, sedangkan terjemahan Kemenag memakai “sekutu”. Perlu dibandingkan dengan rujukan leksikal.
 
 ## Tautan
 

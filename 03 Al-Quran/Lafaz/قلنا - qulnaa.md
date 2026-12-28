@@ -22,6 +22,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فلما عتوا عن - 7-166#Teks ayat|Al-A'raf 7:166]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/وإذا تتلى عليهم - 8-31#Teks ayat|Al-Anfal 8:31]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ولقد خلقناكم ثم - 7-11#Teks ayat|Al-A'raf 7:11]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ورفعنا فوقهم الطور - 4-154#Teks ayat|An-Nisa 4:154]]"
 cssclasses:
   - arabic-note
 ---
@@ -186,6 +187,22 @@ cssclasses:
   - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 7:11:6](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A11%3A6%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ورفعنا فوقهم الطور - 4-154#Teks ayat|An-Nisa 4:154]]
+  - Bentuk ayat: `وَقُلْنَا`
+  - Makna pada ayat: dan Kami katakan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 4:154:5](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A154%3A5%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ورفعنا فوقهم الطور - 4-154#Teks ayat|An-Nisa 4:154]]
+  - Bentuk ayat: `وَقُلْنَا`
+  - Makna pada ayat: dan Kami katakan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 4:154:10](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A154%3A10%29)
 
 ## Pertanyaan terbuka
 

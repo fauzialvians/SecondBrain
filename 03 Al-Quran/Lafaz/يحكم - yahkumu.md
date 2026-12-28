@@ -17,6 +17,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/واتبع ما يوحى - 10-109#Teks ayat|Yunus 10:109]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وإن كان طائفة - 7-87#Teks ayat|Al-A'raf 7:87]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-95#Teks ayat|Al-Ma'idah 5:95]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-1#Teks ayat|Al-Ma'idah 5:1]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إنا أنزلنا التوراة - 5-44#Teks ayat|Al-Ma'idah 5:44]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وكتبنا عليهم فيها - 5-45#Teks ayat|Al-Ma'idah 5:45]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وليحكم أهل الإنجيل - 5-47#Teks ayat|Al-Ma'idah 5:47]]"
 cssclasses:
   - arabic-note
 ---
@@ -132,6 +136,49 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 5:95:19](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A95%3A19%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-1#Teks ayat|Al-Ma'idah 5:1]]
+  - Bentuk ayat: `يَحْكُمُ`
+  - Makna pada ayat: Dia menetapkan hukum
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 5:1:21](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A1%3A21%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/إنا أنزلنا التوراة - 5-44#Teks ayat|Al-Ma'idah 5:44]]
+  - Bentuk ayat: `يَحْكُمُ`
+  - Makna pada ayat: memutuskan perkara
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 5:44:7](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A44%3A7%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/إنا أنزلنا التوراة - 5-44#Teks ayat|Al-Ma'idah 5:44]]
+  - Bentuk ayat: `يَحْكُم`
+  - Makna pada ayat: memutuskan perkara
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 5:44:35](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A44%3A35%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وكتبنا عليهم فيها - 5-45#Teks ayat|Al-Ma'idah 5:45]]
+  - Bentuk ayat: `يَحْكُم`
+  - Makna pada ayat: memutuskan perkara
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 5:45:25](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A45%3A25%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وليحكم أهل الإنجيل - 5-47#Teks ayat|Al-Ma'idah 5:47]]
+  - Bentuk ayat: `وَلْيَحْكُمْ`
+  - Makna pada ayat: dan hendaklah memutuskan
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; IMPV – prefixed imperative particle lām ; V – 3rd person masculine singular imperfect verb, jussive mood ; الواو عاطفة ; اللام لام الامر ; فعل مضارع مجزوم
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `لْ` (segmen QAC IMPV)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; IMPV – prefixed imperative particle lām ; V – 3rd person masculine singular imperfect verb, jussive mood ; الواو عاطفة ; اللام لام الامر ; فعل مضارع مجزوم`
+  - Sumber: [QAC 5:47:1](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A47%3A1%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وليحكم أهل الإنجيل - 5-47#Teks ayat|Al-Ma'idah 5:47]]
+  - Bentuk ayat: `يَحْكُم`
+  - Makna pada ayat: memutuskan
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, jussive mood ; فعل مضارع مجزوم`
+  - Sumber: [QAC 5:47:10](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A47%3A10%29)
 
 ## Pertanyaan terbuka
 

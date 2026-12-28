@@ -7,6 +7,7 @@ meaning: "orang-orang yang duduk/tinggal"
 occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/ولو أرادوا الخروج - 9-46#Teks ayat|At-Tawbah 9:46]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/وإذا أنزلت سورة - 9-86#Teks ayat|At-Tawbah 9:86]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قالوا يا موسى إنا - 5-24#Teks ayat|Al-Ma'idah 5:24]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,13 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine plural active participle ; اسم مجرور`
   - Sumber: [QAC 9:86:18](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A86%3A18%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/قالوا يا موسى إنا - 5-24#Teks ayat|Al-Ma'idah 5:24]]
+  - Bentuk ayat: `قَاعِدُونَ`
+  - Makna pada ayat: orang-orang yang duduk
+  - Fungsi gramatikal: N – nominative masculine plural active participle ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine plural active participle ; اسم مرفوع`
+  - Sumber: [QAC 5:24:16](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A24%3A16%29)
 
 ## Pertanyaan terbuka
 

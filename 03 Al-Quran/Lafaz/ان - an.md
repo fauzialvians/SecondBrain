@@ -370,6 +370,26 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وذر الذين اتخذوا - 6-70#Teks ayat|Al-An'am 6:70]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وأن أقيموا الصلاة - 6-72#Teks ayat|Al-An'am 6:72]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وحاجه قومه قال - 6-80#Teks ayat|Al-An'am 6:80]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إن الذين يكفرون - 4-150#Teks ayat|An-Nisa 4:150]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يسألك أهل الكتاب - 4-153#Teks ayat|An-Nisa 4:153]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أهل الكتاب لا - 4-171#Teks ayat|An-Nisa 4:171]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/لن يستنكف المسيح - 4-172#Teks ayat|An-Nisa 4:172]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يستفتونك قل الله - 4-176#Teks ayat|An-Nisa 4:176]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-2#Teks ayat|Al-Ma'idah 5:2]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/حرمت عليكم الميتة - 5-3#Teks ayat|Al-Ma'idah 5:3]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-11#Teks ayat|Al-Ma'idah 5:11]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لقد كفر الذين - 5-17#Teks ayat|Al-Ma'idah 5:17]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أهل الكتاب قد - 5-19#Teks ayat|Al-Ma'idah 5:19]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إني أريد أن - 5-29#Teks ayat|Al-Ma'idah 5:29]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/فبعث الله غرابا - 5-31#Teks ayat|Al-Ma'idah 5:31]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إنما جزاء الذين - 5-33#Teks ayat|Al-Ma'idah 5:33]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إلا الذين تابوا - 5-34#Teks ayat|Al-Ma'idah 5:34]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يريدون أن يخرجوا - 5-37#Teks ayat|Al-Ma'idah 5:37]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الرسول لا - 5-41#Teks ayat|Al-Ma'idah 5:41]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وأن احكم بينهم - 5-49#Teks ayat|Al-Ma'idah 5:49]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/فترى الذين في - 5-52#Teks ayat|Al-Ma'idah 5:52]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قل يا أهل الكتاب - 5-59#Teks ayat|Al-Ma'idah 5:59]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ترى كثيرا منهم - 5-80#Teks ayat|Al-Ma'idah 5:80]]"
 cssclasses:
   - arabic-note
 ---
@@ -3299,6 +3319,183 @@ cssclasses:
   - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
   - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
   - Sumber: [QAC 6:80:15](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A80%3A15%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إن الذين يكفرون - 4-150#Teks ayat|An-Nisa 4:150]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: untuk
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 4:150:7](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A150%3A7%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إن الذين يكفرون - 4-150#Teks ayat|An-Nisa 4:150]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: untuk
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 4:150:18](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A150%3A18%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يسألك أهل الكتاب - 4-153#Teks ayat|An-Nisa 4:153]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 4:153:4](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A153%3A4%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أهل الكتاب لا - 4-171#Teks ayat|An-Nisa 4:171]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 4:171:40](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A171%3A40%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/لن يستنكف المسيح - 4-172#Teks ayat|An-Nisa 4:172]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 4:172:4](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A172%3A4%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يستفتونك قل الله - 4-176#Teks ayat|An-Nisa 4:176]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: supaya tidak
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 4:176:45](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A176%3A45%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-2#Teks ayat|Al-Ma'idah 5:2]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 5:2:31](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A2%3A31%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-2#Teks ayat|Al-Ma'idah 5:2]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 5:2:36](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A2%3A36%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/حرمت عليكم الميتة - 5-3#Teks ayat|Al-Ma'idah 5:3]]
+  - Bentuk ayat: `وَأَن`
+  - Makna pada ayat: dan bahwa
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; SUB – subordinating conjunction ; الواو عاطفة ; حرف مصدري
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; SUB – subordinating conjunction ; الواو عاطفة ; حرف مصدري`
+  - Sumber: [QAC 5:3:26](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A3%3A26%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-11#Teks ayat|Al-Ma'idah 5:11]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: untuk
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 5:11:11](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A11%3A11%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/لقد كفر الذين - 5-17#Teks ayat|Al-Ma'idah 5:17]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: untuk
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 5:17:19](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A17%3A19%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أهل الكتاب قد - 5-19#Teks ayat|Al-Ma'idah 5:19]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: supaya
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 5:19:12](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A19%3A12%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/إني أريد أن - 5-29#Teks ayat|Al-Ma'idah 5:29]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: agar
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 5:29:3](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A29%3A3%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/فبعث الله غرابا - 5-31#Teks ayat|Al-Ma'idah 5:31]]
+  - Bentuk ayat: `أَنْ`
+  - Makna pada ayat: agar
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 5:31:15](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A31%3A15%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/إنما جزاء الذين - 5-33#Teks ayat|Al-Ma'idah 5:33]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 5:33:11](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A33%3A11%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/إلا الذين تابوا - 5-34#Teks ayat|Al-Ma'idah 5:34]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 5:34:6](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A34%3A6%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يريدون أن يخرجوا - 5-37#Teks ayat|Al-Ma'idah 5:37]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: supaya
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 5:37:2](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A37%3A2%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الرسول لا - 5-41#Teks ayat|Al-Ma'idah 5:41]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: agar
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 5:41:56](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A41%3A56%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وأن احكم بينهم - 5-49#Teks ayat|Al-Ma'idah 5:49]]
+  - Bentuk ayat: `وَأَنِ`
+  - Makna pada ayat: dan hendaklah
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; SUB – subordinating conjunction ; الواو عاطفة ; حرف مصدري
+  - Imbuhan: `وَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; SUB – subordinating conjunction ; الواو عاطفة ; حرف مصدري`
+  - Sumber: [QAC 5:49:1](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A49%3A1%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وأن احكم بينهم - 5-49#Teks ayat|Al-Ma'idah 5:49]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa/supaya
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 5:49:11](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A49%3A11%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وأن احكم بينهم - 5-49#Teks ayat|Al-Ma'idah 5:49]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: agar
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 5:49:25](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A49%3A25%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/فترى الذين في - 5-52#Teks ayat|Al-Ma'idah 5:52]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: agar
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 5:52:10](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A52%3A10%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/فترى الذين في - 5-52#Teks ayat|Al-Ma'idah 5:52]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: agar
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 5:52:15](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A52%3A15%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/قل يا أهل الكتاب - 5-59#Teks ayat|Al-Ma'idah 5:59]]
+  - Bentuk ayat: `أَنْ`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 5:59:8](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A59%3A8%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/ترى كثيرا منهم - 5-80#Teks ayat|Al-Ma'idah 5:80]]
+  - Bentuk ayat: `أَن`
+  - Makna pada ayat: bahwa
+  - Fungsi gramatikal: SUB – subordinating conjunction ; حرف مصدري
+  - Morfologi QAC: `SUB – subordinating conjunction ; حرف مصدري`
+  - Sumber: [QAC 5:80:12](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A80%3A12%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,7 @@ meaning: "keduanya adalah"
 occurrences:
   - "[[03 Al-Quran/Ayat/066 At-Tahrim/ضرب الله مثلا - 66-10#Teks ayat|At-Tahrim 66:10]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/أولم ير الذين - 21-30#Teks ayat|Al-Anbiya 21:30]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يستفتونك قل الله - 4-176#Teks ayat|An-Nisa 4:176]]"
 cssclasses:
   - arabic-note
 ---
@@ -50,6 +51,14 @@ cssclasses:
   - Imbuhan: `تَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `V – 3rd person feminine dual perfect verb ; PRON – subject pronoun ; فعل ماض والألف ضمير متصل في محل رفع اسم «كان»`
   - Sumber: [QAC 21:30:8](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A30%3A8%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يستفتونك قل الله - 4-176#Teks ayat|An-Nisa 4:176]]
+  - Bentuk ayat: `كَانَتَا`
+  - Makna pada ayat: adalah keduanya
+  - Fungsi gramatikal: V – 3rd person feminine dual perfect verb ; PRON – subject pronoun ; فعل ماض والألف ضمير متصل في محل رفع اسم «كان»
+  - Imbuhan: `تَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 3rd person feminine dual perfect verb ; PRON – subject pronoun ; فعل ماض والألف ضمير متصل في محل رفع اسم «كان»`
+  - Sumber: [QAC 4:176:27](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A176%3A27%29)
 
 ## Pertanyaan terbuka
 

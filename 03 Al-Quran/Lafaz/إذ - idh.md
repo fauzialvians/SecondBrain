@@ -174,6 +174,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وإذ قال إبراهيم - 6-74#Teks ayat|Al-An'am 6:74]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وما قدروا الله - 6-91#Teks ayat|Al-An'am 6:91]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ومن أظلم ممن - 6-93#Teks ayat|Al-An'am 6:93]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/واذكروا نعمة الله - 5-7#Teks ayat|Al-Ma'idah 5:7]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-11#Teks ayat|Al-Ma'idah 5:11]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذ قال موسى - 5-20#Teks ayat|Al-Ma'idah 5:20]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/واتل عليهم نبأ - 5-27#Teks ayat|Al-Ma'idah 5:27]]"
 cssclasses:
   - arabic-note
 ---
@@ -1544,6 +1548,42 @@ cssclasses:
   - Fungsi gramatikal: T – time adverb ; ظرف زمان
   - Morfologi QAC: `T – time adverb ; ظرف زمان`
   - Sumber: [QAC 6:93:25](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A93%3A25%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/واذكروا نعمة الله - 5-7#Teks ayat|Al-Ma'idah 5:7]]
+  - Bentuk ayat: `إِذْ`
+  - Makna pada ayat: ketika
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 5:7:9](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A7%3A9%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-11#Teks ayat|Al-Ma'idah 5:11]]
+  - Bentuk ayat: `إِذْ`
+  - Makna pada ayat: ketika
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 5:11:8](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A11%3A8%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذ قال موسى - 5-20#Teks ayat|Al-Ma'idah 5:20]]
+  - Bentuk ayat: `وَإِذْ`
+  - Makna pada ayat: dan ketika
+  - Fungsi gramatikal: REM – prefixed resumption particle ; T – time adverb ; الواو استئنافية ; ظرف زمان
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; T – time adverb ; الواو استئنافية ; ظرف زمان`
+  - Sumber: [QAC 5:20:1](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A20%3A1%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذ قال موسى - 5-20#Teks ayat|Al-Ma'idah 5:20]]
+  - Bentuk ayat: `إِذْ`
+  - Makna pada ayat: ketika
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 5:20:10](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A20%3A10%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/واتل عليهم نبأ - 5-27#Teks ayat|Al-Ma'idah 5:27]]
+  - Bentuk ayat: `إِذْ`
+  - Makna pada ayat: ketika
+  - Fungsi gramatikal: T – time adverb ; ظرف زمان
+  - Morfologi QAC: `T – time adverb ; ظرف زمان`
+  - Sumber: [QAC 5:27:7](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A27%3A7%29)
 
 ## Pertanyaan terbuka
 

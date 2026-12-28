@@ -6,6 +6,7 @@ part_of_speech: "fiil (QAC POS V)"
 meaning: "kamu membunuh"
 occurrences:
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فلما أن أراد - 28-19#Teks ayat|Al-Qasas 28:19]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لئن بسطت إلي - 5-28#Teks ayat|Al-Ma'idah 5:28]]"
 cssclasses:
   - arabic-note
 ---
@@ -42,6 +43,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person feminine singular imperfect verb, subjunctive mood ; PRON – 1st person singular object pronoun ; فعل مضارع منصوب والياء ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 28:19:14](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A19%3A14%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/لئن بسطت إلي - 5-28#Teks ayat|Al-Ma'idah 5:28]]
+  - Bentuk ayat: `لِتَقْتُلَنِي`
+  - Makna pada ayat: untuk membunuhmu
+  - Fungsi gramatikal: PRP – prefixed particle of purpose lām ; V – 2nd person masculine singular imperfect verb, subjunctive mood ; PRON – 1st person singular object pronoun ; اللام لام التعليل ; فعل مضارع منصوب والياء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `لِ` (segmen QAC PRP), `نِي` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `PRP – prefixed particle of purpose lām ; V – 2nd person masculine singular imperfect verb, subjunctive mood ; PRON – 1st person singular object pronoun ; اللام لام التعليل ; فعل مضارع منصوب والياء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 5:28:5](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A28%3A5%29)
 
 ## Pertanyaan terbuka
 

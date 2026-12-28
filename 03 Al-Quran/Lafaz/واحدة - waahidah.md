@@ -30,6 +30,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/وما كان الناس - 10-19#Teks ayat|Yunus 10:19]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/هو الذي خلقكم - 7-189#Teks ayat|Al-A'raf 7:189]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي أنشأكم - 6-98#Teks ayat|Al-An'am 6:98]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وأنزلنا إليك الكتاب - 5-48#Teks ayat|Al-Ma'idah 5:48]]"
 cssclasses:
   - arabic-note
 ---
@@ -258,6 +259,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `ADJ – genitive feminine indefinite adjective ; صفة مجرورة`
   - Sumber: [QAC 6:98:6](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A98%3A6%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وأنزلنا إليك الكتاب - 5-48#Teks ayat|Al-Ma'idah 5:48]]
+  - Bentuk ayat: `وَاحِدَةً`
+  - Makna pada ayat: yang satu
+  - Fungsi gramatikal: ADJ – accusative feminine indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative feminine indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 5:48:35](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A48%3A35%29)
 
 ## Pertanyaan terbuka
 

@@ -317,6 +317,22 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي أنشأكم - 6-98#Teks ayat|Al-An'am 6:98]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي أنزل - 6-99#Teks ayat|Al-An'am 6:99]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وكذلك نصرف الآيات - 6-105#Teks ayat|Al-An'am 6:105]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-2#Teks ayat|Al-Ma'idah 5:2]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-8#Teks ayat|Al-Ma'idah 5:8]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-11#Teks ayat|Al-Ma'idah 5:11]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذ قال موسى - 5-20#Teks ayat|Al-Ma'idah 5:20]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا قوم ادخلوا الأرض - 5-21#Teks ayat|Al-Ma'idah 5:21]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قالوا يا موسى إن - 5-22#Teks ayat|Al-Ma'idah 5:22]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قال رب إني - 5-25#Teks ayat|Al-Ma'idah 5:25]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قال فإنها محرمة - 5-26#Teks ayat|Al-Ma'idah 5:26]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الرسول لا - 5-41#Teks ayat|Al-Ma'idah 5:41]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/أفحكم الجاهلية يبغون - 5-50#Teks ayat|Al-Ma'idah 5:50]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-51#Teks ayat|Al-Ma'idah 5:51]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-54#Teks ayat|Al-Ma'idah 5:54]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذا ناديتم إلى - 5-58#Teks ayat|Al-Ma'idah 5:58]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الرسول بلغ - 5-67#Teks ayat|Al-Ma'idah 5:67]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قل يا أهل الكتاب - 5-68#Teks ayat|Al-Ma'idah 5:68]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قل يا أهل الكتاب - 5-77#Teks ayat|Al-Ma'idah 5:77]]"
 cssclasses:
   - arabic-note
 ---
@@ -3234,6 +3250,148 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine indefinite noun ; جار ومجرور`
   - Sumber: [QAC 6:105:7](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A105%3A7%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-2#Teks ayat|Al-Ma'idah 5:2]]
+  - Bentuk ayat: `قَوْمٍ`
+  - Makna pada ayat: suatu kaum
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 5:2:30](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A2%3A30%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-8#Teks ayat|Al-Ma'idah 5:8]]
+  - Bentuk ayat: `قَوْمٍ`
+  - Makna pada ayat: kaum
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 5:8:12](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A8%3A12%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-11#Teks ayat|Al-Ma'idah 5:11]]
+  - Bentuk ayat: `قَوْمٌ`
+  - Makna pada ayat: kaum
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 5:11:10](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A11%3A10%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذ قال موسى - 5-20#Teks ayat|Al-Ma'idah 5:20]]
+  - Bentuk ayat: `لِقَوْمِهِ`
+  - Makna pada ayat: kepada kaumnya
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `لِ` (huruf jar prefiks), `هِ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; جار ومجرور والهاء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 5:20:4](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A20%3A4%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذ قال موسى - 5-20#Teks ayat|Al-Ma'idah 5:20]]
+  - Bentuk ayat: `يَا قَوْمِ`
+  - Makna pada ayat: wahai kaumku
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – accusative masculine noun ; PRON – 1st person singular possessive pronoun ; أداة نداء ; اسم منصوب والياء المحذوفة ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `يَا` (segmen QAC VOC), `ي` (pronomina terikat; ya’ tidak tertulis pada token)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – accusative masculine noun ; PRON – 1st person singular possessive pronoun ; أداة نداء ; اسم منصوب والياء المحذوفة ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 5:20:5](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A20%3A5%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا قوم ادخلوا الأرض - 5-21#Teks ayat|Al-Ma'idah 5:21]]
+  - Bentuk ayat: `يَا قَوْمِ`
+  - Makna pada ayat: wahai kaumku
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – accusative masculine noun ; PRON – 1st person singular possessive pronoun ; أداة نداء ; اسم منصوب والياء المحذوفة ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `يَا` (segmen QAC VOC), `ي` (pronomina terikat; ya’ tidak tertulis pada token)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – accusative masculine noun ; PRON – 1st person singular possessive pronoun ; أداة نداء ; اسم منصوب والياء المحذوفة ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 5:21:1](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A21%3A1%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/قالوا يا موسى إن - 5-22#Teks ayat|Al-Ma'idah 5:22]]
+  - Bentuk ayat: `قَوْمًا`
+  - Makna pada ayat: kaum
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 5:22:5](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A22%3A5%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/قال رب إني - 5-25#Teks ayat|Al-Ma'idah 5:25]]
+  - Bentuk ayat: `الْقَوْمِ`
+  - Makna pada ayat: kaum
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 5:25:12](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A25%3A12%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/قال فإنها محرمة - 5-26#Teks ayat|Al-Ma'idah 5:26]]
+  - Bentuk ayat: `الْقَوْمِ`
+  - Makna pada ayat: kaum
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 5:26:13](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A26%3A13%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الرسول لا - 5-41#Teks ayat|Al-Ma'idah 5:41]]
+  - Bentuk ayat: `لِقَوْمٍ`
+  - Makna pada ayat: kepada kaum/orang
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine indefinite noun ; جار ومجرور
+  - Imbuhan: `لِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 5:41:23](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A41%3A23%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/أفحكم الجاهلية يبغون - 5-50#Teks ayat|Al-Ma'idah 5:50]]
+  - Bentuk ayat: `لِّقَوْمٍ`
+  - Makna pada ayat: bagi kaum
+  - Fungsi gramatikal: P – prefixed preposition lām ; N – genitive masculine indefinite noun ; جار ومجرور
+  - Imbuhan: `لِّ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition lām ; N – genitive masculine indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 5:50:9](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A50%3A9%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-51#Teks ayat|Al-Ma'idah 5:51]]
+  - Bentuk ayat: `الْقَوْمَ`
+  - Makna pada ayat: kaum/golongan
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 5:51:21](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A51%3A21%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-54#Teks ayat|Al-Ma'idah 5:54]]
+  - Bentuk ayat: `بِقَوْمٍ`
+  - Makna pada ayat: dengan suatu kaum
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks)
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine indefinite noun ; جار ومجرور`
+  - Sumber: [QAC 5:54:12](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A54%3A12%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذا ناديتم إلى - 5-58#Teks ayat|Al-Ma'idah 5:58]]
+  - Bentuk ayat: `قَوْمٌ`
+  - Makna pada ayat: kaum
+  - Fungsi gramatikal: N – nominative masculine indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 5:58:10](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A58%3A10%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الرسول بلغ - 5-67#Teks ayat|Al-Ma'idah 5:67]]
+  - Bentuk ayat: `الْقَوْمَ`
+  - Makna pada ayat: kaum
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 5:67:23](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A67%3A23%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/قل يا أهل الكتاب - 5-68#Teks ayat|Al-Ma'idah 5:68]]
+  - Bentuk ayat: `الْقَوْمِ`
+  - Makna pada ayat: kaum
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 5:68:29](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A68%3A29%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/قل يا أهل الكتاب - 5-77#Teks ayat|Al-Ma'idah 5:77]]
+  - Bentuk ayat: `قَوْمٍ`
+  - Makna pada ayat: kaum/orang-orang
+  - Fungsi gramatikal: N – genitive masculine indefinite noun ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
+  - Sumber: [QAC 5:77:13](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A77%3A13%29)
 
 ## Pertanyaan terbuka
 

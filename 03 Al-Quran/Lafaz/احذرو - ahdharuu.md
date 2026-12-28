@@ -7,6 +7,7 @@ meaning: "berhati-hatilah"
 occurrences:
   - "[[03 Al-Quran/Ayat/064 At-Taghabun/يا أيها الذين آمنوا - 64-14#Teks ayat|At-Taghabun 64:14]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وأطيعوا الله وأطيعوا - 5-92#Teks ayat|Al-Ma'idah 5:92]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الرسول لا - 5-41#Teks ayat|Al-Ma'idah 5:41]]"
 cssclasses:
   - arabic-note
 ---
@@ -51,6 +52,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; الواو عاطفة ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
   - Sumber: [QAC 5:92:5](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A92%3A5%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الرسول لا - 5-41#Teks ayat|Al-Ma'idah 5:41]]
+  - Bentuk ayat: `فَاحْذَرُوا ۚ`
+  - Makna pada ayat: maka hati-hatilah kamu
+  - Fungsi gramatikal: RSLT – prefixed result particle ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; الفاء واقعة في جواب الشرط ; فعل أمر والواو ضمير متصل في محل رفع فاعل
+  - Imbuhan: `فَ` (segmen QAC RSLT), `وا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `RSLT – prefixed result particle ; V – 2nd person masculine plural imperative verb ; PRON – subject pronoun ; الفاء واقعة في جواب الشرط ; فعل أمر والواو ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 5:41:40](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A41%3A40%29)
 
 ## Pertanyaan terbuka
 

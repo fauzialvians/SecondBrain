@@ -19,6 +19,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/وعد الله المنافقين - 9-68#Teks ayat|At-Tawbah 9:68]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/وعد الله المؤمنين - 9-72#Teks ayat|At-Tawbah 9:72]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/ونادى أصحاب الجنة - 7-44#Teks ayat|Al-A'raf 7:44]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وعد الله الذين - 5-9#Teks ayat|Al-Ma'idah 5:9]]"
 cssclasses:
   - arabic-note
 ---
@@ -165,6 +166,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 7:44:16](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A44%3A16%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وعد الله الذين - 5-9#Teks ayat|Al-Ma'idah 5:9]]
+  - Bentuk ayat: `وَعَدَ`
+  - Makna pada ayat: telah menjanjikan
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 5:9:1](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A9%3A1%29)
 
 ## Pertanyaan terbuka
 

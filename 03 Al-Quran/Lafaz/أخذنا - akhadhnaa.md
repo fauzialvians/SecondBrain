@@ -23,6 +23,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فلما نسوا ما - 7-165#Teks ayat|Al-A'raf 7:165]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ولقد أرسلنا إلى - 6-42#Teks ayat|Al-An'am 6:42]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/فلما نسوا ما - 6-44#Teks ayat|Al-An'am 6:44]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ورفعنا فوقهم الطور - 4-154#Teks ayat|An-Nisa 4:154]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ومن الذين قالوا - 5-14#Teks ayat|Al-Ma'idah 5:14]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لقد أخذنا ميثاق - 5-70#Teks ayat|Al-Ma'idah 5:70]]"
 cssclasses:
   - arabic-note
 ---
@@ -213,6 +216,30 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; PRON – 3rd person masculine plural object pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 6:44:16](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A44%3A16%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ورفعنا فوقهم الطور - 4-154#Teks ayat|An-Nisa 4:154]]
+  - Bentuk ayat: `وَأَخَذْنَا`
+  - Makna pada ayat: dan Kami telah mengambil
+  - Fungsi gramatikal: CONJ – prefixed conjunction wa (and) ; V – 1st person plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `وَ` (partikel penghubung prefiks), `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 1st person plural perfect verb ; PRON – subject pronoun ; الواو عاطفة ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 4:154:16](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A154%3A16%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/ومن الذين قالوا - 5-14#Teks ayat|Al-Ma'idah 5:14]]
+  - Bentuk ayat: `أَخَذْنَا`
+  - Makna pada ayat: Kami telah mengambil
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 5:14:6](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A14%3A6%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/لقد أخذنا ميثاق - 5-70#Teks ayat|Al-Ma'idah 5:70]]
+  - Bentuk ayat: `أَخَذْنَا`
+  - Makna pada ayat: Kami telah mengambil
+  - Fungsi gramatikal: V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل
+  - Imbuhan: `نَا` (penanda subjek/konjugasi fiil; dipertahankan dalam identitas)
+  - Morfologi QAC: `V – 1st person plural perfect verb ; PRON – subject pronoun ; فعل ماض و«نا» ضمير متصل في محل رفع فاعل`
+  - Sumber: [QAC 5:70:2](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A70%3A2%29)
 
 ## Pertanyaan terbuka
 

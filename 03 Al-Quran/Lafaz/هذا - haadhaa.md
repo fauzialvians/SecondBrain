@@ -198,6 +198,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/فلما رأى القمر - 6-77#Teks ayat|Al-An'am 6:77]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/فلما رأى الشمس - 6-78#Teks ayat|Al-An'am 6:78]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وهذا كتاب أنزلناه - 6-92#Teks ayat|Al-An'am 6:92]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/فبعث الله غرابا - 5-31#Teks ayat|Al-Ma'idah 5:31]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الرسول لا - 5-41#Teks ayat|Al-Ma'idah 5:41]]"
 cssclasses:
   - arabic-note
 ---
@@ -1734,6 +1736,20 @@ cssclasses:
   - Imbuhan: `وَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; DEM – masculine singular demonstrative pronoun ; الواو استئنافية ; اسم اشارة`
   - Sumber: [QAC 6:92:1](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A92%3A1%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/فبعث الله غرابا - 5-31#Teks ayat|Al-Ma'idah 5:31]]
+  - Bentuk ayat: `هَٰذَا`
+  - Makna pada ayat: ini
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 5:31:18](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A31%3A18%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الرسول لا - 5-41#Teks ayat|Al-Ma'idah 5:41]]
+  - Bentuk ayat: `هَٰذَا`
+  - Makna pada ayat: ini
+  - Fungsi gramatikal: DEM – masculine singular demonstrative pronoun ; اسم اشارة
+  - Morfologi QAC: `DEM – masculine singular demonstrative pronoun ; اسم اشارة`
+  - Sumber: [QAC 5:41:35](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A41%3A35%29)
 
 ## Pertanyaan terbuka
 

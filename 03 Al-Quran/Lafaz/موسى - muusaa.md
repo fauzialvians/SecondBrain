@@ -117,6 +117,11 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ثم آتينا موسى - 6-154#Teks ayat|Al-An'am 6:154]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ووهبنا له إسحاق - 6-84#Teks ayat|Al-An'am 6:84]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وما قدروا الله - 6-91#Teks ayat|Al-An'am 6:91]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يسألك أهل الكتاب - 4-153#Teks ayat|An-Nisa 4:153]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/ورسلا قد قصصناهم - 4-164#Teks ayat|An-Nisa 4:164]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذ قال موسى - 5-20#Teks ayat|Al-Ma'idah 5:20]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قالوا يا موسى إن - 5-22#Teks ayat|Al-Ma'idah 5:22]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قالوا يا موسى إنا - 5-24#Teks ayat|Al-Ma'idah 5:24]]"
 cssclasses:
   - arabic-note
 ---
@@ -984,6 +989,50 @@ cssclasses:
   - Fungsi gramatikal: PN – nominative masculine proper noun → Musa ; اسم علم مرفوع
   - Morfologi QAC: `PN – nominative masculine proper noun → Musa ; اسم علم مرفوع`
   - Sumber: [QAC 6:91:22](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A91%3A22%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يسألك أهل الكتاب - 4-153#Teks ayat|An-Nisa 4:153]]
+  - Bentuk ayat: `مُوسَىٰ`
+  - Makna pada ayat: Musa
+  - Fungsi gramatikal: PN – accusative masculine proper noun → Musa ; اسم علم منصوب
+  - Morfologi QAC: `PN – accusative masculine proper noun → Musa ; اسم علم منصوب`
+  - Sumber: [QAC 4:153:12](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A153%3A12%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يسألك أهل الكتاب - 4-153#Teks ayat|An-Nisa 4:153]]
+  - Bentuk ayat: `مُوسَىٰ`
+  - Makna pada ayat: Musa
+  - Fungsi gramatikal: PN – accusative masculine proper noun → Musa ; اسم علم منصوب
+  - Morfologi QAC: `PN – accusative masculine proper noun → Musa ; اسم علم منصوب`
+  - Sumber: [QAC 4:153:35](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A153%3A35%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/ورسلا قد قصصناهم - 4-164#Teks ayat|An-Nisa 4:164]]
+  - Bentuk ayat: `مُوسَىٰ`
+  - Makna pada ayat: Musa
+  - Fungsi gramatikal: PN – accusative masculine proper noun → Musa ; اسم علم منصوب
+  - Morfologi QAC: `PN – accusative masculine proper noun → Musa ; اسم علم منصوب`
+  - Sumber: [QAC 4:164:13](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A164%3A13%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذ قال موسى - 5-20#Teks ayat|Al-Ma'idah 5:20]]
+  - Bentuk ayat: `مُوسَىٰ`
+  - Makna pada ayat: Musa
+  - Fungsi gramatikal: PN – nominative masculine proper noun → Musa ; اسم علم مرفوع
+  - Morfologi QAC: `PN – nominative masculine proper noun → Musa ; اسم علم مرفوع`
+  - Sumber: [QAC 5:20:3](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A20%3A3%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/قالوا يا موسى إن - 5-22#Teks ayat|Al-Ma'idah 5:22]]
+  - Bentuk ayat: `يَا مُوسَىٰ`
+  - Makna pada ayat: wahai Musa
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; PN – accusative masculine proper noun → Musa ; أداة نداء ; اسم علم منصوب
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; PN – accusative masculine proper noun → Musa ; أداة نداء ; اسم علم منصوب`
+  - Sumber: [QAC 5:22:2](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A22%3A2%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/قالوا يا موسى إنا - 5-24#Teks ayat|Al-Ma'idah 5:24]]
+  - Bentuk ayat: `يَا مُوسَىٰ`
+  - Makna pada ayat: wahai Musa
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; PN – accusative masculine proper noun → Musa ; أداة نداء ; اسم علم منصوب
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; PN – accusative masculine proper noun → Musa ; أداة نداء ; اسم علم منصوب`
+  - Sumber: [QAC 5:24:2](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A24%3A2%29)
 
 ## Pertanyaan terbuka
 

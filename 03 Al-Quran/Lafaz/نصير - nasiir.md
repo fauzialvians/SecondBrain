@@ -20,6 +20,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/إن الله له - 9-116#Teks ayat|At-Tawbah 9:116]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/يحلفون بالله ما - 9-74#Teks ayat|At-Tawbah 9:74]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/وإن تولوا فاعلموا - 8-40#Teks ayat|Al-Anfal 8:40]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/فأما الذين آمنوا - 4-173#Teks ayat|An-Nisa 4:173]]"
 cssclasses:
   - arabic-note
 ---
@@ -167,6 +168,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
   - Sumber: [QAC 8:40:10](https://corpus.quran.com/wordmorphology.jsp?location=%288%3A40%3A10%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/فأما الذين آمنوا - 4-173#Teks ayat|An-Nisa 4:173]]
+  - Bentuk ayat: `نَصِيرًا`
+  - Makna pada ayat: penolong
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 4:173:26](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A173%3A26%29)
 
 ## Pertanyaan terbuka
 

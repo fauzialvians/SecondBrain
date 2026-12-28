@@ -20,6 +20,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/ألا إن لله - 10-66#Teks ayat|Yunus 10:66]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وإن تطع أكثر - 6-116#Teks ayat|Al-An'am 6:116]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/سيقول الذين أشركوا - 6-148#Teks ayat|Al-An'am 6:148]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وقولهم إنا قتلنا - 4-157#Teks ayat|An-Nisa 4:157]]"
 cssclasses:
   - arabic-note
 ---
@@ -190,6 +191,14 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 6:148:33](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A148%3A33%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وقولهم إنا قتلنا - 4-157#Teks ayat|An-Nisa 4:157]]
+  - Bentuk ayat: `الظَّنِّ ۚ`
+  - Makna pada ayat: persangkaan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 4:157:31](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A157%3A31%29)
 
 ## Pertanyaan terbuka
 

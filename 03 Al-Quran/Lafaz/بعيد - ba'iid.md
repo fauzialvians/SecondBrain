@@ -24,6 +24,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/014 Ibrahim/مثل الذين كفروا - 14-18#Teks ayat|Ibrahim 14:18]]"
   - "[[03 Al-Quran/Ayat/011 Hud/مسومة عند ربك - 11-83#Teks ayat|Hud 11:83]]"
   - "[[03 Al-Quran/Ayat/011 Hud/ويا قوم لا يجرمنكم - 11-89#Teks ayat|Hud 11:89]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/إن الذين كفروا - 4-167#Teks ayat|An-Nisa 4:167]]"
 cssclasses:
   - arabic-note
 ---
@@ -205,6 +206,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine singular indefinite noun ; جار ومجرور`
   - Sumber: [QAC 11:89:22](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A89%3A22%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/إن الذين كفروا - 4-167#Teks ayat|An-Nisa 4:167]]
+  - Bentuk ayat: `بَعِيدًا`
+  - Makna pada ayat: sejauh-jauhnya
+  - Fungsi gramatikal: ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `ADJ – accusative masculine singular indefinite adjective ; صفة منصوبة`
+  - Sumber: [QAC 4:167:11](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A167%3A11%29)
 
 ## Pertanyaan terbuka
 

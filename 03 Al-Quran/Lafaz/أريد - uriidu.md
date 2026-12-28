@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/051 Adh-Dhariyat/ما أريد منهم - 51-57#Teks ayat|Adh-Dhariyat 51:57]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/قال إني أريد - 28-27#Teks ayat|Al-Qasas 28:27]]"
   - "[[03 Al-Quran/Ayat/011 Hud/قال يا قوم أرأيتم - 11-88#Teks ayat|Hud 11:88]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إني أريد أن - 5-29#Teks ayat|Al-Ma'idah 5:29]]"
 cssclasses:
   - arabic-note
 ---
@@ -77,6 +78,13 @@ cssclasses:
   - Fungsi gramatikal: V – 1st person singular (form IV) imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 1st person singular (form IV) imperfect verb ; فعل مضارع`
   - Sumber: [QAC 11:88:23](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A88%3A23%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/إني أريد أن - 5-29#Teks ayat|Al-Ma'idah 5:29]]
+  - Bentuk ayat: `أُرِيدُ`
+  - Makna pada ayat: aku ingin
+  - Fungsi gramatikal: V – 1st person singular (form IV) imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 1st person singular (form IV) imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 5:29:2](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A29%3A2%29)
 
 ## Pertanyaan terbuka
 

@@ -13,6 +13,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/خذ العفو وأمر - 7-199#Teks ayat|Al-A'raf 7:199]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وإذا رأيت الذين - 6-68#Teks ayat|Al-An'am 6:68]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/اتبع ما أوحي - 6-106#Teks ayat|Al-An'am 6:106]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/سماعون للكذب أكالون - 5-42#Teks ayat|Al-Ma'idah 5:42]]"
 cssclasses:
   - arabic-note
 ---
@@ -102,6 +103,13 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 2nd person masculine singular (form IV) imperative verb ; الواو عاطفة ; فعل أمر`
   - Sumber: [QAC 6:106:11](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A106%3A11%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/سماعون للكذب أكالون - 5-42#Teks ayat|Al-Ma'idah 5:42]]
+  - Bentuk ayat: `أَعْرِضْ`
+  - Makna pada ayat: berpalinglah
+  - Fungsi gramatikal: V – 2nd person masculine singular (form IV) imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular (form IV) imperative verb ; فعل أمر`
+  - Sumber: [QAC 5:42:10](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A42%3A10%29)
 
 ## Pertanyaan terbuka
 

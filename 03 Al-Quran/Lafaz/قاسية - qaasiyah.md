@@ -7,6 +7,7 @@ meaning: "yang keras/membatu"
 occurrences:
   - "[[03 Al-Quran/Ayat/039 Az-Zumar/أفمن شرح الله - 39-22#Teks ayat|Az-Zumar 39:22]]"
   - "[[03 Al-Quran/Ayat/022 Al-Hajj/ليجعل ما يلقي - 22-53#Teks ayat|Al-Hajj 22:53]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/فبما نقضهم ميثاقهم - 5-13#Teks ayat|Al-Ma'idah 5:13]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive feminine active participle ; الواو عاطفة ; اسم مجرور`
   - Sumber: [QAC 22:53:10](https://corpus.quran.com/wordmorphology.jsp?location=%2822%3A53%3A10%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/فبما نقضهم ميثاقهم - 5-13#Teks ayat|Al-Ma'idah 5:13]]
+  - Bentuk ayat: `قَاسِيَةً ۖ`
+  - Makna pada ayat: keras membatu
+  - Fungsi gramatikal: N – accusative feminine indefinite active participle ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative feminine indefinite active participle ; اسم منصوب`
+  - Sumber: [QAC 5:13:7](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A13%3A7%29)
 
 ## Pertanyaan terbuka
 

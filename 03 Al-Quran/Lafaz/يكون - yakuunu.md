@@ -25,6 +25,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذ قال الله - 5-116#Teks ayat|Al-Ma'idah 5:116]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي خلق - 6-73#Teks ayat|Al-An'am 6:73]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/بديع السماوات والأرض - 6-101#Teks ayat|Al-An'am 6:101]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وإن من أهل - 4-159#Teks ayat|An-Nisa 4:159]]"
 cssclasses:
   - arabic-note
 ---
@@ -200,6 +201,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
   - Sumber: [QAC 6:101:5](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A101%3A5%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وإن من أهل - 4-159#Teks ayat|An-Nisa 4:159]]
+  - Bentuk ayat: `يَكُونُ`
+  - Makna pada ayat: adalah ia (Isa)
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; فعل مضارع
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; فعل مضارع`
+  - Sumber: [QAC 4:159:12](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A159%3A12%29)
 
 ## Pertanyaan terbuka
 

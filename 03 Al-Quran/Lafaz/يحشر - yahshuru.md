@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/وإن ربك هو - 15-25#Teks ayat|Al-Hijr 15:25]]"
   - "[[03 Al-Quran/Ayat/010 Yunus/ويوم يحشرهم كأن - 10-45#Teks ayat|Yunus 10:45]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ويوم يحشرهم جميعا - 6-128#Teks ayat|Al-An'am 6:128]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/لن يستنكف المسيح - 4-172#Teks ayat|An-Nisa 4:172]]"
 cssclasses:
   - arabic-note
 ---
@@ -81,6 +82,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 6:128:2](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A128%3A2%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/لن يستنكف المسيح - 4-172#Teks ayat|An-Nisa 4:172]]
+  - Bentuk ayat: `فَسَيَحْشُرُهُمْ`
+  - Makna pada ayat: maka Dia/Allah akan mengumpulkan mereka
+  - Fungsi gramatikal: RSLT – prefixed result particle ; FUT – prefixed future particle sa ; V – 3rd person masculine singular imperfect verb ; PRON – 3rd person masculine plural object pronoun ; الفاء واقعة في جواب الشرط ; حرف استقبال ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (segmen QAC RSLT), `سَ` (segmen QAC FUT), `هُمْ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `RSLT – prefixed result particle ; FUT – prefixed future particle sa ; V – 3rd person masculine singular imperfect verb ; PRON – 3rd person masculine plural object pronoun ; الفاء واقعة في جواب الشرط ; حرف استقبال ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 4:172:16](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A172%3A16%29)
 
 ## Pertanyaan terbuka
 

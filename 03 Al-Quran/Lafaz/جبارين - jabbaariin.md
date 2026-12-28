@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "orang-orang yang kejam/bengis"
 occurrences:
   - "[[03 Al-Quran/Ayat/026 Ash-Shu'ara/وإذا بطشتم بطشتم - 26-130#Teks ayat|Ash-Shu'ara 26:130]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قالوا يا موسى إن - 5-22#Teks ayat|Al-Ma'idah 5:22]]"
 cssclasses:
   - arabic-note
 ---
@@ -39,6 +40,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
   - Sumber: [QAC 26:130:4](https://corpus.quran.com/wordmorphology.jsp?location=%2826%3A130%3A4%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/قالوا يا موسى إن - 5-22#Teks ayat|Al-Ma'idah 5:22]]
+  - Bentuk ayat: `جَبَّارِينَ`
+  - Makna pada ayat: gagah perkasa
+  - Fungsi gramatikal: ADJ – accusative masculine plural adjective ; صفة منصوبة
+  - Morfologi QAC: `ADJ – accusative masculine plural adjective ; صفة منصوبة`
+  - Sumber: [QAC 5:22:6](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A22%3A6%29)
 
 ## Pertanyaan terbuka
 

@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/060 Al-Mumtahanah/إنما ينهاكم الله - 60-9#Teks ayat|Al-Mumtahanah 60:9]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/إن الله يأمر - 16-90#Teks ayat|An-Nahl 16:90]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/الذين يتبعون الرسول - 7-157#Teks ayat|Al-A'raf 7:157]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لولا ينهاهم الربانيون - 5-63#Teks ayat|Al-Ma'idah 5:63]]"
 cssclasses:
   - arabic-note
 ---
@@ -79,6 +80,15 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; V – 3rd person masculine singular imperfect verb ; PRON – 3rd person masculine plural object pronoun ; الواو عاطفة ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به`
   - Sumber: [QAC 7:157:15](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A157%3A15%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/لولا ينهاهم الربانيون - 5-63#Teks ayat|Al-Ma'idah 5:63]]
+  - Bentuk ayat: `يَنْهَاهُمُ`
+  - Makna pada ayat: melarang mereka
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `هُمُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb ; PRON – 3rd person masculine plural object pronoun ; فعل مضارع و«هم» ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 5:63:2](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A63%3A2%29)
 
 ## Pertanyaan terbuka
 

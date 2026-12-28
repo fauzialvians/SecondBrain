@@ -42,6 +42,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/لهم دار السلام - 6-127#Teks ayat|Al-An'am 6:127]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وبينهما حجاب وعلى - 7-46#Teks ayat|Al-A'raf 7:46]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وإذا جاءك الذين - 6-54#Teks ayat|Al-An'am 6:54]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يهدي به الله - 5-16#Teks ayat|Al-Ma'idah 5:16]]"
 cssclasses:
   - arabic-note
 ---
@@ -396,6 +397,14 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – nominative masculine indefinite noun ; اسم مرفوع`
   - Sumber: [QAC 6:54:7](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A54%3A7%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يهدي به الله - 5-16#Teks ayat|Al-Ma'idah 5:16]]
+  - Bentuk ayat: `السَّلَامِ`
+  - Makna pada ayat: keselamatan
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 5:16:8](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A16%3A8%29)
 
 ## Pertanyaan terbuka
 

@@ -56,6 +56,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/010 Yunus/إن الذين آمنوا - 10-9#Teks ayat|Yunus 10:9]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/والذين آمنوا وعملوا - 7-42#Teks ayat|Al-A'raf 7:42]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ليس على الذين - 5-93#Teks ayat|Al-Ma'idah 5:93]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/فأما الذين آمنوا - 4-173#Teks ayat|An-Nisa 4:173]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وعد الله الذين - 5-9#Teks ayat|Al-Ma'idah 5:9]]"
 cssclasses:
   - arabic-note
 ---
@@ -498,6 +500,22 @@ cssclasses:
   - Imbuhan: `ال` (artikel penentu isim)
   - Morfologi QAC: `N – accusative feminine plural active participle ; اسم منصوب`
   - Sumber: [QAC 5:93:15](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A93%3A15%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/فأما الذين آمنوا - 4-173#Teks ayat|An-Nisa 4:173]]
+  - Bentuk ayat: `الصَّالِحَاتِ`
+  - Makna pada ayat: kebajikan/saleh
+  - Fungsi gramatikal: N – accusative feminine plural active participle ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 4:173:5](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A173%3A5%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وعد الله الذين - 5-9#Teks ayat|Al-Ma'idah 5:9]]
+  - Bentuk ayat: `الصَّالِحَاتِ ۙ`
+  - Makna pada ayat: kebajikan/saleh
+  - Fungsi gramatikal: N – accusative feminine plural active participle ; اسم منصوب
+  - Imbuhan: `ال` (artikel penentu isim)
+  - Morfologi QAC: `N – accusative feminine plural active participle ; اسم منصوب`
+  - Sumber: [QAC 5:9:6](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A9%3A6%29)
 
 ## Pertanyaan terbuka
 

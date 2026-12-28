@@ -72,6 +72,10 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قل أرأيتم إن - 6-46#Teks ayat|Al-An'am 6:46]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قل هو القادر - 6-65#Teks ayat|Al-An'am 6:65]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وكيف أخاف ما - 6-81#Teks ayat|Al-An'am 6:81]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/فبعث الله غرابا - 5-31#Teks ayat|Al-Ma'idah 5:31]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وكيف يحكمونك وعندهم - 5-43#Teks ayat|Al-Ma'idah 5:43]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وقالت اليهود يد - 5-64#Teks ayat|Al-Ma'idah 5:64]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ما المسيح ابن - 5-75#Teks ayat|Al-Ma'idah 5:75]]"
 cssclasses:
   - arabic-note
 ---
@@ -582,6 +586,35 @@ cssclasses:
   - Imbuhan: `وَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; INTG – interrogative noun ; الواو استئنافية ; اسم استفهام`
   - Sumber: [QAC 6:81:1](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A81%3A1%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/فبعث الله غرابا - 5-31#Teks ayat|Al-Ma'idah 5:31]]
+  - Bentuk ayat: `كَيْفَ`
+  - Makna pada ayat: bagaimana
+  - Fungsi gramatikal: N – accusative noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative noun ; اسم منصوب`
+  - Sumber: [QAC 5:31:8](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A31%3A8%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وكيف يحكمونك وعندهم - 5-43#Teks ayat|Al-Ma'idah 5:43]]
+  - Bentuk ayat: `وَكَيْفَ`
+  - Makna pada ayat: dan bagaimana
+  - Fungsi gramatikal: REM – prefixed resumption particle ; INTG – interrogative noun ; الواو استئنافية ; اسم استفهام
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; INTG – interrogative noun ; الواو استئنافية ; اسم استفهام`
+  - Sumber: [QAC 5:43:1](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A43%3A1%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وقالت اليهود يد - 5-64#Teks ayat|Al-Ma'idah 5:64]]
+  - Bentuk ayat: `كَيْفَ`
+  - Makna pada ayat: sebagaimana
+  - Fungsi gramatikal: N – accusative noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative noun ; اسم منصوب`
+  - Sumber: [QAC 5:64:15](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A64%3A15%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/ما المسيح ابن - 5-75#Teks ayat|Al-Ma'idah 5:75]]
+  - Bentuk ayat: `كَيْفَ`
+  - Makna pada ayat: bagaimana
+  - Fungsi gramatikal: N – accusative noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative noun ; اسم منصوب`
+  - Sumber: [QAC 5:75:18](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A75%3A18%29)
 
 ## Pertanyaan terbuka
 

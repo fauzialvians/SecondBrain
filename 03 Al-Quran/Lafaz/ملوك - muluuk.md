@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "raja-raja"
 occurrences:
   - "[[03 Al-Quran/Ayat/027 An-Naml/قالت إن الملوك - 27-34#Teks ayat|An-Naml 27:34]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذ قال موسى - 5-20#Teks ayat|Al-Ma'idah 5:20]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – accusative masculine plural noun → King ; اسم منصوب`
   - Sumber: [QAC 27:34:3](https://corpus.quran.com/wordmorphology.jsp?location=%2827%3A34%3A3%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وإذ قال موسى - 5-20#Teks ayat|Al-Ma'idah 5:20]]
+  - Bentuk ayat: `مُّلُوكًا`
+  - Makna pada ayat: penguasa-penguasa
+  - Fungsi gramatikal: N – accusative masculine plural indefinite noun → King ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine plural indefinite noun → King ; اسم منصوب`
+  - Sumber: [QAC 5:20:15](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A20%3A15%29)
 
 ## Pertanyaan terbuka
 

@@ -6,6 +6,7 @@ part_of_speech: "partikel negatif (QAC POS NEG)"
 meaning: "agar supaya"
 occurrences:
   - "[[03 Al-Quran/Ayat/057 Al-Hadid/لئلا يعلم أهل - 57-29#Teks ayat|Al-Hadid 57:29]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/رسلا مبشرين ومنذرين - 4-165#Teks ayat|An-Nisa 4:165]]"
 cssclasses:
   - arabic-note
 ---
@@ -41,6 +42,14 @@ cssclasses:
   - Imbuhan: `لِّ` (segmen QAC PRP)
   - Morfologi QAC: `PRP – prefixed particle of purpose lām ; NEG – negative particle ; اللام لام التعليل ; حرف نفي`
   - Sumber: [QAC 57:29:1](https://corpus.quran.com/wordmorphology.jsp?location=%2857%3A29%3A1%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/رسلا مبشرين ومنذرين - 4-165#Teks ayat|An-Nisa 4:165]]
+  - Bentuk ayat: `لِئَلَّا`
+  - Makna pada ayat: supaya tidak
+  - Fungsi gramatikal: PRP – prefixed particle of purpose lām ; NEG – negative particle ; اللام لام التعليل ; حرف نفي
+  - Imbuhan: `لِ` (segmen QAC PRP)
+  - Morfologi QAC: `PRP – prefixed particle of purpose lām ; NEG – negative particle ; اللام لام التعليل ; حرف نفي`
+  - Sumber: [QAC 4:165:4](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A165%3A4%29)
 
 ## Pertanyaan terbuka
 

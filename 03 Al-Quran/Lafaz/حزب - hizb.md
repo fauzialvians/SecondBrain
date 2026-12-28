@@ -10,6 +10,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/035 Fatir/إن الشيطان لكم - 35-6#Teks ayat|Fatir 35:6]]"
   - "[[03 Al-Quran/Ayat/030 Ar-Rum/من الذين فرقوا - 30-32#Teks ayat|Ar-Rum 30:32]]"
   - "[[03 Al-Quran/Ayat/023 Al-Mu'minun/فتقطعوا أمرهم بينهم - 23-53#Teks ayat|Al-Mu'minun 23:53]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ومن يتول الله - 5-56#Teks ayat|Al-Ma'idah 5:56]]"
 cssclasses:
   - arabic-note
 ---
@@ -90,6 +91,13 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
   - Morfologi QAC: `N – genitive masculine indefinite noun ; اسم مجرور`
   - Sumber: [QAC 23:53:6](https://corpus.quran.com/wordmorphology.jsp?location=%2823%3A53%3A6%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/ومن يتول الله - 5-56#Teks ayat|Al-Ma'idah 5:56]]
+  - Bentuk ayat: `حِزْبَ`
+  - Makna pada ayat: golongan/pengikut
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 5:56:8](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A56%3A8%29)
 
 ## Pertanyaan terbuka
 

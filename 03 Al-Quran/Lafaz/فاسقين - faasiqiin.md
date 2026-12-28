@@ -20,6 +20,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وما وجدنا لأكثرهم - 7-102#Teks ayat|Al-A'raf 7:102]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وكتبنا له في - 7-145#Teks ayat|Al-A'raf 7:145]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ذلك أدنى أن - 5-108#Teks ayat|Al-Ma'idah 5:108]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قال رب إني - 5-25#Teks ayat|Al-Ma'idah 5:25]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قال فإنها محرمة - 5-26#Teks ayat|Al-Ma'idah 5:26]]"
 cssclasses:
   - arabic-note
 ---
@@ -162,6 +164,22 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `ADJ – accusative masculine plural active participle ; صفة منصوبة`
   - Sumber: [QAC 5:108:22](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A108%3A22%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/قال رب إني - 5-25#Teks ayat|Al-Ma'idah 5:25]]
+  - Bentuk ayat: `الْفَاسِقِينَ`
+  - Makna pada ayat: orang-orang yang fasik
+  - Fungsi gramatikal: ADJ – genitive masculine plural active participle ; صفة مجرورة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine plural active participle ; صفة مجرورة`
+  - Sumber: [QAC 5:25:13](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A25%3A13%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/قال فإنها محرمة - 5-26#Teks ayat|Al-Ma'idah 5:26]]
+  - Bentuk ayat: `الْفَاسِقِينَ`
+  - Makna pada ayat: orang-orang yang fasik
+  - Fungsi gramatikal: ADJ – genitive masculine plural active participle ; صفة مجرورة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine plural active participle ; صفة مجرورة`
+  - Sumber: [QAC 5:26:14](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A26%3A14%29)
 
 ## Pertanyaan terbuka
 

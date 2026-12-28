@@ -25,6 +25,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قل أغير الله - 6-14#Teks ayat|Al-An'am 6:14]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وإن كان كبر - 6-35#Teks ayat|Al-An'am 6:35]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ولا تطرد الذين - 6-52#Teks ayat|Al-An'am 6:52]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/إني أريد أن - 5-29#Teks ayat|Al-Ma'idah 5:29]]"
 cssclasses:
   - arabic-note
 ---
@@ -225,6 +226,14 @@ cssclasses:
   - Imbuhan: `فَ` (partikel penghubung prefiks)
   - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 2nd person masculine singular imperfect verb, subjunctive mood ; الفاء عاطفة ; فعل مضارع منصوب`
   - Sumber: [QAC 6:52:23](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A52%3A23%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/إني أريد أن - 5-29#Teks ayat|Al-Ma'idah 5:29]]
+  - Bentuk ayat: `فَتَكُونَ`
+  - Makna pada ayat: maka kamu adalah/menjadi
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 2nd person masculine singular imperfect verb, subjunctive mood ; الفاء عاطفة ; فعل مضارع منصوب
+  - Imbuhan: `فَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 2nd person masculine singular imperfect verb, subjunctive mood ; الفاء عاطفة ; فعل مضارع منصوب`
+  - Sumber: [QAC 5:29:7](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A29%3A7%29)
 
 ## Pertanyaan terbuka
 

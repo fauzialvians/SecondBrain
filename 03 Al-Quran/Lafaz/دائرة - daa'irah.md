@@ -3,10 +3,11 @@ type: quran-lexeme
 lemma: "دَائِرَة"
 root: "[[03 Al-Quran/Akar Kata/Referensi/دور|دور]]"
 part_of_speech: "isim (QAC POS N)"
-meaning: "giliran"
+meaning: "giliran; bencana/bahaya"
 occurrences:
   - "[[03 Al-Quran/Ayat/048 Al-Fath/ويعذب المنافقين والمنافقات - 48-6#Teks ayat|Al-Fath 48:6]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/ومن الأعراب من - 9-98#Teks ayat|At-Tawbah 9:98]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/فترى الذين في - 5-52#Teks ayat|Al-Ma'idah 5:52]]"
 cssclasses:
   - arabic-note
 ---
@@ -17,7 +18,7 @@ cssclasses:
 > **Lafaz:** دَائِرَة
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/دور|دور]]
 > **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
-> **Arti ringkas:** giliran
+> **Arti ringkas:** giliran; bencana/bahaya
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -47,6 +48,14 @@ cssclasses:
   - Fungsi gramatikal: N – nominative feminine singular noun ; اسم مرفوع
   - Morfologi QAC: `N – nominative feminine singular noun ; اسم مرفوع`
   - Sumber: [QAC 9:98:12](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A98%3A12%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/فترى الذين في - 5-52#Teks ayat|Al-Ma'idah 5:52]]
+  - Bentuk ayat: `دَائِرَةٌ ۚ`
+  - Makna pada ayat: bencana/bahaya
+  - Fungsi gramatikal: N – nominative feminine singular indefinite noun ; اسم مرفوع
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – nominative feminine singular indefinite noun ; اسم مرفوع`
+  - Sumber: [QAC 5:52:12](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A52%3A12%29)
 
 ## Pertanyaan terbuka
 

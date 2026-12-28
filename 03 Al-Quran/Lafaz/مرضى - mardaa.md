@@ -7,6 +7,7 @@ meaning: "orang-orang yang sakit"
 occurrences:
   - "[[03 Al-Quran/Ayat/073 Al-Muzzammil/۞ إن ربك يعلم - 73-20#Teks ayat|Al-Muzzammil 73:20]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/ليس على الضعفاء - 9-91#Teks ayat|At-Tawbah 9:91]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-6#Teks ayat|Al-Ma'idah 5:6]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,13 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive plural noun ; اسم مجرور`
   - Sumber: [QAC 9:91:6](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A91%3A6%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-6#Teks ayat|Al-Ma'idah 5:6]]
+  - Bentuk ayat: `مَّرْضَىٰ`
+  - Makna pada ayat: sakit
+  - Fungsi gramatikal: N – accusative plural noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative plural noun ; اسم منصوب`
+  - Sumber: [QAC 5:6:24](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A6%3A24%29)
 
 ## Pertanyaan terbuka
 

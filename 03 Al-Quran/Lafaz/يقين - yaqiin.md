@@ -12,6 +12,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/إن هذا لهو - 56-95#Teks ayat|Al-Waqi'ah 56:95]]"
   - "[[03 Al-Quran/Ayat/027 An-Naml/فمكث غير بعيد - 27-22#Teks ayat|An-Naml 27:22]]"
   - "[[03 Al-Quran/Ayat/015 Al-Hijr/واعبد ربك حتى - 15-99#Teks ayat|Al-Hijr 15:99]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وقولهم إنا قتلنا - 4-157#Teks ayat|An-Nisa 4:157]]"
 cssclasses:
   - arabic-note
 ---
@@ -97,6 +98,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine singular noun ; اسم مرفوع`
   - Sumber: [QAC 15:99:5](https://corpus.quran.com/wordmorphology.jsp?location=%2815%3A99%3A5%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وقولهم إنا قتلنا - 4-157#Teks ayat|An-Nisa 4:157]]
+  - Bentuk ayat: `يَقِينًا`
+  - Makna pada ayat: yakin
+  - Fungsi gramatikal: N – accusative masculine singular indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine singular indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 4:157:34](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A157%3A34%29)
 
 ## Pertanyaan terbuka
 

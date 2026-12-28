@@ -8,6 +8,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/038 Sad/إذ دخلوا على - 38-22#Teks ayat|Sad 38:22]]"
   - "[[03 Al-Quran/Ayat/038 Sad/يا داوود إنا جعلناك - 38-26#Teks ayat|Sad 38:26]]"
   - "[[03 Al-Quran/Ayat/021 Al-Anbiya/قال رب احكم - 21-112#Teks ayat|Al-Anbiya 21:112]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/سماعون للكذب أكالون - 5-42#Teks ayat|Al-Ma'idah 5:42]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وأنزلنا إليك الكتاب - 5-48#Teks ayat|Al-Ma'idah 5:48]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وأن احكم بينهم - 5-49#Teks ayat|Al-Ma'idah 5:49]]"
 cssclasses:
   - arabic-note
 ---
@@ -57,6 +60,37 @@ cssclasses:
   - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
   - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
   - Sumber: [QAC 21:112:3](https://corpus.quran.com/wordmorphology.jsp?location=%2821%3A112%3A3%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/سماعون للكذب أكالون - 5-42#Teks ayat|Al-Ma'idah 5:42]]
+  - Bentuk ayat: `فَاحْكُم`
+  - Makna pada ayat: maka putuskanlah
+  - Fungsi gramatikal: RSLT – prefixed result particle ; V – 2nd person masculine singular imperative verb ; الفاء واقعة في جواب الشرط ; فعل أمر
+  - Imbuhan: `فَ` (segmen QAC RSLT)
+  - Morfologi QAC: `RSLT – prefixed result particle ; V – 2nd person masculine singular imperative verb ; الفاء واقعة في جواب الشرط ; فعل أمر`
+  - Sumber: [QAC 5:42:7](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A42%3A7%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/سماعون للكذب أكالون - 5-42#Teks ayat|Al-Ma'idah 5:42]]
+  - Bentuk ayat: `فَاحْكُم`
+  - Makna pada ayat: maka putuskanlah
+  - Fungsi gramatikal: RSLT – prefixed result particle ; V – 2nd person masculine singular imperative verb ; الفاء واقعة في جواب الشرط ; فعل أمر
+  - Imbuhan: `فَ` (segmen QAC RSLT)
+  - Morfologi QAC: `RSLT – prefixed result particle ; V – 2nd person masculine singular imperative verb ; الفاء واقعة في جواب الشرط ; فعل أمر`
+  - Sumber: [QAC 5:42:20](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A42%3A20%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وأنزلنا إليك الكتاب - 5-48#Teks ayat|Al-Ma'idah 5:48]]
+  - Bentuk ayat: `فَاحْكُم`
+  - Makna pada ayat: maka putuskanlah
+  - Fungsi gramatikal: CONJ – prefixed conjunction fa (and) ; V – 2nd person masculine singular imperative verb ; الفاء عاطفة ; فعل أمر
+  - Imbuhan: `فَ` (partikel penghubung prefiks)
+  - Morfologi QAC: `CONJ – prefixed conjunction fa (and) ; V – 2nd person masculine singular imperative verb ; الفاء عاطفة ; فعل أمر`
+  - Sumber: [QAC 5:48:13](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A48%3A13%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وأن احكم بينهم - 5-49#Teks ayat|Al-Ma'idah 5:49]]
+  - Bentuk ayat: `احْكُم`
+  - Makna pada ayat: kamu memutuskan
+  - Fungsi gramatikal: V – 2nd person masculine singular imperative verb ; فعل أمر
+  - Morfologi QAC: `V – 2nd person masculine singular imperative verb ; فعل أمر`
+  - Sumber: [QAC 5:49:2](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A49%3A2%29)
 
 ## Pertanyaan terbuka
 

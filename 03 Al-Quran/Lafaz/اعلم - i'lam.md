@@ -7,6 +7,7 @@ meaning: "ketahuilah"
 occurrences:
   - "[[03 Al-Quran/Ayat/047 Muhammad/فاعلم أنه لا - 47-19#Teks ayat|Muhammad 47:19]]"
   - "[[03 Al-Quran/Ayat/028 Al-Qasas/فإن لم يستجيبوا - 28-50#Teks ayat|Al-Qasas 28:50]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وأن احكم بينهم - 5-49#Teks ayat|Al-Ma'idah 5:49]]"
 cssclasses:
   - arabic-note
 ---
@@ -49,6 +50,14 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; V – 2nd person masculine singular imperative verb ; الفاء استئنافية ; فعل أمر`
   - Sumber: [QAC 28:50:5](https://corpus.quran.com/wordmorphology.jsp?location=%2828%3A50%3A5%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وأن احكم بينهم - 5-49#Teks ayat|Al-Ma'idah 5:49]]
+  - Bentuk ayat: `فَاعْلَمْ`
+  - Makna pada ayat: maka ketahuilah
+  - Fungsi gramatikal: RSLT – prefixed result particle ; V – 2nd person masculine singular imperative verb ; الفاء واقعة في جواب الشرط ; فعل أمر
+  - Imbuhan: `فَ` (segmen QAC RSLT)
+  - Morfologi QAC: `RSLT – prefixed result particle ; V – 2nd person masculine singular imperative verb ; الفاء واقعة في جواب الشرط ; فعل أمر`
+  - Sumber: [QAC 5:49:21](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A49%3A21%29)
 
 ## Pertanyaan terbuka
 

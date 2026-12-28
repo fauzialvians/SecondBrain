@@ -23,6 +23,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/024 An-Nur/وقل للمؤمنات يغضضن - 24-31#Teks ayat|An-Nur 24:31]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/والمؤمنون والمؤمنات بعضهم - 9-71#Teks ayat|At-Tawbah 9:71]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/وعد الله المؤمنين - 9-72#Teks ayat|At-Tawbah 9:72]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/اليوم أحل لكم - 5-5#Teks ayat|Al-Ma'idah 5:5]]"
 cssclasses:
   - arabic-note
 ---
@@ -202,6 +203,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – genitive feminine plural (form IV) active participle ; الواو عاطفة ; اسم مجرور`
   - Sumber: [QAC 9:72:4](https://corpus.quran.com/wordmorphology.jsp?location=%289%3A72%3A4%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/اليوم أحل لكم - 5-5#Teks ayat|Al-Ma'idah 5:5]]
+  - Bentuk ayat: `الْمُؤْمِنَاتِ`
+  - Makna pada ayat: wanita-wanita mukmin
+  - Fungsi gramatikal: N – genitive feminine plural (form IV) active participle ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine plural (form IV) active participle ; اسم مجرور`
+  - Sumber: [QAC 5:5:16](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A5%3A16%29)
 
 ## Pertanyaan terbuka
 

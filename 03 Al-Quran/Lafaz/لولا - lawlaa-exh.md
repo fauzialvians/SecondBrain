@@ -42,6 +42,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وقالوا لولا أنزل - 6-8#Teks ayat|Al-An'am 6:8]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وقالوا لولا نزل - 6-37#Teks ayat|Al-An'am 6:37]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/فلولا إذ جاءهم - 6-43#Teks ayat|Al-An'am 6:43]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لولا ينهاهم الربانيون - 5-63#Teks ayat|Al-Ma'idah 5:63]]"
 cssclasses:
   - arabic-note
 ---
@@ -340,6 +341,13 @@ cssclasses:
   - Imbuhan: `فَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; EXH – exhortation particle ; الفاء استئنافية ; حرف تحضيض`
   - Sumber: [QAC 6:43:1](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A43%3A1%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/لولا ينهاهم الربانيون - 5-63#Teks ayat|Al-Ma'idah 5:63]]
+  - Bentuk ayat: `لَوْلَا`
+  - Makna pada ayat: mengapa tidak
+  - Fungsi gramatikal: EXH – exhortation particle ; حرف تحضيض
+  - Morfologi QAC: `EXH – exhortation particle ; حرف تحضيض`
+  - Sumber: [QAC 5:63:1](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A63%3A1%29)
 
 ## Pertanyaan terbuka
 

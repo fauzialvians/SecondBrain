@@ -3,7 +3,7 @@ type: quran-lexeme
 lemma: "يَأْتِيَ"
 root: "[[03 Al-Quran/Akar Kata/Referensi/أتي|أتي]]"
 part_of_speech: "fiil (QAC POS V)"
-meaning: "datang"
+meaning: "datang; mendatangkan"
 occurrences:
   - "[[03 Al-Quran/Ayat/063 Al-Munafiqun/وأنفقوا من ما - 63-10#Teks ayat|Al-Munafiqun 63:10]]"
   - "[[03 Al-Quran/Ayat/042 Ash-Shuraa/استجيبوا لربكم من - 42-47#Teks ayat|Ash-Shuraa 42:47]]"
@@ -15,6 +15,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/014 Ibrahim/قل لعبادي الذين - 14-31#Teks ayat|Ibrahim 14:31]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/قل إن كان - 9-24#Teks ayat|At-Tawbah 9:24]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/هل ينظرون إلا - 6-158#Teks ayat|Al-An'am 6:158]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/فترى الذين في - 5-52#Teks ayat|Al-Ma'idah 5:52]]"
 cssclasses:
   - arabic-note
 ---
@@ -25,7 +26,7 @@ cssclasses:
 > **Lafaz:** يَأْتِيَ
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/أتي|أتي]]
 > **Kedudukan:** <span class="pos-fiil">fiil (QAC POS V)</span>
-> **Arti ringkas:** datang
+> **Arti ringkas:** datang; mendatangkan
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -119,6 +120,13 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
   - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
   - Sumber: [QAC 6:158:11](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A158%3A11%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/فترى الذين في - 5-52#Teks ayat|Al-Ma'idah 5:52]]
+  - Bentuk ayat: `يَأْتِيَ`
+  - Makna pada ayat: Dia mendatangkan
+  - Fungsi gramatikal: V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب
+  - Morfologi QAC: `V – 3rd person masculine singular imperfect verb, subjunctive mood ; فعل مضارع منصوب`
+  - Sumber: [QAC 5:52:16](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A52%3A16%29)
 
 ## Pertanyaan terbuka
 

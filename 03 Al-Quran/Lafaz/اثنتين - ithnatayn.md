@@ -7,6 +7,7 @@ meaning: "dua kali; dua"
 occurrences:
   - "[[03 Al-Quran/Ayat/040 Ghafir/قالوا ربنا أمتنا - 40-11#Teks ayat|Ghafir 40:11]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وقطعناهم اثنتي عشرة - 7-160#Teks ayat|Al-A'raf 7:160]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يستفتونك قل الله - 4-176#Teks ayat|An-Nisa 4:176]]"
 cssclasses:
   - arabic-note
 ---
@@ -61,6 +62,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative feminine dual noun ; اسم منصوب
   - Morfologi QAC: `N – accusative feminine dual noun ; اسم منصوب`
   - Sumber: [QAC 7:160:18](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A160%3A18%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يستفتونك قل الله - 4-176#Teks ayat|An-Nisa 4:176]]
+  - Bentuk ayat: `اثْنَتَيْنِ`
+  - Makna pada ayat: dua orang
+  - Fungsi gramatikal: N – accusative feminine dual noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative feminine dual noun ; اسم منصوب`
+  - Sumber: [QAC 4:176:28](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A176%3A28%29)
 
 ## Pertanyaan terbuka
 

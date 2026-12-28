@@ -3,10 +3,11 @@ type: quran-lexeme
 lemma: "أُنثَيَيْن"
 root: "[[03 Al-Quran/Akar Kata/Referensi/أنث|أنث]]"
 part_of_speech: "isim (QAC POS N)"
-meaning: "dua yang betina"
+meaning: "dua yang betina; dua perempuan"
 occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ثمانية أزواج من - 6-143#Teks ayat|Al-An'am 6:143]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ومن الإبل اثنين - 6-144#Teks ayat|Al-An'am 6:144]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يستفتونك قل الله - 4-176#Teks ayat|An-Nisa 4:176]]"
 cssclasses:
   - arabic-note
 ---
@@ -17,7 +18,7 @@ cssclasses:
 > **Lafaz:** أُنثَيَيْن
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/أنث|أنث]]
 > **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
-> **Arti ringkas:** dua yang betina
+> **Arti ringkas:** dua yang betina; dua perempuan
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -65,6 +66,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive feminine dual noun ; اسم مجرور`
   - Sumber: [QAC 6:144:16](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A144%3A16%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يستفتونك قل الله - 4-176#Teks ayat|An-Nisa 4:176]]
+  - Bentuk ayat: `الْأُنثَيَيْنِ ۗ`
+  - Makna pada ayat: dua saudara perempuan
+  - Fungsi gramatikal: N – genitive feminine dual noun ; اسم مجرور
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `N – genitive feminine dual noun ; اسم مجرور`
+  - Sumber: [QAC 4:176:41](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A176%3A41%29)
 
 ## Pertanyaan terbuka
 

@@ -3,7 +3,7 @@ type: quran-lexeme
 lemma: "أَهْل"
 root: "[[03 Al-Quran/Akar Kata/Referensi/أهل|أهل]]"
 part_of_speech: "isim (QAC POS N)"
-meaning: "ahli"
+meaning: "ahli; keluarga/pengikut"
 occurrences:
   - "[[03 Al-Quran/Ayat/083 Al-Mutaffifin/وإذا انقلبوا إلى - 83-31#Teks ayat|Al-Mutaffifin 83:31]]"
   - "[[03 Al-Quran/Ayat/084 Al-Inshiqaq/وينقلب إلى أهله - 84-9#Teks ayat|Al-Inshiqaq 84:9]]"
@@ -89,6 +89,16 @@ occurrences:
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/قال فرعون آمنتم - 7-123#Teks ayat|Al-A'raf 7:123]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/ذلك أن لم - 6-131#Teks ayat|Al-An'am 6:131]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/فأنجيناه وأهله إلا - 7-83#Teks ayat|Al-A'raf 7:83]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يسألك أهل الكتاب - 4-153#Teks ayat|An-Nisa 4:153]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/وإن من أهل - 4-159#Teks ayat|An-Nisa 4:159]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/يا أهل الكتاب لا - 4-171#Teks ayat|An-Nisa 4:171]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أهل الكتاب قد - 5-15#Teks ayat|Al-Ma'idah 5:15]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أهل الكتاب قد - 5-19#Teks ayat|Al-Ma'idah 5:19]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/وليحكم أهل الإنجيل - 5-47#Teks ayat|Al-Ma'idah 5:47]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قل يا أهل الكتاب - 5-59#Teks ayat|Al-Ma'idah 5:59]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ولو أن أهل - 5-65#Teks ayat|Al-Ma'idah 5:65]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قل يا أهل الكتاب - 5-68#Teks ayat|Al-Ma'idah 5:68]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قل يا أهل الكتاب - 5-77#Teks ayat|Al-Ma'idah 5:77]]"
 cssclasses:
   - arabic-note
 ---
@@ -99,7 +109,7 @@ cssclasses:
 > **Lafaz:** أَهْل
 > **Akar:** [[03 Al-Quran/Akar Kata/Referensi/أهل|أهل]]
 > **Kedudukan:** <span class="pos-isim">isim (QAC POS N)</span>
-> **Arti ringkas:** ahli
+> **Arti ringkas:** ahli; keluarga/pengikut
 > **Bentuk pada ayat:** lihat kemunculan di bawah
 
 ## Identitas lafaz
@@ -862,6 +872,82 @@ cssclasses:
   - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – accusative masculine noun ; PRON – 3rd person masculine singular possessive pronoun ; الواو عاطفة ; اسم منصوب والهاء ضمير متصل في محل جر بالاضافة`
   - Sumber: [QAC 7:83:2](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A83%3A2%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يسألك أهل الكتاب - 4-153#Teks ayat|An-Nisa 4:153]]
+  - Bentuk ayat: `أَهْلُ`
+  - Makna pada ayat: ahli
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 4:153:2](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A153%3A2%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/وإن من أهل - 4-159#Teks ayat|An-Nisa 4:159]]
+  - Bentuk ayat: `أَهْلِ`
+  - Makna pada ayat: ahli
+  - Fungsi gramatikal: N – genitive masculine noun ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun ; اسم مجرور`
+  - Sumber: [QAC 4:159:3](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A159%3A3%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/يا أهل الكتاب لا - 4-171#Teks ayat|An-Nisa 4:171]]
+  - Bentuk ayat: `يَا أَهْلَ`
+  - Makna pada ayat: Wahai ahli
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – accusative masculine noun ; أداة نداء ; اسم منصوب
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – accusative masculine noun ; أداة نداء ; اسم منصوب`
+  - Sumber: [QAC 4:171:1](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A171%3A1%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أهل الكتاب قد - 5-15#Teks ayat|Al-Ma'idah 5:15]]
+  - Bentuk ayat: `يَا أَهْلَ`
+  - Makna pada ayat: Wahai ahli
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – accusative masculine noun ; أداة نداء ; اسم منصوب
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – accusative masculine noun ; أداة نداء ; اسم منصوب`
+  - Sumber: [QAC 5:15:1](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A15%3A1%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أهل الكتاب قد - 5-19#Teks ayat|Al-Ma'idah 5:19]]
+  - Bentuk ayat: `يَا أَهْلَ`
+  - Makna pada ayat: Wahai ahli
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – accusative masculine noun ; أداة نداء ; اسم منصوب
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – accusative masculine noun ; أداة نداء ; اسم منصوب`
+  - Sumber: [QAC 5:19:1](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A19%3A1%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/وليحكم أهل الإنجيل - 5-47#Teks ayat|Al-Ma'idah 5:47]]
+  - Bentuk ayat: `أَهْلُ`
+  - Makna pada ayat: keluarga/pengikut
+  - Fungsi gramatikal: N – nominative masculine noun ; اسم مرفوع
+  - Morfologi QAC: `N – nominative masculine noun ; اسم مرفوع`
+  - Sumber: [QAC 5:47:2](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A47%3A2%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/قل يا أهل الكتاب - 5-59#Teks ayat|Al-Ma'idah 5:59]]
+  - Bentuk ayat: `يَا أَهْلَ`
+  - Makna pada ayat: Wahai ahli
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – accusative masculine noun ; أداة نداء ; اسم منصوب
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – accusative masculine noun ; أداة نداء ; اسم منصوب`
+  - Sumber: [QAC 5:59:2](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A59%3A2%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/ولو أن أهل - 5-65#Teks ayat|Al-Ma'idah 5:65]]
+  - Bentuk ayat: `أَهْلَ`
+  - Makna pada ayat: Ahli
+  - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
+  - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
+  - Sumber: [QAC 5:65:3](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A65%3A3%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/قل يا أهل الكتاب - 5-68#Teks ayat|Al-Ma'idah 5:68]]
+  - Bentuk ayat: `يَا أَهْلَ`
+  - Makna pada ayat: Wahai ahli
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – accusative masculine noun ; أداة نداء ; اسم منصوب
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – accusative masculine noun ; أداة نداء ; اسم منصوب`
+  - Sumber: [QAC 5:68:2](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A68%3A2%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/قل يا أهل الكتاب - 5-77#Teks ayat|Al-Ma'idah 5:77]]
+  - Bentuk ayat: `يَا أَهْلَ`
+  - Makna pada ayat: Wahai ahli
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – accusative masculine noun ; أداة نداء ; اسم منصوب
+  - Imbuhan: `يَا` (segmen QAC VOC)
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – accusative masculine noun ; أداة نداء ; اسم منصوب`
+  - Sumber: [QAC 5:77:2](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A77%3A2%29)
 
 ## Pertanyaan terbuka
 

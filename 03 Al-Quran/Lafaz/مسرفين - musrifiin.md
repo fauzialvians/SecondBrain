@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/وهو الذي أنشأ - 6-141#Teks ayat|Al-An'am 6:141]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/يا بني آدم خذوا - 7-31#Teks ayat|Al-A'raf 7:31]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/إنكم لتأتون الرجال - 7-81#Teks ayat|Al-A'raf 7:81]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/من أجل ذلك - 5-32#Teks ayat|Al-Ma'idah 5:32]]"
 cssclasses:
   - arabic-note
 ---
@@ -137,6 +138,15 @@ cssclasses:
   - Fungsi gramatikal: ADJ – nominative masculine plural (form IV) active participle ; صفة مرفوعة
   - Morfologi QAC: `ADJ – nominative masculine plural (form IV) active participle ; صفة مرفوعة`
   - Sumber: [QAC 7:81:11](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A81%3A11%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/من أجل ذلك - 5-32#Teks ayat|Al-Ma'idah 5:32]]
+  - Bentuk ayat: `لَمُسْرِفُونَ`
+  - Makna pada ayat: sungguh orang-orang yang melampaui batas
+  - Fungsi gramatikal: EMPH – emphatic prefix lām ; N – nominative masculine plural (form IV) active participle ; اللام لام التوكيد ; اسم مرفوع
+  - Imbuhan: `لَ` (penanda taukid)
+  - Kaidah: [[03 Al-Quran/Kaidah/Lam dan Nun Taukid]]
+  - Morfologi QAC: `EMPH – emphatic prefix lām ; N – nominative masculine plural (form IV) active participle ; اللام لام التوكيد ; اسم مرفوع`
+  - Sumber: [QAC 5:32:40](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A32%3A40%29)
 
 ## Pertanyaan terbuka
 

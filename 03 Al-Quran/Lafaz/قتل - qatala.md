@@ -8,6 +8,8 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/فانطلقا حتى إذا - 18-74#Teks ayat|Al-Kahf 18:74]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/فلم تقتلوهم ولكن - 8-17#Teks ayat|Al-Anfal 8:17]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-95#Teks ayat|Al-Ma'idah 5:95]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/فطوعت له نفسه - 5-30#Teks ayat|Al-Ma'idah 5:30]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/من أجل ذلك - 5-32#Teks ayat|Al-Ma'idah 5:32]]"
 cssclasses:
   - arabic-note
 ---
@@ -68,6 +70,29 @@ cssclasses:
   - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
   - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
   - Sumber: [QAC 5:95:16](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A95%3A16%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/فطوعت له نفسه - 5-30#Teks ayat|Al-Ma'idah 5:30]]
+  - Bentuk ayat: `فَقَتَلَهُ`
+  - Makna pada ayat: maka ia membunuhnya
+  - Fungsi gramatikal: CAUS – prefixed particle of cause ; V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine singular object pronoun ; الفاء سببية ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به
+  - Imbuhan: `فَ` (segmen QAC CAUS), `هُ` (pronomina terikat)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `CAUS – prefixed particle of cause ; V – 3rd person masculine singular perfect verb ; PRON – 3rd person masculine singular object pronoun ; الفاء سببية ; فعل ماض والهاء ضمير متصل في محل نصب مفعول به`
+  - Sumber: [QAC 5:30:6](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A30%3A6%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/من أجل ذلك - 5-32#Teks ayat|Al-Ma'idah 5:32]]
+  - Bentuk ayat: `قَتَلَ`
+  - Makna pada ayat: membunuh
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 5:32:10](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A32%3A10%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/من أجل ذلك - 5-32#Teks ayat|Al-Ma'idah 5:32]]
+  - Bentuk ayat: `قَتَلَ`
+  - Makna pada ayat: ia membunuh
+  - Fungsi gramatikal: V – 3rd person masculine singular perfect verb ; فعل ماض
+  - Morfologi QAC: `V – 3rd person masculine singular perfect verb ; فعل ماض`
+  - Sumber: [QAC 5:32:19](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A32%3A19%29)
 
 ## Pertanyaan terbuka
 

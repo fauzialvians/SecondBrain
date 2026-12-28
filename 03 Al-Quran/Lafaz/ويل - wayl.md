@@ -40,6 +40,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/018 Al-Kahf/ووضع الكتاب فترى - 18-49#Teks ayat|Al-Kahf 18:49]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/الله الذي له - 14-2#Teks ayat|Ibrahim 14:2]]"
   - "[[03 Al-Quran/Ayat/011 Hud/قالت يا ويلتى أألد - 11-72#Teks ayat|Hud 11:72]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/فبعث الله غرابا - 5-31#Teks ayat|Al-Ma'idah 5:31]]"
 cssclasses:
   - arabic-note
 ---
@@ -370,6 +371,15 @@ cssclasses:
   - Imbuhan: `يَا` (segmen QAC VOC)
   - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – nominative noun ; أداة نداء ; اسم مرفوع`
   - Sumber: [QAC 11:72:2](https://corpus.quran.com/wordmorphology.jsp?location=%2811%3A72%3A2%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/فبعث الله غرابا - 5-31#Teks ayat|Al-Ma'idah 5:31]]
+  - Bentuk ayat: `يَا وَيْلَتَا`
+  - Makna pada ayat: aduh celakalah aku
+  - Fungsi gramatikal: VOC – prefixed vocative particle ya ; N – accusative noun ; PRON – 1st person singular possessive pronoun ; أداة نداء ; اسم منصوب والياء ضمير متصل في محل جر بالاضافة
+  - Imbuhan: `يَا` (segmen QAC VOC), `ا` (alif pada token; QAC menandainya sebagai pronomina orang pertama tunggal)
+  - Kaidah: [[03 Al-Quran/Kaidah/Pronoun Muttasil]]
+  - Morfologi QAC: `VOC – prefixed vocative particle ya ; N – accusative noun ; PRON – 1st person singular possessive pronoun ; أداة نداء ; اسم منصوب والياء ضمير متصل في محل جر بالاضافة`
+  - Sumber: [QAC 5:31:13](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A31%3A13%29)
 
 ## Pertanyaan terbuka
 

@@ -7,6 +7,7 @@ meaning: "empat puluh"
 occurrences:
   - "[[03 Al-Quran/Ayat/046 Al-Ahqaf/ووصينا الإنسان بوالديه - 46-15#Teks ayat|Al-Ahqaf 46:15]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/وواعدنا موسى ثلاثين - 7-142#Teks ayat|Al-A'raf 7:142]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/قال فإنها محرمة - 5-26#Teks ayat|Al-Ma'idah 5:26]]"
 cssclasses:
   - arabic-note
 ---
@@ -47,6 +48,13 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine plural noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine plural noun ; اسم منصوب`
   - Sumber: [QAC 7:142:10](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A142%3A10%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/قال فإنها محرمة - 5-26#Teks ayat|Al-Ma'idah 5:26]]
+  - Bentuk ayat: `أَرْبَعِينَ`
+  - Makna pada ayat: empat puluh
+  - Fungsi gramatikal: T – accusative masculine plural time adverb ; ظرف زمان منصوب
+  - Morfologi QAC: `T – accusative masculine plural time adverb ; ظرف زمان منصوب`
+  - Sumber: [QAC 5:26:5](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A26%3A5%29)
 
 ## Pertanyaan terbuka
 

@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/يا أيها الذين آمنوا - 9-28#Teks ayat|At-Tawbah 9:28]]"
   - "[[03 Al-Quran/Ayat/008 Al-Anfal/وما لهم ألا - 8-34#Teks ayat|Al-Anfal 8:34]]"
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/جعل الله الكعبة - 5-97#Teks ayat|Al-Ma'idah 5:97]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-2#Teks ayat|Al-Ma'idah 5:2]]"
 cssclasses:
   - arabic-note
 ---
@@ -148,6 +149,30 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `ADJ – accusative masculine adjective ; صفة منصوبة`
   - Sumber: [QAC 5:97:9](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A97%3A9%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-2#Teks ayat|Al-Ma'idah 5:2]]
+  - Bentuk ayat: `الْحَرَامَ`
+  - Makna pada ayat: haram/suci
+  - Fungsi gramatikal: ADJ – accusative masculine adjective ; صفة منصوبة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – accusative masculine adjective ; صفة منصوبة`
+  - Sumber: [QAC 5:2:10](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A2%3A10%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-2#Teks ayat|Al-Ma'idah 5:2]]
+  - Bentuk ayat: `الْحَرَامَ`
+  - Makna pada ayat: Haram
+  - Fungsi gramatikal: ADJ – accusative masculine adjective ; صفة منصوبة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – accusative masculine adjective ; صفة منصوبة`
+  - Sumber: [QAC 5:2:18](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A2%3A18%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-2#Teks ayat|Al-Ma'idah 5:2]]
+  - Bentuk ayat: `الْحَرَامِ`
+  - Makna pada ayat: Haram
+  - Fungsi gramatikal: ADJ – genitive masculine adjective ; صفة مجرورة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – genitive masculine adjective ; صفة مجرورة`
+  - Sumber: [QAC 5:2:35](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A2%3A35%29)
 
 ## Pertanyaan terbuka
 

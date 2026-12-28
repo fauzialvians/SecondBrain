@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "anak panah untuk mengundi nasib"
 occurrences:
   - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-90#Teks ayat|Al-Ma'idah 5:90]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/حرمت عليكم الميتة - 5-3#Teks ayat|Al-Ma'idah 5:3]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Imbuhan: `وَ` (partikel penghubung prefiks), `الْ` (artikel penentu isim)
   - Morfologi QAC: `CONJ – prefixed conjunction wa (and) ; N – nominative masculine plural noun → Arrow ; الواو عاطفة ; اسم مرفوع`
   - Sumber: [QAC 5:90:8](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A90%3A8%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/حرمت عليكم الميتة - 5-3#Teks ayat|Al-Ma'idah 5:3]]
+  - Bentuk ayat: `بِالْأَزْلَامِ ۚ`
+  - Makna pada ayat: dengan anak panah
+  - Fungsi gramatikal: P – prefixed preposition bi ; N – genitive masculine plural noun → Arrow ; جار ومجرور
+  - Imbuhan: `بِ` (huruf jar prefiks), `الْ` (artikel penentu isim)
+  - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine plural noun → Arrow ; جار ومجرور`
+  - Sumber: [QAC 5:3:28](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A3%3A28%29)
 
 ## Pertanyaan terbuka
 

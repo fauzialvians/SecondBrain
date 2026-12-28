@@ -39,6 +39,9 @@ occurrences:
   - "[[03 Al-Quran/Ayat/006 Al-An'am/قل يا قوم اعملوا - 6-135#Teks ayat|Al-An'am 6:135]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/فقد كذبوا بالحق - 6-5#Teks ayat|Al-An'am 6:5]]"
   - "[[03 Al-Quran/Ayat/006 Al-An'am/لكل نبإ مستقر - 6-67#Teks ayat|Al-An'am 6:67]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/والذين آمنوا بالله - 4-152#Teks ayat|An-Nisa 4:152]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/ومن الذين قالوا - 5-14#Teks ayat|Al-Ma'idah 5:14]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-54#Teks ayat|Al-Ma'idah 5:54]]"
 cssclasses:
   - arabic-note
 ---
@@ -338,6 +341,29 @@ cssclasses:
   - Imbuhan: `وَ` (segmen QAC REM)
   - Morfologi QAC: `REM – prefixed resumption particle ; FUT – future particle ; الواو استئنافية ; حرف استقبال`
   - Sumber: [QAC 6:67:4](https://corpus.quran.com/wordmorphology.jsp?location=%286%3A67%3A4%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/والذين آمنوا بالله - 4-152#Teks ayat|An-Nisa 4:152]]
+  - Bentuk ayat: `سَوْفَ`
+  - Makna pada ayat: kelak
+  - Fungsi gramatikal: FUT – future particle ; حرف استقبال
+  - Morfologi QAC: `FUT – future particle ; حرف استقبال`
+  - Sumber: [QAC 4:152:11](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A152%3A11%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/ومن الذين قالوا - 5-14#Teks ayat|Al-Ma'idah 5:14]]
+  - Bentuk ayat: `وَسَوْفَ`
+  - Makna pada ayat: dan kelak
+  - Fungsi gramatikal: REM – prefixed resumption particle ; FUT – future particle ; الواو استئنافية ; حرف استقبال
+  - Imbuhan: `وَ` (segmen QAC REM)
+  - Morfologi QAC: `REM – prefixed resumption particle ; FUT – future particle ; الواو استئنافية ; حرف استقبال`
+  - Sumber: [QAC 5:14:20](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A14%3A20%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/يا أيها الذين آمنوا - 5-54#Teks ayat|Al-Ma'idah 5:54]]
+  - Bentuk ayat: `فَسَوْفَ`
+  - Makna pada ayat: maka bakal/akan
+  - Fungsi gramatikal: RSLT – prefixed result particle ; FUT – future particle ; الفاء واقعة في جواب الشرط ; حرف استقبال
+  - Imbuhan: `فَ` (segmen QAC RSLT)
+  - Morfologi QAC: `RSLT – prefixed result particle ; FUT – future particle ; الفاء واقعة في جواب الشرط ; حرف استقبال`
+  - Sumber: [QAC 5:54:9](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A54%3A9%29)
 
 ## Pertanyaan terbuka
 

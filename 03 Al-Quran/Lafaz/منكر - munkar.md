@@ -17,6 +17,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/المنافقون والمنافقات بعضهم - 9-67#Teks ayat|At-Tawbah 9:67]]"
   - "[[03 Al-Quran/Ayat/009 At-Tawbah/والمؤمنون والمؤمنات بعضهم - 9-71#Teks ayat|At-Tawbah 9:71]]"
   - "[[03 Al-Quran/Ayat/007 Al-A'raf/الذين يتبعون الرسول - 7-157#Teks ayat|Al-A'raf 7:157]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/كانوا لا يتناهون - 5-79#Teks ayat|Al-Ma'idah 5:79]]"
 cssclasses:
   - arabic-note
 ---
@@ -140,6 +141,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – genitive masculine (form IV) passive participle ; اسم مجرور`
   - Sumber: [QAC 7:157:17](https://corpus.quran.com/wordmorphology.jsp?location=%287%3A157%3A17%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/كانوا لا يتناهون - 5-79#Teks ayat|Al-Ma'idah 5:79]]
+  - Bentuk ayat: `مُّنكَرٍ`
+  - Makna pada ayat: perbuatan mungkar
+  - Fungsi gramatikal: N – genitive masculine indefinite (form IV) passive participle ; اسم مجرور
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – genitive masculine indefinite (form IV) passive participle ; اسم مجرور`
+  - Sumber: [QAC 5:79:5](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A79%3A5%29)
 
 ## Pertanyaan terbuka
 

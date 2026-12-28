@@ -8,6 +8,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/083 Al-Mutaffifin/يشهده المقربون - 83-21#Teks ayat|Al-Mutaffifin 83:21]]"
   - "[[03 Al-Quran/Ayat/083 Al-Mutaffifin/عينا يشرب بها - 83-28#Teks ayat|Al-Mutaffifin 83:28]]"
   - "[[03 Al-Quran/Ayat/056 Al-Waqiah/أولئك المقربون - 56-11#Teks ayat|Al-Waqi'ah 56:11]]"
+  - "[[03 Al-Quran/Ayat/004 An-Nisa/لن يستنكف المسيح - 4-172#Teks ayat|An-Nisa 4:172]]"
 cssclasses:
   - arabic-note
 ---
@@ -59,6 +60,14 @@ cssclasses:
   - Imbuhan: `الْ` (artikel penentu isim)
   - Morfologi QAC: `N – nominative masculine plural (form II) passive participle ; اسم مرفوع`
   - Sumber: [QAC 56:11:2](https://corpus.quran.com/wordmorphology.jsp?location=%2856%3A11%3A2%29)
+
+- [[03 Al-Quran/Ayat/004 An-Nisa/لن يستنكف المسيح - 4-172#Teks ayat|An-Nisa 4:172]]
+  - Bentuk ayat: `الْمُقَرَّبُونَ ۚ`
+  - Makna pada ayat: yang terdekat
+  - Fungsi gramatikal: ADJ – nominative masculine plural (form II) passive participle ; صفة مرفوعة
+  - Imbuhan: `الْ` (artikel penentu isim)
+  - Morfologi QAC: `ADJ – nominative masculine plural (form II) passive participle ; صفة مرفوعة`
+  - Sumber: [QAC 4:172:10](https://corpus.quran.com/wordmorphology.jsp?location=%284%3A172%3A10%29)
 
 ## Pertanyaan terbuka
 

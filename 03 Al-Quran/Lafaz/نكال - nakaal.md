@@ -6,6 +6,7 @@ part_of_speech: "isim (QAC POS N)"
 meaning: "siksa"
 occurrences:
   - "[[03 Al-Quran/Ayat/079 An-Naziat/فأخذه الله نكال - 79-25#Teks ayat|An-Nazi'at 79:25]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/والسارق والسارقة فاقطعوا - 5-38#Teks ayat|Al-Ma'idah 5:38]]"
 cssclasses:
   - arabic-note
 ---
@@ -40,6 +41,14 @@ cssclasses:
   - Fungsi gramatikal: N – accusative masculine noun ; اسم منصوب
   - Morfologi QAC: `N – accusative masculine noun ; اسم منصوب`
   - Sumber: [QAC 79:25:3](https://corpus.quran.com/wordmorphology.jsp?location=%2879%3A25%3A3%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/والسارق والسارقة فاقطعوا - 5-38#Teks ayat|Al-Ma'idah 5:38]]
+  - Bentuk ayat: `نَكَالًا`
+  - Makna pada ayat: siksaan/pembalasan
+  - Fungsi gramatikal: N – accusative masculine indefinite noun ; اسم منصوب
+  - Kaidah: [[03 Al-Quran/Kaidah/Tanwin dan Case Ending]]
+  - Morfologi QAC: `N – accusative masculine indefinite noun ; اسم منصوب`
+  - Sumber: [QAC 5:38:8](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A38%3A8%29)
 
 ## Pertanyaan terbuka
 

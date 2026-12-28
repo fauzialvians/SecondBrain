@@ -18,6 +18,7 @@ occurrences:
   - "[[03 Al-Quran/Ayat/020 Taha/واحلل عقدة من - 20-27#Teks ayat|Taha 20:27]]"
   - "[[03 Al-Quran/Ayat/016 An-Nahl/ولقد نعلم أنهم - 16-103#Teks ayat|An-Nahl 16:103]]"
   - "[[03 Al-Quran/Ayat/014 Ibrahim/وما أرسلنا من - 14-4#Teks ayat|Ibrahim 14:4]]"
+  - "[[03 Al-Quran/Ayat/005 Al-Ma'idah/لعن الذين كفروا - 5-78#Teks ayat|Al-Ma'idah 5:78]]"
 cssclasses:
   - arabic-note
 ---
@@ -161,6 +162,13 @@ cssclasses:
   - Imbuhan: `بِ` (huruf jar prefiks)
   - Morfologi QAC: `P – prefixed preposition bi ; N – genitive masculine noun → Language ; جار ومجرور`
   - Sumber: [QAC 14:4:6](https://corpus.quran.com/wordmorphology.jsp?location=%2814%3A4%3A6%29)
+
+- [[03 Al-Quran/Ayat/005 Al-Ma'idah/لعن الذين كفروا - 5-78#Teks ayat|Al-Ma'idah 5:78]]
+  - Bentuk ayat: `لِسَانِ`
+  - Makna pada ayat: lisan
+  - Fungsi gramatikal: N – genitive masculine noun → Tongue ; اسم مجرور
+  - Morfologi QAC: `N – genitive masculine noun → Tongue ; اسم مجرور`
+  - Sumber: [QAC 5:78:8](https://corpus.quran.com/wordmorphology.jsp?location=%285%3A78%3A8%29)
 
 ## Pertanyaan terbuka
 
